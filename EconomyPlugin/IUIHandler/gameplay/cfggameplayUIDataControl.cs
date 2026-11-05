@@ -39,14 +39,14 @@ namespace EconomyPlugin
 
             _suppressEvents = true;
 
-            use3DMapCB.Checked = _data.use3DMap;
-            hitDirectionOverrideEnabledCB.Checked = _data.HitIndicationData.hitDirectionOverrideEnabled;
-            hitDirectionBehaviourCB.SelectedIndex = _data.HitIndicationData.hitDirectionBehaviour;
-            hitDirectionStyleCB.SelectedIndex = _data.HitIndicationData.hitDirectionStyle;
+            use3DMapCB.Checked = (bool)_data.use3DMap;
+            hitDirectionOverrideEnabledCB.Checked = (bool)_data.HitIndicationData.hitDirectionOverrideEnabled;
+            hitDirectionBehaviourCB.SelectedIndex = (int)_data.HitIndicationData.hitDirectionBehaviour;
+            hitDirectionStyleCB.SelectedIndex = (int)_data.HitIndicationData.hitDirectionStyle;
             hitDirectionMaxDurationNUD.Value = (decimal)_data.HitIndicationData.hitDirectionMaxDuration;
             hitDirectionBreakPointRelativeNUD.Value = (decimal)_data.HitIndicationData.hitDirectionBreakPointRelative;
             hitDirectionScatterNUD.Value = (decimal)_data.HitIndicationData.hitDirectionScatter;
-            hitIndicationPostProcessEnabledCB.Checked = _data.HitIndicationData.hitIndicationPostProcessEnabled;
+            hitIndicationPostProcessEnabledCB.Checked = (bool)_data.HitIndicationData.hitIndicationPostProcessEnabled;
 
             Color selectedColor = ColorTranslator.FromHtml(_data.HitIndicationData.hitDirectionIndicatorColorStr);
             m_Color.BackColor = selectedColor;

@@ -38,11 +38,11 @@ namespace EconomyPlugin
 
             _suppressEvents = true;
 
-            boatDecayMultiplierNUD.Value = _data.boatDecayMultiplier;
-            canDetachAttachedCarWheelsCB.Checked = _data.canDetachAttachedCarWheels;
-            canDamageAttachedCarWheelsCB.Checked = _data.canDamageAttachedCarWheels;
-            canDetachAttachedBikeWheelsCB.Checked = _data.canDetachAttachedBikeWheels;
-            canDamageAttachedBikeWheelsCB.Checked = _data.canDamageAttachedBikeWheels;
+            boatDecayMultiplierNUD.Value = (decimal)_data.boatDecayMultiplier;
+            canDetachAttachedCarWheelsCB.Checked = (bool)_data.canDetachAttachedCarWheels;
+            canDamageAttachedCarWheelsCB.Checked = (bool)_data.canDamageAttachedCarWheels;
+            canDetachAttachedBikeWheelsCB.Checked = (bool)_data.canDetachAttachedBikeWheels;
+            canDamageAttachedBikeWheelsCB.Checked = (bool)_data.canDamageAttachedBikeWheels;
 
             _suppressEvents = false;
         }

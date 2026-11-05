@@ -39,7 +39,8 @@ namespace EconomyPlugin
 
             _suppressEvents = true;
 
-            lightingConfigNUD.Value = _data.lightingConfig;
+            lightingConfigNUD.Value = (int)_data.lightingConfig;
+            bunkerBroadcastEnabledCB.Checked = (bool)_data.bunkerBroadcastEnabled;
             JanMinNUD.Value = _data.environmentMinTemps[0];
             FebMinNUD.Value = _data.environmentMinTemps[1];
             MarMinNUD.Value = _data.environmentMinTemps[2];
@@ -80,7 +81,11 @@ namespace EconomyPlugin
             if (_suppressEvents) return;
             _data.lightingConfig = (int)lightingConfigNUD.Value;
         }
-
+        private void bunkerBroadcastEnabledCB_CheckedChanged(object sender, EventArgs e)
+        {
+            if (_suppressEvents) return;
+            _data.bunkerBroadcastEnabled = (bool)_data.bunkerBroadcastEnabled;
+        }
         private void MinTemp_ValueChanged(object sender, EventArgs e)
         {
             if (_suppressEvents) return;
@@ -122,5 +127,7 @@ namespace EconomyPlugin
             _data.wetnessWeightModifiers[3] = wetnessWeightModifiers4NUD.Value;
             _data.wetnessWeightModifiers[4] = wetnessWeightModifiers5NUD.Value;
         }
+
+
     }
 }

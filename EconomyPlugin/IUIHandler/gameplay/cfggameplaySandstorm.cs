@@ -38,7 +38,7 @@ namespace EconomyPlugin
 
             _suppressEvents = true;
 
-            sandstormFrequencyNUD.Value = _data.sandstormFrequency;
+            sandstormFrequencyNUD.Value = (decimal)_data.sandstormFrequency;
 
             _suppressEvents = false;
         }

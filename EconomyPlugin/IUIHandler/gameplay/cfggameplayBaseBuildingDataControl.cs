@@ -39,21 +39,21 @@ namespace EconomyPlugin
 
             _suppressEvents = true;
 
-            disableIsCollidingBBoxCheckCB.Checked = _data.HologramData.disableIsCollidingBBoxCheck;
-            disableIsCollidingPlayerCheckCB.Checked = _data.HologramData.disableIsCollidingPlayerCheck;
-            disableIsClippingRoofCheckCB.Checked = _data.HologramData.disableIsClippingRoofCheck;
-            disableIsBaseViableCheckCB.Checked = _data.HologramData.disableIsBaseViableCheck;
-            disableIsCollidingGPlotCheckCB.Checked = _data.HologramData.disableIsCollidingGPlotCheck;
-            disableIsCollidingAngleCheckCB.Checked = _data.HologramData.disableIsCollidingAngleCheck;
-            disableIsPlacementPermittedCheckCB.Checked = _data.HologramData.disableIsPlacementPermittedCheck;
-            disableHeightPlacementCheckCB.Checked = _data.HologramData.disableHeightPlacementCheck;
-            disableIsUnderwaterCheckCB.Checked = _data.HologramData.disableIsUnderwaterCheck;
-            disableIsInTerrainCheckCB.Checked = _data.HologramData.disableIsInTerrainCheck;
-            disableColdAreaBuildingCheckCB.Checked = _data.HologramData.disableColdAreaBuildingCheck;
+            disableIsCollidingBBoxCheckCB.Checked = (bool)_data.HologramData.disableIsCollidingBBoxCheck;
+            disableIsCollidingPlayerCheckCB.Checked = (bool)_data.HologramData.disableIsCollidingPlayerCheck;
+            disableIsClippingRoofCheckCB.Checked = (bool)_data.HologramData.disableIsClippingRoofCheck;
+            disableIsBaseViableCheckCB.Checked = (bool)_data.HologramData.disableIsBaseViableCheck;
+            disableIsCollidingGPlotCheckCB.Checked = (bool)_data.HologramData.disableIsCollidingGPlotCheck;
+            disableIsCollidingAngleCheckCB.Checked = (bool)_data.HologramData.disableIsCollidingAngleCheck;
+            disableIsPlacementPermittedCheckCB.Checked = (bool)_data.HologramData.disableIsPlacementPermittedCheck;
+            disableHeightPlacementCheckCB.Checked = (bool)_data.HologramData.disableHeightPlacementCheck;
+            disableIsUnderwaterCheckCB.Checked = (bool)_data.HologramData.disableIsUnderwaterCheck;
+            disableIsInTerrainCheckCB.Checked = (bool)_data.HologramData.disableIsInTerrainCheck;
+            disableColdAreaBuildingCheckCB.Checked = (bool)_data.HologramData.disableColdAreaBuildingCheck;
 
-            disablePerformRoofCheckCB.Checked = _data.ConstructionData.disablePerformRoofCheck;
-            disableIsCollidingCheckCB.Checked = _data.ConstructionData.disableIsCollidingCheck;
-            disableDistanceCheckCB.Checked = _data.ConstructionData.disableDistanceCheck;
+            disablePerformRoofCheckCB.Checked = (bool)_data.ConstructionData.disablePerformRoofCheck;
+            disableIsCollidingCheckCB.Checked = (bool)_data.ConstructionData.disableIsCollidingCheck;
+            disableDistanceCheckCB.Checked = (bool)_data.ConstructionData.disableDistanceCheck;
 
             CFGGameplayDisallowedtypesLB.DisplayMember = "DisplayName";
             CFGGameplayDisallowedtypesLB.ValueMember = "Value";

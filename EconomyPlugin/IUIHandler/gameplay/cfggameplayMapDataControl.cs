@@ -38,10 +38,10 @@ namespace EconomyPlugin
 
             _suppressEvents = true;
 
-            ignoreMapOwnershipCB.Checked = _data.ignoreMapOwnership;
-            ignoreNavItemsOwnershipCB.Checked = _data.ignoreNavItemsOwnership;
-            displayPlayerPositionCB.Checked = _data.displayPlayerPosition;
-            displayNavInfoCB.Checked = _data.displayNavInfo;
+            ignoreMapOwnershipCB.Checked = (bool)_data.ignoreMapOwnership;
+            ignoreNavItemsOwnershipCB.Checked = (bool)_data.ignoreNavItemsOwnership;
+            displayPlayerPositionCB.Checked = (bool)_data.displayPlayerPosition;
+            displayNavInfoCB.Checked = (bool)_data.displayNavInfo;
 
             _suppressEvents = false;
         }

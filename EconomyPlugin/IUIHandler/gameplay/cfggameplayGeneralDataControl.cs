@@ -38,10 +38,10 @@ namespace EconomyPlugin
 
             _suppressEvents = true;
 
-            disableBaseDamageCB.Checked = _data.disableBaseDamage;
-            disableContainerDamageCB.Checked = _data.disableContainerDamage;
-            disableRespawnDialogCB.Checked = _data.disableRespawnDialog;
-            disableRespawnInUnconsciousnessCB.Checked = _data.disableRespawnInUnconsciousness;
+            disableBaseDamageCB.Checked = (bool)_data.disableBaseDamage;
+            disableContainerDamageCB.Checked = (bool)_data.disableContainerDamage;
+            disableRespawnDialogCB.Checked = (bool)_data.disableRespawnDialog;
+            disableRespawnInUnconsciousnessCB.Checked = (bool)_data.disableRespawnInUnconsciousness;
 
             _suppressEvents = false;
         }

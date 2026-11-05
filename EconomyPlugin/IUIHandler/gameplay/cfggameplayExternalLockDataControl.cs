@@ -40,8 +40,8 @@ namespace EconomyPlugin
 
             protectionCountStageOneNUD.Value = (int)_data.protectionCountStageOne;
             protectionCountStageTwoNUD.Value = (int)_data.protectionCountStageTwo;
-            protectionTimeNUD.Value = _data.protectionTime;
-            protectionResetTimeNUD.Value = _data.protectionResetTime;
+            protectionTimeNUD.Value = (decimal)_data.protectionTime;
+            protectionResetTimeNUD.Value = (decimal)_data.protectionResetTime;
 
             _suppressEvents = false;
         }

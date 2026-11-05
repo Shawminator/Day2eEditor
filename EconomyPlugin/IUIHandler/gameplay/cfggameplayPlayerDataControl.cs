@@ -40,33 +40,33 @@ namespace EconomyPlugin
 
             _suppressEvents = true;
 
-            disablePersonalLightCB.Checked = _data.disablePersonalLight;
-            sprintStaminaModifierErcNUD.Value = _data.StaminaData.sprintStaminaModifierErc;
-            sprintStaminaModifierCroNUD.Value = _data.StaminaData.sprintStaminaModifierCro;
-            staminaWeightLimitThresholdNUD.Value = _data.StaminaData.staminaWeightLimitThreshold;
-            staminaMaxNUD.Value = _data.StaminaData.staminaMax;
-            staminaKgToStaminaPercentPenaltyNUD.Value = _data.StaminaData.staminaKgToStaminaPercentPenalty;
-            staminaMinCapNUD.Value = _data.StaminaData.staminaMinCap;
-            sprintSwimmingStaminaModifierNUD.Value = _data.StaminaData.sprintSwimmingStaminaModifier;
-            sprintLadderStaminaModifierNUD.Value = _data.StaminaData.sprintLadderStaminaModifier;
-            meleeStaminaModifierNUD.Value = _data.StaminaData.meleeStaminaModifier;
-            obstacleTraversalStaminaModifierNUD.Value = _data.StaminaData.obstacleTraversalStaminaModifier;
-            holdBreathStaminaModifierNUD.Value = _data.StaminaData.holdBreathStaminaModifier;
+            disablePersonalLightCB.Checked = (bool)_data.disablePersonalLight;
+            sprintStaminaModifierErcNUD.Value = (decimal)_data.StaminaData.sprintStaminaModifierErc;
+            sprintStaminaModifierCroNUD.Value = (decimal)_data.StaminaData.sprintStaminaModifierCro;
+            staminaWeightLimitThresholdNUD.Value = (decimal)_data.StaminaData.staminaWeightLimitThreshold;
+            staminaMaxNUD.Value = (decimal)_data.StaminaData.staminaMax;
+            staminaKgToStaminaPercentPenaltyNUD.Value = (decimal)_data.StaminaData.staminaKgToStaminaPercentPenalty;
+            staminaMinCapNUD.Value = (decimal)_data.StaminaData.staminaMinCap;
+            sprintSwimmingStaminaModifierNUD.Value = (decimal)_data.StaminaData.sprintSwimmingStaminaModifier;
+            sprintLadderStaminaModifierNUD.Value = (decimal)_data.StaminaData.sprintLadderStaminaModifier;
+            meleeStaminaModifierNUD.Value = (decimal)_data.StaminaData.meleeStaminaModifier;
+            obstacleTraversalStaminaModifierNUD.Value = (decimal)_data.StaminaData.obstacleTraversalStaminaModifier;
+            holdBreathStaminaModifierNUD.Value = (decimal)_data.StaminaData.holdBreathStaminaModifier;
 
-            shockRefillSpeedConsciousNUD.Value = _data.ShockHandlingData.shockRefillSpeedConscious;
-            shockRefillSpeedUnconsciousNUD.Value = _data.ShockHandlingData.shockRefillSpeedUnconscious;
-            allowRefillSpeedModifierCB.Checked = _data.ShockHandlingData.allowRefillSpeedModifier;
+            shockRefillSpeedConsciousNUD.Value = (decimal)_data.ShockHandlingData.shockRefillSpeedConscious;
+            shockRefillSpeedUnconsciousNUD.Value = (decimal)_data.ShockHandlingData.shockRefillSpeedUnconscious;
+            allowRefillSpeedModifierCB.Checked = (bool)_data.ShockHandlingData.allowRefillSpeedModifier;
 
-            timeToStrafeJogNUD.Value = _data.MovementData.timeToStrafeJog;
-            rotationSpeedJogNUD.Value = _data.MovementData.rotationSpeedJog;
-            timeToSprintNUD.Value = _data.MovementData.timeToSprint;
-            timeToStrafeSprintNUD.Value = _data.MovementData.timeToStrafeSprint;
-            rotationSpeedSprintNUD.Value = _data.MovementData.rotationSpeedSprint;
-            allowStaminaAffectInertiaCB.Checked = _data.MovementData.allowStaminaAffectInertia;
+            timeToStrafeJogNUD.Value = (decimal)_data.MovementData.timeToStrafeJog;
+            rotationSpeedJogNUD.Value = (decimal)_data.MovementData.rotationSpeedJog;
+            timeToSprintNUD.Value = (decimal)_data.MovementData.timeToSprint;
+            timeToStrafeSprintNUD.Value = (decimal)_data.MovementData.timeToStrafeSprint;
+            rotationSpeedSprintNUD.Value = (decimal)_data.MovementData.rotationSpeedSprint;
+            allowStaminaAffectInertiaCB.Checked = (bool)_data.MovementData.allowStaminaAffectInertia;
 
-            staminaDepletionSpeedNUD.Value = _data.DrowningData.staminaDepletionSpeed;
-            healthDepletionSpeedNUD.Value = _data.DrowningData.healthDepletionSpeed;
-            shockDepletionSpeedNUD.Value = _data.DrowningData.shockDepletionSpeed;
+            staminaDepletionSpeedNUD.Value = (decimal)_data.DrowningData.staminaDepletionSpeed;
+            healthDepletionSpeedNUD.Value = (decimal)_data.DrowningData.healthDepletionSpeed;
+            shockDepletionSpeedNUD.Value = (decimal)_data.DrowningData.shockDepletionSpeed;
 
             staticModeCB.DataSource = Enum.GetValues<EWeaponObstructionMode>()
                 .Select(x => new

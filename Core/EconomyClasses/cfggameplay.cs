@@ -1,7 +1,9 @@
-﻿using System.ComponentModel;
+﻿using Microsoft.VisualBasic;
+using System.ComponentModel;
 using System.IO;
 using System.Text.Json.Serialization;
 using System.Xml.Linq;
+using static System.Net.WebRequestMethods;
 
 namespace Day2eEditor
 {
@@ -347,90 +349,25 @@ namespace Day2eEditor
                 fixes.Add($"Updated version from {version} to {currentversion}");
                 version = currentversion;
             }
-
             // Top level sections
             if (GeneralData == null) { GeneralData = new ITEM_GeneralData(); fixes.Add("GeneralData was missing and has been set to defaults."); }
+            else { fixes.AddRange(GeneralData.FixMissingOrInvalidFields()); }
             if (PlayerData == null) { PlayerData = new ITEM_PlayerData(); fixes.Add("PlayerData was missing and has been set to defaults."); }
+            else { fixes.AddRange(PlayerData.FixMissingOrInvalidFields()); }
             if (WorldsData == null) { WorldsData = new ITEM_WorldData(); fixes.Add("WorldsData was missing and has been set to defaults."); }
+            else { fixes.AddRange(WorldsData.FixMissingOrInvalidFields()); }
             if (BaseBuildingData == null) { BaseBuildingData = new ITEM_BaseBuildingData(); fixes.Add("BaseBuildingData was missing and has been set to defaults."); }
+            else { fixes.AddRange(BaseBuildingData.FixMissingOrInvalidFields()); }
             if (UIData == null) { UIData = new ITEM_UIData(); fixes.Add("UIData was missing and has been set to defaults."); }
+            else { fixes.AddRange(UIData.FixMissingOrInvalidFields()); }
             if (MapData == null) { MapData = new ITEM_MapData(); fixes.Add("MapData was missing and has been set to defaults."); }
+            else { fixes.AddRange(MapData.FixMissingOrInvalidFields()); }
             if (VehicleData == null) { VehicleData = new ITEM_VehicleData(); fixes.Add("VehicleData was missing and has been set to defaults."); }
+            else { fixes.AddRange(VehicleData.FixMissingOrInvalidFields()); }
             if (ExternalLockData == null) { ExternalLockData = new ITEM_ExternalLockData(); fixes.Add("ExternalLockData was missing and has been set to defaults."); }
+            else { fixes.AddRange(ExternalLockData.FixMissingOrInvalidFields()); }
             if (SandstormData == null) { SandstormData = new ITEM_SandstormData(); fixes.Add("SandstormData was missing and has been set to defaults."); }
-
-            // PlayerData
-            if (PlayerData.spawnGearPresetFiles == null) { PlayerData.spawnGearPresetFiles = new BindingList<string>(); fixes.Add("PlayerData.spawnGearPresetFiles was missing and has been set to an empty list."); }
-            if (PlayerData.StaminaData == null) { PlayerData.StaminaData = new ITEM_StaminaData(); fixes.Add("PlayerData.StaminaData was missing and has been set to defaults."); }
-            if (PlayerData.ShockHandlingData == null) { PlayerData.ShockHandlingData = new ITEM_ShockHandlingData(); fixes.Add("PlayerData.ShockHandlingData was missing and has been set to defaults."); }
-            if (PlayerData.MovementData == null) { PlayerData.MovementData = new ITEM_MovementData(); fixes.Add("PlayerData.MovementData was missing and has been set to defaults."); }
-            if (PlayerData.DrowningData == null) { PlayerData.DrowningData = new ITEM_DrowningData(); fixes.Add("PlayerData.DrowningData was missing and has been set to defaults."); }
-            if (PlayerData.WeaponObstructionData == null) { PlayerData.WeaponObstructionData = new ITEM_WeaponObstructionData(); fixes.Add("PlayerData.WeaponObstructionData was missing and has been set to defaults."); }
-
-            if (!Enum.IsDefined(PlayerData.WeaponObstructionData.staticMode))
-            {
-                fixes.Add($"PlayerData.WeaponObstructionData.staticMode had invalid value {(int)PlayerData.WeaponObstructionData.staticMode} and was reset to ENABLED.");
-                PlayerData.WeaponObstructionData.staticMode = EWeaponObstructionMode.ENABLED;
-            }
-            if (!Enum.IsDefined(PlayerData.WeaponObstructionData.dynamicMode))
-            {
-                fixes.Add($"PlayerData.WeaponObstructionData.dynamicMode had invalid value {(int)PlayerData.WeaponObstructionData.dynamicMode} and was reset to ENABLED.");
-                PlayerData.WeaponObstructionData.dynamicMode = EWeaponObstructionMode.ENABLED;
-            }
-
-            // WorldsData
-            var worldDefaults = new ITEM_WorldData();
-            if (WorldsData.lightingConfig is not (0 or 1))
-            {
-                fixes.Add($"WorldsData.lightingConfig had invalid value {WorldsData.lightingConfig} and was reset to {worldDefaults.lightingConfig}.");
-                WorldsData.lightingConfig = worldDefaults.lightingConfig;
-            }
-            if (WorldsData.objectSpawnersArr == null) { WorldsData.objectSpawnersArr = new BindingList<string>(); fixes.Add("WorldsData.objectSpawnersArr was missing and has been set to an empty list."); }
-            if (WorldsData.playerRestrictedAreaFiles == null) { WorldsData.playerRestrictedAreaFiles = new BindingList<string>(); fixes.Add("WorldsData.playerRestrictedAreaFiles was missing and has been set to an empty list."); }
-            if (WorldsData.environmentMinTemps?.Count != 12)
-            {
-                fixes.Add("WorldsData.environmentMinTemps was missing or did not have 12 monthly values and was reset to defaults.");
-                WorldsData.environmentMinTemps = worldDefaults.environmentMinTemps;
-            }
-            if (WorldsData.environmentMaxTemps?.Count != 12)
-            {
-                fixes.Add("WorldsData.environmentMaxTemps was missing or did not have 12 monthly values and was reset to defaults.");
-                WorldsData.environmentMaxTemps = worldDefaults.environmentMaxTemps;
-            }
-            if (WorldsData.wetnessWeightModifiers?.Count != 5)
-            {
-                fixes.Add("WorldsData.wetnessWeightModifiers was missing or did not have 5 values and was reset to defaults.");
-                WorldsData.wetnessWeightModifiers = worldDefaults.wetnessWeightModifiers;
-            }
-
-            // BaseBuildingData
-            if (BaseBuildingData.HologramData == null) { BaseBuildingData.HologramData = new Hologramdata(); fixes.Add("BaseBuildingData.HologramData was missing and has been set to defaults."); }
-            if (BaseBuildingData.ConstructionData == null) { BaseBuildingData.ConstructionData = new Constructiondata(); fixes.Add("BaseBuildingData.ConstructionData was missing and has been set to defaults."); }
-            if (BaseBuildingData.HologramData.disallowedTypesInUnderground == null)
-            {
-                BaseBuildingData.HologramData.disallowedTypesInUnderground = new Hologramdata().disallowedTypesInUnderground;
-                fixes.Add("BaseBuildingData.HologramData.disallowedTypesInUnderground was missing and has been set to defaults.");
-            }
-
-            // UIData
-            if (UIData.HitIndicationData == null) { UIData.HitIndicationData = new ITEM_HitIndicationData(); fixes.Add("UIData.HitIndicationData was missing and has been set to defaults."); }
-            var hitDefaults = new ITEM_HitIndicationData();
-            var hit = UIData.HitIndicationData;
-            if (hit.hitDirectionBehaviour is < 0 or > 2)
-            {
-                fixes.Add($"UIData.HitIndicationData.hitDirectionBehaviour had invalid value {hit.hitDirectionBehaviour} and was reset to {hitDefaults.hitDirectionBehaviour}.");
-                hit.hitDirectionBehaviour = hitDefaults.hitDirectionBehaviour;
-            }
-            if (hit.hitDirectionStyle is < 0 or > 2)
-            {
-                fixes.Add($"UIData.HitIndicationData.hitDirectionStyle had invalid value {hit.hitDirectionStyle} and was reset to {hitDefaults.hitDirectionStyle}.");
-                hit.hitDirectionStyle = hitDefaults.hitDirectionStyle;
-            }
-            if (string.IsNullOrWhiteSpace(hit.hitDirectionIndicatorColorStr))
-            {
-                fixes.Add($"UIData.HitIndicationData.hitDirectionIndicatorColorStr was missing and was reset to {hitDefaults.hitDirectionIndicatorColorStr}.");
-                hit.hitDirectionIndicatorColorStr = hitDefaults.hitDirectionIndicatorColorStr;
-            }
+            else { fixes.AddRange(SandstormData.FixMissingOrInvalidFields()); }
 
             return fixes;
         }
@@ -438,11 +375,11 @@ namespace Day2eEditor
 
     public class ITEM_GeneralData : IDeepCloneable<ITEM_GeneralData>, IEquatable<ITEM_GeneralData>
     {
-        public bool disableBaseDamage { get; set; }
-        public bool disableBaseDecay { get; set; }
-        public bool disableContainerDamage { get; set; }
-        public bool disableRespawnDialog { get; set; }
-        public bool disableRespawnInUnconsciousness { get; set; }
+        public bool? disableBaseDamage { get; set; }
+        public bool? disableBaseDecay { get; set; }
+        public bool? disableContainerDamage { get; set; }
+        public bool? disableRespawnDialog { get; set; }
+        public bool? disableRespawnInUnconsciousness { get; set; }
 
         public ITEM_GeneralData()
         {
@@ -478,11 +415,24 @@ namespace Day2eEditor
         }
 
         public override bool Equals(object? obj) => Equals(obj as ITEM_GeneralData);
+
+        internal IEnumerable<string> FixMissingOrInvalidFields()
+        {
+            var fixes = new List<string>();
+            ITEM_GeneralData defaultGeneralData = new ITEM_GeneralData();
+            if (disableBaseDamage == null) { disableBaseDamage = defaultGeneralData.disableBaseDamage; fixes.Add("GeneralData.disableBaseDamage has been set to default."); }
+            if (disableBaseDecay == null) { disableBaseDecay = defaultGeneralData.disableBaseDecay; fixes.Add("GeneralData.disableBaseDecay has been set to default."); }
+            if (disableContainerDamage == null) { disableContainerDamage = defaultGeneralData.disableContainerDamage; fixes.Add("GeneralData.disableContainerDamage has been set to default."); }
+            if (disableRespawnDialog == null) { disableRespawnDialog = defaultGeneralData.disableRespawnDialog; fixes.Add("GeneralData.disableRespawnDialog has been set to default."); }
+            if (disableRespawnInUnconsciousness == null) { disableRespawnInUnconsciousness = defaultGeneralData.disableRespawnInUnconsciousness; fixes.Add("GeneralData.disableRespawnInUnconsciousness has been set to default."); }
+            return fixes;
+        }
     }
 
     public class ITEM_PlayerData : IDeepCloneable<ITEM_PlayerData>, IEquatable<ITEM_PlayerData>
     {
-        public bool disablePersonalLight { get; set; }
+        public bool? disablePersonalLight { get; set; }
+        public bool? disable2dMap { get; set; }
         public BindingList<string> spawnGearPresetFiles { get; set; }
         public ITEM_StaminaData StaminaData { get; set; }
         public ITEM_ShockHandlingData ShockHandlingData { get; set; }
@@ -493,6 +443,7 @@ namespace Day2eEditor
         public ITEM_PlayerData()
         {
             disablePersonalLight = true;
+            disable2dMap = false;
             spawnGearPresetFiles = new BindingList<string>();
             StaminaData = new ITEM_StaminaData();
             ShockHandlingData = new ITEM_ShockHandlingData();
@@ -506,6 +457,7 @@ namespace Day2eEditor
             return new ITEM_PlayerData
             {
                 disablePersonalLight = disablePersonalLight,
+                disable2dMap = disable2dMap,
                 spawnGearPresetFiles = new BindingList<string>(spawnGearPresetFiles?.ToList() ?? new List<string>()),
                 StaminaData = StaminaData?.Clone() ?? new ITEM_StaminaData(),
                 ShockHandlingData = ShockHandlingData?.Clone() ?? new ITEM_ShockHandlingData(),
@@ -521,6 +473,7 @@ namespace Day2eEditor
             if (ReferenceEquals(this, other)) return true;
 
             return disablePersonalLight == other.disablePersonalLight &&
+                disable2dMap == other.disable2dMap &&
                    spawnGearPresetFiles.SequenceEqual(other.spawnGearPresetFiles) &&
                    Equals(StaminaData, other.StaminaData) &&
                    Equals(ShockHandlingData, other.ShockHandlingData) &&
@@ -530,21 +483,45 @@ namespace Day2eEditor
         }
 
         public override bool Equals(object? obj) => Equals(obj as ITEM_PlayerData);
+
+        internal IEnumerable<string> FixMissingOrInvalidFields()
+        {
+            var fixes = new List<string>();
+            ITEM_PlayerData defaultPlayerData = new ITEM_PlayerData();
+            if (disablePersonalLight == null) { disablePersonalLight = defaultPlayerData.disablePersonalLight; fixes.Add("PlayerData.disablePersonalLight has been set to default."); }
+            if (disable2dMap == null) { disable2dMap = defaultPlayerData.disable2dMap; fixes.Add("PlayerData.disable2dMap has been set to default."); }
+
+            if (spawnGearPresetFiles == null) { spawnGearPresetFiles = new BindingList<string>(); fixes.Add("PlayerData.spawnGearPresetFiles was missing and has been set to an empty list."); }
+            else { } // need to check each gearfile in the list); 
+            
+            if (StaminaData == null) { StaminaData = new ITEM_StaminaData(); fixes.Add("PlayerData.StaminaData was missing and has been set to defaults."); }
+            else { fixes.AddRange(StaminaData.FixMissingOrInvalidFields()); }
+            if (ShockHandlingData == null) { ShockHandlingData = new ITEM_ShockHandlingData(); fixes.Add("PlayerData.ShockHandlingData was missing and has been set to defaults."); }
+            else { fixes.AddRange(ShockHandlingData.FixMissingOrInvalidFields()); }
+            if (MovementData == null) { MovementData = new ITEM_MovementData(); fixes.Add("PlayerData.MovementData was missing and has been set to defaults."); }
+            else { fixes.AddRange(MovementData.FixMissingOrInvalidFields()); }
+            if (DrowningData == null) { DrowningData = new ITEM_DrowningData(); fixes.Add("PlayerData.DrowningData was missing and has been set to defaults."); }
+            else { fixes.AddRange(DrowningData.FixMissingOrInvalidFields()); }
+            if (WeaponObstructionData == null) { WeaponObstructionData = new ITEM_WeaponObstructionData(); fixes.Add("PlayerData.WeaponObstructionData was missing and has been set to defaults."); }
+            else { fixes.AddRange(WeaponObstructionData.FixMissingOrInvalidFields()); }
+
+            return fixes;
+        }
     }
 
     public class ITEM_StaminaData : IDeepCloneable<ITEM_StaminaData>, IEquatable<ITEM_StaminaData>
     {
-        public decimal sprintStaminaModifierErc { get; set; }
-        public decimal sprintStaminaModifierCro { get; set; }
-        public decimal staminaWeightLimitThreshold { get; set; }
-        public decimal staminaMax { get; set; }
-        public decimal staminaKgToStaminaPercentPenalty { get; set; }
-        public decimal staminaMinCap { get; set; }
-        public decimal sprintSwimmingStaminaModifier { get; set; }
-        public decimal sprintLadderStaminaModifier { get; set; }
-        public decimal meleeStaminaModifier { get; set; }
-        public decimal obstacleTraversalStaminaModifier { get; set; }
-        public decimal holdBreathStaminaModifier { get; set; }
+        public decimal? sprintStaminaModifierErc { get; set; }
+        public decimal? sprintStaminaModifierCro { get; set; }
+        public decimal? staminaWeightLimitThreshold { get; set; }
+        public decimal? staminaMax { get; set; }
+        public decimal? staminaKgToStaminaPercentPenalty { get; set; }
+        public decimal? staminaMinCap { get; set; }
+        public decimal? sprintSwimmingStaminaModifier { get; set; }
+        public decimal? sprintLadderStaminaModifier { get; set; }
+        public decimal? meleeStaminaModifier { get; set; }
+        public decimal? obstacleTraversalStaminaModifier { get; set; }
+        public decimal? holdBreathStaminaModifier { get; set; }
 
         public ITEM_StaminaData()
         {
@@ -598,13 +575,87 @@ namespace Day2eEditor
         }
 
         public override bool Equals(object? obj) => Equals(obj as ITEM_StaminaData);
+
+        internal IEnumerable<string> FixMissingOrInvalidFields()
+        {
+            var fixes = new List<string>();
+            ITEM_StaminaData defaultStaminaData = new ITEM_StaminaData();
+
+            if (sprintStaminaModifierErc == null)
+            {
+                sprintStaminaModifierErc = defaultStaminaData.sprintStaminaModifierErc;
+                fixes.Add("PlayerData.StaminaData.sprintStaminaModifierErc was missing and has been set to defaults.");
+            }
+
+            if (sprintStaminaModifierCro == null)
+            {
+                sprintStaminaModifierCro = defaultStaminaData.sprintStaminaModifierCro;
+                fixes.Add("PlayerData.StaminaData.sprintStaminaModifierCro was missing and has been set to defaults.");
+            }
+
+            if (staminaWeightLimitThreshold == null)
+            {
+                staminaWeightLimitThreshold = defaultStaminaData.staminaWeightLimitThreshold;
+                fixes.Add("PlayerData.StaminaData.staminaWeightLimitThreshold was missing and has been set to defaults.");
+            }
+
+            if (staminaMax == null)
+            {
+                staminaMax = defaultStaminaData.staminaMax;
+                fixes.Add("PlayerData.StaminaData.staminaMax was missing and has been set to defaults.");
+            }
+
+            if (staminaKgToStaminaPercentPenalty == null)
+            {
+                staminaKgToStaminaPercentPenalty = defaultStaminaData.staminaKgToStaminaPercentPenalty;
+                fixes.Add("PlayerData.StaminaData.staminaKgToStaminaPercentPenalty was missing and has been set to defaults.");
+            }
+
+            if (staminaMinCap == null)
+            {
+                staminaMinCap = defaultStaminaData.staminaMinCap;
+                fixes.Add("PlayerData.StaminaData.staminaMinCap was missing and has been set to defaults.");
+            }
+
+            if (sprintSwimmingStaminaModifier == null)
+            {
+                sprintSwimmingStaminaModifier = defaultStaminaData.sprintSwimmingStaminaModifier;
+                fixes.Add("PlayerData.StaminaData.sprintSwimmingStaminaModifier was missing and has been set to defaults.");
+            }
+
+            if (sprintLadderStaminaModifier == null)
+            {
+                sprintLadderStaminaModifier = defaultStaminaData.sprintLadderStaminaModifier;
+                fixes.Add("PlayerData.StaminaData.sprintLadderStaminaModifier was missing and has been set to defaults.");
+            }
+
+            if (meleeStaminaModifier == null)
+            {
+                meleeStaminaModifier = defaultStaminaData.meleeStaminaModifier;
+                fixes.Add("PlayerData.StaminaData.meleeStaminaModifier was missing and has been set to defaults.");
+            }
+
+            if (obstacleTraversalStaminaModifier == null)
+            {
+                obstacleTraversalStaminaModifier = defaultStaminaData.obstacleTraversalStaminaModifier;
+                fixes.Add("PlayerData.StaminaData.obstacleTraversalStaminaModifier was missing and has been set to defaults.");
+            }
+
+            if (holdBreathStaminaModifier == null)
+            {
+                holdBreathStaminaModifier = defaultStaminaData.holdBreathStaminaModifier;
+                fixes.Add("PlayerData.StaminaData.holdBreathStaminaModifier was missing and has been set to defaults.");
+            }
+
+            return fixes;
+        }
     }
 
     public class ITEM_ShockHandlingData : IDeepCloneable<ITEM_ShockHandlingData>, IEquatable<ITEM_ShockHandlingData>
     {
-        public decimal shockRefillSpeedConscious { get; set; }
-        public decimal shockRefillSpeedUnconscious { get; set; }
-        public bool allowRefillSpeedModifier { get; set; }
+        public decimal? shockRefillSpeedConscious { get; set; }
+        public decimal? shockRefillSpeedUnconscious { get; set; }
+        public bool? allowRefillSpeedModifier { get; set; }
 
         public ITEM_ShockHandlingData()
         {
@@ -634,16 +685,42 @@ namespace Day2eEditor
         }
 
         public override bool Equals(object? obj) => Equals(obj as ITEM_ShockHandlingData);
+
+        internal IEnumerable<string> FixMissingOrInvalidFields()
+        {
+            var fixes = new List<string>();
+            ITEM_ShockHandlingData defaultShockHandlingData = new ITEM_ShockHandlingData();
+
+            if (shockRefillSpeedConscious == null)
+            {
+                shockRefillSpeedConscious = defaultShockHandlingData.shockRefillSpeedConscious;
+                fixes.Add("PlayerData.ShockHandlingData.shockRefillSpeedConscious was missing and has been set to defaults.");
+            }
+
+            if (shockRefillSpeedUnconscious == null)
+            {
+                shockRefillSpeedUnconscious = defaultShockHandlingData.shockRefillSpeedUnconscious;
+                fixes.Add("PlayerData.ShockHandlingData.shockRefillSpeedUnconscious was missing and has been set to defaults.");
+            }
+
+            if (allowRefillSpeedModifier == null)
+            {
+                allowRefillSpeedModifier = defaultShockHandlingData.allowRefillSpeedModifier;
+                fixes.Add("PlayerData.ShockHandlingData.allowRefillSpeedModifier was missing and has been set to defaults.");
+            }
+
+            return fixes;
+        }
     }
 
     public class ITEM_MovementData : IDeepCloneable<ITEM_MovementData>, IEquatable<ITEM_MovementData>
     {
-        public decimal timeToStrafeJog { get; set; }
-        public decimal rotationSpeedJog { get; set; }
-        public decimal timeToSprint { get; set; }
-        public decimal timeToStrafeSprint { get; set; }
-        public decimal rotationSpeedSprint { get; set; }
-        public bool allowStaminaAffectInertia { get; set; }
+        public decimal? timeToStrafeJog { get; set; }
+        public decimal? rotationSpeedJog { get; set; }
+        public decimal? timeToSprint { get; set; }
+        public decimal? timeToStrafeSprint { get; set; }
+        public decimal? rotationSpeedSprint { get; set; }
+        public bool? allowStaminaAffectInertia { get; set; }
 
         public ITEM_MovementData()
         {
@@ -682,13 +759,57 @@ namespace Day2eEditor
         }
 
         public override bool Equals(object? obj) => Equals(obj as ITEM_MovementData);
+
+        internal IEnumerable<string> FixMissingOrInvalidFields()
+        {
+            var fixes = new List<string>();
+            ITEM_MovementData defaultMovementData = new ITEM_MovementData();
+
+            if (timeToStrafeJog == null)
+            {
+                timeToStrafeJog = defaultMovementData.timeToStrafeJog;
+                fixes.Add("PlayerData.MovementData.timeToStrafeJog was missing and has been set to defaults.");
+            }
+
+            if (rotationSpeedJog == null)
+            {
+                rotationSpeedJog = defaultMovementData.rotationSpeedJog;
+                fixes.Add("PlayerData.MovementData.rotationSpeedJog was missing and has been set to defaults.");
+            }
+
+            if (timeToSprint == null)
+            {
+                timeToSprint = defaultMovementData.timeToSprint;
+                fixes.Add("PlayerData.MovementData.timeToSprint was missing and has been set to defaults.");
+            }
+
+            if (timeToStrafeSprint == null)
+            {
+                timeToStrafeSprint = defaultMovementData.timeToStrafeSprint;
+                fixes.Add("PlayerData.MovementData.timeToStrafeSprint was missing and has been set to defaults.");
+            }
+
+            if (rotationSpeedSprint == null)
+            {
+                rotationSpeedSprint = defaultMovementData.rotationSpeedSprint;
+                fixes.Add("PlayerData.MovementData.rotationSpeedSprint was missing and has been set to defaults.");
+            }
+
+            if (allowStaminaAffectInertia == null)
+            {
+                allowStaminaAffectInertia = defaultMovementData.allowStaminaAffectInertia;
+                fixes.Add("PlayerData.MovementData.allowStaminaAffectInertia was missing and has been set to defaults.");
+            }
+
+            return fixes;
+        }
     }
 
     public class ITEM_DrowningData : IDeepCloneable<ITEM_DrowningData>, IEquatable<ITEM_DrowningData>
     {
-        public decimal staminaDepletionSpeed { get; set; }
-        public decimal healthDepletionSpeed { get; set; }
-        public decimal shockDepletionSpeed { get; set; }
+        public decimal? staminaDepletionSpeed { get; set; }
+        public decimal? healthDepletionSpeed { get; set; }
+        public decimal? shockDepletionSpeed { get; set; }
 
         public ITEM_DrowningData()
         {
@@ -718,12 +839,38 @@ namespace Day2eEditor
         }
 
         public override bool Equals(object? obj) => Equals(obj as ITEM_DrowningData);
+
+        internal IEnumerable<string> FixMissingOrInvalidFields()
+        {
+            var fixes = new List<string>();
+            ITEM_DrowningData defaultDrowningData = new ITEM_DrowningData();
+
+            if (staminaDepletionSpeed == null)
+            {
+                staminaDepletionSpeed = defaultDrowningData.staminaDepletionSpeed;
+                fixes.Add("PlayerData.DrowningData.staminaDepletionSpeed was missing and has been set to defaults.");
+            }
+
+            if (healthDepletionSpeed == null)
+            {
+                healthDepletionSpeed = defaultDrowningData.healthDepletionSpeed;
+                fixes.Add("PlayerData.DrowningData.healthDepletionSpeed was missing and has been set to defaults.");
+            }
+
+            if (shockDepletionSpeed == null)
+            {
+                shockDepletionSpeed = defaultDrowningData.shockDepletionSpeed;
+                fixes.Add("PlayerData.DrowningData.shockDepletionSpeed was missing and has been set to defaults.");
+            }
+
+            return fixes;
+        }
     }
 
     public class ITEM_WeaponObstructionData : IDeepCloneable<ITEM_WeaponObstructionData>, IEquatable<ITEM_WeaponObstructionData>
     {
-        public EWeaponObstructionMode staticMode { get; set; }
-        public EWeaponObstructionMode dynamicMode { get; set; }
+        public EWeaponObstructionMode? staticMode { get; set; }
+        public EWeaponObstructionMode? dynamicMode { get; set; }
 
         public ITEM_WeaponObstructionData()
         {
@@ -750,12 +897,28 @@ namespace Day2eEditor
         }
 
         public override bool Equals(object? obj) => Equals(obj as ITEM_WeaponObstructionData);
+
+        internal IEnumerable<string> FixMissingOrInvalidFields()
+        {
+            var fixes = new List<string>();
+            if (!staticMode.HasValue || !Enum.IsDefined(staticMode.Value))
+            {
+                fixes.Add($"PlayerData.WeaponObstructionData.staticMode had invalid value {(int)staticMode} and was reset to ENABLED.");
+                staticMode = EWeaponObstructionMode.ENABLED;
+            }
+            if (!dynamicMode.HasValue || !Enum.IsDefined(dynamicMode.Value))
+            {
+                fixes.Add($"PlayerData.WeaponObstructionData.dynamicMode had invalid value {(int)dynamicMode} and was reset to ENABLED.");
+                dynamicMode = EWeaponObstructionMode.ENABLED;
+            }
+            return fixes;
+        }
     }
 
     public class ITEM_WorldData : IDeepCloneable<ITEM_WorldData>, IEquatable<ITEM_WorldData>
     {
-        public int lightingConfig { get; set; }
-        public bool bunkerBroadcastEnabled { get; set; }
+        public int? lightingConfig { get; set; }
+        public bool? bunkerBroadcastEnabled { get; set; }
         public BindingList<string> objectSpawnersArr { get; set; }
         public BindingList<decimal> environmentMinTemps { get; set; }
         public BindingList<decimal> environmentMaxTemps { get; set; }
@@ -765,6 +928,7 @@ namespace Day2eEditor
         public ITEM_WorldData()
         {
             lightingConfig = 1;
+            bunkerBroadcastEnabled = false;
             objectSpawnersArr = new BindingList<string>();
             decimal[] mintemp = { -3, -2, 0, 4, 9, 14, 18, 17, 12, 7, 4, 0 };
             decimal[] maxtemp = { 3, 5, 7, 14, 19, 24, 26, 25, 21, 16, 10, 5 };
@@ -804,25 +968,59 @@ namespace Day2eEditor
         }
 
         public override bool Equals(object? obj) => Equals(obj as ITEM_WorldData);
+
+        internal IEnumerable<string> FixMissingOrInvalidFields()
+        {
+            var fixes = new List<string>();
+            ITEM_WorldData worldDefaults = new ITEM_WorldData();
+            if (lightingConfig is not (0 or 1))
+            {
+                fixes.Add($"WorldsData.lightingConfig had invalid value {lightingConfig} and was reset to {worldDefaults.lightingConfig}.");
+                lightingConfig = worldDefaults.lightingConfig;
+            }
+            if (bunkerBroadcastEnabled == null)
+            {
+                fixes.Add($"WorldsData.bunkerBroadcastEnabled was null and was reset to {worldDefaults.bunkerBroadcastEnabled}.");
+                bunkerBroadcastEnabled = worldDefaults.bunkerBroadcastEnabled;
+            }
+            if (objectSpawnersArr == null) { objectSpawnersArr = new BindingList<string>(); fixes.Add("WorldsData.objectSpawnersArr was missing and has been set to an empty list."); }
+            if (playerRestrictedAreaFiles == null) { playerRestrictedAreaFiles = new BindingList<string>(); fixes.Add("WorldsData.playerRestrictedAreaFiles was missing and has been set to an empty list."); }
+            if (environmentMinTemps?.Count != 12)
+            {
+                fixes.Add("WorldsData.environmentMinTemps was missing or did not have 12 monthly values and was reset to defaults.");
+                environmentMinTemps = worldDefaults.environmentMinTemps;
+            }
+            if (environmentMaxTemps?.Count != 12)
+            {
+                fixes.Add("WorldsData.environmentMaxTemps was missing or did not have 12 monthly values and was reset to defaults.");
+                environmentMaxTemps = worldDefaults.environmentMaxTemps;
+            }
+            if (wetnessWeightModifiers?.Count != 5)
+            {
+                fixes.Add("WorldsData.wetnessWeightModifiers was missing or did not have 5 values and was reset to defaults.");
+                wetnessWeightModifiers = worldDefaults.wetnessWeightModifiers;
+            }
+            return fixes;
+        }
     }
 
     public class ITEM_BaseBuildingData : IDeepCloneable<ITEM_BaseBuildingData>, IEquatable<ITEM_BaseBuildingData>
     {
-        public Hologramdata HologramData { get; set; }
-        public Constructiondata ConstructionData { get; set; }
+        public ITEM_HologramData HologramData { get; set; }
+        public ITEM_ConstructionData ConstructionData { get; set; }
 
         public ITEM_BaseBuildingData()
         {
-            HologramData = new Hologramdata();
-            ConstructionData = new Constructiondata();
+            HologramData = new ITEM_HologramData();
+            ConstructionData = new ITEM_ConstructionData();
         }
 
         public ITEM_BaseBuildingData Clone()
         {
             return new ITEM_BaseBuildingData
             {
-                HologramData = HologramData?.Clone() ?? new Hologramdata(),
-                ConstructionData = ConstructionData?.Clone() ?? new Constructiondata()
+                HologramData = HologramData?.Clone() ?? new ITEM_HologramData(),
+                ConstructionData = ConstructionData?.Clone() ?? new ITEM_ConstructionData()
             };
         }
 
@@ -836,24 +1034,34 @@ namespace Day2eEditor
         }
 
         public override bool Equals(object? obj) => Equals(obj as ITEM_BaseBuildingData);
+
+        internal IEnumerable<string> FixMissingOrInvalidFields()
+        {
+            var fixes = new List<string>();
+            if (HologramData == null) { HologramData = new ITEM_HologramData(); fixes.Add("BaseBuildingData.HologramData was missing and has been set to defaults."); }
+            else { fixes.AddRange(HologramData.FixMissingOrInvalidFields()); }
+            if (ConstructionData == null) { ConstructionData = new ITEM_ConstructionData(); fixes.Add("BaseBuildingData.ConstructionData was missing and has been set to defaults."); }
+            else { fixes.AddRange(ConstructionData.FixMissingOrInvalidFields()); }
+            return fixes;
+        }
     }
 
-    public class Hologramdata : IDeepCloneable<Hologramdata>, IEquatable<Hologramdata>
+    public class ITEM_HologramData : IDeepCloneable<ITEM_HologramData>, IEquatable<ITEM_HologramData>
     {
-        public bool disableIsCollidingBBoxCheck { get; set; }
-        public bool disableIsCollidingPlayerCheck { get; set; }
-        public bool disableIsClippingRoofCheck { get; set; }
-        public bool disableIsBaseViableCheck { get; set; }
-        public bool disableIsCollidingGPlotCheck { get; set; }
-        public bool disableIsCollidingAngleCheck { get; set; }
-        public bool disableIsPlacementPermittedCheck { get; set; }
-        public bool disableHeightPlacementCheck { get; set; }
-        public bool disableIsUnderwaterCheck { get; set; }
-        public bool disableIsInTerrainCheck { get; set; }
-        public bool disableColdAreaBuildingCheck { get; set; }
+        public bool? disableIsCollidingBBoxCheck { get; set; }
+        public bool? disableIsCollidingPlayerCheck { get; set; }
+        public bool? disableIsClippingRoofCheck { get; set; }
+        public bool? disableIsBaseViableCheck { get; set; }
+        public bool? disableIsCollidingGPlotCheck { get; set; }
+        public bool? disableIsCollidingAngleCheck { get; set; }
+        public bool? disableIsPlacementPermittedCheck { get; set; }
+        public bool? disableHeightPlacementCheck { get; set; }
+        public bool? disableIsUnderwaterCheck { get; set; }
+        public bool? disableIsInTerrainCheck { get; set; }
+        public bool? disableColdAreaBuildingCheck { get; set; }
         public BindingList<string> disallowedTypesInUnderground { get; set; }
 
-        public Hologramdata()
+        public ITEM_HologramData()
         {
             disableIsCollidingBBoxCheck = false;
             disableIsCollidingPlayerCheck = false;
@@ -869,9 +1077,9 @@ namespace Day2eEditor
             disallowedTypesInUnderground = new BindingList<string>(new[] { "FenceKit", "TerritoryFlagKit", "WatchtowerKit" });
         }
 
-        public Hologramdata Clone()
+        public ITEM_HologramData Clone()
         {
-            return new Hologramdata
+            return new ITEM_HologramData
             {
                 disableIsCollidingBBoxCheck = disableIsCollidingBBoxCheck,
                 disableIsCollidingPlayerCheck = disableIsCollidingPlayerCheck,
@@ -889,7 +1097,7 @@ namespace Day2eEditor
             };
         }
 
-        public bool Equals(Hologramdata? other)
+        public bool Equals(ITEM_HologramData? other)
         {
             if (other is null) return false;
             if (ReferenceEquals(this, other)) return true;
@@ -908,28 +1116,112 @@ namespace Day2eEditor
                    disallowedTypesInUnderground.SequenceEqual(other.disallowedTypesInUnderground);
         }
 
-        public override bool Equals(object? obj) => Equals(obj as Hologramdata);
+        public override bool Equals(object? obj) => Equals(obj as ITEM_HologramData);
+
+        internal IEnumerable<string> FixMissingOrInvalidFields()
+        {
+            var fixes = new List<string>();
+            ITEM_HologramData defaultHologramData = new ITEM_HologramData();
+
+            if (disableIsCollidingBBoxCheck == null)
+            {
+                disableIsCollidingBBoxCheck = defaultHologramData.disableIsCollidingBBoxCheck;
+                fixes.Add("PlayerData.HologramData.disableIsCollidingBBoxCheck was missing and has been set to defaults.");
+            }
+
+            if (disableIsCollidingPlayerCheck == null)
+            {
+                disableIsCollidingPlayerCheck = defaultHologramData.disableIsCollidingPlayerCheck;
+                fixes.Add("PlayerData.HologramData.disableIsCollidingPlayerCheck was missing and has been set to defaults.");
+            }
+
+            if (disableIsClippingRoofCheck == null)
+            {
+                disableIsClippingRoofCheck = defaultHologramData.disableIsClippingRoofCheck;
+                fixes.Add("PlayerData.HologramData.disableIsClippingRoofCheck was missing and has been set to defaults.");
+            }
+
+            if (disableIsBaseViableCheck == null)
+            {
+                disableIsBaseViableCheck = defaultHologramData.disableIsBaseViableCheck;
+                fixes.Add("PlayerData.HologramData.disableIsBaseViableCheck was missing and has been set to defaults.");
+            }
+
+            if (disableIsCollidingGPlotCheck == null)
+            {
+                disableIsCollidingGPlotCheck = defaultHologramData.disableIsCollidingGPlotCheck;
+                fixes.Add("PlayerData.HologramData.disableIsCollidingGPlotCheck was missing and has been set to defaults.");
+            }
+
+            if (disableIsCollidingAngleCheck == null)
+            {
+                disableIsCollidingAngleCheck = defaultHologramData.disableIsCollidingAngleCheck;
+                fixes.Add("PlayerData.HologramData.disableIsCollidingAngleCheck was missing and has been set to defaults.");
+            }
+
+            if (disableIsPlacementPermittedCheck == null)
+            {
+                disableIsPlacementPermittedCheck = defaultHologramData.disableIsPlacementPermittedCheck;
+                fixes.Add("PlayerData.HologramData.disableIsPlacementPermittedCheck was missing and has been set to defaults.");
+            }
+
+            if (disableHeightPlacementCheck == null)
+            {
+                disableHeightPlacementCheck = defaultHologramData.disableHeightPlacementCheck;
+                fixes.Add("PlayerData.HologramData.disableHeightPlacementCheck was missing and has been set to defaults.");
+            }
+
+            if (disableIsUnderwaterCheck == null)
+            {
+                disableIsUnderwaterCheck = defaultHologramData.disableIsUnderwaterCheck;
+                fixes.Add("PlayerData.HologramData.disableIsUnderwaterCheck was missing and has been set to defaults.");
+            }
+
+            if (disableIsInTerrainCheck == null)
+            {
+                disableIsInTerrainCheck = defaultHologramData.disableIsInTerrainCheck;
+                fixes.Add("PlayerData.HologramData.disableIsInTerrainCheck was missing and has been set to defaults.");
+            }
+
+            if (disableColdAreaBuildingCheck == null)
+            {
+                disableColdAreaBuildingCheck = defaultHologramData.disableColdAreaBuildingCheck;
+                fixes.Add("PlayerData.HologramData.disableColdAreaBuildingCheck was missing and has been set to defaults.");
+            }
+
+            if (disallowedTypesInUnderground == null)
+            {
+                disallowedTypesInUnderground = new BindingList<string>(
+                    defaultHologramData.disallowedTypesInUnderground.ToList());
+
+                fixes.Add("PlayerData.HologramData.disallowedTypesInUnderground was missing and has been set to defaults.");
+            }
+
+            return fixes;
+        }
     }
 
-    public class Constructiondata : IDeepCloneable<Constructiondata>, IEquatable<Constructiondata>
+    public class ITEM_ConstructionData : IDeepCloneable<ITEM_ConstructionData>, IEquatable<ITEM_ConstructionData>
     {
-        public bool disablePerformRoofCheck { get; set; }
-        public bool disableIsCollidingCheck { get; set; }
-        public bool disableDistanceCheck { get; set; }
-        public bool disableItemFalling {  get; set; }
-        public bool disableDropAttachmentsOnFall { get; set; }
-        public bool disableRefundMaterialsOnFall { get; set; }
+        public bool? disablePerformRoofCheck { get; set; }
+        public bool? disableIsCollidingCheck { get; set; }
+        public bool? disableDistanceCheck { get; set; }
+        public bool? disableItemFalling {  get; set; }
+        public bool? disableDropAttachmentsOnFall { get; set; }
+        public bool? disableRefundMaterialsOnFall { get; set; }
 
-        public Constructiondata()
+        public ITEM_ConstructionData()
         {
             disablePerformRoofCheck = false;
             disableIsCollidingCheck = false;
             disableDistanceCheck = false;
+            disableItemFalling = false;
+            disableDropAttachmentsOnFall = false;
+            disableRefundMaterialsOnFall = false;
         }
-
-        public Constructiondata Clone()
+        public ITEM_ConstructionData Clone()
         {
-            return new Constructiondata
+            return new ITEM_ConstructionData
             {
                 disablePerformRoofCheck = disablePerformRoofCheck,
                 disableIsCollidingCheck = disableIsCollidingCheck,
@@ -939,8 +1231,7 @@ namespace Day2eEditor
                 disableRefundMaterialsOnFall = disableRefundMaterialsOnFall
             };
         }
-
-        public bool Equals(Constructiondata? other)
+        public bool Equals(ITEM_ConstructionData? other)
         {
             if (other is null) return false;
             if (ReferenceEquals(this, other)) return true;
@@ -953,13 +1244,55 @@ namespace Day2eEditor
                    disableRefundMaterialsOnFall == other.disableRefundMaterialsOnFall;
 
         }
+        public override bool Equals(object? obj) => Equals(obj as ITEM_ConstructionData);
+        internal IEnumerable<string> FixMissingOrInvalidFields()
+        {
+            var fixes = new List<string>();
+            ITEM_ConstructionData defaultConstructionData = new ITEM_ConstructionData();
 
-        public override bool Equals(object? obj) => Equals(obj as Constructiondata);
+            if (disablePerformRoofCheck == null)
+            {
+                disablePerformRoofCheck = defaultConstructionData.disablePerformRoofCheck;
+                fixes.Add("PlayerData.ConstructionData.disablePerformRoofCheck was missing and has been set to defaults.");
+            }
+
+            if (disableIsCollidingCheck == null)
+            {
+                disableIsCollidingCheck = defaultConstructionData.disableIsCollidingCheck;
+                fixes.Add("PlayerData.ConstructionData.disableIsCollidingCheck was missing and has been set to defaults.");
+            }
+
+            if (disableDistanceCheck == null)
+            {
+                disableDistanceCheck = defaultConstructionData.disableDistanceCheck;
+                fixes.Add("PlayerData.ConstructionData.disableDistanceCheck was missing and has been set to defaults.");
+            }
+
+            if (disableItemFalling == null)
+            {
+                disableItemFalling = defaultConstructionData.disableItemFalling;
+                fixes.Add("PlayerData.ConstructionData.disableItemFalling was missing and has been set to defaults.");
+            }
+
+            if (disableDropAttachmentsOnFall == null)
+            {
+                disableDropAttachmentsOnFall = defaultConstructionData.disableDropAttachmentsOnFall;
+                fixes.Add("PlayerData.ConstructionData.disableDropAttachmentsOnFall was missing and has been set to defaults.");
+            }
+
+            if (disableRefundMaterialsOnFall == null)
+            {
+                disableRefundMaterialsOnFall = defaultConstructionData.disableRefundMaterialsOnFall;
+                fixes.Add("PlayerData.ConstructionData.disableRefundMaterialsOnFall was missing and has been set to defaults.");
+            }
+
+            return fixes;
+        }
     }
 
     public class ITEM_UIData : IDeepCloneable<ITEM_UIData>, IEquatable<ITEM_UIData>
     {
-        public bool use3DMap { get; set; }
+        public bool? use3DMap { get; set; }
         public ITEM_HitIndicationData HitIndicationData { get; set; }
 
         public ITEM_UIData()
@@ -987,18 +1320,34 @@ namespace Day2eEditor
         }
 
         public override bool Equals(object? obj) => Equals(obj as ITEM_UIData);
+
+        internal IEnumerable<string> FixMissingOrInvalidFields()
+        {
+            var fixes = new List<string>();
+            ITEM_UIData defaultUiData = new ITEM_UIData();
+            if (use3DMap == null)
+            {
+                use3DMap = defaultUiData.use3DMap;
+                fixes.Add("UIData.use3DMap was missing and has been set to defaults.");
+            }
+
+            if (HitIndicationData == null) { HitIndicationData = new ITEM_HitIndicationData(); fixes.Add("UIData.HitIndicationData was missing and has been set to defaults."); }
+            else { fixes.AddRange(HitIndicationData.FixMissingOrInvalidFields()); }
+
+            return fixes;
+        }
     }
 
     public class ITEM_HitIndicationData : IDeepCloneable<ITEM_HitIndicationData>, IEquatable<ITEM_HitIndicationData>
     {
-        public bool hitDirectionOverrideEnabled { get; set; }
-        public int hitDirectionBehaviour { get; set; }
-        public int hitDirectionStyle { get; set; }
-        public string hitDirectionIndicatorColorStr { get; set; }
-        public decimal hitDirectionMaxDuration { get; set; }
-        public decimal hitDirectionBreakPointRelative { get; set; }
-        public decimal hitDirectionScatter { get; set; }
-        public bool hitIndicationPostProcessEnabled { get; set; }
+        public bool? hitDirectionOverrideEnabled { get; set; }
+        public int? hitDirectionBehaviour { get; set; }
+        public int? hitDirectionStyle { get; set; }
+        public string? hitDirectionIndicatorColorStr { get; set; }
+        public decimal? hitDirectionMaxDuration { get; set; }
+        public decimal? hitDirectionBreakPointRelative { get; set; }
+        public decimal? hitDirectionScatter { get; set; }
+        public bool? hitIndicationPostProcessEnabled { get; set; }
 
         public ITEM_HitIndicationData()
         {
@@ -1043,14 +1392,79 @@ namespace Day2eEditor
         }
 
         public override bool Equals(object? obj) => Equals(obj as ITEM_HitIndicationData);
+        internal IEnumerable<string> FixMissingOrInvalidFields()
+        {
+            var fixes = new List<string>();
+            ITEM_HitIndicationData defaultHitIndicationData = new ITEM_HitIndicationData();
+
+            if (hitDirectionOverrideEnabled == null)
+            {
+                hitDirectionOverrideEnabled = defaultHitIndicationData.hitDirectionOverrideEnabled;
+                fixes.Add("UIData.HitIndicationData.hitDirectionOverrideEnabled was missing and has been set to defaults.");
+            }
+
+            if (hitDirectionBehaviour == null)
+            {
+                hitDirectionBehaviour = defaultHitIndicationData.hitDirectionBehaviour;
+                fixes.Add("UIData.HitIndicationData.hitDirectionBehaviour was missing and has been set to defaults.");
+            }
+            else if (hitDirectionBehaviour is < 0 or > 2)
+            {
+                fixes.Add($"UIData.HitIndicationData.hitDirectionBehaviour had invalid value {hitDirectionBehaviour} and was reset to {defaultHitIndicationData.hitDirectionBehaviour}.");
+                hitDirectionBehaviour = defaultHitIndicationData.hitDirectionBehaviour;
+            }
+
+            if (hitDirectionStyle == null)
+            {
+                hitDirectionStyle = defaultHitIndicationData.hitDirectionStyle;
+                fixes.Add("UIData.HitIndicationData.hitDirectionStyle was missing and has been set to defaults.");
+            }
+            else if (hitDirectionStyle is < 0 or > 2)
+            {
+                fixes.Add($"UIData.HitIndicationData.hitDirectionStyle had invalid value {hitDirectionStyle} and was reset to {defaultHitIndicationData.hitDirectionStyle}.");
+                hitDirectionStyle = defaultHitIndicationData.hitDirectionStyle;
+            }
+
+            if (string.IsNullOrWhiteSpace(hitDirectionIndicatorColorStr))
+            {
+                fixes.Add($"UIData.HitIndicationData.hitDirectionIndicatorColorStr was missing and was reset to {defaultHitIndicationData.hitDirectionIndicatorColorStr}.");
+                hitDirectionIndicatorColorStr = defaultHitIndicationData.hitDirectionIndicatorColorStr;
+            }
+
+            if (hitDirectionMaxDuration == null)
+            {
+                hitDirectionMaxDuration = defaultHitIndicationData.hitDirectionMaxDuration;
+                fixes.Add("UIData.HitIndicationData.hitDirectionMaxDuration was missing and has been set to defaults.");
+            }
+
+            if (hitDirectionBreakPointRelative == null)
+            {
+                hitDirectionBreakPointRelative = defaultHitIndicationData.hitDirectionBreakPointRelative;
+                fixes.Add("UIData.HitIndicationData.hitDirectionBreakPointRelative was missing and has been set to defaults.");
+            }
+
+            if (hitDirectionScatter == null)
+            {
+                hitDirectionScatter = defaultHitIndicationData.hitDirectionScatter;
+                fixes.Add("UIData.HitIndicationData.hitDirectionScatter was missing and has been set to defaults.");
+            }
+
+            if (hitIndicationPostProcessEnabled == null)
+            {
+                hitIndicationPostProcessEnabled = defaultHitIndicationData.hitIndicationPostProcessEnabled;
+                fixes.Add("UIData.HitIndicationData.hitIndicationPostProcessEnabled was missing and has been set to defaults.");
+            }
+
+            return fixes;
+        }
     }
 
     public class ITEM_MapData : IDeepCloneable<ITEM_MapData>, IEquatable<ITEM_MapData>
     {
-        public bool ignoreMapOwnership { get; set; }
-        public bool ignoreNavItemsOwnership { get; set; }
-        public bool displayPlayerPosition { get; set; }
-        public bool displayNavInfo { get; set; }
+        public bool? ignoreMapOwnership { get; set; }
+        public bool? ignoreNavItemsOwnership { get; set; }
+        public bool? displayPlayerPosition { get; set; }
+        public bool? displayNavInfo { get; set; }
 
         public ITEM_MapData()
         {
@@ -1083,15 +1497,47 @@ namespace Day2eEditor
         }
 
         public override bool Equals(object? obj) => Equals(obj as ITEM_MapData);
+
+        internal IEnumerable<string> FixMissingOrInvalidFields()
+        {
+            var fixes = new List<string>();
+            ITEM_MapData defaultMapData = new ITEM_MapData();
+
+            if (ignoreMapOwnership == null)
+            {
+                ignoreMapOwnership = defaultMapData.ignoreMapOwnership;
+                fixes.Add("UIData.MapData.ignoreMapOwnership was missing and has been set to defaults.");
+            }
+
+            if (ignoreNavItemsOwnership == null)
+            {
+                ignoreNavItemsOwnership = defaultMapData.ignoreNavItemsOwnership;
+                fixes.Add("UIData.MapData.ignoreNavItemsOwnership was missing and has been set to defaults.");
+            }
+
+            if (displayPlayerPosition == null)
+            {
+                displayPlayerPosition = defaultMapData.displayPlayerPosition;
+                fixes.Add("UIData.MapData.displayPlayerPosition was missing and has been set to defaults.");
+            }
+
+            if (displayNavInfo == null)
+            {
+                displayNavInfo = defaultMapData.displayNavInfo;
+                fixes.Add("UIData.MapData.displayNavInfo was missing and has been set to defaults.");
+            }
+
+            return fixes;
+        }
     }
 
     public class ITEM_VehicleData : IDeepCloneable<ITEM_VehicleData>, IEquatable<ITEM_VehicleData>
     {
-        public decimal boatDecayMultiplier { get; set; }
-        public bool canDetachAttachedCarWheels { get; set; }
-        public bool canDamageAttachedCarWheels { get; set; }
-        public bool canDetachAttachedBikeWheels { get; set; }
-        public bool canDamageAttachedBikeWheels { get; set; }
+        public decimal? boatDecayMultiplier { get; set; }
+        public bool? canDetachAttachedCarWheels { get; set; }
+        public bool? canDamageAttachedCarWheels { get; set; }
+        public bool? canDetachAttachedBikeWheels { get; set; }
+        public bool? canDamageAttachedBikeWheels { get; set; }
 
         public ITEM_VehicleData()
         {
@@ -1130,14 +1576,52 @@ namespace Day2eEditor
         }
 
         public override bool Equals(object? obj) => Equals(obj as ITEM_VehicleData);
+
+        internal IEnumerable<string> FixMissingOrInvalidFields()
+        {
+            var fixes = new List<string>();
+            ITEM_VehicleData defaultVehicleData = new ITEM_VehicleData();
+
+            if (boatDecayMultiplier == null)
+            {
+                boatDecayMultiplier = defaultVehicleData.boatDecayMultiplier;
+                fixes.Add("VehicleData.boatDecayMultiplier was missing and has been set to defaults.");
+            }
+
+            if (canDetachAttachedCarWheels == null)
+            {
+                canDetachAttachedCarWheels = defaultVehicleData.canDetachAttachedCarWheels;
+                fixes.Add("VehicleData.canDetachAttachedCarWheels was missing and has been set to defaults.");
+            }
+
+            if (canDamageAttachedCarWheels == null)
+            {
+                canDamageAttachedCarWheels = defaultVehicleData.canDamageAttachedCarWheels;
+                fixes.Add("VehicleData.canDamageAttachedCarWheels was missing and has been set to defaults.");
+            }
+
+            if (canDetachAttachedBikeWheels == null)
+            {
+                canDetachAttachedBikeWheels = defaultVehicleData.canDetachAttachedBikeWheels;
+                fixes.Add("VehicleData.canDetachAttachedBikeWheels was missing and has been set to defaults.");
+            }
+
+            if (canDamageAttachedBikeWheels == null)
+            {
+                canDamageAttachedBikeWheels = defaultVehicleData.canDamageAttachedBikeWheels;
+                fixes.Add("VehicleData.canDamageAttachedBikeWheels was missing and has been set to defaults.");
+            }
+
+            return fixes;
+        }
     }
 
     public class ITEM_ExternalLockData : IDeepCloneable<ITEM_ExternalLockData>, IEquatable<ITEM_ExternalLockData>
     {
-        public int protectionCountStageOne { get; set; }
-        public int protectionCountStageTwo { get; set; }
-        public decimal protectionTime { get; set; }
-        public decimal protectionResetTime { get; set; }
+        public int? protectionCountStageOne { get; set; }
+        public int? protectionCountStageTwo { get; set; }
+        public decimal? protectionTime { get; set; }
+        public decimal? protectionResetTime { get; set; }
 
         public ITEM_ExternalLockData()
         {
@@ -1171,14 +1655,47 @@ namespace Day2eEditor
             return true;
         }
         public override bool Equals(object? obj) => Equals(obj as ITEM_ExternalLockData);
+
+        internal IEnumerable<string> FixMissingOrInvalidFields()
+        {
+            var fixes = new List<string>();
+            ITEM_ExternalLockData defaultExternalLockData = new ITEM_ExternalLockData();
+
+            if (protectionCountStageOne == null)
+            {
+                protectionCountStageOne = defaultExternalLockData.protectionCountStageOne;
+                fixes.Add("ExternalLockData.protectionCountStageOne was missing and has been set to defaults.");
+            }
+
+            if (protectionCountStageTwo == null)
+            {
+                protectionCountStageTwo = defaultExternalLockData.protectionCountStageTwo;
+                fixes.Add("ExternalLockData.protectionCountStageTwo was missing and has been set to defaults.");
+            }
+
+            if (protectionTime == null)
+            {
+                protectionTime = defaultExternalLockData.protectionTime;
+                fixes.Add("ExternalLockData.protectionTime was missing and has been set to defaults.");
+            }
+
+            if (protectionResetTime == null)
+            {
+                protectionResetTime = defaultExternalLockData.protectionResetTime;
+                fixes.Add("ExternalLockData.protectionResetTime was missing and has been set to defaults.");
+            }
+
+            return fixes;
+        }
     }
+ 
     public class ITEM_SandstormData : IDeepCloneable<ITEM_SandstormData>, IEquatable<ITEM_SandstormData>
     {
-        public decimal sandstormFrequency { get; set; }
+        public decimal? sandstormFrequency { get; set; }
 
         public ITEM_SandstormData()
         {
-            sandstormFrequency = 1.0m;
+            sandstormFrequency = 0;
         }
         public ITEM_SandstormData Clone()
         {
@@ -1198,5 +1715,19 @@ namespace Day2eEditor
             return true;
         }
         public override bool Equals(object? obj) => Equals(obj as ITEM_SandstormData);
+
+        internal IEnumerable<string> FixMissingOrInvalidFields()
+        {
+            var fixes = new List<string>();
+            ITEM_SandstormData defaultSandstormData = new ITEM_SandstormData();
+
+            if (sandstormFrequency == null || sandstormFrequency < 0)
+            {
+                fixes.Add($"SandstormData.sandstormFrequency had invalid value {sandstormFrequency} and was reset to {defaultSandstormData.sandstormFrequency}.");
+                sandstormFrequency = defaultSandstormData.sandstormFrequency;
+            }
+
+            return fixes;
+        }
     }
 }
