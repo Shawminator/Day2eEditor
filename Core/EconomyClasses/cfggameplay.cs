@@ -42,7 +42,7 @@ namespace Day2eEditor
             {
                 Data = AppServices.GetRequired<FileService>().LoadOrCreateJson<cfggameplay>(
                     _path,
-                    createNew: () => new cfggameplay(),
+                    createNew: () => CreateDefaultData(),
                     onError: ex => HandleLoadError(ex),
                     configName: "CFGGameplay",
                     useBoolConvertor: false
@@ -79,7 +79,9 @@ namespace Day2eEditor
 
         protected override cfggameplay CreateDefaultData()
         {
-            return new cfggameplay();
+            cfggameplay newcfggameplay = new cfggameplay();
+            newcfggameplay.createDefualts();
+            return newcfggameplay;
         }
         protected override IEnumerable<string> ValidateData()
         {
@@ -280,18 +282,18 @@ namespace Day2eEditor
         [JsonIgnore]
         private const int currentversion = 130;
 
-        public cfggameplay()
+        public void createDefualts()
         {
             version = currentversion;
-            GeneralData = new ITEM_GeneralData();
-            PlayerData = new ITEM_PlayerData();
-            WorldsData = new ITEM_WorldData();
-            BaseBuildingData = new ITEM_BaseBuildingData();
-            UIData = new ITEM_UIData();
-            MapData = new ITEM_MapData();
-            VehicleData = new ITEM_VehicleData();
-            ExternalLockData = new ITEM_ExternalLockData();
-            SandstormData = new ITEM_SandstormData();
+            GeneralData = ITEM_GeneralData.createDefaultData();
+            PlayerData = ITEM_PlayerData.createDefaultData();
+            WorldsData = ITEM_WorldData.createDefaultData();
+            BaseBuildingData = ITEM_BaseBuildingData.createDefaultData();
+            UIData = ITEM_UIData.createDefaultData();
+            MapData = ITEM_MapData.createDefaultData();
+            VehicleData = ITEM_VehicleData.createDefaultData();
+            ExternalLockData = ITEM_ExternalLockData.createDefaultData();
+            SandstormData = ITEM_SandstormData.createDefaultData();
         }
 
         internal bool checkver()
@@ -350,23 +352,23 @@ namespace Day2eEditor
                 version = currentversion;
             }
             // Top level sections
-            if (GeneralData == null) { GeneralData = new ITEM_GeneralData(); fixes.Add("GeneralData was missing and has been set to defaults."); }
+            if (GeneralData == null) { GeneralData = ITEM_GeneralData.createDefaultData(); fixes.Add("GeneralData was missing and has been set to defaults."); }
             else { fixes.AddRange(GeneralData.FixMissingOrInvalidFields()); }
-            if (PlayerData == null) { PlayerData = new ITEM_PlayerData(); fixes.Add("PlayerData was missing and has been set to defaults."); }
+            if (PlayerData == null) { PlayerData = ITEM_PlayerData.createDefaultData(); fixes.Add("PlayerData was missing and has been set to defaults."); }
             else { fixes.AddRange(PlayerData.FixMissingOrInvalidFields()); }
-            if (WorldsData == null) { WorldsData = new ITEM_WorldData(); fixes.Add("WorldsData was missing and has been set to defaults."); }
+            if (WorldsData == null) { WorldsData = ITEM_WorldData.createDefaultData(); fixes.Add("WorldsData was missing and has been set to defaults."); }
             else { fixes.AddRange(WorldsData.FixMissingOrInvalidFields()); }
-            if (BaseBuildingData == null) { BaseBuildingData = new ITEM_BaseBuildingData(); fixes.Add("BaseBuildingData was missing and has been set to defaults."); }
+            if (BaseBuildingData == null) { BaseBuildingData = ITEM_BaseBuildingData.createDefaultData(); fixes.Add("BaseBuildingData was missing and has been set to defaults."); }
             else { fixes.AddRange(BaseBuildingData.FixMissingOrInvalidFields()); }
-            if (UIData == null) { UIData = new ITEM_UIData(); fixes.Add("UIData was missing and has been set to defaults."); }
+            if (UIData == null) { UIData = ITEM_UIData.createDefaultData(); fixes.Add("UIData was missing and has been set to defaults."); }
             else { fixes.AddRange(UIData.FixMissingOrInvalidFields()); }
-            if (MapData == null) { MapData = new ITEM_MapData(); fixes.Add("MapData was missing and has been set to defaults."); }
+            if (MapData == null) { MapData = ITEM_MapData.createDefaultData(); fixes.Add("MapData was missing and has been set to defaults."); }
             else { fixes.AddRange(MapData.FixMissingOrInvalidFields()); }
-            if (VehicleData == null) { VehicleData = new ITEM_VehicleData(); fixes.Add("VehicleData was missing and has been set to defaults."); }
+            if (VehicleData == null) { VehicleData = ITEM_VehicleData.createDefaultData(); fixes.Add("VehicleData was missing and has been set to defaults."); }
             else { fixes.AddRange(VehicleData.FixMissingOrInvalidFields()); }
-            if (ExternalLockData == null) { ExternalLockData = new ITEM_ExternalLockData(); fixes.Add("ExternalLockData was missing and has been set to defaults."); }
+            if (ExternalLockData == null) { ExternalLockData = ITEM_ExternalLockData.createDefaultData(); fixes.Add("ExternalLockData was missing and has been set to defaults."); }
             else { fixes.AddRange(ExternalLockData.FixMissingOrInvalidFields()); }
-            if (SandstormData == null) { SandstormData = new ITEM_SandstormData(); fixes.Add("SandstormData was missing and has been set to defaults."); }
+            if (SandstormData == null) { SandstormData = ITEM_SandstormData.createDefaultData(); fixes.Add("SandstormData was missing and has been set to defaults."); }
             else { fixes.AddRange(SandstormData.FixMissingOrInvalidFields()); }
 
             return fixes;
@@ -381,13 +383,16 @@ namespace Day2eEditor
         public bool? disableRespawnDialog { get; set; }
         public bool? disableRespawnInUnconsciousness { get; set; }
 
-        public ITEM_GeneralData()
+        public static ITEM_GeneralData createDefaultData()
         {
-            disableBaseDamage = false;
-            disableBaseDecay = false;
-            disableContainerDamage = false;
-            disableRespawnDialog = false;
-            disableRespawnInUnconsciousness = false;
+            return new ITEM_GeneralData()
+            {
+                disableBaseDamage = false,
+                disableBaseDecay = false,
+                disableContainerDamage = false,
+                disableRespawnDialog = false,
+                disableRespawnInUnconsciousness = false
+            };
         }
 
         public ITEM_GeneralData Clone()
@@ -419,7 +424,7 @@ namespace Day2eEditor
         internal IEnumerable<string> FixMissingOrInvalidFields()
         {
             var fixes = new List<string>();
-            ITEM_GeneralData defaultGeneralData = new ITEM_GeneralData();
+            ITEM_GeneralData defaultGeneralData = createDefaultData();
             if (disableBaseDamage == null) { disableBaseDamage = defaultGeneralData.disableBaseDamage; fixes.Add("GeneralData.disableBaseDamage has been set to default."); }
             if (disableBaseDecay == null) { disableBaseDecay = defaultGeneralData.disableBaseDecay; fixes.Add("GeneralData.disableBaseDecay has been set to default."); }
             if (disableContainerDamage == null) { disableContainerDamage = defaultGeneralData.disableContainerDamage; fixes.Add("GeneralData.disableContainerDamage has been set to default."); }
@@ -440,16 +445,19 @@ namespace Day2eEditor
         public ITEM_DrowningData DrowningData { get; set; }
         public ITEM_WeaponObstructionData WeaponObstructionData { get; set; }
 
-        public ITEM_PlayerData()
+        public static ITEM_PlayerData createDefaultData()
         {
-            disablePersonalLight = true;
-            disable2dMap = false;
-            spawnGearPresetFiles = new BindingList<string>();
-            StaminaData = new ITEM_StaminaData();
-            ShockHandlingData = new ITEM_ShockHandlingData();
-            MovementData = new ITEM_MovementData();
-            DrowningData = new ITEM_DrowningData();
-            WeaponObstructionData = new ITEM_WeaponObstructionData();
+            return new ITEM_PlayerData()
+            {
+                disablePersonalLight = true,
+                disable2dMap = false,
+                spawnGearPresetFiles = new BindingList<string>(),
+                StaminaData = ITEM_StaminaData.createDefaultData(),
+                ShockHandlingData = ITEM_ShockHandlingData.createDefaultData(),
+                MovementData = ITEM_MovementData.createDefaultData(),
+                DrowningData = ITEM_DrowningData.createDefaultData(),
+                WeaponObstructionData = ITEM_WeaponObstructionData.createDefaultData()
+            };
         }
 
         public ITEM_PlayerData Clone()
@@ -487,7 +495,7 @@ namespace Day2eEditor
         internal IEnumerable<string> FixMissingOrInvalidFields()
         {
             var fixes = new List<string>();
-            ITEM_PlayerData defaultPlayerData = new ITEM_PlayerData();
+            ITEM_PlayerData defaultPlayerData = createDefaultData();
             if (disablePersonalLight == null) { disablePersonalLight = defaultPlayerData.disablePersonalLight; fixes.Add("PlayerData.disablePersonalLight has been set to default."); }
             if (disable2dMap == null) { disable2dMap = defaultPlayerData.disable2dMap; fixes.Add("PlayerData.disable2dMap has been set to default."); }
 
@@ -523,19 +531,22 @@ namespace Day2eEditor
         public decimal? obstacleTraversalStaminaModifier { get; set; }
         public decimal? holdBreathStaminaModifier { get; set; }
 
-        public ITEM_StaminaData()
+        public static ITEM_StaminaData createDefaultData()
         {
-            sprintStaminaModifierErc = 1.0m;
-            sprintStaminaModifierCro = 1.0m;
-            staminaWeightLimitThreshold = 6000.0m;
-            staminaMax = 100.0m;
-            staminaKgToStaminaPercentPenalty = 1.75m;
-            staminaMinCap = 5.0m;
-            sprintSwimmingStaminaModifier = 1;
-            sprintLadderStaminaModifier = 1;
-            meleeStaminaModifier = 1;
-            obstacleTraversalStaminaModifier = 1;
-            holdBreathStaminaModifier = 1;
+            return new ITEM_StaminaData()
+            {
+                sprintStaminaModifierErc = 1.0m,
+                sprintStaminaModifierCro = 1.0m,
+                staminaWeightLimitThreshold = 6000.0m,
+                staminaMax = 100.0m,
+                staminaKgToStaminaPercentPenalty = 1.75m,
+                staminaMinCap = 5.0m,
+                sprintSwimmingStaminaModifier = 1,
+                sprintLadderStaminaModifier = 1,
+                meleeStaminaModifier = 1,
+                obstacleTraversalStaminaModifier = 1,
+                holdBreathStaminaModifier = 1
+            };
         }
 
         public ITEM_StaminaData Clone()
@@ -579,7 +590,7 @@ namespace Day2eEditor
         internal IEnumerable<string> FixMissingOrInvalidFields()
         {
             var fixes = new List<string>();
-            ITEM_StaminaData defaultStaminaData = new ITEM_StaminaData();
+            ITEM_StaminaData defaultStaminaData = createDefaultData();
 
             if (sprintStaminaModifierErc == null)
             {
@@ -657,11 +668,14 @@ namespace Day2eEditor
         public decimal? shockRefillSpeedUnconscious { get; set; }
         public bool? allowRefillSpeedModifier { get; set; }
 
-        public ITEM_ShockHandlingData()
+        public static ITEM_ShockHandlingData createDefaultData()
         {
-            shockRefillSpeedConscious = 5.0m;
-            shockRefillSpeedUnconscious = 1.0m;
-            allowRefillSpeedModifier = true;
+            return new ITEM_ShockHandlingData()
+            {
+                shockRefillSpeedConscious = 5.0m,
+                shockRefillSpeedUnconscious = 1.0m,
+                allowRefillSpeedModifier = true
+            };
         }
 
         public ITEM_ShockHandlingData Clone()
@@ -689,7 +703,7 @@ namespace Day2eEditor
         internal IEnumerable<string> FixMissingOrInvalidFields()
         {
             var fixes = new List<string>();
-            ITEM_ShockHandlingData defaultShockHandlingData = new ITEM_ShockHandlingData();
+            ITEM_ShockHandlingData defaultShockHandlingData = createDefaultData();
 
             if (shockRefillSpeedConscious == null)
             {
@@ -722,14 +736,17 @@ namespace Day2eEditor
         public decimal? rotationSpeedSprint { get; set; }
         public bool? allowStaminaAffectInertia { get; set; }
 
-        public ITEM_MovementData()
+        public static ITEM_MovementData createDefaultData()
         {
-            timeToStrafeJog = 0.1m;
-            rotationSpeedJog = 0.3m;
-            timeToSprint = 0.45m;
-            timeToStrafeSprint = 0.3m;
-            rotationSpeedSprint = 0.15m;
-            allowStaminaAffectInertia = true;
+            return new ITEM_MovementData()
+            {
+                timeToStrafeJog = 0.1m,
+                rotationSpeedJog = 0.3m,
+                timeToSprint = 0.45m,
+                timeToStrafeSprint = 0.3m,
+                rotationSpeedSprint = 0.15m,
+                allowStaminaAffectInertia = true
+            };
         }
 
         public ITEM_MovementData Clone()
@@ -763,7 +780,7 @@ namespace Day2eEditor
         internal IEnumerable<string> FixMissingOrInvalidFields()
         {
             var fixes = new List<string>();
-            ITEM_MovementData defaultMovementData = new ITEM_MovementData();
+            ITEM_MovementData defaultMovementData = createDefaultData();
 
             if (timeToStrafeJog == null)
             {
@@ -811,11 +828,14 @@ namespace Day2eEditor
         public decimal? healthDepletionSpeed { get; set; }
         public decimal? shockDepletionSpeed { get; set; }
 
-        public ITEM_DrowningData()
+        public static ITEM_DrowningData createDefaultData()
         {
-            staminaDepletionSpeed = 10.0m;
-            healthDepletionSpeed = 10.0m;
-            shockDepletionSpeed = 10.0m;
+            return new ITEM_DrowningData()
+            {
+                staminaDepletionSpeed = 10.0m,
+                healthDepletionSpeed = 10.0m,
+                shockDepletionSpeed = 10.0m
+            };
         }
 
         public ITEM_DrowningData Clone()
@@ -843,7 +863,7 @@ namespace Day2eEditor
         internal IEnumerable<string> FixMissingOrInvalidFields()
         {
             var fixes = new List<string>();
-            ITEM_DrowningData defaultDrowningData = new ITEM_DrowningData();
+            ITEM_DrowningData defaultDrowningData = createDefaultData();
 
             if (staminaDepletionSpeed == null)
             {
@@ -872,10 +892,13 @@ namespace Day2eEditor
         public EWeaponObstructionMode? staticMode { get; set; }
         public EWeaponObstructionMode? dynamicMode { get; set; }
 
-        public ITEM_WeaponObstructionData()
+        public static ITEM_WeaponObstructionData createDefaultData()
         {
-            staticMode = EWeaponObstructionMode.ENABLED;
-            dynamicMode = EWeaponObstructionMode.ENABLED;
+            return new ITEM_WeaponObstructionData()
+            {
+                staticMode = EWeaponObstructionMode.ENABLED,
+                dynamicMode = EWeaponObstructionMode.ENABLED
+            };
         }
 
         public ITEM_WeaponObstructionData Clone()
@@ -925,18 +948,21 @@ namespace Day2eEditor
         public BindingList<decimal> wetnessWeightModifiers { get; set; }
         public BindingList<string> playerRestrictedAreaFiles { get; set; }
 
-        public ITEM_WorldData()
+        public static ITEM_WorldData createDefaultData()
         {
-            lightingConfig = 1;
-            bunkerBroadcastEnabled = false;
-            objectSpawnersArr = new BindingList<string>();
             decimal[] mintemp = { -3, -2, 0, 4, 9, 14, 18, 17, 12, 7, 4, 0 };
             decimal[] maxtemp = { 3, 5, 7, 14, 19, 24, 26, 25, 21, 16, 10, 5 };
             decimal[] wetness = { 1.0m, 1.0m, 1.33m, 1.66m, 2.0m };
-            environmentMaxTemps = new BindingList<decimal>(maxtemp.ToList());
-            environmentMinTemps = new BindingList<decimal>(mintemp.ToList());
-            wetnessWeightModifiers = new BindingList<decimal>(wetness.ToList());
-            playerRestrictedAreaFiles = new BindingList<string>();
+            return new ITEM_WorldData()
+            {
+                lightingConfig = 1,
+                bunkerBroadcastEnabled = false,
+                objectSpawnersArr = new BindingList<string>(),
+                environmentMaxTemps = new BindingList<decimal>(maxtemp.ToList()),
+                environmentMinTemps = new BindingList<decimal>(mintemp.ToList()),
+                wetnessWeightModifiers = new BindingList<decimal>(wetness.ToList()),
+                playerRestrictedAreaFiles = new BindingList<string>()
+            };
         }
 
         public ITEM_WorldData Clone()
@@ -972,7 +998,7 @@ namespace Day2eEditor
         internal IEnumerable<string> FixMissingOrInvalidFields()
         {
             var fixes = new List<string>();
-            ITEM_WorldData worldDefaults = new ITEM_WorldData();
+            ITEM_WorldData worldDefaults = createDefaultData();
             if (lightingConfig is not (0 or 1))
             {
                 fixes.Add($"WorldsData.lightingConfig had invalid value {lightingConfig} and was reset to {worldDefaults.lightingConfig}.");
@@ -1009,10 +1035,13 @@ namespace Day2eEditor
         public ITEM_HologramData HologramData { get; set; }
         public ITEM_ConstructionData ConstructionData { get; set; }
 
-        public ITEM_BaseBuildingData()
+        public static ITEM_BaseBuildingData createDefaultData()
         {
-            HologramData = new ITEM_HologramData();
-            ConstructionData = new ITEM_ConstructionData();
+            return new ITEM_BaseBuildingData()
+            {
+                HologramData = ITEM_HologramData.createDefaultData(),
+                ConstructionData = ITEM_ConstructionData.createDefaultData()
+            };
         }
 
         public ITEM_BaseBuildingData Clone()
@@ -1038,9 +1067,9 @@ namespace Day2eEditor
         internal IEnumerable<string> FixMissingOrInvalidFields()
         {
             var fixes = new List<string>();
-            if (HologramData == null) { HologramData = new ITEM_HologramData(); fixes.Add("BaseBuildingData.HologramData was missing and has been set to defaults."); }
+            if (HologramData == null) { HologramData = ITEM_HologramData.createDefaultData(); fixes.Add("BaseBuildingData.HologramData was missing and has been set to defaults."); }
             else { fixes.AddRange(HologramData.FixMissingOrInvalidFields()); }
-            if (ConstructionData == null) { ConstructionData = new ITEM_ConstructionData(); fixes.Add("BaseBuildingData.ConstructionData was missing and has been set to defaults."); }
+            if (ConstructionData == null) { ConstructionData = ITEM_ConstructionData.createDefaultData(); fixes.Add("BaseBuildingData.ConstructionData was missing and has been set to defaults."); }
             else { fixes.AddRange(ConstructionData.FixMissingOrInvalidFields()); }
             return fixes;
         }
@@ -1061,20 +1090,23 @@ namespace Day2eEditor
         public bool? disableColdAreaBuildingCheck { get; set; }
         public BindingList<string> disallowedTypesInUnderground { get; set; }
 
-        public ITEM_HologramData()
+        public static ITEM_HologramData createDefaultData()
         {
-            disableIsCollidingBBoxCheck = false;
-            disableIsCollidingPlayerCheck = false;
-            disableIsClippingRoofCheck = false;
-            disableIsBaseViableCheck = false;
-            disableIsCollidingGPlotCheck = false;
-            disableIsCollidingAngleCheck = false;
-            disableIsPlacementPermittedCheck = false;
-            disableHeightPlacementCheck = false;
-            disableIsUnderwaterCheck = false;
-            disableIsInTerrainCheck = false;
-            disableColdAreaBuildingCheck = false;
-            disallowedTypesInUnderground = new BindingList<string>(new[] { "FenceKit", "TerritoryFlagKit", "WatchtowerKit" });
+            return new ITEM_HologramData()
+            {
+                disableIsCollidingBBoxCheck = false,
+                disableIsCollidingPlayerCheck = false,
+                disableIsClippingRoofCheck = false,
+                disableIsBaseViableCheck = false,
+                disableIsCollidingGPlotCheck = false,
+                disableIsCollidingAngleCheck = false,
+                disableIsPlacementPermittedCheck = false,
+                disableHeightPlacementCheck = false,
+                disableIsUnderwaterCheck = false,
+                disableIsInTerrainCheck = false,
+                disableColdAreaBuildingCheck = false,
+                disallowedTypesInUnderground = new BindingList<string>(new[] { "FenceKit", "TerritoryFlagKit", "WatchtowerKit" })
+            };
         }
 
         public ITEM_HologramData Clone()
@@ -1121,7 +1153,7 @@ namespace Day2eEditor
         internal IEnumerable<string> FixMissingOrInvalidFields()
         {
             var fixes = new List<string>();
-            ITEM_HologramData defaultHologramData = new ITEM_HologramData();
+            ITEM_HologramData defaultHologramData = createDefaultData();
 
             if (disableIsCollidingBBoxCheck == null)
             {
@@ -1210,14 +1242,17 @@ namespace Day2eEditor
         public bool? disableDropAttachmentsOnFall { get; set; }
         public bool? disableRefundMaterialsOnFall { get; set; }
 
-        public ITEM_ConstructionData()
+        public static ITEM_ConstructionData createDefaultData()
         {
-            disablePerformRoofCheck = false;
-            disableIsCollidingCheck = false;
-            disableDistanceCheck = false;
-            disableItemFalling = false;
-            disableDropAttachmentsOnFall = false;
-            disableRefundMaterialsOnFall = false;
+            return new ITEM_ConstructionData()
+            {
+                disablePerformRoofCheck = false,
+                disableIsCollidingCheck = false,
+                disableDistanceCheck = false,
+                disableItemFalling = false,
+                disableDropAttachmentsOnFall = false,
+                disableRefundMaterialsOnFall = false,
+            };
         }
         public ITEM_ConstructionData Clone()
         {
@@ -1248,7 +1283,7 @@ namespace Day2eEditor
         internal IEnumerable<string> FixMissingOrInvalidFields()
         {
             var fixes = new List<string>();
-            ITEM_ConstructionData defaultConstructionData = new ITEM_ConstructionData();
+            ITEM_ConstructionData defaultConstructionData = createDefaultData();
 
             if (disablePerformRoofCheck == null)
             {
@@ -1295,10 +1330,13 @@ namespace Day2eEditor
         public bool? use3DMap { get; set; }
         public ITEM_HitIndicationData HitIndicationData { get; set; }
 
-        public ITEM_UIData()
+        public static ITEM_UIData createDefaultData()
         {
-            use3DMap = false;
-            HitIndicationData = new ITEM_HitIndicationData();
+            return new ITEM_UIData()
+            {
+                use3DMap = false,
+                HitIndicationData = ITEM_HitIndicationData.createDefaultData()
+            };
         }
 
         public ITEM_UIData Clone()
@@ -1324,14 +1362,14 @@ namespace Day2eEditor
         internal IEnumerable<string> FixMissingOrInvalidFields()
         {
             var fixes = new List<string>();
-            ITEM_UIData defaultUiData = new ITEM_UIData();
+            ITEM_UIData defaultUiData = createDefaultData();
             if (use3DMap == null)
             {
                 use3DMap = defaultUiData.use3DMap;
                 fixes.Add("UIData.use3DMap was missing and has been set to defaults.");
             }
 
-            if (HitIndicationData == null) { HitIndicationData = new ITEM_HitIndicationData(); fixes.Add("UIData.HitIndicationData was missing and has been set to defaults."); }
+            if (HitIndicationData == null) { HitIndicationData = ITEM_HitIndicationData.createDefaultData(); fixes.Add("UIData.HitIndicationData was missing and has been set to defaults."); }
             else { fixes.AddRange(HitIndicationData.FixMissingOrInvalidFields()); }
 
             return fixes;
@@ -1349,16 +1387,19 @@ namespace Day2eEditor
         public decimal? hitDirectionScatter { get; set; }
         public bool? hitIndicationPostProcessEnabled { get; set; }
 
-        public ITEM_HitIndicationData()
+        public static ITEM_HitIndicationData createDefaultData()
         {
-            hitDirectionOverrideEnabled = false;
-            hitDirectionBehaviour = 1;
-            hitDirectionStyle = 0;
-            hitDirectionIndicatorColorStr = "0xffbb0a1e";
-            hitDirectionMaxDuration = 2.0m;
-            hitDirectionBreakPointRelative = 0.2m;
-            hitDirectionScatter = 10.0m;
-            hitIndicationPostProcessEnabled = true;
+            return new ITEM_HitIndicationData()
+            {
+                hitDirectionOverrideEnabled = false,
+                hitDirectionBehaviour = 1,
+                hitDirectionStyle = 0,
+                hitDirectionIndicatorColorStr = "0xffbb0a1e",
+                hitDirectionMaxDuration = 2.0m,
+                hitDirectionBreakPointRelative = 0.2m,
+                hitDirectionScatter = 10.0m,
+                hitIndicationPostProcessEnabled = true
+            };
         }
 
         public ITEM_HitIndicationData Clone()
@@ -1395,7 +1436,7 @@ namespace Day2eEditor
         internal IEnumerable<string> FixMissingOrInvalidFields()
         {
             var fixes = new List<string>();
-            ITEM_HitIndicationData defaultHitIndicationData = new ITEM_HitIndicationData();
+            ITEM_HitIndicationData defaultHitIndicationData = createDefaultData();
 
             if (hitDirectionOverrideEnabled == null)
             {
@@ -1466,12 +1507,15 @@ namespace Day2eEditor
         public bool? displayPlayerPosition { get; set; }
         public bool? displayNavInfo { get; set; }
 
-        public ITEM_MapData()
+        public static ITEM_MapData createDefaultData()
         {
-            ignoreMapOwnership = false;
-            ignoreNavItemsOwnership = false;
-            displayPlayerPosition = false;
-            displayNavInfo = true;
+            return new ITEM_MapData()
+            {
+                ignoreMapOwnership = false,
+                ignoreNavItemsOwnership = false,
+                displayPlayerPosition = false,
+                displayNavInfo = true
+            };
         }
 
         public ITEM_MapData Clone()
@@ -1501,7 +1545,7 @@ namespace Day2eEditor
         internal IEnumerable<string> FixMissingOrInvalidFields()
         {
             var fixes = new List<string>();
-            ITEM_MapData defaultMapData = new ITEM_MapData();
+            ITEM_MapData defaultMapData = createDefaultData();
 
             if (ignoreMapOwnership == null)
             {
@@ -1539,13 +1583,16 @@ namespace Day2eEditor
         public bool? canDetachAttachedBikeWheels { get; set; }
         public bool? canDamageAttachedBikeWheels { get; set; }
 
-        public ITEM_VehicleData()
+        public static ITEM_VehicleData createDefaultData()
         {
-            boatDecayMultiplier = 1;
-            canDetachAttachedCarWheels = true;
-            canDamageAttachedCarWheels = true;
-            canDetachAttachedBikeWheels = true;
-            canDamageAttachedBikeWheels = true;
+            return new ITEM_VehicleData()
+            {
+                boatDecayMultiplier = 1,
+                canDetachAttachedCarWheels = true,
+                canDamageAttachedCarWheels = true,
+                canDetachAttachedBikeWheels = true,
+                canDamageAttachedBikeWheels = true
+            };
         }
 
         public ITEM_VehicleData Clone()
@@ -1580,7 +1627,7 @@ namespace Day2eEditor
         internal IEnumerable<string> FixMissingOrInvalidFields()
         {
             var fixes = new List<string>();
-            ITEM_VehicleData defaultVehicleData = new ITEM_VehicleData();
+            ITEM_VehicleData defaultVehicleData = createDefaultData();
 
             if (boatDecayMultiplier == null)
             {
@@ -1623,12 +1670,15 @@ namespace Day2eEditor
         public decimal? protectionTime { get; set; }
         public decimal? protectionResetTime { get; set; }
 
-        public ITEM_ExternalLockData()
+        public static ITEM_ExternalLockData createDefaultData()
         {
-            protectionCountStageOne = 3;
-            protectionCountStageTwo = 1;
-            protectionTime = 30.0m;
-            protectionResetTime = 3600.0m;
+            return new ITEM_ExternalLockData()
+            {
+                protectionCountStageOne = 3,
+                protectionCountStageTwo = 1,
+                protectionTime = 30.0m,
+                protectionResetTime = 3600.0m
+            };
         }
 
         public ITEM_ExternalLockData Clone()
@@ -1659,7 +1709,7 @@ namespace Day2eEditor
         internal IEnumerable<string> FixMissingOrInvalidFields()
         {
             var fixes = new List<string>();
-            ITEM_ExternalLockData defaultExternalLockData = new ITEM_ExternalLockData();
+            ITEM_ExternalLockData defaultExternalLockData = createDefaultData();
 
             if (protectionCountStageOne == null)
             {
@@ -1693,9 +1743,12 @@ namespace Day2eEditor
     {
         public decimal? sandstormFrequency { get; set; }
 
-        public ITEM_SandstormData()
+        public static ITEM_SandstormData createDefaultData()
         {
-            sandstormFrequency = 0;
+            return new ITEM_SandstormData()
+            {
+                sandstormFrequency = 0
+            };
         }
         public ITEM_SandstormData Clone()
         {
@@ -1719,7 +1772,7 @@ namespace Day2eEditor
         internal IEnumerable<string> FixMissingOrInvalidFields()
         {
             var fixes = new List<string>();
-            ITEM_SandstormData defaultSandstormData = new ITEM_SandstormData();
+            ITEM_SandstormData defaultSandstormData = createDefaultData();
 
             if (sandstormFrequency == null || sandstormFrequency < 0)
             {
