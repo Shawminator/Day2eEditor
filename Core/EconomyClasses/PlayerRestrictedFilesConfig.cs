@@ -51,7 +51,9 @@ namespace Day2eEditor
                 filePath,
                 createNew: () => new PlayerRestrictedData(),
                 configName: "RestrictedArea",
-                useBoolConvertor: false
+                useBoolConvertor: false,
+                useVecConvertor: true,
+                usePraBoxConvertor: true
             );
 
             var file = new PlayerRestrictedFile(filePath)
@@ -60,13 +62,11 @@ namespace Day2eEditor
                 ModFolder = Path.GetRelativePath(BasePath, Path.GetDirectoryName(filePath) ?? BasePath)
             };
 
-            file.ConvertPositionsToList();
             return file;
         }
         protected override void SaveItem(PlayerRestrictedFile item)
         {
-            item.ConvertListToPositions();
-            AppServices.GetRequired<FileService>().SaveJson(item.FilePath, item.Data);
+            AppServices.GetRequired<FileService>().SaveJson(item.FilePath, item.Data, false, true, true);
             item.IsDirty = false;
         }
 
@@ -87,6 +87,10 @@ namespace Day2eEditor
                     AppServices.GetRequired<EconomyManager>().basePath);
             }
         }
+        protected override IEnumerable<string> ValidateItem(PlayerRestrictedFile Data)
+        {
+            return Data.FixMissingOrInvalidFields();
+        }
     }
 
     public class PlayerRestrictedFile : IDeepCloneable<PlayerRestrictedFile>, IEquatable<PlayerRestrictedFile>
@@ -103,111 +107,10 @@ namespace Day2eEditor
 
         public PlayerRestrictedData Data { get; set; } = new();
 
-        [JsonIgnore]
-        public BindingList<PRABoxes> BoxesView { get; set; } = new();
-
-        [JsonIgnore]
-        public BindingList<PRASafePosition> SafePositionsView { get; set; } = new();
 
         public PlayerRestrictedFile(string path)
         {
             _path = path;
-        }
-
-        public void ConvertPositionsToList()
-        {
-            if (Data.PRABoxes != null)
-            {
-                BoxesView = new BindingList<PRABoxes>();
-                for (int i = 0; i < Data.PRABoxes.Count; i++)
-                {
-                    BoxesView.Add(new PRABoxes
-                    {
-                        HalfExtents = new Vec3(
-                            Convert.ToSingle(Data.PRABoxes[i][0][0]),
-                            Convert.ToSingle(Data.PRABoxes[i][0][1]),
-                            Convert.ToSingle(Data.PRABoxes[i][0][2])),
-                        Orientation = new Vec3(
-                            Convert.ToSingle(Data.PRABoxes[i][1][0]),
-                            Convert.ToSingle(Data.PRABoxes[i][1][1]),
-                            Convert.ToSingle(Data.PRABoxes[i][1][2])),
-                        Position = new Vec3(
-                            Convert.ToSingle(Data.PRABoxes[i][2][0]),
-                            Convert.ToSingle(Data.PRABoxes[i][2][1]),
-                            Convert.ToSingle(Data.PRABoxes[i][2][2]))
-                    });
-                }
-
-                Data.PRABoxes = null;
-            }
-
-            if (Data.SafePositions3D != null)
-            {
-                SafePositionsView = new BindingList<PRASafePosition>();
-                for (int i = 0; i < Data.SafePositions3D.Count; i++)
-                {
-                    SafePositionsView.Add(new PRASafePosition
-                    {
-                        Position = new Vec3(
-                            Data.SafePositions3D[i][0],
-                            Data.SafePositions3D[i][1],
-                            Data.SafePositions3D[i][2])
-                    });
-                }
-
-                Data.SafePositions3D = null;
-            }
-        }
-
-        public void ConvertListToPositions()
-        {
-            if (BoxesView != null)
-            {
-                Data.PRABoxes = new BindingList<BindingList<BindingList<decimal>>>();
-
-                foreach (var box in BoxesView)
-                {
-                    var halfExtents = new BindingList<decimal>
-                    {
-                        Convert.ToDecimal(box.HalfExtents.X),
-                        Convert.ToDecimal(box.HalfExtents.Y),
-                        Convert.ToDecimal(box.HalfExtents.Z)
-                    };
-
-                    var orientation = new BindingList<decimal>
-                    {
-                        Convert.ToDecimal(box.Orientation.X),
-                        Convert.ToDecimal(box.Orientation.Y),
-                        Convert.ToDecimal(box.Orientation.Z)
-                    };
-
-                    var position = new BindingList<decimal>
-                    {
-                        Convert.ToDecimal(box.Position.X),
-                        Convert.ToDecimal(box.Position.Y),
-                        Convert.ToDecimal(box.Position.Z)
-                    };
-
-                    Data.PRABoxes.Add(new BindingList<BindingList<decimal>> { halfExtents, orientation, position });
-                }
-            }
-            else
-            {
-                Data.PRABoxes = null;
-            }
-
-            if (SafePositionsView != null)
-            {
-                Data.SafePositions3D = new BindingList<BindingList<decimal>>();
-                foreach (var safePosition in SafePositionsView)
-                {
-                    Data.SafePositions3D.Add(new BindingList<decimal>(safePosition.Position.getDecimalArray()));
-                }
-            }
-            else
-            {
-                Data.SafePositions3D = null;
-            }
         }
 
         public PlayerRestrictedFile Clone()
@@ -219,8 +122,6 @@ namespace Day2eEditor
                 ToDelete = ToDelete,
                 ModFolder = ModFolder,
                 Data = Data.Clone(),
-                BoxesView = new BindingList<PRABoxes>(BoxesView?.Select(x => x.Clone()).ToList() ?? new List<PRABoxes>()),
-                SafePositionsView = new BindingList<PRASafePosition>(SafePositionsView?.Select(x => x.Clone()).ToList() ?? new List<PRASafePosition>())
             };
         }
 
@@ -234,51 +135,32 @@ namespace Day2eEditor
                 string.Equals(_path, other._path, StringComparison.OrdinalIgnoreCase) &&
                 string.Equals(ModFolder, other.ModFolder, StringComparison.OrdinalIgnoreCase) &&
                 ToDelete == other.ToDelete &&
-                Equals(Data, other.Data) &&
-                ListEqual(BoxesView, other.BoxesView) &&
-                ListEqual(SafePositionsView, other.SafePositionsView);
+                Equals(Data, other.Data);
         }
 
         public override bool Equals(object? obj) => Equals(obj as PlayerRestrictedFile);
 
-        private static bool ListEqual<T>(IList<T>? a, IList<T>? b)
+        internal IEnumerable<string> FixMissingOrInvalidFields()
         {
-            if (ReferenceEquals(a, b)) return true;
-            if (a is null || b is null) return false;
-            if (a.Count != b.Count) return false;
+            var fixes = new List<string>();
 
-            for (int i = 0; i < a.Count; i++)
-            {
-                if (!Equals(a[i], b[i]))
-                    return false;
-            }
-
-            return true;
+            return fixes;
         }
     }
 
     public class PlayerRestrictedData : IDeepCloneable<PlayerRestrictedData>, IEquatable<PlayerRestrictedData>
     {
         public string areaName { get; set; } = string.Empty;
-        public BindingList<BindingList<BindingList<decimal>>>? PRABoxes { get; set; }
-        public BindingList<BindingList<decimal>>? SafePositions3D { get; set; }
+        public BindingList<PRABoxes>? PRABoxes { get; set; }
+        public BindingList<Vec3>? SafePositions3D { get; set; }
 
         public PlayerRestrictedData Clone()
         {
             return new PlayerRestrictedData
             {
                 areaName = areaName,
-                PRABoxes = PRABoxes == null
-                    ? null
-                    : new BindingList<BindingList<BindingList<decimal>>>(
-                        PRABoxes.Select(box =>
-                            new BindingList<BindingList<decimal>>(
-                                box.Select(inner => new BindingList<decimal>(inner.ToList())).ToList()
-                            )).ToList()),
-                SafePositions3D = SafePositions3D == null
-                    ? null
-                    : new BindingList<BindingList<decimal>>(
-                        SafePositions3D.Select(x => new BindingList<decimal>(x.ToList())).ToList())
+                PRABoxes = new BindingList<PRABoxes>(PRABoxes?.Select(x => x.Clone()).ToList() ?? new List<PRABoxes>()),
+                SafePositions3D = new BindingList<Vec3>(SafePositions3D?.Select(x => x.Clone()).ToList() ?? new List<Vec3>())
             };
         }
 
@@ -288,45 +170,12 @@ namespace Day2eEditor
             if (ReferenceEquals(this, other)) return true;
 
             return areaName == other.areaName &&
-                   NestedBoxesEqual(PRABoxes, other.PRABoxes) &&
-                   NestedListEqual(SafePositions3D, other.SafePositions3D);
+                   Helper.ListEquals(PRABoxes, other.PRABoxes) &&
+                   Helper.ListEquals(SafePositions3D, other.SafePositions3D);
         }
 
         public override bool Equals(object? obj) => Equals(obj as PlayerRestrictedData);
 
-        private static bool NestedBoxesEqual(
-            IList<BindingList<BindingList<decimal>>>? a,
-            IList<BindingList<BindingList<decimal>>>? b)
-        {
-            if (ReferenceEquals(a, b)) return true;
-            if (a is null || b is null) return false;
-            if (a.Count != b.Count) return false;
-
-            for (int i = 0; i < a.Count; i++)
-            {
-                if (!NestedListEqual(a[i], b[i]))
-                    return false;
-            }
-
-            return true;
-        }
-
-        private static bool NestedListEqual(
-            IList<BindingList<decimal>>? a,
-            IList<BindingList<decimal>>? b)
-        {
-            if (ReferenceEquals(a, b)) return true;
-            if (a is null || b is null) return false;
-            if (a.Count != b.Count) return false;
-
-            for (int i = 0; i < a.Count; i++)
-            {
-                if (!a[i].SequenceEqual(b[i]))
-                    return false;
-            }
-
-            return true;
-        }
     }
 
     public class PRABoxes : IDeepCloneable<PRABoxes>, IEquatable<PRABoxes>
@@ -356,28 +205,5 @@ namespace Day2eEditor
         }
 
         public override bool Equals(object? obj) => Equals(obj as PRABoxes);
-    }
-
-    public class PRASafePosition : IDeepCloneable<PRASafePosition>, IEquatable<PRASafePosition>
-    {
-        public Vec3 Position { get; set; } = new Vec3();
-
-        public PRASafePosition Clone()
-        {
-            return new PRASafePosition
-            {
-                Position = Position?.Clone() ?? new Vec3()
-            };
-        }
-
-        public bool Equals(PRASafePosition? other)
-        {
-            if (other is null) return false;
-            if (ReferenceEquals(this, other)) return true;
-
-            return Equals(Position, other.Position);
-        }
-
-        public override bool Equals(object? obj) => Equals(obj as PRASafePosition);
     }
 }

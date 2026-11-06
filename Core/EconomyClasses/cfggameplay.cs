@@ -502,15 +502,15 @@ namespace Day2eEditor
             if (spawnGearPresetFiles == null) { spawnGearPresetFiles = new BindingList<string>(); fixes.Add("PlayerData.spawnGearPresetFiles was missing and has been set to an empty list."); }
             else { } // need to check each gearfile in the list); 
             
-            if (StaminaData == null) { StaminaData = new ITEM_StaminaData(); fixes.Add("PlayerData.StaminaData was missing and has been set to defaults."); }
+            if (StaminaData == null) { StaminaData = defaultPlayerData.StaminaData; fixes.Add("PlayerData.StaminaData was missing and has been set to defaults."); }
             else { fixes.AddRange(StaminaData.FixMissingOrInvalidFields()); }
-            if (ShockHandlingData == null) { ShockHandlingData = new ITEM_ShockHandlingData(); fixes.Add("PlayerData.ShockHandlingData was missing and has been set to defaults."); }
+            if (ShockHandlingData == null) { ShockHandlingData = defaultPlayerData.ShockHandlingData; fixes.Add("PlayerData.ShockHandlingData was missing and has been set to defaults."); }
             else { fixes.AddRange(ShockHandlingData.FixMissingOrInvalidFields()); }
-            if (MovementData == null) { MovementData = new ITEM_MovementData(); fixes.Add("PlayerData.MovementData was missing and has been set to defaults."); }
+            if (MovementData == null) { MovementData = defaultPlayerData.MovementData; fixes.Add("PlayerData.MovementData was missing and has been set to defaults."); }
             else { fixes.AddRange(MovementData.FixMissingOrInvalidFields()); }
-            if (DrowningData == null) { DrowningData = new ITEM_DrowningData(); fixes.Add("PlayerData.DrowningData was missing and has been set to defaults."); }
+            if (DrowningData == null) { DrowningData = defaultPlayerData.DrowningData; fixes.Add("PlayerData.DrowningData was missing and has been set to defaults."); }
             else { fixes.AddRange(DrowningData.FixMissingOrInvalidFields()); }
-            if (WeaponObstructionData == null) { WeaponObstructionData = new ITEM_WeaponObstructionData(); fixes.Add("PlayerData.WeaponObstructionData was missing and has been set to defaults."); }
+            if (WeaponObstructionData == null) { WeaponObstructionData = defaultPlayerData.WeaponObstructionData; fixes.Add("PlayerData.WeaponObstructionData was missing and has been set to defaults."); }
             else { fixes.AddRange(WeaponObstructionData.FixMissingOrInvalidFields()); }
 
             return fixes;
@@ -1369,7 +1369,7 @@ namespace Day2eEditor
                 fixes.Add("UIData.use3DMap was missing and has been set to defaults.");
             }
 
-            if (HitIndicationData == null) { HitIndicationData = ITEM_HitIndicationData.createDefaultData(); fixes.Add("UIData.HitIndicationData was missing and has been set to defaults."); }
+            if (HitIndicationData == null) { HitIndicationData = defaultUiData.HitIndicationData; fixes.Add("UIData.HitIndicationData was missing and has been set to defaults."); }
             else { fixes.AddRange(HitIndicationData.FixMissingOrInvalidFields()); }
 
             return fixes;

@@ -8,6 +8,7 @@ using System.Text.Encodings.Web;
 using System.Text.Json;
 using System.Text.Json.Serialization;
 using System.Text.RegularExpressions;
+using System.Windows.Forms;
 using static FileService;
 using static System.ComponentModel.Design.ObjectSelectorEditor;
 using static System.Runtime.InteropServices.JavaScript.JSType;
@@ -203,14 +204,14 @@ namespace EconomyPlugin
                     SetupPRABoxMap(PRABoxes, node);
                     _mapControl.EnsureVisible(new PointF((float)PRABoxes.Position.X, (float)PRABoxes.Position.Z));
                 },
-                [typeof(PRASafePosition)] = (node, selected) =>
-                {
-                    PRASafePosition PRASafePosition = node.Tag as PRASafePosition;
-                    _mapOverlayPanel.Visible = true;
-                    ShowHandler<IUIHandler>(null, null, null, selected);
-                    SetupPRASafePosMap(PRASafePosition, node);
-                    _mapControl.EnsureVisible(new PointF((float)PRASafePosition.Position.X, (float)PRASafePosition.Position.Z));
-                },
+                //[typeof(PRASafePosition)] = (node, selected) =>
+                //{
+                //    PRASafePosition PRASafePosition = node.Tag as PRASafePosition;
+                //    _mapOverlayPanel.Visible = true;
+                //    ShowHandler<IUIHandler>(null, null, null, selected);
+                //    SetupPRASafePosMap(PRASafePosition, node);
+                //    _mapControl.EnsureVisible(new PointF((float)PRASafePosition.Position.X, (float)PRASafePosition.Position.Z));
+                //},
                 [typeof(Areas)] = (node, selected) =>
                 {
                     Areas area = node.Tag as Areas;
@@ -321,9 +322,21 @@ namespace EconomyPlugin
                 // Vector / Areas
                 [typeof(Vec3)] = (node, selected) =>
                 {
-                    var parent = node.FindParentOfType<PlayerRestrictedFile>();
-                    if (parent != null)
-                        ShowHandler(new Vector3Control(), typeof(PlayerRestrictedFile), node.Tag as Vec3, selected);
+                    if (node.Parent.Tag is PRABoxes PRABoxes)
+                    {
+                        Vec3 boxthingy = node.Tag as Vec3;
+                        var control = new Vector3Control();
+                        control.PositionChanged += (updatedPos) =>
+                        {
+                            _mapControl.ClearDrawables();
+                            DrawPRABoxesPOsitions(node.Parent.Parent.Tag as PlayerRestrictedFile);
+                        };
+                        if (PRABoxes != null)
+                            ShowHandler(new Vector3Control(), typeof(PlayerRestrictedFile), boxthingy, selected);
+                        _mapOverlayPanel.Visible = true;
+                        SetupPRABoxMap(PRABoxes, node);
+                        _mapControl.EnsureVisible(new PointF((float)PRABoxes.Position.X, (float)PRABoxes.Position.Z));
+                    }
                 },
                 [typeof(Data)] = (node, selected) =>
                     ShowHandler<IUIHandler>(new cfgeffectAreaDataControl(), typeof(CfgeffectareaConfig), node.Tag as Data, selected),
@@ -763,12 +776,12 @@ namespace EconomyPlugin
                     PlayerRestrictedAreaCM.Items.AddRange(removePRASelectedToolStripMenuItem);
                     PlayerRestrictedAreaCM.Show(Cursor.Position);
                 },
-                [typeof(PRASafePosition)] = node =>
-                {
-                    PlayerRestrictedAreaCM.Items.Clear();
-                    PlayerRestrictedAreaCM.Items.AddRange(removePRASelectedToolStripMenuItem);
-                    PlayerRestrictedAreaCM.Show(Cursor.Position);
-                },
+                //[typeof(Vec3)] = node =>
+                //{
+                //    PlayerRestrictedAreaCM.Items.Clear();
+                //    PlayerRestrictedAreaCM.Items.AddRange(removePRASelectedToolStripMenuItem);
+                //    PlayerRestrictedAreaCM.Show(Cursor.Position);
+                //},
                 [typeof(PlayerRestrictedFile)] = node =>
                 {
                     PlayerRestrictedAreaCM.Items.Clear();
@@ -1041,7 +1054,13 @@ namespace EconomyPlugin
                     UndergoundCFGCM.Items.Clear();
                     UndergoundCFGCM.Items.Add(RemoveNewParamToolStripMenuItem);
                     UndergoundCFGCM.Show(Cursor.Position);
-                }
+                },
+                ["PRASafePosition"] = node =>
+                {
+                    PlayerRestrictedAreaCM.Items.Clear();
+                    PlayerRestrictedAreaCM.Items.AddRange(removePRASelectedToolStripMenuItem);
+                    PlayerRestrictedAreaCM.Show(Cursor.Position);
+                },
             };
         }
         public bool NodeHasChildOfType<T>(TreeNode node)
@@ -1670,9 +1689,9 @@ namespace EconomyPlugin
             {
                 Tag = "PRABoxes"
             };
-            for (int i = 0; i < playerRestrictedFiles.BoxesView.Count; i++)
+            for (int i = 0; i < playerRestrictedFiles.Data.PRABoxes.Count; i++)
             {
-                var box = playerRestrictedFiles.BoxesView[i];
+                var box = playerRestrictedFiles.Data.PRABoxes[i];
                 praBoxesNode.Nodes.Add(CreatePRABoxesNodes(i, box));
             }
             TreeNode safePositionsNode = new TreeNode("SafePositions3D")
@@ -1680,9 +1699,9 @@ namespace EconomyPlugin
                 Tag = "PRASafePositions3D"
             };
 
-            for (int i = 0; i < playerRestrictedFiles.SafePositionsView.Count; i++)
+            for (int i = 0; i < playerRestrictedFiles.Data.SafePositions3D.Count; i++)
             {
-                var PRASafePosition = playerRestrictedFiles.SafePositionsView[i];
+                var PRASafePosition = playerRestrictedFiles.Data.SafePositions3D[i];
                 safePositionsNode.Nodes.Add(CreatePRASafePositionNodes(PRASafePosition, i));
             }
 
@@ -1690,12 +1709,12 @@ namespace EconomyPlugin
             areaNode.Nodes.Add(safePositionsNode);
             return areaNode;
         }
-        private static TreeNode CreatePRASafePositionNodes(PRASafePosition PRASafePosition, int i)
+        private static TreeNode CreatePRASafePositionNodes(Vec3 PRASafePosition, int i)
         {
 
-            TreeNode posNode = new TreeNode($"Position {i + 1}: {PRASafePosition.Position.GetString()}")
+            TreeNode posNode = new TreeNode($"Position {i + 1}: {PRASafePosition.GetString()}")
             {
-                Tag = PRASafePosition
+                Tag = "PRASafePosition"
             };
             return posNode;
         }
@@ -3356,7 +3375,7 @@ namespace EconomyPlugin
                     DrawPRABoxesPOsitions(files);
             });
         }
-        private void SetupPRASafePosMap(PRASafePosition safe, TreeNode node)
+        private void SetupPRASafePosMap(Vec3 safe, TreeNode node)
         {
             SetupMap(() =>
             {
@@ -3516,7 +3535,7 @@ namespace EconomyPlugin
         private void DrawPRABoxesPOsitions(PlayerRestrictedFile PlayerRestrictedFiles)
         {
             TogglePlacementMode(PRABoxescopy);
-            foreach (PRABoxes pos in PlayerRestrictedFiles.BoxesView)
+            foreach (PRABoxes pos in PlayerRestrictedFiles.Data.PRABoxes)
             {
                 if (_selectedRPABox == pos)
                 {
@@ -3540,11 +3559,11 @@ namespace EconomyPlugin
         private void DrawEffectPRASafePositions(PlayerRestrictedFile PlayerRestrictedFiles)
         {
             TogglePlacementMode(PRASafePositioncopy);
-            foreach (PRASafePosition safeposition in PlayerRestrictedFiles.SafePositionsView)
+            foreach (Vec3 safeposition in PlayerRestrictedFiles.Data.SafePositions3D)
             {
                 if (_selectedRPASafePosition == safeposition)
                 {
-                    var marker = new MarkerDrawable(new PointF(safeposition.Position.X, safeposition.Position.Z), _mapControl.MapSize)
+                    var marker = new MarkerDrawable(new PointF(safeposition.X, safeposition.Z), _mapControl.MapSize)
                     {
                         Color = Color.LimeGreen,
                         Radius = 8,
@@ -3554,7 +3573,7 @@ namespace EconomyPlugin
                 }
                 else
                 {
-                    var marker = new MarkerDrawable(new PointF(safeposition.Position.X, safeposition.Position.Z), _mapControl.MapSize)
+                    var marker = new MarkerDrawable(new PointF(safeposition.X, safeposition.Z), _mapControl.MapSize)
                     {
                         Color = Color.Red,
                         Radius = 8,
@@ -3729,7 +3748,7 @@ namespace EconomyPlugin
         // MapViewer clicks
         private eventposdefEventPos _selectedEventPos;
         private cfgeffectareaSafePosition _selectedSafePosition;
-        private PRASafePosition _selectedRPASafePosition;
+        private Vec3 _selectedRPASafePosition;
         private playerspawnpointsGroupPos _selectedSpawnpointPosition;
         private Areas _selectedeffectarea;
         private PRABoxes _selectedRPABox;
@@ -4002,16 +4021,12 @@ namespace EconomyPlugin
                 }
 
                 PlayerRestrictedFile currentPlayerRestrictedFiles = currentTreeNode.FindParentOfType<PlayerRestrictedFile>();
-                PRASafePosition newsafeposition = new PRASafePosition()
-                {
-                    Position = newpos
-                };
 
-                currentPlayerRestrictedFiles.SafePositionsView.Add(newsafeposition);
+                currentPlayerRestrictedFiles.Data.SafePositions3D.Add(newpos);
 
-                TreeNode tn = new TreeNode($"Position {currentTreeNode.Parent.Nodes.Count + 1}: {newsafeposition.Position.GetString()}")
+                TreeNode tn = new TreeNode($"Position {currentTreeNode.Parent.Nodes.Count + 1}: {newpos.GetString()}")
                 {
-                    Tag = newsafeposition
+                    Tag = newpos
                 };
                 currentTreeNode.Parent.Nodes.Add(tn);
                 EconomyTV.SelectedNode = tn;
@@ -4020,7 +4035,7 @@ namespace EconomyPlugin
 
             TreeNode parentNode = currentTreeNode.Parent;
 
-            PRASafePosition closestPos = null;
+            Vec3 closestPos = null;
             double closestDistance = double.MaxValue;
 
             PointF clickScreen = _mapControl.MapToScreen(e.MapCoordinates);
@@ -4028,10 +4043,10 @@ namespace EconomyPlugin
             // Loop through all child nodes of the parent
             foreach (TreeNode child in parentNode.Nodes)
             {
-                if (child.Tag is PRASafePosition safeposition)
+                if (child.Tag is Vec3 safeposition)
                 {
                     // Node position in screen space
-                    PointF posScreen = _mapControl.MapToScreen(new PointF(safeposition.Position.X, safeposition.Position.Z));
+                    PointF posScreen = _mapControl.MapToScreen(new PointF(safeposition.X, safeposition.Z));
 
                     double dx = clickScreen.X - posScreen.X;
                     double dy = clickScreen.Y - posScreen.Y;
@@ -4065,8 +4080,8 @@ namespace EconomyPlugin
         {
             if (_selectedRPASafePosition == null) return;
 
-            _selectedRPASafePosition.Position.X = e.MapCoordinates.X;
-            _selectedRPASafePosition.Position.Z = e.MapCoordinates.Y;
+            _selectedRPASafePosition.X = e.MapCoordinates.X;
+            _selectedRPASafePosition.Z = e.MapCoordinates.Y;
 
             _mapControl.ClearDrawables();
 
@@ -4098,8 +4113,8 @@ namespace EconomyPlugin
                     Orientation = new Vec3(0m, 0m, 0m),
                     Position = newpos
                 };
-                currentPlayerRestrictedFiles.BoxesView.Add(newbox);
-                TreeNode tn = CreatePRABoxesNodes(currentPlayerRestrictedFiles.BoxesView.Count() - 1, newbox);
+                currentPlayerRestrictedFiles.Data.PRABoxes.Add(newbox);
+                TreeNode tn = CreatePRABoxesNodes(currentPlayerRestrictedFiles.Data.PRABoxes.Count() - 1, newbox);
                 currentTreeNode.Parent.Nodes.Add(tn);
                 EconomyTV.SelectedNode = tn;
                 return;
@@ -4160,6 +4175,11 @@ namespace EconomyPlugin
 
             PlayerRestrictedFile PlayerRestrictedFiles = currentTreeNode.FindParentOfType<PlayerRestrictedFile>();
             DrawPRABoxesPOsitions(PlayerRestrictedFiles);
+
+            TreeNode parent = currentTreeNode.FindParentNodeOfType<PRABoxes>();
+            parent.Nodes[2].Text = "Position: [" + string.Join(", ", _selectedRPABox.Position) + "]";
+            ShowHandler(new Vector3Control(), typeof(PlayerRestrictedFile), _selectedRPABox, new List<TreeNode>() { currentTreeNode });
+
         }
         private void MapControl_PlayerSpawnSingleclicked(object? sender, MapClickEventArgs e)
         {
@@ -4299,6 +4319,7 @@ namespace EconomyPlugin
             playerspawnpointssection playerspawnpointssection = currentTreeNode.FindParentOfType<playerspawnpointssection>();
             DrawPlayerSpawnPointPositions(playerspawnpointssection);
             currentTreeNode.Text = _selectedSpawnpointPosition.ToString();
+            
         }
         private void MapControl_MapGroupPosSingleclicked(object? sender, MapClickEventArgs e)
         {
@@ -4663,7 +4684,7 @@ namespace EconomyPlugin
                     button5.BackColor = Color.FromArgb(60, 63, 65);
                 }
             }
-            else if (currentTreeNode.Tag is PRASafePosition PRASafePosition)
+            else if (currentTreeNode.Tag is Vec3 PRASafePosition)
             {
                 if (PRASafePositioncopy == false)
                 {
@@ -4740,16 +4761,16 @@ namespace EconomyPlugin
 
                 currentTreeNode.Parent.Nodes.Remove(currentTreeNode);
             }
-            else if (currentTreeNode.Tag is PRASafePosition PRASafePosition)
+            else if (currentTreeNode.Tag is Vec3 PRASafePosition)
             {
                 PlayerRestrictedFile currentPlayerRestrictedFiles = currentTreeNode.FindParentOfType<PlayerRestrictedFile>();
-                currentPlayerRestrictedFiles.SafePositionsView.Remove(PRASafePosition);
+                currentPlayerRestrictedFiles.Data.SafePositions3D.Remove(PRASafePosition);
                 currentTreeNode.Parent.Nodes.Remove(currentTreeNode);
             }
             else if (currentTreeNode.Tag is PRABoxes PRABoxes)
             {
                 PlayerRestrictedFile currentPlayerRestrictedFiles = currentTreeNode.FindParentOfType<PlayerRestrictedFile>();
-                currentPlayerRestrictedFiles.BoxesView.Remove(PRABoxes);
+                currentPlayerRestrictedFiles.Data.PRABoxes.Remove(PRABoxes);
                 currentTreeNode.Parent.Nodes.Remove(currentTreeNode);
             }
         }
@@ -7005,11 +7026,11 @@ namespace EconomyPlugin
                 PlayerRestrictedFile newfile = new PlayerRestrictedFile(newPath)
                 {
                     ModFolder = newmodPath,
-                    BoxesView = new BindingList<PRABoxes>(),
-                    SafePositionsView = new BindingList<PRASafePosition>(),
                     Data = new PlayerRestrictedData()
                     {
                         areaName = frm.typesname,
+                        PRABoxes = new BindingList<PRABoxes>(),
+                        SafePositions3D = new BindingList<Vec3>()
                     }
                 };
                 bool added = _economyManager.CFGGameplayConfig.AddNewPlayerRestrictedAreaFile(newfile);
@@ -7032,30 +7053,27 @@ namespace EconomyPlugin
                 Orientation = new Vec3(0m, 0m, 0m),
                 Position = new Vec3((float)_projectManager.CurrentProject.MapSize / 2, 0, (float)_projectManager.CurrentProject.MapSize / 2)
             };
-            currentTreeNode.Nodes.Add(CreatePRABoxesNodes(currentPlayerRestrictedFiles.BoxesView.Count(), newbox));
-            currentPlayerRestrictedFiles.BoxesView.Add(newbox);
+            currentTreeNode.Nodes.Add(CreatePRABoxesNodes(currentPlayerRestrictedFiles.Data.PRABoxes.Count(), newbox));
+            currentPlayerRestrictedFiles.Data.PRABoxes.Add(newbox);
         }
         private void addNewPRASafePositionToolStripMenuItem_Click(object sender, EventArgs e)
         {
             PlayerRestrictedFile currentPlayerRestrictedFiles = currentTreeNode.FindParentOfType<PlayerRestrictedFile>();
-            PRASafePosition newsafeposition = new PRASafePosition()
-            {
-                Position = new Vec3((float)_projectManager.CurrentProject.MapSize / 2, 0, (float)_projectManager.CurrentProject.MapSize / 2)
-            };
-            currentTreeNode.Nodes.Add(CreatePRASafePositionNodes(newsafeposition, currentPlayerRestrictedFiles.SafePositionsView.Count()));
-            currentPlayerRestrictedFiles.SafePositionsView.Add(newsafeposition);
+            Vec3 newsafeposition = new Vec3((float)_projectManager.CurrentProject.MapSize / 2, 0, (float)_projectManager.CurrentProject.MapSize / 2);
+            currentTreeNode.Nodes.Add(CreatePRASafePositionNodes(newsafeposition, currentPlayerRestrictedFiles.Data.SafePositions3D.Count()));
+            currentPlayerRestrictedFiles.Data.SafePositions3D.Add(newsafeposition);
         }
         private void removePRASelectedToolStripMenuItem_Click(object sender, EventArgs e)
         {
             PlayerRestrictedFile currentPlayerRestrictedFiles = currentTreeNode.FindParentOfType<PlayerRestrictedFile>();
             if (currentTreeNode.Tag is PRABoxes prabox)
             {
-                currentPlayerRestrictedFiles.BoxesView.Remove(prabox);
+                currentPlayerRestrictedFiles.Data.PRABoxes.Remove(prabox);
                 currentTreeNode.Parent.Nodes.Remove(currentTreeNode);
             }
-            else if (currentTreeNode.Tag is PRASafePosition PRASafePosition)
+            else if (currentTreeNode.Tag is Vec3 PRASafePosition)
             {
-                currentPlayerRestrictedFiles.SafePositionsView.Remove(PRASafePosition);
+                currentPlayerRestrictedFiles.Data.SafePositions3D.Remove(PRASafePosition);
                 currentTreeNode.Parent.Nodes.Remove(currentTreeNode);
             }
             else if (currentTreeNode.Tag is PlayerRestrictedFile PlayerRestrictedFiles)

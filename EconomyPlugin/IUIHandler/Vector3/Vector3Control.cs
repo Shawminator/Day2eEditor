@@ -13,10 +13,12 @@ namespace EconomyPlugin
     /// </summary>
     public partial class Vector3Control : UserControl, IUIHandler
     {
+        public event Action<Vec3> PositionChanged;
         private Type _parentType;
         private Vec3 _data;
         private List<TreeNode> _nodes;
         private bool _suppressEvents;
+
 
         public Vector3Control()
         {
@@ -53,18 +55,21 @@ namespace EconomyPlugin
             if (_suppressEvents) return;
             _data.X = (float)POSXNUD.Value;
             UpdateTreeNodeText();
+            PositionChanged?.Invoke(_data);
         }
         private void POSYNUD_ValueChanged(object sender, EventArgs e)
         {
             if (_suppressEvents) return;
             _data.Y= (float)POSYNUD.Value;
             UpdateTreeNodeText();
+            PositionChanged?.Invoke(_data);
         }
         private void POSZNUD_ValueChanged(object sender, EventArgs e)
         {
             if (_suppressEvents) return;
             _data.Z = (float)POSZNUD.Value;
             UpdateTreeNodeText();
+            PositionChanged?.Invoke(_data);
         }
     }
 }

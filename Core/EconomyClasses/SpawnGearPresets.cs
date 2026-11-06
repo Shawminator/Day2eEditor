@@ -83,6 +83,10 @@ namespace Day2eEditor
                     AppServices.GetRequired<EconomyManager>().basePath);
             }
         }
+        protected override IEnumerable<string> ValidateItem(SpawnGearPresetFile Data)
+        {
+            return Data.FixMissingOrInvalidFields();
+        }
     }
 
     public class SpawnGearPresetFile : IDeepCloneable<SpawnGearPresetFile>, IEquatable<SpawnGearPresetFile>
@@ -130,6 +134,313 @@ namespace Day2eEditor
         }
 
         public override bool Equals(object? obj) => Equals(obj as SpawnGearPresetFile);
+
+        internal IEnumerable<string> FixMissingOrInvalidFields()
+        {
+            var fixes = new List<string>();
+
+            if (Data == null)
+            {
+                fixes.Add("Data was null and was recreated.");
+                Data = new SpawnGearPresetData();
+            }
+
+            ValidateData(Data, fixes);
+
+            return fixes;
+        }
+
+        private static void ValidateData(
+            SpawnGearPresetData data,
+            List<string> fixes)
+        {
+            if (string.IsNullOrWhiteSpace(data.name))
+            {
+                fixes.Add("SpawnGearPresetData.name was null or empty.");
+                data.name = "Give Me A Name";
+            }
+
+            if (data.spawnWeight < 0)
+            {
+                fixes.Add($"SpawnGearPresetData.spawnWeight was {data.spawnWeight} and reset to 1.");
+                data.spawnWeight = 1;
+            }
+
+            data.characterTypes ??= new BindingList<string>();
+            data.attachmentSlotItemSets ??= new BindingList<Attachmentslotitemset>();
+            data.discreteUnsortedItemSets ??= new BindingList<Discreteunsorteditemset>();
+
+            for (int i = data.characterTypes.Count - 1; i >= 0; i--)
+            {
+                if (string.IsNullOrWhiteSpace(data.characterTypes[i]))
+                {
+                    fixes.Add($"characterTypes[{i}] was null or empty and was removed.");
+                    data.characterTypes.RemoveAt(i);
+                }
+            }
+
+            for (int i = data.attachmentSlotItemSets.Count - 1; i >= 0; i--)
+            {
+                var item = data.attachmentSlotItemSets[i];
+
+                if (item == null)
+                {
+                    fixes.Add($"attachmentSlotItemSets[{i}] was null and was removed.");
+                    data.attachmentSlotItemSets.RemoveAt(i);
+                    continue;
+                }
+
+                ValidateAttachmentSlotItemSet(item, fixes, $"attachmentSlotItemSets[{i}]");
+            }
+
+            for (int i = data.discreteUnsortedItemSets.Count - 1; i >= 0; i--)
+            {
+                var item = data.discreteUnsortedItemSets[i];
+
+                if (item == null)
+                {
+                    fixes.Add($"discreteUnsortedItemSets[{i}] was null and was removed.");
+                    data.discreteUnsortedItemSets.RemoveAt(i);
+                    continue;
+                }
+
+                ValidateDiscreteUnsortedItemSet(item, fixes, $"discreteUnsortedItemSets[{i}]");
+            }
+        }
+
+        private static void ValidateAttachmentSlotItemSet(
+            Attachmentslotitemset item,
+            List<string> fixes,
+            string path)
+        {
+            if (string.IsNullOrWhiteSpace(item.slotName))
+            {
+                fixes.Add($"{path}.slotName was null or empty.");
+                item.slotName = string.Empty;
+            }
+
+            item.discreteItemSets ??= new BindingList<Discreteitemset>();
+
+            for (int i = item.discreteItemSets.Count - 1; i >= 0; i--)
+            {
+                var child = item.discreteItemSets[i];
+
+                if (child == null)
+                {
+                    fixes.Add($"{path}.discreteItemSets[{i}] was null and was removed.");
+                    item.discreteItemSets.RemoveAt(i);
+                    continue;
+                }
+
+                if (string.IsNullOrWhiteSpace(child.itemType))
+                {
+                    fixes.Add($"{path}.discreteItemSets[{i}] had an empty itemType and was removed.");
+                    item.discreteItemSets.RemoveAt(i);
+                    continue;
+                }
+
+                ValidateDiscreteItemSet(
+                    child,
+                    fixes,
+                    $"{path}.discreteItemSets[{i}]");
+            }
+        }
+
+        private static void ValidateDiscreteItemSet(
+            Discreteitemset item,
+            List<string> fixes,
+            string path)
+        {
+            if (string.IsNullOrWhiteSpace(item.itemType))
+            {
+                fixes.Add($"{path}.itemType was null or empty.");
+                item.itemType = string.Empty;
+            }
+
+            if (item.spawnWeight < 0)
+            {
+                fixes.Add($"{path}.spawnWeight was {item.spawnWeight} and reset to 0.");
+                item.spawnWeight = 0;
+            }
+
+            if (item.quickBarSlot < -1 || item.quickBarSlot > 9)
+            {
+                fixes.Add($"{path}.quickBarSlot was {item.quickBarSlot} and reset to -1.");
+                item.quickBarSlot = -1;
+            }
+
+            item.attributes ??= new Attributes();
+            item.complexChildrenTypes ??= new BindingList<Complexchildrentype>();
+            item.simpleChildrenTypes ??= new BindingList<string>();
+
+            ValidateAttributes(item.attributes, fixes, $"{path}.attributes");
+
+            for (int i = item.simpleChildrenTypes.Count - 1; i >= 0; i--)
+            {
+                if (string.IsNullOrWhiteSpace(item.simpleChildrenTypes[i]))
+                {
+                    fixes.Add($"{path}.simpleChildrenTypes[{i}] was null or empty and was removed.");
+                    item.simpleChildrenTypes.RemoveAt(i);
+                }
+            }
+
+            for (int i = item.complexChildrenTypes.Count - 1; i >= 0; i--)
+            {
+                var child = item.complexChildrenTypes[i];
+
+                if (child == null)
+                {
+                    fixes.Add($"{path}.complexChildrenTypes[{i}] was null and removed.");
+                    item.complexChildrenTypes.RemoveAt(i);
+                    continue;
+                }
+
+                ValidateComplexChildrenType(
+                    child,
+                    fixes,
+                    $"{path}.complexChildrenTypes[{i}]");
+            }
+        }
+
+        private static void ValidateComplexChildrenType(
+            Complexchildrentype item,
+            List<string> fixes,
+            string path)
+        {
+            if (string.IsNullOrWhiteSpace(item.itemType))
+            {
+                fixes.Add($"{path}.itemType was null or empty.");
+                item.itemType = string.Empty;
+            }
+
+            if (item.quickBarSlot < -1 || item.quickBarSlot > 9)
+            {
+                fixes.Add($"{path}.quickBarSlot was {item.quickBarSlot} and reset to -1.");
+                item.quickBarSlot = -1;
+            }
+
+            item.attributes ??= new Attributes();
+            item.simpleChildrenTypes ??= new BindingList<string>();
+
+            ValidateAttributes(item.attributes, fixes, $"{path}.attributes");
+
+            for (int i = item.simpleChildrenTypes.Count - 1; i >= 0; i--)
+            {
+                if (string.IsNullOrWhiteSpace(item.simpleChildrenTypes[i]))
+                {
+                    fixes.Add($"{path}.simpleChildrenTypes[{i}] was null or empty and was removed.");
+                    item.simpleChildrenTypes.RemoveAt(i);
+                }
+            }
+        }
+
+        private static void ValidateDiscreteUnsortedItemSet(
+            Discreteunsorteditemset item,
+            List<string> fixes,
+            string path)
+        {
+            if (string.IsNullOrWhiteSpace(item.name))
+            {
+                fixes.Add($"{path}.name was null or empty.");
+                item.name = string.Empty;
+            }
+
+            if (item.spawnWeight < 0)
+            {
+                fixes.Add($"{path}.spawnWeight was {item.spawnWeight} and reset to 0.");
+                item.spawnWeight = 0;
+            }
+
+            item.attributes ??= new Attributes();
+            item.complexChildrenTypes ??= new BindingList<Complexchildrentype>();
+            item.simpleChildrenTypes ??= new BindingList<string>();
+
+            ValidateAttributes(item.attributes, fixes, $"{path}.attributes");
+
+            for (int i = 0; i < item.simpleChildrenTypes.Count; i++)
+            {
+                if (item.simpleChildrenTypes[i] == null)
+                {
+                    fixes.Add($"{path}.simpleChildrenTypes[{i}] was null.");
+                    item.simpleChildrenTypes[i] = string.Empty;
+                }
+            }
+
+            for (int i = item.complexChildrenTypes.Count - 1; i >= 0; i--)
+            {
+                var child = item.complexChildrenTypes[i];
+
+                if (child == null)
+                {
+                    fixes.Add($"{path}.complexChildrenTypes[{i}] was null and removed.");
+                    item.complexChildrenTypes.RemoveAt(i);
+                    continue;
+                }
+
+                ValidateComplexChildrenType(
+                    child,
+                    fixes,
+                    $"{path}.complexChildrenTypes[{i}]");
+            }
+        }
+
+        private static void ValidateAttributes(
+            Attributes attributes,
+            List<string> fixes,
+            string path)
+        {
+            if (attributes.healthMin < 0)
+            {
+                fixes.Add($"{path}.healthMin was below 0 and reset to 0.");
+                attributes.healthMin = 0;
+            }
+
+            if (attributes.healthMin > 1)
+            {
+                fixes.Add($"{path}.healthMin was above 1 and reset to 1.");
+                attributes.healthMin = 1;
+            }
+
+            if (attributes.healthMax < 0)
+            {
+                fixes.Add($"{path}.healthMax was below 0 and reset to 0.");
+                attributes.healthMax = 0;
+            }
+
+            if (attributes.healthMax > 1)
+            {
+                fixes.Add($"{path}.healthMax was above 1 and reset to 1.");
+                attributes.healthMax = 1;
+            }
+
+            if (attributes.healthMin > attributes.healthMax)
+            {
+                fixes.Add($"{path}.healthMin exceeded healthMax and values were swapped.");
+
+                (attributes.healthMin, attributes.healthMax) =
+                    (attributes.healthMax, attributes.healthMin);
+            }
+
+            if (attributes.quantityMin < 0)
+            {
+                fixes.Add($"{path}.quantityMin was below 0 and reset to 0.");
+                attributes.quantityMin = 0;
+            }
+
+            if (attributes.quantityMax < 0)
+            {
+                fixes.Add($"{path}.quantityMax was below 0 and reset to 0.");
+                attributes.quantityMax = 0;
+            }
+
+            if (attributes.quantityMin > attributes.quantityMax)
+            {
+                fixes.Add($"{path}.quantityMin exceeded quantityMax and values were swapped.");
+
+                (attributes.quantityMin, attributes.quantityMax) =
+                    (attributes.quantityMax, attributes.quantityMin);
+            }
+        }
     }
 
     public class SpawnGearPresetData : IHasSpawnWeight, IHasSpawnName, IDeepCloneable<SpawnGearPresetData>, IEquatable<SpawnGearPresetData>

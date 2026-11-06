@@ -1,4 +1,5 @@
 ﻿using Day2eEditor;
+using System.ComponentModel;
 using System.Text.Encodings.Web;
 using System.Text.Json;
 using System.Text.Json.Serialization;
@@ -59,6 +60,64 @@ public class FileService
             return false;
         }
     }
+    public class PRABoxesBindingListConverter : JsonConverter<BindingList<PRABoxes>>
+    {
+        public override BindingList<PRABoxes> Read(ref Utf8JsonReader reader, Type typeToConvert,JsonSerializerOptions options)
+        {
+            var result = new BindingList<PRABoxes>();
+
+            if (reader.TokenType != JsonTokenType.StartArray)
+                throw new JsonException("Expected PRABoxes array.");
+
+            while (reader.Read())
+            {
+                if (reader.TokenType == JsonTokenType.EndArray)
+                    return result;
+
+                // Read one PRABox entry
+                if (reader.TokenType != JsonTokenType.StartArray)
+                    throw new JsonException("Expected PRABox entry.");
+
+                reader.Read();
+                var halfExtents = JsonSerializer.Deserialize<Vec3>(ref reader, options);
+
+                reader.Read();
+                var orientation = JsonSerializer.Deserialize<Vec3>(ref reader, options);
+
+                reader.Read();
+                var position = JsonSerializer.Deserialize<Vec3>(ref reader, options);
+
+                reader.Read(); // consume EndArray
+
+                result.Add(new PRABoxes
+                {
+                    HalfExtents = halfExtents ?? new Vec3(),
+                    Orientation = orientation ?? new Vec3(),
+                    Position = position ?? new Vec3()
+                });
+            }
+
+            throw new JsonException("Unexpected end of file.");
+        }
+
+        public override void Write( Utf8JsonWriter writer, BindingList<PRABoxes> value, JsonSerializerOptions options)
+        {
+            writer.WriteStartArray();
+
+            foreach (var box in value)
+            {
+                writer.WriteStartArray();
+
+                JsonSerializer.Serialize(writer, box.HalfExtents, options);
+                JsonSerializer.Serialize(writer, box.Orientation, options);
+                JsonSerializer.Serialize(writer, box.Position, options);
+
+                writer.WriteEndArray();
+            }
+
+            writer.WriteEndArray();
+        }
+    }
     public class Vec3Converter : JsonConverter<Vec3>
     {
         public override Vec3 Read(ref Utf8JsonReader reader, Type typeToConvert, JsonSerializerOptions options)
@@ -94,12 +153,13 @@ public class FileService
         DefaultIgnoreCondition = JsonIgnoreCondition.WhenWritingNull,
         Encoder = JavaScriptEncoder.UnsafeRelaxedJsonEscaping
     };
-    private JsonSerializerOptions BuildOptions(bool useBool, bool useVec)
+    private JsonSerializerOptions BuildOptions(bool useBool, bool useVec, bool usepra)
     {
         var options = new JsonSerializerOptions(_defaultOptions);
 
         if (useBool) options.Converters.Add(new BoolConverter());
         if (useVec) options.Converters.Add(new Vec3Converter());
+        if (usepra) options.Converters.Add(new PRABoxesBindingListConverter());
 
         return options;
     }
@@ -109,7 +169,8 @@ public class FileService
         Action<Exception>? onError = null,
         string configName = "Configuration",
         bool useBoolConvertor = false,
-        bool useVecConvertor = false
+        bool useVecConvertor = false,
+        bool usePraBoxConvertor = false
     )
     {
         if (File.Exists(path))
@@ -117,7 +178,7 @@ public class FileService
             Console.Write($"[Load] Loading {configName} ({Path.GetFileName(path)})... ");
             try
             {
-                var options = BuildOptions(useBoolConvertor, useVecConvertor);
+                var options = BuildOptions(useBoolConvertor, useVecConvertor, usePraBoxConvertor);
                 T? data = JsonSerializer.Deserialize<T>(File.ReadAllText(path), options);
 
                 if (data == null)
@@ -156,6 +217,7 @@ public class FileService
         string configName = "Configuration",
         bool useBoolConvertor = false,
         bool useVecConvertor = false,
+        bool usePraBoxConvertor = false,
         Type? targetType = null
     )
     {
@@ -164,7 +226,7 @@ public class FileService
             Console.Write($"[Load] Loading {configName} ({Path.GetFileName(path)})... ");
             try
             {
-                var options = BuildOptions(useBoolConvertor, useVecConvertor);
+                var options = BuildOptions(useBoolConvertor, useVecConvertor, usePraBoxConvertor);
 
                 object? data = JsonSerializer.Deserialize(
                     File.ReadAllText(path),
@@ -201,9 +263,9 @@ public class FileService
         }
     }
 
-    public void SaveJson<T>(string path, T data, bool useBoolConvertor = false, bool useVecConvertor = false, bool writenull = false)
+    public void SaveJson<T>(string path, T data, bool useBoolConvertor = false, bool useVecConvertor = false, bool usePraBoxConvertor = false, bool writenull = false)
     {
-        var options = BuildOptions(useBoolConvertor, useVecConvertor);
+        var options = BuildOptions(useBoolConvertor, useVecConvertor, usePraBoxConvertor);
         if(writenull == true)
         {
             options.DefaultIgnoreCondition = JsonIgnoreCondition.Never;
