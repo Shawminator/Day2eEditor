@@ -329,10 +329,10 @@ namespace EconomyPlugin
                         control.PositionChanged += (updatedPos) =>
                         {
                             _mapControl.ClearDrawables();
-                            DrawPRABoxesPOsitions(node.Parent.Parent.Tag as PlayerRestrictedFile);
+                            DrawPRABoxesPOsitions(node.Parent.Parent.Parent.Tag as PlayerRestrictedFile);
                         };
                         if (PRABoxes != null)
-                            ShowHandler(new Vector3Control(), typeof(PlayerRestrictedFile), boxthingy, selected);
+                            ShowHandler(control, typeof(PlayerRestrictedFile), boxthingy, selected);
                         _mapOverlayPanel.Visible = true;
                         SetupPRABoxMap(PRABoxes, node);
                         _mapControl.EnsureVisible(new PointF((float)PRABoxes.Position.X, (float)PRABoxes.Position.Z));
