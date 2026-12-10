@@ -37,6 +37,7 @@ namespace Day2eEditor
         public CFGGameplayConfig CFGGameplayConfig { get; set; }
         public CfgeffectareaConfig cfgeffectareaConfig { get; set; }
         public cfgundergroundtriggersConfig cfgundergroundtriggersConfig { get; set; }
+        public cfgbunkerbroadcastConfig cfgbunkerbroadcastConfig { get; set; }
         public cfgplayerspawnpointsConfig cfgplayerspawnpointsConfig { get; set; }
         public cfgweatherConfig cfgweatherConfig { get; set; }
         public cfgignorelistConfig cfgignorelistConfig { get; set; }
@@ -77,6 +78,7 @@ namespace Day2eEditor
             _paths["CFGGameplay"] = Path.Combine(basePath, "cfggameplay.json");
             _paths["cfgeffectarea"] = Path.Combine(basePath, "cfgeffectarea.json");
             _paths["cfgundergroundtriggers"] = Path.Combine(basePath, "cfgundergroundtriggers.json");
+            _paths["cfgbunkerbroadcast"] = Path.Combine(basePath, "cfgbunkerbroadcast.json");
             _paths["cfgplayerspawnpoints"] = Path.Combine(basePath, "cfgplayerspawnpoints.xml");
             _paths["cfgweather"] = Path.Combine(basePath, "cfgweather.xml");
             _paths["cfgignorelist"] = Path.Combine(basePath, "cfgignorelist.xml"); 
@@ -119,6 +121,7 @@ namespace Day2eEditor
             CFGGameplayConfig = null;
             cfgeffectareaConfig = null;
             cfgundergroundtriggersConfig = null;
+            cfgbunkerbroadcastConfig = null;
             cfgplayerspawnpointsConfig = null;
             cfgweatherConfig = null;
             cfgignorelistConfig = null;
@@ -208,6 +211,10 @@ namespace Day2eEditor
             cfgundergroundtriggersConfig = new cfgundergroundtriggersConfig(_paths["cfgundergroundtriggers"]);
             LoadConfigWithErrorReport("cfgundergroundtriggers", cfgundergroundtriggersConfig);
 
+            // Optional (Nasdara onwards): without it the game uses the copy inside the world's PBO,
+            // so only load it when the mission has one rather than creating it
+            LoadBunkerBroadcastIfPresent();
+
             cfgplayerspawnpointsConfig = new cfgplayerspawnpointsConfig(_paths["cfgplayerspawnpoints"]);
             LoadConfigWithErrorReport("cfgplayerspawnpoints", cfgplayerspawnpointsConfig);
 
@@ -267,6 +274,26 @@ namespace Day2eEditor
             RebuildWarnings();
         }
 
+        private void LoadBunkerBroadcastIfPresent()
+        {
+            cfgbunkerbroadcastConfig = null;
+            if (File.Exists(_paths["cfgbunkerbroadcast"]))
+            {
+                cfgbunkerbroadcastConfig = new cfgbunkerbroadcastConfig(_paths["cfgbunkerbroadcast"]);
+                LoadConfigWithErrorReport("cfgbunkerbroadcast", cfgbunkerbroadcastConfig);
+            }
+        }
+        // Creates cfgbunkerbroadcast.json with the game's defaults for a mission that doesn't have one yet
+        public cfgbunkerbroadcastConfig CreateBunkerBroadcastConfig()
+        {
+            if (cfgbunkerbroadcastConfig != null)
+                return cfgbunkerbroadcastConfig;
+
+            cfgbunkerbroadcastConfig = new cfgbunkerbroadcastConfig(_paths["cfgbunkerbroadcast"]);
+            LoadConfigWithErrorReport("cfgbunkerbroadcast", cfgbunkerbroadcastConfig);
+            return cfgbunkerbroadcastConfig;
+        }
+
         private void LoadUniversalAttachmentDatabase()
         {
             _attachmentLookup.Clear();
@@ -319,6 +346,7 @@ namespace Day2eEditor
                 CFGGameplayConfig,
                 cfgeffectareaConfig,
                 cfgundergroundtriggersConfig,
+                cfgbunkerbroadcastConfig,
                 economyConfig,
                 globalsConfig,
                 TypesConfig,
@@ -382,6 +410,7 @@ namespace Day2eEditor
                 CFGGameplayConfig,
                 cfgeffectareaConfig,
                 cfgundergroundtriggersConfig,
+                cfgbunkerbroadcastConfig,
                 economyConfig,
                 globalsConfig,
                 TypesConfig,

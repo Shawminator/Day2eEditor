@@ -34,7 +34,7 @@
             disableIsCollidingCheckCB = new CheckBox();
             disablePerformRoofCheckCB = new CheckBox();
             groupBox29 = new GroupBox();
-            disableColdAreaBuildingCheckCB = new CheckBox();
+            disableColdAreaPlacementCheckCB = new CheckBox();
             darkButton67 = new Button();
             darkButton66 = new Button();
             CFGGameplayDisallowedtypesLB = new ListBox();
@@ -121,7 +121,7 @@
             // 
             // groupBox29
             // 
-            groupBox29.Controls.Add(disableColdAreaBuildingCheckCB);
+            groupBox29.Controls.Add(disableColdAreaPlacementCheckCB);
             groupBox29.Controls.Add(darkButton67);
             groupBox29.Controls.Add(darkButton66);
             groupBox29.Controls.Add(CFGGameplayDisallowedtypesLB);
@@ -146,17 +146,17 @@
             groupBox29.TabStop = false;
             groupBox29.Text = "Hologram Data";
             // 
-            // disableColdAreaBuildingCheckCB
+            // disableColdAreaPlacementCheckCB
             // 
-            disableColdAreaBuildingCheckCB.AutoSize = true;
-            disableColdAreaBuildingCheckCB.Location = new Point(17, 264);
-            disableColdAreaBuildingCheckCB.Margin = new Padding(4, 3, 4, 3);
-            disableColdAreaBuildingCheckCB.Name = "disableColdAreaBuildingCheckCB";
-            disableColdAreaBuildingCheckCB.Size = new Size(202, 19);
-            disableColdAreaBuildingCheckCB.TabIndex = 135;
-            disableColdAreaBuildingCheckCB.Text = "Disable Cold Area Building Check";
-            disableColdAreaBuildingCheckCB.UseVisualStyleBackColor = true;
-            disableColdAreaBuildingCheckCB.CheckedChanged += disableColdAreaBuildingCheckCB_CheckedChanged;
+            disableColdAreaPlacementCheckCB.AutoSize = true;
+            disableColdAreaPlacementCheckCB.Location = new Point(17, 264);
+            disableColdAreaPlacementCheckCB.Margin = new Padding(4, 3, 4, 3);
+            disableColdAreaPlacementCheckCB.Name = "disableColdAreaPlacementCheckCB";
+            disableColdAreaPlacementCheckCB.Size = new Size(202, 19);
+            disableColdAreaPlacementCheckCB.TabIndex = 135;
+            disableColdAreaPlacementCheckCB.Text = "Disable Cold Area Placement Check";
+            disableColdAreaPlacementCheckCB.UseVisualStyleBackColor = true;
+            disableColdAreaPlacementCheckCB.CheckedChanged += disableColdAreaPlacementCheckCB_CheckedChanged;
             // 
             // darkButton67
             // 
@@ -349,7 +349,7 @@
         private CheckBox disableIsCollidingCheckCB;
         private CheckBox disablePerformRoofCheckCB;
         private GroupBox groupBox29;
-        private CheckBox disableColdAreaBuildingCheckCB;
+        private CheckBox disableColdAreaPlacementCheckCB;
         private Button darkButton67;
         private Button darkButton66;
         private ListBox CFGGameplayDisallowedtypesLB;

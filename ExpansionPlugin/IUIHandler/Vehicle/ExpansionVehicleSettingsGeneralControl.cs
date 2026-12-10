@@ -59,6 +59,7 @@ namespace ExpansionPlugin
             DesyncInvulnerabilityTimeoutSecondsNUD.Value = (decimal)_data.DesyncInvulnerabilityTimeoutSeconds;
             PilotlessAutoHoverEngineStopDelaySecondsNUD.Value = (decimal)_data.PilotlessAutoHoverEngineStopDelaySeconds;
             RoughLandingVerticalSpeedThresholdNUD.Value = (decimal)_data.RoughLandingVerticalSpeedThreshold;
+            ComputeAccurateVehicleMassCB.Checked = _data.ComputeAccurateVehicleMass == 1;
             DamagedEngineStartupChancePercentNUD.Value = (decimal)_data.DamagedEngineStartupChancePercent;
             TowingCB.Checked = _data.Towing == 1 ? true : false;
             ShowVehicleOwnersCB.Checked = _data.ShowVehicleOwners == 1 ? true : false;
@@ -169,6 +170,11 @@ namespace ExpansionPlugin
         {
             if (_suppressEvents) { return; }
             _data.RoughLandingVerticalSpeedThreshold = (decimal)RoughLandingVerticalSpeedThresholdNUD.Value;
+        }
+        private void ComputeAccurateVehicleMassCB_CheckedChanged(object sender, EventArgs e)
+        {
+            if (_suppressEvents) { return; }
+            _data.ComputeAccurateVehicleMass = ComputeAccurateVehicleMassCB.Checked ? 1 : 0;
         }
         private void DamagedEngineStartupChancePercentNUD_ValueChanged(object sender, EventArgs e)
         {

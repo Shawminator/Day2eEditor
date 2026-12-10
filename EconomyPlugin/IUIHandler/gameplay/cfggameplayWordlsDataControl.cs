@@ -84,7 +84,7 @@ namespace EconomyPlugin
         private void bunkerBroadcastEnabledCB_CheckedChanged(object sender, EventArgs e)
         {
             if (_suppressEvents) return;
-            _data.bunkerBroadcastEnabled = (bool)_data.bunkerBroadcastEnabled;
+            _data.bunkerBroadcastEnabled = bunkerBroadcastEnabledCB.Checked;
         }
         private void MinTemp_ValueChanged(object sender, EventArgs e)
         {

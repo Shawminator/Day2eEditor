@@ -1,4 +1,4 @@
-using Core;
+﻿using Core;
 using Day2eEditor;
 using System.ComponentModel;
 using System.Diagnostics;
@@ -66,6 +66,7 @@ namespace EconomyPlugin
             _projectManager = AppServices.GetRequired<ProjectManager>();
             initializeShowControlHandlers();
             InitializeContextMenuHandlers();
+            InitializeBunkerBroadcast();
         }
         private void initializeShowControlHandlers()
         {
@@ -2638,6 +2639,9 @@ namespace EconomyPlugin
             if (_economyManager.cfgplayerspawnpointsConfig != null)
                 gameplayNode.Nodes.Add(CreatecfgPlayerSpawnPointNodes(_economyManager.cfgplayerspawnpointsConfig));
 
+            if (_economyManager.cfgbunkerbroadcastConfig != null)
+                gameplayNode.Nodes.Add(CreatecfgbunkerbroadcastNodes(_economyManager.cfgbunkerbroadcastConfig));
+
             if (_economyManager.cfgignorelistConfig != null)
                 gameplayNode.Nodes.Add(CreatecfgignorelistNodes(_economyManager.cfgignorelistConfig));
 
@@ -3011,6 +3015,8 @@ namespace EconomyPlugin
             _selectedSpawnpointPosition = null;
             _selectedMapGroupPosPosition = null;
             _selectedterritory = null;
+
+            ResetBunkerProxyMap();
 
             TerritorieszonesCB.Visible = false;
 
@@ -3471,6 +3477,7 @@ namespace EconomyPlugin
                 effectareacopy = false;
                 PRASafePositioncopy = false;
                 PRABoxescopy = false;
+                BunkerProxyCopy = false;
                 _mapControl.Cursor = Cursors.Hand;
                 button5.BackColor = Color.FromArgb(60, 63, 65);
             }
@@ -4609,6 +4616,8 @@ namespace EconomyPlugin
         }
         private void button5_Click(object sender, EventArgs e)
         {
+            if (ToggleBunkerProxyPlacement())
+                return;
             if (currentTreeNode.Tag is territorytypeTerritoryZone territoryzone)
             {
                 if (TerritoryCopy == false)
@@ -4717,6 +4726,8 @@ namespace EconomyPlugin
         }
         private void button6_Click(object sender, EventArgs e)
         {
+            if (RemoveSelectedBunkerProxy())
+                return;
             if (currentTreeNode.Tag is territorytypeTerritoryZone territoryzone)
             {
                 territorytypeTerritory ttt = currentTreeNode.Parent.Tag as territorytypeTerritory;
