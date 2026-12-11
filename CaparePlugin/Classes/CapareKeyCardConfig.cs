@@ -247,6 +247,13 @@ namespace CaparePlugin
         public bool SpawnInfected { get; set; }
         public BindingList<InfectedPosition> InfectedPositions { get; set; }
         public BindingList<string> InfectedClassnames { get; set; }
+        // Door only opens while the building has power (the mod calls Capare_HasPower on it)
+        public bool RequiresPower { get; set; }
+        // A point on the inside of the door; a player standing there can open it without a card
+        public bool HasInsidePoint { get; set; }
+        public float inside_x { get; set; }
+        public float inside_y { get; set; }
+        public float inside_z { get; set; }
 
         public KeyCardLocations() { }
         public KeyCardLocations(float x, float y, float z, int doorIndex, int automaticCloseTimer, string buildingClassName, string keycardClassName,
@@ -272,8 +279,35 @@ namespace CaparePlugin
             SpawnInfected = false;
             InfectedPositions = new BindingList<InfectedPosition>();
             InfectedClassnames = new BindingList<string>();
+            RequiresPower = false;
+            HasInsidePoint = false;
         }
         public override string ToString() => $"{BuildingClassName} (Door {door_index})";
+    }
+    /// <summary>
+    /// Tree tag for one section of a keycard location (the location node itself shows the Door section).
+    /// Editor only, never written to the json.
+    /// </summary>
+    public class KeyCardLocationPart
+    {
+        public enum Section { Alarm, Loot, Infected, Power }
+
+        public KeyCardLocations Location { get; }
+        public Section Part { get; }
+
+        public KeyCardLocationPart(KeyCardLocations location, Section part)
+        {
+            Location = location;
+            Part = part;
+        }
+        public string Title => Part switch
+        {
+            Section.Alarm => "Alarm",
+            Section.Loot => "Loot",
+            Section.Infected => "Infected",
+            _ => "Power / Inside Exit"
+        };
+        public override string ToString() => Title;
     }
     public class KeyCardLootLocation
     {

@@ -77,6 +77,23 @@ namespace CaparePlugin
             UpdateTreeNodeText();
             DataChanged?.Invoke();
         }
+        /// <summary>
+        /// Picks a replacement class from types, for fixing typos or swapping the item
+        /// </summary>
+        private void ChangeItemButton_Click(object sender, EventArgs e)
+        {
+            AddItemfromTypes form = new AddItemfromTypes
+            {
+                UseMultipleOfSameItem = false,
+                UseOnlySingleItem = true
+            };
+            if (form.ShowDialog() != DialogResult.OK)
+                return;
+
+            string? item = form.AddedTypes.FirstOrDefault();
+            if (!string.IsNullOrEmpty(item))
+                ItemTB.Text = item; // ItemTB_TextChanged saves it and updates the tree
+        }
         private void SpawnExactCB_CheckedChanged(object sender, EventArgs e)
         {
             if (_suppressEvents) return;

@@ -33,6 +33,7 @@
             DefineNameTB = new TextBox();
             ItemL = new Label();
             ItemTB = new TextBox();
+            ChangeItemButton = new Button();
             SpawnExactL = new Label();
             SpawnExactCB = new CheckBox();
             groupBox1.SuspendLayout();
@@ -45,6 +46,7 @@
             groupBox1.Controls.Add(DefineNameTB);
             groupBox1.Controls.Add(ItemL);
             groupBox1.Controls.Add(ItemTB);
+            groupBox1.Controls.Add(ChangeItemButton);
             groupBox1.Controls.Add(SpawnExactL);
             groupBox1.Controls.Add(SpawnExactCB);
             groupBox1.ForeColor = SystemColors.Control;
@@ -97,9 +99,20 @@
             ItemTB.Location = new Point(190, 51);
             ItemTB.Margin = new Padding(4, 3, 4, 3);
             ItemTB.Name = "ItemTB";
-            ItemTB.Size = new Size(230, 23);
+            ItemTB.Size = new Size(170, 23);
             ItemTB.TabIndex = 3;
             ItemTB.TextChanged += ItemTB_TextChanged;
+            //
+            // ChangeItemButton
+            //
+            ChangeItemButton.FlatStyle = FlatStyle.Flat;
+            ChangeItemButton.Location = new Point(364, 50);
+            ChangeItemButton.Margin = new Padding(4, 3, 4, 3);
+            ChangeItemButton.Name = "ChangeItemButton";
+            ChangeItemButton.Size = new Size(56, 25);
+            ChangeItemButton.TabIndex = 7;
+            ChangeItemButton.Text = "Change";
+            ChangeItemButton.Click += ChangeItemButton_Click;
             //
             // SpawnExactL
             //
@@ -145,6 +158,7 @@
         private TextBox DefineNameTB;
         private Label ItemL;
         private TextBox ItemTB;
+        private Button ChangeItemButton;
         private Label SpawnExactL;
         private CheckBox SpawnExactCB;
     }
