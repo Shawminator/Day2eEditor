@@ -4,7 +4,7 @@ using System.ComponentModel;
 namespace CaparePlugin
 {
     /// <summary>
-    /// $profile:CapareBedSpawn/CapareBedSpawn.json
+    /// $profile:Capare/BedSpawn/CapareBedSpawn.json
     /// Capare_Bedspawn - CapareBedSpawnConfig.c
     /// Settings only: claimed beds are stored on the sleeping bags themselves, not in this file.
     /// </summary>

@@ -7,7 +7,7 @@ using static FileService;
 namespace CaparePlugin
 {
     /// <summary>
-    /// $profile:Capare_Workbench/CapareWorkBenchConfig.json
+    /// $profile:Capare/Workbench/CapareWorkBenchConfig.json
     /// Capare_WorkBench - CapareWorkBenchConfig.c
     /// </summary>
     public class CapareWorkBenchConfig : CapareConfigBase<CapareWorkBenchData>

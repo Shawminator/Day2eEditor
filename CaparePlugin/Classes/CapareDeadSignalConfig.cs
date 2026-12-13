@@ -4,7 +4,7 @@ using System.ComponentModel;
 namespace CaparePlugin
 {
     /// <summary>
-    /// $profile:Capare/DeadSignal.json
+    /// $profile:Capare/DeadSignal/DeadSignal.json
     /// Capare_Scripts - Capare_DeadSignalConfig.c (only the values the mod writes to the file; the rest is tuned in code)
     /// </summary>
     public class CapareDeadSignalConfig : CapareConfigBase<CapareDeadSignalData>

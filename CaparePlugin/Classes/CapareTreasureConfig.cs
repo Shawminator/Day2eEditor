@@ -4,7 +4,7 @@ using System.ComponentModel;
 namespace CaparePlugin
 {
     /// <summary>
-    /// $profile:CapareTreasure/CapareTreasure.json
+    /// $profile:Capare/Treasure/CapareTreasure.json
     /// Capare_Treasure - Capare_Treasure_Config.c / Capare_Treasure_Stash.c / Capare_Treasure_Stash_Position.c
     /// </summary>
     public class CapareTreasureConfig : CapareConfigBase<CapareTreasureData>

@@ -6,7 +6,7 @@ using System.Text.Json.Serialization;
 namespace CaparePlugin
 {
     /// <summary>
-    /// $profile:Capare_Workbench/CapareSalvageConfig.json
+    /// $profile:Capare/Workbench/CapareSalvageConfig.json
     /// Capare_WorkBench - CapareSalvageConfig.c
     /// </summary>
     public class CapareSalvageConfig : CapareConfigBase<CapareSalvageData>

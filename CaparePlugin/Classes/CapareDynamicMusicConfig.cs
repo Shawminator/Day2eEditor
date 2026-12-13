@@ -4,7 +4,7 @@ using System.ComponentModel;
 namespace CaparePlugin
 {
     /// <summary>
-    /// $profile:Capare/Capare_Dynamic_Music/Capare_Dynamic_Music.json
+    /// $profile:Capare/DynamicMusic/Capare_Dynamic_Music.json
     /// Capare_Scripts - CapareDymamicMusicConfig.c / dynamicmusicplayerregistrycapare.c
     /// </summary>
     public class CapareDynamicMusicConfig : CapareConfigBase<CapareDynamicMusicSettings>

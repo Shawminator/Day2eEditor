@@ -24,24 +24,22 @@ namespace CaparePlugin
         {
             profilePath = Path.Combine(AppServices.GetRequired<ProjectManager>().CurrentProject.ProjectRoot, AppServices.GetRequired<ProjectManager>().CurrentProject.ProfileName);
 
-            // Capare_Scripts - $profile:Capare/
-            _paths["DynamicMusic"] = Path.Combine(profilePath, "Capare", "Capare_Dynamic_Music", "Capare_Dynamic_Music.json");
-            _paths["DeadSignal"] = Path.Combine(profilePath, "Capare", "DeadSignal.json");
+            // All Capare mods now live under $profile:Capare/<Feature>/
+            string capareRoot = Path.Combine(profilePath, "Capare");
 
-            // Capare_Scripts_Shawminator - $profile:Capare_Shawminator/
-            _paths["KeyCardSystem"] = Path.Combine(profilePath, "Capare_Shawminator", "Capare_KeyCard_System", "Capare_KeyCard_System.json");
-            _paths["LootBox"] = Path.Combine(profilePath, "Capare_Shawminator", "Capare_LootBox", "Capare_LootBox.json");
-            _paths["LPFramework"] = Path.Combine(profilePath, "Capare_Shawminator", "Capare_LP_Framework", "Capare_LP_Framework.json");
+            _paths["DynamicMusic"] = Path.Combine(capareRoot, "DynamicMusic", "Capare_Dynamic_Music.json");
+            _paths["DeadSignal"] = Path.Combine(capareRoot, "DeadSignal", "DeadSignal.json");
 
-            // Capare_WorkBench - $profile:Capare_Workbench/
-            _paths["WorkBench"] = Path.Combine(profilePath, "Capare_Workbench", "CapareWorkBenchConfig.json");
-            _paths["Salvage"] = Path.Combine(profilePath, "Capare_Workbench", "CapareSalvageConfig.json");
+            _paths["KeyCardSystem"] = Path.Combine(capareRoot, "KeyCards", "Capare_KeyCard_System.json");
+            _paths["LootBox"] = Path.Combine(capareRoot, "LootBoxes", "Capare_LootBox.json");
+            _paths["LPFramework"] = Path.Combine(capareRoot, "LootFramework", "Capare_LP_Framework.json");
 
-            // Capare_Bedspawn - $profile:CapareBedSpawn/
-            _paths["BedSpawn"] = Path.Combine(profilePath, "CapareBedSpawn", "CapareBedSpawn.json");
+            _paths["WorkBench"] = Path.Combine(capareRoot, "Workbench", "CapareWorkBenchConfig.json");
+            _paths["Salvage"] = Path.Combine(capareRoot, "Workbench", "CapareSalvageConfig.json");
 
-            // Capare_Treasure - $profile:CapareTreasure/
-            _paths["Treasure"] = Path.Combine(profilePath, "CapareTreasure", "CapareTreasure.json");
+            _paths["BedSpawn"] = Path.Combine(capareRoot, "BedSpawn", "CapareBedSpawn.json");
+
+            _paths["Treasure"] = Path.Combine(capareRoot, "Treasure", "CapareTreasure.json");
 
             CreateFolders();
             LoadFiles();

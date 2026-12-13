@@ -4,7 +4,7 @@ using System.ComponentModel;
 namespace CaparePlugin
 {
     /// <summary>
-    /// $profile:Capare_Shawminator/Capare_KeyCard_System/Capare_KeyCard_System.json
+    /// $profile:Capare/KeyCards/Capare_KeyCard_System.json
     /// Capare_Scripts_Shawminator - KeyCardConfig.c / KeyCardlocations.c / KeyCardLootLocation.c
     /// </summary>
     public class CapareKeyCardConfig : CapareConfigBase<KeycardsSettings>
