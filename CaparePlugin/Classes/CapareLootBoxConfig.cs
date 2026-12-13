@@ -4,7 +4,7 @@ using System.ComponentModel;
 namespace CaparePlugin
 {
     /// <summary>
-    /// $profile:Capare_Shawminator/Capare_LootBox/Capare_LootBox.json
+    /// $profile:Capare/LootBoxes/Capare_LootBox.json
     /// Capare_Scripts_Shawminator - CapareLootBoxConfig.c / CapareLootBoxCore.c
     /// </summary>
     public class CapareLootBoxConfig : CapareConfigBase<CapareLootBoxSettingsData>

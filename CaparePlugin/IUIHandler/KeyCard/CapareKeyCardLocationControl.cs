@@ -7,7 +7,7 @@ using System.Windows.Forms;
 namespace CaparePlugin
 {
     /// <summary>
-    /// KeyCard door location
+    /// KeyCard door location - Door section
     /// </summary>
     public partial class CapareKeyCardLocationControl : UserControl, IUIHandler
     {
@@ -48,27 +48,16 @@ namespace CaparePlugin
             SingleUseCB.Checked = _data.SingleUse;
             SetNUD(AutomaticCloseTimerNUD, (decimal)_data.AutomaticCloseTimer);
             CloseWarningCB.Checked = _data.CloseWarning;
-            UseAlarmCB.Checked = _data.UseAlarm;
-            AlarmSoundTB.Text = _data.AlarmSound ?? "";
-            AlarmMapwideCB.Checked = _data.AlarmMapwide;
-            SpawnLootOnInitCB.Checked = _data.SpawnLootOnInit;
-            SetNUD(NumberOfLootPointsNUD, (decimal)_data.NumberOfLootPoints);
-            SpawnSpecificLootCB.Checked = _data.SpawnSpecificLoot;
-            SpawnInfectedCB.Checked = _data.SpawnInfected;
 
             _suppressEvents = false;
         }
 
         #region Helper Methods
-        /// <summary>
-        /// Updates the TreeNode text based on current data
-        /// </summary>
-        private void UpdateTreeNodeText()
+        private void Changed()
         {
             if (_nodes?.Any() == true)
-            {
                 _nodes.Last().Text = _data.ToString();
-            }
+            DataChanged?.Invoke();
         }
         private static void SetNUD(NumericUpDown nud, decimal value)
         {
@@ -81,113 +70,55 @@ namespace CaparePlugin
         {
             if (_suppressEvents) return;
             _data.building_x = (float)building_xNUD.Value;
-            UpdateTreeNodeText();
-            DataChanged?.Invoke();
+            Changed();
         }
         private void building_yNUD_ValueChanged(object sender, EventArgs e)
         {
             if (_suppressEvents) return;
             _data.building_y = (float)building_yNUD.Value;
-            UpdateTreeNodeText();
-            DataChanged?.Invoke();
+            Changed();
         }
         private void building_zNUD_ValueChanged(object sender, EventArgs e)
         {
             if (_suppressEvents) return;
             _data.building_z = (float)building_zNUD.Value;
-            UpdateTreeNodeText();
-            DataChanged?.Invoke();
+            Changed();
         }
         private void BuildingClassNameTB_TextChanged(object sender, EventArgs e)
         {
             if (_suppressEvents) return;
             _data.BuildingClassName = BuildingClassNameTB.Text;
-            UpdateTreeNodeText();
-            DataChanged?.Invoke();
+            Changed();
         }
         private void door_indexNUD_ValueChanged(object sender, EventArgs e)
         {
             if (_suppressEvents) return;
             _data.door_index = (int)door_indexNUD.Value;
-            UpdateTreeNodeText();
-            DataChanged?.Invoke();
+            Changed();
         }
         private void KeycardClassNameComboBox_TextChanged(object sender, EventArgs e)
         {
             if (_suppressEvents) return;
             _data.KeycardClassName = KeycardClassNameComboBox.Text;
-            UpdateTreeNodeText();
-            DataChanged?.Invoke();
+            Changed();
         }
         private void SingleUseCB_CheckedChanged(object sender, EventArgs e)
         {
             if (_suppressEvents) return;
             _data.SingleUse = SingleUseCB.Checked;
-            UpdateTreeNodeText();
-            DataChanged?.Invoke();
+            Changed();
         }
         private void AutomaticCloseTimerNUD_ValueChanged(object sender, EventArgs e)
         {
             if (_suppressEvents) return;
             _data.AutomaticCloseTimer = (int)AutomaticCloseTimerNUD.Value;
-            UpdateTreeNodeText();
-            DataChanged?.Invoke();
+            Changed();
         }
         private void CloseWarningCB_CheckedChanged(object sender, EventArgs e)
         {
             if (_suppressEvents) return;
             _data.CloseWarning = CloseWarningCB.Checked;
-            UpdateTreeNodeText();
-            DataChanged?.Invoke();
-        }
-        private void UseAlarmCB_CheckedChanged(object sender, EventArgs e)
-        {
-            if (_suppressEvents) return;
-            _data.UseAlarm = UseAlarmCB.Checked;
-            UpdateTreeNodeText();
-            DataChanged?.Invoke();
-        }
-        private void AlarmSoundTB_TextChanged(object sender, EventArgs e)
-        {
-            if (_suppressEvents) return;
-            _data.AlarmSound = AlarmSoundTB.Text;
-            UpdateTreeNodeText();
-            DataChanged?.Invoke();
-        }
-        private void AlarmMapwideCB_CheckedChanged(object sender, EventArgs e)
-        {
-            if (_suppressEvents) return;
-            _data.AlarmMapwide = AlarmMapwideCB.Checked;
-            UpdateTreeNodeText();
-            DataChanged?.Invoke();
-        }
-        private void SpawnLootOnInitCB_CheckedChanged(object sender, EventArgs e)
-        {
-            if (_suppressEvents) return;
-            _data.SpawnLootOnInit = SpawnLootOnInitCB.Checked;
-            UpdateTreeNodeText();
-            DataChanged?.Invoke();
-        }
-        private void NumberOfLootPointsNUD_ValueChanged(object sender, EventArgs e)
-        {
-            if (_suppressEvents) return;
-            _data.NumberOfLootPoints = (int)NumberOfLootPointsNUD.Value;
-            UpdateTreeNodeText();
-            DataChanged?.Invoke();
-        }
-        private void SpawnSpecificLootCB_CheckedChanged(object sender, EventArgs e)
-        {
-            if (_suppressEvents) return;
-            _data.SpawnSpecificLoot = SpawnSpecificLootCB.Checked;
-            UpdateTreeNodeText();
-            DataChanged?.Invoke();
-        }
-        private void SpawnInfectedCB_CheckedChanged(object sender, EventArgs e)
-        {
-            if (_suppressEvents) return;
-            _data.SpawnInfected = SpawnInfectedCB.Checked;
-            UpdateTreeNodeText();
-            DataChanged?.Invoke();
+            Changed();
         }
     }
 }

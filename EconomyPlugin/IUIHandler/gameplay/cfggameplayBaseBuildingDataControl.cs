@@ -49,7 +49,7 @@ namespace EconomyPlugin
             disableHeightPlacementCheckCB.Checked = (bool)_data.HologramData.disableHeightPlacementCheck;
             disableIsUnderwaterCheckCB.Checked = (bool)_data.HologramData.disableIsUnderwaterCheck;
             disableIsInTerrainCheckCB.Checked = (bool)_data.HologramData.disableIsInTerrainCheck;
-            disableColdAreaBuildingCheckCB.Checked = (bool)_data.HologramData.disableColdAreaBuildingCheck;
+            disableColdAreaPlacementCheckCB.Checked = (bool)_data.HologramData.disableColdAreaPlacementCheck;
 
             disablePerformRoofCheckCB.Checked = (bool)_data.ConstructionData.disablePerformRoofCheck;
             disableIsCollidingCheckCB.Checked = (bool)_data.ConstructionData.disableIsCollidingCheck;
@@ -128,10 +128,10 @@ namespace EconomyPlugin
             if (_suppressEvents) return;
             _data.HologramData.disableIsInTerrainCheck = disableIsInTerrainCheckCB.Checked;
         }
-        private void disableColdAreaBuildingCheckCB_CheckedChanged(object sender, EventArgs e)
+        private void disableColdAreaPlacementCheckCB_CheckedChanged(object sender, EventArgs e)
         {
             if (_suppressEvents) return;
-            _data.HologramData.disableColdAreaBuildingCheck = disableColdAreaBuildingCheckCB.Checked;
+            _data.HologramData.disableColdAreaPlacementCheck = disableColdAreaPlacementCheckCB.Checked;
         }
         private void disablePerformRoofCheckCB_CheckedChanged(object sender, EventArgs e)
         {

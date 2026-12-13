@@ -103,6 +103,24 @@ namespace CaparePlugin
                     SetupMap(() => BuildKeyCardScene(location, location));
                     _mapControl.EnsureVisible(new PointF(location.building_x, location.building_z));
                 },
+                [typeof(KeyCardLocationPart)] = (node, selected) =>
+                {
+                    KeyCardLocationPart part = (KeyCardLocationPart)node.Tag;
+                    KeyCardLocations location = part.Location;
+                    IUIHandler handler = part.Part switch
+                    {
+                        KeyCardLocationPart.Section.Alarm => new CapareKeyCardAlarmControl(),
+                        KeyCardLocationPart.Section.Loot => new CapareKeyCardLootControl(),
+                        KeyCardLocationPart.Section.Infected => new CapareKeyCardInfectedControl(),
+                        _ => new CapareKeyCardPowerControl()
+                    };
+                    ShowHandler(handler, typeof(CapareKeyCardConfig), location, selected);
+                    // On the Power / Inside Exit node the inside point is selected, so a double click moves it
+                    object selectedOnMap = part.Part == KeyCardLocationPart.Section.Power ? part : location;
+                    SetupMap(() => BuildKeyCardScene(location, selectedOnMap));
+                    bool showInside = part.Part == KeyCardLocationPart.Section.Power && location.HasInsidePoint;
+                    _mapControl.EnsureVisible(showInside ? new PointF(location.inside_x, location.inside_z) : new PointF(location.building_x, location.building_z));
+                },
                 [typeof(KeyCardLootLocation)] = (node, selected) =>
                 {
                     KeyCardLootLocation loot = (KeyCardLootLocation)node.Tag;
@@ -192,6 +210,28 @@ namespace CaparePlugin
                 [typeof(CapareSalvageYieldRate)] = (node, selected) =>
                 {
                     ShowHandler(new CapareSalvageYieldRateControl(), typeof(CapareSalvageConfig), node.Tag, selected);
+                },
+                //Dead Signal
+                [typeof(CapareDeadSignalData)] = (node, selected) =>
+                {
+                    ShowHandler(new CapareDeadSignalGeneralControl(), typeof(CapareDeadSignalConfig), node.Tag, selected);
+                },
+                [typeof(CapareDeadSignalBlowout)] = (node, selected) =>
+                {
+                    ShowHandler(new CapareDeadSignalBlowoutControl(), typeof(CapareDeadSignalConfig), node.Tag, selected);
+                },
+                //Bed Spawn
+                [typeof(CapareBedSpawnData)] = (node, selected) =>
+                {
+                    ShowHandler(new CapareBedSpawnGeneralControl(), typeof(CapareBedSpawnConfig), node.Tag, selected);
+                },
+                //Treasure
+                [typeof(CapareTreasureStash)] = (node, selected) =>
+                {
+                    CapareTreasureStash stash = (CapareTreasureStash)node.Tag;
+                    ShowHandler(new CapareTreasureStashControl(), typeof(CapareTreasureConfig), stash, selected);
+                    SetupMap(() => BuildTreasureScene(stash));
+                    _mapControl.EnsureVisible(new PointF(stash.StashPosition.Position.X, stash.StashPosition.Position.Z));
                 },
             };
             // ----------------------
@@ -378,6 +418,8 @@ namespace CaparePlugin
                 //Salvage
                 [typeof(CapareSalvageOverride)] = node => RemoveMenu("Remove Salvage Override", _capareManager.CapareSalvageConfig.Data.SalvageOverrides, node),
                 [typeof(CapareSalvageYieldRate)] = node => RemoveMenu("Remove Yield Rate", _capareManager.CapareSalvageConfig.Data.SalvageYieldRates, node),
+                //Treasure
+                [typeof(CapareTreasureStash)] = node => RemoveMenu("Remove Stash", _capareManager.CapareTreasureConfig.Data.m_Capare_Treasure_Stashs, node),
             };
 
             _stringContextMenus = new Dictionary<string, Func<TreeNode, List<(string Text, Action Click)>>>
@@ -537,7 +579,8 @@ namespace CaparePlugin
                     {
                         foreach (string item in GetStringsFromTypes())
                             AddNode(node, _capareManager.CapareLPFrameworkConfig.Data.CapareLPdefinedItems, new CapareLPdefinedItem("Defined_" + item, item, false), CreateDefinedItemNode);
-                    })
+                    }),
+                    MenuItem("Create All From Universal Attachments", () => CreateAllDefinedItemsFromUniversalAttachments(node))
                 },
                 ["LPAttachmentSlots"] = node => new List<(string, Action)>
                 {
@@ -584,6 +627,20 @@ namespace CaparePlugin
                         var overrides = _capareManager.CapareSalvageConfig.Data.SalvageOverrides;
                         foreach (string name in GetStringsFromTypes().Where(x => !overrides.Any(o => o.ClassName == x)))
                             AddNode(node, overrides, new CapareSalvageOverride(name, "Scrap_General_Basket"), x => new TreeNode(x.ToString()) { Tag = x });
+                    })
+                },
+                ["TRStashes"] = node => new List<(string, Action)>
+                {
+                    MenuItem("Add New Stashes", () =>
+                    {
+                        PointF centre = GetMapCentre();
+                        foreach (string name in GetStringsFromText("Add Stash Names (photo / document class names)"))
+                        {
+                            var stash = new CapareTreasureStash(name, "", true);
+                            stash.StashPosition.Position = new Vec3(centre.X, GetHeight(centre), centre.Y);
+                            stash.RewardTables.Clear();
+                            AddNode(node, _capareManager.CapareTreasureConfig.Data.m_Capare_Treasure_Stashs, stash, CreateTreasureStashNode);
+                        }
                     })
                 },
                 ["SVYieldRates"] = node => new List<(string, Action)>
@@ -833,6 +890,18 @@ namespace CaparePlugin
             workBenchNode.Nodes.Add(CreateSalvageConfigNodes(_capareManager.CapareSalvageConfig));
             rootNode.Nodes.Add(workBenchNode);
 
+            TreeNode deadSignalNode = new TreeNode("Dead Signal") { Tag = "DeadSignalRootNode" };
+            deadSignalNode.Nodes.Add(CreateDeadSignalConfigNodes(_capareManager.CapareDeadSignalConfig));
+            rootNode.Nodes.Add(deadSignalNode);
+
+            TreeNode bedSpawnNode = new TreeNode("Bed Spawn") { Tag = "BedSpawnRootNode" };
+            bedSpawnNode.Nodes.Add(CreateBedSpawnConfigNodes(_capareManager.CapareBedSpawnConfig));
+            rootNode.Nodes.Add(bedSpawnNode);
+
+            TreeNode treasureNode = new TreeNode("Treasure") { Tag = "TreasureRootNode" };
+            treasureNode.Nodes.Add(CreateTreasureConfigNodes(_capareManager.CapareTreasureConfig));
+            rootNode.Nodes.Add(treasureNode);
+
             CapareTV.Nodes.Add(rootNode);
             rootNode.Expand();
         }
@@ -905,12 +974,27 @@ namespace CaparePlugin
         }
         private TreeNode CreateKeyCardLocationNode(KeyCardLocations location)
         {
+            // The location node shows the Door section; the other sections are child nodes
             TreeNode locationNode = new TreeNode(location.ToString()) { Tag = location };
-            locationNode.Nodes.Add(CreateStringListNode("Reward Tables", location.RewardTableNames, CapareStringListSource.RewardTables));
-            locationNode.Nodes.Add(CreateListNode("Loot Spawn Points", "KCLootSpawnPoints", location.LootSpawnPoints, x => new TreeNode(x.ToString()) { Tag = x }));
-            locationNode.Nodes.Add(CreateListNode("Infected Positions", "KCInfectedPositions", location.InfectedPositions, x => new TreeNode(x.ToString()) { Tag = x }));
-            locationNode.Nodes.Add(CreateStringListNode("Infected Classnames", location.InfectedClassnames, CapareStringListSource.Types));
+            locationNode.Nodes.Add(CreateKeyCardPartNode(location, KeyCardLocationPart.Section.Alarm));
+
+            TreeNode lootNode = CreateKeyCardPartNode(location, KeyCardLocationPart.Section.Loot);
+            lootNode.Nodes.Add(CreateStringListNode("Reward Tables", location.RewardTableNames, CapareStringListSource.RewardTables));
+            lootNode.Nodes.Add(CreateListNode("Loot Spawn Points", "KCLootSpawnPoints", location.LootSpawnPoints, x => new TreeNode(x.ToString()) { Tag = x }));
+            locationNode.Nodes.Add(lootNode);
+
+            TreeNode infectedNode = CreateKeyCardPartNode(location, KeyCardLocationPart.Section.Infected);
+            infectedNode.Nodes.Add(CreateListNode("Infected Positions", "KCInfectedPositions", location.InfectedPositions, x => new TreeNode(x.ToString()) { Tag = x }));
+            infectedNode.Nodes.Add(CreateStringListNode("Infected Classnames", location.InfectedClassnames, CapareStringListSource.Types));
+            locationNode.Nodes.Add(infectedNode);
+
+            locationNode.Nodes.Add(CreateKeyCardPartNode(location, KeyCardLocationPart.Section.Power));
             return locationNode;
+        }
+        private static TreeNode CreateKeyCardPartNode(KeyCardLocations location, KeyCardLocationPart.Section section)
+        {
+            var part = new KeyCardLocationPart(location, section);
+            return new TreeNode(part.Title) { Tag = part };
         }
         //LootBox
         private TreeNode CreateLootBoxConfigNodes(CapareLootBoxConfig ef)
@@ -976,6 +1060,75 @@ namespace CaparePlugin
             itemNode.Nodes.Add(slotsNode);
             return itemNode;
         }
+        private void CreateAllDefinedItemsFromUniversalAttachments(TreeNode listNode)
+        {
+            EconomyManager economyManager = AppServices.GetRequired<EconomyManager>();
+            if (!economyManager.UniversalAttchmentDatabaseLoaded)
+            {
+                MessageBox.Show("The Universal Attachment database is not loaded.\nRun the dump script from the Economy plugin to create or refresh it.");
+                return;
+            }
+
+            CapareDefinedItemCreateAllForm form = new CapareDefinedItemCreateAllForm { Dump = economyManager.AttachmentDatabase! };
+            if (form.ShowDialog() != DialogResult.OK || form.SelectedItems.Count == 0)
+                return;
+
+            CapareLPLootData lpData = _capareManager.CapareLPFrameworkConfig.Data;
+            BindingList<CapareLPdefinedItem> definedItems = lpData.CapareLPdefinedItems;
+
+            // Items whose class is not in the dump at all (cargo containers like FirstAidKit, hand made entries)
+            // can not be rebuilt from it, so they are kept as they are
+            var dumpNames = new HashSet<string>(economyManager.AttachmentDatabase!.Items.Select(x => x.name), StringComparer.OrdinalIgnoreCase);
+            List<CapareLPdefinedItem> kept = definedItems.Where(x => string.IsNullOrEmpty(x.Item) || !dumpNames.Contains(x.Item)).ToList();
+            List<CapareLPdefinedItem> removed = definedItems.Except(kept).ToList();
+
+            var keptNames = new HashSet<string>(kept.Select(x => x.DefineName));
+            List<DumpItem> toCreate = form.SelectedItems.Where(x => !keptNames.Contains("Defined_" + x.name)).ToList();
+
+            if (definedItems.Count > 0)
+            {
+                string message = $"This removes {removed.Count} existing defined items and creates {toCreate.Count} new ones.";
+                if (kept.Count > 0)
+                    message += $"\n\nThese {kept.Count} are not in the Universal Attachment dump and will be kept:\n{string.Join("\n", kept.Select(x => x.DefineName))}";
+
+                // Removed items used by reward tables, loot tables or item sets that the new list will not have again
+                var newNames = new HashSet<string>(toCreate.Select(x => "Defined_" + x.name));
+                string usedElsewhere = System.Text.Json.JsonSerializer.Serialize(new object[] { lpData.CapareLPRewardTables, lpData.CapareLPLootTables, lpData.CapareLPItemSets });
+                List<string> lost = removed
+                    .Select(x => x.DefineName)
+                    .Where(x => !newNames.Contains(x) && usedElsewhere.Contains(System.Text.Json.JsonSerializer.Serialize(x)))
+                    .Distinct()
+                    .ToList();
+                if (lost.Count > 0)
+                    message += $"\n\nThese are used in your loot tables but were unticked, so those entries will point at nothing:\n{string.Join("\n", lost)}";
+
+                if (MessageBox.Show(message + "\n\nContinue?", "Create All Defined Items", MessageBoxButtons.YesNo, MessageBoxIcon.Warning) != DialogResult.Yes)
+                    return;
+            }
+
+            // Same list object is kept so the config and tree stay bound to it
+            definedItems.RaiseListChangedEvents = false;
+            definedItems.Clear();
+            foreach (CapareLPdefinedItem item in kept)
+                definedItems.Add(item);
+            foreach (DumpItem dump in toCreate)
+            {
+                var item = new CapareLPdefinedItem("Defined_" + dump.name, dump.name, false, dump.magazines.ToArray());
+                foreach (DumpSlot slot in dump.attachmentSlots.Where(x => x.compatibleItems.Count > 0))
+                    item.AddAttachmentSlot(slot.compatibleItems.ToArray());
+                definedItems.Add(item);
+            }
+            definedItems.RaiseListChangedEvents = true;
+            definedItems.ResetBindings();
+
+            CapareTV.BeginUpdate();
+            listNode.Nodes.Clear();
+            foreach (CapareLPdefinedItem item in definedItems)
+                listNode.Nodes.Add(CreateDefinedItemNode(item));
+            CapareTV.EndUpdate();
+            listNode.Expand();
+            CapareTV.SelectedNode = listNode;
+        }
         private void FillDefinedItemFromUniversalAttachments(TreeNode node)
         {
             CapareLPdefinedItem item = (CapareLPdefinedItem)node.Tag;
@@ -1034,6 +1187,40 @@ namespace CaparePlugin
             fileNode.Nodes.Add(CreateListNode("Salvage Yield Rates", "SVYieldRates", ef.Data.SalvageYieldRates, x => new TreeNode(x.ToString()) { Tag = x }));
             fileNode.Nodes.Add(CreateStringListNode("Salvage Exclusions", ef.Data.SalvageExclusions, CapareStringListSource.Types));
             return fileNode;
+        }
+        //Dead Signal
+        private TreeNode CreateDeadSignalConfigNodes(CapareDeadSignalConfig ef)
+        {
+            TreeNode fileNode = new TreeNode(ef.FileName) { Tag = ef };
+            fileNode.Nodes.Add(new TreeNode("General") { Tag = ef.Data });
+            fileNode.Nodes.Add(CreateStringListNode("Admin Steam IDs", ef.Data.AdminSteamIDs, CapareStringListSource.Text));
+            TreeNode questItemsNode = new TreeNode("Quest Items") { Tag = "DSQuestItems" };
+            foreach (var (name, title) in CapareDeadSignalQuestItems.Lists)
+                questItemsNode.Nodes.Add(CreateStringListNode(title, ef.Data.QuestItems.GetList(name), CapareStringListSource.Types));
+            fileNode.Nodes.Add(questItemsNode);
+            fileNode.Nodes.Add(new TreeNode("Blowout") { Tag = ef.Data.Blowout });
+            return fileNode;
+        }
+        //Bed Spawn
+        private TreeNode CreateBedSpawnConfigNodes(CapareBedSpawnConfig ef)
+        {
+            TreeNode fileNode = new TreeNode(ef.FileName) { Tag = ef };
+            fileNode.Nodes.Add(new TreeNode("General") { Tag = ef.Data });
+            fileNode.Nodes.Add(CreateStringListNode("Destroy Bed Tools", ef.Data.DestroyBedTools, CapareStringListSource.Types));
+            return fileNode;
+        }
+        //Treasure
+        private TreeNode CreateTreasureConfigNodes(CapareTreasureConfig ef)
+        {
+            TreeNode fileNode = new TreeNode(ef.FileName) { Tag = ef };
+            fileNode.Nodes.Add(CreateListNode("Stashes", "TRStashes", ef.Data.m_Capare_Treasure_Stashs, CreateTreasureStashNode));
+            return fileNode;
+        }
+        private TreeNode CreateTreasureStashNode(CapareTreasureStash stash)
+        {
+            TreeNode stashNode = new TreeNode(stash.ToString()) { Tag = stash };
+            stashNode.Nodes.Add(CreateStringListNode("Reward Tables", stash.RewardTables, CapareStringListSource.RewardTables));
+            return stashNode;
         }
         private void CapareTV_AfterSelect(object sender, TreeViewEventArgs e)
         {
@@ -1256,6 +1443,9 @@ namespace CaparePlugin
                     scene.Points.Add(new MapPoint() { Owner = loot, Position = new PointF(loot.Position.X, loot.Position.Z), Color = Color.Cyan });
                 foreach (InfectedPosition infected in focus.InfectedPositions)
                     scene.Points.Add(new MapPoint() { Owner = infected, Position = new PointF(infected.Position.X, infected.Position.Z), Color = Color.Orange });
+                // The inside exit point, only when it is the one being edited
+                if (selected is KeyCardLocationPart { Part: KeyCardLocationPart.Section.Power } powerPart && focus.HasInsidePoint)
+                    scene.Points.Add(new MapPoint() { Owner = powerPart, Position = new PointF(focus.inside_x, focus.inside_z), Color = Color.Magenta });
             }
             switch (selected)
             {
@@ -1274,6 +1464,15 @@ namespace CaparePlugin
                 case InfectedPosition infected:
                     scene.MoveSelected = p => MovePosition(infected.Position, p);
                     break;
+                case KeyCardLocationPart { Part: KeyCardLocationPart.Section.Power } power when power.Location.HasInsidePoint:
+                    scene.MoveSelected = p =>
+                    {
+                        power.Location.inside_x = p.X;
+                        power.Location.inside_z = p.Y;
+                        if (MapData.FileExists)
+                            power.Location.inside_y = GetHeight(p);
+                    };
+                    break;
             }
             return scene;
         }
@@ -1289,6 +1488,18 @@ namespace CaparePlugin
             }
             if (selected != null)
                 scene.MoveSelected = p => MovePosition(selected.Position, p);
+            return scene;
+        }
+        private MapScene BuildTreasureScene(CapareTreasureStash? selected)
+        {
+            var scene = new MapScene() { Selected = selected };
+            foreach (CapareTreasureStash stash in _capareManager.CapareTreasureConfig.Data.m_Capare_Treasure_Stashs)
+            {
+                Vec3 pos = stash.StashPosition.Position;
+                scene.Points.Add(new MapPoint() { Owner = stash, Position = new PointF(pos.X, pos.Z), Color = stash.IsUnderground ? Color.Orange : Color.Red });
+            }
+            if (selected != null)
+                scene.MoveSelected = p => MovePosition(selected.StashPosition.Position, p);
             return scene;
         }
         private void MovePosition(Vec3 position, PointF mapPos)

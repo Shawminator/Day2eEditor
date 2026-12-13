@@ -39,6 +39,8 @@ namespace EconomyPlugin
             _suppressEvents = true;
 
             boatDecayMultiplierNUD.Value = (decimal)_data.boatDecayMultiplier;
+            motorbikeDecayMultiplierNUD.Value = (decimal)_data.motorbikeDecayMultiplier;
+            carDecayMultiplierNUD.Value = (decimal)_data.carDecayMultiplier;
             canDetachAttachedCarWheelsCB.Checked = (bool)_data.canDetachAttachedCarWheels;
             canDamageAttachedCarWheelsCB.Checked = (bool)_data.canDamageAttachedCarWheels;
             canDetachAttachedBikeWheelsCB.Checked = (bool)_data.canDetachAttachedBikeWheels;
@@ -50,6 +52,16 @@ namespace EconomyPlugin
         {
             if (_suppressEvents) return;
             _data.boatDecayMultiplier = boatDecayMultiplierNUD.Value;
+        }
+        private void motorbikeDecayMultiplierNUD_ValueChanged(object sender, EventArgs e)
+        {
+            if (_suppressEvents) return;
+            _data.motorbikeDecayMultiplier = motorbikeDecayMultiplierNUD.Value;
+        }
+        private void carDecayMultiplierNUD_ValueChanged(object sender, EventArgs e)
+        {
+            if (_suppressEvents) return;
+            _data.carDecayMultiplier = carDecayMultiplierNUD.Value;
         }
 
         private void canDetachAttachedCarWheelsCB_CheckedChanged(object sender, EventArgs e)

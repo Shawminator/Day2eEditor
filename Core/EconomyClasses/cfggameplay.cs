@@ -1087,7 +1087,7 @@ namespace Day2eEditor
         public bool? disableHeightPlacementCheck { get; set; }
         public bool? disableIsUnderwaterCheck { get; set; }
         public bool? disableIsInTerrainCheck { get; set; }
-        public bool? disableColdAreaBuildingCheck { get; set; }
+        public bool? disableColdAreaPlacementCheck { get; set; }
         public BindingList<string> disallowedTypesInUnderground { get; set; }
 
         public static ITEM_HologramData createDefaultData()
@@ -1104,7 +1104,7 @@ namespace Day2eEditor
                 disableHeightPlacementCheck = false,
                 disableIsUnderwaterCheck = false,
                 disableIsInTerrainCheck = false,
-                disableColdAreaBuildingCheck = false,
+                disableColdAreaPlacementCheck = false,
                 disallowedTypesInUnderground = new BindingList<string>(new[] { "FenceKit", "TerritoryFlagKit", "WatchtowerKit" })
             };
         }
@@ -1123,7 +1123,7 @@ namespace Day2eEditor
                 disableHeightPlacementCheck = disableHeightPlacementCheck,
                 disableIsUnderwaterCheck = disableIsUnderwaterCheck,
                 disableIsInTerrainCheck = disableIsInTerrainCheck,
-                disableColdAreaBuildingCheck = disableColdAreaBuildingCheck,
+                disableColdAreaPlacementCheck = disableColdAreaPlacementCheck,
                 disallowedTypesInUnderground = new BindingList<string>(
                     disallowedTypesInUnderground?.ToList() ?? new List<string>())
             };
@@ -1144,7 +1144,7 @@ namespace Day2eEditor
                    disableHeightPlacementCheck == other.disableHeightPlacementCheck &&
                    disableIsUnderwaterCheck == other.disableIsUnderwaterCheck &&
                    disableIsInTerrainCheck == other.disableIsInTerrainCheck &&
-                   disableColdAreaBuildingCheck == other.disableColdAreaBuildingCheck &&
+                   disableColdAreaPlacementCheck == other.disableColdAreaPlacementCheck &&
                    disallowedTypesInUnderground.SequenceEqual(other.disallowedTypesInUnderground);
         }
 
@@ -1215,10 +1215,10 @@ namespace Day2eEditor
                 fixes.Add("PlayerData.HologramData.disableIsInTerrainCheck was missing and has been set to defaults.");
             }
 
-            if (disableColdAreaBuildingCheck == null)
+            if (disableColdAreaPlacementCheck == null)
             {
-                disableColdAreaBuildingCheck = defaultHologramData.disableColdAreaBuildingCheck;
-                fixes.Add("PlayerData.HologramData.disableColdAreaBuildingCheck was missing and has been set to defaults.");
+                disableColdAreaPlacementCheck = defaultHologramData.disableColdAreaPlacementCheck;
+                fixes.Add("PlayerData.HologramData.disableColdAreaPlacementCheck was missing and has been set to defaults.");
             }
 
             if (disallowedTypesInUnderground == null)
@@ -1578,6 +1578,8 @@ namespace Day2eEditor
     public class ITEM_VehicleData : IDeepCloneable<ITEM_VehicleData>, IEquatable<ITEM_VehicleData>
     {
         public decimal? boatDecayMultiplier { get; set; }
+        public decimal? motorbikeDecayMultiplier { get; set; }
+        public decimal? carDecayMultiplier { get; set; }
         public bool? canDetachAttachedCarWheels { get; set; }
         public bool? canDamageAttachedCarWheels { get; set; }
         public bool? canDetachAttachedBikeWheels { get; set; }
@@ -1588,6 +1590,8 @@ namespace Day2eEditor
             return new ITEM_VehicleData()
             {
                 boatDecayMultiplier = 1,
+                motorbikeDecayMultiplier = 1,
+                carDecayMultiplier = 0,
                 canDetachAttachedCarWheels = true,
                 canDamageAttachedCarWheels = true,
                 canDetachAttachedBikeWheels = true,
@@ -1600,6 +1604,8 @@ namespace Day2eEditor
             return new ITEM_VehicleData
             {
                 boatDecayMultiplier = boatDecayMultiplier,
+                motorbikeDecayMultiplier = motorbikeDecayMultiplier,
+                carDecayMultiplier = carDecayMultiplier,
                 canDetachAttachedCarWheels = canDetachAttachedCarWheels,
                 canDamageAttachedCarWheels = canDamageAttachedCarWheels,
                 canDetachAttachedBikeWheels = canDetachAttachedBikeWheels,
@@ -1613,6 +1619,8 @@ namespace Day2eEditor
             if (ReferenceEquals(this, other)) return true;
 
             if (boatDecayMultiplier != other.boatDecayMultiplier ||
+                motorbikeDecayMultiplier != other.motorbikeDecayMultiplier ||
+                carDecayMultiplier != other.carDecayMultiplier ||
                 canDetachAttachedCarWheels != other.canDetachAttachedCarWheels ||
                 canDamageAttachedCarWheels != other.canDamageAttachedCarWheels ||
                 canDetachAttachedBikeWheels != other.canDetachAttachedBikeWheels ||
@@ -1633,6 +1641,18 @@ namespace Day2eEditor
             {
                 boatDecayMultiplier = defaultVehicleData.boatDecayMultiplier;
                 fixes.Add("VehicleData.boatDecayMultiplier was missing and has been set to defaults.");
+            }
+
+            if (motorbikeDecayMultiplier == null)
+            {
+                motorbikeDecayMultiplier = defaultVehicleData.motorbikeDecayMultiplier;
+                fixes.Add("VehicleData.motorbikeDecayMultiplier was missing and has been set to defaults.");
+            }
+
+            if (carDecayMultiplier == null)
+            {
+                carDecayMultiplier = defaultVehicleData.carDecayMultiplier;
+                fixes.Add("VehicleData.carDecayMultiplier was missing and has been set to defaults.");
             }
 
             if (canDetachAttachedCarWheels == null)

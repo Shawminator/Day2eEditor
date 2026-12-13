@@ -15,23 +15,31 @@ namespace CaparePlugin
         public CapareLPFrameworkConfig CapareLPFrameworkConfig { get; set; }
         public CapareWorkBenchConfig CapareWorkBenchConfig { get; set; }
         public CapareSalvageConfig CapareSalvageConfig { get; set; }
+        public CapareDeadSignalConfig CapareDeadSignalConfig { get; set; }
+        public CapareBedSpawnConfig CapareBedSpawnConfig { get; set; }
+        public CapareTreasureConfig CapareTreasureConfig { get; set; }
 
         public CapareManager() { }
         public void SetCapareStuff()
         {
             profilePath = Path.Combine(AppServices.GetRequired<ProjectManager>().CurrentProject.ProjectRoot, AppServices.GetRequired<ProjectManager>().CurrentProject.ProfileName);
 
-            // Capare_Scripts - $profile:Capare/
-            _paths["DynamicMusic"] = Path.Combine(profilePath, "Capare", "Capare_Dynamic_Music", "Capare_Dynamic_Music.json");
+            // All Capare mods now live under $profile:Capare/<Feature>/
+            string capareRoot = Path.Combine(profilePath, "Capare");
 
-            // Capare_Scripts_Shawminator - $profile:Capare_Shawminator/
-            _paths["KeyCardSystem"] = Path.Combine(profilePath, "Capare_Shawminator", "Capare_KeyCard_System", "Capare_KeyCard_System.json");
-            _paths["LootBox"] = Path.Combine(profilePath, "Capare_Shawminator", "Capare_LootBox", "Capare_LootBox.json");
-            _paths["LPFramework"] = Path.Combine(profilePath, "Capare_Shawminator", "Capare_LP_Framework", "Capare_LP_Framework.json");
+            _paths["DynamicMusic"] = Path.Combine(capareRoot, "DynamicMusic", "Capare_Dynamic_Music.json");
+            _paths["DeadSignal"] = Path.Combine(capareRoot, "DeadSignal", "DeadSignal.json");
 
-            // Capare_WorkBench - $profile:Capare_Workbench/
-            _paths["WorkBench"] = Path.Combine(profilePath, "Capare_Workbench", "CapareWorkBenchConfig.json");
-            _paths["Salvage"] = Path.Combine(profilePath, "Capare_Workbench", "CapareSalvageConfig.json");
+            _paths["KeyCardSystem"] = Path.Combine(capareRoot, "KeyCards", "Capare_KeyCard_System.json");
+            _paths["LootBox"] = Path.Combine(capareRoot, "LootBoxes", "Capare_LootBox.json");
+            _paths["LPFramework"] = Path.Combine(capareRoot, "LootFramework", "Capare_LP_Framework.json");
+
+            _paths["WorkBench"] = Path.Combine(capareRoot, "Workbench", "CapareWorkBenchConfig.json");
+            _paths["Salvage"] = Path.Combine(capareRoot, "Workbench", "CapareSalvageConfig.json");
+
+            _paths["BedSpawn"] = Path.Combine(capareRoot, "BedSpawn", "CapareBedSpawn.json");
+
+            _paths["Treasure"] = Path.Combine(capareRoot, "Treasure", "CapareTreasure.json");
 
             CreateFolders();
             LoadFiles();
@@ -76,6 +84,15 @@ namespace CaparePlugin
             CapareSalvageConfig = new CapareSalvageConfig(_paths["Salvage"]);
             LoadConfigWithErrorReport("Salvage", CapareSalvageConfig);
 
+            CapareDeadSignalConfig = new CapareDeadSignalConfig(_paths["DeadSignal"]);
+            LoadConfigWithErrorReport("DeadSignal", CapareDeadSignalConfig);
+
+            CapareBedSpawnConfig = new CapareBedSpawnConfig(_paths["BedSpawn"]);
+            LoadConfigWithErrorReport("BedSpawn", CapareBedSpawnConfig);
+
+            CapareTreasureConfig = new CapareTreasureConfig(_paths["Treasure"]);
+            LoadConfigWithErrorReport("Treasure", CapareTreasureConfig);
+
             // Writes out anything validation fixed on load, but not if a file failed to load,
             // as that would overwrite it with the defaults
             if (!HasErrors)
@@ -100,7 +117,10 @@ namespace CaparePlugin
                 CapareLootBoxConfig,
                 CapareLPFrameworkConfig,
                 CapareWorkBenchConfig,
-                CapareSalvageConfig
+                CapareSalvageConfig,
+                CapareDeadSignalConfig,
+                CapareBedSpawnConfig,
+                CapareTreasureConfig
             }.Where(x => x != null);
         }
         public IEnumerable<string> Save()

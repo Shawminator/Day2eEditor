@@ -11,7 +11,7 @@ namespace ExpansionPlugin
 {
     public class ExpansionVehiclesConfig : SingleFileConfigLoaderBase<ExpansionVehicleSettings>
     {
-        public const int CurrentVersion = 23;
+        public const int CurrentVersion = 24;
 
         public ExpansionVehiclesConfig(string path) : base(path)
         {
@@ -66,7 +66,8 @@ namespace ExpansionPlugin
        
         public decimal? PilotlessAutoHoverEngineStopDelaySeconds { get; set; }
         public decimal? RoughLandingVerticalSpeedThreshold { get; set;  }
-        
+        public int? ComputeAccurateVehicleMass { get; set; }
+
         public decimal? DamagedEngineStartupChancePercent { get; set; }
         
         public decimal? FuelConsumptionPercent { get; set; }
@@ -139,6 +140,7 @@ namespace ExpansionPlugin
 
             PilotlessAutoHoverEngineStopDelaySeconds = 300m;
             RoughLandingVerticalSpeedThreshold = 3.7m;
+            ComputeAccurateVehicleMass = 0;
 
             DamagedEngineStartupChancePercent = 100.0m;
 
@@ -359,6 +361,11 @@ namespace ExpansionPlugin
                 RoughLandingVerticalSpeedThreshold = 3.7m;
                 fixes.Add($"Corrected RoughLandingVerticalSpeedThreshold  to 3.7");
             }
+            if (ComputeAccurateVehicleMass is null or < 0 or > 1)
+            {
+                ComputeAccurateVehicleMass = 0;
+                fixes.Add($"Corrected ComputeAccurateVehicleMass to 0.");
+            }
             if (DamagedEngineStartupChancePercent == null)
             {
                 DamagedEngineStartupChancePercent = 100;
@@ -469,6 +476,7 @@ namespace ExpansionPlugin
                 DesyncInvulnerabilityTimeoutSeconds != other.DesyncInvulnerabilityTimeoutSeconds ||
                 PilotlessAutoHoverEngineStopDelaySeconds != other.PilotlessAutoHoverEngineStopDelaySeconds ||
                 RoughLandingVerticalSpeedThreshold != other.RoughLandingVerticalSpeedThreshold ||
+                ComputeAccurateVehicleMass != other.ComputeAccurateVehicleMass ||
                 DamagedEngineStartupChancePercent != other.DamagedEngineStartupChancePercent ||
                 FuelConsumptionPercent != other.FuelConsumptionPercent ||
                 EnableVehicleCovers != other.EnableVehicleCovers ||
@@ -565,6 +573,7 @@ namespace ExpansionPlugin
                 DesyncInvulnerabilityTimeoutSeconds = this.DesyncInvulnerabilityTimeoutSeconds,
                 PilotlessAutoHoverEngineStopDelaySeconds = this.PilotlessAutoHoverEngineStopDelaySeconds,
                 RoughLandingVerticalSpeedThreshold = this.RoughLandingVerticalSpeedThreshold,
+                ComputeAccurateVehicleMass = this.ComputeAccurateVehicleMass,
                 DamagedEngineStartupChancePercent = this.DamagedEngineStartupChancePercent,
                 FuelConsumptionPercent = this.FuelConsumptionPercent,
 

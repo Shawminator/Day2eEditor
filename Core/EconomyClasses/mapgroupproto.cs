@@ -217,16 +217,20 @@ namespace Day2eEditor
                     }
                 }
 
-                for (int j = 0; j < g.dispatch.Count; j++)
+                for (int d = 0; d < g.dispatch.Count; d++)
                 {
-                    var proxy = g.dispatch[j];
+                    var proxies = g.dispatch[d].proxy;
+                    for (int j = 0; j < proxies.Count; j++)
+                    {
+                        var proxy = proxies[j];
 
-                    if (string.IsNullOrWhiteSpace(proxy.type))
-                        yield return $"group[{i}].dispatch[{j}] has a missing or empty type.";
-                    if (string.IsNullOrWhiteSpace(proxy.pos))
-                        yield return $"group[{i}].dispatch[{j}] has a missing or empty pos.";
-                    if (string.IsNullOrWhiteSpace(proxy.rpy))
-                        yield return $"group[{i}].dispatch[{j}] has a missing or empty rpy.";
+                        if (string.IsNullOrWhiteSpace(proxy.type))
+                            yield return $"group[{i}].dispatch[{d}].proxy[{j}] has a missing or empty type.";
+                        if (string.IsNullOrWhiteSpace(proxy.pos))
+                            yield return $"group[{i}].dispatch[{d}].proxy[{j}] has a missing or empty pos.";
+                        if (string.IsNullOrWhiteSpace(proxy.rpy))
+                            yield return $"group[{i}].dispatch[{d}].proxy[{j}] has a missing or empty rpy.";
+                    }
                 }
             }
         }
@@ -368,8 +372,9 @@ namespace Day2eEditor
     {
         private BindingList<prototypeGroupValue>? _value;
         private BindingList<prototypeGroupUsage>? _usage;
+        private BindingList<prototypeGroupContainerCategory>? _category;
         private BindingList<prototypeGroupContainer>? _container;
-        private BindingList<prototypeGroupProxy>? _dispatch;
+        private BindingList<prototypeGroupDispatch>? _dispatch;
 
         [XmlElement("value")]
         public BindingList<prototypeGroupValue> value
@@ -385,6 +390,14 @@ namespace Day2eEditor
             set => _usage = value;
         }
 
+        /// <summary>Group-level categories. Rare (one group in vanilla Sakhal); kept so saving does not drop them.</summary>
+        [XmlElement("category")]
+        public BindingList<prototypeGroupContainerCategory> category
+        {
+            get => _category ??= new BindingList<prototypeGroupContainerCategory>();
+            set => _category = value;
+        }
+
         [XmlElement("container")]
         public BindingList<prototypeGroupContainer> container
         {
@@ -392,10 +405,11 @@ namespace Day2eEditor
             set => _container = value;
         }
 
-        [XmlArrayItem("proxy", IsNullable = true)]
-        public BindingList<prototypeGroupProxy> dispatch
+        /// <summary>Each &lt;dispatch&gt; block is a separate set of proxies with its own dechance; a group can have several.</summary>
+        [XmlElement("dispatch")]
+        public BindingList<prototypeGroupDispatch> dispatch
         {
-            get => _dispatch ??= new BindingList<prototypeGroupProxy>();
+            get => _dispatch ??= new BindingList<prototypeGroupDispatch>();
             set => _dispatch = value;
         }
 
@@ -480,6 +494,7 @@ namespace Day2eEditor
                    lootmaxSpecified == other.lootmaxSpecified &&
                    value.SequenceEqual(other.value) &&
                    usage.SequenceEqual(other.usage) &&
+                   category.SequenceEqual(other.category) &&
                    container.SequenceEqual(other.container) &&
                    dispatch.SequenceEqual(other.dispatch);
         }
@@ -500,8 +515,48 @@ namespace Day2eEditor
                 lootmaxSpecified = lootmaxSpecified,
                 value = new BindingList<prototypeGroupValue>(value.Select(x => x.Clone()).ToList()),
                 usage = new BindingList<prototypeGroupUsage>(usage.Select(x => x.Clone()).ToList()),
+                category = new BindingList<prototypeGroupContainerCategory>(category.Select(x => x.Clone()).ToList()),
                 container = new BindingList<prototypeGroupContainer>(container.Select(x => x.Clone()).ToList()),
-                dispatch = new BindingList<prototypeGroupProxy>(dispatch.Select(x => x.Clone()).ToList())
+                dispatch = new BindingList<prototypeGroupDispatch>(dispatch.Select(x => x.Clone()).ToList())
+            };
+        }
+    }
+
+    [Serializable]
+    [DesignerCategory("code")]
+    [XmlType(AnonymousType = true)]
+    public partial class prototypeGroupDispatch : IEquatable<prototypeGroupDispatch>, IDeepCloneable<prototypeGroupDispatch>
+    {
+        private BindingList<prototypeGroupProxy>? _proxy;
+
+        /// <summary>Chance (0-1) that the dispatched proxies are removed. Kept as text so the file's own number formatting round-trips.</summary>
+        [XmlAttribute]
+        public string? dechance { get; set; }
+
+        [XmlElement("proxy")]
+        public BindingList<prototypeGroupProxy> proxy
+        {
+            get => _proxy ??= new BindingList<prototypeGroupProxy>();
+            set => _proxy = value;
+        }
+
+        public bool Equals(prototypeGroupDispatch? other)
+        {
+            if (other is null) return false;
+            if (ReferenceEquals(this, other)) return true;
+
+            return string.Equals(dechance, other.dechance, StringComparison.Ordinal) &&
+                   proxy.SequenceEqual(other.proxy);
+        }
+
+        public override bool Equals(object? obj) => Equals(obj as prototypeGroupDispatch);
+
+        public prototypeGroupDispatch Clone()
+        {
+            return new prototypeGroupDispatch
+            {
+                dechance = dechance,
+                proxy = new BindingList<prototypeGroupProxy>(proxy.Select(x => x.Clone()).ToList())
             };
         }
     }
@@ -572,6 +627,7 @@ namespace Day2eEditor
     {
         private BindingList<prototypeGroupContainerCategory>? _category;
         private BindingList<prototypeGroupContainerTag>? _tag;
+        private BindingList<prototypeGroupUsage>? _usage;
         private BindingList<prototypeGroupContainerPoint>? _point;
 
         [XmlElement("category")]
@@ -586,6 +642,14 @@ namespace Day2eEditor
         {
             get => _tag ??= new BindingList<prototypeGroupContainerTag>();
             set => _tag = value;
+        }
+
+        /// <summary>Container-level usages. Rare (two containers in vanilla Sakhal); kept so saving does not drop them.</summary>
+        [XmlElement("usage")]
+        public BindingList<prototypeGroupUsage> usage
+        {
+            get => _usage ??= new BindingList<prototypeGroupUsage>();
+            set => _usage = value;
         }
 
         [XmlElement("point")]
@@ -642,6 +706,7 @@ namespace Day2eEditor
                    lootmaxSpecified == other.lootmaxSpecified &&
                    category.SequenceEqual(other.category) &&
                    tag.SequenceEqual(other.tag) &&
+                   usage.SequenceEqual(other.usage) &&
                    point.SequenceEqual(other.point);
         }
 
@@ -656,6 +721,7 @@ namespace Day2eEditor
                 lootmaxSpecified = lootmaxSpecified,
                 category = new BindingList<prototypeGroupContainerCategory>(category.Select(x => x.Clone()).ToList()),
                 tag = new BindingList<prototypeGroupContainerTag>(tag.Select(x => x.Clone()).ToList()),
+                usage = new BindingList<prototypeGroupUsage>(usage.Select(x => x.Clone()).ToList()),
                 point = new BindingList<prototypeGroupContainerPoint>(point.Select(x => x.Clone()).ToList())
             };
         }
@@ -776,12 +842,16 @@ namespace Day2eEditor
         [XmlAttribute]
         public string? rpy { get; set; }
 
+        [XmlAttribute]
+        public string? dechance { get; set; }
+
         public bool Equals(prototypeGroupProxy? other)
         {
             if (other is null) return false;
             return string.Equals(type, other.type, StringComparison.Ordinal) &&
                    string.Equals(pos, other.pos, StringComparison.Ordinal) &&
-                   string.Equals(rpy, other.rpy, StringComparison.Ordinal);
+                   string.Equals(rpy, other.rpy, StringComparison.Ordinal) &&
+                   string.Equals(dechance, other.dechance, StringComparison.Ordinal);
         }
 
         public override bool Equals(object? obj) => Equals(obj as prototypeGroupProxy);
@@ -792,7 +862,8 @@ namespace Day2eEditor
             {
                 type = type,
                 pos = pos,
-                rpy = rpy
+                rpy = rpy,
+                dechance = dechance
             };
         }
     }

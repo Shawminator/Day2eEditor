@@ -45,6 +45,8 @@
             label1 = new Label();
             FuelConsumptionPercentNUD = new NumericUpDown();
             darkLabel297 = new Label();
+            ComputeAccurateVehicleMassCB = new CheckBox();
+            labelComputeAccurateVehicleMass = new Label();
             ShowVehicleOwnersCB = new CheckBox();
             CollisionDamageIfEngineOffCB = new CheckBox();
             CollisionDamageMinSpeedKmhNUD = new NumericUpDown();
@@ -103,6 +105,8 @@
             groupBox41.Controls.Add(label1);
             groupBox41.Controls.Add(FuelConsumptionPercentNUD);
             groupBox41.Controls.Add(darkLabel297);
+            groupBox41.Controls.Add(ComputeAccurateVehicleMassCB);
+            groupBox41.Controls.Add(labelComputeAccurateVehicleMass);
             groupBox41.Controls.Add(ShowVehicleOwnersCB);
             groupBox41.Controls.Add(CollisionDamageIfEngineOffCB);
             groupBox41.Controls.Add(CollisionDamageMinSpeedKmhNUD);
@@ -136,7 +140,7 @@
             groupBox41.Margin = new Padding(4, 3, 4, 3);
             groupBox41.Name = "groupBox41";
             groupBox41.Padding = new Padding(4, 3, 4, 3);
-            groupBox41.Size = new Size(626, 704);
+            groupBox41.Size = new Size(626, 734);
             groupBox41.TabIndex = 9;
             groupBox41.TabStop = false;
             groupBox41.Text = "General";
@@ -328,7 +332,31 @@
             darkLabel297.Size = new Size(148, 15);
             darkLabel297.TabIndex = 26;
             darkLabel297.Text = "Fuel Consumption Percent";
-            // 
+            //
+            // ComputeAccurateVehicleMassCB
+            //
+            ComputeAccurateVehicleMassCB.AutoSize = true;
+            ComputeAccurateVehicleMassCB.ForeColor = SystemColors.Control;
+            ComputeAccurateVehicleMassCB.Location = new Point(285, 686);
+            ComputeAccurateVehicleMassCB.Margin = new Padding(4, 3, 4, 3);
+            ComputeAccurateVehicleMassCB.Name = "ComputeAccurateVehicleMassCB";
+            ComputeAccurateVehicleMassCB.Size = new Size(15, 14);
+            ComputeAccurateVehicleMassCB.TabIndex = 41;
+            ComputeAccurateVehicleMassCB.Tag = "ComputeAccurateVehicleMass";
+            ComputeAccurateVehicleMassCB.UseVisualStyleBackColor = true;
+            ComputeAccurateVehicleMassCB.CheckedChanged += ComputeAccurateVehicleMassCB_CheckedChanged;
+            //
+            // labelComputeAccurateVehicleMass
+            //
+            labelComputeAccurateVehicleMass.AutoSize = true;
+            labelComputeAccurateVehicleMass.ForeColor = Color.FromArgb(220, 220, 220);
+            labelComputeAccurateVehicleMass.Location = new Point(14, 685);
+            labelComputeAccurateVehicleMass.Margin = new Padding(4, 0, 4, 0);
+            labelComputeAccurateVehicleMass.Name = "labelComputeAccurateVehicleMass";
+            labelComputeAccurateVehicleMass.Size = new Size(175, 15);
+            labelComputeAccurateVehicleMass.TabIndex = 40;
+            labelComputeAccurateVehicleMass.Text = "Compute Accurate Vehicle Mass";
+            //
             // ShowVehicleOwnersCB
             // 
             ShowVehicleOwnersCB.AutoSize = true;
@@ -689,7 +717,7 @@
             Controls.Add(groupBox41);
             ForeColor = SystemColors.Control;
             Name = "ExpansionVehicleSettingsGeneralControl";
-            Size = new Size(626, 707);
+            Size = new Size(626, 737);
             groupBox41.ResumeLayout(false);
             groupBox41.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)PilotlessAutoHoverEngineStopDelaySecondsNUD).EndInit();
@@ -751,5 +779,7 @@
         private Label label12;
         private NumericUpDown RoughLandingVerticalSpeedThresholdNUD;
         private Label label11;
+        private CheckBox ComputeAccurateVehicleMassCB;
+        private Label labelComputeAccurateVehicleMass;
     }
 }

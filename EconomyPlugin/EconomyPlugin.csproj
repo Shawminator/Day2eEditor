@@ -38,6 +38,18 @@
   </ItemGroup>
 
   <ItemGroup>
+    <Compile Update="IUIHandler\BunkerBroadcast\cfgbunkerbroadcastPlaybackControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="IUIHandler\BunkerBroadcast\cfgbunkerbroadcastProxyControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="IUIHandler\BunkerBroadcast\cfgbunkerbroadcastSchedulerControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="IUIHandler\BunkerBroadcast\cfgbunkerbroadcastSettingsControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
     <Compile Update="IUIHandler\definitions\cfglimitsdefinitionValueControl.cs">
       <SubType>UserControl</SubType>
     </Compile>
