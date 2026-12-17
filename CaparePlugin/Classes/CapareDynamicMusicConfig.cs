@@ -133,7 +133,7 @@ namespace CaparePlugin
             return fixes;
         }
 
-        public bool Equals(CapareDynamicMusicSettings other) => CapareJson.AreEqual(this, other);
+        public bool Equals(CapareDynamicMusicSettings? other) => CapareJson.AreEqual(this, other);
         public override bool Equals(object? obj) => Equals(obj as CapareDynamicMusicSettings);
         public override int GetHashCode() => base.GetHashCode();
         public CapareDynamicMusicSettings Clone() => CapareJson.Clone(this);

@@ -109,7 +109,7 @@ namespace CaparePlugin
             return fixes;
         }
 
-        public bool Equals(CapareDeadSignalData other) => CapareJson.AreEqual(this, other);
+        public bool Equals(CapareDeadSignalData? other) => CapareJson.AreEqual(this, other);
         public override bool Equals(object? obj) => Equals(obj as CapareDeadSignalData);
         public override int GetHashCode() => base.GetHashCode();
         public CapareDeadSignalData Clone() => CapareJson.Clone(this);

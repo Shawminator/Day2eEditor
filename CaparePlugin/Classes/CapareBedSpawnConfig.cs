@@ -48,6 +48,8 @@ namespace CaparePlugin
 
         public CapareBedSpawnData()
         {
+            DestroyBedTools = new BindingList<string>();
+            SpawnSelectHoldPosition = new Vec3(0f, 0f, 0f);
         }
 
         // Same values as the CapareBedSpawnConfig constructor in the mod
@@ -114,7 +116,7 @@ namespace CaparePlugin
             return fixes;
         }
 
-        public bool Equals(CapareBedSpawnData other) => CapareJson.AreEqual(this, other);
+        public bool Equals(CapareBedSpawnData? other) => CapareJson.AreEqual(this, other);
         public override bool Equals(object? obj) => Equals(obj as CapareBedSpawnData);
         public override int GetHashCode() => base.GetHashCode();
         public CapareBedSpawnData Clone() => CapareJson.Clone(this);
