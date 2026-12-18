@@ -42,8 +42,14 @@ the map views, are installed from the Project Manager.
    its map addon is downloaded if it isn't installed yet.
 2. Enter your server's connection details (FTP, FTPS or SFTP) and save.
 3. Set the project as active. The other plugins now work on that project's files.
-4. In **DayZ File Manager**, use **Test Connection**, then download the server's files into
-   the project. Edit them in the other plugins, then upload your changes.
+4. In **DayZ File Manager**, use **Connection > Test Connection**, then
+   **Connection > Set up Remote Root** to pick the folder on the server that holds
+   `mpmissions` and the profile folder. This is required before your first download.
+5. Use **Download > Download All** to copy the server's files into the project. Edit them
+   in the other plugins, then upload your changes with **Sync To Server**.
+
+The full walkthrough is in the wiki:
+[Getting Started](https://github.com/Shawminator/Day2eEditor/wiki/Getting-Started).
 
 The File Manager keeps track of which files you changed. If the server's copy changed too
 since you last synced, it shows both versions side by side and lets you choose which
