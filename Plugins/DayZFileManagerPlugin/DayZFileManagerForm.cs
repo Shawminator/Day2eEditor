@@ -526,6 +526,10 @@ namespace DayZFileManagerPlugin
             string relativePath = Path.GetRelativePath(project.ProjectRoot, localPath);
             return CombineRemote(project.ServerSettings.RootPath, relativePath);
         }
+        // The attachment dump written by the Economy Manager's dump script into the profile
+        // folder ($profile:\UniversalAttachments.json); the Economy Manager reads it from there.
+        private const string AttachmentDumpFile = "UniversalAttachments.json";
+
         // Remote servers (Linux especially) need '/' separators, which Path.Combine doesn't give on Windows
         private static string CombineRemote(string root, params string[] parts)
         {
@@ -625,7 +629,7 @@ namespace DayZFileManagerPlugin
                     .Concat(CollectFileTimes(tempMissionPath, localMissionPath))
                     .ToList();
 
-                Helper.ClearDirectory(localProfilePath, "DumpAttatch.json", "map_output.txt");
+                Helper.ClearDirectory(localProfilePath, AttachmentDumpFile, "map_output.txt");
                 Helper.ClearDirectory(localMissionPath);
 
                 MoveDirectoryContents(tempProfilePath, localProfilePath);
@@ -724,7 +728,7 @@ namespace DayZFileManagerPlugin
         private void button2_Click(object sender, EventArgs e)
         {
             var result = MessageBox.Show(
-                "This will overwrite any DumpAttch.json thats currently in the profile dir.\n\nDo you want to continue?",
+                $"This will overwrite any {AttachmentDumpFile} that's currently in the profile folder.\n\nDo you want to continue?",
                 "Confirm Download",
                 MessageBoxButtons.YesNo,
                 MessageBoxIcon.Warning);
@@ -736,16 +740,16 @@ namespace DayZFileManagerPlugin
             string profileDir = _projectManager.CurrentProject.ProfileName;
             string profile = Path.GetFileName(profileDir);
             string localProfilePath = Path.Combine(_projectManager.CurrentProject.ProjectRoot, profile);
-            string localmapoutputpath = Path.Combine(localProfilePath, "DumpAttatch.json");
-            string remotemapoutputpath = CombineRemote(_projectManager.CurrentProject.ServerSettings.RootPath, profile, "DumpAttatch.json");
+            string localDumpPath = Path.Combine(localProfilePath, AttachmentDumpFile);
+            string remoteDumpPath = CombineRemote(_projectManager.CurrentProject.ServerSettings.RootPath, profile, AttachmentDumpFile);
 
             try
             {
-                ftp.Download(_projectManager.CurrentProject.ServerSettings, remotemapoutputpath, localmapoutputpath);
+                ftp.Download(_projectManager.CurrentProject.ServerSettings, remoteDumpPath, localDumpPath);
             }
             catch (Exception ex)
             {
-                ShowTransferError("Downloading DumpAttatch.json", ex);
+                ShowTransferError($"Downloading {AttachmentDumpFile}", ex);
             }
         }
         private void pendingListView_SelectedIndexChanged(object sender, EventArgs e)
