@@ -368,3 +368,6 @@ FodyWeavers.xsd
 /Day2eEditor/Maps/Capare_Map.png
 /ExpansionPlugin/Thumbs.db
 /ExpansionPlugin/Icons/Thumbs.db
+
+# Release script output
+release-out/
