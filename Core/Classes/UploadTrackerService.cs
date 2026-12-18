@@ -11,7 +11,9 @@ namespace Day2eEditor
     {
         Upload,
         Remove,
-        Download
+        Download,
+        // Changed both locally (waiting to upload) and on the server; the user picks which copy wins
+        Conflict
     }
     public class PendingUploadFile
     {
@@ -30,11 +32,132 @@ namespace Day2eEditor
 
         public IReadOnlyDictionary<string, List<PendingUploadFile>> PendingFiles => _pendingFiles;
 
+        // Set when the saved tracker file couldn't be read, so the host can tell the user
+        public string? LoadError { get; private set; }
+
+        // The server's modified time (UTC) for each file the last time it was uploaded or
+        // downloaded, per project. If the server's time differs from this later, the file was
+        // changed on the server since we last synced, whichever copy looks newer.
+        private readonly string _syncStatePath;
+        private readonly Dictionary<string, Dictionary<string, DateTime>> _serverTimes;
+
         public UploadTrackerService(string saveFilePath)
         {
             _saveFilePath = saveFilePath;
             _pendingFiles = new Dictionary<string, List<PendingUploadFile>>(StringComparer.OrdinalIgnoreCase);
+            _syncStatePath = Path.Combine(
+                Path.GetDirectoryName(Path.GetFullPath(saveFilePath)) ?? string.Empty,
+                "syncState.json");
+            _serverTimes = new Dictionary<string, Dictionary<string, DateTime>>(StringComparer.OrdinalIgnoreCase);
             Load();
+            LoadSyncState();
+        }
+
+        // -----------------------------
+        // Last-synced server times
+        // -----------------------------
+
+        public DateTime? GetLastSyncedServerTime(string projectName, string filePath)
+        {
+            if (string.IsNullOrWhiteSpace(projectName) || string.IsNullOrWhiteSpace(filePath))
+                return null;
+
+            if (_serverTimes.TryGetValue(projectName, out var times) &&
+                times.TryGetValue(NormalizePath(filePath), out var time))
+                return time;
+
+            return null;
+        }
+
+        public void SetLastSyncedServerTime(string projectName, string filePath, DateTime serverModifiedUtc)
+        {
+            SetLastSyncedServerTimes(projectName, new[] { (filePath, serverModifiedUtc) });
+        }
+
+        public void SetLastSyncedServerTimes(string projectName, IEnumerable<(string FilePath, DateTime ServerModifiedUtc)> entries)
+        {
+            if (string.IsNullOrWhiteSpace(projectName) || entries == null)
+                return;
+
+            if (!_serverTimes.TryGetValue(projectName, out var times))
+            {
+                times = new Dictionary<string, DateTime>(StringComparer.OrdinalIgnoreCase);
+                _serverTimes[projectName] = times;
+            }
+
+            foreach (var (filePath, serverModifiedUtc) in entries)
+            {
+                if (string.IsNullOrWhiteSpace(filePath))
+                    continue;
+
+                times[NormalizePath(filePath)] = DateTime.SpecifyKind(serverModifiedUtc.ToUniversalTime(), DateTimeKind.Utc);
+            }
+
+            SaveSyncState();
+        }
+
+        public void ForgetServerTime(string projectName, string filePath)
+        {
+            if (string.IsNullOrWhiteSpace(projectName) || string.IsNullOrWhiteSpace(filePath))
+                return;
+
+            if (_serverTimes.TryGetValue(projectName, out var times) && times.Remove(NormalizePath(filePath)))
+                SaveSyncState();
+        }
+
+        // Clears pending entries for every file inside a folder (e.g. after the whole folder
+        // was replaced from the server)
+        public void MarkUploadedUnder(string projectName, string folderPath)
+        {
+            if (string.IsNullOrWhiteSpace(projectName) || string.IsNullOrWhiteSpace(folderPath))
+                return;
+
+            if (!_pendingFiles.TryGetValue(projectName, out var list))
+                return;
+
+            string prefix = NormalizePath(folderPath).TrimEnd('/') + "/";
+            if (list.RemoveAll(x => NormalizePath(x.FullPath).StartsWith(prefix, StringComparison.OrdinalIgnoreCase)) > 0)
+                Save();
+        }
+
+        private void SaveSyncState()
+        {
+            var json = JsonSerializer.Serialize(_serverTimes, new JsonSerializerOptions { WriteIndented = true });
+            string tempPath = _syncStatePath + ".tmp";
+            File.WriteAllText(tempPath, json);
+            File.Move(tempPath, _syncStatePath, overwrite: true);
+        }
+
+        private void LoadSyncState()
+        {
+            if (!File.Exists(_syncStatePath))
+                return;
+
+            try
+            {
+                var data = JsonSerializer.Deserialize<Dictionary<string, Dictionary<string, DateTime>>>(
+                    File.ReadAllText(_syncStatePath));
+                if (data == null)
+                    return;
+
+                foreach (var kvp in data)
+                {
+                    if (string.IsNullOrWhiteSpace(kvp.Key) || kvp.Value == null)
+                        continue;
+
+                    var times = new Dictionary<string, DateTime>(StringComparer.OrdinalIgnoreCase);
+                    foreach (var entry in kvp.Value)
+                        times[NormalizePath(entry.Key)] = DateTime.SpecifyKind(entry.Value.ToUniversalTime(), DateTimeKind.Utc);
+
+                    _serverTimes[kvp.Key] = times;
+                }
+            }
+            catch (Exception ex)
+            {
+                // Only an aid for spotting server changes; without it the older newer-than check is used
+                _serverTimes.Clear();
+                Console.WriteLine($"[UploadTracker] Could not read {_syncStatePath}: {ex.Message}");
+            }
         }
 
         public void InitializeProjects(IEnumerable<Project> projects)
@@ -109,10 +232,25 @@ namespace Day2eEditor
             if (!_pendingFiles.TryGetValue(projectName, out var list))
                 return;
 
+            // Compare normalised paths, as MarkForUpload does, so '/' vs '\' differences still match
+            var normalizedPath = NormalizePath(filePath);
             list.RemoveAll(x =>
-                string.Equals(x.FullPath, filePath, StringComparison.OrdinalIgnoreCase));
+                string.Equals(NormalizePath(x.FullPath), normalizedPath, StringComparison.OrdinalIgnoreCase));
 
             Save();
+        }
+
+        public PendingUploadFile? FindFile(string projectName, string filePath)
+        {
+            if (string.IsNullOrWhiteSpace(projectName) || string.IsNullOrWhiteSpace(filePath))
+                return null;
+
+            if (!_pendingFiles.TryGetValue(projectName, out var list))
+                return null;
+
+            var normalizedPath = NormalizePath(filePath);
+            return list.FirstOrDefault(x =>
+                string.Equals(NormalizePath(x.FullPath), normalizedPath, StringComparison.OrdinalIgnoreCase));
         }
 
         public void MarkAllUploaded(string projectName)
@@ -228,6 +366,8 @@ namespace Day2eEditor
             return action switch
             {
                 PendingServerAction.Remove => "[REMOVE]",
+                PendingServerAction.Download => "[DOWNLOAD]",
+                PendingServerAction.Conflict => "[CONFLICT]",
                 _ => "[UPLOAD]"
             };
         }
@@ -253,6 +393,12 @@ namespace Day2eEditor
 
             _pendingFiles[newName] = list;
             Save();
+
+            if (_serverTimes.Remove(oldName, out var times))
+            {
+                _serverTimes[newName] = times;
+                SaveSyncState();
+            }
         }
 
         public void RemoveProject(string projectName)
@@ -264,6 +410,11 @@ namespace Day2eEditor
             {
                 Save();
             }
+
+            if (_serverTimes.Remove(projectName))
+            {
+                SaveSyncState();
+            }
         }
 
         private void Save()
@@ -274,7 +425,11 @@ namespace Day2eEditor
             };
 
             var json = JsonSerializer.Serialize(_pendingFiles, options);
-            File.WriteAllText(_saveFilePath, json);
+
+            // Write to a temp file and swap it in, so a crash mid-write can't leave a half-written tracker
+            string tempPath = _saveFilePath + ".tmp";
+            File.WriteAllText(tempPath, json);
+            File.Move(tempPath, _saveFilePath, overwrite: true);
         }
 
         private void Load()
@@ -309,9 +464,29 @@ namespace Day2eEditor
                     _pendingFiles[kvp.Key] = deduped;
                 }
             }
-            catch
+            catch (Exception ex)
             {
                 _pendingFiles.Clear();
+
+                // Keep the unreadable file instead of letting the next save overwrite it
+                string backupPath = Path.Combine(
+                    Path.GetDirectoryName(Path.GetFullPath(_saveFilePath)) ?? string.Empty,
+                    $"{Path.GetFileNameWithoutExtension(_saveFilePath)}.unreadable-{DateTime.Now:yyyyMMdd-HHmmss}.json");
+
+                try
+                {
+                    File.Copy(_saveFilePath, backupPath, overwrite: true);
+                    LoadError = $"The list of files waiting to upload could not be read ({ex.Message}).\n\n" +
+                                $"A copy of it was kept at:\n{backupPath}\n\n" +
+                                "The list starts empty. Use \"Check for changes on server\" in the File Manager to find files that still need uploading.";
+                }
+                catch (Exception copyEx)
+                {
+                    LoadError = $"The list of files waiting to upload could not be read ({ex.Message}), " +
+                                $"and a backup copy could not be made ({copyEx.Message}).";
+                }
+
+                Console.WriteLine($"[UploadTracker] {LoadError}");
             }
         }
         private static string NormalizePath(string path)

@@ -11,6 +11,8 @@ namespace Day2eEditor
     {
         bool TestConnection(ProjectServerSettings settings);
         List<RemoteItem> ListDirectory(ProjectServerSettings settings, string path);
+        // One file's details on the server (time in UTC), or null if it isn't there
+        RemoteItem? GetFileInfo(ProjectServerSettings settings, string remotePath);
         void Upload(ProjectServerSettings settings, string localPath, string remotePath);
         void Download(ProjectServerSettings settings, string remotePath, string localPath);
         void DownloadDirectory(ProjectServerSettings settings, string remoteRoot, string localRoot, bool checknewer = false);

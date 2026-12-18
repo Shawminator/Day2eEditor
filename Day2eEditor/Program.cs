@@ -46,9 +46,22 @@ namespace Day2eEditor
             projectManager.Load();
 
             // Register upload tracker
-            var uploadTracker = new UploadTrackerService("pendingUploads.json");
+            // Keep the tracker next to the exe, so it doesn't depend on the folder the app was started from
+            string trackerPath = Path.Combine(AppContext.BaseDirectory, "pendingUploads.json");
+            string oldTrackerPath = Path.GetFullPath("pendingUploads.json");
+            if (!File.Exists(trackerPath) && File.Exists(oldTrackerPath))
+            {
+                try { File.Copy(oldTrackerPath, trackerPath); }
+                catch (Exception ex) { Console.WriteLine($"[UploadTracker] Could not move {oldTrackerPath}: {ex.Message}"); }
+            }
+
+            var uploadTracker = new UploadTrackerService(trackerPath);
             uploadTracker.InitializeProjects(projectManager.Projects);
             AppServices.Register(uploadTracker);
+            if (uploadTracker.LoadError != null)
+            {
+                MessageBox.Show(uploadTracker.LoadError, "Upload Tracker", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            }
 
             string activeProject = projectManager.CurrentProject == null
                 ? "Active Project : None Selected"

@@ -80,6 +80,66 @@ namespace Day2eEditor
 
             return items;
         }
+        public RemoteItem? GetFileInfo(ProjectServerSettings settings, string remotePath)
+        {
+            remotePath = remotePath.Replace("\\", "/");
+            switch (settings.Protocol)
+            {
+                case TransferProtocol.Sftp:
+                    {
+                        using var client = CreateSftp(settings);
+                        client.Connect();
+                        try
+                        {
+                            if (!client.Exists(remotePath))
+                                return null;
+
+                            var attrs = client.GetAttributes(remotePath);
+                            if (attrs.IsDirectory)
+                                return null;
+
+                            return new RemoteItem
+                            {
+                                Name = Path.GetFileName(remotePath),
+                                FullPath = remotePath,
+                                Size = attrs.Size,
+                                Modified = attrs.LastWriteTimeUtc
+                            };
+                        }
+                        finally
+                        {
+                            client.Disconnect();
+                        }
+                    }
+
+                case TransferProtocol.Ftp:
+                case TransferProtocol.Ftps:
+                    {
+                        using var client = CreateFtp(settings);
+                        client.Connect();
+                        try
+                        {
+                            if (!client.FileExists(remotePath))
+                                return null;
+
+                            return new RemoteItem
+                            {
+                                Name = Path.GetFileName(remotePath),
+                                FullPath = remotePath,
+                                Size = client.GetFileSize(remotePath),
+                                // Same conversion as the listing, so times compare the same way
+                                Modified = client.GetModifiedTime(remotePath).ToUniversalTime()
+                            };
+                        }
+                        finally
+                        {
+                            client.Disconnect();
+                        }
+                    }
+            }
+
+            return null;
+        }
         public void Upload(ProjectServerSettings settings, string localPath, string remotePath)
         {
             switch (settings.Protocol)
@@ -688,6 +748,12 @@ namespace Day2eEditor
                     throw new IOException($"Download of {remote} failed ({status}).");
 
                 File.Move(tempFile, local, overwrite: true);
+
+                // Give the local copy the server's time, as SFTP does; otherwise it looks newer
+                // than the server and the next change check offers to upload it again
+                var remoteModified = client.GetModifiedTime(remote);
+                if (remoteModified != DateTime.MinValue)
+                    File.SetLastWriteTimeUtc(local, remoteModified.ToUniversalTime());
             }
             finally
             {
