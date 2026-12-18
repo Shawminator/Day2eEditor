@@ -1,0 +1,85 @@
+# Day2eEditor — notes for Claude
+
+A C# .NET 9 WinForms editor for DayZ server files (economy, Expansion mod, file sync),
+built from plugins. Repo: `github.com/Shawminator/Day2eEditor` (public), branch `master`.
+Wiki: separate clone at `..\Day2eEditor.wiki` (push it on its own).
+
+## Working rules
+
+- **WinForms: always use the designer.** Controls go in `.Designer.cs` /
+  `InitializeComponent` so the form opens in Visual Studio. Never build forms in code at runtime.
+- **Commit and push only when asked.** Every push to `master` can publish a release (below).
+- Commit messages end with `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
+  No model names elsewhere in commits or code.
+- After a release, `git pull` before the next change: the workflow commits version bumps
+  back to `master`.
+- Check builds with `dotnet build Day2eEditor.sln -c Release`. Expect 0 errors and a few
+  hundred warnings.
+
+## Layout
+
+| Folder | What |
+|---|---|
+| `Core\` | Shared services and data classes (`AppServices`, `FileService`, config loaders, `EconomyClasses\`) |
+| `CoreUI\` | Shared WinForms controls |
+| `Day2eEditor\` | Main exe, plugin loader, auto-update |
+| `Updater\` | Updater exe shipped in the main zip |
+| `Plugins\` | CaparePlugin, DayZFileManagerPlugin, EconomyPlugin, ExpansionPlugin, ProjectsPlugin |
+| `Templates\TemplatePlugin\` | Starting point for a new plugin |
+| `Tools\ChecksumGenerator\` | Writes `sha256:` checksums for `Manifest.json` |
+| `build\` | `release.ps1` and its README |
+| `Manifest.json` | Versions and checksums the editor's updater reads. Written by the release, don't hand-edit (except map addons) |
+
+`DynamicWeatherPlugin\` at the root holds only a stale `obj\` folder. It isn't part of the solution.
+
+## How the code fits together
+
+- Services: `AppServices.Register(...)` / `AppServices.GetRequired<T>()`.
+- Config files go through `IConfigLoader` (`Load`, `Save`, `NeedToSave`, `HasErrors`, `Errors`).
+  - `SingleFileConfigLoaderBase<T>` keeps a clone (`ClonedData`) to detect edits. `Save()` is
+    `public virtual`. A subclass **must** use `override`, not `new`/no modifier, or calls through
+    the interface skip it (warning CS0114).
+  - `MultiFileConfigLoaderBase<TItem>` keeps `_clonedItems` by Guid. Deleted or renamed files are
+    returned as `"File Remove " + path`. Use `RemoveRenamedFile(old, new, saved)` for renames;
+    a rename that only changes case removes nothing.
+  - `FileService.LoadOrCreateJson` catches a parse error, calls `onError` and returns a new
+    default object. Loaders must set `HasErrors` so the broken file is not saved over.
+- Save results feed `UploadTrackerService.MarkForUpload`. A `"File Remove "` path becomes a
+  delete on the server when the File Manager syncs.
+- Remote paths come from `Path.GetRelativePath(ProjectRoot, localPath)`, which keeps case, so
+  folder names in code must match the server exactly (e.g. `ExpansionMod`, not `Expansionmod`).
+
+## Releases (`.github/workflows/release.yml` → `build/release.ps1`)
+
+- Every push to `master` releases each part whose folder changed since the `last-release` tag.
+  Pushes that touch only `.md` files or `Manifest.json` release nothing.
+- A Core change releases everything. A CoreUI change releases the main program and all plugins.
+- Versions go up by one in the last place. Files are uploaded to the fixed-tag releases
+  `Day2eEditor` (Core.dll, CoreUI.dll, Day2eEditor.zip) and `plugins` (`<Name>.dll`).
+  The workflow then commits `Release: ... [skip ci]`.
+- To check a release: the run succeeds and the `sha256:` values in `Manifest.json` match the
+  uploaded files.
+- Details: `build\README.md`.
+
+## Settled decisions and history
+
+- Expansion is its own plugin, separate from Economy.
+- Plugins, templates and tools were moved into `Plugins\`, `Templates\`, `Tools\`, with solution folders.
+- The attachment dump file is `UniversalAttachments.json` (the old `DumpAttatch.json` name is gone).
+- All projects use `<Nullable>annotations</Nullable>`. This keeps the `?` syntax but drops
+  thousands of null warnings. Don't switch back to `enable` unless there's a cleanup project.
+- Expansion loaders: a file with a parse error sets `HasErrors`. If any file failed,
+  `ExpansionManager.LoadFiles` saves nothing.
+- Fixed Save overrides: `cfgignorelist`, `ExpansionNotificationConfig`, `ExpansionHardlineConfig`.
+- Docs: `README.md` (Getting started: Set up Remote Root is a required step before the first
+  download), `Plugins\README.md`, `build\README.md`, and the wiki (Getting Started, DayZ File
+  Manager, Economy Manager, Expansion Manager pages).
+- Install advice for users: not in a OneDrive-synced folder or Program Files.
+
+## Known loose ends (not fixed)
+
+- Economy loaders with their own `HandleItemError` (cfgrandompresets, cfgspawnabletypes, economy,
+  events, globals, Types) don't set `HasErrors`. A broken file may be replaced by a blank one on save.
+- The `AILootDrops(string name)` constructor assigns `name = name`. It's unused.
+- Nothing above has been tested in the running app against a real server, only by builds and
+  small test harnesses.
