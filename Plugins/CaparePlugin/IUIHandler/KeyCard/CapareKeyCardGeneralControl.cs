@@ -39,8 +39,8 @@ namespace CaparePlugin
             _suppressEvents = true;
 
             LockedDoorsEnabledCB.Checked = _data.LockedDoorsEnabled;
-            DebugModeEnabledCB.Checked = _data.DebugModeEnabled;
-            AdminLoggingEnabledCB.Checked = _data.AdminLoggingEnabled;
+            AdminToolsEnabledCB.Checked = _data.AdminToolsEnabled;
+            LogDoorOpensCB.Checked = _data.LogDoorOpens;
 
             _suppressEvents = false;
         }
@@ -66,16 +66,16 @@ namespace CaparePlugin
             _data.LockedDoorsEnabled = LockedDoorsEnabledCB.Checked;
             DataChanged?.Invoke();
         }
-        private void DebugModeEnabledCB_CheckedChanged(object sender, EventArgs e)
+        private void AdminToolsEnabledCB_CheckedChanged(object sender, EventArgs e)
         {
             if (_suppressEvents) return;
-            _data.DebugModeEnabled = DebugModeEnabledCB.Checked;
+            _data.AdminToolsEnabled = AdminToolsEnabledCB.Checked;
             DataChanged?.Invoke();
         }
-        private void AdminLoggingEnabledCB_CheckedChanged(object sender, EventArgs e)
+        private void LogDoorOpensCB_CheckedChanged(object sender, EventArgs e)
         {
             if (_suppressEvents) return;
-            _data.AdminLoggingEnabled = AdminLoggingEnabledCB.Checked;
+            _data.LogDoorOpens = LogDoorOpensCB.Checked;
             DataChanged?.Invoke();
         }
     }

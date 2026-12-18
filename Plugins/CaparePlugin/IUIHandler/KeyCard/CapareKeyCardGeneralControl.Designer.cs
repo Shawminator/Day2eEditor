@@ -31,10 +31,10 @@
             groupBox1 = new GroupBox();
             LockedDoorsEnabledL = new Label();
             LockedDoorsEnabledCB = new CheckBox();
-            DebugModeEnabledL = new Label();
-            DebugModeEnabledCB = new CheckBox();
-            AdminLoggingEnabledL = new Label();
-            AdminLoggingEnabledCB = new CheckBox();
+            AdminToolsEnabledL = new Label();
+            AdminToolsEnabledCB = new CheckBox();
+            LogDoorOpensL = new Label();
+            LogDoorOpensCB = new CheckBox();
             groupBox1.SuspendLayout();
 
             SuspendLayout();
@@ -43,10 +43,10 @@
             //
             groupBox1.Controls.Add(LockedDoorsEnabledL);
             groupBox1.Controls.Add(LockedDoorsEnabledCB);
-            groupBox1.Controls.Add(DebugModeEnabledL);
-            groupBox1.Controls.Add(DebugModeEnabledCB);
-            groupBox1.Controls.Add(AdminLoggingEnabledL);
-            groupBox1.Controls.Add(AdminLoggingEnabledCB);
+            groupBox1.Controls.Add(AdminToolsEnabledL);
+            groupBox1.Controls.Add(AdminToolsEnabledCB);
+            groupBox1.Controls.Add(LogDoorOpensL);
+            groupBox1.Controls.Add(LogDoorOpensCB);
             groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Margin = new Padding(4, 3, 4, 3);
@@ -79,49 +79,49 @@
             LockedDoorsEnabledCB.UseVisualStyleBackColor = true;
             LockedDoorsEnabledCB.CheckedChanged += LockedDoorsEnabledCB_CheckedChanged;
             //
-            // DebugModeEnabledL
+            // AdminToolsEnabledL
             //
-            DebugModeEnabledL.AutoSize = true;
-            DebugModeEnabledL.ForeColor = Color.FromArgb(220, 220, 220);
-            DebugModeEnabledL.Location = new Point(11, 54);
-            DebugModeEnabledL.Margin = new Padding(4, 0, 4, 0);
-            DebugModeEnabledL.Name = "DebugModeEnabledL";
-            DebugModeEnabledL.Size = new Size(126, 15);
-            DebugModeEnabledL.TabIndex = 2;
-            DebugModeEnabledL.Text = "Debug Mode Enabled";
+            AdminToolsEnabledL.AutoSize = true;
+            AdminToolsEnabledL.ForeColor = Color.FromArgb(220, 220, 220);
+            AdminToolsEnabledL.Location = new Point(11, 54);
+            AdminToolsEnabledL.Margin = new Padding(4, 0, 4, 0);
+            AdminToolsEnabledL.Name = "AdminToolsEnabledL";
+            AdminToolsEnabledL.Size = new Size(126, 15);
+            AdminToolsEnabledL.TabIndex = 2;
+            AdminToolsEnabledL.Text = "Admin Tools Enabled";
             //
-            // DebugModeEnabledCB
+            // AdminToolsEnabledCB
             //
-            DebugModeEnabledCB.AutoSize = true;
-            DebugModeEnabledCB.Location = new Point(190, 54);
-            DebugModeEnabledCB.Margin = new Padding(4, 3, 4, 3);
-            DebugModeEnabledCB.Name = "DebugModeEnabledCB";
-            DebugModeEnabledCB.Size = new Size(15, 14);
-            DebugModeEnabledCB.TabIndex = 3;
-            DebugModeEnabledCB.UseVisualStyleBackColor = true;
-            DebugModeEnabledCB.CheckedChanged += DebugModeEnabledCB_CheckedChanged;
+            AdminToolsEnabledCB.AutoSize = true;
+            AdminToolsEnabledCB.Location = new Point(190, 54);
+            AdminToolsEnabledCB.Margin = new Padding(4, 3, 4, 3);
+            AdminToolsEnabledCB.Name = "AdminToolsEnabledCB";
+            AdminToolsEnabledCB.Size = new Size(15, 14);
+            AdminToolsEnabledCB.TabIndex = 3;
+            AdminToolsEnabledCB.UseVisualStyleBackColor = true;
+            AdminToolsEnabledCB.CheckedChanged += AdminToolsEnabledCB_CheckedChanged;
             //
-            // AdminLoggingEnabledL
+            // LogDoorOpensL
             //
-            AdminLoggingEnabledL.AutoSize = true;
-            AdminLoggingEnabledL.ForeColor = Color.FromArgb(220, 220, 220);
-            AdminLoggingEnabledL.Location = new Point(11, 83);
-            AdminLoggingEnabledL.Margin = new Padding(4, 0, 4, 0);
-            AdminLoggingEnabledL.Name = "AdminLoggingEnabledL";
-            AdminLoggingEnabledL.Size = new Size(147, 15);
-            AdminLoggingEnabledL.TabIndex = 4;
-            AdminLoggingEnabledL.Text = "Admin Logging Enabled";
+            LogDoorOpensL.AutoSize = true;
+            LogDoorOpensL.ForeColor = Color.FromArgb(220, 220, 220);
+            LogDoorOpensL.Location = new Point(11, 83);
+            LogDoorOpensL.Margin = new Padding(4, 0, 4, 0);
+            LogDoorOpensL.Name = "LogDoorOpensL";
+            LogDoorOpensL.Size = new Size(147, 15);
+            LogDoorOpensL.TabIndex = 4;
+            LogDoorOpensL.Text = "Log Door Opens";
             //
-            // AdminLoggingEnabledCB
+            // LogDoorOpensCB
             //
-            AdminLoggingEnabledCB.AutoSize = true;
-            AdminLoggingEnabledCB.Location = new Point(190, 83);
-            AdminLoggingEnabledCB.Margin = new Padding(4, 3, 4, 3);
-            AdminLoggingEnabledCB.Name = "AdminLoggingEnabledCB";
-            AdminLoggingEnabledCB.Size = new Size(15, 14);
-            AdminLoggingEnabledCB.TabIndex = 5;
-            AdminLoggingEnabledCB.UseVisualStyleBackColor = true;
-            AdminLoggingEnabledCB.CheckedChanged += AdminLoggingEnabledCB_CheckedChanged;
+            LogDoorOpensCB.AutoSize = true;
+            LogDoorOpensCB.Location = new Point(190, 83);
+            LogDoorOpensCB.Margin = new Padding(4, 3, 4, 3);
+            LogDoorOpensCB.Name = "LogDoorOpensCB";
+            LogDoorOpensCB.Size = new Size(15, 14);
+            LogDoorOpensCB.TabIndex = 5;
+            LogDoorOpensCB.UseVisualStyleBackColor = true;
+            LogDoorOpensCB.CheckedChanged += LogDoorOpensCB_CheckedChanged;
             //
             // CapareKeyCardGeneralControl
             //
@@ -143,9 +143,9 @@
         private GroupBox groupBox1;
         private Label LockedDoorsEnabledL;
         private CheckBox LockedDoorsEnabledCB;
-        private Label DebugModeEnabledL;
-        private CheckBox DebugModeEnabledCB;
-        private Label AdminLoggingEnabledL;
-        private CheckBox AdminLoggingEnabledCB;
+        private Label AdminToolsEnabledL;
+        private CheckBox AdminToolsEnabledCB;
+        private Label LogDoorOpensL;
+        private CheckBox LogDoorOpensCB;
     }
 }

@@ -84,6 +84,11 @@ Wiki: separate clone at `..\Day2eEditor.wiki` (push it on its own).
   download), `Plugins\README.md`, `build\README.md`, and the wiki (Getting Started, DayZ File
   Manager, Economy Manager, Expansion Manager pages).
 - Install advice for users: not in a OneDrive-synced folder or Program Files.
+- Capare classes follow the mod scripts in `I:\Dayz P Drive 130\Capare`. Checked against the
+  2026-12-18 scripts: KeyCard settings are `AdminToolsEnabled` / `LogDoorOpens` (the old
+  `DebugModeEnabled` / `AdminLoggingEnabled` are gone), and DeadSignal is config version 23 with
+  `QuestItems.Stage10CodebookDesk`. The mod only refills missing quest lists when it upgrades an
+  older file, so the editor fills a missing list with the mod's defaults itself.
 
 ## Known loose ends (not fixed)
 

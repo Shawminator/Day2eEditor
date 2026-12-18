@@ -20,6 +20,9 @@ namespace CaparePlugin
         private Dictionary<string, Func<TreeNode, List<(string Text, Action Click)>>> _stringContextMenus;
         #endregion Dictionarys
 
+        // Set when the form closes because a file failed to load, so closing doesn't offer to save
+        private bool _closingForLoadErrors;
+
         protected override CreateParams CreateParams
         {
             get
@@ -756,6 +759,7 @@ namespace CaparePlugin
 
             if (_capareManager.HasErrors)
             {
+                _closingForLoadErrors = true;
                 BeginInvoke(new Action(() =>
                 {
                     MessageBox.Show("Errors were detected.\nPlease check the console for further info\nIf all errors are corrected please reload Capare Manager", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
@@ -830,6 +834,9 @@ namespace CaparePlugin
         }
         private void CapareForm_FormClosing(object sender, FormClosingEventArgs e)
         {
+            // Nothing was shown to edit, so there is nothing to save
+            if (_closingForLoadErrors)
+                return;
             if (_capareManager.needToSave())
             {
                 DialogResult dialogResult = MessageBox.Show("You have Unsaved Changes, do you wish to save", "Unsaved Changes found", MessageBoxButtons.YesNo);

@@ -26,7 +26,7 @@ namespace CaparePlugin
     {
         // Capare_DeadSignalConfig.CURRENT_VERSION this editor was written against.
         // The editor never changes ConfigVersion itself: an older file is upgraded by the mod on the next start.
-        public const int KnownVersion = 22;
+        public const int KnownVersion = 23;
 
         public int ConfigVersion { get; set; }
         public bool DebugLogging { get; set; }
@@ -90,12 +90,15 @@ namespace CaparePlugin
             }
             else
             {
+                // A missing list gets the mod's default items. The mod only fills them in when it upgrades an older file,
+                // so a list left empty here would stay empty and that quest container would never be stocked.
+                CapareDeadSignalQuestItems defaults = CapareDeadSignalQuestItems.CreateDefault();
                 foreach (var (name, _) in QuestItems.GetLists())
                 {
                     if (QuestItems.GetList(name) == null)
                     {
-                        QuestItems.SetList(name, new BindingList<string>());
-                        fixes.Add($"Initialized QuestItems.{name}");
+                        QuestItems.SetList(name, defaults.GetList(name));
+                        fixes.Add($"QuestItems.{name} was missing and has been set to the mod's default items");
                     }
                 }
             }
@@ -126,6 +129,7 @@ namespace CaparePlugin
         public BindingList<string> Stage4RelayArchive { get; set; }
         public BindingList<string> Stage7StoreCabinet { get; set; }
         public BindingList<string> Stage7SecuredDesk { get; set; }
+        public BindingList<string> Stage10CodebookDesk { get; set; }
         public BindingList<string> Stage8VargaBriefcase { get; set; }
         public BindingList<string> OriginLostScoutBackpack { get; set; }
         public BindingList<string> OriginStash { get; set; }
@@ -139,6 +143,7 @@ namespace CaparePlugin
             ("Stage4RelayArchive", "Stage 4 - Relay Archive Cabinet"),
             ("Stage7StoreCabinet", "Stage 7 - Summit Store Cabinet"),
             ("Stage7SecuredDesk", "Stage 7 - Summit Secured Desk"),
+            ("Stage10CodebookDesk", "Stage 10 - x18 Lab Codebook Desk"),
             ("Stage8VargaBriefcase", "Stage 8 - Varga's Briefcase"),
             ("OriginLostScoutBackpack", "Origin Site - Lost Scout Backpack"),
             ("OriginStash", "Origin Site - Seal Pit Stash"),
@@ -159,6 +164,7 @@ namespace CaparePlugin
                 Stage4RelayArchive = new() { "Capare_Doc_Journal4", "Capare_RebreatherBlueprint", "Capare_QuestKey_Briefcase" },
                 Stage7StoreCabinet = new() { "Capare_QuestKey_SummitDesk" },
                 Stage7SecuredDesk = new() { "Capare_Doc_Journal5", "Capare_Doc_ContainmentReport", "Capare_Doc_AttenuatorBlueprint" },
+                Stage10CodebookDesk = new() { "Capare_Doc_OperatorCodebook" },
                 Stage8VargaBriefcase = new() { "Capare_SignalTerminal_Keycard", "Capare_Doc_Journal6", "Capare_Doc_VargaFinalNote", "Capare_Doc_Photograph", "Capare_Doc_StabilityOpsMap" },
                 OriginLostScoutBackpack = new() { "Roadflare", "Roadflare", "Chemlight_White" },
                 OriginStash = new() { "NVGoggles", "Battery9V", "Battery9V", "PersonalRadio", "Chemlight_Red", "Chemlight_Red" }

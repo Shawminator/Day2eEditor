@@ -25,8 +25,10 @@ namespace CaparePlugin
     public class KeycardsSettings : IEquatable<KeycardsSettings>, IDeepCloneable<KeycardsSettings>
     {
         public bool LockedDoorsEnabled { get; set; }
-        public bool DebugModeEnabled { get; set; }
-        public bool AdminLoggingEnabled { get; set; }
+        // Admins listed in AdminSteamIDs may use the in-game door add/edit/delete/scan tools
+        public bool AdminToolsEnabled { get; set; }
+        // Log the SteamID and building each time a keycard door is opened
+        public bool LogDoorOpens { get; set; }
         public BindingList<string> AdminSteamIDs { get; set; }
         public BindingList<string> KeycardClassNames { get; set; }
         public BindingList<KeyCardAreas> KeyCard_Areas { get; set; }
@@ -42,8 +44,8 @@ namespace CaparePlugin
             var settings = new KeycardsSettings()
             {
                 LockedDoorsEnabled = true,
-                DebugModeEnabled = true,
-                AdminLoggingEnabled = false,
+                AdminToolsEnabled = true,
+                LogDoorOpens = false,
                 AdminSteamIDs = new BindingList<string>() { "76561198019833908" },
                 KeycardClassNames = new BindingList<string>()
                 {
@@ -51,12 +53,15 @@ namespace CaparePlugin
                     "Capare_KeyCard_Blackrock_research",
                     "Capare_KeyCard_NewBilibadPrison_research",
                     "Capare_KeyCard_MountainFacility",
+                    "Capare_KeyCard_SecurityBadge_L1",
+                    "Capare_KeyCard_RelayControl",
                     "Capare_KeyCard_Kingswood_Bunker_Research",
                     "Capare_Keycard_BlackMarket",
                     "Capare_Keycard_Industrial",
                     "Capare_Keycard_Medical",
                     "Capare_Keycard_Military",
-                    "Capare_Keycard_Police"
+                    "Capare_Keycard_Police",
+                    "Capare_Key_PoliceCell"
                 },
                 KeyCard_Areas = new BindingList<KeyCardAreas>(),
                 ScanTargets = new BindingList<CapareBuildingScanTarget>()
@@ -69,7 +74,11 @@ namespace CaparePlugin
             settings.KeyCard_Areas.Add(KeyCardAreas.Create("BlackRock", 0,
                 new KeyCardLocations(2012.419556f, 48.463005f, 10555.734375f, 8, 900, "Land_Darkvalley_x18lab_Factory", "Capare_KeyCard_Blackrock_research", true, "Capare_Military_Alarm", true, false, true)));
             settings.KeyCard_Areas.Add(KeyCardAreas.Create("MountainFacility", 0,
-                new KeyCardLocations(10060.619141f, 201.251160f, 15020.927734f, 0, 900, "Land_T2DoorDam", "Capare_KeyCard_MountainFacility", true, "Capare_Military_Alarm", true, false, true)));
+                new KeyCardLocations(10060.619141f, 201.251160f, 15020.927734f, 0, 900, "Land_T2DoorDam", "Capare_KeyCard_SecurityBadge_L1", true, "Capare_Military_Alarm", true, false, true)));
+            // Relay Station Four (Dead Signal Stage 4): the reader only works while the deep level's generator runs
+            var relayControlDoor = new KeyCardLocations(9898.137695f, 193.897f, 15117.442383f, 0, 900, "Land_Zaton_KAC_Building_1_2", "Capare_KeyCard_RelayControl", true, "Capare_Military_Alarm", false, false, true);
+            relayControlDoor.RequiresPower = true;
+            settings.KeyCard_Areas.Add(KeyCardAreas.Create("RelayStationFour", 0, relayControlDoor));
             settings.KeyCard_Areas.Add(KeyCardAreas.Create("EscapeTunnel1", 1,
                 new KeyCardLocations(6280.034668f, 67.025108f, 16639.330078f, 0, 60, "Land_Escape_tunnel_2_LA", "Capare_KeyCard_Kingswood_Bunker_Research", true, "Capare_Military_Alarm", true, false, false)));
 
@@ -93,11 +102,11 @@ namespace CaparePlugin
             lagganDam.InfectedClassnames.Add("ZmbM_usSoldier_normal_Desert");
             settings.KeyCard_Areas.Add(KeyCardAreas.Create("LagganDam", 0, lagganDam));
 
-            settings.ScanTargets.Add(new CapareBuildingScanTarget("Land_Village_PoliceStation", 7, "Police", "Capare_Keycard_Police", "Capare_Police_Alarm", false, true, 0));
-            settings.ScanTargets.Add(new CapareBuildingScanTarget("Land_Village_PoliceStation_Enoch", 7, "Police", "Capare_Keycard_Police", "Capare_Police_Alarm", false, true, 0));
-            settings.ScanTargets.Add(new CapareBuildingScanTarget("Land_Village_PoliceStation_East", 7, "Police", "Capare_Keycard_Police", "Capare_Police_Alarm", false, true, 0));
-            settings.ScanTargets.Add(new CapareBuildingScanTarget("Land_City_PoliceStation", 9, "Police", "Capare_Keycard_Police", "Capare_Police_Alarm", false, true, 0));
-            settings.ScanTargets.Add(new CapareBuildingScanTarget("Land_City_PoliceStation_Enoch", 9, "Police", "Capare_Keycard_Police", "Capare_Police_Alarm", false, true, 0));
+            settings.ScanTargets.Add(new CapareBuildingScanTarget("Land_Village_PoliceStation", 7, "Police", "Capare_Key_PoliceCell", "Capare_Police_Alarm", false, true, 0));
+            settings.ScanTargets.Add(new CapareBuildingScanTarget("Land_Village_PoliceStation_Enoch", 7, "Police", "Capare_Key_PoliceCell", "Capare_Police_Alarm", false, true, 0));
+            settings.ScanTargets.Add(new CapareBuildingScanTarget("Land_Village_PoliceStation_East", 7, "Police", "Capare_Key_PoliceCell", "Capare_Police_Alarm", false, true, 0));
+            settings.ScanTargets.Add(new CapareBuildingScanTarget("Land_City_PoliceStation", 9, "Police", "Capare_Key_PoliceCell", "Capare_Police_Alarm", false, true, 0));
+            settings.ScanTargets.Add(new CapareBuildingScanTarget("Land_City_PoliceStation_Enoch", 9, "Police", "Capare_Key_PoliceCell", "Capare_Police_Alarm", false, true, 0));
 
             return settings;
         }
