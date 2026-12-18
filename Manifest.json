@@ -29,9 +29,9 @@
     },
     {
       "name": "DayZFileManagerPlugin",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "url": "https://github.com/Shawminator/Day2eEditor/releases/download/plugins/DayZFileManagerPlugin.dll",
-      "checksum": "sha256:af44cfd2d97a82af6ccce53a83800f86a2f846eefe7104c212e95c6075095c22"
+      "checksum": "sha256:7451c874179fddf65bc70406dae0581cee08f3a35d8ec7a9ab70f81b5720af1c"
     },
     {
       "name": "ExpansionPlugin",
