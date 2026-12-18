@@ -9,8 +9,8 @@
          as dictionary or hash-set keys.
          CS8981: lowercase class names match the XML element names the serializer reads. -->
     <NoWarn>$(NoWarn);CS0659;CS8981</NoWarn>
-    <AssemblyVersion>1.0.8</AssemblyVersion>
-    <FileVersion>1.0.8</FileVersion>
+    <AssemblyVersion>1.0.9</AssemblyVersion>
+    <FileVersion>1.0.9</FileVersion>
   </PropertyGroup>
 
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
