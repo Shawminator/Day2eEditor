@@ -2,6 +2,7 @@
 using Day2eEditor;
 using System.ComponentModel;
 using System.Diagnostics;
+using System.Globalization;
 using System.Security.Policy;
 using System.Text;
 using System.Text.Encodings.Web;
@@ -891,7 +892,7 @@ namespace EconomyPlugin
                     SpawnableTypesCM.Items.Clear();
                     SpawnableTypesCM.Items.Add(openExternalToolStripMenuItem);
                     SpawnableTypesCM.Items.Add(new ToolStripSeparator());
-                    if (item.FileName == "init.c")
+                    if (string.Equals(item.FileName, "init.c", StringComparison.OrdinalIgnoreCase))
                     {
                         if (!item.HasWeaponAttachInclude)
                             SpawnableTypesCM.Items.Add(addWeaponAttachmentDumpToolStripMenuItem);
@@ -5094,41 +5095,65 @@ namespace EconomyPlugin
                 DialogResult dr = frm.ShowDialog();
                 if (dr == DialogResult.OK)
                 {
+                    // The CE reads every types file, so a classname must not be in more than one
+                    var existing = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+                    foreach (TypesFile file in _economyManager.TypesConfig.MutableItems)
+                    {
+                        foreach (TypeEntry entry in file.Data?.TypeList ?? Enumerable.Empty<TypeEntry>())
+                        {
+                            if (!string.IsNullOrWhiteSpace(entry?.Name))
+                                existing.TryAdd(entry.Name, file.FileName);
+                        }
+                    }
+
                     List<string> added = new List<string>();
+                    List<string> skipped = new List<string>();
 
                     foreach (TypeEntry te in frm._entries)
                     {
-                        if (typefile.Data.TypeList.Any(x => x.Name == te.Name))
+                        if (string.IsNullOrWhiteSpace(te?.Name))
                             continue;
+                        if (existing.TryGetValue(te.Name, out string inFile))
+                        {
+                            skipped.Add($"{te.Name} (already in {inFile})");
+                            continue;
+                        }
                         typefile.Data.TypeList.Add(te);
+                        existing[te.Name] = typefile.FileName;
                         added.Add(te.Name);
                         Console.WriteLine($"\t{te.Name} added to file....");
                         CreateTyoesNodes(currentTreeNode, te);
                     }
 
-
-                    savefiles();
-
+                    // Save the types files only, so other unsaved edits stay unsaved
                     if (added.Count > 0)
                     {
-                        MessageBox.Show(
-                            "Added entries:\n\n" + string.Join("\n", added),
-                            "Import Complete",
-                            MessageBoxButtons.OK,
-                            MessageBoxIcon.Information
-                        );
+                        _economyManager.SaveConfig(_economyManager.TypesConfig);
+                        RebuildWarning();
                     }
-                    else
+
+                    var message = new StringBuilder();
+                    message.AppendLine(added.Count > 0 ? $"Added {added.Count}:" : "No new entries were added.");
+                    message.AppendLine(ShortList(added));
+                    if (skipped.Count > 0)
                     {
-                        MessageBox.Show(
-                            "No new entries were added (all items already existed).",
-                            "Import Complete",
-                            MessageBoxButtons.OK,
-                            MessageBoxIcon.Information
-                        );
+                        message.AppendLine($"Skipped {skipped.Count} that already exist:");
+                        message.AppendLine(ShortList(skipped));
                     }
+                    MessageBox.Show(message.ToString().TrimEnd(), "Import Complete", MessageBoxButtons.OK, MessageBoxIcon.Information);
                 }
             }
+        }
+
+        // Up to 30 lines of a list for a message box, with a count of the rest
+        private static string ShortList(List<string> items, int max = 30)
+        {
+            if (items.Count == 0)
+                return string.Empty;
+            string text = string.Join("\n", items.Take(max));
+            if (items.Count > max)
+                text += $"\n...and {items.Count - max} more (see the console).";
+            return text + "\n";
         }
 
         /// <summary>
@@ -5138,152 +5163,208 @@ namespace EconomyPlugin
         /// <param name="e"></param>
         private void importPositionFromdzeToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            eventposdefEvent eventposdefEvent = currentTreeNode.Tag as eventposdefEvent;
-            OpenFileDialog openFileDialog = new OpenFileDialog();
-            openFileDialog.Title = "Import Positions";
-            openFileDialog.Filter = "Expansion Map|*.map|Object Spawner|*.json|DayZ Editor|*.dze";
-            if (openFileDialog.ShowDialog() == DialogResult.OK)
+            if (currentTreeNode?.Tag is not eventposdefEvent eventposdefEvent)
+                return;
+            TreeNode eventSpawnNode = currentTreeNode;
+
+            using OpenFileDialog openFileDialog = new OpenFileDialog
             {
-                string filePath = openFileDialog.FileName;
-                TreeNode eventposnodes = null;
-                if (eventposdefEvent.pos == null || eventposdefEvent.pos.Count == 0)
-                {
-                    eventposdefEvent.pos = new BindingList<eventposdefEventPos>();
-                    if (!EconomyTV.SelectedNode.Nodes.ContainsKey("POS"))
-                    {
-                        eventposnodes = new TreeNode("pos");
-                        eventposnodes.Name = "POS";
-                        eventposnodes.Tag = "PosParent";
-                    }
-                    else
-                    {
-                        eventposnodes = EconomyTV.SelectedNode.Nodes.Find("POS", false)[0];
-                    }
-                }
-                else
-                {
-                    eventposnodes = EconomyTV.SelectedNode.Nodes.Find("POS", false)[0];
-                    DialogResult dialogResult = MessageBox.Show("Clear Exisitng Positions?", "Clear position", MessageBoxButtons.YesNo);
-                    if (dialogResult == DialogResult.Yes)
-                    {
-                        eventposdefEvent.pos = new BindingList<eventposdefEventPos>();
-                        eventposnodes.Nodes.Clear();
+                Title = "Import Positions",
+                Filter = ImportFileFilter
+            };
+            if (openFileDialog.ShowDialog() != DialogResult.OK)
+                return;
 
-                    }
-                    eventposnodes.Remove();
-                }
-                switch (openFileDialog.FilterIndex)
-                {
-                    case 1:
-                        string[] fileContent = File.ReadAllLines(filePath);
-                        for (int i = 0; i < fileContent.Length; i++)
-                        {
-                            if (fileContent[i] == "") continue;
-                            string[] linesplit = fileContent[i].Split('|');
-                            string[] XYZ = linesplit[1].Split(' ');
-                            string[] YPR = linesplit[2].Split(' ');
-                            eventposdefEventPos newpos = new eventposdefEventPos()
-                            {
-                                x = Convert.ToDecimal(XYZ[0]),
-                                ySpecified = true,
-                                y = Convert.ToDecimal(XYZ[1]),
-                                z = Convert.ToDecimal(XYZ[2]),
-                                aSpecified = true,
-                                a = Convert.ToDecimal(YPR[0]),
-                                group = null
-
-                            };
-                            if (newpos.a < 0)
-                            {
-                                while (newpos.a < 0)
-                                {
-                                    newpos.a += 360;
-                                }
-                            }
-                            else if (newpos.a >= 360)
-                            {
-                                while (newpos.a >= 360)
-                                {
-                                    newpos.a -= 360;
-                                }
-                            }
-                            eventposdefEvent.pos.Add(newpos);
-                        }
-                        break;
-                    case 2:
-                        var options = BuildOptions(true, false);
-                        ObjectSpawnerArrData newobjectspawner = JsonSerializer.Deserialize<ObjectSpawnerArrData>(File.ReadAllText(filePath), options);
-                        foreach (SpawnObjects so in newobjectspawner.Objects)
-                        {
-                            eventposdefEventPos newpos = new eventposdefEventPos()
-                            {
-                                x = Convert.ToDecimal(so.pos[0]),
-                                ySpecified = true,
-                                y = Convert.ToDecimal(so.pos[1]),
-                                z = Convert.ToDecimal(so.pos[2]),
-                                aSpecified = true,
-                                a = Convert.ToDecimal(so.ypr[0]),
-                                group = null
-
-                            };
-                            if (newpos.a < 0)
-                            {
-                                while (newpos.a < 0)
-                                {
-                                    newpos.a += 360;
-                                }
-                            }
-                            else if (newpos.a >= 360)
-                            {
-                                while (newpos.a >= 360)
-                                {
-                                    newpos.a -= 360;
-                                }
-                            }
-                            eventposdefEvent.pos.Add(newpos);
-                        }
-                        break;
-                    case 3:
-                        DZE importfile = DZEHelpers.LoadFile(filePath);
-                        foreach (Editorobject eo in importfile.EditorObjects)
-                        {
-                            eventposdefEventPos newpos = new eventposdefEventPos()
-                            {
-                                x = Convert.ToDecimal(eo.Position[0]),
-                                ySpecified = true,
-                                y = Convert.ToDecimal(eo.Position[1]),
-                                z = Convert.ToDecimal(eo.Position[2]),
-                                aSpecified = true,
-                                a = Convert.ToDecimal(eo.Orientation[0]),
-                                group = null
-
-                            };
-                            if (newpos.a < 0)
-                            {
-                                while (newpos.a < 0)
-                                {
-                                    newpos.a += 360;
-                                }
-                            }
-                            else if (newpos.a >= 360)
-                            {
-                                while (newpos.a >= 360)
-                                {
-                                    newpos.a -= 360;
-                                }
-                            }
-                            eventposdefEvent.pos.Add(newpos);
-                        }
-                        break;
-                }
-                foreach (eventposdefEventPos pos in eventposdefEvent.pos)
-                {
-                    TreeNode posnodes = new TreeNode(pos.ToString());
-                    posnodes.Tag = pos;
-                    eventposnodes.Nodes.Add(posnodes);
-                }
-                EconomyTV.SelectedNode.Nodes.Add(eventposnodes);
+            List<ImportedObject> objects;
+            try
+            {
+                objects = ReadObjectsFromFile(openFileDialog.FileName);
             }
+            catch (Exception ex)
+            {
+                ShowImportError(openFileDialog.FileName, ex);
+                return;
+            }
+
+            if (!AskToClearPositions(eventposdefEvent))
+                return;
+
+            foreach (ImportedObject obj in objects)
+            {
+                eventposdefEvent.pos.Add(new eventposdefEventPos()
+                {
+                    x = obj.X,
+                    ySpecified = true,
+                    y = obj.Y,
+                    z = obj.Z,
+                    aSpecified = true,
+                    a = NormaliseAngle(obj.Yaw),
+                    group = null
+                });
+            }
+            RebuildEventPositionNodes(eventSpawnNode, eventposdefEvent);
+        }
+
+        // One object read from an Expansion .map, Object Spawner .json or DayZ Editor .dze file
+        private sealed record ImportedObject(string Type, decimal X, decimal Y, decimal Z, decimal Yaw);
+
+        private const string ImportFileFilter = "Expansion Map|*.map|Object Spawner|*.json|DayZ Editor|*.dze";
+
+        // Reads every object in the file, or throws with a message saying what's wrong with it.
+        // The format comes from the file's extension.
+        private List<ImportedObject> ReadObjectsFromFile(string filePath)
+        {
+            var result = new List<ImportedObject>();
+            string extension = Path.GetExtension(filePath).ToLowerInvariant();
+
+            switch (extension)
+            {
+                case ".map":
+                    string[] lines = File.ReadAllLines(filePath);
+                    for (int i = 0; i < lines.Length; i++)
+                    {
+                        if (string.IsNullOrWhiteSpace(lines[i]))
+                            continue;
+                        if (!TryParseMapLine(lines[i], out ImportedObject obj))
+                            throw new InvalidDataException($"Line {i + 1} isn't in the form Type|x y z|yaw pitch roll:\n{lines[i]}");
+                        result.Add(obj);
+                    }
+                    break;
+
+                case ".json":
+                    ObjectSpawnerArrData spawner = JsonSerializer.Deserialize<ObjectSpawnerArrData>(File.ReadAllText(filePath), BuildOptions(true, false));
+                    int index = 0;
+                    foreach (SpawnObjects so in spawner?.Objects ?? Enumerable.Empty<SpawnObjects>())
+                    {
+                        index++;
+                        if (so?.pos == null || so.pos.Length < 3)
+                            throw new InvalidDataException($"Object {index} ({so?.name}) doesn't have an x y z position.");
+                        result.Add(new ImportedObject(
+                            so.name,
+                            ToDecimal(so.pos[0], index), ToDecimal(so.pos[1], index), ToDecimal(so.pos[2], index),
+                            so.ypr != null && so.ypr.Length > 0 ? ToDecimal(so.ypr[0], index) : 0m));
+                    }
+                    break;
+
+                case ".dze":
+                    DZE dze = DZEHelpers.LoadFile(filePath);
+                    int number = 0;
+                    foreach (Editorobject eo in dze?.EditorObjects ?? Enumerable.Empty<Editorobject>())
+                    {
+                        number++;
+                        if (eo?.Position == null || eo.Position.Length < 3)
+                            throw new InvalidDataException($"Object {number} ({eo?.Type}) doesn't have an x y z position.");
+                        result.Add(new ImportedObject(
+                            eo.Type,
+                            ToDecimal(eo.Position[0], number), ToDecimal(eo.Position[1], number), ToDecimal(eo.Position[2], number),
+                            eo.Orientation != null && eo.Orientation.Length > 0 ? ToDecimal(eo.Orientation[0], number) : 0m));
+                    }
+                    break;
+
+                default:
+                    throw new InvalidDataException("Only .map, .json and .dze files can be imported.");
+            }
+
+            if (result.Count == 0)
+                throw new InvalidDataException("The file doesn't contain any objects.");
+            return result;
+        }
+
+        private static decimal ToDecimal(float value, int objectNumber)
+        {
+            if (float.IsNaN(value) || float.IsInfinity(value))
+                throw new InvalidDataException($"Object {objectNumber} has a position or rotation that isn't a number.");
+            return (decimal)value;
+        }
+
+        // Reads one line of an Expansion .map file: Type|x y z|yaw pitch roll
+        private static bool TryParseMapLine(string line, out ImportedObject obj)
+        {
+            obj = null;
+            string[] parts = line.Split('|');
+            if (parts.Length < 3)
+                return false;
+
+            string[] xyz = parts[1].Split(' ', StringSplitOptions.RemoveEmptyEntries);
+            string[] ypr = parts[2].Split(' ', StringSplitOptions.RemoveEmptyEntries);
+            if (xyz.Length < 3 || ypr.Length < 1)
+                return false;
+
+            if (!TryParseNumber(xyz[0], out decimal x) || !TryParseNumber(xyz[1], out decimal y) ||
+                !TryParseNumber(xyz[2], out decimal z) || !TryParseNumber(ypr[0], out decimal yaw))
+                return false;
+
+            obj = new ImportedObject(parts[0].Trim(), x, y, z, yaw);
+            return true;
+        }
+
+        private static bool TryParseNumber(string text, out decimal value)
+            => decimal.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out value);
+
+        // Wraps an angle into 0 to 360
+        private static decimal NormaliseAngle(decimal angle)
+        {
+            angle %= 360;
+            return angle < 0 ? angle + 360 : angle;
+        }
+
+        private static void ShowImportError(string filePath, Exception ex)
+        {
+            MessageBox.Show(
+                $"Couldn't import {Path.GetFileName(filePath)}:\n\n{ex.Message}\n\nNothing was imported.",
+                "Import failed", MessageBoxButtons.OK, MessageBoxIcon.Error);
+        }
+
+        // Asks whether to replace or add to the existing positions. Returns false if cancelled.
+        private static bool AskToClearPositions(eventposdefEvent eventSpawn)
+        {
+            eventSpawn.pos ??= new BindingList<eventposdefEventPos>();
+            if (eventSpawn.pos.Count == 0)
+                return true;
+
+            DialogResult answer = MessageBox.Show(
+                "Clear the existing positions first?\n\nYes replaces them, No adds the imported ones to them.",
+                "Clear positions", MessageBoxButtons.YesNoCancel, MessageBoxIcon.Question);
+            if (answer == DialogResult.Cancel)
+                return false;
+            if (answer == DialogResult.Yes)
+                eventSpawn.pos.Clear();
+            return true;
+        }
+
+        // Rebuilds the "pos" node under an event spawn node from its data
+        private void RebuildEventPositionNodes(TreeNode eventSpawnNode, eventposdefEvent eventSpawn)
+        {
+            eventSpawnNode.Nodes["POS"]?.Remove();
+            if (eventSpawn.pos != null && eventSpawn.pos.Count > 0)
+            {
+                TreeNode posNode = CreateEventposnodes(eventSpawn);
+                eventSpawnNode.Nodes.Add(posNode);
+                posNode.Expand();
+            }
+        }
+
+        // True if any position other than the ones given still uses this event group
+        private bool IsGroupUsedOutside(string groupName, IEnumerable<eventposdefEventPos> ignore)
+        {
+            if (string.IsNullOrWhiteSpace(groupName))
+                return false;
+
+            var ignored = new HashSet<eventposdefEventPos>(ignore ?? Enumerable.Empty<eventposdefEventPos>(), ReferenceEqualityComparer.Instance);
+            return _economyManager.cfgeventspawnsConfig.Data.@event.Any(ev =>
+                ev?.pos != null && ev.pos.Any(p => p != null && !ignored.Contains(p) && p.group == groupName));
+        }
+
+        private string GetUniqueGroupName(string groupName)
+        {
+            while (_economyManager.cfgeventgroupsConfig.getassociatedgroup(groupName) != null)
+            {
+                Match match = Regex.Match(groupName, @"^(.*)_(\d+)$");
+                groupName = match.Success
+                    ? $"{match.Groups[1].Value}_{int.Parse(match.Groups[2].Value) + 1}"
+                    : $"{groupName}_1";
+            }
+            return groupName;
         }
         private void AddNewEventsToolstripMenuItem_Click(object sender, EventArgs e)
         {
@@ -5503,26 +5584,25 @@ namespace EconomyPlugin
         }
         private void deleteSelectedEventSpawnToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            if (currentTreeNode.Tag is eventposdefEvent eventposdefEvent)
+            if (currentTreeNode?.Tag is eventposdefEvent eventposdefEvent)
             {
-                //check for group events before deleteing
-                foreach (eventposdefEventPos pos in eventposdefEvent.pos)
+                // Offer to remove event groups that only this event spawn uses
+                var asked = new HashSet<string>();
+                foreach (eventposdefEventPos pos in eventposdefEvent.pos ?? Enumerable.Empty<eventposdefEventPos>())
                 {
-                    eventgroupdefGroup evg = _economyManager.cfgeventgroupsConfig.getassociatedgroup(pos.group);
-                    List<eventsEvent> events = _economyManager.eventsConfig.getalleventsfromgroup(evg);
-                    if (events.Count() == 1)
-                    {
-                        var result = MessageBox.Show(
-                                    $"i have found an associated event Group spawn, do you want me to remove that as well?",
-                                    "Event Group Spawn Found.",
-                                    MessageBoxButtons.YesNo,
-                                    MessageBoxIcon.Question
-                                );
-                        if (result == DialogResult.Yes)
-                        {
-                            _economyManager.cfgeventgroupsConfig.Data.group.Remove(evg);
-                        }
+                    eventgroupdefGroup evg = _economyManager.cfgeventgroupsConfig.getassociatedgroup(pos?.group);
+                    if (evg == null || !asked.Add(evg.name) || IsGroupUsedOutside(evg.name, eventposdefEvent.pos))
+                        continue;
 
+                    var result = MessageBox.Show(
+                                $"No other event spawn uses the event group {evg.name}. Remove that as well?",
+                                "Event Group Spawn Found.",
+                                MessageBoxButtons.YesNo,
+                                MessageBoxIcon.Question
+                            );
+                    if (result == DialogResult.Yes)
+                    {
+                        _economyManager.cfgeventgroupsConfig.Data.group.Remove(evg);
                     }
                 }
                 _economyManager.cfgeventspawnsConfig.RemoveEventSpawn(eventposdefEvent);
@@ -5561,7 +5641,7 @@ namespace EconomyPlugin
             {
                 //get the positions here
                 HashSet<string> usedNames = new();
-                eventposdefEvent points = _economyManager.cfgeventspawnsConfig.Findevent(eEvent.name);
+                List<string> missingGroups = new();
                 SaveFileDialog save = new SaveFileDialog();
                 save.Title = "Export Event Group points";
                 save.Filter = "Expansion Map |*.map|Object Spawner|*.json";
@@ -5574,6 +5654,12 @@ namespace EconomyPlugin
                         case 1:
                             foreach (eventposdefEventPos pos in eventposdefEvent.pos)
                             {
+                                eventgroupdefGroup evg = _economyManager.cfgeventgroupsConfig.getassociatedgroup(pos.group);
+                                if (evg?.child == null)
+                                {
+                                    missingGroups.Add(pos.group ?? $"(no group) at {pos.x}, {pos.z}");
+                                    continue;
+                                }
                                 StringBuilder SB = new StringBuilder();
                                 string baseFilename = pos.group;
                                 string filename = baseFilename;
@@ -5583,7 +5669,6 @@ namespace EconomyPlugin
                                     filename = $"{baseFilename}_{suffix++}";
                                 }
                                 usedNames.Add(filename);
-                                eventgroupdefGroup evg = _economyManager.cfgeventgroupsConfig.getassociatedgroup(pos.group);
                                 foreach (eventgroupdefGroupChild eventgroupdefGroupChild in evg.child)
                                 {
 
@@ -5601,6 +5686,12 @@ namespace EconomyPlugin
                         case 2:
                             foreach (eventposdefEventPos pos in eventposdefEvent.pos)
                             {
+                                eventgroupdefGroup evg = _economyManager.cfgeventgroupsConfig.getassociatedgroup(pos.group);
+                                if (evg?.child == null)
+                                {
+                                    missingGroups.Add(pos.group ?? $"(no group) at {pos.x}, {pos.z}");
+                                    continue;
+                                }
                                 string baseFilename = pos.group;
                                 string filename = baseFilename;
                                 int suffix = 1;
@@ -5610,7 +5701,6 @@ namespace EconomyPlugin
                                 }
                                 usedNames.Add(filename);
 
-                                eventgroupdefGroup evg = _economyManager.cfgeventgroupsConfig.getassociatedgroup(pos.group);
                                 ObjectSpawnerArrData newobjectspawner = new ObjectSpawnerArrData();
                                 newobjectspawner.Objects = new BindingList<SpawnObjects>();
                                 foreach (eventgroupdefGroupChild eventgroupdefGroupChild in evg.child)
@@ -5644,12 +5734,19 @@ namespace EconomyPlugin
 
                             break;
                     }
+                    if (missingGroups.Count > 0)
+                    {
+                        MessageBox.Show(
+                            "These positions weren't exported because their event group isn't in cfgeventgroups.xml:\n\n" +
+                            string.Join("\n", missingGroups),
+                            "Some positions skipped", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    }
                 }
             }
             else
             {
                 SaveFileDialog save = new SaveFileDialog();
-                save.Title = "Export Event posints";
+                save.Title = "Export Event points";
                 save.Filter = "Expansion Map |*.map|Object Spawner|*.json";
                 save.FileName = eventposdefEvent.name;
                 if (save.ShowDialog() == DialogResult.OK)
@@ -5729,424 +5826,185 @@ namespace EconomyPlugin
         }
         private void removeSelectedPositionToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            if (currentTreeNode.Tag is eventposdefEventPos eventposdefEventPos)
+            if (currentTreeNode?.Tag is not eventposdefEventPos eventposdefEventPos)
+                return;
+            if (currentTreeNode.Parent?.Parent?.Tag is not eventposdefEvent parentEventSpawn || parentEventSpawn.pos == null)
+                return;
+
+            // Offer to remove the position's event group too, if nothing else uses it
+            eventgroupdefGroup evg = _economyManager.cfgeventgroupsConfig.getassociatedgroup(eventposdefEventPos.group);
+            if (evg != null && !IsGroupUsedOutside(evg.name, new[] { eventposdefEventPos }))
             {
-                eventgroupdefGroup evg = _economyManager.cfgeventgroupsConfig.getassociatedgroup(eventposdefEventPos.group);
-                if (evg != null)
+                var result = MessageBox.Show(
+                            $"No other position uses the event group {evg.name}. Remove that as well?",
+                            "Event Group Spawn Found.",
+                            MessageBoxButtons.YesNo,
+                            MessageBoxIcon.Question
+                        );
+                if (result == DialogResult.Yes)
                 {
-                    List<eventsEvent> events = _economyManager.eventsConfig.getalleventsfromgroup(evg);
-                    if (events.Count() == 1)
-                    {
-                        var result = MessageBox.Show(
-                                    $"i have found an associated event Group spawn, do you want me to remove that as well?",
-                                    "Event Group Spawn Found.",
-                                    MessageBoxButtons.YesNo,
-                                    MessageBoxIcon.Question
-                                );
-                        if (result == DialogResult.Yes)
-                        {
-                            _economyManager.cfgeventgroupsConfig.Data.group.Remove(evg);
-                        }
-                    }
-                    eventposdefEvent ParenteventposdefEventPos = currentTreeNode.Parent.Parent.Tag as eventposdefEvent;
-                    ParenteventposdefEventPos.pos.Remove(eventposdefEventPos);
-                    TreeNode posparent = currentTreeNode.Parent;
-                    currentTreeNode.Remove();
-                    if (posparent.Nodes.Count == 0)
-                        posparent.Remove();
+                    _economyManager.cfgeventgroupsConfig.Data.group.Remove(evg);
                 }
             }
+
+            parentEventSpawn.pos.Remove(eventposdefEventPos);
+            TreeNode posparent = currentTreeNode.Parent;
+            currentTreeNode.Remove();
+            if (posparent.Nodes.Count == 0)
+                posparent.Remove();
         }
         private void removeAllPositionToolStripMenuItem_Click(object sender, EventArgs e)
         {
             eventposdefEvent eventposdefEvent = currentTreeNode.Tag as eventposdefEvent;
             eventposdefEvent.pos = null;
-            TreeNode existing = currentTreeNode.Nodes["POS"];
-            existing.Remove();
-        }
-        private void exportGroupSpawnTodzeToolStripMenuItem_Click(object sender, EventArgs e)
-        {
-
+            currentTreeNode.Nodes["POS"]?.Remove();
         }
         private void importPositionAndCreateEventgroupFormdzeToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            eventposdefEvent eventposdefEvent = currentTreeNode.Tag as eventposdefEvent;
-            OpenFileDialog openFileDialog = new OpenFileDialog
+            if (currentTreeNode?.Tag is not eventposdefEvent eventposdefEvent)
+                return;
+            TreeNode eventSpawnNode = currentTreeNode;
+
+            using OpenFileDialog openFileDialog = new OpenFileDialog
             {
                 Title = "Import Group Positions",
-                Filter = "Expansion Map|*.map|Object Spawner|*.json|DayZ Editor|*.dze",
+                Filter = ImportFileFilter,
                 Multiselect = true
             };
-            if (openFileDialog.ShowDialog() == DialogResult.OK)
+            if (openFileDialog.ShowDialog() != DialogResult.OK)
+                return;
+
+            // Read every file first, so a bad one stops the import before anything is added
+            var imports = new List<(string File, List<ImportedObject> Objects)>();
+            foreach (string file in openFileDialog.FileNames)
             {
-                string filePath = openFileDialog.FileName;
-                TreeNode eventposnodes = null;
-                if (eventposdefEvent.pos == null || eventposdefEvent.pos.Count == 0)
+                try
                 {
-                    eventposdefEvent.pos = new BindingList<eventposdefEventPos>();
-                    if (!EconomyTV.SelectedNode.Nodes.ContainsKey("POS"))
-                    {
-                        eventposnodes = new TreeNode("pos");
-                        eventposnodes.Name = "POS";
-                        eventposnodes.Tag = "PosParent";
-                        currentTreeNode.Nodes.Add(eventposnodes);
-                    }
-                    else
-                    {
-                        eventposnodes = EconomyTV.SelectedNode.Nodes.Find("POS", false)[0];
-                    }
+                    imports.Add((file, ReadObjectsFromFile(file)));
                 }
-                else
+                catch (Exception ex)
                 {
-                    eventposnodes = EconomyTV.SelectedNode.Nodes.Find("POS", false)[0];
-                    DialogResult dialogResult = MessageBox.Show("Clear Exisitng Positions?", "Clear position", MessageBoxButtons.YesNo);
-                    if (dialogResult == DialogResult.Yes)
-                    {
-                        eventposdefEvent.pos = new BindingList<eventposdefEventPos>();
-                        eventposnodes.Nodes.Clear();
-
-                    }
-                }
-                switch (openFileDialog.FilterIndex)
-                {
-                    case 1:
-                        foreach (string file in openFileDialog.FileNames)
-                        {
-                            string[] fileContent = File.ReadAllLines(file);
-                            string Groupname = Path.GetFileNameWithoutExtension(file);
-                            string[] linesplit = fileContent[0].Split('|');
-                            string[] XYZ = linesplit[1].Split(' ');
-                            string[] ypr = linesplit[2].Split(' ');
-
-                            string originalGroupName = Groupname;
-                            eventgroupdefGroup existingGroup = _economyManager.cfgeventgroupsConfig.getassociatedgroup(Groupname);
-                            while (existingGroup != null)
-                            {
-                                var match = System.Text.RegularExpressions.Regex.Match(
-                                    Groupname,
-                                    @"^(.*)_(\d+)$");
-
-                                if (match.Success)
-                                {
-                                    string baseName = match.Groups[1].Value;
-                                    int number = int.Parse(match.Groups[2].Value);
-                                    Groupname = $"{baseName}_{number + 1}";
-                                }
-                                else
-                                {
-                                    Groupname = $"{Groupname}_1";
-                                }
-
-                                existingGroup = _economyManager.cfgeventgroupsConfig.getassociatedgroup(Groupname);
-                            }
-
-                            eventposdefEventPos newpos = new eventposdefEventPos()
-                            {
-                                x = Convert.ToDecimal(XYZ[0]),
-                                ySpecified = true,
-                                y = Convert.ToDecimal(XYZ[1]),
-                                z = Convert.ToDecimal(XYZ[2]),
-                                aSpecified = true,
-                                a = 0,
-                                group = Groupname
-
-                            };
-                            eventposdefEvent.pos.Add(newpos);
-
-                            eventgroupdefGroup newvengroup = new eventgroupdefGroup()
-                            {
-                                name = Groupname,
-                                child = new BindingList<eventgroupdefGroupChild>()
-                            };
-                            for (int i = 0; i < fileContent.Length; i++)
-                            {
-                                if (fileContent[i] == "") continue;
-                                linesplit = fileContent[i].Split('|');
-                                XYZ = linesplit[1].Split(' ');
-                                ypr = linesplit[2].Split(' ');
-                                eventgroupdefGroupChild eventgroupdefGroupChild = new eventgroupdefGroupChild()
-                                {
-                                    type = linesplit[0],
-                                    x = ((decimal)(Convert.ToDecimal(XYZ[0]))) - newpos.x,
-                                    ySpecified = true,
-                                    y = ((decimal)(Convert.ToDecimal(XYZ[1]))) - newpos.y,
-                                    z = ((decimal)(Convert.ToDecimal(XYZ[2]))) - newpos.z,
-                                    a = ((decimal)(Convert.ToDecimal(ypr[0]))),
-                                    delootSpecified = true,
-                                    deloot = 0,
-                                    lootminSpecified = true,
-                                    lootmin = 1,
-                                    lootmaxSpecified = true,
-                                    lootmax = 3
-                                };
-                                if (eventgroupdefGroupChild.a < 0)
-                                {
-                                    while (eventgroupdefGroupChild.a < 0)
-                                    {
-                                        eventgroupdefGroupChild.a += 360;
-                                    }
-                                }
-                                else if (eventgroupdefGroupChild.a >= 360)
-                                {
-                                    while (eventgroupdefGroupChild.a >= 0)
-                                    {
-                                        eventgroupdefGroupChild.a -= 360;
-                                    }
-                                }
-                                newvengroup.child.Add(eventgroupdefGroupChild);
-                            }
-                            _economyManager.cfgeventgroupsConfig.Data.group.Add(newvengroup);
-                            eventposnodes.Nodes.Add(CreateEventPositionNode(newpos));
-                        }
-                        break;
-                    case 2:
-                        foreach (string file in openFileDialog.FileNames)
-                        {
-                            string Groupname = Path.GetFileNameWithoutExtension(file);
-                            string originalGroupName = Groupname;
-                            eventgroupdefGroup existingGroup = _economyManager.cfgeventgroupsConfig.getassociatedgroup(Groupname);
-                            while (existingGroup != null)
-                            {
-                                var match = System.Text.RegularExpressions.Regex.Match(
-                                    Groupname,
-                                    @"^(.*)_(\d+)$");
-
-                                if (match.Success)
-                                {
-                                    string baseName = match.Groups[1].Value;
-                                    int number = int.Parse(match.Groups[2].Value);
-                                    Groupname = $"{baseName}_{number + 1}";
-                                }
-                                else
-                                {
-                                    Groupname = $"{Groupname}_1";
-                                }
-
-                                existingGroup = _economyManager.cfgeventgroupsConfig.getassociatedgroup(Groupname);
-                            }
-                            var options = BuildOptions(true, false);
-                            ObjectSpawnerArrData newobjectspawner = JsonSerializer.Deserialize<ObjectSpawnerArrData>(File.ReadAllText(file), options);
-                            eventposdefEventPos newpos = new eventposdefEventPos()
-                            {
-                                x = Convert.ToDecimal(newobjectspawner.Objects[0].pos[0]),
-                                ySpecified = true,
-                                y = Convert.ToDecimal(newobjectspawner.Objects[0].pos[1]),
-                                z = Convert.ToDecimal(newobjectspawner.Objects[0].pos[2]),
-                                aSpecified = true,
-                                a = 0,
-                                group = Groupname
-
-                            };
-
-                            eventposdefEvent.pos.Add(newpos);
-                            eventgroupdefGroup newvengroup = new eventgroupdefGroup()
-                            {
-                                name = Groupname,
-                                child = new BindingList<eventgroupdefGroupChild>()
-                            };
-                            foreach (SpawnObjects so in newobjectspawner.Objects)
-                            {
-                                eventgroupdefGroupChild eventgroupdefGroupChild = new eventgroupdefGroupChild()
-                                {
-                                    type = so.name,
-                                    x = (decimal)(so.pos[0]) - newpos.x,
-                                    ySpecified = true,
-                                    y = (decimal)(so.pos[1]) - newpos.y,
-                                    z = (decimal)(so.pos[2]) - newpos.z,
-                                    a = (decimal)(so.ypr[0]),
-                                    delootSpecified = true,
-                                    deloot = 0,
-                                    lootminSpecified = true,
-                                    lootmin = 1,
-                                    lootmaxSpecified = true,
-                                    lootmax = 3
-                                };
-                                if (eventgroupdefGroupChild.a < 0)
-                                {
-                                    while (eventgroupdefGroupChild.a < 0)
-                                    {
-                                        eventgroupdefGroupChild.a += 360;
-                                    }
-                                }
-                                else if (eventgroupdefGroupChild.a >= 360)
-                                {
-                                    while (eventgroupdefGroupChild.a >= 0)
-                                    {
-                                        eventgroupdefGroupChild.a -= 360;
-                                    }
-                                }
-                                newvengroup.child.Add(eventgroupdefGroupChild);
-                            }
-                            _economyManager.cfgeventgroupsConfig.Data.group.Add(newvengroup);
-                            eventposnodes.Nodes.Add(CreateEventPositionNode(newpos));
-                        }
-                        break;
-                    case 3:
-                        foreach (string file in openFileDialog.FileNames)
-                        {
-                            DZE importfile = DZEHelpers.LoadFile(file);
-                            string Groupname = Path.GetFileNameWithoutExtension(file);
-                            string originalGroupName = Groupname;
-                            eventgroupdefGroup existingGroup = _economyManager.cfgeventgroupsConfig.getassociatedgroup(Groupname);
-                            while (existingGroup != null)
-                            {
-                                var match = System.Text.RegularExpressions.Regex.Match(
-                                    Groupname,
-                                    @"^(.*)_(\d+)$");
-
-                                if (match.Success)
-                                {
-                                    string baseName = match.Groups[1].Value;
-                                    int number = int.Parse(match.Groups[2].Value);
-                                    Groupname = $"{baseName}_{number + 1}";
-                                }
-                                else
-                                {
-                                    Groupname = $"{Groupname}_1";
-                                }
-
-                                existingGroup = _economyManager.cfgeventgroupsConfig.getassociatedgroup(Groupname);
-                            }
-                            eventposdefEventPos newpos = new eventposdefEventPos()
-                            {
-                                x = Convert.ToDecimal(importfile.EditorObjects[0].Position[0]),
-                                ySpecified = true,
-                                y = Convert.ToDecimal(importfile.EditorObjects[0].Position[1]),
-                                z = Convert.ToDecimal(importfile.EditorObjects[0].Position[2]),
-                                aSpecified = true,
-                                a = 0,
-                                group = Groupname
-
-                            };
-
-
-                            eventposdefEvent.pos.Add(newpos);
-                            eventgroupdefGroup newvengroup = new eventgroupdefGroup()
-                            {
-                                name = Groupname,
-                                child = new BindingList<eventgroupdefGroupChild>()
-                            };
-                            foreach (Editorobject eo in importfile.EditorObjects)
-                            {
-                                eventgroupdefGroupChild eventgroupdefGroupChild = new eventgroupdefGroupChild()
-                                {
-                                    type = eo.Type,
-                                    x = (decimal)(eo.Position[0]) - newpos.x,
-                                    ySpecified = true,
-                                    y = (decimal)(eo.Position[1]) - newpos.y,
-                                    z = (decimal)(eo.Position[2]) - newpos.z,
-                                    a = (decimal)(eo.Orientation[0]),
-                                    delootSpecified = true,
-                                    deloot = 0,
-                                    lootminSpecified = true,
-                                    lootmin = 1,
-                                    lootmaxSpecified = true,
-                                    lootmax = 3
-                                };
-                                if (eventgroupdefGroupChild.a < 0)
-                                {
-                                    while (eventgroupdefGroupChild.a < 0)
-                                    {
-                                        eventgroupdefGroupChild.a += 360;
-                                    }
-                                }
-                                else if (eventgroupdefGroupChild.a >= 360)
-                                {
-                                    while (eventgroupdefGroupChild.a >= 0)
-                                    {
-                                        eventgroupdefGroupChild.a -= 360;
-                                    }
-                                }
-                                newvengroup.child.Add(eventgroupdefGroupChild);
-                            }
-                            _economyManager.cfgeventgroupsConfig.Data.group.Add(newvengroup);
-                            eventposnodes.Nodes.Add(CreateEventPositionNode(newpos));
-                        }
-                        break;
+                    ShowImportError(file, ex);
+                    return;
                 }
             }
+
+            if (!AskToClearPositions(eventposdefEvent))
+                return;
+
+            foreach (var (file, objects) in imports)
+            {
+                // Each file becomes one event group, placed at its first object
+                string groupName = GetUniqueGroupName(Path.GetFileNameWithoutExtension(file));
+                ImportedObject anchor = objects[0];
+
+                eventposdefEventPos newpos = new eventposdefEventPos()
+                {
+                    x = anchor.X,
+                    ySpecified = true,
+                    y = anchor.Y,
+                    z = anchor.Z,
+                    aSpecified = true,
+                    a = 0,
+                    group = groupName
+                };
+
+                eventgroupdefGroup newgroup = new eventgroupdefGroup()
+                {
+                    name = groupName,
+                    child = new BindingList<eventgroupdefGroupChild>()
+                };
+                foreach (ImportedObject obj in objects)
+                {
+                    newgroup.child.Add(new eventgroupdefGroupChild()
+                    {
+                        type = obj.Type,
+                        x = obj.X - newpos.x,
+                        ySpecified = true,
+                        y = obj.Y - newpos.y,
+                        z = obj.Z - newpos.z,
+                        a = NormaliseAngle(obj.Yaw),
+                        delootSpecified = true,
+                        deloot = 0,
+                        lootminSpecified = true,
+                        lootmin = 1,
+                        lootmaxSpecified = true,
+                        lootmax = 3
+                    });
+                }
+
+                eventposdefEvent.pos.Add(newpos);
+                _economyManager.cfgeventgroupsConfig.Data.group.Add(newgroup);
+            }
+            RebuildEventPositionNodes(eventSpawnNode, eventposdefEvent);
         }
         private void removeUnusedEventSpawnsToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            List<eventposdefEvent> usedeventpos = new List<eventposdefEvent>();
-            foreach (eventposdefEvent eventpos in _economyManager.cfgeventspawnsConfig.Data.@event)
+            // An event spawn is used when an event in any events file has the same name
+            var eventNames = new HashSet<string>();
+            foreach (EventsFile ef in _economyManager.eventsConfig.MutableItems)
             {
-                foreach (EventsFile ef in _economyManager.eventsConfig.MutableItems)
+                foreach (eventsEvent ev in ef.Data?.@event ?? Enumerable.Empty<eventsEvent>())
                 {
-                    foreach (eventsEvent ev in ef.Data.@event)
-                    {
-                        foreach (eventposdefEvent pos in _economyManager.cfgeventspawnsConfig.Data.@event)
-                        {
-                            if (ev.name == pos.name && !usedeventpos.Contains(pos))
-                                usedeventpos.Add(pos);
-                        }
-                    }
+                    if (ev?.name != null)
+                        eventNames.Add(ev.name);
                 }
             }
-            List<eventposdefEvent> unusedeventpos = new List<eventposdefEvent>();
-            unusedeventpos = _economyManager.cfgeventspawnsConfig.Data.@event
-            .Where(x => !usedeventpos.Contains(x))
-            .ToList();
-            foreach (var group in unusedeventpos)
-            {
-                _economyManager.cfgeventspawnsConfig.Data.@event.Remove(group);
-            }
 
-            Console.WriteLine($"Removed {unusedeventpos.Count} unused group spawns.");
+            List<eventposdefEvent> unused = _economyManager.cfgeventspawnsConfig.Data.@event
+                .Where(x => x != null && !eventNames.Contains(x.name))
+                .ToList();
+
+            if (!ConfirmRemoveUnused("event spawns", unused.Select(x => x.name ?? "(no name)").ToList()))
+                return;
+
+            foreach (var eventSpawn in unused)
+                _economyManager.cfgeventspawnsConfig.Data.@event.Remove(eventSpawn);
+
+            Console.WriteLine($"Removed {unused.Count} unused event spawns.");
+            MessageBox.Show($"Removed {unused.Count} unused event spawns. Save to keep the change.", "Remove Unused Event Spawns", MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
         private void removeUnusedGroupSpawnsToolStripMenuItem_Click(object sender, EventArgs e)
         {
-
+            // A group is used when any event spawn position names it
             HashSet<string> usedGroups = new();
-
             foreach (var ev in _economyManager.cfgeventspawnsConfig.Data.@event)
             {
-                if (ev == null)
+                foreach (var pos in ev?.pos ?? Enumerable.Empty<eventposdefEventPos>())
                 {
-                    Console.WriteLine("Null event");
-                    continue;
-                }
-
-                if (ev.pos == null)
-                {
-                    Console.WriteLine($"Event '{ev.name}' has null pos collection");
-                    continue;
-                }
-
-                foreach (var pos in ev.pos)
-                {
-                    if (pos == null)
-                    {
-                        Console.WriteLine($"Event '{ev.name}' contains null pos");
-                        continue;
-                    }
-
-                    if (!string.IsNullOrWhiteSpace(pos.group))
+                    if (!string.IsNullOrWhiteSpace(pos?.group))
                         usedGroups.Add(pos.group);
                 }
             }
 
-            List<eventgroupdefGroup> unusedGroups = new();
+            List<eventgroupdefGroup> unused = _economyManager.cfgeventgroupsConfig.Data.group
+                .Where(g => g != null && !usedGroups.Contains(g.name))
+                .ToList();
 
-            foreach (var group in _economyManager.cfgeventgroupsConfig.Data.group)
-            {
-                if (group == null)
-                {
-                    Debug.WriteLine("Null group");
-                    continue;
-                }
+            if (!ConfirmRemoveUnused("event groups", unused.Select(g => g.name ?? "(no name)").ToList()))
+                return;
 
-                if (!usedGroups.Contains(group.name))
-                    unusedGroups.Add(group);
-            }
-
-            foreach (var group in unusedGroups)
-            {
+            foreach (var group in unused)
                 _economyManager.cfgeventgroupsConfig.Data.group.Remove(group);
+
+            Console.WriteLine($"Removed {unused.Count} unused event groups.");
+            MessageBox.Show($"Removed {unused.Count} unused event groups. Save to keep the change.", "Remove Unused Group Spawns", MessageBoxButtons.OK, MessageBoxIcon.Information);
+        }
+
+        // Lists what would be removed and asks first. Returns false if there's nothing to remove or the user says no.
+        private static bool ConfirmRemoveUnused(string what, List<string> names)
+        {
+            if (names.Count == 0)
+            {
+                MessageBox.Show($"There are no unused {what}.", "Nothing to remove", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                return false;
             }
+            foreach (string name in names)
+                Console.WriteLine($"Unused: {name}");
 
-            Console.WriteLine($"Removed {unusedGroups.Count} unused group spawns.");
-
+            return MessageBox.Show(
+                $"Remove these {names.Count} unused {what}?\n\n{ShortList(names)}",
+                $"Remove unused {what}", MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes;
         }
         /// <summary>
         /// Random Preset Right click methods
@@ -6751,13 +6609,19 @@ namespace EconomyPlugin
         }
         private void addFromDumpAttachToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            SpawnableType currentst = currentTreeNode.Tag as SpawnableType;
+            if (currentTreeNode?.Tag is not SpawnableType currentst)
+                return;
 
             DumpItem itemDump = _economyManager.GetAttachmentItem(currentst.name);
 
             if (itemDump == null)
+            {
+                MessageBox.Show($"{currentst.name} isn't in the Universal Attachment dump.", "Add From Dump Attach", MessageBoxButtons.OK, MessageBoxIcon.Information);
                 return;
+            }
 
+            // The preview edits the new list, so Cancel puts the original back untouched
+            BindingList<object> originalItems = currentst.Items;
             currentst.Items = new BindingList<object>(currentst.Items?
                 .Where(x => x is not spawnableTypeAttachment)
                 .ToList() ?? new List<object>());
@@ -6771,19 +6635,16 @@ namespace EconomyPlugin
             UniversalAttachmentPreview newform = new UniversalAttachmentPreview();
             newform.SpawnableType = currentst;
             DialogResult result = newform.ShowDialog();
-            if (result == DialogResult.OK)
+            if (result != DialogResult.OK)
             {
-                var keep = currentTreeNode.Nodes
-                .Cast<TreeNode>()
-                .Where(n => n.Tag is not spawnableTypeAttachment)
-                .ToArray();
+                currentst.Items = originalItems;
+                return;
+            }
 
-                currentTreeNode.Nodes.Clear();
-
-                foreach (var item in currentst.Items)
-                {
-                    currentTreeNode.Nodes.Add(CrteateSpawnableTypeNodes(item));
-                }
+            currentTreeNode.Nodes.Clear();
+            foreach (var item in currentst.Items)
+            {
+                currentTreeNode.Nodes.Add(CrteateSpawnableTypeNodes(item));
             }
         }
         private void AddAttachmentGroup(SpawnableType spawnable, IEnumerable<string> names)
@@ -6824,10 +6685,11 @@ namespace EconomyPlugin
                 DumpItem itemDump = _economyManager.GetAttachmentItem(x.Type.Name);
                 if (itemDump != null)
                 {
+                    var chain = new HashSet<string>(StringComparer.OrdinalIgnoreCase) { spawnable.name, x.Name };
                     newitem.attachments = new BindingList<spawnableTypeAttachment>();
                     foreach (DumpSlot slot in itemDump.attachmentSlots)
                     {
-                        newitem.attachments.Add(Createattchment(slot));
+                        newitem.attachments.Add(Createattchment(slot, chain));
                     }
                 }
                 items.Add(newitem);
@@ -6842,7 +6704,9 @@ namespace EconomyPlugin
                 item = new BindingList<spawnableTypeItem>(sortedItems)
             });
         }
-        private spawnableTypeAttachment Createattchment(DumpSlot dsitem)
+        // chain holds the items this attachment is nested inside, so an item that fits
+        // inside itself (directly or further down) can't nest forever
+        private spawnableTypeAttachment Createattchment(DumpSlot dsitem, HashSet<string> chain)
         {
             spawnableTypeAttachment newatt = new spawnableTypeAttachment()
             {
@@ -6857,12 +6721,13 @@ namespace EconomyPlugin
                     name = dscitem
                 };
                 DumpItem itemDump = _economyManager.GetAttachmentItem(dscitem);
-                if (itemDump != null)
+                if (itemDump != null && !chain.Contains(dscitem))
                 {
+                    var innerChain = new HashSet<string>(chain, StringComparer.OrdinalIgnoreCase) { dscitem };
                     newstitem.attachments = new BindingList<spawnableTypeAttachment>();
                     foreach (DumpSlot slot in itemDump.attachmentSlots)
                     {
-                        newstitem.attachments.Add(Createattchment(slot));
+                        newstitem.attachments.Add(Createattchment(slot, innerChain));
                     }
                 }
                 newatt.item.Add(newstitem);
@@ -7697,10 +7562,6 @@ namespace EconomyPlugin
             territorytype linkedTerritoryFile = _economyManager.territoriesConfig.Createnewterritorytype($"{_economyManager.territoriesConfig.FilePath}\\env/{currentTreeNode.Parent.Text.ToLower()}_territories.xml");
             currentTreeNode.Nodes.Add(CreateTerritoryNodes(linkedTerritoryFile));
         }
-        private void removeUsableFileToolStripMenuItem1_Click(object sender, EventArgs e)
-        {
-
-        }
         private void openExternalToolStripMenuItem_Click(object sender, EventArgs e)
         {
             if (currentTreeNode.Tag is EnfusionScriptfile EnfusionScriptfile)
@@ -7823,26 +7684,39 @@ namespace EconomyPlugin
 
         private void removeAllYFromPositionsToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            if (currentTreeNode.Tag is eventposdefEvent eventposdefEvent)
-            {
-                TreeNode childNode = currentTreeNode.Nodes.Cast<TreeNode>().FirstOrDefault(n => n.Text.Equals("pos", StringComparison.OrdinalIgnoreCase));
-                foreach (TreeNode tn in childNode.Nodes)
-                {
-                    if (tn.Tag is eventposdefEventPos eventposdefEventPos)
-                    {
-                        eventposdefEventPos.ySpecified = false;
-                        tn.Text = eventposdefEventPos.ToString();
-                    }
-                }
-            }
+            ClearPositionField(clearY: true);
         }
 
         private void removeAllAFromPositionsToolStripMenuItem_Click(object sender, EventArgs e)
         {
-
+            ClearPositionField(clearY: false);
         }
 
+        // Removes the y (height) or a (angle) value from every position of the selected event spawn
+        private void ClearPositionField(bool clearY)
+        {
+            if (currentTreeNode?.Tag is not eventposdefEvent eventposdefEvent || eventposdefEvent.pos == null)
+                return;
 
+            foreach (eventposdefEventPos pos in eventposdefEvent.pos)
+            {
+                if (pos == null)
+                    continue;
+                if (clearY)
+                    pos.ySpecified = false;
+                else
+                    pos.aSpecified = false;
+            }
+
+            TreeNode posNode = currentTreeNode.Nodes["POS"];
+            if (posNode == null)
+                return;
+            foreach (TreeNode tn in posNode.Nodes)
+            {
+                if (tn.Tag is eventposdefEventPos pos)
+                    tn.Text = pos.ToString();
+            }
+        }
     }
 
     [PluginInfo("Economy Manager", "EconomyPlugin", "EconomyPlugin.DayzEconomy.png")]

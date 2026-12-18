@@ -56,7 +56,6 @@ namespace EconomyPlugin
             addNewPosirtionToolStripMenuItem = new ToolStripMenuItem();
             removeSelectedPositionToolStripMenuItem = new ToolStripMenuItem();
             removeAllPositionToolStripMenuItem = new ToolStripMenuItem();
-            exportGroupSpawnTodzeToolStripMenuItem = new ToolStripMenuItem();
             importPositionAndCreateEventgroupFormdzeToolStripMenuItem = new ToolStripMenuItem();
             removeAllYFromPositionsToolStripMenuItem = new ToolStripMenuItem();
             removeAllAFromPositionsToolStripMenuItem = new ToolStripMenuItem();
@@ -134,7 +133,6 @@ namespace EconomyPlugin
             createNewEnviromentTerritoryToolStripMenuItem = new ToolStripMenuItem();
             removeEnviromentTerritoryToolStripMenuItem = new ToolStripMenuItem();
             addNewUsableFileToolStripMenuItem = new ToolStripMenuItem();
-            removeUsableFileToolStripMenuItem1 = new ToolStripMenuItem();
             UndergoundCFGCM = new ContextMenuStrip(components);
             AddExternalValueControllerToolStripMenuItem = new ToolStripMenuItem();
             RemoveExternalValueControllerToolStripMenuItem = new ToolStripMenuItem();
@@ -350,7 +348,7 @@ namespace EconomyPlugin
             // EventSpawnContextMenu
             // 
             EventSpawnContextMenu.BackColor = Color.FromArgb(60, 63, 65);
-            EventSpawnContextMenu.Items.AddRange(new ToolStripItem[] { addNewEventSpawnToolStripMenuItem, deleteSelectedEventSpawnToolStripMenuItem, importPositionFromdzeToolStripMenuItem, exportPositionTodzeToolStripMenuItem, addNewPosirtionToolStripMenuItem, removeSelectedPositionToolStripMenuItem, removeAllPositionToolStripMenuItem, exportGroupSpawnTodzeToolStripMenuItem, importPositionAndCreateEventgroupFormdzeToolStripMenuItem, removeAllYFromPositionsToolStripMenuItem, removeAllAFromPositionsToolStripMenuItem, addZoneToolStripMenuItem, removeZoneToolStripMenuItem, removeUnusedEventSpawnsToolStripMenuItem, removeUnusedGroupSpawnsToolStripMenuItem });
+            EventSpawnContextMenu.Items.AddRange(new ToolStripItem[] { addNewEventSpawnToolStripMenuItem, deleteSelectedEventSpawnToolStripMenuItem, importPositionFromdzeToolStripMenuItem, exportPositionTodzeToolStripMenuItem, addNewPosirtionToolStripMenuItem, removeSelectedPositionToolStripMenuItem, removeAllPositionToolStripMenuItem, importPositionAndCreateEventgroupFormdzeToolStripMenuItem, removeAllYFromPositionsToolStripMenuItem, removeAllAFromPositionsToolStripMenuItem, addZoneToolStripMenuItem, removeZoneToolStripMenuItem, removeUnusedEventSpawnsToolStripMenuItem, removeUnusedGroupSpawnsToolStripMenuItem });
             EventSpawnContextMenu.Name = "EventSpawnContextMenu";
             EventSpawnContextMenu.ShowImageMargin = false;
             EventSpawnContextMenu.Size = new Size(254, 334);
@@ -424,16 +422,6 @@ namespace EconomyPlugin
             removeAllPositionToolStripMenuItem.Size = new Size(253, 22);
             removeAllPositionToolStripMenuItem.Text = "Remove all position";
             removeAllPositionToolStripMenuItem.Click += removeAllPositionToolStripMenuItem_Click;
-            // 
-            // exportGroupSpawnTodzeToolStripMenuItem
-            // 
-            exportGroupSpawnTodzeToolStripMenuItem.BackColor = Color.FromArgb(60, 63, 65);
-            exportGroupSpawnTodzeToolStripMenuItem.DisplayStyle = ToolStripItemDisplayStyle.Text;
-            exportGroupSpawnTodzeToolStripMenuItem.ForeColor = SystemColors.Control;
-            exportGroupSpawnTodzeToolStripMenuItem.Name = "exportGroupSpawnTodzeToolStripMenuItem";
-            exportGroupSpawnTodzeToolStripMenuItem.Size = new Size(253, 22);
-            exportGroupSpawnTodzeToolStripMenuItem.Text = "Export Group Spawn";
-            exportGroupSpawnTodzeToolStripMenuItem.Click += exportGroupSpawnTodzeToolStripMenuItem_Click;
             // 
             // importPositionAndCreateEventgroupFormdzeToolStripMenuItem
             // 
@@ -970,7 +958,7 @@ namespace EconomyPlugin
             // MapGroupPosCM
             // 
             MapGroupPosCM.BackColor = Color.FromArgb(60, 63, 65);
-            MapGroupPosCM.Items.AddRange(new ToolStripItem[] { removeSelectedPositionsToolStripMenuItem, addNewTerritoryPositionToolStripMenuItem, removeTerritoryPositionToolStripMenuItem, addNewTerritoryToolStripMenuItem, removeTerritoryToolStripMenuItem, createUsableFileToolStripMenuItem, removeUsableFileToolStripMenuItem, createNewEnviromentTerritoryToolStripMenuItem, removeEnviromentTerritoryToolStripMenuItem, addNewUsableFileToolStripMenuItem, removeUsableFileToolStripMenuItem1 });
+            MapGroupPosCM.Items.AddRange(new ToolStripItem[] { removeSelectedPositionsToolStripMenuItem, addNewTerritoryPositionToolStripMenuItem, removeTerritoryPositionToolStripMenuItem, addNewTerritoryToolStripMenuItem, removeTerritoryToolStripMenuItem, createUsableFileToolStripMenuItem, removeUsableFileToolStripMenuItem, createNewEnviromentTerritoryToolStripMenuItem, removeEnviromentTerritoryToolStripMenuItem, addNewUsableFileToolStripMenuItem });
             MapGroupPosCM.Name = "TypesCM";
             MapGroupPosCM.ShowImageMargin = false;
             MapGroupPosCM.Size = new Size(222, 246);
@@ -1054,14 +1042,6 @@ namespace EconomyPlugin
             addNewUsableFileToolStripMenuItem.Size = new Size(221, 22);
             addNewUsableFileToolStripMenuItem.Text = "Add New Usable File";
             addNewUsableFileToolStripMenuItem.Click += addNewUsableFileToolStripMenuItem_Click;
-            // 
-            // removeUsableFileToolStripMenuItem1
-            // 
-            removeUsableFileToolStripMenuItem1.ForeColor = SystemColors.Control;
-            removeUsableFileToolStripMenuItem1.Name = "removeUsableFileToolStripMenuItem1";
-            removeUsableFileToolStripMenuItem1.Size = new Size(221, 22);
-            removeUsableFileToolStripMenuItem1.Text = "Remove Usable File";
-            removeUsableFileToolStripMenuItem1.Click += removeUsableFileToolStripMenuItem1_Click;
             // 
             // UndergoundCFGCM
             // 
@@ -1159,7 +1139,6 @@ namespace EconomyPlugin
         private System.Windows.Forms.ToolStripMenuItem addNewPosirtionToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem removeSelectedPositionToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem removeAllPositionToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem exportGroupSpawnTodzeToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem importPositionAndCreateEventgroupFormdzeToolStripMenuItem;
         private ContextMenuStrip TypesCM;
         private ToolStripMenuItem addNewTypesToolStripMenuItem;
@@ -1231,7 +1210,6 @@ namespace EconomyPlugin
         private ToolStripMenuItem createNewEnviromentTerritoryToolStripMenuItem;
         private ToolStripMenuItem removeEnviromentTerritoryToolStripMenuItem;
         private ToolStripMenuItem addNewUsableFileToolStripMenuItem;
-        private ToolStripMenuItem removeUsableFileToolStripMenuItem1;
         private ToolStripMenuItem openExternalToolStripMenuItem;
         private ToolStripMenuItem addWeaponAttachmentDumpToolStripMenuItem;
         private ToolStripMenuItem addGetXYZToolStripMenuItem;
