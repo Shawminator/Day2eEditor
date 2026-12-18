@@ -1,8 +1,8 @@
 {
   "mainApp": {
-    "version": "1.0.8",
+    "version": "1.0.9",
     "url": "https://github.com/Shawminator/Day2eEditor/releases/download/Day2eEditor/Day2eEditor.zip",
-    "checksum": "sha256:ca37e6a343ede6169619a02b1cc4d9b5b9e8d505c99f0f035200e9667f0c4666"
+    "checksum": "sha256:2422cf08e855c748824cf1c63f63b4494cfc6eeb5df01c8d5576d198fc168850"
   },
   "Core": {
     "Version": "1.0.8",
