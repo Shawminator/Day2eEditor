@@ -511,7 +511,6 @@
     <ProjectReference Include="..\CoreUI\CoreUI.csproj">
       <Private>false</Private>
     </ProjectReference>
-    <ProjectReference Include="..\EconomyPlugin\EconomyPlugin.csproj" />
   </ItemGroup>
 
   <ItemGroup>

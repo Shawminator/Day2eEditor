@@ -1,5 +1,4 @@
 using Day2eEditor;
-using EconomyPlugin;
 using System;
 using System.Collections;
 using System.ComponentModel;
