@@ -1,3 +1,4 @@
+using Day2eEditor;
 using System.Runtime.InteropServices;
 using System.Text;
 
@@ -16,16 +17,17 @@ namespace DayZFileManagerPlugin
     public partial class FileConflictForm : Form
     {
         // Colours used inside the comparison text (the controls' own colours are set in the designer)
-        private static readonly Color TextLight = Color.Gainsboro;
+        private static readonly Color TextLight = SystemColors.Control;
         private static readonly Color ChangedBack = Color.FromArgb(95, 78, 20);
         private static readonly Color LocalOnlyBack = Color.FromArgb(28, 82, 45);
         private static readonly Color ServerOnlyBack = Color.FromArgb(30, 62, 105);
-        private static readonly Color FillerBack = Color.FromArgb(48, 48, 48);
+        private static readonly Color FillerBack = Color.FromArgb(45, 45, 48);
 
         // Above this many cells the line-by-line comparison would be too slow, so the
         // differing middle part is shown as one changed block instead
         private const long MaxDiffCells = 4_000_000;
 
+        private readonly FormController _controller;
         private readonly List<int> _diffStarts = new();
         private int _currentDiff = -1;
         private bool _syncingScroll;
@@ -37,6 +39,19 @@ namespace DayZFileManagerPlugin
         public FileConflictForm()
         {
             InitializeComponent();
+
+            // Title bar drag, double-click maximise, close button and resize grip, as on the other forms.
+            // Closing with X leaves Choice as Skip.
+            _controller = new FormController(
+                this,
+                TitlePanel,
+                ResizePanel,
+                TitleLabel,
+                null,
+                CloseButton,
+                null
+            );
+            Disposed += (s, e) => _controller.Dispose();
         }
 
         public FileConflictForm(
@@ -51,6 +66,7 @@ namespace DayZFileManagerPlugin
             var serverInfo = new FileInfo(serverCopyPath);
 
             Text = $"File conflict - {displayName}";
+            TitleLabel.Text = $"File Conflict - {displayName}";
             reasonLabel.Text = reason;
             localHeaderLabel.Text =
                 $"Your copy (waiting to upload)  -  saved {localInfo.LastWriteTime:yyyy-MM-dd HH:mm:ss}  -  {FormatSize(localInfo.Length)}";
