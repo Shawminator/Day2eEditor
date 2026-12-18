@@ -137,7 +137,14 @@ namespace ProjectsPlugin
 
                     try
                     {
-                        File.Move(pluginPath, deleteMarkerPath);
+                        if (!File.Exists(pluginPath) && File.Exists(deleteMarkerPath))
+                        {
+                            MessageBox.Show($"{plugin.Name} is already marked for deletion. It will be removed on next start.", "Marked", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                            _clickedItem = null;
+                            return;
+                        }
+                        // overwrite: a marker left from an earlier removal that couldn't be deleted yet
+                        File.Move(pluginPath, deleteMarkerPath, overwrite: true);
                         MessageBox.Show($"{plugin.Name} marked for deletion. It will be removed on next start.", "Marked", MessageBoxButtons.OK, MessageBoxIcon.Information);
                     }
                     catch (Exception ex)

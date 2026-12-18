@@ -31,12 +31,19 @@ namespace Day2eEditor
             var updateManager = new UpdateManager();
             try
             {
-                Task.Run(() => updateManager.CheckAndUpdateAsync()).GetAwaiter().GetResult();
+                // Offline is fine: the editor starts with what it has, without a pop-up.
+                var updateResult = Task.Run(() => updateManager.CheckAndUpdateAsync()).GetAwaiter().GetResult();
+                if (updateResult.Errors.Count > 0)
+                    MessageBox.Show("Some updates could not be installed:\n\n" + string.Join("\n\n", updateResult.Errors),
+                                    "Update Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
             catch (Exception ex)
             {
                 MessageBox.Show($"Update failed:\n{ex.Message}", "Update Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
+            // Never leave the Projects window without a manifest, whatever happened above.
+            try { AppServices.GetRequired<Manifest>(); }
+            catch (InvalidOperationException) { AppServices.Register(new Manifest()); }
             AppServices.Register(updateManager);
             AppServices.Register<IPluginInstaller>(updateManager);
 

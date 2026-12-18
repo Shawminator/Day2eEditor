@@ -1,4 +1,4 @@
-﻿using System.IO.Compression;
+using System.IO.Compression;
 using System.Diagnostics;
 
 class Updater
@@ -7,7 +7,8 @@ class Updater
     {
         if (args.Length == 0)
         {
-            Console.WriteLine("Usage: Updater <zipPath> <expectedChecksum> [mainAppPid] [--restart-only]");
+            Console.WriteLine("Usage: Updater <zipPath> <mainAppPid>");
+            Console.WriteLine("       Updater --restart-only <mainAppPid>");
             Console.WriteLine("Press any key to continue...");
             Console.ReadKey();
             return;
@@ -103,8 +104,8 @@ class Updater
             return;
         }
 
-        DirectoryInfo di = Directory.CreateDirectory(destinationDirectoryName);
-        string destinationDirectoryFullPath = di.FullName;
+        // The trailing separator stops "C:\App" also matching "C:\AppX".
+        string destinationDirectoryFullPath = Path.TrimEndingDirectorySeparator(Directory.CreateDirectory(destinationDirectoryName).FullName) + Path.DirectorySeparatorChar;
 
         foreach (ZipArchiveEntry file in archive.Entries)
         {
@@ -116,11 +117,9 @@ class Updater
                 throw new IOException("Trying to extract file outside of destination directory");
             }
 
+            Directory.CreateDirectory(Path.GetDirectoryName(completeFileName)!);
             if (file.Name == "")
-            {
-                Directory.CreateDirectory(Path.GetDirectoryName(completeFileName));
                 continue;
-            }
             file.ExtractToFile(completeFileName, true);
         }
     }

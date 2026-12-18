@@ -6,281 +6,412 @@ using System.Text.Json;
 
 namespace Day2eEditor
 {
+    /// <summary>What the startup update check found.</summary>
+    public class UpdateCheckResult
+    {
+        /// <summary>The manifest could not be fetched (no internet, GitHub down). Not worth a pop-up.</summary>
+        public bool Offline { get; set; }
+
+        /// <summary>Things that went wrong and that the user should hear about.</summary>
+        public List<string> Errors { get; } = new();
+    }
+
     public class UpdateManager : IPluginInstaller
     {
-        private readonly string _mapAddonsManifestPath;
+        private readonly string _appDirectory;
         private readonly string _pluginsDirectory;
         private readonly string _mapAddonsDirectory;
-        private readonly string _downloadDirectory;
+        private readonly string _mapAddonsManifestPath;
         private readonly string _tempDirectory;
-        private readonly string _appDirectory;
+        private readonly string _manifestCachePath;
+        private readonly string _updateStatePath;
         private readonly HttpClient _http;
+        private static readonly TimeSpan ManifestTimeout = TimeSpan.FromSeconds(15);
+        private static readonly JsonSerializerOptions JsonIndented = new() { WriteIndented = true };
+
         public string manifestUrl = "https://raw.githubusercontent.com/Shawminator/Day2eEditor/refs/heads/master/Manifest.json";
         private readonly HashSet<string> _compulsoryPlugins = new() { "ProjectsPlugin", "DayZFileManagerPlugin", "EconomyPlugin" };
 
-        public UpdateManager(string pluginsDirectory = "Plugins", string mapAddonsDirectory = "MapAddons", string tempDirectory = "Temp", string appDirectory = "")
+        public UpdateManager(string appDirectory = "")
         {
-            _pluginsDirectory = pluginsDirectory;
-            _mapAddonsDirectory = mapAddonsDirectory;
+            _appDirectory = string.IsNullOrEmpty(appDirectory) ? AppContext.BaseDirectory : appDirectory;
+            _pluginsDirectory = Path.Combine(_appDirectory, "Plugins");
+            _mapAddonsDirectory = Path.Combine(_appDirectory, "MapAddons");
             _mapAddonsManifestPath = Path.Combine(_mapAddonsDirectory, "mapaddons.json");
-            _tempDirectory = tempDirectory;
-            _appDirectory = appDirectory == string.Empty ? Directory.GetCurrentDirectory() : appDirectory;
+            _tempDirectory = Path.Combine(_appDirectory, "Temp");
+            string dataDirectory = Path.Combine(_appDirectory, "Data");
+            _manifestCachePath = Path.Combine(dataDirectory, "manifest-cache.json");
+            _updateStatePath = Path.Combine(dataDirectory, "update-state.json");
+
             Directory.CreateDirectory(_pluginsDirectory);
-            Directory.CreateDirectory(mapAddonsDirectory);
-            Directory.CreateDirectory("Data");
+            Directory.CreateDirectory(_mapAddonsDirectory);
+            Directory.CreateDirectory(dataDirectory);
             Directory.CreateDirectory(_tempDirectory);
-            _http = new HttpClient();
-            CleanupMarkedPlugins();
+
+            // The timeout covers whole downloads, and map addons can be over 100 MB.
+            _http = new HttpClient { Timeout = TimeSpan.FromMinutes(10) };
+            _http.DefaultRequestHeaders.UserAgent.ParseAdd("Day2eEditor-Updater");
+
+            CleanupMarkedFiles();
+            ApplyPendingUpdaterFiles();
         }
-        private void CleanupMarkedPlugins()
+
+        // ---- Startup -------------------------------------------------------------------
+
+        private void CleanupMarkedFiles()
         {
             Console.WriteLine("Clean up:");
-            foreach (var file in Directory.GetFiles(_pluginsDirectory, "*.dll.delete"))
+            var marked = Directory.GetFiles(_pluginsDirectory, "*.dll.delete")
+                .Concat(new[] { "Core.dll.delete", "CoreUI.dll.delete" }.Select(n => Path.Combine(_appDirectory, n)))
+                .Where(File.Exists);
+            foreach (var file in marked)
             {
                 try
                 {
                     File.Delete(file);
                     Console.WriteLine($"\t{Path.GetFileName(file)} Removed");
                 }
-                catch
+                catch (Exception ex)
                 {
-                    
-                }
-            }
-            if (File.Exists("Core.dll.delete"))
-            {
-                try
-                {
-                    File.Delete("Core.dll.delete");
-                    Console.WriteLine($"\t{Path.GetFileName("Core.dll.delete")} Removed");
-                }
-                catch
-                {
-                   
-                }
-            }
-            if (File.Exists("CoreUI.dll.delete"))
-            {
-                try
-                {
-                    File.Delete("CoreUI.dll.delete");
-                    Console.WriteLine($"\t{Path.GetFileName("CoreUI.dll.delete")} Removed");
-                }
-                catch
-                {
-                    
+                    // Still in use by a closing editor; it is tried again next start.
+                    Console.WriteLine($"\t{Path.GetFileName(file)} not removed yet: {ex.Message}");
                 }
             }
         }
-        public async Task CheckAndUpdateAsync()
+
+        /// <summary>
+        /// The Updater can't replace its own files while it runs, so updates ship them as
+        /// Updater.exe.new / Updater.dll.new and they are swapped in here, once it has closed.
+        /// </summary>
+        private void ApplyPendingUpdaterFiles()
         {
-            Console.WriteLine($"Fetching manifest from {manifestUrl}...");
-            Manifest manifest = await _http.GetFromJsonAsync<Manifest>(manifestUrl);
-            AppServices.Register(manifest);
-            if (manifest == null)
-            {
-                Console.WriteLine("Failed to fetch or parse manifest.");
+            string updaterDir = Path.Combine(_appDirectory, "Updater");
+            if (!Directory.Exists(updaterDir))
                 return;
-            }
 
-            // Update the main app (ZIP)
-            await CheckAndUpdateMainAppAsync(manifest.MainApp);
-
-            // Core DLLs first
-            bool coreUpdated = await CheckAndUpdateCoreDllAsync("Core", manifest.Core.Url, manifest.Core.Version, manifest.Core.Checksum);
-            bool coreUIUpdated = await CheckAndUpdateCoreDllAsync("CoreUI", manifest.CoreUI.Url, manifest.CoreUI.Version, manifest.CoreUI.Checksum);
-
-            // If either was updated, restart
-            if (coreUpdated || coreUIUpdated)
+            foreach (var pending in Directory.GetFiles(updaterDir, "*.new"))
             {
-                Console.WriteLine("Core DLL(s) updated — restarting application to apply updates...");
-                InitiateShutdown(restartOnly: true);
-                return;
-            }
-
-
-            // Update plugins
-            if (manifest.Plugins != null)
-            {
-                foreach (var plugin in manifest.Plugins)
+                string target = pending[..^".new".Length];
+                // The Updater starts the editor just before it exits, so give it a moment.
+                for (int attempt = 1; ; attempt++)
                 {
-                    await CheckAndUpdatePluginAsync(plugin);
+                    try
+                    {
+                        File.Move(pending, target, overwrite: true);
+                        Console.WriteLine($"\t{Path.GetFileName(target)} updated");
+                        break;
+                    }
+                    catch (Exception ex) when (attempt < 10)
+                    {
+                        Console.WriteLine($"\t{Path.GetFileName(target)} busy, retrying ({ex.Message})");
+                        Thread.Sleep(300);
+                    }
+                    catch (Exception ex)
+                    {
+                        Console.WriteLine($"\t{Path.GetFileName(target)} not updated yet: {ex.Message}");
+                        break;
+                    }
                 }
             }
-            // Update MapAddons
-            if (manifest.MapAddons != null)
+        }
+
+        public async Task<UpdateCheckResult> CheckAndUpdateAsync()
+        {
+            var result = new UpdateCheckResult();
+
+            Manifest? manifest = await FetchManifestAsync();
+            if (manifest == null)
             {
-                await CheckAndUpdateMapAddonsAsync(manifest.MapAddons);
+                result.Offline = true;
+                // Use the last manifest seen, so the Projects window still lists plugins and maps.
+                AppServices.Register(LoadCachedManifest() ?? new Manifest());
+                return result;
+            }
+            AppServices.Register(manifest);
+            SaveCachedManifest(manifest);
+
+            var state = LoadUpdateState();
+            try
+            {
+                // The main app, Core and CoreUI need a restart. The main app closes the editor
+                // itself when it installs an update.
+                if (manifest.MainApp != null)
+                    await TryStep(result, "Day2eEditor", () => CheckAndUpdateMainAppAsync(manifest.MainApp, state, result));
+
+                bool coreUpdated = manifest.Core != null &&
+                    await TryStep(result, "Core", () => CheckAndUpdateCoreDllAsync("Core", manifest.Core.Url, manifest.Core.Version, manifest.Core.Checksum, state, result));
+                bool coreUIUpdated = manifest.CoreUI != null &&
+                    await TryStep(result, "CoreUI", () => CheckAndUpdateCoreDllAsync("CoreUI", manifest.CoreUI.Url, manifest.CoreUI.Version, manifest.CoreUI.Checksum, state, result));
+
+                if (coreUpdated || coreUIUpdated)
+                {
+                    Console.WriteLine("Core DLL(s) updated, restarting application to apply updates...");
+                    SaveUpdateState(state);
+                    Restart(result);
+                    return result;
+                }
+
+                foreach (var plugin in manifest.Plugins ?? new())
+                    await TryStep(result, plugin.Name, async () => { await CheckAndUpdatePluginAsync(plugin); return false; });
+
+                if (manifest.MapAddons != null)
+                    await TryStep(result, "Map addons", async () => { await CheckAndUpdateMapAddonsAsync(manifest.MapAddons, result); return false; });
+            }
+            finally
+            {
+                SaveUpdateState(state);
             }
 
             Console.WriteLine("Update checks complete.");
+            return result;
         }
 
-        private async Task<bool> CheckAndUpdateCoreDllAsync(
-             string name,
-             string dllUrl,
-             string version,
-             string dllChecksum,
-             string pdbUrl = null,
-             string pdbChecksum = null)
+        /// <summary>Runs one update step; a failure is recorded and the other steps still run.</summary>
+        private static async Task<bool> TryStep(UpdateCheckResult result, string name, Func<Task<bool>> step)
         {
-            string dllPath = Path.Combine(_appDirectory, $"{name}.dll");
-            bool updated = false;
-
-            bool needsUpdate = true;
-
-            if (File.Exists(dllPath))
-            {
-                var localVersion = AssemblyName.GetAssemblyName(dllPath).Version;
-                var remoteVersion = Version.Parse(version);
-                if (localVersion >= remoteVersion)
-                {
-                    Console.WriteLine($"{name} is up-to-date (v{localVersion})");
-                    needsUpdate = false;
-                }
-                else
-                {
-                    Console.WriteLine($"{name} update available: v{localVersion} -> v{remoteVersion}");
-                }
-            }
-
-            if (needsUpdate)
-            {
-                Console.WriteLine($"Downloading {name}...");
-                byte[] data = await _http.GetByteArrayAsync(dllUrl);
-
-                if (!ChecksumUtils.VerifyChecksum(data, dllChecksum))
-                    throw new InvalidOperationException($"Checksum verification failed for {name}");
-
-                // Write DLL to temporary file
-                string tmpDll = dllPath + ".update";
-                await File.WriteAllBytesAsync(tmpDll, data);
-
-                // Rename so when next restart the editor know to delete.
-                if (File.Exists(dllPath)) File.Move(dllPath, dllPath + ".delete", true);
-                File.Move(tmpDll, dllPath);
-
-                updated = true;
-                Console.WriteLine($"{name} updated successfully.");
-            }
-
-            return updated;
-        }
-
-        private async Task CheckAndUpdateMainAppAsync(AppInfo mainApp)
-        {
-            // create the zip file path based on the version
-            string appZipFileName = $"Day2eEditor.zip";
-            string appZipFilePath = Path.Combine(_tempDirectory, appZipFileName);
-
-            bool needsUpdate = true;
-
-            // Get the version of the running application
-            Version? currentVersion = Assembly.GetEntryAssembly()?.GetName().Version;
-            Version manifestVersion = new Version(mainApp.Version);
-
-            // Compare versions
-            if (currentVersion >= manifestVersion)
-            {
-                Console.WriteLine($"The current version ({currentVersion}) is up-to-date with the latest version ({manifestVersion}).");
-                needsUpdate = false; // No need to update if the current version is equal to or greater than the latest version
-            }
-            else
-            {
-                Console.WriteLine($"A new version ({manifestVersion}) is available. Current version is {currentVersion}. Update needed.");
-            }
-
-            // If the main app needs updating, download and verify it
-            if (needsUpdate)
-            {
-                Console.WriteLine($"Downloading the {appZipFileName}...");
-                byte[] data = await _http.GetByteArrayAsync(mainApp.Url);
-
-                if (!ChecksumUtils.VerifyChecksum(data, mainApp.Checksum))
-                    throw new InvalidOperationException("Checksum verification failed for the main app.");
-
-                // Save the main app ZIP file to the temporary folder
-                await File.WriteAllBytesAsync(appZipFilePath, data);
-                Console.WriteLine($"Main app ZIP downloaded and verified.");
-
-                // shutdown to replace application files
-                Console.WriteLine("Application will now shutdown to apply updates...");
-                InitiateShutdown(appZipFilePath, mainApp);
-            }
-        }
-        private void InitiateShutdown(string zipFilePath = null, AppInfo mainApp = null, bool restartOnly = false)
-        {
-            string updaterPath = Path.Combine(_appDirectory,"Updater", "Updater.exe");
-            int pid = Process.GetCurrentProcess().Id;
-
-            if (!File.Exists(updaterPath))
-            {
-                Console.WriteLine("Updater.exe not found at: " + updaterPath);
-                return;
-            }
-
-            string args;
-            if (restartOnly)
-            {
-                args = "--restart-only";
-            }
-            else
-            {
-                args = $"\"{zipFilePath}\" \"{pid}\"";
-            }
-
-            var psi = new ProcessStartInfo
-            {
-                FileName = updaterPath,
-                Arguments = args,
-                WorkingDirectory = _appDirectory,
-                UseShellExecute = true,
-                CreateNoWindow = false
-            };
-
             try
             {
-                Process.Start(psi);
+                return await step();
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"{name} update failed: {ex.Message}");
+                result.Errors.Add($"{name}: {ex.Message}");
+                return false;
+            }
+        }
+
+        private async Task<Manifest?> FetchManifestAsync()
+        {
+            Console.WriteLine($"Fetching manifest from {manifestUrl}...");
+            try
+            {
+                using var cts = new CancellationTokenSource(ManifestTimeout);
+                return await _http.GetFromJsonAsync<Manifest>(manifestUrl, cts.Token);
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"Could not fetch the manifest: {ex.Message}");
+                return null;
+            }
+        }
+
+        private Manifest? LoadCachedManifest()
+        {
+            try
+            {
+                return File.Exists(_manifestCachePath)
+                    ? JsonSerializer.Deserialize<Manifest>(File.ReadAllText(_manifestCachePath))
+                    : null;
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"Could not read the cached manifest: {ex.Message}");
+                return null;
+            }
+        }
+
+        private void SaveCachedManifest(Manifest manifest)
+        {
+            try { WriteAllTextAtomic(_manifestCachePath, JsonSerializer.Serialize(manifest, JsonIndented)); }
+            catch (Exception ex) { Console.WriteLine($"Could not cache the manifest: {ex.Message}"); }
+        }
+
+        // ---- Restart loop guard --------------------------------------------------------
+        //
+        // Records the version each restart-needing update installed. If the editor starts
+        // again and still reports the old version (the files could not be replaced, or the
+        // published file has the wrong version number), that version isn't tried again;
+        // otherwise it would download and restart on every start.
+
+        private Dictionary<string, string> LoadUpdateState()
+        {
+            try
+            {
+                if (File.Exists(_updateStatePath))
+                    return JsonSerializer.Deserialize<Dictionary<string, string>>(File.ReadAllText(_updateStatePath)) ?? new();
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"Could not read update state: {ex.Message}");
+            }
+            return new();
+        }
+
+        private void SaveUpdateState(Dictionary<string, string> state)
+        {
+            try { WriteAllTextAtomic(_updateStatePath, JsonSerializer.Serialize(state, JsonIndented)); }
+            catch (Exception ex) { Console.WriteLine($"Could not save update state: {ex.Message}"); }
+        }
+
+        /// <summary>False when this exact version was installed before and didn't take.</summary>
+        private static bool ShouldAttempt(Dictionary<string, string> state, string name, Version? local, Version remote, UpdateCheckResult result)
+        {
+            if (state.TryGetValue(name, out var tried) && tried == remote.ToString())
+            {
+                result.Errors.Add($"{name} v{remote} was installed but the editor still has v{local}. " +
+                                  "It won't be tried again until a newer version is released. " +
+                                  "Download it from the GitHub releases page if this keeps happening.");
+                return false;
+            }
+            state[name] = remote.ToString();
+            return true;
+        }
+
+        // ---- Main app and Core ---------------------------------------------------------
+
+        private async Task<bool> CheckAndUpdateMainAppAsync(AppInfo mainApp, Dictionary<string, string> state, UpdateCheckResult result)
+        {
+            Version? currentVersion = Assembly.GetEntryAssembly()?.GetName().Version;
+            Version manifestVersion = Version.Parse(mainApp.Version);
+
+            if (currentVersion != null && currentVersion >= manifestVersion)
+            {
+                Console.WriteLine($"Day2eEditor is up-to-date (v{currentVersion}).");
+                state.Remove("Day2eEditor");
+                return false;
+            }
+            Console.WriteLine($"Day2eEditor update available: v{currentVersion} -> v{manifestVersion}");
+
+            if (!File.Exists(UpdaterPath))
+            {
+                result.Errors.Add($"Day2eEditor v{manifestVersion} is available, but {UpdaterPath} is missing, so it can't be installed. Download it from the GitHub releases page.");
+                return false;
+            }
+            if (!ShouldAttempt(state, "Day2eEditor", currentVersion, manifestVersion, result))
+                return false;
+
+            string zipPath = Path.Combine(_tempDirectory, "Day2eEditor.zip");
+            try
+            {
+                await DownloadVerifiedAsync(mainApp.Url, mainApp.Checksum, zipPath, "Day2eEditor");
+            }
+            catch
+            {
+                state.Remove("Day2eEditor");    // nothing was installed, so try again next start
+                throw;
+            }
+            Console.WriteLine("Main app ZIP downloaded and verified. Shutting down to apply the update...");
+
+            SaveUpdateState(state);
+            if (!StartUpdater($"\"{zipPath}\" \"{Environment.ProcessId}\""))
+            {
+                state.Remove("Day2eEditor");
+                result.Errors.Add("The updater could not be started, so the Day2eEditor update was not installed.");
+                return false;
+            }
+            Environment.Exit(0);
+            return true;
+        }
+
+        private async Task<bool> CheckAndUpdateCoreDllAsync(string name, string dllUrl, string version, string dllChecksum,
+                                                           Dictionary<string, string> state, UpdateCheckResult result)
+        {
+            string dllPath = Path.Combine(_appDirectory, $"{name}.dll");
+            var remoteVersion = Version.Parse(version);
+            Version? localVersion = File.Exists(dllPath) ? AssemblyName.GetAssemblyName(dllPath).Version : null;
+
+            if (localVersion != null && localVersion >= remoteVersion)
+            {
+                Console.WriteLine($"{name} is up-to-date (v{localVersion})");
+                state.Remove(name);
+                return false;
+            }
+            Console.WriteLine($"{name} update available: v{localVersion} -> v{remoteVersion}");
+            if (!ShouldAttempt(state, name, localVersion, remoteVersion, result))
+                return false;
+
+            string tmpDll = dllPath + ".update";
+            try
+            {
+                await DownloadVerifiedAsync(dllUrl, dllChecksum, tmpDll, name);
+
+                // The running DLL can be renamed but not overwritten. File.Replace swaps both in
+                // one step, so there is never a moment with no DLL at all; the old one is deleted
+                // on the next start.
+                if (File.Exists(dllPath))
+                    File.Replace(tmpDll, dllPath, dllPath + ".delete", ignoreMetadataErrors: true);
+                else
+                    File.Move(tmpDll, dllPath);
+            }
+            catch
+            {
+                state.Remove(name);    // nothing was installed, so try again next start
+                TryDelete(tmpDll);
+                throw;
+            }
+
+            Console.WriteLine($"{name} updated successfully.");
+            return true;
+        }
+
+        private string UpdaterPath => Path.Combine(_appDirectory, "Updater", "Updater.exe");
+
+        private bool StartUpdater(string args)
+        {
+            try
+            {
+                Process.Start(new ProcessStartInfo
+                {
+                    FileName = UpdaterPath,
+                    Arguments = args,
+                    WorkingDirectory = _appDirectory,
+                    UseShellExecute = true
+                });
+                return true;
             }
             catch (Exception ex)
             {
                 Console.WriteLine("Failed to start Updater.exe: " + ex.Message);
+                return false;
             }
-            Environment.Exit(0);
         }
+
+        /// <summary>Restarts the editor so updated Core DLLs are loaded.</summary>
+        private void Restart(UpdateCheckResult result)
+        {
+            // The Updater waits for this process to close before starting the editor again.
+            if (File.Exists(UpdaterPath) && StartUpdater($"--restart-only \"{Environment.ProcessId}\""))
+                Environment.Exit(0);
+
+            // No Updater: start a new copy directly.
+            try
+            {
+                Process.Start(new ProcessStartInfo { FileName = Environment.ProcessPath!, UseShellExecute = true });
+                Environment.Exit(0);
+            }
+            catch (Exception ex)
+            {
+                result.Errors.Add($"Core was updated but the editor could not restart itself ({ex.Message}). Please restart it.");
+            }
+        }
+
+        // ---- Plugins -------------------------------------------------------------------
+
         public async Task CheckAndUpdatePluginAsync(PluginInfo plugin)
         {
             string pluginPath = Path.Combine(_pluginsDirectory, $"{plugin.Name}.dll");
-
             bool isCompulsory = _compulsoryPlugins.Contains(plugin.Name);
             bool pluginExists = File.Exists(pluginPath);
 
-            // Skip optional plugins that don't exist
             if (!isCompulsory && !pluginExists)
             {
                 Console.WriteLine($"{plugin.Name} is optional and not present. Skipping.");
                 return;
             }
 
-            bool needsUpdate = true;
-
-            // Check if the plugin is already downloaded and up-to-date
             if (pluginExists)
             {
                 try
                 {
                     var localVersion = AssemblyName.GetAssemblyName(pluginPath).Version;
                     var remoteVersion = Version.Parse(plugin.Version);
-
                     if (localVersion >= remoteVersion)
                     {
                         Console.WriteLine($"{plugin.Name} is up-to-date (v{localVersion}).");
-                        needsUpdate = false;
+                        return;
                     }
-                    else
-                    {
-                        Console.WriteLine($"{plugin.Name} v{localVersion} -> v{remoteVersion} available.");
-                    }
+                    Console.WriteLine($"{plugin.Name} v{localVersion} -> v{remoteVersion} available.");
                 }
                 catch (Exception ex)
                 {
@@ -288,103 +419,161 @@ namespace Day2eEditor
                 }
             }
 
-            // If the plugin needs updating, download and verify it
-            if (needsUpdate)
-            {
-                Console.WriteLine($"Downloading {plugin.Name}...");
-                byte[] data = await _http.GetByteArrayAsync(plugin.Url);
-
-                if (!ChecksumUtils.VerifyChecksum(data, plugin.Checksum))
-                    throw new InvalidOperationException($"Checksum verification failed for {plugin.Name}");
-
-                await File.WriteAllBytesAsync(pluginPath, data);
-                Console.WriteLine($"{plugin.Name} updated successfully.");
-            }
+            await InstallPluginAsync(plugin, pluginPath);
+            Console.WriteLine($"{plugin.Name} updated successfully.");
         }
+
         public async Task DownloadNewPluginAsync(PluginInfo plugin)
         {
-            string pluginPath = Path.Combine(_pluginsDirectory, $"{plugin.Name}.dll");
-
-            Console.WriteLine($"Downloading {plugin.Name}...");
-            byte[] data = await _http.GetByteArrayAsync(plugin.Url);
-
-            if (!ChecksumUtils.VerifyChecksum(data, plugin.Checksum))
-                throw new InvalidOperationException($"Checksum verification failed for {plugin.Name}");
-
-            await File.WriteAllBytesAsync(pluginPath, data);
+            await InstallPluginAsync(plugin, Path.Combine(_pluginsDirectory, $"{plugin.Name}.dll"));
             Console.WriteLine($"{plugin.Name} Downloaded successfully.");
         }
-        private async Task CheckAndUpdateMapAddonsAsync(List<MapAddonInfo> remoteAddons)
-        {
-            List<MapAddonInfo> localAddons = new();
-            Console.WriteLine("[MapAddons] Checking for updates......");
-            // If file doesn't exist, just save it and return
-            if (!File.Exists(_mapAddonsManifestPath))
-            {
-                Console.WriteLine("No local mapaddons.json found — creating from manifest.");
-                string newJson = JsonSerializer.Serialize(remoteAddons, new JsonSerializerOptions { WriteIndented = true });
-                await File.WriteAllTextAsync(_mapAddonsManifestPath, newJson);
-                return;
-            }
 
-            // Otherwise, read and compare
+        private async Task InstallPluginAsync(PluginInfo plugin, string pluginPath)
+        {
+            // Download next to it first, so a failed download never leaves a broken plugin.
+            string tmp = pluginPath + ".update";
             try
             {
-                string json = await File.ReadAllTextAsync(_mapAddonsManifestPath);
-                localAddons = JsonSerializer.Deserialize<List<MapAddonInfo>>(json) ?? new();
+                await DownloadVerifiedAsync(plugin.Url, plugin.Checksum, tmp, plugin.Name);
+                File.Move(tmp, pluginPath, overwrite: true);
             }
-            catch (Exception ex)
+            finally
             {
-                Console.WriteLine($"Warning: Could not read local mapaddons.json: {ex.Message}");
-                localAddons = new();
+                TryDelete(tmp);
             }
+        }
+
+        // ---- Map addons ----------------------------------------------------------------
+
+        private async Task CheckAndUpdateMapAddonsAsync(List<MapAddonInfo> remoteAddons, UpdateCheckResult result)
+        {
+            Console.WriteLine("[MapAddons] Checking for updates......");
+            List<MapAddonInfo> localAddons = LoadInstalledAddons(out bool firstRun);
 
             foreach (var remoteAddon in remoteAddons)
             {
+                if (remoteAddon?.MapInfo == null)
+                    continue;
+
                 string localPngPath = Path.Combine(_mapAddonsDirectory, remoteAddon.MapInfo.MapPng);
                 string localXyzPath = Path.Combine(_mapAddonsDirectory, remoteAddon.MapInfo.MapXYZ);
 
-                // Skip if addon is not installed (missing either file)
+                // Not installed (neither file present): nothing to update.
                 if (!File.Exists(localPngPath) && !File.Exists(localXyzPath))
-                {
                     continue;
-                }
 
                 var localAddon = localAddons.FirstOrDefault(a => a.Name == remoteAddon.Name);
+
+                // With no record of what's installed yet, assume complete installed maps match
+                // the manifest rather than downloading every map again.
+                if (localAddon == null && firstRun && File.Exists(localPngPath) && File.Exists(localXyzPath))
+                {
+                    localAddons.Add(remoteAddon);
+                    continue;
+                }
 
                 bool needsUpdate =
                     localAddon == null ||
                     localAddon.Version != remoteAddon.Version ||
                     localAddon.Checksum != remoteAddon.Checksum ||
                     !File.Exists(localPngPath) || !File.Exists(localXyzPath);
+                if (!needsUpdate)
+                    continue;
 
-                if (needsUpdate)
+                Console.WriteLine($"{remoteAddon.Name} needs update (local: {localAddon?.Version ?? "none"}, remote: {remoteAddon.Version})");
+                try
                 {
-                    string addonpath = Path.Combine(_tempDirectory, $"{remoteAddon.Name}.zip");
-                    Console.WriteLine($"{remoteAddon.Name} needs update (local: {localAddon?.Version ?? "none"}, remote: {remoteAddon.Version})");
-                    Console.WriteLine($"Downloading {remoteAddon.Name}...");
-                    byte[] data = await _http.GetByteArrayAsync(remoteAddon.Url);
-
-                    if (!ChecksumUtils.VerifyChecksum(data, remoteAddon.Checksum))
-                        throw new InvalidOperationException($"Checksum verification failed for {remoteAddon.Name}");
-
-                    await File.WriteAllBytesAsync(addonpath, data);
-                    Console.WriteLine("Extracting MapAddon...");
-                    using (FileStream fs = File.OpenRead(addonpath))
-                    {
-                        using (ZipArchive zip = new ZipArchive(fs))
-                        {
-                            ExtractToDirectory(zip, _mapAddonsDirectory, true);
-                        }
-                    }
-                    File.Delete(addonpath);
+                    await InstallMapAddonAsync(remoteAddon);
+                    localAddons.RemoveAll(a => a.Name == remoteAddon.Name);
+                    localAddons.Add(remoteAddon);
                     Console.WriteLine($"{remoteAddon.Name} updated successfully.");
+                }
+                catch (Exception ex)
+                {
+                    // Keep the old record, so it is tried again next start.
+                    Console.WriteLine($"{remoteAddon.Name} update failed: {ex.Message}");
+                    result.Errors.Add($"{remoteAddon.Name}: {ex.Message}");
                 }
             }
 
-            string updatedJson = JsonSerializer.Serialize(remoteAddons, new JsonSerializerOptions { WriteIndented = true });
-            await File.WriteAllTextAsync(_mapAddonsManifestPath, updatedJson);
+            SaveInstalledAddons(localAddons);
         }
+
+        public async Task DownloadMapAddonAsync(MapAddonInfo addon)
+        {
+            await InstallMapAddonAsync(addon);
+
+            var installed = LoadInstalledAddons(out _);
+            installed.RemoveAll(a => a.Name == addon.Name);
+            installed.Add(addon);
+            SaveInstalledAddons(installed);
+            Console.WriteLine($"{addon.Name} Downloaded successfully.");
+        }
+
+        private async Task InstallMapAddonAsync(MapAddonInfo addon)
+        {
+            string zipPath = Path.Combine(_tempDirectory, $"{addon.Name}.zip");
+            try
+            {
+                await DownloadVerifiedAsync(addon.Url, addon.Checksum, zipPath, addon.Name);
+                Console.WriteLine("Extracting MapAddon...");
+                using (var zip = ZipFile.OpenRead(zipPath))
+                    ExtractToDirectory(zip, _mapAddonsDirectory, true);
+            }
+            finally
+            {
+                TryDelete(zipPath);
+            }
+        }
+
+        /// <summary>Addons recorded as installed. firstRun is true when there was no record file yet.</summary>
+        private List<MapAddonInfo> LoadInstalledAddons(out bool firstRun)
+        {
+            firstRun = !File.Exists(_mapAddonsManifestPath);
+            if (firstRun)
+                return new();
+            try
+            {
+                return JsonSerializer.Deserialize<List<MapAddonInfo>>(File.ReadAllText(_mapAddonsManifestPath)) ?? new();
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"Warning: Could not read local mapaddons.json: {ex.Message}");
+                return new();
+            }
+        }
+
+        private void SaveInstalledAddons(List<MapAddonInfo> addons)
+        {
+            WriteAllTextAtomic(_mapAddonsManifestPath, JsonSerializer.Serialize(addons, JsonIndented));
+        }
+
+        // ---- Helpers -------------------------------------------------------------------
+
+        /// <summary>Downloads a file, checks it against the manifest checksum, then writes it.</summary>
+        private async Task DownloadVerifiedAsync(string url, string checksum, string destination, string name)
+        {
+            Console.WriteLine($"Downloading {name}...");
+            byte[] data = await _http.GetByteArrayAsync(url);
+            if (!ChecksumUtils.VerifyChecksum(data, checksum))
+                throw new InvalidOperationException($"Checksum verification failed for {name}. The download may be incomplete, or the release is being updated; it will be tried again next start.");
+            await File.WriteAllBytesAsync(destination, data);
+        }
+
+        private static void WriteAllTextAtomic(string path, string text)
+        {
+            string tmp = path + ".tmp";
+            File.WriteAllText(tmp, text);
+            File.Move(tmp, path, overwrite: true);
+        }
+
+        private static void TryDelete(string path)
+        {
+            try { if (File.Exists(path)) File.Delete(path); }
+            catch (Exception ex) { Console.WriteLine($"Could not delete {path}: {ex.Message}"); }
+        }
+
         public static void ExtractToDirectory(ZipArchive archive, string destinationDirectoryName, bool overwrite)
         {
             if (!overwrite)
@@ -393,47 +582,22 @@ namespace Day2eEditor
                 return;
             }
 
-            DirectoryInfo di = Directory.CreateDirectory(destinationDirectoryName);
-            string destinationDirectoryFullPath = di.FullName;
+            // The trailing separator stops "C:\App\MapAddons" also matching "C:\App\MapAddonsX".
+            string destination = Path.TrimEndingDirectorySeparator(Directory.CreateDirectory(destinationDirectoryName).FullName) + Path.DirectorySeparatorChar;
 
             foreach (ZipArchiveEntry file in archive.Entries)
             {
                 if (file.Name == "Updater.exe" || file.Name == "Updater.dll") continue;
-                string completeFileName = Path.GetFullPath(Path.Combine(destinationDirectoryFullPath, file.FullName));
-                Console.WriteLine("Extracting : " + completeFileName);
-                if (!completeFileName.StartsWith(destinationDirectoryFullPath, StringComparison.OrdinalIgnoreCase))
-                {
+                string completeFileName = Path.GetFullPath(Path.Combine(destination, file.FullName));
+                if (!completeFileName.StartsWith(destination, StringComparison.OrdinalIgnoreCase))
                     throw new IOException("Trying to extract file outside of destination directory");
-                }
 
+                Console.WriteLine("Extracting : " + completeFileName);
+                Directory.CreateDirectory(Path.GetDirectoryName(completeFileName)!);
                 if (file.Name == "")
-                {
-                    Directory.CreateDirectory(Path.GetDirectoryName(completeFileName));
                     continue;
-                }
                 file.ExtractToFile(completeFileName, true);
             }
-        }
-        public async Task DownloadMapAddonAsync(MapAddonInfo addon)
-        {
-            string addonpath = Path.Combine(_tempDirectory, $"{addon.Name}.zip");
-
-            Console.WriteLine($"Downloading {addon.Name}...");
-            byte[] data = await _http.GetByteArrayAsync(addon.Url);
-
-            if (!ChecksumUtils.VerifyChecksum(data, addon.Checksum))
-                throw new InvalidOperationException($"Checksum verification failed for {addon.Name}");
-
-            await File.WriteAllBytesAsync(addonpath, data);
-            Console.WriteLine("Extracting MapAddon...");
-            using (FileStream fs = File.OpenRead(addonpath))
-            {
-                using (ZipArchive zip = new ZipArchive(fs))
-                {
-                    ExtractToDirectory(zip, _mapAddonsDirectory, true);
-                }
-            }
-            Console.WriteLine($"{addon.Name} Downloaded successfully.");
         }
     }
 }
