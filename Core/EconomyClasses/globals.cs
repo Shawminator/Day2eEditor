@@ -204,7 +204,7 @@ namespace Day2eEditor
             return removedFolders;
         }
     }
-    public class GlobalsFile : IDeepCloneable<GlobalsFile>, IEquatable<GlobalsFile>
+    public class GlobalsFile : IDeepCloneable<GlobalsFile>, IEquatable<GlobalsFile>, IHasLoadErrors
     {
         private string _path;
 

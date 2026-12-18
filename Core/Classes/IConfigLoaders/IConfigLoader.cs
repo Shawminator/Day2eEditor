@@ -32,4 +32,10 @@ namespace Day2eEditor
     public interface IParameterizedMultiFileConfigLoader<TItem> : IMultiFileConfigLoader<TItem>, IParameterizedConfigLoader
     {
     }
+    // A file in a multi-file config that records whether it failed to load.
+    // A file that failed is held as an empty stand-in, so it must never be saved over the real one.
+    public interface IHasLoadErrors
+    {
+        bool HasErrors { get; }
+    }
 }

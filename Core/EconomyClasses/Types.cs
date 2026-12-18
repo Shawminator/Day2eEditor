@@ -458,6 +458,12 @@ namespace Day2eEditor
                     continue;
                 }
 
+                if (item is IHasLoadErrors { HasErrors: true })
+                {
+                    Console.WriteLine($"[Save] Skipped {fileName}: it didn't load cleanly, so saving would overwrite the real file.");
+                    continue;
+                }
+
                 if (!_clonedItems.TryGetValue(id, out var baseline))
                 {
                     SaveItem(item);
@@ -705,7 +711,7 @@ namespace Day2eEditor
             }
         }
     }
-    public class TypesFile : IDeepCloneable<TypesFile>, IEquatable<TypesFile>
+    public class TypesFile : IDeepCloneable<TypesFile>, IEquatable<TypesFile>, IHasLoadErrors
     {
         private string _path;
 

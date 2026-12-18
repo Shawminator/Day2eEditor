@@ -42,8 +42,15 @@ Wiki: separate clone at `..\Day2eEditor.wiki` (push it on its own).
   - `MultiFileConfigLoaderBase<TItem>` keeps `_clonedItems` by Guid. Deleted or renamed files are
     returned as `"File Remove " + path`. Use `RemoveRenamedFile(old, new, saved)` for renames;
     a rename that only changes case removes nothing.
-  - `FileService.LoadOrCreateJson` catches a parse error, calls `onError` and returns a new
-    default object. Loaders must set `HasErrors` so the broken file is not saved over.
+  - `FileService.LoadOrCreateJson` / `LoadOrCreateXml` catch a parse error, call `onError` and
+    return a new default object. Loaders must set `HasErrors` so the broken file is not saved over.
+  - Guards against saving a broken file:
+    - A multi-file item class implements `IHasLoadErrors`. Both `MultiFileConfigLoaderBase.Save`
+      and `TypesConfig.Save` skip an item whose `HasErrors` is set; the other files still save.
+    - `EconomyManager.Save` / `SaveConfig` skip a single-file config that has `HasErrors`
+      (`CanSave`). The 15 single-file `Save` overrides don't need their own checks.
+    - The Economy and Expansion windows both refuse to open after a load with errors. The
+      Economy window reloads the files on opening if the last load failed.
 - Save results feed `UploadTrackerService.MarkForUpload`. A `"File Remove "` path becomes a
   delete on the server when the File Manager syncs.
 - Remote paths come from `Path.GetRelativePath(ProjectRoot, localPath)`, which keeps case, so
@@ -69,7 +76,9 @@ Wiki: separate clone at `..\Day2eEditor.wiki` (push it on its own).
 - All projects use `<Nullable>annotations</Nullable>`. This keeps the `?` syntax but drops
   thousands of null warnings. Don't switch back to `enable` unless there's a cleanup project.
 - Expansion loaders: a file with a parse error sets `HasErrors`. If any file failed,
-  `ExpansionManager.LoadFiles` saves nothing.
+  `ExpansionManager.LoadFiles` saves nothing. `EconomyManager.LoadFiles` does the same.
+- A bad `UniversalAttachments.json` is only a console warning, not a load error: the editor
+  never saves it, and it shouldn't lock you out of the Economy Manager.
 - Fixed Save overrides: `cfgignorelist`, `ExpansionNotificationConfig`, `ExpansionHardlineConfig`.
 - Docs: `README.md` (Getting started: Set up Remote Root is a required step before the first
   download), `Plugins\README.md`, `build\README.md`, and the wiki (Getting Started, DayZ File
@@ -78,8 +87,6 @@ Wiki: separate clone at `..\Day2eEditor.wiki` (push it on its own).
 
 ## Known loose ends (not fixed)
 
-- Economy loaders with their own `HandleItemError` (cfgrandompresets, cfgspawnabletypes, economy,
-  events, globals, Types) don't set `HasErrors`. A broken file may be replaced by a blank one on save.
 - The `AILootDrops(string name)` constructor assigns `name = name`. It's unused.
 - Nothing above has been tested in the running app against a real server, only by builds and
   small test harnesses.

@@ -326,10 +326,11 @@ namespace Day2eEditor
             }
             catch (Exception ex)
             {
+                // Only a warning: the editor never saves this file, so it can't be overwritten,
+                // and the economy files can still be edited without it
                 Console.WriteLine($"[Economy Manager] Failed to load attachment database: {ex.Message}");
-
-                HasErrors = true;
-                Errors.Add($"[UniversalAttachmentDatabase] {ex.Message}");
+                AttachmentDatabase = null;
+                _attachmentLookup.Clear();
             }
         }
 
@@ -369,6 +370,9 @@ namespace Day2eEditor
             {
                 if (obj is IConfigLoader config)
                 {
+                    if (!CanSave(config))
+                        continue;
+
                     IEnumerable<string> savedfiles = config.Save();
                     if (savedfiles.Count() > 0)
                     {
@@ -385,7 +389,7 @@ namespace Day2eEditor
         // and queues the written files for upload, as Save() does for everything
         public IEnumerable<string> SaveConfig(IConfigLoader config)
         {
-            if (config == null)
+            if (config == null || !CanSave(config))
                 return Array.Empty<string>();
 
             var savedFiles = config.Save().ToList();
@@ -395,6 +399,22 @@ namespace Day2eEditor
                     AppServices.GetRequired<ProjectManager>().CurrentProject.ProjectName, savedFiles);
             }
             return savedFiles;
+        }
+        // A single file that failed to load holds defaults in place of its real contents,
+        // so saving it would overwrite the real file. Multi-file configs skip just the files
+        // that failed (see IHasLoadErrors), so the rest of them can still be saved.
+        private static bool CanSave(IConfigLoader config)
+        {
+            if (!config.HasErrors)
+                return true;
+
+            bool isMultiFile = config.GetType().GetInterfaces().Any(i =>
+                i.IsGenericType && i.GetGenericTypeDefinition() == typeof(IMultiFileConfigLoader<>));
+            if (isMultiFile)
+                return true;
+
+            Console.WriteLine($"[Save] Skipped {config.FileName}: it didn't load cleanly, so saving would overwrite the real file.");
+            return false;
         }
         public bool needToSave()
         {

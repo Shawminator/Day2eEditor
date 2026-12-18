@@ -21,6 +21,7 @@ namespace EconomyPlugin
         private IUIHandler? _currentHandler;
         public MapViewerControl MapControl => _mapControl;
         private EconomyManager _economyManager;
+        private bool _closingForLoadErrors;
         private readonly ProjectManager _projectManager;
         private IPluginForm _plugin;
         private TreeNode? currentTreeNode;
@@ -1078,6 +1079,34 @@ namespace EconomyPlugin
         }
         private void EconomyForm_Load(object sender, EventArgs e)
         {
+            // A file that failed to load is shown as an empty stand-in, and editing it then saving
+            // would overwrite the real file, so don't open until every file loads cleanly
+            // Files are only loaded at startup, so if the last load failed, read them again
+            // in case they've been fixed since
+            if (_economyManager.HasErrors)
+                _economyManager.SetProject(_projectManager.CurrentProject);
+
+            if (_economyManager.HasErrors)
+            {
+                _closingForLoadErrors = true;
+                const int maxShown = 15;
+                var errors = _economyManager.Errors;
+                string list = string.Join("\n\n", errors.Take(maxShown));
+                if (errors.Count > maxShown)
+                    list += $"\n\n...and {errors.Count - maxShown} more (see the console).";
+
+                BeginInvoke(new Action(() =>
+                {
+                    MessageBox.Show(
+                        "Some economy files didn't load, so the Economy Manager won't open in case they get overwritten.\n\n" +
+                        list +
+                        "\n\nFix these files, then open the Economy Manager again. It reloads them when it opens.",
+                        "Economy files have errors", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    Close();
+                }));
+                return;
+            }
+
             string appDirectory = AppDomain.CurrentDomain.BaseDirectory;
             string imagePath = Path.Combine(appDirectory, "MapAddons", _projectManager.CurrentProject.MapPath);
             if (!File.Exists(imagePath))
@@ -1171,6 +1200,11 @@ namespace EconomyPlugin
         }
         private void EconomyForm_FormClosing(object sender, FormClosingEventArgs e)
         {
+            // Nothing could be edited, and the load-time fixes in the good files are held back
+            // until every file loads cleanly
+            if (_closingForLoadErrors)
+                return;
+
             if (_economyManager.needToSave())
             {
                 DialogResult dialogResult = MessageBox.Show("You have Unsaved Changes, do you wish to save", "Unsaved Changes found", MessageBoxButtons.YesNo);

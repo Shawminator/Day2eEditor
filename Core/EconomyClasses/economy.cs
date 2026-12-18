@@ -198,7 +198,7 @@ namespace Day2eEditor
             return removedFolders;
         }
     }
-    public class EconomyFile : IDeepCloneable<EconomyFile>, IEquatable<EconomyFile>
+    public class EconomyFile : IDeepCloneable<EconomyFile>, IEquatable<EconomyFile>, IHasLoadErrors
     {
         private string _path;
 

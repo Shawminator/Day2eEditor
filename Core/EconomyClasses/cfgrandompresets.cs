@@ -193,7 +193,7 @@ namespace Day2eEditor
             return removedFolders;
         }
     }
-    public class CfgrandompresetsFile : IDeepCloneable<CfgrandompresetsFile>, IEquatable<CfgrandompresetsFile>
+    public class CfgrandompresetsFile : IDeepCloneable<CfgrandompresetsFile>, IEquatable<CfgrandompresetsFile>, IHasLoadErrors
     {
         private string _path;
 

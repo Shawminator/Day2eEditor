@@ -199,7 +199,7 @@ namespace Day2eEditor
             return removedFolders;
         }
     }
-    public class CfgSpawnableTypesFile : IDeepCloneable<CfgSpawnableTypesFile>, IEquatable<CfgSpawnableTypesFile>
+    public class CfgSpawnableTypesFile : IDeepCloneable<CfgSpawnableTypesFile>, IEquatable<CfgSpawnableTypesFile>, IHasLoadErrors
     {
         private string _path;
 

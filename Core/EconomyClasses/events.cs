@@ -249,7 +249,7 @@ namespace Day2eEditor
             return events;
         }
     }
-    public class EventsFile : IDeepCloneable<EventsFile>, IEquatable<EventsFile>
+    public class EventsFile : IDeepCloneable<EventsFile>, IEquatable<EventsFile>, IHasLoadErrors
     {
         private string _path;
 
