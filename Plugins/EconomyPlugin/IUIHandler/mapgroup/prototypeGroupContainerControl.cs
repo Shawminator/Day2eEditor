@@ -105,6 +105,7 @@ namespace EconomyPlugin
         {
             if (_suppressEvents) return;
             _data.name = MapgroupProtoGroupcontainerNameTB.Text;
+            UpdateTreeNodeText();
         }
         private void MapgroupProtoGroupcontainerUseLootMaxCB_CheckedChanged(object sender, EventArgs e)
         {

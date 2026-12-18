@@ -84,6 +84,7 @@ namespace EconomyPlugin
         {
             if (_suppressEvents) return;
             _data.name = RandomPresetItemNameTB.Text;
+            UpdateTreeNodeText();
         }
         private void RandomPresetItemChanceNUD_ValueChanged(object sender, EventArgs e)
         {

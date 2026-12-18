@@ -48,25 +48,25 @@ namespace EconomyPlugin
         private void protectionCountStageOneNUD_ValueChanged(object sender, EventArgs e)
         {
             if (_suppressEvents) return;
-            _data.protectionCountStageOne = _data.protectionCountStageOne;
+            _data.protectionCountStageOne = (int)protectionCountStageOneNUD.Value;
         }
 
         private void protectionCountStageTwoNUD_ValueChanged(object sender, EventArgs e)
         {
             if (_suppressEvents) return;
-            _data.protectionCountStageTwo = _data.protectionCountStageTwo;
+            _data.protectionCountStageTwo = (int)protectionCountStageTwoNUD.Value;
         }
 
         private void protectionTimeNUD_ValueChanged(object sender, EventArgs e)
         {
             if (_suppressEvents) return;
-            _data.protectionTime = _data.protectionTime;
+            _data.protectionTime = protectionTimeNUD.Value;
         }
 
         private void protectionResetTimeNUD_ValueChanged(object sender, EventArgs e)
         {
             if (_suppressEvents) return;
-            _data.protectionResetTime = _data.protectionResetTime;
+            _data.protectionResetTime = protectionResetTimeNUD.Value;
         }
     }
 }

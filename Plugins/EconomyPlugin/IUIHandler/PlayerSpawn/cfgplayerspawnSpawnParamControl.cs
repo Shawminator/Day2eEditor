@@ -83,12 +83,13 @@ namespace EconomyPlugin
         private void numericUpDown2_ValueChanged(object sender, EventArgs e)
         {
             if (_suppressEvents) return;
-            _data.max_dist_trigger = (int)numericUpDown2.Value;
+            // numericUpDown2 is the min box (see LoadFromData and its label)
+            _data.min_dist_trigger = (int)numericUpDown2.Value;
         }
         private void numericUpDown1_ValueChanged(object sender, EventArgs e)
         {
             if (_suppressEvents) return;
-            _data.min_dist_trigger = (int)numericUpDown1.Value;
+            _data.max_dist_trigger = (int)numericUpDown1.Value;
         }
     }
 }

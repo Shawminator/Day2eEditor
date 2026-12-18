@@ -1355,7 +1355,7 @@
             typeMinCountNUD.ForeColor = SystemColors.Control;
             typeMinCountNUD.Location = new Point(136, 51);
             typeMinCountNUD.Margin = new Padding(4, 3, 4, 3);
-            typeMinCountNUD.Maximum = new decimal(new int[] { 1000, 0, 0, 0 });
+            typeMinCountNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             typeMinCountNUD.Name = "typeMinCountNUD";
             typeMinCountNUD.Size = new Size(79, 23);
             typeMinCountNUD.TabIndex = 3;

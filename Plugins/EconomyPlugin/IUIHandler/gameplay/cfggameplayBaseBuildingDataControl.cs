@@ -107,6 +107,7 @@ namespace EconomyPlugin
         private void disableIsCollidingAngleCheckCB_CheckedChanged(object sender, EventArgs e)
         {
             if (_suppressEvents) return;
+            _data.HologramData.disableIsCollidingAngleCheck = disableIsCollidingAngleCheckCB.Checked;
         }
         private void disableIsPlacementPermittedCheckCB_CheckedChanged(object sender, EventArgs e)
         {

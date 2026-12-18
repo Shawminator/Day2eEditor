@@ -537,7 +537,8 @@ namespace EconomyPlugin
             if (_suppressEvents) return;
             foreach (TypeEntry typeentry in _entries)
             {
-
+                // An item with no <flags> line gets one (all 0) when a flag is first ticked
+                typeentry.Flags ??= new Flags();
                 CheckBox cb = sender as CheckBox;
                 switch (cb.Name)
                 {
