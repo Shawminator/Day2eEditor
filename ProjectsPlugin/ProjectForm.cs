@@ -1,8 +1,6 @@
 ﻿using Day2eEditor;
 using System.Diagnostics;
 using System.Windows.Forms;
-using static System.Windows.Forms.VisualStyles.VisualStyleElement;
-using static System.Windows.Forms.VisualStyles.VisualStyleElement.Button;
 
 namespace ProjectsPlugin
 {
@@ -134,7 +132,7 @@ namespace ProjectsPlugin
                 {
                     MarkNotInstalled(_clickedItem);
 
-                    string pluginPath = Path.Combine("Plugins", $"{plugin.Name}.dll");
+                    string pluginPath = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Plugins", $"{plugin.Name}.dll");
                     string deleteMarkerPath = pluginPath + ".delete";
 
                     try
@@ -156,15 +154,15 @@ namespace ProjectsPlugin
                 string imagePath = Path.Combine(appDirectory, "MapAddons", mapaddoninfo.MapInfo.MapPng);
                 string xyzPath = Path.Combine(appDirectory, "MapAddons", mapaddoninfo.MapInfo.MapXYZ);
 
-                bool mapisused = false;
-                foreach (Project p in _ProjectManager.Projects)
-                {
-                    if (p.MapPath == mapaddoninfo.MapInfo.MapPng) { mapisused = true; }
-                }
+                // Names differ in case between the manifest and projects (sakhal_map.png vs sakhal_Map.png)
+                var usedBy = _ProjectManager.Projects
+                    .Where(p => string.Equals(p.MapPath, mapaddoninfo.MapInfo.MapPng, StringComparison.OrdinalIgnoreCase))
+                    .Select(p => p.ProjectName)
+                    .ToList();
 
-                if (mapisused)
+                if (usedBy.Count > 0)
                 {
-                    var result = MessageBox.Show($"{mapaddoninfo.Name} is used by one of your projects.\nAre you sure you want to remove it?",
+                    var result = MessageBox.Show($"{mapaddoninfo.Name} is used by: {string.Join(", ", usedBy)}.\nAre you sure you want to remove it?",
                                                  "Confirm Removal",
                                                  MessageBoxButtons.YesNo,
                                                  MessageBoxIcon.Question);
@@ -173,9 +171,19 @@ namespace ProjectsPlugin
                         return;
                     }
                 }
-                File.Delete(imagePath);
-                File.Delete(xyzPath);
-                MarkNotInstalled(_clickedItem);
+
+                try
+                {
+                    File.Delete(imagePath);
+                    File.Delete(xyzPath);
+                    MarkNotInstalled(_clickedItem);
+                }
+                catch (Exception ex)
+                {
+                    // Usually the map is open in a map view; it can be removed once that is closed
+                    MessageBox.Show($"{mapaddoninfo.Name} could not be removed:\n\n{ex.Message}\n\nClose any map views using it and try again.",
+                        "Remove MapAddon", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                }
             }
         }
         private void PluginLB_MouseDown(object sender, MouseEventArgs e)
@@ -276,22 +284,24 @@ namespace ProjectsPlugin
             if (projecttype == "Create Blank")
             {
                 string ProjectFolder = ProjectFolderTB.Text;
-                string ProjectName = ProjectNameTB.Text;
+                string ProjectName = ProjectNameTB.Text.Trim();
                 if (ProjectFolder == "" || ProjectName == "")
                 {
                     MessageBox.Show("Please select both a Project name and a directory where to save it.");
                     return;
                 }
+                if (!CheckNewProjectName(ProjectName, usedAsFolder: true))
+                    return;
 
-                if (ProjectProfileTB.Text == "" || ProjectMissionFolderTB.Text == "")
+                if (ProjectProfileTB.Text.Trim() == "" || ProjectMissionFolderTB.Text.Trim() == "")
                 {
                     MessageBox.Show("Please select both a Profile name and an exact mpmission name.");
                     return;
                 }
                 Directory.CreateDirectory(Path.Combine(ProjectFolder, ProjectName));
 
-                string missionsfolder = ProjectMissionFolderTB.Text;
-                string profilefolder = ProjectProfileTB.Text;
+                string missionsfolder = ProjectMissionFolderTB.Text.Trim();
+                string profilefolder = ProjectProfileTB.Text.Trim();
                 string mpmissionpath = Path.GetFileName(missionsfolder);
                 string PmissionFolder = Path.Combine(ProjectFolder, ProjectName, "mpmissions", Path.GetFileName(missionsfolder));
                 string Pprofilefolder = Path.Combine(ProjectFolder, ProjectName, profilefolder);
@@ -303,28 +313,25 @@ namespace ProjectsPlugin
                 project.AddNames(ProjectName);
                 project.MapSize = Helper.Getmapsizefrommissionpath(mpmissionpath);
                 project.MpMissionPath = mpmissionpath;
-                project.MapPath = Helper.GetMapNameFromMissionPath(mpmissionpath).ToLower() + "_Map.png";
+                project.MapPath = GetMapPathFor(mpmissionpath);
                 project.ProfileName = profilefolder;
                 project.ProjectRoot = Path.Combine(ProjectFolder, ProjectName);
-                _ProjectManager.AddProject(project);
-                CheckMapanddownload(project);
-                //MessageBox.Show("Project created, Please Close the editor and populate the missions files before trying to load this project");
-                //Helper.OpenFolderInExplorer(Path.Combine(project.ProjectRoot, project.ProjectName));
-                listBoxProjects.SelectedItem = _ProjectManager.CurrentProject;
-
-            }
-            else if (projecttype == "Create From SFTP")
-            {
+                AddNewProject(project);
             }
             else if (projecttype == "Create Project to Existing Project Files")
             {
+                // The project folder may not have been worked out yet if the folders were picked in a different order
+                UpdateExistingProjectFolder(showMismatch: false);
+
                 string ProjectPath = ProjectFolderTB.Text;
-                string ProjectName = ProjectNameTB.Text;
+                string ProjectName = ProjectNameTB.Text.Trim();
                 if (ProjectName == "")
                 {
                     MessageBox.Show("Please select a Project name.");
                     return;
                 }
+                if (!CheckNewProjectName(ProjectName, usedAsFolder: false))
+                    return;
                 string missionsfolder = ProjectMissionFolderTB.Text;
 
                 // The text boxes start out holding placeholder text, so make sure real folders were picked
@@ -335,28 +342,74 @@ namespace ProjectsPlugin
                 }
                 if (!Directory.Exists(ProjectPath))
                 {
-                    MessageBox.Show("The project folder could not be worked out. Check that the profile and mission folders are in the same server folder.");
+                    MessageBox.Show("The project folder could not be worked out. The mission folder must be inside an \"mpmissions\" folder, " +
+                                    "and the profile folder must be in the same server folder as that \"mpmissions\" folder.");
                     return;
                 }
 
-                string profilefolder = Path.GetFileName(ProjectProfileTB.Text);
-                string mpmissionpath = Path.GetFileName(missionsfolder);
+                string profilefolder = Path.GetFileName(ProjectProfileTB.Text.TrimEnd('\\', '/'));
+                string mpmissionpath = Path.GetFileName(missionsfolder.TrimEnd('\\', '/'));
 
                 Project project = new Project();
                 project.AddNames(ProjectName);
                 project.MapSize = Helper.Getmapsizefrommissionpath(mpmissionpath);
                 project.MpMissionPath = mpmissionpath;
-                project.MapPath = Helper.GetMapNameFromMissionPath(mpmissionpath).ToLower() + "_Map.png";
+                project.MapPath = GetMapPathFor(mpmissionpath);
                 project.ProfileName = profilefolder;
                 project.ProjectRoot = ProjectPath;
-                _ProjectManager.AddProject(project);
-                CheckMapanddownload(project);
+                if (!AddNewProject(project))
+                    return;
                 MessageBox.Show("Project created, select the project from the list and load....");
             }
         }
+        // Refuses names already used by a project, and names that can't be a folder name
+        private bool CheckNewProjectName(string projectName, bool usedAsFolder)
+        {
+            if (_ProjectManager.ProjectExists(projectName))
+            {
+                MessageBox.Show($"A project called {projectName} already exists. Please choose another name.",
+                    "Create Project", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return false;
+            }
+            if (usedAsFolder && projectName.IndexOfAny(Path.GetInvalidFileNameChars()) >= 0)
+            {
+                MessageBox.Show("The project name is used as a folder name, so it can't contain any of these: \\ / : * ? \" < > |",
+                    "Create Project", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return false;
+            }
+            return true;
+        }
+        private bool AddNewProject(Project project)
+        {
+            if (!_ProjectManager.AddProject(project))
+            {
+                MessageBox.Show($"A project called {project.ProjectName} already exists. Please choose another name.",
+                    "Create Project", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return false;
+            }
+
+            if (project.MapSize == 0)
+                Console.WriteLine($"[WARN] {Helper.GetMapNameFromMissionPath(project.MpMissionPath)} isn't in Data\\MapSizes.txt; set the map size for {project.ProjectName} in the Project Manager.");
+
+            CheckMapanddownload(project);
+            listBoxProjects.SelectedItem = project;
+            return true;
+        }
+        // The map image name for a mission. Uses the manifest's spelling when it has that map,
+        // as some addons use "_map.png" and others "_Map.png"
+        private string GetMapPathFor(string mpmissionpath)
+        {
+            string mapPath = Helper.GetMapNameFromMissionPath(mpmissionpath).ToLower() + "_Map.png";
+
+            var addon = _manifest.MapAddons?.FirstOrDefault(x =>
+                string.Equals(x.MapInfo.MapPng, mapPath, StringComparison.OrdinalIgnoreCase));
+
+            return addon?.MapInfo.MapPng ?? mapPath;
+        }
         private async void CheckMapanddownload(Project project)
         {
-            MapAddonInfo? mapaddon = _manifest.MapAddons?.FirstOrDefault(x => x.MapInfo.MapPng == project.MapPath);
+            MapAddonInfo? mapaddon = _manifest.MapAddons?.FirstOrDefault(x =>
+                string.Equals(x.MapInfo.MapPng, project.MapPath, StringComparison.OrdinalIgnoreCase));
             if (mapaddon == null)
                 return;
 
@@ -403,36 +456,62 @@ namespace ProjectsPlugin
                 if (result == DialogResult.OK && !string.IsNullOrWhiteSpace(dialog.SelectedPath))
                 {
                     ProjectProfileTB.Text = dialog.SelectedPath;
-                    // Use this path
+                    UpdateExistingProjectFolder(showMismatch: true);
                 }
             }
         }
         private void MissionFoldertoUsebutton_Click(object sender, EventArgs e)
         {
-            FolderBrowserDialog fb = new FolderBrowserDialog();
+            using var fb = new FolderBrowserDialog
+            {
+                Description = "Select the mission folder (inside mpmissions)",
+                UseDescriptionForTitle = true
+            };
             if (fb.ShowDialog() == DialogResult.OK)
             {
                 ProjectMissionFolderTB.Text = fb.SelectedPath;
-
-                string path1 = ProjectMissionFolderTB.Text;
-                string path2 = ProjectProfileTB.Text;
-
-                // Get two levels up from each path
-                string basePath1 = Directory.GetParent(Directory.GetParent(path1).FullName).FullName;
-                string basePath2 = Directory.GetParent(path2).FullName;
-
-                // Print results
-                Console.WriteLine("Base Path 1: " + basePath1);
-                Console.WriteLine("Base Path 2: " + basePath2);
-
-                // Compare
-                if (string.Equals(basePath1, basePath2, StringComparison.OrdinalIgnoreCase))
-                {
-                    ProjectFolderTB.Text = basePath1;
-                }
-                else
-                    MessageBox.Show("Root Directory seems to be different, check yo uhave selected the correct paths.....");
+                UpdateExistingProjectFolder(showMismatch: true);
             }
+        }
+        // Works out the server folder from the chosen profile and mission folders, whichever was picked
+        // first: <server>\<profile> and <server>\mpmissions\<mission>. Only says something once both are set.
+        private void UpdateExistingProjectFolder(bool showMismatch)
+        {
+            const string NotWorkedOut = "Will Be Auto populated....";
+
+            string missionPath = ProjectMissionFolderTB.Text.Trim().TrimEnd('\\', '/');
+            string profilePath = ProjectProfileTB.Text.Trim().TrimEnd('\\', '/');
+
+            if (!Directory.Exists(missionPath) || !Directory.Exists(profilePath))
+            {
+                ProjectFolderTB.Text = NotWorkedOut;
+                return;
+            }
+
+            var missionParent = Directory.GetParent(missionPath);
+            var missionServer = missionParent?.Parent;
+            var profileServer = Directory.GetParent(profilePath);
+
+            if (missionParent == null || !string.Equals(missionParent.Name, "mpmissions", StringComparison.OrdinalIgnoreCase))
+            {
+                ProjectFolderTB.Text = NotWorkedOut;
+                if (showMismatch)
+                    MessageBox.Show("The mission folder must be inside a folder called \"mpmissions\", e.g. ...\\mpmissions\\dayzOffline.chernarusplus.",
+                        "Mission Folder", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
+            if (missionServer != null && profileServer != null &&
+                string.Equals(missionServer.FullName, profileServer.FullName, StringComparison.OrdinalIgnoreCase))
+            {
+                ProjectFolderTB.Text = missionServer.FullName;
+                return;
+            }
+
+            ProjectFolderTB.Text = NotWorkedOut;
+            if (showMismatch)
+                MessageBox.Show("The profile folder and the mpmissions folder don't seem to be in the same server folder. Check you have selected the correct folders.",
+                    "Project Folder", MessageBoxButtons.OK, MessageBoxIcon.Warning);
         }
         private void listBoxProjects_MouseDown(object sender, MouseEventArgs e)
         {
@@ -463,6 +542,7 @@ namespace ProjectsPlugin
             }
 
             _ProjectManager.SetCurrentProject(selected);
+            UpdateEditLock(selected);
             MessageBox.Show($"{selected.ProjectName} is now the active project.");
 
             AppServices.GetRequired<IHostShell>().SetStatusText($"Active Project:{selected.ProjectName}");
@@ -480,8 +560,10 @@ namespace ProjectsPlugin
                 if (result == DialogResult.Yes)
                 {
 
+                    bool filesDeleted = false;
                     if (MessageBox.Show("Double checking you want to remove all files\nselecting no will still remove the project from the editor but keep all files in the project folder\nAre you sure you want to do this?", "Warning", MessageBoxButtons.YesNo, MessageBoxIcon.Warning) == DialogResult.Yes)
                     {
+                        filesDeleted = true;
                         // Only delete the folders the project owns. For a project made from existing files,
                         // ProjectRoot is the user's real server folder and must never be wiped.
                         try
@@ -499,11 +581,13 @@ namespace ProjectsPlugin
                         }
                         catch (Exception ex)
                         {
+                            filesDeleted = false;
                             MessageBox.Show($"Some project files could not be deleted:\n\n{ex.Message}", "Delete Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                         }
                     }
                     RemoveProject(selected);
-                    MessageBox.Show("Project and files Removed....", "Done", MessageBoxButtons.OK, MessageBoxIcon.Asterisk);
+                    MessageBox.Show(filesDeleted ? "Project and files Removed...." : "Project Removed. Its files were kept....",
+                        "Done", MessageBoxButtons.OK, MessageBoxIcon.Asterisk);
                 }
                 else if (result == DialogResult.No)
                 {
@@ -531,63 +615,94 @@ namespace ProjectsPlugin
         private void listBoxProjects_SelectedIndexChanged(object sender, EventArgs e)
         {
             if (listBoxProjects.SelectedItems.Count < 1) return;
-            Project p = listBoxProjects.SelectedItem as Project;
-            bool isActive = p == _ProjectManager.CurrentProject;
+            if (listBoxProjects.SelectedItem is not Project p) return;
             groupBox2.Visible = true;
-            if (isActive)
-            {
-                EditProjectRootTB.Enabled = false;
-                EditProfilePathTB.Enabled = false;
-                EditMissionPathTB.Enabled = false;
-            }
-            else
-            {
-                EditProjectRootTB.Enabled = true;
-                EditProfilePathTB.Enabled = true;
-                EditMissionPathTB.Enabled = true;
-            }
+            UpdateEditLock(p);
+
+            p.ServerSettings ??= new ProjectServerSettings();
             EditProjectNameTB.Text = p.ProjectName;
             EditProjectRootTB.Text = p.ProjectRoot;
             EditProfilePathTB.Text = p.ProfileName;
             EditMissionPathTB.Text = p.MpMissionPath;
             EditMapPathTB.Text = p.MapPath;
-            EditMapSizeNUD.Value = p.MapSize;
+            // A value outside the box's range (e.g. from a hand-edited projects.json) would throw
+            EditMapSizeNUD.Value = Clamp(EditMapSizeNUD, p.MapSize);
             ProtocolCB.SelectedValue = p.ServerSettings.Protocol;
             HostTB.Text = p.ServerSettings.Host;
-            PortNUD.Value = p.ServerSettings.Port;
+            PortNUD.Value = p.ServerSettings.Port > 0
+                ? Clamp(PortNUD, p.ServerSettings.Port)
+                : DefaultPort(p.ServerSettings.Protocol);
             UsernameTB.Text = p.ServerSettings.Username;
             PasswordTB.Text = Helper.DecryptPassword(p.ServerSettings.EncryptedPassword);
             ServerRootTN.Text = p.ServerSettings.RootPath;
+        }
+        // The active project's folders are in use, so they can't be edited until another project is active
+        private void UpdateEditLock(Project p)
+        {
+            bool isActive = p == _ProjectManager.CurrentProject;
+            EditProjectRootTB.Enabled = !isActive;
+            EditProfilePathTB.Enabled = !isActive;
+            EditMissionPathTB.Enabled = !isActive;
+        }
+        private static decimal Clamp(NumericUpDown box, decimal value) =>
+            Math.Min(box.Maximum, Math.Max(box.Minimum, value));
+        private static int DefaultPort(TransferProtocol protocol) =>
+            protocol == TransferProtocol.Sftp ? 22 : 21;
+        private void ProtocolCB_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            // Switch between the standard ports when changing protocol, but leave a custom port alone
+            if (ProtocolCB.SelectedValue is not TransferProtocol protocol)
+                return;
+
+            if (PortNUD.Value == 0 || PortNUD.Value == 21 || PortNUD.Value == 22)
+                PortNUD.Value = DefaultPort(protocol);
         }
         private void button2_Click(object sender, EventArgs e)
         {
             if (listBoxProjects.SelectedItem is not Project p)
                 return;
 
+            // Read everything first: renaming re-sorts the list, which can move the selection
+            string newName = EditProjectNameTB.Text.Trim();
+            string projectRoot = EditProjectRootTB.Text;
+            string profileName = EditProfilePathTB.Text;
+            string missionPath = EditMissionPathTB.Text;
+            string mapPath = EditMapPathTB.Text;
+            int mapSize = (int)EditMapSizeNUD.Value;
+            var protocol = ProtocolCB.SelectedValue is TransferProtocol selectedProtocol ? selectedProtocol : TransferProtocol.Ftp;
+            int port = (int)PortNUD.Value;
+            string host = HostTB.Text;
+            string username = UsernameTB.Text;
+            string password = PasswordTB.Text;
+            string serverRoot = ServerRootTN.Text;
+
             // Renaming goes through ProjectManager so the active project and pending uploads follow the new name
-            if (!_ProjectManager.RenameProject(p, EditProjectNameTB.Text.Trim()))
+            if (!_ProjectManager.RenameProject(p, newName))
             {
-                MessageBox.Show($"A project called {EditProjectNameTB.Text.Trim()} already exists.", "Rename", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show($"A project called {newName} already exists.", "Rename", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
             if (_ProjectManager.CurrentProject == p)
                 AppServices.GetRequired<IHostShell>().SetStatusText($"Active Project:{p.ProjectName}");
 
-            p.ProjectRoot = EditProjectRootTB.Text;
-            p.ProfileName = EditProfilePathTB.Text;
-            p.MpMissionPath = EditMissionPathTB.Text;
-            p.MapPath = EditMapPathTB.Text;
-            p.MapSize = (int)EditMapSizeNUD.Value;
+            p.ProjectRoot = projectRoot;
+            p.ProfileName = profileName;
+            p.MpMissionPath = missionPath;
+            p.MapPath = mapPath;
+            p.MapSize = mapSize;
             // Update the existing settings rather than replacing them, so fields this form
             // doesn't edit (such as PassiveMode) are kept
             p.ServerSettings ??= new ProjectServerSettings();
-            p.ServerSettings.Protocol = ProtocolCB.SelectedValue is TransferProtocol protocol ? protocol : TransferProtocol.Ftp;
-            p.ServerSettings.Port = (int)PortNUD.Value;
-            p.ServerSettings.Host = HostTB.Text;
-            p.ServerSettings.Username = UsernameTB.Text;
-            p.ServerSettings.EncryptedPassword = Helper.EncryptPassword(PasswordTB.Text);
-            p.ServerSettings.RootPath = ServerRootTN.Text;
+            p.ServerSettings.Protocol = protocol;
+            p.ServerSettings.Port = port;
+            p.ServerSettings.Host = host;
+            p.ServerSettings.Username = username;
+            p.ServerSettings.EncryptedPassword = Helper.EncryptPassword(password);
+            p.ServerSettings.RootPath = serverRoot;
             _ProjectManager.Save();
+
+            // Keep the saved project selected, so the boxes and the highlighted project agree
+            listBoxProjects.SelectedItem = p;
             listBoxProjects.Invalidate();
             MessageBox.Show("Projects Json has now been saved.");
         }
@@ -614,46 +729,71 @@ namespace ProjectsPlugin
 
         }
 
+        // Both map buttons work on the active project's map; returns null (after telling the user) if there isn't one
+        private Project? GetActiveProjectForMap(string action)
+        {
+            var project = _ProjectManager.CurrentProject;
+            if (project == null)
+            {
+                MessageBox.Show($"Set a project as active first: {action} uses the active project's map.",
+                    "No Active Project", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                return null;
+            }
+            if (string.IsNullOrWhiteSpace(project.MapPath))
+            {
+                MessageBox.Show("The active project has no map file name set. Set its Map Path first.",
+                    "No Map Path", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                return null;
+            }
+            return project;
+        }
         private void button4_Click(object sender, EventArgs e)
         {
-            string sourcefile = Path.Combine(
-                    _ProjectManager.CurrentProject.ProjectRoot,
-                    _ProjectManager.CurrentProject.ProfileName,
-                    "map_output.txt"
-                    );
+            var project = GetActiveProjectForMap("creating the XYZ");
+            if (project == null)
+                return;
 
-            if(!File.Exists(sourcefile))
+            string sourcefile = Path.Combine(project.ProjectRoot, project.ProfileName, "map_output.txt");
+            if (!File.Exists(sourcefile))
             {
-
-                Console.WriteLine("[INFO] Map_output.txt doesn not exist for current project");
+                MessageBox.Show($"map_output.txt wasn't found for {project.ProjectName}:\n\n{sourcefile}\n\n" +
+                                "Download it from the server with the DayZ File Manager first.",
+                    "Create XYZ", MessageBoxButtons.OK, MessageBoxIcon.Information);
                 return;
             }
 
             Cursor.Current = Cursors.WaitCursor;
-            
-            string appDirectory = AppDomain.CurrentDomain.BaseDirectory;
-            MapData.CreateNewData(
-                Path.Combine(
-                    _ProjectManager.CurrentProject.ProjectRoot,
-                    _ProjectManager.CurrentProject.ProfileName,
-                    "map_output.txt"
-                    )
-                , Path.Combine(
-                    appDirectory,
-                    "MapAddons",
-                    _ProjectManager.CurrentProject.MapPath + ".xyz"
-                    )
-                );
-            MessageBox.Show(
-                    "XYZ Converted successfully.",
-                    "Import Complete",
-                    MessageBoxButtons.OK,
-                    MessageBoxIcon.Information);
-            Cursor.Current = Cursors.Default;
+            try
+            {
+                string outputFile = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "MapAddons", project.MapPath + ".xyz");
+                Directory.CreateDirectory(Path.GetDirectoryName(outputFile)!);
+                MapData.CreateNewData(sourcefile, outputFile);
+
+                Cursor.Current = Cursors.Default;
+                MessageBox.Show(
+                        "XYZ Converted successfully.",
+                        "Import Complete",
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Information);
+            }
+            catch (Exception ex)
+            {
+                Cursor.Current = Cursors.Default;
+                MessageBox.Show($"The XYZ could not be created from map_output.txt:\n\n{ex.Message}",
+                    "Create XYZ", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+            finally
+            {
+                Cursor.Current = Cursors.Default;
+            }
         }
 
         private void button5_Click(object sender, EventArgs e)
         {
+            var project = GetActiveProjectForMap("importing a map");
+            if (project == null)
+                return;
+
             using OpenFileDialog openFile = new OpenFileDialog();
 
             openFile.Title = "Please select the map you wish to import";
@@ -665,18 +805,29 @@ namespace ProjectsPlugin
             if (openFile.ShowDialog() == DialogResult.OK)
             {
                 string mapFile = Path.Combine(
+                    AppDomain.CurrentDomain.BaseDirectory,
                     "MapAddons",
-                    _ProjectManager.CurrentProject.MapPath);
+                    project.MapPath);
 
-                // Ensure destination directory exists
-                string? directory = Path.GetDirectoryName(mapFile);
-                if (!string.IsNullOrEmpty(directory))
+                try
                 {
-                    Directory.CreateDirectory(directory);
-                }
+                    // Ensure destination directory exists
+                    string? directory = Path.GetDirectoryName(mapFile);
+                    if (!string.IsNullOrEmpty(directory))
+                    {
+                        Directory.CreateDirectory(directory);
+                    }
 
-                // Copy the selected PNG to the destination
-                File.Copy(openFile.FileName, mapFile, overwrite: true);
+                    // Copy the selected PNG to the destination
+                    File.Copy(openFile.FileName, mapFile, overwrite: true);
+                }
+                catch (Exception ex)
+                {
+                    // Usually the map is open in a map view
+                    MessageBox.Show($"The map could not be imported:\n\n{ex.Message}\n\nClose any map views using it and try again.",
+                        "Import Map", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    return;
+                }
 
                 MessageBox.Show(
                     "Map imported successfully.",

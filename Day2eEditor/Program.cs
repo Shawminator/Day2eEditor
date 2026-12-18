@@ -13,6 +13,12 @@ namespace Day2eEditor
         [STAThread]
         static void Main()
         {
+            // The editor and its plugins open Data\, MapAddons\, Plugins\ and Projects\ by relative path.
+            // Run from the exe's folder so those resolve the same however the editor was started
+            // (shortcut "Start in", another folder's command line, etc.)
+            string startFolder = Environment.CurrentDirectory;
+            Environment.CurrentDirectory = AppContext.BaseDirectory;
+
             ApplicationConfiguration.Initialize();
 
             // DayZ config files always use '.' decimals; don't let the PC's regional settings change how numbers are read or written
@@ -44,11 +50,15 @@ namespace Day2eEditor
             AppServices.Register(projectManager);
             projectManager.SetExternalFiles();
             projectManager.Load();
+            if (projectManager.LoadError != null)
+            {
+                MessageBox.Show(projectManager.LoadError, "Projects", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            }
 
             // Register upload tracker
             // Keep the tracker next to the exe, so it doesn't depend on the folder the app was started from
             string trackerPath = Path.Combine(AppContext.BaseDirectory, "pendingUploads.json");
-            string oldTrackerPath = Path.GetFullPath("pendingUploads.json");
+            string oldTrackerPath = Path.Combine(startFolder, "pendingUploads.json");
             if (!File.Exists(trackerPath) && File.Exists(oldTrackerPath))
             {
                 try { File.Copy(oldTrackerPath, trackerPath); }

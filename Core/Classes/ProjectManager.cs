@@ -14,20 +14,27 @@ namespace Day2eEditor
         public BindingList<Project> Projects => _store.Projects;
         public Project? CurrentProject => _store.Projects.FirstOrDefault(p => p.ProjectName == _store.ActiveProject);
 
+        // Set when projects.json couldn't be read, so the host can tell the user
+        public string? LoadError { get; private set; }
+
+        public bool ProjectExists(string projectName) =>
+            _store.Projects.Any(p => string.Equals(p.ProjectName, projectName, StringComparison.OrdinalIgnoreCase));
+
         public ProjectManager(string projectsFolder)
         {
             _projectsFolder = projectsFolder;
             Directory.CreateDirectory(_projectsFolder);
         }
-        public void AddProject(Project project)
+        // Returns false, and adds nothing, if a project with that name already exists
+        public bool AddProject(Project project)
         {
-            if (!_store.Projects.Any(p => p.ProjectName.Equals(project.ProjectName, StringComparison.OrdinalIgnoreCase)))
-            {
-                _store.Projects.Add(project);
-                SortProjects();
-            }
+            if (ProjectExists(project.ProjectName))
+                return false;
 
+            _store.Projects.Add(project);
+            SortProjects();
             Save();
+            return true;
         }
         public void RemoveProject(Project project)
         {
@@ -85,14 +92,42 @@ namespace Day2eEditor
                 return;
             }
 
-            var json = File.ReadAllText(path);
-            var loaded = JsonSerializer.Deserialize<ProjectStore>(json);
+            ProjectStore? loaded;
+            try
+            {
+                loaded = JsonSerializer.Deserialize<ProjectStore>(File.ReadAllText(path));
+            }
+            catch (Exception ex)
+            {
+                // Keep the unreadable file instead of letting the next save overwrite it, and start empty
+                string backupPath = Path.Combine(
+                    Path.GetDirectoryName(Path.GetFullPath(path)) ?? string.Empty,
+                    $"projects.unreadable-{DateTime.Now:yyyyMMdd-HHmmss}.json");
+                try
+                {
+                    File.Copy(path, backupPath, overwrite: true);
+                    LoadError = $"Your projects list could not be read ({ex.Message}).\n\n" +
+                                $"A copy of it was kept at:\n{backupPath}\n\n" +
+                                "The editor will start with no projects. Your project folders have not been touched; " +
+                                "add them again in the Project Manager, or fix the copy and rename it back to projects.json.";
+                }
+                catch (Exception copyEx)
+                {
+                    LoadError = $"Your projects list could not be read ({ex.Message}), and a backup copy could not be made ({copyEx.Message}).";
+                }
+                Console.WriteLine($"[ERROR] {LoadError}");
+                loaded = null;
+            }
 
             if (loaded != null)
             {
-                // Convert to BindingList and sort
-                var sorted = loaded.Projects.OrderBy(p => p.ProjectName).ToList();
+                // Convert to BindingList and sort, dropping entries too broken to use
+                var sorted = (loaded.Projects ?? new BindingList<Project>())
+                    .Where(p => p != null)
+                    .OrderBy(p => p.ProjectName)
+                    .ToList();
                 loaded.Projects = new BindingList<Project>(sorted);
+                loaded.ActiveProject ??= string.Empty;
                 _store = loaded;
             }
             bool anyChanges = false;
@@ -100,6 +135,17 @@ namespace Day2eEditor
             foreach (var p in _store.Projects)
             {
                 bool canFix = true;
+
+                // Older or hand-edited files can be missing fields
+                p.ProjectRoot ??= string.Empty;
+                p.ProfileName ??= string.Empty;
+                p.MpMissionPath ??= string.Empty;
+                p.MapPath ??= string.Empty;
+                if (p.ServerSettings == null)
+                {
+                    p.ServerSettings = new ProjectServerSettings();
+                    anyChanges = true;
+                }
 
                 // --- Normalize ProjectRoot ---
                 var normalizedRoot = p.ProjectRoot.TrimEnd(Path.DirectorySeparatorChar, Path.AltDirectorySeparatorChar);
@@ -140,8 +186,10 @@ namespace Day2eEditor
                 }
 
                 // --- MapSize validation ---
+                // Only correct it from the list when the map is listed; a map that isn't (0) keeps the
+                // size entered for it in the Project Manager
                 var newSize = Helper.Getmapsizefrommissionpath(p.MpMissionPath);
-                if (p.MapSize != newSize)
+                if (newSize > 0 && p.MapSize != newSize)
                 {
                     p.MapSize = newSize;
                     anyChanges = true;
@@ -178,7 +226,10 @@ namespace Day2eEditor
                 Encoder = JavaScriptEncoder.UnsafeRelaxedJsonEscaping
             });
 
-            File.WriteAllText(path, json);
+            // Write to a temp file and swap it in, so a crash mid-write can't leave a half-written file
+            string tempPath = path + ".tmp";
+            File.WriteAllText(tempPath, json);
+            File.Move(tempPath, path, overwrite: true);
             Console.WriteLine($"[INFO] Saved Project json.");
         }
         private void SortProjects()

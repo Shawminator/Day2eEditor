@@ -448,7 +448,7 @@
             PortNUD.BackColor = Color.FromArgb(60, 63, 65);
             PortNUD.ForeColor = SystemColors.Control;
             PortNUD.Location = new Point(132, 51);
-            PortNUD.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
+            PortNUD.Maximum = new decimal(new int[] { 65535, 0, 0, 0 });
             PortNUD.Name = "PortNUD";
             PortNUD.Size = new Size(148, 23);
             PortNUD.TabIndex = 19;
@@ -532,11 +532,11 @@
             ProtocolCB.BackColor = Color.FromArgb(60, 63, 65);
             ProtocolCB.ForeColor = SystemColors.Control;
             ProtocolCB.FormattingEnabled = true;
-            ProtocolCB.Items.AddRange(new object[] { "Create Blank", "Create Project to Existing Project Files" });
             ProtocolCB.Location = new Point(132, 22);
             ProtocolCB.Name = "ProtocolCB";
             ProtocolCB.Size = new Size(452, 23);
             ProtocolCB.TabIndex = 18;
+            ProtocolCB.SelectedIndexChanged += ProtocolCB_SelectedIndexChanged;
             // 
             // button2
             // 
