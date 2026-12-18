@@ -75,14 +75,17 @@ namespace ExpansionPlugin
         private void VehicleRequireAllDoorsCB_CheckedChanged(object sender, EventArgs e)
         {
             if (_suppressEvents) { return; }
+            _data.VehicleRequireAllDoors = VehicleRequireAllDoorsCB.Checked ? 1 : 0;
         }
         private void VehicleLockedAllowInventoryAccessCB_CheckedChanged(object sender, EventArgs e)
         {
             if (_suppressEvents) { return; }
+            _data.VehicleLockedAllowInventoryAccess = VehicleLockedAllowInventoryAccessCB.Checked ? 1 : 0;
         }
         private void VehicleLockedAllowInventoryAccessWithoutDoorsCB_CheckedChanged(object sender, EventArgs e)
         {
             if (_suppressEvents) { return; }
+            _data.VehicleLockedAllowInventoryAccessWithoutDoors = VehicleLockedAllowInventoryAccessWithoutDoorsCB.Checked ? 1 : 0;
         }
         private void MasterKeyPairingModeComboBox_SelectedIndexChanged(object sender, EventArgs e)
         {
@@ -92,6 +95,7 @@ namespace ExpansionPlugin
         private void MasterKeyUsesNUD_ValueChanged(object sender, EventArgs e)
         {
             if (_suppressEvents) { return; }
+            _data.MasterKeyUses = (int)MasterKeyUsesNUD.Value;
         }
     }
 }

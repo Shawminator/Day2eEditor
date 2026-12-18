@@ -69,12 +69,12 @@ namespace ExpansionPlugin
                 fixes.Add($"Updated version from {m_Version} to {ExpansionTerritoryConfig.CurrentVersion}");
                 m_Version = ExpansionTerritoryConfig.CurrentVersion;
             }
-            if (EnableTerritories is null and < 0 or > 1)
+            if (EnableTerritories is null or < 0 or > 1)
             {
                 fixes.Add("EnableTerritories set to true.");
                 EnableTerritories = 1;
             }
-            if (UseWholeMapForInviteList is null and < 0 or > 1)
+            if (UseWholeMapForInviteList is null or < 0 or > 1)
             {
                 fixes.Add("UseWholeMapForInviteList set to false.");
                 UseWholeMapForInviteList = 0;
@@ -104,7 +104,7 @@ namespace ExpansionPlugin
                 fixes.Add("TerritoryInviteAcceptRadius set to 150.");
                 TerritoryInviteAcceptRadius = 150;
             }
-            if (AuthenticateCodeLockIfTerritoryMember is null and < 0 or > 1)
+            if (AuthenticateCodeLockIfTerritoryMember is null or < 0 or > 1)
             {
                 fixes.Add("AuthenticateCodeLockIfTerritoryMember set to false.");
                 AuthenticateCodeLockIfTerritoryMember = 0;
@@ -114,7 +114,7 @@ namespace ExpansionPlugin
                 fixes.Add("InviteCooldown set to 0.");
                 InviteCooldown = 0;
             }
-            if (OnlyInviteGroupMember is null and < 0 or > 1)
+            if (OnlyInviteGroupMember is null or < 0 or > 1)
             {
                 fixes.Add("OnlyInviteGroupMember set to false.");
                 OnlyInviteGroupMember = 0;

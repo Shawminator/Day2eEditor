@@ -55,10 +55,12 @@ namespace ExpansionPlugin
         /// </summary>
         private void UpdateTreeNodeText()
         {
-            if (_nodes?.Any() == true)
-            {
-                // TODO: Update _nodes.Last().Text based on _data
-            }
+            // Airdrop, contaminated area and heli crash missions show the mission name as their
+            // first child node; horde missions have no name node
+            TreeNode missionNode = _nodes?.LastOrDefault();
+            if (missionNode == null || _data is ExpansionMissionEventHorde || missionNode.Nodes.Count == 0)
+                return;
+            missionNode.Nodes[0].Text = _data.MissionName;
         }
 
         #endregion
@@ -83,6 +85,7 @@ namespace ExpansionPlugin
         {
             if (_suppressEvents) return;
             _data.MissionName = MissionNameTB.Text;
+            UpdateTreeNodeText();
         }
         private void DifficultyNUD_ValueChanged(object sender, EventArgs e)
         {

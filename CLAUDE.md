@@ -19,6 +19,9 @@ Wiki: separate clone at `..\Day2eEditor.wiki` (push it on its own).
   are in the csproj files.
 - Editor controls write back in their change handlers. An empty `_TextChanged` /
   `_SelectedIndexChanged` handler on an editable box means edits are lost.
+- `FixMissingOrInvalidFields` must cope with every setting missing from the file: check
+  `X is null or < 0 or > 1` (not `is null and ...`), `X is null || !Enum.IsDefined(...)`, and
+  create a missing list before filling it with defaults or looping over it.
 
 ## Layout
 

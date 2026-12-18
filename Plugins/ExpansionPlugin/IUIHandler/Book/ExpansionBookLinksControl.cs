@@ -61,7 +61,7 @@ namespace ExpansionPlugin
         {
             if (_nodes?.Any() == true)
             {
-                // TODO: Update _nodes.Last().Text based on _data
+                _nodes.Last().Text = $"Links: {_data.Name}";
             }
         }
 
@@ -88,7 +88,7 @@ namespace ExpansionPlugin
         {
             if (_suppressEvents) return;
             _data.Name = textBox12.Text;
-            
+            UpdateTreeNodeText();
         }
 
         private void textBox13_TextChanged(object sender, EventArgs e)

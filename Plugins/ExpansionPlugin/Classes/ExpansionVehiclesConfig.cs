@@ -190,13 +190,13 @@ namespace ExpansionPlugin
                 fixes.Add($"Updated version from {m_Version} to {ExpansionVehiclesConfig.CurrentVersion}");
                 m_Version = ExpansionVehiclesConfig.CurrentVersion;
             }
-            if (!Enum.IsDefined(typeof(ExpansionVehicleNetworkMode), VehicleSync) ||
+            if (VehicleSync is null || !Enum.IsDefined(typeof(ExpansionVehicleNetworkMode), VehicleSync) ||
                     (VehicleSync != ExpansionVehicleNetworkMode.SERVER && VehicleSync != ExpansionVehicleNetworkMode.CLIENT))
             {
                 fixes.Add($"Corrected VehicleSync from '{VehicleSync}' to '{ExpansionVehicleNetworkMode.SERVER}'");
                 VehicleSync = ExpansionVehicleNetworkMode.SERVER;
             }
-            if (!Enum.IsDefined(typeof(ExpansionVehicleKeyStartMode), VehicleRequireKeyToStart))
+            if (VehicleRequireKeyToStart is null || !Enum.IsDefined(typeof(ExpansionVehicleKeyStartMode), VehicleRequireKeyToStart))
             {
                 fixes.Add($"Corrected VehicleRequireKeyToStart from '{VehicleRequireKeyToStart}' to '{ExpansionVehicleKeyStartMode.REQUIREDINVENTORY}'");
                 VehicleRequireKeyToStart = ExpansionVehicleKeyStartMode.REQUIREDINVENTORY;
@@ -216,7 +216,7 @@ namespace ExpansionPlugin
                 VehicleLockedAllowInventoryAccessWithoutDoors = 1;
                 fixes.Add($"Corrected VehicleLockedAllowInventoryAccessWithoutDoors to 1.");
             }
-            if (!Enum.IsDefined(typeof(ExpansionMasterKeyPairingMode), MasterKeyPairingMode))
+            if (MasterKeyPairingMode is null || !Enum.IsDefined(typeof(ExpansionMasterKeyPairingMode), MasterKeyPairingMode))
             {
                 fixes.Add($"Corrected PlacePlayerOnGroundOnReconnectInVehicle from '{PlacePlayerOnGroundOnReconnectInVehicle}' to '{ExpansionMasterKeyPairingMode.Renewable_With_Grinder}'");
                 MasterKeyPairingMode = ExpansionMasterKeyPairingMode.Renewable_With_Grinder;
@@ -326,7 +326,7 @@ namespace ExpansionPlugin
                 ChangeLockToolDamagePercent = 10;
                 fixes.Add($"Corrected ChangeLockToolDamagePercent to 10.");
             }
-            if (!Enum.IsDefined(typeof(ExpansionPPOGORIVMode), PlacePlayerOnGroundOnReconnectInVehicle))
+            if (PlacePlayerOnGroundOnReconnectInVehicle is null || !Enum.IsDefined(typeof(ExpansionPPOGORIVMode), PlacePlayerOnGroundOnReconnectInVehicle))
             {
                 fixes.Add($"Corrected PlacePlayerOnGroundOnReconnectInVehicle from '{PlacePlayerOnGroundOnReconnectInVehicle}' to '{ExpansionPPOGORIVMode.OnlyOnServerRestart}'");
                 PlacePlayerOnGroundOnReconnectInVehicle = ExpansionPPOGORIVMode.OnlyOnServerRestart;

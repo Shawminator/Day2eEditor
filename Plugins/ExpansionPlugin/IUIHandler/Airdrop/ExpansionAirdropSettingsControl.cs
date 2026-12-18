@@ -77,7 +77,7 @@ namespace ExpansionPlugin
         private void checkBox2_CheckedChanged(object sender, EventArgs e)
         {
             if (_suppressEvents) return;
-            _data.Server3DMarkerOnDropLocation = checkBox1.Checked == true ? 1 : 0;
+            _data.Server3DMarkerOnDropLocation = checkBox2.Checked ? 1 : 0;
             
         }
         private void checkBox3_CheckedChanged(object sender, EventArgs e)
@@ -89,7 +89,7 @@ namespace ExpansionPlugin
         private void checkBox4_CheckedChanged(object sender, EventArgs e)
         {
             if (_suppressEvents) return;
-            _data.HeightIsRelativeToGroundLevel = checkBox1.Checked == true ? 1 : 0;
+            _data.HeightIsRelativeToGroundLevel = checkBox4.Checked ? 1 : 0;
              
         }
         private void checkBox8_CheckedChanged(object sender, EventArgs e)

@@ -90,6 +90,7 @@ namespace ExpansionPlugin
             }
             if (StorageLevels == null)
             {
+                StorageLevels = new Dictionary<int, ExpansionPersonalStorageLevel>();
                 DefaultStirageLevels();
                 fixes.Add("Initialized StorageLevels to default Levels");
             }

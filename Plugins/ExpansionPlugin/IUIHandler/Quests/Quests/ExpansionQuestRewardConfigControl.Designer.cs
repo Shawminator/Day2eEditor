@@ -116,6 +116,7 @@
             QuestRewardsQuestIDNUD.ForeColor = SystemColors.Control;
             QuestRewardsQuestIDNUD.Location = new Point(129, 143);
             QuestRewardsQuestIDNUD.Margin = new Padding(4, 3, 4, 3);
+            QuestRewardsQuestIDNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             QuestRewardsQuestIDNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
             QuestRewardsQuestIDNUD.Name = "QuestRewardsQuestIDNUD";
             QuestRewardsQuestIDNUD.Size = new Size(140, 23);

@@ -69,7 +69,7 @@ namespace ExpansionPlugin
         private void HardlineFactionIDNUD_ValueChanged(object sender, EventArgs e)
         {
             if (_suppressEvents) return;
-            int newid = (int)HardlineReputationNUD.Value;
+            int newid = (int)HardlineFactionIDNUD.Value;
 
 
             if (!ExpansionHardlinePlayerData.FactionReputation.Any(x => x.FactionID == newid))
@@ -80,7 +80,7 @@ namespace ExpansionPlugin
             else
             {
                 _suppressEvents = true;
-                HardlineReputationNUD.Value = _data.FactionID;
+                HardlineFactionIDNUD.Value = _data.FactionID;
                 MessageBox.Show($"a Faction Rep is allready in the list for ID:{newid}");
                 _suppressEvents = false;
             }

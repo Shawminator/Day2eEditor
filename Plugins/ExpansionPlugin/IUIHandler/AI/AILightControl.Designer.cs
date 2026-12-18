@@ -50,6 +50,7 @@
             // 
             variablesvarvalueNUD.BackColor = Color.FromArgb(60, 63, 65);
             variablesvarvalueNUD.DecimalPlaces = 1;
+            variablesvarvalueNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             variablesvarvalueNUD.ForeColor = SystemColors.Control;
             variablesvarvalueNUD.Location = new Point(71, 22);
             variablesvarvalueNUD.Name = "variablesvarvalueNUD";

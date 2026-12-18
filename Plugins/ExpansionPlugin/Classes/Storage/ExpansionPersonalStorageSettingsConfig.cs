@@ -644,11 +644,13 @@ namespace ExpansionPlugin
             }
             if (ExcludedClassNames == null)
             {
+                ExcludedClassNames = new BindingList<string>();
                 DefaultExcludedClassNames();
                 fixes.Add("Corrected ExcludedClassNames to Default");
             }
             if (MenuCategories == null)
             {
+                MenuCategories = new BindingList<ExpansionPersonalStorageMenuCategory>();
                 DefaultMenuCategories();
                 fixes.Add("Corrected MenuCategories to Default");
             }

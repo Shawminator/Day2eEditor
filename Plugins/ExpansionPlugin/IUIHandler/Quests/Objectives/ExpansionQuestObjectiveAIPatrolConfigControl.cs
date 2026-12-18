@@ -61,13 +61,13 @@ namespace ExpansionPlugin
         private void ObjectivesAIPatrolMaxDistanceNUD_ValueChanged(object sender, EventArgs e)
         {
             if (_suppressEvents) return;
-            _data.MinDistance = ObjectivesAIPatrolMinDistanceNUD.Value;
+            _data.MaxDistance = ObjectivesAIPatrolMaxDistanceNUD.Value;
         }
 
         private void ObjectivesAIPatrolMinDistanceNUD_ValueChanged(object sender, EventArgs e)
         {
             if (_suppressEvents) return;
-            _data.MaxDistance = ObjectivesAIPatrolMaxDistanceNUD.Value;
+            _data.MinDistance = ObjectivesAIPatrolMinDistanceNUD.Value;
         }
     }
 }

@@ -10610,10 +10610,6 @@ namespace ExpansionPlugin
                 }
             }
         }
-        private void createDefaultLoadoutsToolStripMenuItem_Click(object sender, EventArgs e)
-        {
-
-        }
         private void addNewLootDropFileToolStripMenuItem_Click(object sender, EventArgs e)
         {
             AddEventFile frm = new AddEventFile();
@@ -14016,10 +14012,6 @@ namespace ExpansionPlugin
             ExpansionPersonalStorageLevel ExpansionPersonalStorageLevel = currentTreeNode.Parent.Parent.Tag as ExpansionPersonalStorageLevel;
             ExpansionPersonalStorageLevel.ExcludedSlots.Remove(currentTreeNode.Text);
             currentTreeNode.Remove();
-        }
-        private void addP2PWaypointToolStripMenuItem_Click(object sender, EventArgs e)
-        {
-
         }
         private void removeP2PWaypointToolStripMenuItem_Click(object sender, EventArgs e)
         {

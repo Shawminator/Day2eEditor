@@ -100,6 +100,12 @@ namespace ExpansionPlugin
                     fixes.Add("Corrected m_Text");
                 }
             }
+            // Fill a missing list before checking its entries
+            if (NewsFeedLinks == null)
+            {
+                DefaultNewsFeedLinks();
+                fixes.Add("Initilised Default NewsFeedLinks");
+            }
             foreach (ExpansionNewsFeedLinkSetting ts in NewsFeedLinks)
             {
                 if (string.IsNullOrWhiteSpace(ts.m_Label))
@@ -117,11 +123,6 @@ namespace ExpansionPlugin
                     ts.m_URL = "https://www.google.com/";
                     fixes.Add("Corrected m_URL");
                 }
-            }
-            if (NewsFeedLinks == null)
-            {
-                DefaultNewsFeedLinks();
-                fixes.Add("Initilised Default NewsFeedLinks");
             }
             return fixes;
         }

@@ -260,6 +260,9 @@ namespace ExpansionPlugin
         private void trackBar1_ValueChanged(object sender, EventArgs e)
         {
             darkLabel23.Text = ((decimal)(trackBar1.Value)).ToString() + "%";
+            // Save here too, so arrow-key and mouse-wheel changes aren't lost (MouseUp only sees the mouse)
+            if (_suppressEvents || currentExpanionLootItem == null) return;
+            currentExpanionLootItem.Chance = ((decimal)trackBar1.Value) / 100;
         }
         private void trackBar1_Scroll(object sender, EventArgs e)
         {
@@ -274,6 +277,8 @@ namespace ExpansionPlugin
         private void trackBar2_ValueChanged(object sender, EventArgs e)
         {
             darkLabel1.Text = ((decimal)(trackBar2.Value)).ToString() + "%";
+            if (_suppressEvents || CurrentLootVariant == null) return;
+            CurrentLootVariant.Chance = ((decimal)trackBar2.Value) / 100;
         }
         private void trackBar2_Scroll(object sender, EventArgs e)
         {

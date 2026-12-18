@@ -166,6 +166,7 @@ namespace ExpansionPlugin
                 _data.m_TraderID = (int)m_TraderIDNUD.Value;
                 AppServices.GetRequired<ExpansionManager>().ExpansionP2pMarketTradersConfig.UsedIDS.Remove(currentid);
                 AppServices.GetRequired<ExpansionManager>().ExpansionP2pMarketTradersConfig.UsedIDS.Add(newid);
+                UpdateTreeNodeText();
             }
         }
         private void GetIcon()

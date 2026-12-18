@@ -201,14 +201,14 @@ namespace ExpansionPlugin
             }
             if (EnableNotification is null ) { EnableNotification = true; fixes.Add("Corrected EnableNotification"); }
             if (ShowPlayerJoinServer is null) { ShowPlayerJoinServer = true; fixes.Add("Corrected ShowPlayerJoinServer"); }
-            if (!Enum.IsDefined(typeof(ExpansionAnnouncementType), JoinMessageType) ||
+            if (JoinMessageType is null || !Enum.IsDefined(typeof(ExpansionAnnouncementType), JoinMessageType) ||
                     (JoinMessageType != ExpansionAnnouncementType.CHAT && JoinMessageType != ExpansionAnnouncementType.NOTIFICATION && JoinMessageType != ExpansionAnnouncementType.MUTEDNOTIFICATION))
             {
                 fixes.Add($"Corrected JoinMessageType from '{JoinMessageType}' to '{ExpansionAnnouncementType.NOTIFICATION}'");
                 JoinMessageType = ExpansionAnnouncementType.NOTIFICATION;
             }
             if (ShowPlayerLeftServer is null ) { ShowPlayerLeftServer = true; fixes.Add("Corrected ShowPlayerLeftServer"); }
-            if (!Enum.IsDefined(typeof(ExpansionAnnouncementType), LeftMessageType) ||
+            if (LeftMessageType is null || !Enum.IsDefined(typeof(ExpansionAnnouncementType), LeftMessageType) ||
                     (LeftMessageType != ExpansionAnnouncementType.CHAT && LeftMessageType != ExpansionAnnouncementType.NOTIFICATION && LeftMessageType != ExpansionAnnouncementType.MUTEDNOTIFICATION))
             {
                 fixes.Add($"Corrected LeftMessageType from '{LeftMessageType}' to '{ExpansionAnnouncementType.NOTIFICATION}'");
@@ -223,7 +223,7 @@ namespace ExpansionPlugin
             if (ShowPlayerAirdropDropped is null) { ShowPlayerAirdropDropped = true; fixes.Add("Corrected ShowPlayerAirdropDropped"); }
             if (ShowTerritoryNotifications is null) { ShowTerritoryNotifications = true; fixes.Add("Corrected ShowTerritoryNotifications"); }
             if (EnableKillFeed is null) { EnableKillFeed = true; fixes.Add("Corrected EnableKillFeed"); }
-            if (!Enum.IsDefined(typeof(ExpansionAnnouncementType), KillFeedMessageType) ||
+            if (KillFeedMessageType is null || !Enum.IsDefined(typeof(ExpansionAnnouncementType), KillFeedMessageType) ||
                     (KillFeedMessageType != ExpansionAnnouncementType.CHAT && KillFeedMessageType != ExpansionAnnouncementType.NOTIFICATION && KillFeedMessageType != ExpansionAnnouncementType.MUTEDNOTIFICATION))
             {
                 fixes.Add($"Corrected VehicleSync from '{KillFeedMessageType}' to '{ExpansionAnnouncementType.NOTIFICATION}'");

@@ -140,7 +140,6 @@
             removeAINoGoAreaToolStripMenuItem = new ToolStripMenuItem();
             addAIExcludedBuildingsToolStripMenuItem = new ToolStripMenuItem();
             removeAIExludedBuildingsToolStripMenuItem = new ToolStripMenuItem();
-            createDefaultLoadoutsToolStripMenuItem = new ToolStripMenuItem();
             ChatCM = new ContextMenuStrip(components);
             addNewBlacklistedWordToolStripMenuItem = new ToolStripMenuItem();
             removeBlacklistedWordToolStripMenuItem = new ToolStripMenuItem();
@@ -152,7 +151,6 @@
             addNewHordeMissionToolStripMenuItem = new ToolStripMenuItem();
             addHordeWaypointToolStripMenuItem = new ToolStripMenuItem();
             removeHordeWaypointToolStripMenuItem = new ToolStripMenuItem();
-            addP2PWaypointToolStripMenuItem = new ToolStripMenuItem();
             removeP2PWaypointToolStripMenuItem = new ToolStripMenuItem();
             moveP2PWaypointUpToolStripMenuItem = new ToolStripMenuItem();
             moveP2PWaypointDownToolStripMenuItem = new ToolStripMenuItem();
@@ -1183,7 +1181,7 @@
             // ExpansionAICM
             // 
             ExpansionAICM.BackColor = Color.FromArgb(60, 63, 65);
-            ExpansionAICM.Items.AddRange(new ToolStripItem[] { addNewPatrolToolStripMenuItem, removePatrolToolStripMenuItem, addWaypointToolStripMenuItem, removeWaypointToolStripMenuItem, importWaypointsToolStripMenuItem, exportWaypointsToolStripMenuItem, moveWaypointUpToolStripMenuItem, moveWaypointDownToolStripMenuItem, addUnitToolStripMenuItem, removeUnitToolStripMenuItem, addNewLoadBalancingCategoryToolStripMenuItem, removeCategoryToolStripMenuItem, addNewLoadBalancingCountsToolStripMenuItem, removeCountsToolStripMenuItem, addAiNoGoAreaToolStripMenuItem, removeAINoGoAreaToolStripMenuItem, addAIExcludedBuildingsToolStripMenuItem, removeAIExludedBuildingsToolStripMenuItem, createDefaultLoadoutsToolStripMenuItem });
+            ExpansionAICM.Items.AddRange(new ToolStripItem[] { addNewPatrolToolStripMenuItem, removePatrolToolStripMenuItem, addWaypointToolStripMenuItem, removeWaypointToolStripMenuItem, importWaypointsToolStripMenuItem, exportWaypointsToolStripMenuItem, moveWaypointUpToolStripMenuItem, moveWaypointDownToolStripMenuItem, addUnitToolStripMenuItem, removeUnitToolStripMenuItem, addNewLoadBalancingCategoryToolStripMenuItem, removeCategoryToolStripMenuItem, addNewLoadBalancingCountsToolStripMenuItem, removeCountsToolStripMenuItem, addAiNoGoAreaToolStripMenuItem, removeAINoGoAreaToolStripMenuItem, addAIExcludedBuildingsToolStripMenuItem, removeAIExludedBuildingsToolStripMenuItem });
             ExpansionAICM.Name = "ExpansionAICM";
             ExpansionAICM.ShowImageMargin = false;
             ExpansionAICM.Size = new Size(224, 422);
@@ -1332,18 +1330,10 @@
             removeAIExludedBuildingsToolStripMenuItem.Text = "Remove AI Exluded Buildings";
             removeAIExludedBuildingsToolStripMenuItem.Click += removeAIExlusdedBuildingsToolStripMenuItem_Click;
             // 
-            // createDefaultLoadoutsToolStripMenuItem
-            // 
-            createDefaultLoadoutsToolStripMenuItem.ForeColor = SystemColors.Control;
-            createDefaultLoadoutsToolStripMenuItem.Name = "createDefaultLoadoutsToolStripMenuItem";
-            createDefaultLoadoutsToolStripMenuItem.Size = new Size(223, 22);
-            createDefaultLoadoutsToolStripMenuItem.Text = "Create Default Loadouts";
-            createDefaultLoadoutsToolStripMenuItem.Click += createDefaultLoadoutsToolStripMenuItem_Click;
-            // 
             // ChatCM
             // 
             ChatCM.BackColor = Color.FromArgb(60, 63, 65);
-            ChatCM.Items.AddRange(new ToolStripItem[] { addNewBlacklistedWordToolStripMenuItem, removeBlacklistedWordToolStripMenuItem, addNewNotificationToolStripMenuItem, removeNotificationToolStripMenuItem, addNewAirdropMissionToolStripMenuItem, addNewContaminatedMissionToolStripMenuItem, addNewHordeMissionToolStripMenuItem, addHordeWaypointToolStripMenuItem, removeHordeWaypointToolStripMenuItem, removeMissionToolStripMenuItem, addP2PWaypointToolStripMenuItem, removeP2PWaypointToolStripMenuItem, moveP2PWaypointUpToolStripMenuItem, moveP2PWaypointDownToolStripMenuItem, removeHardlinePlayerFactionRepToolStripMenuItem });
+            ChatCM.Items.AddRange(new ToolStripItem[] { addNewBlacklistedWordToolStripMenuItem, removeBlacklistedWordToolStripMenuItem, addNewNotificationToolStripMenuItem, removeNotificationToolStripMenuItem, addNewAirdropMissionToolStripMenuItem, addNewContaminatedMissionToolStripMenuItem, addNewHordeMissionToolStripMenuItem, addHordeWaypointToolStripMenuItem, removeHordeWaypointToolStripMenuItem, removeMissionToolStripMenuItem, removeP2PWaypointToolStripMenuItem, moveP2PWaypointUpToolStripMenuItem, moveP2PWaypointDownToolStripMenuItem, removeHardlinePlayerFactionRepToolStripMenuItem });
             ChatCM.Name = "ChatCM";
             ChatCM.ShowImageMargin = false;
             ChatCM.Size = new Size(222, 290);
@@ -1427,14 +1417,6 @@
             removeHordeWaypointToolStripMenuItem.Size = new Size(221, 22);
             removeHordeWaypointToolStripMenuItem.Text = "Remove Horde Waypoint";
             removeHordeWaypointToolStripMenuItem.Click += removeHordeWaypointToolStripMenuItem_Click;
-            // 
-            // addP2PWaypointToolStripMenuItem
-            // 
-            addP2PWaypointToolStripMenuItem.ForeColor = SystemColors.Control;
-            addP2PWaypointToolStripMenuItem.Name = "addP2PWaypointToolStripMenuItem";
-            addP2PWaypointToolStripMenuItem.Size = new Size(221, 22);
-            addP2PWaypointToolStripMenuItem.Text = "Add P2P Waypoint";
-            addP2PWaypointToolStripMenuItem.Click += addP2PWaypointToolStripMenuItem_Click;
             // 
             // removeP2PWaypointToolStripMenuItem
             // 
@@ -3255,8 +3237,6 @@
         private ToolStripMenuItem addNewsFeedLinkToolStripMenuItem;
         private ToolStripMenuItem removeNewsFeedTextToolStripMenuItem;
         private ToolStripMenuItem removeNewsFeedLinkToolStripMenuItem;
-        private ToolStripMenuItem createDefaultLoadoutsToolStripMenuItem;
-        private ToolStripMenuItem addP2PWaypointToolStripMenuItem;
         private ToolStripMenuItem removeP2PWaypointToolStripMenuItem;
         private ToolStripMenuItem moveP2PWaypointUpToolStripMenuItem;
         private ToolStripMenuItem moveP2PWaypointDownToolStripMenuItem;
