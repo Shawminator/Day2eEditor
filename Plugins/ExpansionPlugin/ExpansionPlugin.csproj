@@ -6,6 +6,10 @@
     <Nullable>annotations</Nullable>
     <UseWindowsForms>true</UseWindowsForms>
     <ImplicitUsings>enable</ImplicitUsings>
+    <!-- CS0659: Equals compares values (used by the save check) but GetHashCode is left as
+         reference-based on purpose: the objects change while being edited, and none are used
+         as dictionary or hash-set keys. -->
+    <NoWarn>$(NoWarn);CS0659</NoWarn>
     <FileVersion>1.0.9</FileVersion>
     <AssemblyVersion>1.0.9</AssemblyVersion>
     <ProductVersion>1.0.9</ProductVersion>

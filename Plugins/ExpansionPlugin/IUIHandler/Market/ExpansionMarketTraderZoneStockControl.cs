@@ -15,7 +15,6 @@ namespace ExpansionPlugin
         private Type _parentType;
         private ExpansionMarketTraderZone _data;
         private List<TreeNode> _nodes;
-        private bool _suppressEvents;
 
         public ExpansionMarketTraderZoneStockControl()
         {
@@ -57,7 +56,6 @@ namespace ExpansionPlugin
 
             dataGridView1.EnableHeadersVisualStyles = false;
 
-            _suppressEvents = true;
 
             dataGridView1.DataSource = _data.stockList;
             dataGridView1.Columns["Name"].ReadOnly = true;
@@ -71,7 +69,6 @@ namespace ExpansionPlugin
             dataGridView1.Columns["Quantity"].DefaultCellStyle.Alignment = DataGridViewContentAlignment.MiddleCenter;
             dataGridView1.Columns["Quantity"].HeaderCell.Style.Alignment = DataGridViewContentAlignment.MiddleCenter;
 
-            _suppressEvents = false;
         }
 
         #region Helper Methods

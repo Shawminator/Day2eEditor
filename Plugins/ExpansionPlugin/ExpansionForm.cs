@@ -6287,7 +6287,6 @@ namespace ExpansionPlugin
             _selectedAirdropLocation = null;
             _selectedExpansionMissionEventContaminatedArea = null;
             _selectedHordeMarker = null;
-            _selectedData = null;
             _selectedP2PTradervehiclespawn = null;
             _selectedPersonalStorageContainer = null;
             _selectedtraderZone = null;
@@ -6389,7 +6388,6 @@ namespace ExpansionPlugin
         private ExpansionAirdropLocation _selectedAirdropLocation;
         private ExpansionMissionEventContaminatedArea _selectedExpansionMissionEventContaminatedArea;
         private object _selectedHordeMarker;
-        private Data _selectedData;
         private Vec3 _selectedP2PTradervehiclespawn;
         private ExpansionP2PMarketTraderConfig _selectedP2PMarketTrader;
         private ExpansionPersonalStorageConfig _selectedPersonalStorageContainer;
@@ -10960,7 +10958,7 @@ namespace ExpansionPlugin
         {
             ExpansionAIPatrolConfig ExpansionAIPatrolConfig = currentTreeNode.FindParentOfType<ExpansionAIPatrolConfig>();
             ExpansionAIPatrol ExpansionAIPatrol = currentTreeNode.FindParentOfType<ExpansionAIPatrol>();
-            if (ExpansionAIPatrol.Waypoints.Count == null)
+            if (ExpansionAIPatrol.Waypoints == null)
                 ExpansionAIPatrol.Waypoints = new BindingList<Vec3>();
 
             Vec3 newvec3 = null;
@@ -14318,7 +14316,7 @@ namespace ExpansionPlugin
         private void AddNewSafeZonePolygonPointtoolStripMenuItem_Click(object sender, EventArgs e)
         {
             ExpansionSafeZonePolygon ExpansionSafeZonePolygon = currentTreeNode.FindParentOfType<ExpansionSafeZonePolygon>();
-            if (ExpansionSafeZonePolygon.Positions.Count == null)
+            if (ExpansionSafeZonePolygon.Positions == null)
                 ExpansionSafeZonePolygon.Positions = new BindingList<Vec3>();
 
             Vec3 newvec3 = null;
@@ -15811,7 +15809,7 @@ namespace ExpansionPlugin
         private void addTreasureHuntPositionToolStripMenuItem_Click(object sender, EventArgs e)
         {
             ExpansionQuestObjectiveTreasureHuntConfig ExpansionQuestObjectiveTreasureHuntConfig = currentTreeNode.FindParentOfType<ExpansionQuestObjectiveTreasureHuntConfig>();
-            if (ExpansionQuestObjectiveTreasureHuntConfig.Positions.Count == null)
+            if (ExpansionQuestObjectiveTreasureHuntConfig.Positions == null)
                 ExpansionQuestObjectiveTreasureHuntConfig.Positions = new BindingList<Vec3>();
 
             Vec3 newvec3 = null;

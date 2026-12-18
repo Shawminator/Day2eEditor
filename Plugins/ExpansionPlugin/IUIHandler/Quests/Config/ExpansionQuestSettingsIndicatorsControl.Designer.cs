@@ -120,7 +120,6 @@
         private Label label2;
         private Label label1;
         private CheckBox UseQuestNPCIndicatorsCB;
-        private Label darkLabel170;
         private CheckBox CreateQuestNPCMarkersCB;
     }
 }

@@ -320,7 +320,6 @@
         private TabPage tabPage20;
         private FlowLayoutPanel flowLayoutPanel2;
         private TabPage tabPage21;
-        private FlowLayoutPanel flowLayoutPanel3;
         private GroupBox groupBox68;
         private NumericUpDown MapGroupProtoGroupUseLootMaxNUD;
         private CheckBox MapGroupprotoGroupUseLootmaxCB;

@@ -213,7 +213,6 @@
         #endregion
 
         private GroupBox groupBox1;
-        private Label darkLabel70;
         private Label Label1;
         private TextBox FilenameTB;
         private Label Label2;

@@ -16,7 +16,6 @@ namespace EconomyPlugin
         private Type _parentType;
         private spawnableTypeTag _data;
         private List<TreeNode> _nodes;
-        private bool _suppressEvents;
 
         public SpawnabletypesTagsControl()
         {
@@ -32,11 +31,9 @@ namespace EconomyPlugin
             _data = data as spawnableTypeTag ?? throw new InvalidCastException();
             _nodes = selectedNodes;
 
-            _suppressEvents = true;
 
             textBox2.Text = _data.name;
 
-            _suppressEvents = false;
         }
         private void UpdateTreeNodeText()
         {

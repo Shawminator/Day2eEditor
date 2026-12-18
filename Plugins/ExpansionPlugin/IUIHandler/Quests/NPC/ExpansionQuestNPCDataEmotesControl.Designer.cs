@@ -224,26 +224,16 @@
 
         private GroupBox QuestObjectivesBaseInfoGB;
         private ComboBox NPCQuestStartEmoteIDCB;
-        private Label label6;
-        private Button darkButton36;
         private ComboBox NPCEmoteIDCB;
-        private Label label5;
-        private TextBox DefaultNPCTextTB;
-        private Label label4;
-        private TextBox NPCNameTB;
         private Label label3;
         private ComboBox NPCQuestCancelEmoteIDCB;
         private Label label1;
-        private TextBox FilenameTB;
         private Label darkLabel44;
-        private NumericUpDown ConfigVersionNUD;
-        private NumericUpDown IDNUD;
         private Label darkLabel45;
         private ComboBox NPCInteractionEmoteIDCB;
         private Label darkLabel46;
         private CheckBox NPCEmoteIsStaticCB;
         private Label darkLabel47;
         private ComboBox NPCQuestCompleteEmoteIDCB;
-        private Label label2;
     }
 }

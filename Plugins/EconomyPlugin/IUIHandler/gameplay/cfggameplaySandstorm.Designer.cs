@@ -92,12 +92,6 @@
         #endregion
 
         private GroupBox groupBox61;
-        private NumericUpDown protectionResetTimeNUD;
-        private Label label1;
-        private NumericUpDown protectionTimeNUD;
-        private Label label139;
-        private NumericUpDown protectionCountStageTwoNUD;
-        private Label label132;
         private NumericUpDown sandstormFrequencyNUD;
         private Label label138;
     }

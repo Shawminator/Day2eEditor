@@ -703,11 +703,6 @@ namespace ExpansionPlugin
 
                     foreach (var attachmentClass in item.SpawnAttachments)
                     {
-                        if (attachmentClass == "headlighth7")
-                        {
-                            string stop = "";
-                        }
-
                         if (string.IsNullOrWhiteSpace(attachmentClass))
                             continue;
 

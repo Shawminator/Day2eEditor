@@ -15,7 +15,6 @@ namespace EconomyPlugin
         private Type _parentType;
         private IHasSpawnItemType _data;
         private List<TreeNode> _nodes;
-        private bool _suppressEvents;
 
         public SpawnGearItemControl()
         {
@@ -30,11 +29,9 @@ namespace EconomyPlugin
             _data = data as IHasSpawnItemType ?? throw new InvalidCastException();
             _nodes = selectedNodes;
 
-            _suppressEvents = true;
 
             SpawnGearItemTypeTB.Text = _data.ItemType;
 
-            _suppressEvents = false;
         }
         private void UpdateTreeNodeText()
         {
@@ -45,7 +42,6 @@ namespace EconomyPlugin
         }
         private void darkButton70_Click(object sender, EventArgs e)
         {
-            string Classname = "";
             AddItemfromTypes form = new AddItemfromTypes
             {
                 UseOnlySingleItem = true

@@ -17,7 +17,6 @@ namespace EconomyPlugin
         private Type _parentType;
         private economyCoreConfig _data;
         private List<TreeNode> _nodes;
-        private bool _suppressEvents;
 
         public cfgeconomycorePreviewControl()
         {
@@ -38,7 +37,6 @@ namespace EconomyPlugin
             _data = data as economyCoreConfig ?? throw new InvalidCastException();
             _nodes = selectedNodes;
 
-            _suppressEvents = true;
 
             var serializer = new XmlSerializer(typeof(economycore));
             var ns = new XmlSerializerNamespaces();
@@ -58,7 +56,6 @@ namespace EconomyPlugin
             // Apply simple highlighting
             HighlightXml(xmlPreview);
 
-            _suppressEvents = false;
         }
         private string PrettyPrintXml(string xml)
         {

@@ -18,7 +18,6 @@ namespace ExpansionPlugin
         private List<TreeNode> _nodes;
         private bool _suppressEvents;
 
-        private bool hasCategory = false;
 
         public ExpansionMarketTraderCategoryControl()
         {
@@ -55,13 +54,11 @@ namespace ExpansionPlugin
             {
                 TradercheckPanel.BackgroundImage = imageList1.Images[1];
                 TradercheckPanel.BackgroundImageLayout = ImageLayout.Stretch;
-                hasCategory = false;
             }
             else
             {
                 TradercheckPanel.BackgroundImage = imageList1.Images[0];
                 TradercheckPanel.BackgroundImageLayout = ImageLayout.Stretch;
-                hasCategory = true;
             }
         }
 

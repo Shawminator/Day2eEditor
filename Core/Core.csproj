@@ -4,6 +4,11 @@
     <TargetFramework>net9.0-windows7.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>annotations</Nullable>
+    <!-- CS0659: Equals compares values (used by the save check) but GetHashCode is left as
+         reference-based on purpose: the objects change while being edited, and none are used
+         as dictionary or hash-set keys.
+         CS8981: lowercase class names match the XML element names the serializer reads. -->
+    <NoWarn>$(NoWarn);CS0659;CS8981</NoWarn>
     <AssemblyVersion>1.0.8</AssemblyVersion>
     <FileVersion>1.0.8</FileVersion>
   </PropertyGroup>

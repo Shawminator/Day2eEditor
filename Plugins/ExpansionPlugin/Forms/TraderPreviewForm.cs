@@ -19,8 +19,6 @@ namespace ExpansionPlugin
 
         private AlphaPanel vignette;
         private AlphaPanel market_header;
-        private AlphaPanel market_footer;
-        private AlphaPanel market_header_options;
 
         private SplitContainer market_menu_content_split;
 

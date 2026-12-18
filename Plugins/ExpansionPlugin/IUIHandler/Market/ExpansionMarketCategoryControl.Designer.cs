@@ -258,7 +258,6 @@
         private CheckBox IsExchangeCB;
         private NumericUpDown InitStockPercentNUD;
         private Label darkLabel76;
-        private TextBox IconTB;
         private PictureBox ColorPB;
         private Label IconLabel;
         private Label darkLabel75;

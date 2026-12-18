@@ -220,19 +220,19 @@ namespace ExpansionPlugin
             Mapping.Interiors = EnsureListInitialized(Mapping.Interiors, "Mapping.Interiors");
 
             // Validate integer properties
-            if (Mapping.UseCustomMappingModule == null || (Mapping.UseCustomMappingModule != 0 && Mapping.UseCustomMappingModule != 1))
+            if (Mapping.UseCustomMappingModule != 0 && Mapping.UseCustomMappingModule != 1)
             {
                 Mapping.UseCustomMappingModule = 0;
                 fixes.Add("Corrected UseCustomMappingModule to 0");
             }
 
-            if (Mapping.BuildingInteriors == null || (Mapping.BuildingInteriors != 0 && Mapping.BuildingInteriors != 1))
+            if (Mapping.BuildingInteriors != 0 && Mapping.BuildingInteriors != 1)
             {
                 Mapping.BuildingInteriors = 0;
                 fixes.Add("Corrected BuildingInteriors to 0");
             }
 
-            if (Mapping.BuildingIvys == null || (Mapping.BuildingIvys < 0 && Mapping.BuildingIvys >2))
+            if (Mapping.BuildingIvys < 0 || Mapping.BuildingIvys > 2)
             {
                 Mapping.BuildingIvys = (int)buildingIvy.Disabled;
                 fixes.Add("Corrected BuildingIvys to Disabled");

@@ -38,22 +38,23 @@ namespace ExpansionPlugin
 
             _suppressEvents = true;
 
-            List<EmoteID> emoteList = Enum.GetValues(typeof(EmoteID))
-                .Cast<EmoteID>()
+            // The file stores Core's EmoteConstants values, so list those (including None)
+            List<EmoteConstants> emoteList = Enum.GetValues(typeof(EmoteConstants))
+                .Cast<EmoteConstants>()
                 .ToList();
 
-            NPCEmoteIDCB.DataSource = new List<EmoteID>(emoteList);
-            NPCInteractionEmoteIDCB.DataSource = new List<EmoteID>(emoteList);
-            NPCQuestCancelEmoteIDCB.DataSource = new List<EmoteID>(emoteList);
-            NPCQuestStartEmoteIDCB.DataSource = new List<EmoteID>(emoteList);
-            NPCQuestCompleteEmoteIDCB.DataSource = new List<EmoteID>(emoteList);
+            NPCEmoteIDCB.DataSource = new List<EmoteConstants>(emoteList);
+            NPCInteractionEmoteIDCB.DataSource = new List<EmoteConstants>(emoteList);
+            NPCQuestCancelEmoteIDCB.DataSource = new List<EmoteConstants>(emoteList);
+            NPCQuestStartEmoteIDCB.DataSource = new List<EmoteConstants>(emoteList);
+            NPCQuestCompleteEmoteIDCB.DataSource = new List<EmoteConstants>(emoteList);
 
-            NPCEmoteIDCB.SelectedItem = (EmoteID)_data.NPCEmoteID;
-            NPCEmoteIsStaticCB.Checked = _data.NPCEmoteIsStatic == 1 ? true : false;
-            NPCInteractionEmoteIDCB.SelectedItem = (EmoteID)_data.NPCInteractionEmoteID;
-            NPCQuestCancelEmoteIDCB.SelectedItem = (EmoteID)_data.NPCQuestCancelEmoteID;
-            NPCQuestStartEmoteIDCB.SelectedItem = (EmoteID)_data.NPCQuestStartEmoteID;
-            NPCQuestCompleteEmoteIDCB.SelectedItem = (EmoteID)_data.NPCQuestCompleteEmoteID;
+            NPCEmoteIDCB.SelectedItem = _data.NPCEmoteID ?? EmoteConstants.None;
+            NPCEmoteIsStaticCB.Checked = _data.NPCEmoteIsStatic == 1;
+            NPCInteractionEmoteIDCB.SelectedItem = _data.NPCInteractionEmoteID ?? EmoteConstants.None;
+            NPCQuestCancelEmoteIDCB.SelectedItem = _data.NPCQuestCancelEmoteID ?? EmoteConstants.None;
+            NPCQuestStartEmoteIDCB.SelectedItem = _data.NPCQuestStartEmoteID ?? EmoteConstants.None;
+            NPCQuestCompleteEmoteIDCB.SelectedItem = _data.NPCQuestCompleteEmoteID ?? EmoteConstants.None;
 
             _suppressEvents = false;
         }
@@ -74,32 +75,38 @@ namespace ExpansionPlugin
 
         private void NPCEmoteIDCB_SelectedIndexChanged(object sender, EventArgs e)
         {
-
+            if (_suppressEvents || NPCEmoteIDCB.SelectedItem is not EmoteConstants emote) return;
+            _data.NPCEmoteID = emote;
         }
 
         private void NPCEmoteIsStaticCB_CheckedChanged(object sender, EventArgs e)
         {
-
+            if (_suppressEvents) return;
+            _data.NPCEmoteIsStatic = NPCEmoteIsStaticCB.Checked ? 1 : 0;
         }
 
         private void NPCInteractionEmoteIDCB_SelectedIndexChanged(object sender, EventArgs e)
         {
-
+            if (_suppressEvents || NPCInteractionEmoteIDCB.SelectedItem is not EmoteConstants emote) return;
+            _data.NPCInteractionEmoteID = emote;
         }
 
         private void NPCQuestCancelEmoteIDCB_SelectedIndexChanged(object sender, EventArgs e)
         {
-
+            if (_suppressEvents || NPCQuestCancelEmoteIDCB.SelectedItem is not EmoteConstants emote) return;
+            _data.NPCQuestCancelEmoteID = emote;
         }
 
         private void NPCQuestStartEmoteIDCB_SelectedIndexChanged(object sender, EventArgs e)
         {
-
+            if (_suppressEvents || NPCQuestStartEmoteIDCB.SelectedItem is not EmoteConstants emote) return;
+            _data.NPCQuestStartEmoteID = emote;
         }
 
         private void NPCQuestCompleteEmoteIDCB_SelectedIndexChanged(object sender, EventArgs e)
         {
-
+            if (_suppressEvents || NPCQuestCompleteEmoteIDCB.SelectedItem is not EmoteConstants emote) return;
+            _data.NPCQuestCompleteEmoteID = emote;
         }
     }
 }

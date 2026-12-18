@@ -18,7 +18,6 @@ namespace ExpansionPlugin
         private List<TreeNode> _nodes;
         private bool _suppressEvents;
 
-        private bool hasCategory = false;
 
         public ExpansionMarketTraderItemControl()
         {

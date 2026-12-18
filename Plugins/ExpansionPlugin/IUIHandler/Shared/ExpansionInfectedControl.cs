@@ -15,7 +15,6 @@ namespace ExpansionPlugin
         private Type _parentType;
         private BindingList<string> _data;
         private List<TreeNode> _nodes;
-        private bool _suppressEvents;
 
         private void listBox_DrawItem(object sender, DrawItemEventArgs e)
         {
@@ -63,13 +62,11 @@ namespace ExpansionPlugin
             _data = data as BindingList<string> ?? throw new InvalidCastException();
             _nodes = selectedNodes;
 
-            _suppressEvents = true;
 
             listBox1.DisplayMember = "DisplayName";
             listBox1.ValueMember = "Value";
             listBox1.DataSource = _data;
 
-            _suppressEvents = false;
         }
 
         #region Helper Methods

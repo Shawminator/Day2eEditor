@@ -15,7 +15,6 @@ namespace ExpansionPlugin
         private Type _parentType;
         private ExpansionSpawnSettings _data;
         private List<TreeNode> _nodes;
-        private bool _suppressEvents;
 
         private void listBox_DrawItem(object sender, DrawItemEventArgs e)
         {
@@ -55,11 +54,9 @@ namespace ExpansionPlugin
             _data = data as ExpansionSpawnSettings ?? throw new InvalidCastException();
             _nodes = selectedNodes;
 
-            _suppressEvents = true;
 
             SpawnLoadoutsLB.DataSource = AppServices.GetRequired<ExpansionManager>().ExpansionLoadoutConfig.Items;
 
-            _suppressEvents = false;
         }
 
         #region Helper Methods

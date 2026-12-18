@@ -88,11 +88,6 @@ namespace ExpansionPlugin
         {
             LootdropList = new BindingList<ExpansionPrefabObject>();
         }
-        public AILootDrops(string name)
-        {
-            name = name;
-            LootdropList = new BindingList<ExpansionPrefabObject>();
-        }
         public BindingList<ExpansionPrefabObject> LootdropList { get; set; }
         public override string ToString()
         {

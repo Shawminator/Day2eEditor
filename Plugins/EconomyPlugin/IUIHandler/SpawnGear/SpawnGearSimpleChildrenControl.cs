@@ -16,7 +16,6 @@ namespace EconomyPlugin
         private Type _parentType;
         private IHasSimpleChildren _data;
         private List<TreeNode> _nodes;
-        private bool _suppressEvents;
 
         public SpawnGearSimpleChildrenControl()
         {
@@ -31,11 +30,9 @@ namespace EconomyPlugin
             _data = data as IHasSimpleChildren ?? throw new InvalidCastException();
             _nodes = selectedNodes;
 
-            _suppressEvents = true;
 
             simpleChildrenTypesLB.DataSource = _data.SimpleChildrenTypes;
 
-            _suppressEvents = false;
         }
         private void UpdateTreeNodeText()
         {

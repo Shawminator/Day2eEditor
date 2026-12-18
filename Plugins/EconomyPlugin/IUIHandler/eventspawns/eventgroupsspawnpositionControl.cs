@@ -129,8 +129,6 @@ namespace EconomyPlugin
             if (_suppressEvents) return;
             if (checkBox51.Checked)
             {
-                if (_data.a == null)
-                    _data.a = 0;
                 _data.aSpecified = true;
                 EventSpawnPosANUD.Value = _data.a;
             }

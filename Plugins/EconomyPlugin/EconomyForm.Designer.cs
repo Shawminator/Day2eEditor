@@ -1176,7 +1176,6 @@ namespace EconomyPlugin
         private ToolStripMenuItem removePRASelectedToolStripMenuItem;
         private ContextMenuStrip ObjectSpawnerArrCM;
         private ToolStripMenuItem addNewObjectSpawnerArrFileToolStripMenuItem;
-        private ToolStripMenuItem removeSelectedObjectSpawnerArrToolStripMenuItem2;
         private ToolStripMenuItem removeSelectedObjectSpawnerArrToolStripMenuItem;
         private ContextMenuStrip cfgEffectsAreaCM;
         private ToolStripMenuItem addNewEffectAreaToolStripMenuItem;

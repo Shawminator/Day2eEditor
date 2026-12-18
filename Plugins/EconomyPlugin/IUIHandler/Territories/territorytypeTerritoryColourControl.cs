@@ -17,7 +17,6 @@ namespace EconomyPlugin
         private Type _parentType;
         private territorytypeTerritory _data;
         private List<TreeNode> _nodes;
-        private bool _suppressEvents;
 
         public territorytypeTerritoryColourControl()
         {
@@ -32,13 +31,11 @@ namespace EconomyPlugin
             _data = data as territorytypeTerritory ?? throw new InvalidCastException();
             _nodes = selectedNodes;
 
-            _suppressEvents = true;
 
             string col = string.Format("{0:X}", _data.color);
             Color initialColor = ColorTranslator.FromHtml("#" + col.Substring(2));
             m_Color.BackColor = initialColor;
 
-            _suppressEvents = false;
         }
         private void UpdateTreeNodeText()
         {

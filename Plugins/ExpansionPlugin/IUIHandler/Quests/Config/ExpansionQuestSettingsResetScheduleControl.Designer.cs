@@ -239,7 +239,6 @@
         private NumericUpDown WeeklyResetMinuteNUD;
         private Label label2;
         private Label label1;
-        private CheckBox EnableQuestLogTabCB;
         private Label darkLabel168;
         private Label darkLabel170;
         private CheckBox UseUTCTimeCB;

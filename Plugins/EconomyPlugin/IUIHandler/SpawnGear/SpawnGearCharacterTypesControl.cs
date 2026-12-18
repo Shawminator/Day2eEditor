@@ -15,7 +15,6 @@ namespace EconomyPlugin
         private Type _parentType;
         private SpawnGearPresetFile _data;
         private List<TreeNode> _nodes;
-        private bool _suppressEvents;
 
         public SpawnGearCharacterTypesControl()
         {
@@ -32,13 +31,11 @@ namespace EconomyPlugin
             _data = data as SpawnGearPresetFile ?? throw new InvalidCastException();
             _nodes = selectedNodes;
 
-            _suppressEvents = true;
 
             characterTypesLB.DisplayMember = "DisplayName";
             characterTypesLB.ValueMember = "Value";
             characterTypesLB.DataSource = _data.Data.characterTypes;
 
-            _suppressEvents = false;
         }
 
         private void UpdateTreeNodeText()

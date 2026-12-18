@@ -11,8 +11,6 @@ namespace EconomyPlugin
         private eventsEvent _data;
         private List<TreeNode> _nodes;
         private bool _suppressEvents;
-        private Category Cat;
-        private bool isCat = false;
         private eventsEventChild CurrentChild;
         public BindingList<string> AllEvents;
 

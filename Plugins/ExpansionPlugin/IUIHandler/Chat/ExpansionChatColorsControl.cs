@@ -17,7 +17,6 @@ namespace ExpansionPlugin
         private Type _parentType;
         private ExpansionChatColors _data;
         private List<TreeNode> _nodes;
-        private bool _suppressEvents;
 
         public ExpansionChatColorsControl()
         {
@@ -38,7 +37,6 @@ namespace ExpansionPlugin
             _data = data as ExpansionChatColors ?? throw new InvalidCastException();
             _nodes = selectedNodes;
 
-            _suppressEvents = true;
 
 
             SetChatColor(_data.SystemChatColor, SystemChatColorPB);
@@ -56,7 +54,6 @@ namespace ExpansionPlugin
 
 
 
-            _suppressEvents = false;
         }
 
         private void SetChatColor(string hexColor, PictureBox targetPB)

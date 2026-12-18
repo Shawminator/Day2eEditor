@@ -13,8 +13,12 @@ Wiki: separate clone at `..\Day2eEditor.wiki` (push it on its own).
   No model names elsewhere in commits or code.
 - After a release, `git pull` before the next change: the workflow commits version bumps
   back to `master`.
-- Check builds with `dotnet build Day2eEditor.sln -c Release`. Expect 0 errors and a few
-  hundred warnings.
+- Check builds with `dotnet build Day2eEditor.sln -c Release`. Expect 0 errors and 0
+  warnings; treat any new warning as worth reading. CS0659 (Equals without GetHashCode) is
+  silenced in Core and Expansion, and CS8981 (lowercase XML class names) in Core; the reasons
+  are in the csproj files.
+- Editor controls write back in their change handlers. An empty `_TextChanged` /
+  `_SelectedIndexChanged` handler on an editable box means edits are lost.
 
 ## Layout
 

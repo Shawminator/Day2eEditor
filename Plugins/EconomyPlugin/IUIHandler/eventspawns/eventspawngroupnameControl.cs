@@ -16,7 +16,6 @@ namespace EconomyPlugin
         private Type _parentType;
         private eventgroupdefGroup _data;
         private List<TreeNode> _nodes;
-        private bool _suppressEvents;
 
         public eventspawngroupnameControl()
         {
@@ -37,11 +36,9 @@ namespace EconomyPlugin
             _data = data as eventgroupdefGroup ?? throw new InvalidCastException();
             _nodes = selectedNodes;
 
-            _suppressEvents = true;
 
             textBox1.Text = _data.name;
 
-            _suppressEvents = false;
         }
         private void UpdateTreeNodeText()
         {
