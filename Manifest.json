@@ -1,43 +1,43 @@
 {
   "mainApp": {
-    "version": "1.0.7",
+    "version": "1.0.8",
     "url": "https://github.com/Shawminator/Day2eEditor/releases/download/Day2eEditor/Day2eEditor.zip",
-    "checksum": "sha256:05ba75a5e44acbd702d120417ae89e5e5f46acb0e15a208d45bfb7be4267af75"
+    "checksum": "sha256:ca37e6a343ede6169619a02b1cc4d9b5b9e8d505c99f0f035200e9667f0c4666"
   },
   "Core": {
-    "Version": "1.0.7",
+    "Version": "1.0.8",
     "Url": "https://github.com/Shawminator/Day2eEditor/releases/download/Day2eEditor/Core.dll",
-    "Checksum": "sha256:98f453863b4b4b072fcfe057148b5388ac979f5dbe89108d56ab927daa269545"
+    "Checksum": "sha256:b0834edfe23d0aeb8c17099f540edf01d25dda146862c1f1e9f798a587230198"
   },
   "CoreUI": {
-    "Version": "1.0.7",
+    "Version": "1.0.8",
     "Url": "https://github.com/Shawminator/Day2eEditor/releases/download/Day2eEditor/CoreUI.dll",
-    "Checksum": "sha256:f0d674dc79f51f92aee2e18234ebc80bd1279084fcee8cbb3be2251f1bcd6fbd"
+    "Checksum": "sha256:5e7f922fab43c0c9e690fc2911b12d0091fbf6601f6e8eba1b7452778a37598a"
   },
   "plugins": [
     {
       "name": "ProjectsPlugin",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "url": "https://github.com/Shawminator/Day2eEditor/releases/download/plugins/ProjectsPlugin.dll",
-      "checksum": "sha256:2377ef6c216f8fabade5bee762b604c970a6cb5a934e1f247b504c049cd91d21"
+      "checksum": "sha256:b187296d789b79135de0a2dad58ff7af9fe1d8b605517f13ba64d48def8d2e65"
     },
     {
       "name": "EconomyPlugin",
-      "version": "1.0.9",
+      "version": "1.0.10",
       "url": "https://github.com/Shawminator/Day2eEditor/releases/download/plugins/EconomyPlugin.dll",
-      "checksum": "sha256:57063eeacefcbaa44af928af59899a62d435bd05d9d006fe9c32cc554d8e3a8d"
+      "checksum": "sha256:ae8daed66df2a1f8269751703528ca71f9b43d738af42a61373fafc8074936aa"
     },
     {
       "name": "DayZFileManagerPlugin",
-      "version": "1.0.9",
+      "version": "1.0.10",
       "url": "https://github.com/Shawminator/Day2eEditor/releases/download/plugins/DayZFileManagerPlugin.dll",
-      "checksum": "sha256:12b2d0043b32b066fe4d6a50c432248c30bae723257f9ec5d05347addf371564"
+      "checksum": "sha256:394b2bb715f8a937b79bb2f10ae7d7abe0aea69a77081fed56ea8f1d150e2529"
     },
     {
       "name": "ExpansionPlugin",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "url": "https://github.com/Shawminator/Day2eEditor/releases/download/plugins/ExpansionPlugin.dll",
-      "checksum": "sha256:8a2defbe7691bd37088fadfef8134d2edf5151fa0d5e2b485135330dac762df9"
+      "checksum": "sha256:6b4c0db89ddbe2560981d329e4a49df71abb51509c35f5ef5d09c76257702379"
     }
   ],
   "mapaddons": [
