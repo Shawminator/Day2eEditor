@@ -23,9 +23,9 @@
     },
     {
       "name": "EconomyPlugin",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "url": "https://github.com/Shawminator/Day2eEditor/releases/download/plugins/EconomyPlugin.dll",
-      "checksum": "sha256:5d4963a9b856dc28e00ef3107ea896ab9ce30fe72d0418e77671b459d0d8350a"
+      "checksum": "sha256:57063eeacefcbaa44af928af59899a62d435bd05d9d006fe9c32cc554d8e3a8d"
     },
     {
       "name": "DayZFileManagerPlugin",
