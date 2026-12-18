@@ -12,11 +12,10 @@ namespace DayZFileManagerPlugin
     }
 
     // Shows the local and server copies of a file side by side, with the differing lines
-    // highlighted, and lets the user pick which copy is kept
-    public sealed class FileConflictForm : Form
+    // highlighted, and lets the user pick which copy is kept. Layout is in the designer file.
+    public partial class FileConflictForm : Form
     {
-        private static readonly Color BackDark = Color.FromArgb(30, 30, 30);
-        private static readonly Color PanelDark = Color.FromArgb(40, 40, 40);
+        // Colours used inside the comparison text (the controls' own colours are set in the designer)
         private static readonly Color TextLight = Color.Gainsboro;
         private static readonly Color ChangedBack = Color.FromArgb(95, 78, 20);
         private static readonly Color LocalOnlyBack = Color.FromArgb(28, 82, 45);
@@ -27,15 +26,18 @@ namespace DayZFileManagerPlugin
         // differing middle part is shown as one changed block instead
         private const long MaxDiffCells = 4_000_000;
 
-        private readonly RichTextBox _localBox;
-        private readonly RichTextBox _serverBox;
-        private readonly Label _summaryLabel;
-        private readonly Button _nextDiffButton;
         private readonly List<int> _diffStarts = new();
         private int _currentDiff = -1;
         private bool _syncingScroll;
+        private string _summaryText = string.Empty;
 
         public ConflictChoice Choice { get; private set; } = ConflictChoice.Skip;
+
+        // Used by the Visual Studio designer
+        public FileConflictForm()
+        {
+            InitializeComponent();
+        }
 
         public FileConflictForm(
             string displayName,
@@ -43,129 +45,45 @@ namespace DayZFileManagerPlugin
             string localPath,
             string serverCopyPath,
             DateTime serverModifiedUtc)
+            : this()
         {
-            Text = $"File conflict - {displayName}";
-            StartPosition = FormStartPosition.CenterParent;
-            Size = new Size(1300, 800);
-            MinimumSize = new Size(800, 450);
-            BackColor = BackDark;
-            ForeColor = TextLight;
-            ShowInTaskbar = false;
-            KeyPreview = true;
-
-            var reasonLabel = new Label
-            {
-                Dock = DockStyle.Top,
-                AutoSize = false,
-                Height = 48,
-                Padding = new Padding(8, 8, 8, 0),
-                Text = reason,
-                ForeColor = TextLight
-            };
-
             var localInfo = new FileInfo(localPath);
             var serverInfo = new FileInfo(serverCopyPath);
 
-            _localBox = CreateTextBox();
-            _serverBox = CreateTextBox();
+            Text = $"File conflict - {displayName}";
+            reasonLabel.Text = reason;
+            localHeaderLabel.Text =
+                $"Your copy (waiting to upload)  -  saved {localInfo.LastWriteTime:yyyy-MM-dd HH:mm:ss}  -  {FormatSize(localInfo.Length)}";
+            serverHeaderLabel.Text =
+                $"Server copy  -  changed {serverModifiedUtc.ToLocalTime():yyyy-MM-dd HH:mm:ss}  -  {FormatSize(serverInfo.Length)}";
 
-            var columns = new TableLayoutPanel
-            {
-                Dock = DockStyle.Fill,
-                ColumnCount = 2,
-                RowCount = 2,
-                Padding = new Padding(6, 0, 6, 0)
-            };
-            columns.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 50));
-            columns.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 50));
-            columns.RowStyles.Add(new RowStyle(SizeType.Absolute, 26));
-            columns.RowStyles.Add(new RowStyle(SizeType.Percent, 100));
-            columns.Controls.Add(CreateHeader(
-                $"Your copy (waiting to upload)  -  saved {localInfo.LastWriteTime:yyyy-MM-dd HH:mm:ss}  -  {FormatSize(localInfo.Length)}",
-                LocalOnlyBack), 0, 0);
-            columns.Controls.Add(CreateHeader(
-                $"Server copy  -  changed {serverModifiedUtc.ToLocalTime():yyyy-MM-dd HH:mm:ss}  -  {FormatSize(serverInfo.Length)}",
-                ServerOnlyBack), 1, 0);
-            columns.Controls.Add(_localBox, 0, 1);
-            columns.Controls.Add(_serverBox, 1, 1);
-
-            _summaryLabel = new Label
-            {
-                AutoSize = true,
-                Margin = new Padding(10, 9, 10, 0),
-                ForeColor = TextLight
-            };
-
-            _nextDiffButton = CreateButton("Next difference (F3)", (_, _) => GoToNextDifference());
-
-            var keepLocalButton = CreateButton("Keep my copy (upload it)", (_, _) => Finish(ConflictChoice.KeepLocal));
-            var useServerButton = CreateButton("Use the server copy (download it)", (_, _) => Finish(ConflictChoice.UseServer));
-            var skipButton = CreateButton("Skip this file", (_, _) => Finish(ConflictChoice.Skip));
-            var stopButton = CreateButton("Stop", (_, _) => Finish(ConflictChoice.CancelAll));
-
-            var leftButtons = new FlowLayoutPanel
-            {
-                Dock = DockStyle.Left,
-                AutoSize = true,
-                FlowDirection = FlowDirection.LeftToRight,
-                WrapContents = false
-            };
-            leftButtons.Controls.Add(_nextDiffButton);
-            leftButtons.Controls.Add(_summaryLabel);
-
-            var rightButtons = new FlowLayoutPanel
-            {
-                Dock = DockStyle.Right,
-                AutoSize = true,
-                FlowDirection = FlowDirection.LeftToRight,
-                WrapContents = false
-            };
-            rightButtons.Controls.Add(keepLocalButton);
-            rightButtons.Controls.Add(useServerButton);
-            rightButtons.Controls.Add(skipButton);
-            rightButtons.Controls.Add(stopButton);
-
-            var buttonBar = new Panel
-            {
-                Dock = DockStyle.Bottom,
-                Height = 46,
-                Padding = new Padding(6),
-                BackColor = PanelDark
-            };
-            buttonBar.Controls.Add(leftButtons);
-            buttonBar.Controls.Add(rightButtons);
-
-            var legend = new Label
-            {
-                Dock = DockStyle.Bottom,
-                Height = 22,
-                Padding = new Padding(8, 3, 8, 0),
-                Text = "Yellow: line differs    Green: only in your copy    Blue: only in the server copy    Grey: no matching line",
-                ForeColor = Color.DarkGray
-            };
-
-            Controls.Add(columns);
-            Controls.Add(legend);
-            Controls.Add(buttonBar);
-            Controls.Add(reasonLabel);
-
-            CancelButton = skipButton;
-
-            _localBox.VScroll += (_, _) => SyncScroll(_localBox, _serverBox);
-            _serverBox.VScroll += (_, _) => SyncScroll(_serverBox, _localBox);
-            _localBox.MouseWheel += (_, _) => SyncScroll(_localBox, _serverBox);
-            _serverBox.MouseWheel += (_, _) => SyncScroll(_serverBox, _localBox);
-            KeyDown += (_, e) =>
-            {
-                if (e.KeyCode == Keys.F3)
-                {
-                    GoToNextDifference();
-                    e.Handled = true;
-                }
-            };
+            // Not listed in the designer's events, so hooked up here
+            localRichTextBox.MouseWheel += localRichTextBox_VScroll;
+            serverRichTextBox.MouseWheel += serverRichTextBox_VScroll;
 
             LoadComparison(localPath, serverCopyPath);
-            Shown += (_, _) => GoToNextDifference();
+        }
+
+        // -----------------------------
+        // Event handlers
+        // -----------------------------
+
+        private void keepLocalButton_Click(object? sender, EventArgs e) => Finish(ConflictChoice.KeepLocal);
+        private void useServerButton_Click(object? sender, EventArgs e) => Finish(ConflictChoice.UseServer);
+        private void skipButton_Click(object? sender, EventArgs e) => Finish(ConflictChoice.Skip);
+        private void stopButton_Click(object? sender, EventArgs e) => Finish(ConflictChoice.CancelAll);
+        private void nextDiffButton_Click(object? sender, EventArgs e) => GoToNextDifference();
+        private void FileConflictForm_Shown(object? sender, EventArgs e) => GoToNextDifference();
+        private void localRichTextBox_VScroll(object? sender, EventArgs e) => SyncScroll(localRichTextBox, serverRichTextBox);
+        private void serverRichTextBox_VScroll(object? sender, EventArgs e) => SyncScroll(serverRichTextBox, localRichTextBox);
+
+        private void FileConflictForm_KeyDown(object? sender, KeyEventArgs e)
+        {
+            if (e.KeyCode == Keys.F3)
+            {
+                GoToNextDifference();
+                e.Handled = true;
+            }
         }
 
         private void Finish(ConflictChoice choice)
@@ -190,10 +108,10 @@ namespace DayZFileManagerPlugin
 
             if (LooksBinary(localBytes) || LooksBinary(serverBytes))
             {
-                _localBox.Text = "This file isn't text, so its contents can't be shown.";
-                _serverBox.Text = _localBox.Text;
-                _summaryLabel.Text = "Binary file: compare the dates and sizes above";
-                _nextDiffButton.Enabled = false;
+                localRichTextBox.Text = "This file isn't text, so its contents can't be shown.";
+                serverRichTextBox.Text = localRichTextBox.Text;
+                SetSummary("Binary file: compare the dates and sizes above");
+                nextDiffButton.Enabled = false;
                 return;
             }
 
@@ -213,18 +131,24 @@ namespace DayZFileManagerPlugin
                     _diffStarts.Add(i);
             }
 
-            _localBox.Rtf = BuildRtf(rows, local: true);
-            _serverBox.Rtf = BuildRtf(rows, local: false);
+            localRichTextBox.Rtf = BuildRtf(rows, local: true);
+            serverRichTextBox.Rtf = BuildRtf(rows, local: false);
 
             if (_diffStarts.Count == 0)
             {
-                _summaryLabel.Text = "The text is the same (only spacing or line endings differ)";
-                _nextDiffButton.Enabled = false;
+                SetSummary("The text is the same (only spacing or line endings differ)");
+                nextDiffButton.Enabled = false;
             }
             else
             {
-                _summaryLabel.Text = $"{changedLines} line(s) differ in {_diffStarts.Count} place(s)";
+                SetSummary($"{changedLines} line(s) differ in {_diffStarts.Count} place(s)");
             }
+        }
+
+        private void SetSummary(string text)
+        {
+            _summaryText = text;
+            summaryLabel.Text = text;
         }
 
         private static List<DiffRow> BuildRows(string[] a, string[] b)
@@ -428,9 +352,9 @@ namespace DayZFileManagerPlugin
             _currentDiff = (_currentDiff + 1) % _diffStarts.Count;
             int line = Math.Max(0, _diffStarts[_currentDiff] - 3);
 
-            ScrollToLine(_localBox, line);
-            ScrollToLine(_serverBox, line);
-            _summaryLabel.Text = _summaryLabel.Text.Split("  (")[0] + $"  (showing {_currentDiff + 1} of {_diffStarts.Count})";
+            ScrollToLine(localRichTextBox, line);
+            ScrollToLine(serverRichTextBox, line);
+            summaryLabel.Text = $"{_summaryText}  (showing {_currentDiff + 1} of {_diffStarts.Count})";
         }
 
         private static void ScrollToLine(RichTextBox box, int line)
@@ -461,57 +385,5 @@ namespace DayZFileManagerPlugin
 
         [DllImport("user32.dll")]
         private static extern IntPtr SendMessage(IntPtr hWnd, int msg, IntPtr wParam, IntPtr lParam);
-
-        // -----------------------------
-        // Control helpers
-        // -----------------------------
-
-        private static RichTextBox CreateTextBox()
-        {
-            return new RichTextBox
-            {
-                Dock = DockStyle.Fill,
-                ReadOnly = true,
-                WordWrap = false,
-                DetectUrls = false,
-                BorderStyle = BorderStyle.None,
-                BackColor = BackDark,
-                ForeColor = TextLight,
-                Font = new Font("Consolas", 9f),
-                ScrollBars = RichTextBoxScrollBars.ForcedBoth,
-                Margin = new Padding(3)
-            };
-        }
-
-        private static Label CreateHeader(string text, Color accent)
-        {
-            return new Label
-            {
-                Dock = DockStyle.Fill,
-                Text = text,
-                TextAlign = ContentAlignment.MiddleLeft,
-                BackColor = accent,
-                ForeColor = Color.White,
-                Padding = new Padding(6, 0, 0, 0),
-                Margin = new Padding(3, 3, 3, 0)
-            };
-        }
-
-        private static Button CreateButton(string text, EventHandler onClick)
-        {
-            var button = new Button
-            {
-                Text = text,
-                AutoSize = true,
-                FlatStyle = FlatStyle.Flat,
-                BackColor = Color.FromArgb(60, 63, 65),
-                ForeColor = TextLight,
-                Margin = new Padding(4, 2, 4, 2),
-                Height = 30
-            };
-            button.FlatAppearance.BorderColor = Color.FromArgb(90, 90, 90);
-            button.Click += onClick;
-            return button;
-        }
     }
 }
