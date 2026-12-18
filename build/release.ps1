@@ -21,6 +21,9 @@
       - The new version is the manifest's version with the last number raised by one,
         unless the .csproj already has a higher version: then that one is used, so a
         minor or major bump can be made by editing the .csproj.
+      - Every plugin in Plugins\<Name>\<Name>.csproj is published, except those in
+        $excludedPlugins below. A plugin not in Manifest.json yet is added to it on its
+        first release, with the version from its .csproj.
 #>
 param(
     [string]$OutDir = 'release-out',
@@ -37,8 +40,24 @@ Set-Location $root
 Add-Type -AssemblyName System.IO.Compression
 Add-Type -AssemblyName System.IO.Compression.FileSystem
 
-# Plugins published to users. CaparePlugin and TemplatePlugin are left out on purpose.
-$plugins = @('ProjectsPlugin', 'EconomyPlugin', 'DayZFileManagerPlugin', 'ExpansionPlugin')
+# Plugins in the Plugins folder that are NOT published to users.
+$excludedPlugins = @('CaparePlugin')
+
+# Where plugin DLLs are downloaded from (the "plugins" release).
+$pluginsReleaseUrl = 'https://github.com/Shawminator/Day2eEditor/releases/download/plugins/'
+
+$solutionText = [IO.File]::ReadAllText((Join-Path $root 'Day2eEditor.sln'))
+$plugins = @()
+foreach ($dir in Get-ChildItem (Join-Path $root 'Plugins') -Directory | Sort-Object Name) {
+    $name = $dir.Name
+    if ($excludedPlugins -contains $name) { continue }
+    if (-not (Test-Path (Join-Path $dir.FullName "$name.csproj"))) { continue }
+    if (-not $solutionText.Contains("Plugins\$name\$name.csproj")) {
+        Write-Warning "$name is not in Day2eEditor.sln, so it isn't built or published. Add it to the solution."
+        continue
+    }
+    $plugins += $name
+}
 
 $components = @(
     @{ Key = 'Core';    Folders = @('Core');                   Project = 'Core\Core.csproj';               Anchor = '"Core"\s*:\s*\{';    Tag = 'Day2eEditor' }
@@ -46,7 +65,7 @@ $components = @(
     @{ Key = 'MainApp'; Folders = @('Day2eEditor', 'Updater'); Project = 'Day2eEditor\Day2eEditor.csproj'; Anchor = '"mainApp"\s*:\s*\{'; Tag = 'Day2eEditor' }
 )
 foreach ($p in $plugins) {
-    $components += @{ Key = $p; Folders = @($p); Project = "$p\$p.csproj"; Anchor = "`"name`"\s*:\s*`"$p`""; Tag = 'plugins' }
+    $components += @{ Key = $p; Folders = @("Plugins/$p"); Project = "Plugins\$p\$p.csproj"; Anchor = "`"name`"\s*:\s*`"$p`""; Tag = 'plugins' }
 }
 
 function Invoke-Git {
@@ -113,6 +132,32 @@ function Set-ManifestValue([string]$text, [string]$anchor, [string]$name, [strin
     return $text.Substring(0, $b.Start) + $block + $text.Substring($b.Start + $b.Length)
 }
 
+function Test-ManifestEntry([string]$text, [string]$anchor) {
+    return [regex]::IsMatch($text, $anchor)
+}
+
+# Adds an empty entry for a new plugin at the end of the "plugins" list; the version and
+# checksum are filled in later like any other entry.
+function Add-ManifestPlugin([string]$text, [string]$name) {
+    $nl = if ($text.Contains("`r`n")) { "`r`n" } else { "`n" }
+    $list = [regex]::Match($text, '"plugins"\s*:\s*\[', 'IgnoreCase')
+    if (-not $list.Success) { throw 'Manifest.json has no "plugins" list' }
+    $close = $text.IndexOf(']', $list.Index)
+    $lastEntry = $text.LastIndexOf('}', $close)
+    $entry = '    {' + $nl +
+             "      `"name`": `"$name`"," + $nl +
+             '      "version": "0.0.0",' + $nl +
+             "      `"url`": `"$pluginsReleaseUrl$name.dll`"," + $nl +
+             '      "checksum": ""' + $nl +
+             '    }'
+    if ($lastEntry -gt $list.Index) {
+        # After the last plugin entry.
+        return $text.Substring(0, $lastEntry + 1) + ',' + $nl + $entry + $text.Substring($lastEntry + 1)
+    }
+    # Empty list.
+    return $text.Substring(0, $close).TrimEnd() + $nl + $entry + $nl + '  ' + $text.Substring($close)
+}
+
 function Get-ProjectVersion([string]$text) {
     $m = [regex]::Match($text, '<AssemblyVersion>([^<]*)</AssemblyVersion>')
     if (-not $m.Success) { throw 'no <AssemblyVersion> in project' }
@@ -166,8 +211,13 @@ elseif ($release['CoreUI']) {
     $release['MainApp'] = $true
     foreach ($p in $plugins) { $release[$p] = $true }
 }
+# A plugin that was never published goes out even if it didn't change.
+$manifestText = [IO.File]::ReadAllText((Join-Path $root 'Manifest.json'))
+foreach ($c in $components) {
+    if ($c.Tag -eq 'plugins' -and -not (Test-ManifestEntry $manifestText $c.Anchor)) { $release[$c.Key] = $true }
+}
 
-$selected = @($components | Where-Object { $release[$_.Key] })
+$selected =@($components | Where-Object { $release[$_.Key] })
 if ($selected.Count -eq 0) {
     Write-Host 'Nothing to release.'
     Set-Output 'released' 'false'
@@ -182,10 +232,18 @@ $versions = @{}
 foreach ($c in $selected) {
     $projPath = Join-Path $root $c.Project
     $proj = Read-Text $projPath
-    $current = ConvertTo-Version (Get-ManifestValue $manifest.Text $c.Anchor 'version')
     $inProject = ConvertTo-Version (Get-ProjectVersion $proj.Text)
-    if ($inProject -gt $current) { $next = $inProject }
-    else { $next = New-Object Version $current.Major, $current.Minor, ($current.Build + 1) }
+    if ($c.Tag -eq 'plugins' -and -not (Test-ManifestEntry $manifest.Text $c.Anchor)) {
+        # A new plugin: add it to the manifest and release it at its .csproj version.
+        $manifest.Text = Add-ManifestPlugin $manifest.Text $c.Key
+        $current = $null
+        $next = $inProject
+    }
+    else {
+        $current = ConvertTo-Version (Get-ManifestValue $manifest.Text $c.Anchor 'version')
+        if ($inProject -gt $current) { $next = $inProject }
+        else { $next = New-Object Version $current.Major, $current.Minor, ($current.Build + 1) }
+    }
     $v = Format-Version $next
     $versions[$c.Key] = $v
 
@@ -194,7 +252,8 @@ foreach ($c in $selected) {
         $text = [regex]::Replace($text, "<$tag>[^<]*</$tag>", "<$tag>$v</$tag>")
     }
     Write-Text $projPath $text $proj.Bom
-    Write-Host ("  {0,-22} {1} -> {2}" -f $c.Key, (Format-Version $current), $v)
+    $from = if ($current) { Format-Version $current } else { 'new' }
+    Write-Host ("  {0,-22} {1} -> {2}" -f $c.Key, $from, $v)
 }
 
 # ---- Build --------------------------------------------------------------------------

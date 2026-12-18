@@ -5,7 +5,7 @@ VisualStudioVersion = 17.14.37027.9 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Day2eEditor", "Day2eEditor\Day2eEditor.csproj", "{DC5FC326-989B-41A6-85AF-BC4E51BEBB8E}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProjectsPlugin", "ProjectsPlugin\ProjectsPlugin.csproj", "{6B535B7E-5926-46C8-80DC-6FEF4A965F80}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProjectsPlugin", "Plugins\ProjectsPlugin\ProjectsPlugin.csproj", "{6B535B7E-5926-46C8-80DC-6FEF4A965F80}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
 	ProjectSection(SolutionItems) = preProject
@@ -20,19 +20,19 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Updater", "Updater\Updater.
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Core", "Core\Core.csproj", "{79861B3C-DAB8-41A1-9243-A8E9CFA389C6}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ChecksumGenerator", "ChecksumGenerator\ChecksumGenerator.csproj", "{5FDBCC45-E6AC-4850-B2FD-158721FA8F8A}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ChecksumGenerator", "Tools\ChecksumGenerator\ChecksumGenerator.csproj", "{5FDBCC45-E6AC-4850-B2FD-158721FA8F8A}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EconomyPlugin", "EconomyPlugin\EconomyPlugin.csproj", "{E00818F0-3C64-4B37-B54E-43D21D42BC75}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EconomyPlugin", "Plugins\EconomyPlugin\EconomyPlugin.csproj", "{E00818F0-3C64-4B37-B54E-43D21D42BC75}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CoreUI", "CoreUI\CoreUI.csproj", "{5BE486B5-CCBD-40FD-B43D-0D953378A8C1}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExpansionPlugin", "ExpansionPlugin\ExpansionPlugin.csproj", "{3F2482DB-67E6-4E1B-9DF4-EE4B431C92D8}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExpansionPlugin", "Plugins\ExpansionPlugin\ExpansionPlugin.csproj", "{3F2482DB-67E6-4E1B-9DF4-EE4B431C92D8}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DayZFileManagerPlugin", "DayZFileManagerPlugin\DayZFileManagerPlugin.csproj", "{0AC8D2D0-B61D-4242-922F-B359F3F32B90}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DayZFileManagerPlugin", "Plugins\DayZFileManagerPlugin\DayZFileManagerPlugin.csproj", "{0AC8D2D0-B61D-4242-922F-B359F3F32B90}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TemplatePlugin", "TemplatePlugin\TemplatePlugin.csproj", "{AC6568E9-2FEA-6D5D-8098-5D61B99300B5}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TemplatePlugin", "Templates\TemplatePlugin\TemplatePlugin.csproj", "{AC6568E9-2FEA-6D5D-8098-5D61B99300B5}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CaparePlugin", "CaparePlugin\CaparePlugin.csproj", "{F303A6B5-E6CA-41B9-AFA7-E68AD9BF0661}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CaparePlugin", "Plugins\CaparePlugin\CaparePlugin.csproj", "{F303A6B5-E6CA-41B9-AFA7-E68AD9BF0661}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

@@ -6,9 +6,9 @@
     <Nullable>enable</Nullable>
     <UseWindowsForms>true</UseWindowsForms>
     <ImplicitUsings>enable</ImplicitUsings>
-    <FileVersion>1.0.0</FileVersion>
-    <AssemblyVersion>1.0.0</AssemblyVersion>
-    <ProductVersion>1.0.0</ProductVersion>
+    <FileVersion>1.0.4</FileVersion>
+    <AssemblyVersion>1.0.4</AssemblyVersion>
+    <ProductVersion>1.0.4</ProductVersion>
   </PropertyGroup>
 
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
@@ -20,15 +20,14 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <EmbeddedResource Include="Capare.png" />
-    <EmbeddedResource Include="Defaults\CapareWorkBenchConfig.json" />
+    <EmbeddedResource Include="DayZFileManager.png" />
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\Core\Core.csproj">
+    <ProjectReference Include="..\..\Core\Core.csproj">
       <Private>false</Private>
     </ProjectReference>
-    <ProjectReference Include="..\CoreUI\CoreUI.csproj">
+    <ProjectReference Include="..\..\CoreUI\CoreUI.csproj">
       <Private>false</Private>
     </ProjectReference>
   </ItemGroup>
