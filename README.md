@@ -22,8 +22,12 @@ More detail on each is in the [wiki](https://github.com/Shawminator/Day2eEditor/
    if you don't have it.
 2. Download `Day2eEditor.zip` from the
    [Day2eEditor release](https://github.com/Shawminator/Day2eEditor/releases/tag/Day2eEditor).
-3. Extract it to a folder you can write to, for example `Documents\Day2eEditor`. Avoid
-   `Program Files`: the editor updates itself and keeps its data next to the exe.
+3. Extract it to a plain folder of its own, for example `C:\Day2eEditor`. The editor
+   updates itself and keeps its data next to the exe, so avoid:
+   - `Program Files`: Windows blocks writing there.
+   - Folders synced by OneDrive, which often include `Documents` and `Desktop`. Syncing
+     locks files while the editor replaces them, and can create duplicate copies of
+     your data. Keep your project folders out of OneDrive too.
 4. Run `Day2eEditor.exe`.
 
 On first start the editor downloads the Project Manager, DayZ File Manager and Economy
