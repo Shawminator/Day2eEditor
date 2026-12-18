@@ -35,9 +35,9 @@
     },
     {
       "name": "ExpansionPlugin",
-      "version": "1.0.10",
+      "version": "1.0.11",
       "url": "https://github.com/Shawminator/Day2eEditor/releases/download/plugins/ExpansionPlugin.dll",
-      "checksum": "sha256:66b03b815323f0ea0afd6a6bf8227a6861f10025e1a9f0e4e4dc50e98c521b8e"
+      "checksum": "sha256:306a1208d89cafd5c70b119dddf3a66e0d904b8c289ebdb24d7557ad631f4731"
     }
   ],
   "mapaddons": [
