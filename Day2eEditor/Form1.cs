@@ -100,9 +100,20 @@ namespace Day2eEditor
             if (settings != null)
             {
                 this.StartPosition = FormStartPosition.Manual;
-                this.WindowState = settings.FormState;
-                this.Location = settings.FormLocation;
-                this.Size = settings.FormSize;
+                // Never start minimised, and only use the saved position if it is still on a screen
+                this.WindowState = settings.FormState == FormWindowState.Minimized ? FormWindowState.Normal : settings.FormState;
+                var savedBounds = new Rectangle(settings.FormLocation, settings.FormSize);
+                if (settings.FormSize.Width > 0 && settings.FormSize.Height > 0 &&
+                    Screen.AllScreens.Any(s => s.WorkingArea.IntersectsWith(savedBounds)))
+                {
+                    this.Location = settings.FormLocation;
+                    this.Size = settings.FormSize;
+                }
+                else
+                {
+                    // The start position has already been applied by the time Load runs
+                    CenterToScreen();
+                }
                 ShowConsoleCB.Checked = settings.ShowConsole;
             }
         }

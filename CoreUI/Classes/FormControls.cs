@@ -12,8 +12,17 @@ namespace Day2eEditor
             if (!File.Exists(SettingsPath))
                 return null;
 
-            var json = File.ReadAllText(SettingsPath);
-            return JsonSerializer.Deserialize<AppSettings>(json) ?? new AppSettings();
+            try
+            {
+                var json = File.ReadAllText(SettingsPath);
+                return JsonSerializer.Deserialize<AppSettings>(json) ?? new AppSettings();
+            }
+            catch (Exception ex)
+            {
+                // A damaged settings file only loses the window position, it shouldn't stop the editor starting
+                Console.WriteLine($"[Settings] Could not read {SettingsPath}, using defaults: {ex.Message}");
+                return null;
+            }
         }
 
         public static void Save(AppSettings settings)
@@ -116,7 +125,8 @@ namespace Day2eEditor
         {
             if (mouseDown && F.WindowState == FormWindowState.Normal)
             {
-                F.Size = new Size(LastSize.Width + e.X, LastSize.Height + e.Y);
+                // The corner moves with the form, so the distance from where it was grabbed is how far to grow
+                F.Size = new Size(LastSize.Width + e.X - LastMousePositon.X, LastSize.Height + e.Y - LastMousePositon.Y);
                 LastSize = F.Size;
             }
             F.Update();

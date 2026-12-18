@@ -110,6 +110,16 @@ namespace Day2eEditor
             _panOffset = new PointF(0, 0);
             Invalidate();
         }
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing)
+            {
+                _clickTimer.Stop();
+                _clickTimer.Tick -= ClickTimer_Tick;
+                _clickTimer.Dispose();
+            }
+            base.Dispose(disposing);
+        }
         public void ClearMap()
         {
             if (_image != null)

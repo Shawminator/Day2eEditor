@@ -1209,10 +1209,13 @@ namespace Day2eEditor
 
         public void RemoveUsage(Usage u)
         {
-            if (Usages == null)
+            if (Usages == null || u == null)
                 return;
 
-            var usageToRemove = Usages.FirstOrDefault(x => x.Name == u.Name);
+            // A user usage has no Name, so match on User for those, otherwise the first user usage would be removed
+            var usageToRemove = string.IsNullOrEmpty(u.Name)
+                ? Usages.FirstOrDefault(x => string.IsNullOrEmpty(x.Name) && x.User == u.User)
+                : Usages.FirstOrDefault(x => x.Name == u.Name);
             if (usageToRemove != null)
                 Usages.Remove(usageToRemove);
         }

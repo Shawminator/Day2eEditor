@@ -20,7 +20,8 @@ namespace Day2eEditor
         const uint SWP_NOSIZE = 0x0001;
         const uint SWP_NOZORDER = 0x0004;
 
-        public static DialogResult Show(string text, string caption)
+        // Caption first, the way every caller passes it
+        public static DialogResult Show(string caption, string text)
         {
             Point pos = Cursor.Position;
 

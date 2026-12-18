@@ -47,9 +47,20 @@ namespace Day2eEditor
         {
             listView1.Items.Clear();
 
+            CurrentRemoteDirectory = "/";
             var ftp = AppServices.GetRequired<IFileTransferService>();
 
-            var items = ftp.ListDirectory(AppServices.GetRequired<ProjectManager>().CurrentProject.ServerSettings,"/");
+            List<RemoteItem> items;
+            try
+            {
+                items = ftp.ListDirectory(AppServices.GetRequired<ProjectManager>().CurrentProject.ServerSettings, "/");
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Could not list the server's folders:\n\n{ex.Message}", "Remote Browser", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                BeginInvoke(new Action(Close));
+                return;
+            }
 
             foreach (var item in items.OrderByDescending(x => x.IsDirectory))
             {
@@ -165,6 +176,17 @@ namespace Day2eEditor
         private void darkTextBox2_TextChanged(object sender, EventArgs e)
         {
             MpMissionDirectory = darkTextBox2.Text;
+        }
+        protected override void OnFormClosing(FormClosingEventArgs e)
+        {
+            // Continue without a folder would save an empty server root to the project
+            if (DialogResult == DialogResult.OK && string.IsNullOrWhiteSpace(MpMissionDirectory))
+            {
+                MessageBox.Show("Pick the server root folder first: open it in the list, then press +.", "Remote Browser", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                DialogResult = DialogResult.None;
+                e.Cancel = true;
+            }
+            base.OnFormClosing(e);
         }
     }
 }

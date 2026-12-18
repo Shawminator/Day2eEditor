@@ -501,7 +501,8 @@ namespace EconomyPlugin
         }
         private void button4_Click(object sender, EventArgs e)
         {
-            Usage u = listBox1.SelectedItem as Usage;
+            if (listBox1.SelectedItem is not Usage u)
+                return;
             foreach (TypeEntry typeentry in _entries)
             {
 
@@ -511,7 +512,8 @@ namespace EconomyPlugin
         }
         private void button3_Click(object sender, EventArgs e)
         {
-            listsTag t = comboBox4.SelectedItem as listsTag;
+            if (comboBox4.SelectedItem is not listsTag t)
+                return;
             foreach (TypeEntry typeentry in _entries)
             {
 
@@ -521,7 +523,8 @@ namespace EconomyPlugin
         }
         private void button2_Click(object sender, EventArgs e)
         {
-            Tag t = listBox2.SelectedItem as Tag;
+            if (listBox2.SelectedItem is not Tag t)
+                return;
             foreach (TypeEntry typeentry in _entries)
             {
 

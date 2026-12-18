@@ -23,6 +23,12 @@ namespace Day2eEditor
 
         private bool m_allowMultiForBatch = false;
 
+        // Multi select is only for these node types, and only while SetMultiselect is on
+        private bool CanStartMultiSelect(TreeNode node)
+        {
+            return this.m_CanMultiSelect && (node.Tag is TypeEntry || node.Tag is mapGroup || node.Tag is randompresetsItem);
+        }
+
         protected override void OnAfterLabelEdit(NodeLabelEditEventArgs e)
         {
             if (e.Label != null) // if the user cancelled the edit this event is still raised, just with a null label
@@ -245,6 +251,12 @@ namespace Day2eEditor
         {
             get
             {
+                // Drop nodes that have since been removed from the tree (deleted or the tree rebuilt)
+                for (int i = this.m_coll.Count - 1; i >= 0; i--)
+                {
+                    if (this.m_coll[i] is not TreeNode node || node.TreeView != this)
+                        this.m_coll.RemoveAt(i);
+                }
                 return this.m_coll;
             }
             set
@@ -279,7 +291,7 @@ namespace Day2eEditor
                 this.m_lastNode = e.Node;
 
                 // allow multi for this batch only if the first node is a TypeEntry
-                this.m_allowMultiForBatch = (e.Node.Tag is TypeEntry)||(e.Node.Tag is mapGroup) || (e.Node.Tag is randompresetsItem);
+                this.m_allowMultiForBatch = CanStartMultiSelect(e.Node);
 
                 // let OnAfterSelect run normally (it will add the node as single select)
                 return;
@@ -290,7 +302,7 @@ namespace Day2eEditor
             if (this.m_firstNode == null)
             {
                 this.m_firstNode = e.Node;
-                this.m_allowMultiForBatch = (e.Node.Tag is TypeEntry)||(e.Node.Tag is mapGroup)||(e.Node.Tag is randompresetsItem);
+                this.m_allowMultiForBatch = CanStartMultiSelect(e.Node);
             }
 
             // If the current batch does NOT allow multi select, treat this click as a single-select

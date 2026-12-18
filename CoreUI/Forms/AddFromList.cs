@@ -57,12 +57,17 @@ namespace Day2eEditor
             );
         }
 
+        protected override void OnShown(EventArgs e)
+        {
+            base.OnShown(e);
+            // Binding the list selects its first item; start with nothing picked so OK only adds what was chosen
+            listBox1.ClearSelected();
+        }
         #region ListBox Drawing
         private void listBox_DrawItem(object sender, DrawItemEventArgs e)
         {
             if (e.Index < 0) return;
             ListBox lb = sender as ListBox;
-            if (lb.SelectedItem == null) return;
             e.DrawBackground();
             Brush myBrush = Brushes.Black;
             if ((e.State & DrawItemState.Selected) == DrawItemState.Selected)

@@ -64,7 +64,6 @@ namespace Day2eEditor
         {
             if (e.Index < 0) return;
             ListBox lb = sender as ListBox;
-            if (lb.SelectedItem == null) return;
             e.DrawBackground();
             Brush myBrush = Brushes.Black;
             if ((e.State & DrawItemState.Selected) == DrawItemState.Selected)
@@ -134,26 +133,35 @@ namespace Day2eEditor
 
             if (tabControl1.SelectedIndex == 0)
             {
+                // Collected first so a category and items inside it can be selected together without adding them twice
+                var names = new List<string>();
                 foreach (TreeNode tn in treeViewMS1.SelectedNodes)
-                    AddItemFromNode(tn);
+                    CollectNames(tn, names);
+                foreach (string name in names.Distinct())
+                    AddItemByName(name);
             }
             else if (tabControl1.SelectedIndex == 1)
             {
                 foreach (string line in richTextBox1.Lines)
-                    AddItemByName(line);
+                {
+                    string name = line.Trim();
+                    if (name.Length > 0)
+                        AddItemByName(name);
+                }
             }
         }
 
-        private void AddItemFromNode(TreeNode tn)
+        private static void CollectNames(TreeNode tn, List<string> names)
         {
-            if (tn.Tag is string)
+            if (tn.Tag is TypeEntry type)
             {
-                foreach (TreeNode child in tn.Nodes)
-                    AddItemFromNode(child);
+                names.Add(type.Name);
             }
-            else if (tn.Tag is TypeEntry type)
+            else
             {
-                AddItemByName(type.Name);
+                // A types file or category node: everything under it
+                foreach (TreeNode child in tn.Nodes)
+                    CollectNames(child, names);
             }
         }
 

@@ -90,41 +90,44 @@ namespace Day2eEditor
             {
                 if (label1.Text == "Add New Event File")
                 {
-                    EventsFile newevents = new EventsFile(openfile.FileName);
-                    _eentries = newevents.Data.@event;
+                    string loadError = null;
+                    events loaded = AppServices.GetRequired<FileService>().LoadOrCreateXml(
+                        openfile.FileName,
+                        createNew: () => new events { @event = new BindingList<eventsEvent>() },
+                        onError: ex => loadError = $"{ex.Message}\n{ex.InnerException?.Message}",
+                        configName: "events"
+                    );
+                    if (loadError != null)
+                    {
+                        ShowImportError(openfile.FileName, loadError, "Events");
+                        return;
+                    }
+                    _eentries = loaded.@event ?? new BindingList<eventsEvent>();
                     textBox1.Text = Path.GetFileNameWithoutExtension(openfile.FileName);
-                    MessageBoxAtCursor.Show("Events",$"{newevents.Data.@event.Count} evenmts loaded,\nplease import once you have set filename and directory");
+                    MessageBoxAtCursor.Show("Events", $"{_eentries.Count} events loaded,\nplease import once you have set filename and directory");
                 }
                 else if (label1.Text == "Add new Spawnable Types")
                 {
-                    var item = new CfgSpawnableTypesFile(openfile.FileName);
-
-                    item.Data = AppServices.GetRequired<FileService>().LoadOrCreateXml(
+                    string loadError = null;
+                    SpawnableTypes loaded = AppServices.GetRequired<FileService>().LoadOrCreateXml(
                         openfile.FileName,
-                        createNew: () => new SpawnableTypes
-                        {
-                            type = new BindingList<SpawnableType>()
-                        },
-                        onError: ex =>
-                        {
-                            item.HasErrors = true;
-
-                            var message =
-                                $"Error in {Path.GetFileName(openfile.FileName)}\n{ex.Message}\n{ex.InnerException?.Message}";
-
-                            Console.WriteLine(message + "\n");
-                            item.Errors.Add(message);
-                        },
+                        createNew: () => new SpawnableTypes { type = new BindingList<SpawnableType>() },
+                        onError: ex => loadError = $"{ex.Message}\n{ex.InnerException?.Message}",
                         configName: "cfgspawnabletypes"
                     );
-
-                    item.Data.type ??= new BindingList<SpawnableType>();
-                    _stentries = item.Data.type;
-
-
-                    MessageBoxAtCursor.Show("Spawnable Types",$"{_stentries.Count} spawnabletypes loaded,\nplease import once you have set filename and directory");
+                    if (loadError != null)
+                    {
+                        ShowImportError(openfile.FileName, loadError, "Spawnable Types");
+                        return;
+                    }
+                    _stentries = loaded.type ?? new BindingList<SpawnableType>();
+                    MessageBoxAtCursor.Show("Spawnable Types", $"{_stentries.Count} spawnabletypes loaded,\nplease import once you have set filename and directory");
                 }
             }
+        }
+        private static void ShowImportError(string fileName, string error, string title)
+        {
+            MessageBox.Show($"{Path.GetFileName(fileName)} could not be read, so nothing was imported.\n\n{error}", title, MessageBoxButtons.OK, MessageBoxIcon.Error);
         }
     }
 

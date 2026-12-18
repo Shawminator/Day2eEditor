@@ -265,7 +265,7 @@ namespace Day2eEditor
             if (_grid.Columns[e.ColumnIndex].Name == "Tags" && e.RowIndex >= 0)
             {
                 var entry = _grid.Rows[e.RowIndex].DataBoundItem as TypeEntry;
-                if (entry != null && entry.Usages != null)
+                if (entry != null && entry.Tags != null)
                 {
                     List<string> TagString = new();
                     foreach (Tag t in entry.Tags)
@@ -319,47 +319,26 @@ namespace Day2eEditor
             {
                 TypesFile newtypes = new TypesFile(openfile.FileName);
                 newtypes.Data = TypesConfig.LoadTypesXmlCustom(openfile.FileName, newtypes);
+                if (newtypes.HasErrors)
+                {
+                    MessageBox.Show($"{Path.GetFileName(openfile.FileName)} could not be read, so nothing was imported.\n\n{string.Join("\n", newtypes.Errors)}",
+                        "Import Types", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    return;
+                }
                 _entries = newtypes.Data.TypeList;
                 _grid.DataSource = _entries;
             }
         }
         private void button2_Click(object sender, EventArgs e)
         {
-            _entries.Clear();
             OpenFileDialog openfile = new OpenFileDialog();
             if (openfile.ShowDialog() == DialogResult.OK)
             {
-                string[] lines = File.ReadAllText(openfile.FileName).Split(new[] { "\r\n", "\n" }, StringSplitOptions.RemoveEmptyEntries);
-
-                foreach (string line in lines)
-                {
-                    _entries.Add(new TypeEntry()
-                    {
-                        Name = line,
-                        NameSpecified = true,
-                        Nominal = 10,
-                        NominalSpecified = true,
-                        Lifetime = 28800,
-                        LifetimeSpecified = true,
-                        Restock = 0,
-                        RestockSpecified = true,
-                        Min = 5,
-                        MinSpecified = true,
-                        QuantMin = -1,
-                        QuantMinSpecified = true,
-                        QuantMax = -1,
-                        QuantMaxSpecified = true,
-                        Cost = 100,
-                        CostSpecified = true,
-                        Flags = new Flags()
-                    });
-                }
+                ReplaceEntries(ReadPlainList(File.ReadAllText(openfile.FileName)));
             }
         }
         private void button3_Click(object sender, EventArgs e)
         {
-            _entries.Clear();
-
             string clipboardText = Clipboard.GetText()?.Trim();
 
             if (string.IsNullOrWhiteSpace(clipboardText))
@@ -367,14 +346,7 @@ namespace Day2eEditor
 
             try
             {
-                if (LooksLikeXml(clipboardText))
-                {
-                    LoadFromXmlOrFragment(clipboardText);
-                }
-                else
-                {
-                    LoadFromPlainList(clipboardText);
-                }
+                ReplaceEntries(LooksLikeXml(clipboardText) ? ReadXmlOrFragment(clipboardText) : ReadPlainList(clipboardText));
             }
             catch (Exception ex)
             {
@@ -389,17 +361,28 @@ namespace Day2eEditor
                    text.StartsWith("<types") ||
                    text.StartsWith("<type");
         }
-        private void LoadFromPlainList(string text)
+        // The list is only replaced once the new entries have been read, so a cancelled or failed import keeps it
+        private void ReplaceEntries(List<TypeEntry> entries)
         {
+            _entries.Clear();
+            foreach (TypeEntry entry in entries)
+                _entries.Add(entry);
+        }
+        private List<TypeEntry> ReadPlainList(string text)
+        {
+            var entries = new List<TypeEntry>();
             string[] lines = text.Split(
                 new[] { "\r\n", "\n" },
                 StringSplitOptions.RemoveEmptyEntries);
 
-            foreach (string line in lines)
+            foreach (string rawLine in lines)
             {
-                _entries.Add(new TypeEntry
+                string line = rawLine.Trim();
+                if (line.Length == 0)
+                    continue;
+                entries.Add(new TypeEntry
                 {
-                    Name = line.Trim(),
+                    Name = line,
                     NameSpecified = true,
 
                     Nominal = 10,
@@ -426,8 +409,9 @@ namespace Day2eEditor
                     Flags = new Flags()
                 });
             }
+            return entries;
         }
-        private void LoadFromXmlOrFragment(string xmlText)
+        private List<TypeEntry> ReadXmlOrFragment(string xmlText)
         {
             Types imported;
 
@@ -443,14 +427,7 @@ namespace Day2eEditor
                 imported = DeserializeTypes(wrapped);
             }
 
-            if (imported?.TypeList == null)
-                return;
-
-            foreach (var entry in imported.TypeList)
-            {
-                //FixSpecifiedFlags(entry);
-                _entries.Add(entry);
-            }
+            return imported?.TypeList?.ToList() ?? new List<TypeEntry>();
         }
 
         private Types DeserializeTypes(string xml)
@@ -497,7 +474,7 @@ namespace Day2eEditor
                 {
                     var entry = (TypeEntry)_grid.Rows[r].DataBoundItem;
                     var property = typeof(TypeEntry).GetProperty(_grid.Columns[c].DataPropertyName);
-                    rowData.Add(property.GetValue(entry));
+                    rowData.Add(CopyCellValue(property.GetValue(entry)));
                 }
                 _copiedCells.Add(rowData);
             }
@@ -547,10 +524,24 @@ namespace Day2eEditor
                     }
                 }
 
-                property.SetValue(entry, value);
+                property.SetValue(entry, CopyCellValue(value));
             }
 
             _grid.Refresh();
+        }
+        // Flags, category, tags, usages and values are objects, so each pasted cell gets its own copy.
+        // Otherwise the rows would share one object and editing one row would change them all.
+        private static object CopyCellValue(object value)
+        {
+            return value switch
+            {
+                Flags f => f.Clone(),
+                Category c => c.Clone(),
+                BindingList<Tag> tags => new BindingList<Tag>(tags.Select(x => x.Clone()).ToList()),
+                BindingList<Usage> usages => new BindingList<Usage>(usages.Select(x => x.Clone()).ToList()),
+                BindingList<Value> values => new BindingList<Value>(values.Select(x => x.Clone()).ToList()),
+                _ => value
+            };
         }
 
         private void textBox1_TextChanged(object sender, EventArgs e)
