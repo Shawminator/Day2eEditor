@@ -16,18 +16,18 @@ namespace ExpansionPlugin
         public ExpansionHardlineConfig(string path) : base(path)
         {
         }
-        public IEnumerable<string> Save()
+        public override IEnumerable<string> Save()
         {
-            if (IsDirty)
-            {
-                convertliststoDict();
-                convertreplisttodict();
-                AppServices.GetRequired<FileService>().SaveJson(_path, Data);
-                IsDirty = false;
-                return new[] { _path };
-            }
+            if (Data is null || !NeedToSave())
+                return Array.Empty<string>();
 
-            return Array.Empty<string>();
+            // The editor works on lists; the file stores dictionaries
+            convertliststoDict();
+            convertreplisttodict();
+            AppServices.GetRequired<FileService>().SaveJson(_path, Data);
+            ClonedData = CloneData(Data);
+            IsDirty = false;
+            return new[] { _path };
         }
         protected override ExpansionHardlineSettings CreateDefaultData()
         {

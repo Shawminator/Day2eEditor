@@ -45,7 +45,7 @@ namespace Day2eEditor
             }
         }
 
-        public IEnumerable<string> Save()
+        public override IEnumerable<string> Save()
         {
             if (Data is null)
                 return Array.Empty<string>();

@@ -47,7 +47,7 @@ namespace ExpansionPlugin
             }
 
         }
-        public virtual IEnumerable<string> Save()
+        public override IEnumerable<string> Save()
         {
             if (Data is null)
                 return Array.Empty<string>();
@@ -57,7 +57,7 @@ namespace ExpansionPlugin
                 IsDirty = false;
                 AppServices.GetRequired<FileService>().SaveJson(_path, Data, true, false);
                 ClonedData = CloneData(Data);
-                return new[] { Path.GetFileName(_path) };
+                return new[] { _path };
             }
 
             return Array.Empty<string>();
