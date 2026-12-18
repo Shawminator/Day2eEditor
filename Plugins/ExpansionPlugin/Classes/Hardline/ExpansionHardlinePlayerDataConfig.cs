@@ -89,12 +89,7 @@ namespace ExpansionPlugin
                 if (!AreEqual(item, baseline))
                 {
                     SaveItem(item);
-                    // Case-insensitive: on Windows a case-only rename is the same file, so deleting the "old" one would delete the new save
-                    if (!string.Equals(GetItemFilePath(_clonedItems[id]), GetItemFilePath(item), StringComparison.OrdinalIgnoreCase))
-                    {
-                        if (File.Exists(GetItemFilePath(_clonedItems[id])))
-                            File.Delete(GetItemFilePath(_clonedItems[id]));
-                    }
+                    RemoveRenamedFile(GetItemFilePath(_clonedItems[id]), GetItemFilePath(item), saved);
                     _clonedItems[id] = CloneItem(item);
                     saved.Add(fullfielName);
                 }

@@ -99,12 +99,7 @@ namespace Day2eEditor
                 if (!AreEqual(item, baseline))
                 {
                     SaveItem(item);
-                    // Case-insensitive: on Windows a case-only rename is the same file, so deleting the "old" one would delete the new save
-                    if (!string.Equals(GetItemFilePath(_clonedItems[id]), GetItemFilePath(item), StringComparison.OrdinalIgnoreCase))
-                    {
-                        if (File.Exists(GetItemFilePath(_clonedItems[id])))
-                            File.Delete(GetItemFilePath(_clonedItems[id]));
-                    }
+                    RemoveRenamedFile(GetItemFilePath(_clonedItems[id]), GetItemFilePath(item), saved);
                     _clonedItems[id] = CloneItem(item);
                     saved.Add(fullfielName);
                 }
@@ -150,8 +145,28 @@ namespace Day2eEditor
         protected virtual void OnAfterItemLoad(TItem item, string path) { }
         protected virtual void OnAfterLoadAll() { }
 
+        /// <summary>
+        /// After a renamed item is saved under its new name: deletes the file under the old name and
+        /// queues the old name for removal from the server, so the server doesn't keep both files.
+        /// </summary>
+        protected void RemoveRenamedFile(string oldPath, string newPath, List<string> saved)
+        {
+            // Case-insensitive: on Windows a case-only rename is the same file, so deleting the "old" one would delete the new save
+            if (string.IsNullOrWhiteSpace(oldPath) ||
+                string.Equals(oldPath, newPath, StringComparison.OrdinalIgnoreCase))
+                return;
+
+            if (File.Exists(oldPath))
+                File.Delete(oldPath);
+
+            saved.Add("File Remove " + oldPath);
+        }
+
         protected virtual void HandleItemError(string path, Exception ex)
         {
+            // Load errors can arrive here without an exception reaching Load() (the file service
+            // reports them and hands back a blank item), so flag the error here too.
+            HasErrors = true;
             var msg = $"Error in {Path.GetFileName(path)}: {ex.Message}";
             _errors.Add(msg);
             Console.WriteLine(msg);

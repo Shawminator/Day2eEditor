@@ -79,26 +79,26 @@ namespace ExpansionPlugin
             //Settings files in profiles
             _paths["AirdropSettings"] = Path.Combine(profilePath, "ExpansionMod", "settings", "AirdropSettings.json");
             _paths["AISettings"] = Path.Combine(profilePath, "ExpansionMod", "settings", "AISettings.json");
-            _paths["BookSettings"] = Path.Combine(profilePath, "Expansionmod", "settings", "BookSettings.json");
-            _paths["ChatSettings"] = Path.Combine(profilePath, "Expansionmod", "settings", "ChatSettings.json");
-            _paths["CoreSettings"] = Path.Combine(profilePath, "Expansionmod", "settings", "CoreSettings.json");
-            _paths["DamageSystemSettings"] = Path.Combine(profilePath, "Expansionmod", "settings", "DamageSystemSettings.json");
-            _paths["GarageSettings"] = Path.Combine(profilePath, "Expansionmod", "settings", "GarageSettings.json");
-            _paths["GeneralSettings"] = Path.Combine(profilePath, "Expansionmod", "settings", "GeneralSettings.json");
-            _paths["LogsSettings"] = Path.Combine(profilePath, "Expansionmod", "settings", "LogsSettings.json");
-            _paths["MissionSettings"] = Path.Combine(profilePath, "Expansionmod", "settings", "MissionSettings.json");
-            _paths["MonitoringSettings"] = Path.Combine(profilePath, "Expansionmod", "settings", "MonitoringSettings.json");
-            _paths["NameTagsSettings"] = Path.Combine(profilePath, "Expansionmod", "settings", "NameTagsSettings.json");
-            _paths["NotificationSchedulerSettings"] = Path.Combine(profilePath, "Expansionmod", "settings", "NotificationSchedulerSettings.json");
-            _paths["NotificationSettings"] = Path.Combine(profilePath, "Expansionmod", "settings", "NotificationSettings.json");
-            _paths["PartySettings"] = Path.Combine(profilePath, "Expansionmod", "settings", "PartySettings.json");
-            _paths["PersonalStorageNewSettings"] = Path.Combine(profilePath, "Expansionmod", "settings", "PersonalStorageNewSettings.json"); 
-            _paths["PlayerListSettings"] = Path.Combine(profilePath, "Expansionmod", "settings", "PlayerListSettings.json");
-            _paths["QuestSettings"] = Path.Combine(profilePath, "Expansionmod", "settings", "QuestSettings.json");
-            _paths["RaidSettings"] = Path.Combine(profilePath, "Expansionmod", "settings", "RaidSettings.json"); 
-            _paths["SocialMediaSettings"] = Path.Combine(profilePath, "Expansionmod", "settings", "SocialMediaSettings.json");
-            _paths["TerritorySettings"] = Path.Combine(profilePath, "Expansionmod", "settings", "TerritorySettings.json");
-            _paths["VehicleSettings"] = Path.Combine(profilePath, "Expansionmod", "settings", "VehicleSettings.json");
+            _paths["BookSettings"] = Path.Combine(profilePath, "ExpansionMod", "settings", "BookSettings.json");
+            _paths["ChatSettings"] = Path.Combine(profilePath, "ExpansionMod", "settings", "ChatSettings.json");
+            _paths["CoreSettings"] = Path.Combine(profilePath, "ExpansionMod", "settings", "CoreSettings.json");
+            _paths["DamageSystemSettings"] = Path.Combine(profilePath, "ExpansionMod", "settings", "DamageSystemSettings.json");
+            _paths["GarageSettings"] = Path.Combine(profilePath, "ExpansionMod", "settings", "GarageSettings.json");
+            _paths["GeneralSettings"] = Path.Combine(profilePath, "ExpansionMod", "settings", "GeneralSettings.json");
+            _paths["LogsSettings"] = Path.Combine(profilePath, "ExpansionMod", "settings", "LogsSettings.json");
+            _paths["MissionSettings"] = Path.Combine(profilePath, "ExpansionMod", "settings", "MissionSettings.json");
+            _paths["MonitoringSettings"] = Path.Combine(profilePath, "ExpansionMod", "settings", "MonitoringSettings.json");
+            _paths["NameTagsSettings"] = Path.Combine(profilePath, "ExpansionMod", "settings", "NameTagsSettings.json");
+            _paths["NotificationSchedulerSettings"] = Path.Combine(profilePath, "ExpansionMod", "settings", "NotificationSchedulerSettings.json");
+            _paths["NotificationSettings"] = Path.Combine(profilePath, "ExpansionMod", "settings", "NotificationSettings.json");
+            _paths["PartySettings"] = Path.Combine(profilePath, "ExpansionMod", "settings", "PartySettings.json");
+            _paths["PersonalStorageNewSettings"] = Path.Combine(profilePath, "ExpansionMod", "settings", "PersonalStorageNewSettings.json"); 
+            _paths["PlayerListSettings"] = Path.Combine(profilePath, "ExpansionMod", "settings", "PlayerListSettings.json");
+            _paths["QuestSettings"] = Path.Combine(profilePath, "ExpansionMod", "settings", "QuestSettings.json");
+            _paths["RaidSettings"] = Path.Combine(profilePath, "ExpansionMod", "settings", "RaidSettings.json"); 
+            _paths["SocialMediaSettings"] = Path.Combine(profilePath, "ExpansionMod", "settings", "SocialMediaSettings.json");
+            _paths["TerritorySettings"] = Path.Combine(profilePath, "ExpansionMod", "settings", "TerritorySettings.json");
+            _paths["VehicleSettings"] = Path.Combine(profilePath, "ExpansionMod", "settings", "VehicleSettings.json");
 
             // settings files in missions files
             _paths["AILocationSettings"] = Path.Combine(basePath, "expansion", "settings", "AILocationSettings.json");
@@ -152,7 +152,6 @@ namespace ExpansionPlugin
             EnsureLoadoutExists(loadoutsPath, "ExpansionPlugin.Loadouts.Default", "TTSKOLoadout.json");
             EnsureLoadoutExists(loadoutsPath, "ExpansionPlugin.Loadouts.Default", "WestLoadout.json");
             EnsureLoadoutExists(loadoutsPath, "ExpansionPlugin.Loadouts.Default", "YeetBrigadeLoadout.json");
-            EnsureLoadoutExists(loadoutsPath, "ExpansionPlugin.Loadouts.Default", "BanditLoadout.json");
 
             EnsureLoadoutExists(loodropsPath, "ExpansionPlugin.Loadouts.Default", "Example.json");
         }
@@ -334,16 +333,19 @@ namespace ExpansionPlugin
             ExpansionMarketTraderMapsConfig = new ExpansionMarketTraderMapsConfig(_paths["MarketTraderNPCs"]);
             LoadConfigWithErrorReport("MarketTraderNPCs", ExpansionMarketTraderMapsConfig);
 
-            Save();
+            // Saves the fixes made while loading (version updates and so on). Skipped when a file failed
+            // to load: that file's entry holds blank defaults, and saving it would overwrite the real file.
+            if (HasErrors)
+                Console.WriteLine("\n[Expansion Manager] Files failed to load, so nothing was saved. Fix the errors above and reopen the Expansion Manager.");
+            else
+                Save();
         }
         private void LoadConfigWithErrorReport(string name, IConfigLoader config)
         {
-            if (config is IConfigLoader loader)
-            {
-                config.Load();
-            }
+            config.Load();
 
-            if (config.HasErrors)
+            // Check the error list as well as the flag: some load errors are recorded without setting it
+            if (config.HasErrors || config.Errors.Count > 0)
             {
                 HasErrors = true;
                 Errors.AddRange(config.Errors.Select(e => $"[{name}] {e}"));
