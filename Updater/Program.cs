@@ -63,7 +63,8 @@ class Updater
                 // Don't leave the user without an editor: report the problem, then restart it anyway.
                 // The zip is kept so the update can be retried.
                 Console.WriteLine($"Update failed: {ex.Message}");
-                Console.WriteLine("Some files may not have been updated. The editor will restart and try again next time.");
+                Console.WriteLine("Some files may not have been updated. The editor will restart; if it still reports the old version,");
+                Console.WriteLine("download the latest release from GitHub and copy it over the editor's folder.");
                 Console.WriteLine("Press any key to continue...");
                 Console.ReadKey();
             }

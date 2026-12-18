@@ -87,6 +87,10 @@ Wiki: separate clone at `..\Day2eEditor.wiki` (push it on its own).
 - `MessageBoxAtCursor.Show(caption, text)` takes the caption first, the way every caller
   already passed it (it used to be text first, so every box showed "Warning" as its message).
 - `TypeEntry.RemoveUsage` matches user usages on `User` (they have no `Name`).
+- Economy load errors at start-up show the error list but the editor still starts (the
+  Economy window refuses to open until fixed; File Manager / Projects are how it gets fixed).
+- Download all and the change check skip `storage_*` folders (server persistence) as well as
+  the logs/caches list in `FileTransferManager.ExcludedFolders`.
 - Capare classes follow the mod scripts in `I:\Dayz P Drive 130\Capare`. Checked against the
   2026-12-18 scripts: KeyCard settings are `AdminToolsEnabled` / `LogDoorOpens` (the old
   `DebugModeEnabled` / `AdminLoggingEnabled` are gone), and DeadSignal is config version 23 with

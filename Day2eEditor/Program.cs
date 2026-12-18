@@ -100,18 +100,17 @@ namespace Day2eEditor
                 economyManager.SetProject(projectManager.CurrentProject);
                 if (economyManager.HasErrors)
                 {
+                    // Show the problems but keep starting: the Economy window won't open until they are fixed,
+                    // and the File Manager / Projects windows are how they get fixed (re-download, switch project)
                     var errorForm = new ErrorDialog("EconomyManager Errors", economyManager.Errors)
                     {
                         StartPosition = FormStartPosition.CenterScreen
                     };
                     errorForm.ShowDialog();
-                    Application.Exit();
-                    return;
                 }
             }
+            // Visual styles and text rendering are already set by ApplicationConfiguration.Initialize()
             Application.SetHighDpiMode(HighDpiMode.PerMonitorV2);
-            Application.EnableVisualStyles();
-            Application.SetCompatibleTextRenderingDefault(false);
             Application.Run(new Form1(activeProject));
         }
     }

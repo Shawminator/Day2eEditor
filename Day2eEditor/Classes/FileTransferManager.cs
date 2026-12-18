@@ -169,38 +169,49 @@ namespace Day2eEditor
                     break;
             }
         }
+        // Folders and file types that are never downloaded or synced: logs, caches, tool storage,
+        // and the mission's storage_* persistence (player database and world .bin files). Those change
+        // all the time while the server runs, and uploading an old local copy would undo a wipe.
+        private static readonly string[] ExcludedFolders =
+        {
+            ".git",
+            "@GameLabsStorage",
+            "@Logging",
+            "BattlEye",
+            "CommunityOnlineTools",
+            "DataCache",
+            "EventManagerLog",
+            "PermissionsFramework",
+            "WebApiLog",
+            "backup",
+        };
+        private static readonly string[] ExcludedExtensions =
+        {
+            ".log",
+            ".adm",
+            ".rpt"
+        };
+        private static bool IsExcludedFolder(string name)
+        {
+            return ExcludedFolders.Contains(name, StringComparer.OrdinalIgnoreCase)
+                || name.StartsWith("storage_", StringComparison.OrdinalIgnoreCase);
+        }
+        private static bool IsExcludedFile(string name)
+        {
+            return ExcludedExtensions.Contains(Path.GetExtension(name), StringComparer.OrdinalIgnoreCase);
+        }
+        // checknewer is not used: a download always fetches every file
         public void DownloadDirectory(ProjectServerSettings settings, string remoteRoot, string localRoot, bool checknewer = false)
         {
-            string[] excludedFolders =
-            {
-                ".git",
-                "@GameLabsStorage",
-                "@Logging",
-                "BattlEye",
-                "CommunityOnlineTools",
-                "DataCache",
-                "EventManagerLog",
-                "PermissionsFramework",
-                "WebApiLog",
-                "backup",
-
-            };
-            string[] excludedExtensions =
-            {
-                ".log",
-                ".adm",
-                ".rpt"
-            };
-
             switch (settings.Protocol)
             {
                 case TransferProtocol.Sftp:
-                    DownloadDirectorySftp(settings, remoteRoot, localRoot, excludedExtensions, excludedFolders, checknewer);
+                    DownloadDirectorySftp(settings, remoteRoot, localRoot);
                     break;
 
                 case TransferProtocol.Ftp:
                 case TransferProtocol.Ftps:
-                    DownloadDirectoryFtp(settings, remoteRoot, localRoot, excludedExtensions, excludedFolders, checknewer);
+                    DownloadDirectoryFtp(settings, remoteRoot, localRoot);
                     break;
             }
         }
@@ -220,33 +231,13 @@ namespace Day2eEditor
         }
         public List<SyncItem> CheckForChanges(ProjectServerSettings settings, string remoteRoot, string localRoot)
         {
-            string[] excludedFolders =
-               {
-                    ".git",
-                    "@GameLabsStorage",
-                    "@Logging",
-                    "BattlEye",
-                    "CommunityOnlineTools",
-                    "DataCache",
-                    "EventManagerLog",
-                    "PermissionsFramework",
-                    "WebApiLog",
-                    "backup"
-                };
-
-            string[] excludedExtensions =
-            {
-                ".log",
-                ".adm",
-                ".rpt"
-            };
-
             var localFiles = GetLocalFiles(localRoot)
-                .Where(x => !IsExcluded(x.Key, excludedFolders, excludedExtensions))
+                .Where(x => !IsExcluded(x.Key))
                 .ToDictionary(x => x.Key, x => x.Value, StringComparer.OrdinalIgnoreCase);
 
+            // Excluded folders are skipped while listing, so they are never searched
             var remoteFiles = GetRemoteFiles(settings, remoteRoot)
-                .Where(x => !IsExcluded(x.Key, excludedFolders, excludedExtensions))
+                .Where(x => !IsExcluded(x.Key))
                 .ToDictionary(x => x.Key, x => x.Value, StringComparer.OrdinalIgnoreCase);
 
             var results = new List<SyncItem>();
@@ -325,27 +316,17 @@ namespace Day2eEditor
 
             return results;
         }
-        private bool IsExcluded(
-            string relativePath,
-            string[] excludedFolders,
-            string[] excludedExtensions)
+        private static bool IsExcluded(string relativePath)
         {
-            string ext = Path.GetExtension(relativePath);
-
-            if (excludedExtensions.Any(x =>
-                x.Equals(ext, StringComparison.OrdinalIgnoreCase)))
-            {
+            if (IsExcludedFile(relativePath))
                 return true;
-            }
 
             var parts = relativePath.Split(
                 new[] { '\\', '/' },
                 StringSplitOptions.RemoveEmptyEntries);
 
-            return parts.Any(part =>
-                excludedFolders.Contains(
-                    part,
-                    StringComparer.OrdinalIgnoreCase));
+            // The last part is the file name; only the folders above it are checked
+            return parts.Take(parts.Length - 1).Any(IsExcludedFolder);
         }
         private Dictionary<string, SingleFileInfo> GetLocalFiles(string root)
         {
@@ -366,29 +347,49 @@ namespace Day2eEditor
         {
             var files = new Dictionary<string, SingleFileInfo>(StringComparer.OrdinalIgnoreCase);
 
-            GetRemoteFilesRecursive(
-                settings,
-                remoteRoot,
-                remoteRoot,
-                files);
+            // One connection for the whole folder tree, rather than a new login for every folder
+            switch (settings.Protocol)
+            {
+                case TransferProtocol.Sftp:
+                    {
+                        using var client = CreateSftp(settings);
+                        client.Connect();
+                        GetRemoteFilesRecursive(remoteRoot, remoteRoot, files, path => client
+                            .ListDirectory(path)
+                            .Where(x => x.Name != "." && x.Name != "..")
+                            .Select(x => new RemoteItem { Name = x.Name, FullPath = x.FullName, IsDirectory = x.IsDirectory, Size = x.Attributes.Size, Modified = x.LastWriteTime }));
+                        client.Disconnect();
+                        break;
+                    }
+                case TransferProtocol.Ftp:
+                case TransferProtocol.Ftps:
+                    {
+                        using var client = CreateFtp(settings);
+                        client.Connect();
+                        GetRemoteFilesRecursive(remoteRoot, remoteRoot, files, path => client
+                            .GetListing(path.Replace("\\", "/"))
+                            .Where(x => x.Type == FtpObjectType.Directory || x.Type == FtpObjectType.File)
+                            .Select(x => new RemoteItem { Name = x.Name, FullPath = x.FullName, IsDirectory = x.Type == FtpObjectType.Directory, Size = x.Size, Modified = x.Modified }));
+                        client.Disconnect();
+                        break;
+                    }
+            }
 
             return files;
         }
-        private void GetRemoteFilesRecursive(
-            ProjectServerSettings settings,
+        private static void GetRemoteFilesRecursive(
             string rootPath,
             string currentPath,
-            Dictionary<string, SingleFileInfo> files)
+            Dictionary<string, SingleFileInfo> files,
+            Func<string, IEnumerable<RemoteItem>> list)
         {
-            foreach (var item in ListDirectory(settings, currentPath))
+            foreach (var item in list(currentPath).ToList())
             {
                 if (item.IsDirectory)
                 {
-                    GetRemoteFilesRecursive(
-                        settings,
-                        rootPath,
-                        item.FullPath,
-                        files);
+                    if (IsExcludedFolder(item.Name))
+                        continue;
+                    GetRemoteFilesRecursive(rootPath, item.FullPath, files, list);
                 }
                 else
                 {
@@ -542,17 +543,17 @@ namespace Day2eEditor
 
             client.Disconnect();
         }
-        private void DownloadDirectorySftp(ProjectServerSettings s, string remoteRoot, string localRoot, string[] excludedExtensions, string[] excludedFolders, bool checknewer)
+        private void DownloadDirectorySftp(ProjectServerSettings s, string remoteRoot, string localRoot)
         {
             using var client = CreateSftp(s);
 
             client.Connect();
 
-            DownloadSftpRecursive(client, remoteRoot, localRoot, excludedExtensions, excludedFolders);
+            DownloadSftpRecursive(client, remoteRoot, localRoot);
 
             client.Disconnect();
         }
-        private void DownloadSftpRecursive(SftpClient client, string remotePath, string localPath, string[] excludedExtensions, string[] excludedFolders)
+        private void DownloadSftpRecursive(SftpClient client, string remotePath, string localPath)
         {
             Directory.CreateDirectory(localPath);
 
@@ -567,20 +568,15 @@ namespace Day2eEditor
                 string name = item.Name;
                 if (item.IsDirectory)
                 {
-                    if (excludedFolders.Contains(
-                        name,
-                        StringComparer.OrdinalIgnoreCase))
+                    if (IsExcludedFolder(name))
                     {
                         continue;
                     }
-                    DownloadSftpRecursive(client, item.FullName, localFilePath, excludedExtensions, excludedFolders);
+                    DownloadSftpRecursive(client, item.FullName, localFilePath);
                 }
                 else
                 {
-                    string ext = Path.GetExtension(item.Name);
-
-                    if (excludedExtensions.Any(x =>
-                        x.Equals(ext, StringComparison.OrdinalIgnoreCase)))
+                    if (IsExcludedFile(item.Name))
                     {
                         continue;
                     }
@@ -765,17 +761,17 @@ namespace Day2eEditor
 
             client.Disconnect();
         }
-        private void DownloadDirectoryFtp(ProjectServerSettings s, string remoteRoot, string localRoot, string[] excludedExtensions, string[] excludedFolders, bool checknewer)
+        private void DownloadDirectoryFtp(ProjectServerSettings s, string remoteRoot, string localRoot)
         {
             using var client = CreateFtp(s);
 
             client.Connect();
 
-            DownloadFtpRecursive(client, remoteRoot, localRoot, excludedExtensions, excludedFolders);
+            DownloadFtpRecursive(client, remoteRoot, localRoot);
 
             client.Disconnect();
         }
-        private void DownloadFtpRecursive(FtpClient client, string remotePath, string localPath, string[] excludedExtensions, string[] excludedFolders)
+        private void DownloadFtpRecursive(FtpClient client, string remotePath, string localPath)
         {
             Directory.CreateDirectory(localPath);
 
@@ -787,27 +783,26 @@ namespace Day2eEditor
                 string name = item.Name;
                 if (item.Type == FtpObjectType.Directory)
                 {
-                    if (excludedFolders.Contains(
-                       name,
-                       StringComparer.OrdinalIgnoreCase))
+                    if (IsExcludedFolder(name))
                     {
                         continue;
                     }
-                    DownloadFtpRecursive(client, item.FullName, localFilePath, excludedExtensions, excludedFolders);
+                    DownloadFtpRecursive(client, item.FullName, localFilePath);
                 }
                 else if (item.Type == FtpObjectType.File)
                 {
-                    string ext = Path.GetExtension(item.Name);
-
-                    if (excludedExtensions.Any(x =>
-                        x.Equals(ext, StringComparison.OrdinalIgnoreCase)))
+                    if (IsExcludedFile(item.Name))
                     {
                         continue;
                     }
 
                     Console.WriteLine($"Downloading: {item.FullName}");
 
-                    client.DownloadFile(localFilePath, item.FullName);
+                    // Stop on a failed file, as SFTP does; otherwise "Download all" would replace the
+                    // local folders with a copy that is missing it
+                    var status = client.DownloadFile(localFilePath, item.FullName, FtpLocalExists.Overwrite);
+                    if (status == FtpStatus.Failed)
+                        throw new IOException($"Download of {item.FullName} failed.");
                     File.SetLastWriteTimeUtc(localFilePath, item.Modified.ToUniversalTime());
                 }
             }
@@ -825,12 +820,10 @@ namespace Day2eEditor
         }
         private void EnsureFtpDirectoryExists(FtpClient client, string remotePath)
         {
-            string? dir = Path.GetDirectoryName(remotePath);
-
-            if (string.IsNullOrWhiteSpace(dir))
+            // remotePath is already the folder the file goes in, so create it as it is (with any missing parents)
+            string dir = remotePath.Replace("\\", "/");
+            if (string.IsNullOrWhiteSpace(dir) || dir == "/")
                 return;
-
-            dir = dir.Replace("\\", "/");
 
             client.CreateDirectory(dir, true);
         }

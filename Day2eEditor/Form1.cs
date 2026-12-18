@@ -63,36 +63,6 @@ namespace Day2eEditor
         }
 
         public void SetStatusText(string text) => ChangeToolstrip = text;
-        void listBox_DrawItem(object sender, DrawItemEventArgs e)
-        {
-            if (e.Index < 0) return;
-
-            ListBox lb = sender as ListBox;
-
-            // Optional: Adjust horizontal scroll
-            var CurrentItemWidth = (int)this.CreateGraphics().MeasureString(
-                lb.Items[lb.Items.Count - 1].ToString(),
-                lb.Font,
-                TextRenderer.MeasureText(lb.Items[lb.Items.Count - 1].ToString(), new Font("Arial", 20.0F)).Width
-            ).Width;
-            lb.HorizontalExtent = CurrentItemWidth + 5;
-
-            // Always draw background the same — no highlight
-            e.Graphics.FillRectangle(new SolidBrush(SystemColors.ControlDarkDark), e.Bounds);
-
-            // Always use same text color
-            Brush textBrush = Brushes.White;
-
-            // Draw centered text
-            string itemText = lb.Items[e.Index].ToString();
-            SizeF textSize = e.Graphics.MeasureString(itemText, e.Font);
-            float x = e.Bounds.Left + (e.Bounds.Width - textSize.Width) / 2;
-            float y = e.Bounds.Top + (e.Bounds.Height - textSize.Height) / 2;
-            e.Graphics.DrawString(itemText, e.Font, textBrush, x, y);
-
-            // Skip focus rectangle to avoid drawing dotted outline
-            // e.DrawFocusRectangle(); // Commented out to remove any visual indication
-        }
         private void Form1_Load(object sender, EventArgs e)
         {
             var settings = SettingsManager.Load();
@@ -193,7 +163,9 @@ namespace Day2eEditor
                 }
                 catch (Exception ex)
                 {
-                    Debug.WriteLine($"Failed to load plugin from {dll}: {ex.Message}");
+                    // Console rather than Debug, so it shows in a release build
+                    var error = ex is ReflectionTypeLoadException rtle && rtle.LoaderExceptions.FirstOrDefault(x => x != null) is Exception first ? first : ex;
+                    Console.WriteLine($"[ERROR] Failed to load plugin {Path.GetFileName(dll)}: {error.Message}");
                 }
             }
 
@@ -228,6 +200,7 @@ namespace Day2eEditor
             }
 
             listView1.Items.Clear();
+            listView1.LargeImageList?.Dispose();
             listView1.LargeImageList = new ImageList();
             listView1.LargeImageList.ImageSize = new Size(150, 150);
             listView1.LargeImageList.TransparentColor = Color.Magenta;
@@ -359,7 +332,13 @@ namespace Day2eEditor
                         {
                             closeMdiChildren();
 
-
+                            // A window that refused to close (unsaved changes it couldn't save) stays open,
+                            // so don't open a second plugin on top of it
+                            if (MdiChildren.Length > 0)
+                            {
+                                MdiChildren[0].Activate();
+                                break;
+                            }
 
                             // Instantiate the plugin only when needed. A plugin that throws while
                             // opening must not take the whole editor down with it.
