@@ -37,8 +37,6 @@ Wiki: separate clone at `..\Day2eEditor.wiki` (push it on its own).
 | `build\` | `release.ps1` and its README |
 | `Manifest.json` | Versions and checksums the editor's updater reads. Written by the release, don't hand-edit (except map addons) |
 
-`DynamicWeatherPlugin\` at the root holds only a stale `obj\` folder. It isn't part of the solution.
-
 ## How the code fits together
 
 - Services: `AppServices.Register(...)` / `AppServices.GetRequired<T>()`.
@@ -73,6 +71,10 @@ Wiki: separate clone at `..\Day2eEditor.wiki` (push it on its own).
   The workflow then commits `Release: ... [skip ci]`.
 - To check a release: the run succeeds and the `sha256:` values in `Manifest.json` match the
   uploaded files.
+- `Manifest.json`'s `mainApp.runtime` is the .NET major version the release needs. If it's
+  newer than the running editor's and that Desktop Runtime isn't installed, the update check
+  installs nothing that runs on .NET (main app, Core, CoreUI, plugins) and asks the user to
+  install the runtime (`UpdateManager.MissingRuntimeFor`, prompt in `Program.cs`).
 - Details: `build\README.md`.
 
 ## Settled decisions and history

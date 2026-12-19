@@ -261,8 +261,16 @@ foreach ($c in $selected) {
 & dotnet build (Join-Path $root 'Day2eEditor.sln') -c Release -nologo --no-incremental
 if ($LASTEXITCODE -ne 0) { throw 'Build failed' }
 
-$bin = Join-Path $root 'Day2eEditor\bin\Release\net9.0-windows7.0'
-$updaterBin = Join-Path $root 'Updater\bin\Release\net9.0-windows7.0'
+# The target framework (e.g. net11.0-windows7.0) comes from the main app's project, so the
+# build folders and the manifest's "runtime" follow it when the solution moves to a new .NET.
+$mainProject = Read-Text (Join-Path $root 'Day2eEditor\Day2eEditor.csproj')
+$tfmMatch = [regex]::Match($mainProject.Text, '<TargetFramework>(net(\d+)\.\d+[^<]*)</TargetFramework>')
+if (-not $tfmMatch.Success) { throw 'Day2eEditor.csproj has no <TargetFramework>' }
+$tfm = $tfmMatch.Groups[1].Value
+$dotnetMajor = $tfmMatch.Groups[2].Value
+
+$bin = Join-Path $root "Day2eEditor\bin\Release\$tfm"
+$updaterBin = Join-Path $root "Updater\bin\Release\$tfm"
 $out = Join-Path $root $OutDir
 if (Test-Path $out) { Remove-Item $out -Recurse -Force }
 New-Item -ItemType Directory $out | Out-Null
@@ -316,6 +324,18 @@ foreach ($c in $selected) {
     $sum = 'sha256:' + (Get-FileHash $files[$c.Key] -Algorithm SHA256).Hash.ToLowerInvariant()
     $text = Set-ManifestValue $text $c.Anchor 'version' $versions[$c.Key]
     $text = Set-ManifestValue $text $c.Anchor 'checksum' $sum
+    if ($c.Key -eq 'MainApp') {
+        # Tells installed editors which .NET this release needs, so one without it asks the
+        # user to install it instead of installing a version that won't start.
+        $b = Get-ManifestBlock $text $c.Anchor
+        if (-not [regex]::IsMatch($text.Substring($b.Start, $b.Length), '"runtime"\s*:', 'IgnoreCase')) {
+            # First release with it: add the line after the entry's last value.
+            $nl = if ($text.Contains("`r`n")) { "`r`n" } else { "`n" }
+            $text = $text.Substring(0, $b.Start + $b.Length).TrimEnd() + ',' + $nl + "    `"runtime`": `"$dotnetMajor`"" + $nl + '  ' + $text.Substring($b.Start + $b.Length)
+        } else {
+            $text = Set-ManifestValue $text $c.Anchor 'runtime' $dotnetMajor
+        }
+    }
     $summary += "$($c.Key) $($versions[$c.Key])"
 }
 Write-Text $manifestPath $text $manifest.Bom

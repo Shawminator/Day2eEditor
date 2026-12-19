@@ -20,6 +20,11 @@ namespace Day2eEditor
         public string Version { get; set; }       // e.g., "2.3.0"
         public string Url { get; set; }           // Direct URL to MainApp.zip
         public string Checksum { get; set; }      // e.g., "sha256-abcdef123456..."
+        /// <summary>
+        /// Major .NET version this release runs on, e.g. "11". Core, CoreUI and the plugins
+        /// are built for the same version. Older manifests don't have it.
+        /// </summary>
+        public string Runtime { get; set; }
     }
 
     public class CoreInfo

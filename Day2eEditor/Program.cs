@@ -1,4 +1,5 @@
 
+using System.Diagnostics;
 using System.Globalization;
 using System.Reflection;
 using System.Runtime.Loader;
@@ -33,6 +34,21 @@ namespace Day2eEditor
             {
                 // Offline is fine: the editor starts with what it has, without a pop-up.
                 var updateResult = Task.Run(() => updateManager.CheckAndUpdateAsync()).GetAwaiter().GetResult();
+                if (updateResult.MissingRuntime is int runtime)
+                {
+                    string url = UpdateCheckResult.RuntimeDownloadUrl(runtime);
+                    var answer = MessageBox.Show(
+                        $"A new version of Day2eEditor is available, but it needs the .NET {runtime} Desktop Runtime, which isn't installed on this PC.\n\n" +
+                        $"Install \".NET Desktop Runtime {runtime}\" (Windows x64) from:\n{url}\n\n" +
+                        "Then restart the editor and it will update. Until then, this version keeps working as it is.\n\n" +
+                        "Open the download page now?",
+                        "Update needs .NET " + runtime, MessageBoxButtons.YesNo, MessageBoxIcon.Information);
+                    if (answer == DialogResult.Yes)
+                    {
+                        try { Process.Start(new ProcessStartInfo(url) { UseShellExecute = true }); }
+                        catch (Exception ex) { Console.WriteLine($"Could not open {url}: {ex.Message}"); }
+                    }
+                }
                 if (updateResult.Errors.Count > 0)
                     MessageBox.Show("Some updates could not be installed:\n\n" + string.Join("\n\n", updateResult.Errors),
                                     "Update Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);

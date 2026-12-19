@@ -14,6 +14,14 @@ namespace Day2eEditor
 
         /// <summary>Things that went wrong and that the user should hear about.</summary>
         public List<string> Errors { get; } = new();
+
+        /// <summary>
+        /// Set when the latest release needs a .NET version this PC doesn't have. Nothing that
+        /// runs on .NET was updated; the user is asked to install this runtime first.
+        /// </summary>
+        public int? MissingRuntime { get; set; }
+
+        public static string RuntimeDownloadUrl(int major) => $"https://dotnet.microsoft.com/download/dotnet/{major}.0";
     }
 
     public class UpdateManager : IPluginInstaller
@@ -130,6 +138,18 @@ namespace Day2eEditor
             AppServices.Register(manifest);
             SaveCachedManifest(manifest);
 
+            // A release built for a newer .NET won't start (or load) without that runtime, so
+            // nothing that runs on .NET is updated until it is installed. Map addons are data.
+            int? missing = MissingRuntimeFor(manifest.MainApp);
+            if (missing != null)
+            {
+                Console.WriteLine($"The latest release needs the .NET {missing} Desktop Runtime, which isn't installed. Skipping app and plugin updates.");
+                result.MissingRuntime = missing;
+                if (manifest.MapAddons != null)
+                    await TryStep(result, "Map addons", async () => { await CheckAndUpdateMapAddonsAsync(manifest.MapAddons, result); return false; });
+                return result;
+            }
+
             var state = LoadUpdateState();
             try
             {
@@ -179,6 +199,58 @@ namespace Day2eEditor
                 result.Errors.Add($"{name}: {ex.Message}");
                 return false;
             }
+        }
+
+        /// <summary>
+        /// The .NET major version the release needs, if it's newer than the one running and no
+        /// matching Desktop Runtime is installed; otherwise null.
+        /// </summary>
+        internal static int? MissingRuntimeFor(AppInfo? mainApp)
+        {
+            if (mainApp == null || !int.TryParse(mainApp.Runtime, out int needed))
+                return null;            // older manifest: nothing to check
+            if (needed <= Environment.Version.Major)
+                return null;            // this editor already runs on it, or newer
+            return IsDesktopRuntimeInstalled(needed) ? null : needed;
+        }
+
+        /// <summary>True when a Microsoft.WindowsDesktop.App runtime with this major version is installed.</summary>
+        internal static bool IsDesktopRuntimeInstalled(int major)
+        {
+            // The running runtime's own install comes first (…\dotnet\shared\Microsoft.NETCore.App\9.0.x\),
+            // then the usual install locations.
+            var roots = new List<string>();
+            try
+            {
+                var running = new DirectoryInfo(System.Runtime.InteropServices.RuntimeEnvironment.GetRuntimeDirectory());
+                if (running.Parent?.Parent is DirectoryInfo shared)
+                    roots.Add(shared.FullName);
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"Could not find the running .NET folder: {ex.Message}");
+            }
+            foreach (var root in new[] { Environment.GetEnvironmentVariable("DOTNET_ROOT"),
+                                         Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ProgramFiles), "dotnet") })
+            {
+                if (!string.IsNullOrEmpty(root))
+                    roots.Add(Path.Combine(root, "shared"));
+            }
+
+            foreach (var shared in roots.Distinct(StringComparer.OrdinalIgnoreCase))
+            {
+                string desktop = Path.Combine(shared, "Microsoft.WindowsDesktop.App");
+                if (!Directory.Exists(desktop))
+                    continue;
+                foreach (var dir in Directory.GetDirectories(desktop))
+                {
+                    // Folder names are versions such as 11.0.1 or 11.0.0-rc.2.25502.107
+                    string name = Path.GetFileName(dir).Split('-')[0];
+                    if (Version.TryParse(name, out var v) && v.Major == major)
+                        return true;
+                }
+            }
+            return false;
         }
 
         private async Task<Manifest?> FetchManifestAsync()

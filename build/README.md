@@ -44,7 +44,9 @@ user's editor never keeps downloading the same file.
 ## Steps the workflow runs
 
 1. Build the solution in Release and collect the files into `release-out\`.
-2. Write the new versions and `sha256:` checksums into `Manifest.json`.
+2. Write the new versions and `sha256:` checksums into `Manifest.json`. A main app release
+   also writes `"runtime"`: the .NET major version from `Day2eEditor.csproj`'s
+   `<TargetFramework>` (e.g. `"11"`). The build folders come from the same setting.
 3. Upload the files to the `Day2eEditor` and `plugins` releases, replacing the old ones.
    The download links stay the same.
 4. Commit the new version numbers and `Manifest.json` to `master` as
