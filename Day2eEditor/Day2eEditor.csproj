@@ -6,9 +6,9 @@
     <Nullable>annotations</Nullable>
     <UseWindowsForms>true</UseWindowsForms>
     <ImplicitUsings>enable</ImplicitUsings>
-    <FileVersion>1.0.10</FileVersion>
-    <AssemblyVersion>1.0.10</AssemblyVersion>
-    <ProductVersion>1.0.10</ProductVersion>
+    <FileVersion>1.0.11</FileVersion>
+    <AssemblyVersion>1.0.11</AssemblyVersion>
+    <ProductVersion>1.0.11</ProductVersion>
   </PropertyGroup>
 
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">

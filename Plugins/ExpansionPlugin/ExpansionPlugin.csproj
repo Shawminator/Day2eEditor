@@ -10,9 +10,9 @@
          reference-based on purpose: the objects change while being edited, and none are used
          as dictionary or hash-set keys. -->
     <NoWarn>$(NoWarn);CS0659</NoWarn>
-    <FileVersion>1.0.11</FileVersion>
-    <AssemblyVersion>1.0.11</AssemblyVersion>
-    <ProductVersion>1.0.11</ProductVersion>
+    <FileVersion>1.0.12</FileVersion>
+    <AssemblyVersion>1.0.12</AssemblyVersion>
+    <ProductVersion>1.0.12</ProductVersion>
   </PropertyGroup>
 
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
