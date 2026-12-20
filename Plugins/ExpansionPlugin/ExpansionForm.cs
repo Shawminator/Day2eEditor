@@ -6776,7 +6776,7 @@ namespace ExpansionPlugin
                 NewP2pTraderwaypoiny = false;
                 NewHordeWaypoint = false;
                 _mapControl.Cursor = Cursors.Hand;
-                button5.BackColor = DarkTheme.Input;
+                SetMapPlacingButton(false);
             }
             else if (button5.BackColor == Color.LimeGreen)
             {
@@ -6964,7 +6964,7 @@ namespace ExpansionPlugin
                 NewTraderVec3 = false;
                 NewSpawnPoint = false;
                 _mapControl.Cursor = Cursors.Hand;
-                button5.BackColor = DarkTheme.Input;
+                SetMapPlacingButton(false);
             }
             _mapControl.RegisterDrawable(new AiPAtrolLegendDrawable(_mapControl.Size));
             if (ShowAllCB.Checked == true)
@@ -7084,7 +7084,7 @@ namespace ExpansionPlugin
                 NewTraderVec3 = false;
                 NewSpawnPoint = false;
                 _mapControl.Cursor = Cursors.Hand;
-                button5.BackColor = DarkTheme.Input;
+                SetMapPlacingButton(false);
             }
             _mapControl.RegisterDrawable(new AiPAtrolLegendDrawable(_mapControl.Size));
             if (ShowAllCB.Checked == true)
@@ -10086,6 +10086,15 @@ namespace ExpansionPlugin
         public bool NewTreasurehunPoint = false;
         public bool NewP2pTraderwaypoiny = false;
         public bool NewHordeWaypoint = false;
+        // The map's New button stays green while click-to-place is on (also while the mouse is over it), and goes
+        // back to its normal colour when it's turned off
+        private void SetMapPlacingButton(bool placing)
+        {
+            button5.BackColor = placing ? Color.LimeGreen : DarkTheme.Input;
+            button5.FlatAppearance.MouseOverBackColor = placing ? Color.FromArgb(90, 220, 90) : DarkTheme.InputHover;
+            button5.ForeColor = placing ? Color.Black : DarkTheme.Text;
+        }
+
         private void button5_Click(object sender, EventArgs e)
         {
             if (currentTreeNode.FindParentOfType<ExpansionMissionEventHorde>() != null)
@@ -10094,13 +10103,13 @@ namespace ExpansionPlugin
                 {
                     _mapControl.Cursor = Cursors.Cross;
                     NewHordeWaypoint = true;
-                    button5.BackColor = Color.LimeGreen;
+                    SetMapPlacingButton(true);
                 }
                 else
                 {
                     _mapControl.Cursor = Cursors.Hand;
                     NewHordeWaypoint = false;
-                    button5.BackColor = DarkTheme.Input;
+                    SetMapPlacingButton(false);
                 }
             }
             else if (currentTreeNode.Parent.Parent.Tag is ExpansionTraderMaps)
@@ -10109,13 +10118,13 @@ namespace ExpansionPlugin
                 {
                     _mapControl.Cursor = Cursors.Cross;
                     NewTraderVec3 = true;
-                    button5.BackColor = Color.LimeGreen;
+                    SetMapPlacingButton(true);
                 }
                 else
                 {
                     _mapControl.Cursor = Cursors.Hand;
                     NewTraderVec3 = false;
-                    button5.BackColor = DarkTheme.Input;
+                    SetMapPlacingButton(false);
                 }
             }
             else if (currentTreeNode.Parent.Tag is ExpansionSpawnLocation ||
@@ -10125,13 +10134,13 @@ namespace ExpansionPlugin
                 {
                     _mapControl.Cursor = Cursors.Cross;
                     NewSpawnPoint = true;
-                    button5.BackColor = Color.LimeGreen;
+                    SetMapPlacingButton(true);
                 }
                 else
                 {
                     _mapControl.Cursor = Cursors.Hand;
                     NewSpawnPoint = false;
-                    button5.BackColor = DarkTheme.Input;
+                    SetMapPlacingButton(false);
                 }
             }
             else if (currentTreeNode.Parent.Parent.Tag is ExpansionAIPatrol)
@@ -10140,13 +10149,13 @@ namespace ExpansionPlugin
                 {
                     _mapControl.Cursor = Cursors.Cross;
                     NewAIVec3 = true;
-                    button5.BackColor = Color.LimeGreen;
+                    SetMapPlacingButton(true);
                 }
                 else
                 {
                     _mapControl.Cursor = Cursors.Hand;
                     NewAIVec3 = false;
-                    button5.BackColor = DarkTheme.Input;
+                    SetMapPlacingButton(false);
                 }
             }
             else if (currentTreeNode.Tag.ToString() == "BaseBuildingNoBuldZones" ||
@@ -10156,13 +10165,13 @@ namespace ExpansionPlugin
                 {
                     _mapControl.Cursor = Cursors.Cross;
                     NewNoBuildZone = true;
-                    button5.BackColor = Color.LimeGreen;
+                    SetMapPlacingButton(true);
                 }
                 else
                 {
                     _mapControl.Cursor = Cursors.Hand;
                     NewNoBuildZone = false;
-                    button5.BackColor = DarkTheme.Input;
+                    SetMapPlacingButton(false);
                 }
             }
             else if (currentTreeNode.Parent.Parent.Tag is ExpansionMissionsConfig)
@@ -10176,13 +10185,13 @@ namespace ExpansionPlugin
                 {
                     _mapControl.Cursor = Cursors.Cross;
                     NewTreasurehunPoint = true;
-                    button5.BackColor = Color.LimeGreen;
+                    SetMapPlacingButton(true);
                 }
                 else
                 {
                     _mapControl.Cursor = Cursors.Hand;
                     NewTreasurehunPoint = false;
-                    button5.BackColor = DarkTheme.Input;
+                    SetMapPlacingButton(false);
                 }
             }
             else if (currentTreeNode.Tag.ToString() == "P2PMarketTraderPOSandOri" ||
@@ -10196,13 +10205,13 @@ namespace ExpansionPlugin
                     {
                         _mapControl.Cursor = Cursors.Cross;
                         NewP2pTraderwaypoiny = true;
-                        button5.BackColor = Color.LimeGreen;
+                        SetMapPlacingButton(true);
                     }
                     else
                     {
                         _mapControl.Cursor = Cursors.Hand;
                         NewP2pTraderwaypoiny = false;
-                        button5.BackColor = DarkTheme.Input;
+                        SetMapPlacingButton(false);
                     }
                 }
             }

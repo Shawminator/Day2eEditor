@@ -178,7 +178,7 @@ namespace EconomyPlugin
 
             BunkerProxyCopy = !BunkerProxyCopy;
             _mapControl.Cursor = BunkerProxyCopy ? Cursors.Cross : Cursors.Hand;
-            button5.BackColor = BunkerProxyCopy ? Color.LimeGreen : DarkTheme.Accent;
+            SetMapPlacingButton(BunkerProxyCopy);
             return true;
         }
         private void ResetBunkerProxyMap()
