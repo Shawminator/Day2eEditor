@@ -16007,7 +16007,7 @@ namespace ExpansionPlugin
         private bool disposed = false;
 
         public string pluginIdentifier => "ExpansionPlugin";
-        public string pluginName => "Exspansion Manager";
+        public string pluginName => "Expansion Manager";
 
         public Form GetForm()
         {

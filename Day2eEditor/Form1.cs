@@ -18,6 +18,24 @@ namespace Day2eEditor
         [DllImport("user32.dll")]
         static extern bool ShowWindow(IntPtr hWnd, int nCmdShow);
 
+        [DllImport("dwmapi.dll")]
+        static extern int DwmSetWindowAttribute(IntPtr hwnd, int attribute, ref int value, int size);
+        const int DWMWA_USE_IMMERSIVE_DARK_MODE = 20;
+
+        [DllImport("user32.dll")]
+        static extern int GetWindowLong(IntPtr hWnd, int nIndex);
+        [DllImport("user32.dll")]
+        static extern int SetWindowLong(IntPtr hWnd, int nIndex, int dwNewLong);
+        [DllImport("user32.dll")]
+        static extern bool SetWindowPos(IntPtr hWnd, IntPtr after, int x, int y, int cx, int cy, uint flags);
+        const int GWL_EXSTYLE = -20;
+        const int WS_EX_CLIENTEDGE = 0x200;
+        const uint SWP_NOSIZE_NOMOVE_NOZORDER_FRAMECHANGED = 0x0001 | 0x0002 | 0x0004 | 0x0020;
+
+        /// <summary>Width of the plugin strip down the left edge when the launcher is closed.</summary>
+        const int RailWidth = 44;
+        const string AppTitle = "Day2eEditor by Shawminator";
+
         [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public string ChangeToolstrip
         {
@@ -27,8 +45,6 @@ namespace Day2eEditor
 
         const int SW_HIDE = 0;
         const int SW_SHOW = 5;
-
-        private FormController controller;
 
         private List<PluginEntry> pluginEntries = new();
         private bool hidden;
@@ -46,23 +62,44 @@ namespace Day2eEditor
         {
             AutoScaleMode = AutoScaleMode.Dpi;
             InitializeComponent();
-            controller = new FormController(
-                this,
-                TitlePanel,
-                ResizePanel,
-                TitleLabel,
-                label1,
-                CloseButton,
-                MinimiseButton
-            );
 
-            slidePanel.Width = 30;
+            // The area plugins open in is the form's MdiClient, which the designer doesn't show
+            foreach (var mdiClient in Controls.OfType<MdiClient>())
+                mdiClient.BackColor = Color.FromArgb(32, 32, 32);
+
+            statusStrip1.Renderer = new NoBorderRenderer();
+            slidePanel.Width = RailWidth;
+            ShowLauncher(false);
             hidden = true;
             ChangeToolstrip = activeProject;
             AppServices.Register<IHostShell>(this);
         }
 
         public void SetStatusText(string text) => ChangeToolstrip = text;
+
+        // Dark Windows title bar (Windows 10 2004 and later; ignored elsewhere)
+        protected override void OnHandleCreated(EventArgs e)
+        {
+            base.OnHandleCreated(e);
+            int dark = 1;
+            _ = DwmSetWindowAttribute(Handle, DWMWA_USE_IMMERSIVE_DARK_MODE, ref dark, sizeof(int));
+
+            // Drop the sunken 3D border Windows draws round the plugin area
+            foreach (var mdiClient in Controls.OfType<MdiClient>())
+            {
+                int style = GetWindowLong(mdiClient.Handle, GWL_EXSTYLE);
+                SetWindowLong(mdiClient.Handle, GWL_EXSTYLE, style & ~WS_EX_CLIENTEDGE);
+                SetWindowPos(mdiClient.Handle, IntPtr.Zero, 0, 0, 0, 0, SWP_NOSIZE_NOMOVE_NOZORDER_FRAMECHANGED);
+            }
+        }
+
+        /// <summary>Shows or hides the launcher's heading, close button and plugin list.</summary>
+        private void ShowLauncher(bool show)
+        {
+            listView1.Visible = show;
+            PluginsTitle.Visible = show;
+            HidePBox.Visible = show;
+        }
         private void Form1_Load(object sender, EventArgs e)
         {
             var settings = SettingsManager.Load();
@@ -220,33 +257,42 @@ namespace Day2eEditor
             }
 
         }
+        // The open launcher covers the whole window, so keep it the window's width when the window is
+        // resized or maximised; otherwise icons end up off the edge or a gap is left at the side
+        protected override void OnClientSizeChanged(EventArgs e)
+        {
+            base.OnClientSizeChanged(e);
+            if (!hidden && slidePanel.Width != ClientSize.Width)
+                slidePanel.Width = ClientSize.Width;
+        }
+
+        // The panel is only the strip's width while closed, narrower than the icon list, so anchoring
+        // the list and the close button to its right edge squashes them. Place them from the panel's size.
+        private void slidePanel_SizeChanged(object sender, EventArgs e)
+        {
+            int margin = LogicalToDeviceUnits(16);
+            HidePBox.Left = Math.Max(PluginsTitle.Right, slidePanel.ClientSize.Width - HidePBox.Width - LogicalToDeviceUnits(12));
+            listView1.Size = new Size(Math.Max(0, slidePanel.ClientSize.Width - listView1.Left - margin),
+                                      Math.Max(0, slidePanel.ClientSize.Height - listView1.Top - margin));
+        }
+
         private void timer1_Tick(object sender, EventArgs e)
         {
             if (hidden)
             {
-                //slidePanel.Width = slidePanel.Width + 100;
-                slidePanel.Width = Width;
-                if (slidePanel.Width >= Width)
-                {
-                    timer1.Stop();
-                    hidden = false;
-                    Refresh();
-                    listView1.Visible = true;
-                }
+                slidePanel.Width = ClientSize.Width;
+                timer1.Stop();
+                hidden = false;
+                Refresh();
+                ShowLauncher(true);
             }
             else
             {
-                listView1.Visible = false;
-                //slidePanel.Width = slidePanel.Width - 100;
-                slidePanel.Width = 30;
-                if (slidePanel.Width <= 30)
-                {
-                    timer1.Stop();
-                    slidePanel.Width = 30;
-                    hidden = true;
-                    Refresh();
-                    
-                }
+                ShowLauncher(false);
+                slidePanel.Width = RailWidth;
+                timer1.Stop();
+                hidden = true;
+                Refresh();
             }
         }
         private void label2_Click(object sender, EventArgs e)
@@ -349,13 +395,16 @@ namespace Day2eEditor
                                     var form = plugin.GetForm();
                                     form.MdiParent = this;
                                     form.Name = plugin.pluginIdentifier;
-                                    form.Location = new Point(30, 0);
+                                    // Fill the plugin area to the right of the strip
+                                    var area = Controls.OfType<MdiClient>().First().ClientSize;
+                                    form.Location = new Point(RailWidth, 0);
                                     form.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-                                    form.Size = this.Size - new Size(40, 65);
+                                    form.Size = new Size(area.Width - RailWidth, area.Height);
+                                    form.FormClosed += (_, _) => { if (MdiChildren.Length <= 1) Text = AppTitle; };
                                     form.Show();
 
                                     Console.WriteLine($"[INFO] Loading {plugin.pluginName}...");
-                                    label1.Text = plugin.pluginName;
+                                    Text = $"{AppTitle} - {plugin.pluginName}";
                                 }
                                 else
                                 {
@@ -402,6 +451,18 @@ namespace Day2eEditor
             using var image = Image.FromStream(stream);
             return new Bitmap(image);
         }
+        /// <summary>Draws a tool or status strip without the light line along its edge.</summary>
+        private sealed class NoBorderRenderer : ToolStripProfessionalRenderer
+        {
+            public NoBorderRenderer() { RoundedEdges = false; }
+            protected override void OnRenderToolStripBorder(ToolStripRenderEventArgs e) { }
+            protected override void OnRenderToolStripBackground(ToolStripRenderEventArgs e)
+            {
+                using var brush = new SolidBrush(e.ToolStrip.BackColor);
+                e.Graphics.FillRectangle(brush, e.AffectedBounds);
+            }
+        }
+
         private void closeMdiChildren()
         {
             foreach (var mdiChild in MdiChildren)
