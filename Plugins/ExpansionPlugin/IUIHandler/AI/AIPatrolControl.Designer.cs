@@ -103,7 +103,6 @@
             groupBox19 = new Day2eEditor.DarkGroupBox();
             StaticPatrolLootingBehaviousCLB = new CheckedListBox();
             StaticPatrolCanBeTriggeredByAICB = new Day2eEditor.DarkCheckBox();
-            groupBox16 = new Day2eEditor.DarkGroupBox();
             StaticPatrolURVehiclesCB = new Day2eEditor.DarkCheckBox();
             StaticPatrolURPlayersCB = new Day2eEditor.DarkCheckBox();
             StaticPatrolURInfectedCB = new Day2eEditor.DarkCheckBox();
@@ -159,8 +158,8 @@
             ((System.ComponentModel.ISupportInitialize)StaticPatrolNumberOfAIMaxNUD).BeginInit();
             ((System.ComponentModel.ISupportInitialize)StaticPatrolDefaultLookAngleNUD).BeginInit();
             ((System.ComponentModel.ISupportInitialize)StaticPatrolHeadshotResistanceNUD).BeginInit();
+            unlimitedReloadTitle = new Label();
             groupBox19.SuspendLayout();
-            groupBox16.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)StaticPatrolSniperProneDistanceThresholdNUD).BeginInit();
             ((System.ComponentModel.ISupportInitialize)StaticPatrolNumberOfAINUD).BeginInit();
             ((System.ComponentModel.ISupportInitialize)StaticPatrolFormationLoosenessNUD).BeginInit();
@@ -173,7 +172,6 @@
             // 
             groupBox1.Controls.Add(label12);
             groupBox1.Controls.Add(StaticPatrolCanSpawnInContaminatedAreaCB);
-            groupBox1.Controls.Add(groupBox2);
             groupBox1.Controls.Add(StaticPatrolNumberOfAIMaxNUD);
             groupBox1.Controls.Add(label11);
             groupBox1.Controls.Add(label7);
@@ -192,9 +190,7 @@
             groupBox1.Controls.Add(darkLabel204);
             groupBox1.Controls.Add(StaticPatrolLoadBalancingCategoryCB);
             groupBox1.Controls.Add(darkLabel179);
-            groupBox1.Controls.Add(groupBox19);
             groupBox1.Controls.Add(StaticPatrolCanBeTriggeredByAICB);
-            groupBox1.Controls.Add(groupBox16);
             groupBox1.Controls.Add(StaticPatrolPersistCB);
             groupBox1.Controls.Add(darkLabel65);
             groupBox1.Controls.Add(darkLabel34);
@@ -231,7 +227,7 @@
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
             groupBox1.Padding = new Padding(4, 3, 4, 3);
-            groupBox1.Size = new Size(1266, 760);
+            groupBox1.Size = new Size(536, 760);
             groupBox1.TabIndex = 138;
             groupBox1.TabStop = false;
             groupBox1.Text = "AI Patrol General";
@@ -312,9 +308,9 @@
             groupBox2.Controls.Add(darkLabel178);
             groupBox2.Controls.Add(StaticPatrolRespawnTimeGeneralCB);
             groupBox2.Controls.Add(StaticPatrolDespawnRadiusGeneralCB);
-            groupBox2.Location = new Point(544, 20);
+            groupBox2.Location = new Point(544, 0);
             groupBox2.Name = "groupBox2";
-            groupBox2.Size = new Size(432, 598);
+            groupBox2.Size = new Size(432, 618);
             groupBox2.TabIndex = 407;
             groupBox2.TabStop = false;
             groupBox2.Text = "These can be set to use the AIPatrol General settings";
@@ -1200,14 +1196,26 @@
             darkLabel179.TabIndex = 368;
             darkLabel179.Text = "Load Balancing Category";
             // 
+            // unlimitedReloadTitle
+            // 
+            unlimitedReloadTitle.AutoSize = true;
+            unlimitedReloadTitle.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            unlimitedReloadTitle.ForeColor = Color.FromArgb(230, 230, 230);
+            unlimitedReloadTitle.Location = new Point(4, 534);
+            unlimitedReloadTitle.Name = "unlimitedReloadTitle";
+            unlimitedReloadTitle.Size = new Size(98, 15);
+            unlimitedReloadTitle.TabIndex = 366;
+            unlimitedReloadTitle.Text = "Unlimited Reload";
+            // 
             // groupBox19
             // 
             groupBox19.Controls.Add(StaticPatrolLootingBehaviousCLB);
-            groupBox19.Location = new Point(983, 20);
+            groupBox19.Controls.Add(unlimitedReloadTitle);
+            groupBox19.Location = new Point(983, 0);
             groupBox19.Margin = new Padding(4, 3, 4, 3);
             groupBox19.Name = "groupBox19";
             groupBox19.Padding = new Padding(4, 3, 4, 3);
-            groupBox19.Size = new Size(258, 507);
+            groupBox19.Size = new Size(258, 618);
             groupBox19.TabIndex = 365;
             groupBox19.TabStop = false;
             groupBox19.Text = "Looting Behaviour";
@@ -1239,28 +1247,17 @@
             StaticPatrolCanBeTriggeredByAICB.Size = new Size(15, 14);
             StaticPatrolCanBeTriggeredByAICB.TabIndex = 364;
             StaticPatrolCanBeTriggeredByAICB.CheckedChanged += StaticPatrolCanBeTriggeredByAICB_CheckedChanged;
-            // 
-            // groupBox16
-            // 
-            groupBox16.Controls.Add(StaticPatrolURVehiclesCB);
-            groupBox16.Controls.Add(StaticPatrolURPlayersCB);
-            groupBox16.Controls.Add(StaticPatrolURInfectedCB);
-            groupBox16.Controls.Add(StaticPatrolURAnimalsCB);
-            groupBox16.Location = new Point(983, 533);
-            groupBox16.Margin = new Padding(4, 3, 4, 3);
-            groupBox16.Name = "groupBox16";
-            groupBox16.Padding = new Padding(4, 3, 4, 3);
-            groupBox16.Size = new Size(258, 85);
-            groupBox16.TabIndex = 363;
-            groupBox16.TabStop = false;
-            groupBox16.Text = "Unlimited Reload";
+            groupBox19.Controls.Add(StaticPatrolURVehiclesCB);
+            groupBox19.Controls.Add(StaticPatrolURPlayersCB);
+            groupBox19.Controls.Add(StaticPatrolURInfectedCB);
+            groupBox19.Controls.Add(StaticPatrolURAnimalsCB);
             // 
             // StaticPatrolURVehiclesCB
             // 
             StaticPatrolURVehiclesCB.AutoSize = true;
             StaticPatrolURVehiclesCB.CheckAlign = ContentAlignment.MiddleRight;
             StaticPatrolURVehiclesCB.ForeColor = Color.FromArgb(230, 230, 230);
-            StaticPatrolURVehiclesCB.Location = new Point(143, 48);
+            StaticPatrolURVehiclesCB.Location = new Point(143, 581);
             StaticPatrolURVehiclesCB.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolURVehiclesCB.Name = "StaticPatrolURVehiclesCB";
             StaticPatrolURVehiclesCB.Size = new Size(68, 19);
@@ -1273,7 +1270,7 @@
             StaticPatrolURPlayersCB.AutoSize = true;
             StaticPatrolURPlayersCB.CheckAlign = ContentAlignment.MiddleRight;
             StaticPatrolURPlayersCB.ForeColor = Color.FromArgb(230, 230, 230);
-            StaticPatrolURPlayersCB.Location = new Point(27, 48);
+            StaticPatrolURPlayersCB.Location = new Point(27, 581);
             StaticPatrolURPlayersCB.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolURPlayersCB.Name = "StaticPatrolURPlayersCB";
             StaticPatrolURPlayersCB.Size = new Size(63, 19);
@@ -1286,7 +1283,7 @@
             StaticPatrolURInfectedCB.AutoSize = true;
             StaticPatrolURInfectedCB.CheckAlign = ContentAlignment.MiddleRight;
             StaticPatrolURInfectedCB.ForeColor = Color.FromArgb(230, 230, 230);
-            StaticPatrolURInfectedCB.Location = new Point(143, 22);
+            StaticPatrolURInfectedCB.Location = new Point(143, 555);
             StaticPatrolURInfectedCB.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolURInfectedCB.Name = "StaticPatrolURInfectedCB";
             StaticPatrolURInfectedCB.Size = new Size(69, 19);
@@ -1299,7 +1296,7 @@
             StaticPatrolURAnimalsCB.AutoSize = true;
             StaticPatrolURAnimalsCB.CheckAlign = ContentAlignment.MiddleRight;
             StaticPatrolURAnimalsCB.ForeColor = Color.FromArgb(230, 230, 230);
-            StaticPatrolURAnimalsCB.Location = new Point(24, 22);
+            StaticPatrolURAnimalsCB.Location = new Point(24, 555);
             StaticPatrolURAnimalsCB.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolURAnimalsCB.Name = "StaticPatrolURAnimalsCB";
             StaticPatrolURAnimalsCB.Size = new Size(69, 19);
@@ -1702,6 +1699,8 @@
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(32, 32, 32);
+            Controls.Add(groupBox19);
+            Controls.Add(groupBox2);
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "AIPatrolControl";
@@ -1729,8 +1728,7 @@
             ((System.ComponentModel.ISupportInitialize)StaticPatrolDefaultLookAngleNUD).EndInit();
             ((System.ComponentModel.ISupportInitialize)StaticPatrolHeadshotResistanceNUD).EndInit();
             groupBox19.ResumeLayout(false);
-            groupBox16.ResumeLayout(false);
-            groupBox16.PerformLayout();
+            groupBox19.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)StaticPatrolSniperProneDistanceThresholdNUD).EndInit();
             ((System.ComponentModel.ISupportInitialize)StaticPatrolNumberOfAINUD).EndInit();
             ((System.ComponentModel.ISupportInitialize)StaticPatrolFormationLoosenessNUD).EndInit();
@@ -1754,7 +1752,7 @@
         private Day2eEditor.DarkGroupBox groupBox19;
         private CheckedListBox StaticPatrolLootingBehaviousCLB;
         private Day2eEditor.DarkCheckBox StaticPatrolCanBeTriggeredByAICB;
-        private Day2eEditor.DarkGroupBox groupBox16;
+        private Label unlimitedReloadTitle;
         private Day2eEditor.DarkCheckBox StaticPatrolURVehiclesCB;
         private Day2eEditor.DarkCheckBox StaticPatrolURPlayersCB;
         private Day2eEditor.DarkCheckBox StaticPatrolURInfectedCB;
