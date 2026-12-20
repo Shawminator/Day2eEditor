@@ -63,6 +63,8 @@ namespace EconomyPlugin
         public EconomyForm(IPluginForm plugin)
         {
             InitializeComponent();
+            DarkTheme.UseDarkMenus(components);
+            DarkTheme.UseDarkScrollBars(EconomyTV);
             _plugin = plugin;
             _economyManager = AppServices.GetRequired<EconomyManager>();
             _projectManager = AppServices.GetRequired<ProjectManager>();
@@ -7374,7 +7376,9 @@ namespace EconomyPlugin
 
         private void splitContainer1_SplitterMoved(object sender, SplitterEventArgs e)
         {
-            TerritorieszonesCB.Location = new Point(14 + EconomyTV.Width + 10, 9);
+            // Line it up with the map, but never over the search controls
+            int x = Math.Max(button3.Right + 16, splitContainer1.SplitterDistance + splitContainer1.SplitterWidth + 8);
+            TerritorieszonesCB.Location = new Point(x, TerritorieszonesCB.Top);
         }
 
         private void button1_Click(object sender, EventArgs e)
@@ -7387,58 +7391,32 @@ namespace EconomyPlugin
         }
 
         #region search treeview
-        private List<TreeNode> _searchResults = new();
-        private int _currentIndex = -1;
+        private TreeSearch? _treeSearch;
+        private TreeSearch TreeSearch => _treeSearch ??= new TreeSearch(EconomyTV);
 
         private void button2_Click(object sender, EventArgs e)
         {
-            string searchText = txtSearch.Text.Trim();
-            if (string.IsNullOrEmpty(searchText)) return;
-
-            _searchResults.Clear();
-            _currentIndex = -1;
-
-            FindAllNodes(EconomyTV.Nodes, searchText);
-
-            if (_searchResults.Count > 0)
-            {
-                _currentIndex = 0;
-                SelectNode(_searchResults[_currentIndex]);
-            }
-            else
-            {
+            if (!TreeSearch.Find(txtSearch.Text) && txtSearch.Text.Trim().Length > 0)
                 MessageBox.Show("No matches found.");
-            }
         }
         private void button3_Click(object sender, EventArgs e)
         {
-            if (_searchResults.Count == 0) return;
-
-            _currentIndex++;
-            if (_currentIndex >= _searchResults.Count)
+            switch (TreeSearch.Next(txtSearch.Text, wrap: false))
             {
-                MessageBox.Show("No more matches.");
-                _currentIndex = _searchResults.Count - 1;
-                return;
-            }
-            EconomyTV.CollapseAll();
-            SelectNode(_searchResults[_currentIndex]);
-        }
-        private void FindAllNodes(TreeNodeCollection nodes, string searchText)
-        {
-            foreach (TreeNode node in nodes)
-            {
-                if (node.Text.IndexOf(searchText, StringComparison.OrdinalIgnoreCase) >= 0)
-                    _searchResults.Add(node);
-
-                FindAllNodes(node.Nodes, searchText);
+                case TreeSearchStep.AtEnd:
+                    MessageBox.Show("No more matches.");
+                    break;
+                case TreeSearchStep.NoMatches when txtSearch.Text.Trim().Length > 0:
+                    MessageBox.Show("No matches found.");
+                    break;
             }
         }
-
-        private void SelectNode(TreeNode node)
+        // Enter in the search box runs Find
+        private void txtSearch_KeyDown(object sender, KeyEventArgs e)
         {
-            EconomyTV.SelectedNode = node;
-            node.EnsureVisible();
+            if (e.KeyCode != Keys.Enter) return;
+            e.SuppressKeyPress = true;
+            button2_Click(sender, e);
         }
         #endregion search treeview
 
