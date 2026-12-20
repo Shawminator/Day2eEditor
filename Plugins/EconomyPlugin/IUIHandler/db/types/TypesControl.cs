@@ -58,20 +58,32 @@ namespace EconomyPlugin
         private void listBox_DrawItem(object sender, DrawItemEventArgs e)
         {
             ListBox lb = sender as ListBox;
-            e.DrawBackground();
-            if (lb.Items.Count == 0) return;
-            Brush myBrush = Brushes.Black;
-            if ((e.State & DrawItemState.Selected) == DrawItemState.Selected)
-            {
-                e.Graphics.FillRectangle(Brushes.White, e.Bounds);
-            }
-            else
-            {
-                myBrush = Brushes.White;
-                e.Graphics.FillRectangle(new SolidBrush(Color.FromArgb(60, 63, 65)), e.Bounds);
-            }
-            e.Graphics.DrawString(lb.Items[e.Index].ToString(), e.Font, myBrush, e.Bounds);
-            e.DrawFocusRectangle();
+            if (e.Index < 0 || lb.Items.Count == 0) return;
+            bool selected = (e.State & DrawItemState.Selected) == DrawItemState.Selected;
+            using (var back = new SolidBrush(selected ? Color.FromArgb(0, 95, 184) : lb.BackColor))
+                e.Graphics.FillRectangle(back, e.Bounds);
+            var textBounds = new Rectangle(e.Bounds.X + 6, e.Bounds.Y, e.Bounds.Width - 6, e.Bounds.Height);
+            TextRenderer.DrawText(e.Graphics, lb.Items[e.Index].ToString(), e.Font, textBounds, selected ? Color.White : lb.ForeColor,
+                TextFormatFlags.VerticalCenter | TextFormatFlags.Left | TextFormatFlags.EndEllipsis);
+        }
+
+        // The tab strip is hidden; these two buttons pick the page and follow it when the code changes it.
+        private void TierModeRB_CheckedChanged(object sender, EventArgs e)
+        {
+            if (sender is RadioButton rb && rb.Checked)
+                tabControl3.SelectedIndex = rb == userDefsRB ? 1 : 0;
+        }
+        private void tabControl3_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            setDefsRB.Checked = tabControl3.SelectedIndex == 0;
+            userDefsRB.Checked = tabControl3.SelectedIndex == 1;
+        }
+        // The tab control only reports a change once it is on screen, so set the buttons here too
+        private void ShowTierPage(int page)
+        {
+            tabControl3.SelectedIndex = page;
+            setDefsRB.Checked = page == 0;
+            userDefsRB.Checked = page == 1;
         }
         private void PopulateTiers()
         {
@@ -91,7 +103,7 @@ namespace EconomyPlugin
                 {
                     if (_currentdata.Values[i].User != null && _currentdata.Values[i].User.Count() > 0 && _currentdata.Values[i].Name == null)
                     {
-                        tabControl3.SelectedIndex = 1;
+                        ShowTierPage(1);
                         // Undefined flags are removed when the files load (see RemoveUndefinedFlags), so a flag
                         // without a checkbox here was only removed from the definitions during this session.
                         var box = flowLayoutPanel2.Controls.OfType<CheckBox>().FirstOrDefault(x => x.Tag.ToString() == _currentdata.Values[i].User);
@@ -102,7 +114,7 @@ namespace EconomyPlugin
                     }
                     else
                     {
-                        tabControl3.SelectedIndex = 0;
+                        ShowTierPage(0);
 
                         // Undefined flags are removed when the files load (see RemoveUndefinedFlags), so a flag
                         // without a checkbox here was only removed from the definitions during this session.
@@ -180,9 +192,9 @@ namespace EconomyPlugin
 
             comboBox2.DataSource = usagelist;
             if (comboBox2.Items.Count == 0)
-                groupBox2.Visible = false;
+                usageCard.Visible = false;
             else
-                groupBox2.Visible = true;
+                usageCard.Visible = true;
             _suppressEvents = false;
         }
         private void PopulateCounts()
@@ -461,9 +473,9 @@ namespace EconomyPlugin
                 case true:
                     comboBox2.DataSource = AppServices.GetRequired<EconomyManager>().cfglimitsdefinitionuserConfig.Data.usageflags;
                     if (comboBox2.Items.Count == 0)
-                        groupBox2.Visible = false;
+                        usageCard.Visible = false;
                     else
-                        groupBox2.Visible = true;
+                        usageCard.Visible = true;
                     break;
                 case false:
                     List<object> usagelist = new List<object>();
@@ -472,9 +484,9 @@ namespace EconomyPlugin
 
                     comboBox2.DataSource = usagelist;
                     if (comboBox2.Items.Count == 0)
-                        groupBox2.Visible = false;
+                        usageCard.Visible = false;
                     else
-                        groupBox2.Visible = true;
+                        usageCard.Visible = true;
                     break;
             }
         }
