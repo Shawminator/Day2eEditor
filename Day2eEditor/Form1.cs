@@ -1,6 +1,8 @@
 using System.ComponentModel;
 using System.Diagnostics;
 using System.Drawing;
+using System.Drawing.Drawing2D;
+using System.Drawing.Imaging;
 using System.Reflection;
 using System.Runtime.InteropServices;
 using System.Security.Policy;
@@ -74,10 +76,31 @@ namespace Day2eEditor
             ShowLauncher(false);
             hidden = true;
             ChangeToolstrip = activeProject;
+            Version? version = Assembly.GetEntryAssembly()?.GetName().Version;
+            VersionStatusL.Text = version == null ? "" : $"·  v{version.Major}.{version.Minor}.{Math.Max(version.Build, 0)}";
+            VersionStatusL.Visible = version != null;
+            UpdatePluginCountStatus();
             AppServices.Register<IHostShell>(this);
         }
 
         public void SetStatusText(string text) => ChangeToolstrip = text;
+
+        public void SetContextText(string text)
+        {
+            if (InvokeRequired)
+            {
+                BeginInvoke(() => SetContextText(text));
+                return;
+            }
+            ContextStatusL.Text = "·  " + text;
+            ContextStatusL.Visible = !string.IsNullOrWhiteSpace(text);
+        }
+
+        private void UpdatePluginCountStatus()
+        {
+            int count = pluginEntries.Count;
+            PluginsStatusL.Text = $"·  {count} plugin{(count == 1 ? "" : "s")} loaded";
+        }
 
         // Dark Windows title bar (Windows 10 2004 and later; ignored elsewhere)
         protected override void OnHandleCreated(EventArgs e)
@@ -125,6 +148,8 @@ namespace Day2eEditor
                 }
                 ShowConsoleCB.Checked = settings.ShowConsole;
             }
+            // Load the plugins now as well as when the launcher opens, so the status bar's count is right from the start
+            LoadPlugins();
         }
         private void Form1_FormClosed(object sender, FormClosedEventArgs e)
         {
@@ -216,6 +241,7 @@ namespace Day2eEditor
                 .ToList();
 
             AppServices.Register(pluginEntries);
+            UpdatePluginCountStatus();
             Setlistbox();
         }
 
@@ -240,14 +266,18 @@ namespace Day2eEditor
 
             listView1.Items.Clear();
             listView1.LargeImageList?.Dispose();
-            listView1.LargeImageList = new ImageList();
-            listView1.LargeImageList.ImageSize = new Size(150, 150);
-            listView1.LargeImageList.TransparentColor = Color.Magenta;
+            var iconSize = new Size(150, 150);
+            listView1.LargeImageList = new ImageList
+            {
+                ColorDepth = ColorDepth.Depth32Bit,
+                ImageSize = iconSize
+            };
             for (int i = 0; i < availbeentries.Count; i++)
             {
 
                 var entry = availbeentries[i];
-                listView1.LargeImageList.Images.Add(entry.Icon ?? SystemIcons.Application.ToBitmap());
+                // The image list may keep this bitmap until its handle exists, so don't dispose it here
+                listView1.LargeImageList.Images.Add(ScaleIcon(entry.Icon ?? SystemIcons.Application.ToBitmap(), iconSize));
 
                 var item = new ListViewItem(entry.Name, i)
                 {
@@ -402,7 +432,16 @@ namespace Day2eEditor
                                     form.Location = new Point(RailWidth, 0);
                                     form.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
                                     form.Size = new Size(area.Width - RailWidth, area.Height);
-                                    form.FormClosed += (_, _) => { if (MdiChildren.Length <= 1) Text = AppTitle; };
+                                    // The plugin's part of the status bar belongs to whichever plugin is open
+                                    SetContextText("");
+                                    form.FormClosed += (_, _) =>
+                                    {
+                                        if (MdiChildren.Length <= 1)
+                                        {
+                                            Text = AppTitle;
+                                            SetContextText("");
+                                        }
+                                    };
                                     form.Show();
 
                                     Console.WriteLine($"[INFO] Loading {plugin.pluginName}...");
@@ -417,7 +456,7 @@ namespace Day2eEditor
                             {
                                 var error = ex is TargetInvocationException { InnerException: not null } ? ex.InnerException : ex;
                                 Console.WriteLine($"[ERROR] Failed to open {selectedEntry.Name}: {error}");
-                                MessageBox.Show($"Failed to open {selectedEntry.Name}:\n\n{error.Message}", "Plugin Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                                DarkMessageBox.Show($"Failed to open {selectedEntry.Name}:\n\n{error.Message}", "Plugin Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                             }
                         }
                         break;
@@ -451,7 +490,54 @@ namespace Day2eEditor
                 return null;
 
             using var image = Image.FromStream(stream);
-            return new Bitmap(image);
+            var bitmap = new Bitmap(image.Width, image.Height, PixelFormat.Format32bppArgb);
+            using (var g = Graphics.FromImage(bitmap))
+                g.DrawImage(image, 0, 0, image.Width, image.Height);
+            KeyOutMagenta(bitmap);
+            return bitmap;
+        }
+        // The launcher icons use a magenta background instead of real transparency, and the
+        // curved edges have a few pixels that are only nearly magenta (254,0,254 and the like).
+        // An exact transparent-colour key misses those, so they showed as a purple fringe.
+        // Turn magenta and anything close to it fully transparent.
+        private static void KeyOutMagenta(Bitmap bitmap)
+        {
+            var rect = new Rectangle(0, 0, bitmap.Width, bitmap.Height);
+            var data = bitmap.LockBits(rect, ImageLockMode.ReadWrite, PixelFormat.Format32bppArgb);
+            try
+            {
+                int bytes = Math.Abs(data.Stride) * bitmap.Height;
+                var pixels = new byte[bytes];
+                Marshal.Copy(data.Scan0, pixels, 0, bytes);
+                for (int i = 0; i < bytes; i += 4)
+                {
+                    byte b = pixels[i], g = pixels[i + 1], r = pixels[i + 2];
+                    if (r >= 240 && b >= 240 && g <= 16)
+                    {
+                        pixels[i] = pixels[i + 1] = pixels[i + 2] = pixels[i + 3] = 0;
+                    }
+                }
+                Marshal.Copy(pixels, 0, data.Scan0, bytes);
+            }
+            finally
+            {
+                bitmap.UnlockBits(data);
+            }
+        }
+        // Shrink an icon to the launcher size with smooth edges, so the image list doesn't
+        // have to scale it itself
+        private static Image ScaleIcon(Image source, Size size)
+        {
+            var scaled = new Bitmap(size.Width, size.Height, PixelFormat.Format32bppArgb);
+            using var g = Graphics.FromImage(scaled);
+            g.CompositingMode = CompositingMode.SourceCopy;
+            g.InterpolationMode = InterpolationMode.HighQualityBicubic;
+            g.PixelOffsetMode = PixelOffsetMode.HighQuality;
+            g.SmoothingMode = SmoothingMode.HighQuality;
+            using var attributes = new ImageAttributes();
+            attributes.SetWrapMode(WrapMode.TileFlipXY);
+            g.DrawImage(source, new Rectangle(Point.Empty, size), 0, 0, source.Width, source.Height, GraphicsUnit.Pixel, attributes);
+            return scaled;
         }
         /// <summary>Draws a tool or status strip without the light line along its edge.</summary>
         private sealed class NoBorderRenderer : ToolStripProfessionalRenderer

@@ -48,9 +48,9 @@ namespace ExpansionPlugin
             {
                 Console.WriteLine($"Quest {_data.ID} has {_data.Descriptions.Count} description lines instead of 3. Save to fix the file.");
                 if (_data.Descriptions.Count < 3)
-                    MessageBox.Show("Incorrect number of lines for description. Please save to fix the file.");
+                    DarkMessageBox.Show("Incorrect number of lines for description. Please save to fix the file.");
                 else
-                    MessageBox.Show("This quest has more than 3 description lines. Only the first 3 are shown and edited.");
+                    DarkMessageBox.Show("This quest has more than 3 description lines. Only the first 3 are shown and edited.");
                 while (_data.Descriptions.Count < 3)
                     _data.Descriptions.Add("");
             }

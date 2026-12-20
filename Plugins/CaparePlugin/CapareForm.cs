@@ -249,7 +249,9 @@ namespace CaparePlugin
                     if (node.Parent?.Tag is not CapareStringList stringList)
                         return;
                     int index = node.Index;
-                    ShowHandler(new CapareNameControl(), typeof(CapareStringList), new CapareNamedItem(() => stringList.List[index], v => stringList.List[index] = v), selected);
+                    // Lists that can be filled from types hold class names, so offer the types picker
+                    bool pickFromTypes = stringList.Source is CapareStringListSource.Types or CapareStringListSource.RewardEntries or CapareStringListSource.LootBoxNames;
+                    ShowHandler(new CapareNameControl(), typeof(CapareStringList), new CapareNamedItem(() => stringList.List[index], v => stringList.List[index] = v, pickFromTypes), selected);
                 },
             };
         }
@@ -765,7 +767,7 @@ namespace CaparePlugin
                 _closingForLoadErrors = true;
                 BeginInvoke(new Action(() =>
                 {
-                    MessageBox.Show("Errors were detected.\nPlease check the console for further info\nIf all errors are corrected please reload Capare Manager", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    DarkMessageBox.Show("Errors were detected.\nPlease check the console for further info\nIf all errors are corrected please reload Capare Manager", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                     Close();
                 }));
                 return;
@@ -792,7 +794,7 @@ namespace CaparePlugin
             }
             catch (Exception ex)
             {
-                MessageBox.Show($"Saving failed:\n\n{ex.Message}", "Save Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                DarkMessageBox.Show($"Saving failed:\n\n{ex.Message}", "Save Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return false;
             }
             Console.WriteLine("Saved files:");
@@ -816,7 +818,7 @@ namespace CaparePlugin
                                Environment.NewLine + $"...and {files.Count() - 15} more";
             }
 
-            MessageBox.Show(
+            DarkMessageBox.Show(
                 $"The following files were saved successfully:\n\n{fileListText}",
                 "Save Complete",
                 MessageBoxButtons.OK,
@@ -842,7 +844,7 @@ namespace CaparePlugin
                 return;
             if (_capareManager.needToSave())
             {
-                DialogResult dialogResult = MessageBox.Show("You have Unsaved Changes, do you wish to save", "Unsaved Changes found", MessageBoxButtons.YesNo);
+                DialogResult dialogResult = DarkMessageBox.Show("You have Unsaved Changes, do you wish to save", "Unsaved Changes found", MessageBoxButtons.YesNo);
                 if (dialogResult == DialogResult.Yes)
                 {
                     // Keep the form open if the save failed, so the changes aren't lost
@@ -857,7 +859,7 @@ namespace CaparePlugin
             string imagePath = Path.Combine(appDirectory, "MapAddons", AppServices.GetRequired<ProjectManager>().CurrentProject.MapPath);
             if (!File.Exists(imagePath))
             {
-                MessageBox.Show($"Map File does not exist for {AppServices.GetRequired<ProjectManager>().CurrentProject.ProjectName}\nPlease download it from the Projects Manager");
+                DarkMessageBox.Show($"Map File does not exist for {AppServices.GetRequired<ProjectManager>().CurrentProject.ProjectName}\nPlease download it from the Projects Manager");
                 this.BeginInvoke(new Action(Close)); // defer until safe
                 return false;
             }
@@ -1075,7 +1077,7 @@ namespace CaparePlugin
             EconomyManager economyManager = AppServices.GetRequired<EconomyManager>();
             if (!economyManager.UniversalAttchmentDatabaseLoaded)
             {
-                MessageBox.Show("The Universal Attachment database is not loaded.\nRun the dump script from the Economy plugin to create or refresh it.");
+                DarkMessageBox.Show("The Universal Attachment database is not loaded.\nRun the dump script from the Economy plugin to create or refresh it.");
                 return;
             }
 
@@ -1112,7 +1114,7 @@ namespace CaparePlugin
                 if (lost.Count > 0)
                     message += $"\n\nThese are used in your loot tables but were unticked, so those entries will point at nothing:\n{string.Join("\n", lost)}";
 
-                if (MessageBox.Show(message + "\n\nContinue?", "Create All Defined Items", MessageBoxButtons.YesNo, MessageBoxIcon.Warning) != DialogResult.Yes)
+                if (DarkMessageBox.Show(message + "\n\nContinue?", "Create All Defined Items", MessageBoxButtons.YesNo, MessageBoxIcon.Warning) != DialogResult.Yes)
                     return;
             }
 
@@ -1145,7 +1147,7 @@ namespace CaparePlugin
             DumpItem? dump = AppServices.GetRequired<EconomyManager>().GetAttachmentItem(item.Item);
             if (dump == null)
             {
-                MessageBox.Show($"{item.Item} was not found in the Universal Attachment database.\nRun the dump script from the Economy plugin to create or refresh it.");
+                DarkMessageBox.Show($"{item.Item} was not found in the Universal Attachment database.\nRun the dump script from the Economy plugin to create or refresh it.");
                 return;
             }
 
@@ -1239,6 +1241,7 @@ namespace CaparePlugin
                 ResetMapControl();
 
                 currentTreeNode = e.Node;
+                StatusContext.ShowFileOf(e.Node);
                 var selectedNodes = CapareTV.SelectedNodes.Cast<TreeNode>().ToList();
 
                 if (e.Node.Tag == null)
@@ -1587,14 +1590,14 @@ namespace CaparePlugin
         private void FindButton_Click(object sender, EventArgs e)
         {
             if (!TreeSearch.Find(txtSearch.Text) && txtSearch.Text.Trim().Length > 0)
-                MessageBox.Show("No matching nodes found.");
+                DarkMessageBox.Show("No matching nodes found.");
         }
         private void NextButton_Click(object sender, EventArgs e)
         {
             switch (TreeSearch.Next(txtSearch.Text, wrap: true))
             {
                 case TreeSearchStep.NoMatches when txtSearch.Text.Trim().Length > 0:
-                    MessageBox.Show("No matching nodes found.");
+                    DarkMessageBox.Show("No matching nodes found.");
                     break;
             }
         }

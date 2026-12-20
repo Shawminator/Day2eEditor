@@ -127,7 +127,7 @@ namespace EconomyPlugin
             EconomyTV.SelectedNode = node;
 
             if (_economyManager.CFGGameplayConfig?.Data?.WorldsData?.bunkerBroadcastEnabled != true)
-                MessageBox.Show("cfgbunkerbroadcast.json has been created with the game's default settings.\n\n" +
+                DarkMessageBox.Show("cfgbunkerbroadcast.json has been created with the game's default settings.\n\n" +
                     "The game only reads it when \"bunkerBroadcastEnabled\" is ticked in cfggameplay.json > WorldsData.",
                     "Bunker Broadcast", MessageBoxButtons.OK, MessageBoxIcon.Information);
         }

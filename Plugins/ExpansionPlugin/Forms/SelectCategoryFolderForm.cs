@@ -169,7 +169,7 @@ namespace ExpansionPlugin
                 case SelectionMode.Folder:
                     if (selectedNode == null)
                     {
-                        MessageBox.Show("Please select a valid folder.");
+                        DarkMessageBox.Show("Please select a valid folder.");
                         return;
                     }
 
@@ -188,7 +188,7 @@ namespace ExpansionPlugin
                         return;
                     }
 
-                    MessageBox.Show("Please select a valid folder.");
+                    DarkMessageBox.Show("Please select a valid folder.");
                     return;
 
                 case SelectionMode.ExpansionMarketCategoryFile:
@@ -204,7 +204,7 @@ namespace ExpansionPlugin
                         return;
                     }
 
-                    MessageBox.Show("Please select one or more ExpansionMarketCategory files.");
+                    DarkMessageBox.Show("Please select one or more ExpansionMarketCategory files.");
                     return;
 
                 case SelectionMode.ExpansionMarketItem:
@@ -225,7 +225,7 @@ namespace ExpansionPlugin
                         return;
                     }
 
-                    MessageBox.Show("Please select one or more ExpansionMarketItem entries.");
+                    DarkMessageBox.Show("Please select one or more ExpansionMarketItem entries.");
                     return;
             }
         }

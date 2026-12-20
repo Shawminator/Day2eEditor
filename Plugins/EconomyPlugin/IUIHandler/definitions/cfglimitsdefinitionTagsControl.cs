@@ -103,7 +103,7 @@ namespace EconomyPlugin
             if (economyManager.DefinitionFlagExists(DefinitionFlagKind.Tag, newName))
             {
                 Cursor.Current = Cursors.Default;
-                MessageBox.Show($"'{newName}' already exists. Choose a different name.", "Rename", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                DarkMessageBox.Show($"'{newName}' already exists. Choose a different name.", "Rename", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
             uu.name = newName;

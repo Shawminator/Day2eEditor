@@ -96,7 +96,12 @@ namespace Day2eEditor
             protected override void OnRenderMenuItemBackground(ToolStripItemRenderEventArgs e)
             {
                 var rect = new Rectangle(2, 0, e.Item.Width - 4, e.Item.Height);
-                using var brush = new SolidBrush(e.Item.Selected && e.Item.Enabled ? MenuHover : (e.Item.BackColor.IsEmpty ? Card : e.Item.BackColor));
+                // An item that sets no colour of its own reports its drop-down's default, a light system colour,
+                // which painted every drop-down item white; only a colour actually chosen for the item is kept
+                Color back = e.Item.BackColor;
+                if (back.IsEmpty || back.IsSystemColor)
+                    back = Card;
+                using var brush = new SolidBrush(e.Item.Selected && e.Item.Enabled ? MenuHover : back);
                 e.Graphics.FillRectangle(brush, e.Item.Selected && e.Item.Enabled ? rect : new Rectangle(Point.Empty, e.Item.Size));
             }
         }
@@ -922,7 +927,96 @@ namespace Day2eEditor
             base.OnHandleCreated(e);
             int pad = LogicalToDeviceUnits(4);
             SendMessage(Handle, 0x00D3 /* EM_SETMARGINS */, (IntPtr)3, (IntPtr)((pad << 16) | pad));
+            RecalcFrame();
         }
+
+        // A single-line edit always draws its text at the top of its client area, and without the border the
+        // box keeps a bordered box's height, so the text sat high. Shrink the client area from above and below
+        // so the text line is centred, and paint the strips left over in the box's colour.
+        private const int WM_NCCALCSIZE = 0x0083, WM_NCPAINT = 0x0085, WM_NCHITTEST = 0x0084, HTCLIENT = 1;
+
+        protected override void WndProc(ref Message m)
+        {
+            if (Multiline)
+            {
+                base.WndProc(ref m);
+                return;
+            }
+            switch (m.Msg)
+            {
+                case WM_NCCALCSIZE:
+                    base.WndProc(ref m);
+                    // lParam starts with the proposed client rectangle in both forms of the message
+                    var rc = Marshal.PtrToStructure<RECT>(m.LParam);
+                    int spare = (rc.Bottom - rc.Top) - TextLineHeight();
+                    if (spare > 1)
+                    {
+                        rc.Top += spare / 2;
+                        rc.Bottom -= spare - spare / 2;
+                        Marshal.StructureToPtr(rc, m.LParam, false);
+                    }
+                    return;
+                case WM_NCPAINT:
+                    PaintStrips();
+                    m.Result = IntPtr.Zero;
+                    return;
+                case WM_NCHITTEST:
+                    // Clicks on the strips above and below the text still go to the box
+                    m.Result = (IntPtr)HTCLIENT;
+                    return;
+            }
+            base.WndProc(ref m);
+        }
+
+        private int TextLineHeight() => TextRenderer.MeasureText("Wg", Font, Size.Empty, TextFormatFlags.NoPadding).Height;
+
+        private void PaintStrips()
+        {
+            if (!IsHandleCreated || !GetWindowRect(Handle, out RECT window) || !GetClientRect(Handle, out RECT client))
+                return;
+            var topLeft = new Point(0, 0);
+            ClientToScreen(Handle, ref topLeft);
+            int clientTop = topLeft.Y - window.Top, clientLeft = topLeft.X - window.Left;
+            int width = window.Right - window.Left, height = window.Bottom - window.Top;
+
+            IntPtr dc = GetWindowDC(Handle);
+            if (dc == IntPtr.Zero)
+                return;
+            try
+            {
+                using var g = Graphics.FromHdc(dc);
+                using var brush = new SolidBrush(BackColor);
+                g.FillRectangle(brush, 0, 0, width, clientTop);
+                g.FillRectangle(brush, 0, clientTop + client.Bottom, width, height - clientTop - client.Bottom);
+                g.FillRectangle(brush, 0, clientTop, clientLeft, client.Bottom);
+                g.FillRectangle(brush, clientLeft + client.Right, clientTop, width - clientLeft - client.Right, client.Bottom);
+            }
+            finally
+            {
+                ReleaseDC(Handle, dc);
+            }
+        }
+
+        // Work the client area out again when the height or font changes
+        private void RecalcFrame()
+        {
+            if (IsHandleCreated && !Multiline)
+                SetWindowPos(Handle, IntPtr.Zero, 0, 0, 0, 0, 0x0001 | 0x0002 | 0x0004 | 0x0010 | 0x0020 /* NOSIZE|NOMOVE|NOZORDER|NOACTIVATE|FRAMECHANGED */);
+        }
+
+        protected override void OnSizeChanged(EventArgs e) { base.OnSizeChanged(e); RecalcFrame(); }
+        protected override void OnFontChanged(EventArgs e) { base.OnFontChanged(e); RecalcFrame(); }
+        protected override void OnBackColorChanged(EventArgs e) { base.OnBackColorChanged(e); PaintStrips(); }
+
+        [StructLayout(LayoutKind.Sequential)]
+        private struct RECT { public int Left, Top, Right, Bottom; }
+
+        [DllImport("user32.dll")] private static extern IntPtr GetWindowDC(IntPtr hWnd);
+        [DllImport("user32.dll")] private static extern int ReleaseDC(IntPtr hWnd, IntPtr hDC);
+        [DllImport("user32.dll")] private static extern bool GetWindowRect(IntPtr hWnd, out RECT rect);
+        [DllImport("user32.dll")] private static extern bool GetClientRect(IntPtr hWnd, out RECT rect);
+        [DllImport("user32.dll")] private static extern bool ClientToScreen(IntPtr hWnd, ref Point point);
+        [DllImport("user32.dll")] private static extern bool SetWindowPos(IntPtr hWnd, IntPtr after, int x, int y, int cx, int cy, uint flags);
 
         protected override CreateParams CreateParams
         {

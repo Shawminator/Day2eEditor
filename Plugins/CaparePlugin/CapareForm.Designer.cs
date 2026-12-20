@@ -31,68 +31,24 @@ namespace CaparePlugin
             components = new System.ComponentModel.Container();
             searchBox = new Panel();
             searchIcon = new Label();
+            txtSearch = new Day2eEditor.DarkTextBox();
             toolTip1 = new ToolTip(components);
+            OpenFolderButton = new Button();
+            SaveButton = new Button();
             panel1 = new Panel();
             NextButton = new Button();
             FindButton = new Button();
-            txtSearch = new Day2eEditor.DarkTextBox();
-            OpenFolderButton = new Button();
-            SaveButton = new Button();
             splitContainer1 = new SplitContainer();
             CapareTV = new Day2eEditor.MultiSelectTreeView();
             _mapControl = new Day2eEditor.MapViewerControl();
             CapareCM = new ContextMenuStrip(components);
+            searchBox.SuspendLayout();
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)splitContainer1).BeginInit();
             splitContainer1.Panel1.SuspendLayout();
             splitContainer1.Panel2.SuspendLayout();
             splitContainer1.SuspendLayout();
-            searchBox.SuspendLayout();
             SuspendLayout();
-            //
-            // panel1
-            //
-            panel1.Controls.Add(NextButton);
-            panel1.Controls.Add(FindButton);
-            panel1.Controls.Add(searchBox);
-            panel1.Controls.Add(OpenFolderButton);
-            panel1.Controls.Add(SaveButton);
-            panel1.Dock = DockStyle.Top;
-            panel1.Location = new Point(0, 0);
-            panel1.Name = "panel1";
-            panel1.BackColor = Color.FromArgb(32, 32, 32);
-            panel1.Size = new Size(1192, 42);
-            panel1.TabIndex = 6;
-            //
-            // NextButton
-            //
-            NextButton.FlatStyle = FlatStyle.Flat;
-            NextButton.Location = new Point(348, 7);
-            NextButton.BackColor = Color.FromArgb(56, 56, 56);
-            NextButton.FlatAppearance.BorderSize = 0;
-            NextButton.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
-            NextButton.ForeColor = Color.FromArgb(230, 230, 230);
-            NextButton.Name = "NextButton";
-            NextButton.Size = new Size(56, 28);
-            NextButton.TabIndex = 9;
-            NextButton.Text = "Next";
-            NextButton.UseVisualStyleBackColor = false;
-            NextButton.Click += NextButton_Click;
-            //
-            // FindButton
-            //
-            FindButton.FlatStyle = FlatStyle.Flat;
-            FindButton.Location = new Point(288, 7);
-            FindButton.BackColor = Color.FromArgb(56, 56, 56);
-            FindButton.FlatAppearance.BorderSize = 0;
-            FindButton.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
-            FindButton.ForeColor = Color.FromArgb(230, 230, 230);
-            FindButton.Name = "FindButton";
-            FindButton.Size = new Size(56, 28);
-            FindButton.TabIndex = 8;
-            FindButton.Text = "Find";
-            FindButton.UseVisualStyleBackColor = false;
-            FindButton.Click += FindButton_Click;
             // 
             // searchBox
             // 
@@ -111,111 +67,155 @@ namespace CaparePlugin
             searchIcon.ForeColor = Color.FromArgb(160, 160, 160);
             searchIcon.Location = new Point(6, 7);
             searchIcon.Name = "searchIcon";
-            searchIcon.Size = new Size(16, 16);
+            searchIcon.Size = new Size(17, 12);
             searchIcon.TabIndex = 0;
             searchIcon.Text = "";
-            //
+            // 
             // txtSearch
-            //
+            // 
             txtSearch.BackColor = Color.FromArgb(56, 56, 56);
+            txtSearch.BorderStyle = BorderStyle.None;
             txtSearch.ForeColor = Color.FromArgb(230, 230, 230);
             txtSearch.Location = new Point(28, 6);
-            txtSearch.BorderStyle = BorderStyle.None;
             txtSearch.Name = "txtSearch";
-            txtSearch.KeyDown += txtSearch_KeyDown;
             txtSearch.Size = new Size(164, 16);
             txtSearch.TabIndex = 7;
-            //
+            txtSearch.KeyDown += txtSearch_KeyDown;
+            // 
             // OpenFolderButton
-            //
-            OpenFolderButton.FlatStyle = FlatStyle.Flat;
-            OpenFolderButton.Location = new Point(46, 7);
+            // 
             OpenFolderButton.BackColor = Color.FromArgb(56, 56, 56);
             OpenFolderButton.FlatAppearance.BorderSize = 0;
             OpenFolderButton.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
-            OpenFolderButton.ForeColor = Color.FromArgb(230, 230, 230);
-            OpenFolderButton.Name = "OpenFolderButton";
-            OpenFolderButton.Text = "";
-            toolTip1.SetToolTip(OpenFolderButton, "Open the folder");
+            OpenFolderButton.FlatStyle = FlatStyle.Flat;
             OpenFolderButton.Font = new Font("Segoe MDL2 Assets", 11F);
+            OpenFolderButton.ForeColor = Color.FromArgb(230, 230, 230);
+            OpenFolderButton.Location = new Point(46, 7);
+            OpenFolderButton.Name = "OpenFolderButton";
             OpenFolderButton.Size = new Size(32, 28);
             OpenFolderButton.TabIndex = 1;
+            OpenFolderButton.Text = "";
+            toolTip1.SetToolTip(OpenFolderButton, "Open the folder");
             OpenFolderButton.UseVisualStyleBackColor = false;
             OpenFolderButton.Click += OpenFolderButton_Click;
-            //
+            // 
             // SaveButton
-            //
-            SaveButton.FlatStyle = FlatStyle.Flat;
-            SaveButton.Location = new Point(8, 7);
+            // 
             SaveButton.BackColor = Color.FromArgb(56, 56, 56);
             SaveButton.FlatAppearance.BorderSize = 0;
             SaveButton.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
-            SaveButton.ForeColor = Color.FromArgb(230, 230, 230);
-            SaveButton.Name = "SaveButton";
-            SaveButton.Text = "";
-            toolTip1.SetToolTip(SaveButton, "Save");
+            SaveButton.FlatStyle = FlatStyle.Flat;
             SaveButton.Font = new Font("Segoe MDL2 Assets", 11F);
+            SaveButton.ForeColor = Color.FromArgb(230, 230, 230);
+            SaveButton.Location = new Point(8, 7);
+            SaveButton.Name = "SaveButton";
             SaveButton.Size = new Size(32, 28);
             SaveButton.TabIndex = 0;
+            SaveButton.Text = "";
+            toolTip1.SetToolTip(SaveButton, "Save");
             SaveButton.UseVisualStyleBackColor = false;
             SaveButton.Click += SaveButton_Click;
-            //
+            // 
+            // panel1
+            // 
+            panel1.BackColor = Color.FromArgb(32, 32, 32);
+            panel1.Controls.Add(NextButton);
+            panel1.Controls.Add(FindButton);
+            panel1.Controls.Add(searchBox);
+            panel1.Controls.Add(OpenFolderButton);
+            panel1.Controls.Add(SaveButton);
+            panel1.Dock = DockStyle.Top;
+            panel1.Location = new Point(0, 0);
+            panel1.Name = "panel1";
+            panel1.Size = new Size(1192, 42);
+            panel1.TabIndex = 6;
+            // 
+            // NextButton
+            // 
+            NextButton.BackColor = Color.FromArgb(56, 56, 56);
+            NextButton.FlatAppearance.BorderSize = 0;
+            NextButton.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            NextButton.FlatStyle = FlatStyle.Flat;
+            NextButton.ForeColor = Color.FromArgb(230, 230, 230);
+            NextButton.Location = new Point(348, 7);
+            NextButton.Name = "NextButton";
+            NextButton.Size = new Size(56, 28);
+            NextButton.TabIndex = 9;
+            NextButton.Text = "Next";
+            NextButton.UseVisualStyleBackColor = false;
+            NextButton.Click += NextButton_Click;
+            // 
+            // FindButton
+            // 
+            FindButton.BackColor = Color.FromArgb(56, 56, 56);
+            FindButton.FlatAppearance.BorderSize = 0;
+            FindButton.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            FindButton.FlatStyle = FlatStyle.Flat;
+            FindButton.ForeColor = Color.FromArgb(230, 230, 230);
+            FindButton.Location = new Point(288, 7);
+            FindButton.Name = "FindButton";
+            FindButton.Size = new Size(56, 28);
+            FindButton.TabIndex = 8;
+            FindButton.Text = "Find";
+            FindButton.UseVisualStyleBackColor = false;
+            FindButton.Click += FindButton_Click;
+            // 
             // splitContainer1
-            //
+            // 
+            splitContainer1.BackColor = Color.FromArgb(32, 32, 32);
             splitContainer1.Dock = DockStyle.Fill;
             splitContainer1.Location = new Point(0, 42);
             splitContainer1.Name = "splitContainer1";
-            splitContainer1.BackColor = Color.FromArgb(32, 32, 32);
-            //
+            // 
             // splitContainer1.Panel1
-            //
+            // 
+            splitContainer1.Panel1.BackColor = Color.FromArgb(43, 43, 43);
             splitContainer1.Panel1.Controls.Add(CapareTV);
             splitContainer1.Panel1.Padding = new Padding(6, 6, 0, 6);
-            splitContainer1.Panel1.BackColor = Color.FromArgb(43, 43, 43);
-            //
+            // 
             // splitContainer1.Panel2
-            //
-            splitContainer1.Panel2.Controls.Add(_mapControl);
+            // 
             splitContainer1.Panel2.AutoScroll = true;
             splitContainer1.Panel2.BackColor = Color.FromArgb(32, 32, 32);
-            splitContainer1.Size = new Size(1192, 657);
-            splitContainer1.SplitterDistance = 394;
+            splitContainer1.Panel2.Controls.Add(_mapControl);
+            splitContainer1.Size = new Size(1192, 646);
+            splitContainer1.SplitterDistance = 242;
             splitContainer1.SplitterWidth = 6;
             splitContainer1.TabIndex = 5;
-            //
+            // 
             // CapareTV
-            //
+            // 
             CapareTV.BackColor = Color.FromArgb(43, 43, 43);
+            CapareTV.BorderStyle = BorderStyle.None;
             CapareTV.CollapseSelectedNodeOnly = true;
             CapareTV.Dock = DockStyle.Fill;
             CapareTV.ForeColor = Color.FromArgb(230, 230, 230);
             CapareTV.HideSelection = false;
             CapareTV.LineColor = Color.FromArgb(110, 110, 110);
-            CapareTV.Location = new Point(0, 0);
-            CapareTV.BorderStyle = BorderStyle.None;
+            CapareTV.Location = new Point(6, 6);
             CapareTV.Name = "CapareTV";
-            CapareTV.Size = new Size(394, 657);
+            CapareTV.Size = new Size(236, 634);
             CapareTV.TabIndex = 0;
             CapareTV.AfterSelect += CapareTV_AfterSelect;
             CapareTV.NodeMouseClick += CapareTV_NodeMouseClick;
-            //
+            // 
             // _mapControl
-            //
+            // 
             _mapControl.Dock = DockStyle.Fill;
             _mapControl.Location = new Point(0, 0);
             _mapControl.Name = "_mapControl";
-            _mapControl.Size = new Size(788, 657);
+            _mapControl.Size = new Size(944, 646);
             _mapControl.TabIndex = 1;
             _mapControl.Text = "mapViewerControl1";
             _mapControl.Visible = false;
-            //
+            // 
             // CapareCM
-            //
+            // 
             CapareCM.Name = "CapareCM";
             CapareCM.Size = new Size(61, 4);
-            //
+            // 
             // CapareForm
-            //
+            // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(32, 32, 32);
@@ -232,7 +232,6 @@ namespace CaparePlugin
             searchBox.ResumeLayout(false);
             searchBox.PerformLayout();
             panel1.ResumeLayout(false);
-            panel1.PerformLayout();
             splitContainer1.Panel1.ResumeLayout(false);
             splitContainer1.Panel2.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)splitContainer1).EndInit();

@@ -3105,7 +3105,7 @@ namespace ExpansionPlugin
                 BeginInvoke(new Action(() =>
                 {
 
-                    MessageBox.Show("Errors were detected.\nPlease check the console for further info\nIf all errors are corrected please reload Expansion Manager", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    DarkMessageBox.Show("Errors were detected.\nPlease check the console for further info\nIf all errors are corrected please reload Expansion Manager", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                     Close();
                 }));
                 return;
@@ -3133,7 +3133,7 @@ namespace ExpansionPlugin
             }
             catch (Exception ex)
             {
-                MessageBox.Show($"Saving failed:\n\n{ex.Message}", "Save Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                DarkMessageBox.Show($"Saving failed:\n\n{ex.Message}", "Save Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return false;
             }
             Console.WriteLine("Saved files:");
@@ -3159,7 +3159,7 @@ namespace ExpansionPlugin
                                Environment.NewLine + $"...and {files.Count() - 15} more";
             }
 
-            MessageBox.Show(
+            DarkMessageBox.Show(
                 $"The following files were saved successfully:\n\n{fileListText}",
                 "Save Complete",
                 MessageBoxButtons.OK,
@@ -3186,7 +3186,7 @@ namespace ExpansionPlugin
         {
             if (_expansionManager.needToSave())
             {
-                DialogResult dialogResult = MessageBox.Show("You have Unsaved Changes, do you wish to save", "Unsaved Changes found", MessageBoxButtons.YesNo);
+                DialogResult dialogResult = DarkMessageBox.Show("You have Unsaved Changes, do you wish to save", "Unsaved Changes found", MessageBoxButtons.YesNo);
                 if (dialogResult == DialogResult.Yes)
                 {
                     // Keep the form open if the save failed, so the changes aren't lost
@@ -3201,7 +3201,7 @@ namespace ExpansionPlugin
             string imagePath = Path.Combine(appDirectory, "MapAddons", AppServices.GetRequired<ProjectManager>().CurrentProject.MapPath);
             if (!File.Exists(imagePath))
             {
-                MessageBox.Show($"Map File does not exist for {AppServices.GetRequired<ProjectManager>().CurrentProject.ProjectName}\nPlease download it from the Projects Manager");
+                DarkMessageBox.Show($"Map File does not exist for {AppServices.GetRequired<ProjectManager>().CurrentProject.ProjectName}\nPlease download it from the Projects Manager");
                 this.BeginInvoke(new Action(Close)); // defer until safe
                 return false;
             }
@@ -6167,7 +6167,7 @@ namespace ExpansionPlugin
             catch (Exception ex)
             {
                 Console.WriteLine($"[ERROR] Could not display {primaryData}: {ex}");
-                MessageBox.Show($"This entry can't be displayed:\n\n{ex.Message}\n\nCheck its values in the file.", "Display Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                DarkMessageBox.Show($"This entry can't be displayed:\n\n{ex.Message}\n\nCheck its values in the file.", "Display Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return false;
             }
         }
@@ -6310,6 +6310,7 @@ namespace ExpansionPlugin
                 ResetMapControl();
 
                 currentTreeNode = e.Node;
+                StatusContext.ShowFileOf(e.Node);
                 var selectedNodes = ExpansionTV.SelectedNodes.Cast<TreeNode>().ToList();
 
                 if (e.Node.Tag == null)
@@ -8263,7 +8264,7 @@ namespace ExpansionPlugin
                     }
                 }
 
-                //MessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
+                //DarkMessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
             }
         }
         private void MapControl_BuildZoneDoubleclicked(object sender, MapClickEventArgs e)
@@ -8330,7 +8331,7 @@ namespace ExpansionPlugin
                     }
                 }
 
-                //MessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
+                //DarkMessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
             }
         }
         private void MapControl_AIPatrolSingleclicked(object sender, MapClickEventArgs e)
@@ -8421,7 +8422,7 @@ namespace ExpansionPlugin
                         }
                     }
 
-                    //MessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
+                    //DarkMessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
                 }
             }
             else if (currentTreeNode.Parent.Parent.Parent.Parent.Tag is ExpansionPlugin.ExpansionQuestObjectiveAICampConfig)
@@ -8477,7 +8478,7 @@ namespace ExpansionPlugin
                         }
                     }
 
-                    //MessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
+                    //DarkMessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
                 }
             }
             else
@@ -8526,7 +8527,7 @@ namespace ExpansionPlugin
                         }
                     }
 
-                    //MessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
+                    //DarkMessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
                 }
             }
         }
@@ -8700,7 +8701,7 @@ namespace ExpansionPlugin
                     }
                 }
 
-                //MessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
+                //DarkMessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
             }
         }
         private void MapControl_TreasureHuntDoubleclicked(object? sender, MapClickEventArgs e)
@@ -8765,7 +8766,7 @@ namespace ExpansionPlugin
                     }
                 }
 
-                //MessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
+                //DarkMessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
             }
         }
         private void MapControl_AILocationNoGoAreasDoubleclicked(object sender, MapClickEventArgs e)
@@ -8829,7 +8830,7 @@ namespace ExpansionPlugin
                     }
                 }
 
-                //MessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
+                //DarkMessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
             }
         }
         private void MapControl_ServerMarkerDataDoubleclicked(object sender, MapClickEventArgs e)
@@ -8899,7 +8900,7 @@ namespace ExpansionPlugin
                     }
                 }
 
-                //MessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
+                //DarkMessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
             }
         }
         private void MapControl_VehicleSpawnPositionDoubleclicked(object sender, MapClickEventArgs e)
@@ -9037,7 +9038,7 @@ namespace ExpansionPlugin
                     }
                 }
 
-                //MessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
+                //DarkMessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
             }
         }
         private void MapControl_ServerSafeZoneDoubleclicked(object sender, MapClickEventArgs e)
@@ -9190,7 +9191,7 @@ namespace ExpansionPlugin
                     }
                 }
 
-                //MessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
+                //DarkMessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
             }
         }
         private void MapControl_SpawnLocationPositionDoubleclicked(object sender, MapClickEventArgs e)
@@ -9272,7 +9273,7 @@ namespace ExpansionPlugin
                     }
                 }
 
-                //MessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
+                //DarkMessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
             }
 
         }
@@ -9518,7 +9519,7 @@ namespace ExpansionPlugin
                     }
                 }
 
-                //MessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
+                //DarkMessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
             }
         }
         private void MapControl_P2PTraderVehicleSpawnDoubleclicked(object sender, MapClickEventArgs e)
@@ -9710,7 +9711,7 @@ namespace ExpansionPlugin
                     }
                 }
 
-                //MessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
+                //DarkMessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
             }
         }
         private void MapControl_P2PTraderSpawnPositionsDoubleclicked(object? sender, MapClickEventArgs e)
@@ -9813,7 +9814,7 @@ namespace ExpansionPlugin
                     }
                 }
 
-                //MessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
+                //DarkMessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
             }
         }
         private void MapControl_ExpansionTraderZonesPositionSingleclicked(object sender, MapClickEventArgs e)
@@ -9861,7 +9862,7 @@ namespace ExpansionPlugin
                     }
                 }
 
-                //MessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
+                //DarkMessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
             }
         }
         private void MapControl_ExpansionTraderZonePositionsDoubleclicked(object sender, MapClickEventArgs e)
@@ -9987,7 +9988,7 @@ namespace ExpansionPlugin
                     }
                 }
 
-                //MessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
+                //DarkMessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
             }
         }
         private void MapControl_ExpansionTraderMapsDoubleclicked(object? sender, MapClickEventArgs e)
@@ -10057,7 +10058,7 @@ namespace ExpansionPlugin
                     }
                 }
 
-                //MessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
+                //DarkMessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
             }
         }
         private void MapControl_ExpansionQuestNPCDataDoubleclicked(object? sender, MapClickEventArgs e)
@@ -10176,7 +10177,7 @@ namespace ExpansionPlugin
             }
             else if (currentTreeNode.Parent.Parent.Tag is ExpansionMissionsConfig)
             {
-                MessageBox.Show("Please use the right click method on the mission node.\nYou need to select which kind of mission to add.");
+                DarkMessageBox.Show("Please use the right click method on the mission node.\nYou need to select which kind of mission to add.");
             }
             else if (currentTreeNode.Tag.ToString() == "ObjectivesTreasureHuntPositions" ||
                 currentTreeNode.Parent.Parent.Tag is ExpansionQuestObjectiveTreasureHuntConfig)
@@ -10520,7 +10521,7 @@ namespace ExpansionPlugin
             // --- 3) is Lootdrop file ---
             if (currentTreeNode.Tag is AILootDrops AILootDrops)
             {
-                if (MessageBox.Show("This Will Remove The All reference to this Lootdrop, Are you sure you want to do this?", "Warning", MessageBoxButtons.YesNo, MessageBoxIcon.Warning) == DialogResult.Yes)
+                if (DarkMessageBox.Show("This Will Remove The All reference to this Lootdrop, Are you sure you want to do this?", "Warning", MessageBoxButtons.YesNo, MessageBoxIcon.Warning) == DialogResult.Yes)
                 {
                     // remove node from tree
                     if (currentTreeNode != null && currentTreeNode.Parent != null)
@@ -10562,7 +10563,7 @@ namespace ExpansionPlugin
                 // (c) Removing Loadouts file
                 else if (parent.Tag is ExpansionLoadoutConfig ExpansionLoadoutConfig)
                 {
-                    if (MessageBox.Show("This Will Remove The All reference to this Loadout, Are you sure you want to do this?", "Warning", MessageBoxButtons.YesNo, MessageBoxIcon.Warning) == DialogResult.Yes)
+                    if (DarkMessageBox.Show("This Will Remove The All reference to this Loadout, Are you sure you want to do this?", "Warning", MessageBoxButtons.YesNo, MessageBoxIcon.Warning) == DialogResult.Yes)
                     {
                         // remove node from tree
                         if (currentTreeNode != null && currentTreeNode.Parent != null)
@@ -10618,7 +10619,7 @@ namespace ExpansionPlugin
                 }
                 else
                 {
-                    MessageBox.Show($"File with the same filename allready exist.\nYou chose... poorly.");
+                    DarkMessageBox.Show($"File with the same filename allready exist.\nYou chose... poorly.");
                 }
             }
         }
@@ -10668,7 +10669,7 @@ namespace ExpansionPlugin
                 }
                 else
                 {
-                    MessageBox.Show($"File with the same filename allready exist.\nYou chose... poorly.");
+                    DarkMessageBox.Show($"File with the same filename allready exist.\nYou chose... poorly.");
                 }
             }
         }
@@ -10715,7 +10716,7 @@ namespace ExpansionPlugin
             }
             else
             {
-                MessageBox.Show($"File with the same filename allready exist.\nYou chose... poorly.");
+                DarkMessageBox.Show($"File with the same filename allready exist.\nYou chose... poorly.");
             }
 
         }
@@ -11014,7 +11015,7 @@ namespace ExpansionPlugin
                 ExpansionAIPatrolConfig ExpansionAIPatrolConfig = currentTreeNode.FindParentOfType<ExpansionAIPatrolConfig>();
                 ExpansionAIPatrol ExpansionAIPatrol = currentTreeNode.FindParentOfType<ExpansionAIPatrol>();
                 string filePath = openFileDialog.FileName;
-                DialogResult dialogResult = MessageBox.Show("Clear Exisitng Position?", "Clear position", MessageBoxButtons.YesNo);
+                DialogResult dialogResult = DarkMessageBox.Show("Clear Exisitng Position?", "Clear position", MessageBoxButtons.YesNo);
                 if (dialogResult == DialogResult.Yes)
                 {
                     ExpansionAIPatrol.Waypoints.Clear();
@@ -11710,7 +11711,7 @@ namespace ExpansionPlugin
             }
             else
             {
-                MessageBox.Show("There is already a enrty for that Explosive Type");
+                DarkMessageBox.Show("There is already a enrty for that Explosive Type");
             }
 
 
@@ -12134,7 +12135,7 @@ namespace ExpansionPlugin
                 string folder = frm.typesname;
                 if (!Helpers.TryValidateFolderName(folder, out string validationError))
                 {
-                    MessageBox.Show(validationError, "Invalid Folder Name",
+                    DarkMessageBox.Show(validationError, "Invalid Folder Name",
                         MessageBoxButtons.OK, MessageBoxIcon.Warning);
                     return;
                 }
@@ -12176,11 +12177,11 @@ namespace ExpansionPlugin
 
             if (currentTreeNode.Tag is not string tag || !tag.StartsWith("MarketCategoryRelativePath:"))
             {
-                MessageBox.Show("Cannot delete: this node does not represent a category folder.");
+                DarkMessageBox.Show("Cannot delete: this node does not represent a category folder.");
                 return;
             }
 
-            if (MessageBox.Show($"Delete folder '{currentTreeNode.Text}'?",
+            if (DarkMessageBox.Show($"Delete folder '{currentTreeNode.Text}'?",
                                 "Confirm Delete",
                                 MessageBoxButtons.YesNo,
                                 MessageBoxIcon.Warning) != DialogResult.Yes)
@@ -12215,7 +12216,7 @@ namespace ExpansionPlugin
             }
             catch (Exception ex)
             {
-                MessageBox.Show($"Error deleting folder:\n{ex.Message}",
+                DarkMessageBox.Show($"Error deleting folder:\n{ex.Message}",
                                 "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
 
@@ -12268,7 +12269,7 @@ namespace ExpansionPlugin
             {
                 if (check == categoryNode)
                 {
-                    MessageBox.Show("Cannot move a category into itself.");
+                    DarkMessageBox.Show("Cannot move a category into itself.");
                     return;
                 }
 
@@ -12376,7 +12377,7 @@ namespace ExpansionPlugin
                             return $"- {Path.Combine(path, x.category.FileName)}";
                         }));
 
-                    MessageBox.Show(
+                    DarkMessageBox.Show(
                         $"An item with classname '{newItem.ClassName}' already exists in:{Environment.NewLine}{locations}");
                     return;
                 }
@@ -12398,7 +12399,7 @@ namespace ExpansionPlugin
                             return $"- {Path.Combine(path, x.category.FileName)} (variant of '{x.ownerItem.ClassName}')";
                         }));
 
-                    MessageBox.Show(
+                    DarkMessageBox.Show(
                         $"Cannot add '{newItem.ClassName}' as a full market item because it already exists as a variant in other category files:{Environment.NewLine}{locations}");
                     return;
                 }
@@ -12412,7 +12413,7 @@ namespace ExpansionPlugin
                     string owners = string.Join(Environment.NewLine,
                         refsInSameCategory.Select(x => $"- Variant under '{x.ownerItem.ClassName}'"));
 
-                    DialogResult confirm = MessageBox.Show(
+                    DialogResult confirm = DarkMessageBox.Show(
                         $"'{newItem.ClassName}' already exists as a variant in this category:{Environment.NewLine}" +
                         owners + Environment.NewLine + Environment.NewLine +
                         "Do you want to also add it as a full market entry?",
@@ -12426,7 +12427,7 @@ namespace ExpansionPlugin
 
                 if (!_expansionManager.ExpansionMarketCategoryConfig.AddMarketItem(category, newItem, out string error))
                 {
-                    MessageBox.Show(error);
+                    DarkMessageBox.Show(error);
                     return;
                 }
 
@@ -12448,7 +12449,7 @@ namespace ExpansionPlugin
 
             if (!config.RemoveMarketItem(category, item, out string error))
             {
-                MessageBox.Show(error);
+                DarkMessageBox.Show(error);
                 return;
             }
             currentTreeNode.Remove();
@@ -12475,20 +12476,20 @@ namespace ExpansionPlugin
 
                 if (ReferenceEquals(sourceCategory, destinationCategory))
                 {
-                    MessageBox.Show("The item is already in that category.");
+                    DarkMessageBox.Show("The item is already in that category.");
                     return;
                 }
 
                 if (!_expansionManager.ExpansionMarketCategoryConfig.RemoveMarketItem(sourceCategory, item, out string removeError))
                 {
-                    MessageBox.Show(removeError);
+                    DarkMessageBox.Show(removeError);
                     return;
                 }
 
                 if (!_expansionManager.ExpansionMarketCategoryConfig.AddMarketItem(destinationCategory, item, out string addError))
                 {
                     _expansionManager.ExpansionMarketCategoryConfig.AddMarketItem(sourceCategory, item, out _);
-                    MessageBox.Show(addError);
+                    DarkMessageBox.Show(addError);
                     return;
                 }
                 TreeNode currentitemnode = currentTreeNode;
@@ -12628,7 +12629,7 @@ namespace ExpansionPlugin
                         return $"- {Path.Combine(path, x.category.FileName)}";
                     }));
 
-                MessageBox.Show(
+                DarkMessageBox.Show(
                     $"An item with classname '{variantClassName}' already exists in:{Environment.NewLine}{locations}");
                 return;
             }
@@ -12648,7 +12649,7 @@ namespace ExpansionPlugin
 
             if (!config.AddMarketItem(category, newItem, out string error))
             {
-                MessageBox.Show(error);
+                DarkMessageBox.Show(error);
                 return;
             }
 
@@ -12788,7 +12789,7 @@ namespace ExpansionPlugin
                     {
                         string message = $"The category \"{item.ClassName}\" is already added to this trader.";
 
-                        MessageBox.Show(
+                        DarkMessageBox.Show(
                             message,
                             "Duplicate Item",
                             MessageBoxButtons.OK,
@@ -12825,7 +12826,7 @@ namespace ExpansionPlugin
 
             if (missingItems == null || missingItems.Count == 0)
             {
-                MessageBox.Show("No missing attachment items found.");
+                DarkMessageBox.Show("No missing attachment items found.");
                 return;
             }
 
@@ -12861,7 +12862,7 @@ namespace ExpansionPlugin
             }
             ExpansionTV.SelectedNode = NewItemnode;
 
-            MessageBox.Show($"Added {addedCount} missing trader items.");
+            DarkMessageBox.Show($"Added {addedCount} missing trader items.");
         }
         private void previewTraderToolStripMenuItem_Click(object sender, EventArgs e)
         {
@@ -13016,7 +13017,7 @@ namespace ExpansionPlugin
 
             if (hasSpecialData)
             {
-                DialogResult clearResult = MessageBox.Show(
+                DialogResult clearResult = DarkMessageBox.Show(
                     "Special properties are currently set (Name / Loadout / Faction).\n\n" +
                     "To add Trader NPC Items, these must be cleared.\n\n" +
                     "Do you want to clear them now?",
@@ -13105,7 +13106,7 @@ namespace ExpansionPlugin
 
             if (hasItems)
             {
-                DialogResult result = MessageBox.Show(
+                DialogResult result = DarkMessageBox.Show(
                     "This Trader already has Items assigned.\n\n" +
                     "To add Special properties, all Items must be cleared.\n\n" +
                     "Do you want to clear Items and continue?",
@@ -13156,7 +13157,7 @@ namespace ExpansionPlugin
             if (map == null || map.Special == null)
                 return;
 
-            DialogResult result = MessageBox.Show(
+            DialogResult result = DarkMessageBox.Show(
                 "This will remove all Special properties (Name, Loadout, Faction).\n\n" +
                 "All values will be set to NULL.\n\n" +
                 "Do you want to continue?",
@@ -13187,7 +13188,7 @@ namespace ExpansionPlugin
 
             if (TMzone == null || TMzone.Count == 0)
             {
-                MessageBox.Show(
+                DarkMessageBox.Show(
                     "This trader is not in any zone.",
                     "Zone Check",
                     MessageBoxButtons.OK,
@@ -13202,7 +13203,7 @@ namespace ExpansionPlugin
                 TMzone.Select(z => z.m_DisplayName) // adjust property if needed
             );
 
-            MessageBox.Show(
+            DarkMessageBox.Show(
                 $"This trader is in the following zone(s):{Environment.NewLine}{Environment.NewLine}{zoneList}",
                 "Zone Check",
                 MessageBoxButtons.OK,
@@ -13269,7 +13270,7 @@ namespace ExpansionPlugin
             {
                 ExpansionTraderMaps ExpansionTraderMaps = currentTreeNode.FindParentOfType<ExpansionTraderMaps>();
                 string filePath = openFileDialog.FileName;
-                DialogResult dialogResult = MessageBox.Show("Clear Exisitng Position?", "Clear position", MessageBoxButtons.YesNo);
+                DialogResult dialogResult = DarkMessageBox.Show("Clear Exisitng Position?", "Clear position", MessageBoxButtons.YesNo);
                 if (dialogResult == DialogResult.Yes)
                 {
                     ExpansionTraderMaps.Positions.Clear();
@@ -15141,7 +15142,7 @@ namespace ExpansionPlugin
 
             if (objectiveConfig == null)
             {
-                MessageBox.Show($"Objective {objectiveRef.ID} not found.");
+                DarkMessageBox.Show($"Objective {objectiveRef.ID} not found.");
                 return;
             }
             var targetNode = Helpers.FindNodeByTag(ExpansionTV.Nodes, objectiveConfig);
@@ -15324,7 +15325,7 @@ namespace ExpansionPlugin
                 : quest.FactionReputationRewardsList;
             if (existing.Any(x => x.Faction == frep.Faction))
             {
-                MessageBox.Show($"This list already has a {frep.Faction} entry. Change that entry's faction before adding another.",
+                DarkMessageBox.Show($"This list already has a {frep.Faction} entry. Change that entry's faction before adding another.",
                     "Faction Reputation", MessageBoxButtons.OK, MessageBoxIcon.Information);
                 return;
             }
@@ -15942,17 +15943,17 @@ namespace ExpansionPlugin
         private void button2_Click(object sender, EventArgs e)
         {
             if (!TreeSearch.Find(txtSearch.Text) && txtSearch.Text.Trim().Length > 0)
-                MessageBox.Show("No matches found.");
+                DarkMessageBox.Show("No matches found.");
         }
         private void button3_Click(object sender, EventArgs e)
         {
             switch (TreeSearch.Next(txtSearch.Text, wrap: false))
             {
                 case TreeSearchStep.AtEnd:
-                    MessageBox.Show("No more matches.");
+                    DarkMessageBox.Show("No more matches.");
                     break;
                 case TreeSearchStep.NoMatches when txtSearch.Text.Trim().Length > 0:
-                    MessageBox.Show("No matches found.");
+                    DarkMessageBox.Show("No matches found.");
                     break;
             }
         }

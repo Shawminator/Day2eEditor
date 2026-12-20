@@ -90,7 +90,7 @@ namespace EconomyPlugin
             // keep using it, but it no longer stands for anything, so advise deleting it.
             if (emptiedUserFlags.Count > 0)
             {
-                MessageBox.Show(
+                DarkMessageBox.Show(
                     $"Removing '{uuname}' left these user usage flags with no usage flags in them:\n\n" +
                     string.Join("\n", emptiedUserFlags) +
                     "\n\nAn empty user flag does nothing, but any types that use it still reference it. " +
@@ -117,7 +117,7 @@ namespace EconomyPlugin
             if (economyManager.DefinitionFlagExists(DefinitionFlagKind.Usage, newName))
             {
                 Cursor.Current = Cursors.Default;
-                MessageBox.Show($"'{newName}' already exists. Choose a different name.", "Rename", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                DarkMessageBox.Show($"'{newName}' already exists. Choose a different name.", "Rename", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
             uu.name = newName;

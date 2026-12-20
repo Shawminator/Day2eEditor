@@ -146,7 +146,7 @@ namespace DayZFileManagerPlugin
         {
             if (pendingListView.CheckedItems.Count == 0)
             {
-                MessageBox.Show(
+                DarkMessageBox.Show(
                     "No files selected.",
                     "Upload",
                     MessageBoxButtons.OK,
@@ -244,7 +244,7 @@ namespace DayZFileManagerPlugin
                 {
                     Cursor.Current = Cursors.Default;
                     Console.WriteLine($"[FAIL] {action}: {displayName} - {ex.Message}");
-                    MessageBox.Show(
+                    DarkMessageBox.Show(
                         $"Failed:\n{displayName}\n\n{ex.Message}",
                         "Transfer Error",
                         MessageBoxButtons.OK,
@@ -275,7 +275,7 @@ namespace DayZFileManagerPlugin
                         if (!File.Exists(localPath))
                         {
                             Cursor.Current = Cursors.Default;
-                            var answer = MessageBox.Show(
+                            var answer = DarkMessageBox.Show(
                                 $"{displayName} no longer exists on your PC, so it can't be uploaded.\n\n{localPath}\n\nTake it off the list?",
                                 "File Missing",
                                 MessageBoxButtons.YesNoCancel,
@@ -299,7 +299,7 @@ namespace DayZFileManagerPlugin
 
                             // It was on the server when we last synced, so someone has deleted it there since
                             Cursor.Current = Cursors.Default;
-                            var answer = MessageBox.Show(
+                            var answer = DarkMessageBox.Show(
                                 $"{displayName} has been deleted from the server since you last synced it.\n\n" +
                                 "Upload your copy anyway?\n\n" +
                                 "Yes: upload it\nNo: skip it for now\nCancel: stop",
@@ -342,7 +342,7 @@ namespace DayZFileManagerPlugin
                         if (lastSynced != null && (remote.Modified - lastSynced.Value).Duration() > TimeTolerance)
                         {
                             Cursor.Current = Cursors.Default;
-                            var answer = MessageBox.Show(
+                            var answer = DarkMessageBox.Show(
                                 $"{displayName} has been changed on the server since you last synced it " +
                                 $"(server copy changed {remote.Modified.ToLocalTime():yyyy-MM-dd HH:mm}).\n\n" +
                                 "Delete it from the server anyway?\n\n" +
@@ -544,7 +544,7 @@ namespace DayZFileManagerPlugin
         private void ShowTransferError(string action, Exception ex)
         {
             Console.WriteLine($"[FAIL] {action}: {ex.Message}");
-            MessageBox.Show(
+            DarkMessageBox.Show(
                 $"{action} failed:\n\n{ex.Message}",
                 "File Transfer",
                 MessageBoxButtons.OK,
@@ -558,7 +558,7 @@ namespace DayZFileManagerPlugin
             bool ok = ftp.TestConnection(_projectManager.CurrentProject.ServerSettings);
             if (ok)
             {
-                MessageBox.Show(
+                DarkMessageBox.Show(
                     "Connection successful.",
                     "File Transfer",
                     MessageBoxButtons.OK,
@@ -566,7 +566,7 @@ namespace DayZFileManagerPlugin
             }
             else
             {
-                MessageBox.Show(
+                DarkMessageBox.Show(
                     "Connection failed.",
                     "File Transfer",
                     MessageBoxButtons.OK,
@@ -586,7 +586,7 @@ namespace DayZFileManagerPlugin
         }
         private void DownloadAllButton_Click(object sender, EventArgs e)
         {
-            var result = MessageBox.Show(
+            var result = DarkMessageBox.Show(
                 "This will remove ALL local files in the selected profile and mission folders.\n\nDo you want to continue?",
                 "Confirm Download",
                 MessageBoxButtons.YesNo,
@@ -699,7 +699,7 @@ namespace DayZFileManagerPlugin
         }
         private void button1_Click(object sender, EventArgs e)
         {
-            var result = MessageBox.Show(
+            var result = DarkMessageBox.Show(
                 "This will Download and Overwrite any Map_out.txt thats it currently in the profile dir.\n\nDo you want to continue?",
                 "Confirm Download",
                 MessageBoxButtons.YesNo,
@@ -726,7 +726,7 @@ namespace DayZFileManagerPlugin
         }
         private void button2_Click(object sender, EventArgs e)
         {
-            var result = MessageBox.Show(
+            var result = DarkMessageBox.Show(
                 $"This will overwrite any {AttachmentDumpFile} that's currently in the profile folder.\n\nDo you want to continue?",
                 "Confirm Download",
                 MessageBoxButtons.YesNo,

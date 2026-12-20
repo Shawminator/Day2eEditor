@@ -68,5 +68,11 @@ namespace CaparePlugin
             UpdateTreeNodeText();
             DataChanged?.Invoke();
         }
+        private void PickTypeButton_Click(object sender, EventArgs e)
+        {
+            string? item = CapareTypePicker.PickOne();
+            if (item != null)
+                LootBoxNameTB.Text = item; // LootBoxNameTB_TextChanged saves it and updates the tree
+        }
     }
 }

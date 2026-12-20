@@ -91,7 +91,7 @@ namespace ExpansionPlugin
                 if (!int.TryParse(e.FormattedValue.ToString(), out int value) || value < 0)
                 {
                     e.Cancel = true;
-                    MessageBox.Show("Please enter a valid non-negative number.");
+                    DarkMessageBox.Show("Please enter a valid non-negative number.");
                 }
             }
         }

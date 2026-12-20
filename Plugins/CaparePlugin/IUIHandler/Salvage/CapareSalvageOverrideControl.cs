@@ -70,6 +70,12 @@ namespace CaparePlugin
             UpdateTreeNodeText();
             DataChanged?.Invoke();
         }
+        private void PickTypeButton_Click(object sender, EventArgs e)
+        {
+            string? item = CapareTypePicker.PickOne();
+            if (item != null)
+                ClassNameTB.Text = item; // ClassNameTB_TextChanged saves it and updates the tree
+        }
         private void BasketComboBox_TextChanged(object sender, EventArgs e)
         {
             if (_suppressEvents) return;

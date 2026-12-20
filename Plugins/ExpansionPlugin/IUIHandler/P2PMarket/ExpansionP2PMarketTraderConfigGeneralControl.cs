@@ -156,7 +156,7 @@ namespace ExpansionPlugin
             int newid = (int)m_TraderIDNUD.Value;
             if (AllPSIDs.Contains(newid))
             {
-                MessageBox.Show($"P2P Trader ID {newid} is allready in use, Please select a different ID");
+                DarkMessageBox.Show($"P2P Trader ID {newid} is allready in use, Please select a different ID");
                 _suppressEvents = true;
                 m_TraderIDNUD.Value = (int)_data.m_TraderID;
                 _suppressEvents = false;

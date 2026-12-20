@@ -109,7 +109,7 @@ namespace ExpansionPlugin
             int newid = (int)QuestsObjectivesIDNUD.Value;
             if (AllObjectiveIDs.Contains(newid))
             {
-                MessageBox.Show($"ID:{newid} is allready in use, Please select a different ID");
+                DarkMessageBox.Show($"ID:{newid} is allready in use, Please select a different ID");
                 _suppressEvents = true;
                 QuestsObjectivesIDNUD.Value = (int)_data.ID;
                 _suppressEvents = false;

@@ -140,8 +140,8 @@ namespace Day2eEditor
             this.m_coll = new ArrayList();
 
             HideSelection = false;
-
-
+            // No dotted lines joining the nodes; the expand arrows and indents show the levels
+            ShowLines = false;
         }
 
         protected override void OnLayout(LayoutEventArgs levent)

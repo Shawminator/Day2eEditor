@@ -29,6 +29,9 @@ namespace Day2eEditor
     public interface IHostShell
     {
         void SetStatusText(string text);
+        // What the open plugin is showing (the selected file, a count...), next to the project in the
+        // status bar. An empty string hides it.
+        void SetContextText(string text);
     }
 
     public class SyncItem

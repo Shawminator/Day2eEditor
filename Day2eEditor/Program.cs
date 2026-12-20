@@ -21,6 +21,9 @@ namespace Day2eEditor
             Environment.CurrentDirectory = AppContext.BaseDirectory;
 
             ApplicationConfiguration.Initialize();
+            // Before any window is made: the start-up message boxes below are WinForms windows, and the mode
+            // can't be changed once one exists
+            Application.SetHighDpiMode(HighDpiMode.PerMonitorV2);
 
             // DayZ config files always use '.' decimals; don't let the PC's regional settings change how numbers are read or written
             CultureInfo.DefaultThreadCurrentCulture = CultureInfo.InvariantCulture;
@@ -37,7 +40,7 @@ namespace Day2eEditor
                 if (updateResult.MissingRuntime is int runtime)
                 {
                     string url = UpdateCheckResult.RuntimeDownloadUrl(runtime);
-                    var answer = MessageBox.Show(
+                    var answer = DarkMessageBox.Show(
                         $"A new version of Day2eEditor is available, but it needs the .NET {runtime} Desktop Runtime, which isn't installed on this PC.\n\n" +
                         $"Install \".NET Desktop Runtime {runtime}\" (Windows x64) from:\n{url}\n\n" +
                         "Then restart the editor and it will update. Until then, this version keeps working as it is.\n\n" +
@@ -50,12 +53,12 @@ namespace Day2eEditor
                     }
                 }
                 if (updateResult.Errors.Count > 0)
-                    MessageBox.Show("Some updates could not be installed:\n\n" + string.Join("\n\n", updateResult.Errors),
+                    DarkMessageBox.Show("Some updates could not be installed:\n\n" + string.Join("\n\n", updateResult.Errors),
                                     "Update Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
             catch (Exception ex)
             {
-                MessageBox.Show($"Update failed:\n{ex.Message}", "Update Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                DarkMessageBox.Show($"Update failed:\n{ex.Message}", "Update Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
             // Never leave the Projects window without a manifest, whatever happened above.
             try { AppServices.GetRequired<Manifest>(); }
@@ -75,7 +78,7 @@ namespace Day2eEditor
             projectManager.Load();
             if (projectManager.LoadError != null)
             {
-                MessageBox.Show(projectManager.LoadError, "Projects", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                DarkMessageBox.Show(projectManager.LoadError, "Projects", MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
 
             // Register upload tracker
@@ -93,7 +96,7 @@ namespace Day2eEditor
             AppServices.Register(uploadTracker);
             if (uploadTracker.LoadError != null)
             {
-                MessageBox.Show(uploadTracker.LoadError, "Upload Tracker", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                DarkMessageBox.Show(uploadTracker.LoadError, "Upload Tracker", MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
 
             string activeProject = projectManager.CurrentProject == null
@@ -125,8 +128,7 @@ namespace Day2eEditor
                     errorForm.ShowDialog();
                 }
             }
-            // Visual styles and text rendering are already set by ApplicationConfiguration.Initialize()
-            Application.SetHighDpiMode(HighDpiMode.PerMonitorV2);
+            // Visual styles, text rendering and the DPI mode are set at the top
             Application.Run(new Form1(activeProject));
         }
     }

@@ -181,7 +181,7 @@ namespace ExpansionPlugin
             int newid = (int)IDNUD.Value;
             if (AllQuestIDs.Contains(newid))
             {
-                MessageBox.Show("That quest ID is allready in use, Please select a different ID");
+                DarkMessageBox.Show("That quest ID is allready in use, Please select a different ID");
                 _suppressEvents = true;
                 IDNUD.Value = (int)_data.ID;
                 _suppressEvents = false;

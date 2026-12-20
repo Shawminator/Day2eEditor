@@ -64,7 +64,7 @@ namespace ExpansionPlugin
                 else
                 {
                     // Optional: log/diagnose missing PictureBox
-                    MessageBox.Show($"PictureBox '{property.Name}Colour' not found.");
+                    DarkMessageBox.Show($"PictureBox '{property.Name}Colour' not found.");
                 }
             }
             _suppressEvents = false;

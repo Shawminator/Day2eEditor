@@ -43,6 +43,7 @@ namespace ExpansionPlugin
             treeViewFolders.Margin = new Padding(3, 2, 3, 2);
             treeViewFolders.BorderStyle = BorderStyle.None;
             treeViewFolders.Name = "treeViewFolders";
+            treeViewFolders.ShowLines = false;
             treeViewFolders.Size = new Size(367, 401);
             treeViewFolders.TabIndex = 0;
             treeViewFolders.AfterCheck += treeViewFolders_AfterCheck;

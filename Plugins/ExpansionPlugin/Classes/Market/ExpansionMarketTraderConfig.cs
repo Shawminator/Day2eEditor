@@ -501,7 +501,7 @@ namespace ExpansionPlugin
                 if (marketCategory == null)
                 {
                     fixes.Add($"MARKET CONFIGURATION ERROR: Category '{categoryPath}' does not exist");
-                    MessageBox.Show($"MARKET CONFIGURATION ERROR: Category '{categoryPath}' does not exist.\nPlease manually check {FileName} for this");
+                    DarkMessageBox.Show($"MARKET CONFIGURATION ERROR: Category '{categoryPath}' does not exist.\nPlease manually check {FileName} for this");
                 }
 
                 var traderCategory = new ExpansionMarketTraderCategory(categoryPath, marketCategory, buySell);

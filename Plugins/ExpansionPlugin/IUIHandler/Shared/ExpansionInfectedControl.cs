@@ -121,7 +121,7 @@ namespace ExpansionPlugin
                 }
                 else
                 {
-                    MessageBox.Show("Infected Type allready in the list.....");
+                    DarkMessageBox.Show("Infected Type allready in the list.....");
                 }
             }
             
@@ -137,7 +137,7 @@ namespace ExpansionPlugin
             }
             else
             {
-                MessageBox.Show("Infected Type allready in the list.....");
+                DarkMessageBox.Show("Infected Type allready in the list.....");
             }
         }
     }

@@ -31,6 +31,7 @@
             groupBox1 = new Day2eEditor.DarkGroupBox();
             IngredientNameL = new Label();
             IngredientNameTB = new Day2eEditor.DarkTextBox();
+            PickTypeButton = new Button();
             PreviewImageL = new Label();
             PreviewImageTB = new Day2eEditor.DarkTextBox();
             PreviewNameL = new Label();
@@ -52,6 +53,7 @@
             //
             groupBox1.Controls.Add(IngredientNameL);
             groupBox1.Controls.Add(IngredientNameTB);
+            groupBox1.Controls.Add(PickTypeButton);
             groupBox1.Controls.Add(PreviewImageL);
             groupBox1.Controls.Add(PreviewImageTB);
             groupBox1.Controls.Add(PreviewNameL);
@@ -92,9 +94,25 @@
             IngredientNameTB.Margin = new Padding(4, 3, 4, 3);
             IngredientNameTB.BorderStyle = BorderStyle.FixedSingle;
             IngredientNameTB.Name = "IngredientNameTB";
-            IngredientNameTB.Size = new Size(230, 23);
+            IngredientNameTB.Size = new Size(196, 23);
             IngredientNameTB.TabIndex = 1;
             IngredientNameTB.TextChanged += IngredientNameTB_TextChanged;
+            //
+            // PickTypeButton
+            //
+            PickTypeButton.BackColor = Color.FromArgb(56, 56, 56);
+            PickTypeButton.FlatAppearance.BorderSize = 0;
+            PickTypeButton.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            PickTypeButton.FlatStyle = FlatStyle.Flat;
+            PickTypeButton.ForeColor = Color.FromArgb(230, 230, 230);
+            PickTypeButton.Location = new Point(390, 33);
+            PickTypeButton.Margin = new Padding(4, 3, 4, 3);
+            PickTypeButton.Name = "PickTypeButton";
+            PickTypeButton.Size = new Size(30, 25);
+            PickTypeButton.TabIndex = 50;
+            PickTypeButton.Text = "...";
+            PickTypeButton.UseVisualStyleBackColor = false;
+            PickTypeButton.Click += PickTypeButton_Click;
             //
             // PreviewImageL
             //
@@ -258,6 +276,7 @@
         private Day2eEditor.DarkGroupBox groupBox1;
         private Label IngredientNameL;
         private Day2eEditor.DarkTextBox IngredientNameTB;
+        private Button PickTypeButton;
         private Label PreviewImageL;
         private Day2eEditor.DarkTextBox PreviewImageTB;
         private Label PreviewNameL;

@@ -81,7 +81,7 @@ namespace ExpansionPlugin
             {
                 _suppressEvents = true;
                 HardlineFactionIDNUD.Value = _data.FactionID;
-                MessageBox.Show($"a Faction Rep is allready in the list for ID:{newid}");
+                DarkMessageBox.Show($"a Faction Rep is allready in the list for ID:{newid}");
                 _suppressEvents = false;
             }
         }

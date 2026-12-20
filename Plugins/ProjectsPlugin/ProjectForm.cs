@@ -89,20 +89,20 @@ namespace ProjectsPlugin
                 {
                     await AppServices.GetRequired<IPluginInstaller>().DownloadNewPluginAsync(plugin);
                     this.Cursor = Cursors.Default;
-                    MessageBox.Show($"{plugin.Name} Downloaded.", "Plugin Download", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    DarkMessageBox.Show($"{plugin.Name} Downloaded.", "Plugin Download", MessageBoxButtons.OK, MessageBoxIcon.Information);
                     MarkInstalled(item);
                 }
                 else if (item?.Tag is MapAddonInfo mapaddoninfo)
                 {
                     await AppServices.GetRequired<IPluginInstaller>().DownloadMapAddonAsync(mapaddoninfo);
                     this.Cursor = Cursors.Default;
-                    MessageBox.Show($"{mapaddoninfo.Name} Downloaded.", "MapAddon Download", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    DarkMessageBox.Show($"{mapaddoninfo.Name} Downloaded.", "MapAddon Download", MessageBoxButtons.OK, MessageBoxIcon.Information);
                     MarkInstalled(item);
                 }
             }
             catch (Exception ex)
             {
-                MessageBox.Show($"Download failed:\n\n{ex.Message}", "Download Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                DarkMessageBox.Show($"Download failed:\n\n{ex.Message}", "Download Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
             finally
             {
@@ -123,7 +123,7 @@ namespace ProjectsPlugin
         {
             if (_clickedItem?.Tag is PluginInfo plugin)
             {
-                var result = MessageBox.Show($"Are you sure you want to remove {plugin.Name}?\nIt will be deleted on next application start.",
+                var result = DarkMessageBox.Show($"Are you sure you want to remove {plugin.Name}?\nIt will be deleted on next application start.",
                                              "Confirm Removal",
                                              MessageBoxButtons.YesNo,
                                              MessageBoxIcon.Question);
@@ -139,17 +139,17 @@ namespace ProjectsPlugin
                     {
                         if (!File.Exists(pluginPath) && File.Exists(deleteMarkerPath))
                         {
-                            MessageBox.Show($"{plugin.Name} is already marked for deletion. It will be removed on next start.", "Marked", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                            DarkMessageBox.Show($"{plugin.Name} is already marked for deletion. It will be removed on next start.", "Marked", MessageBoxButtons.OK, MessageBoxIcon.Information);
                             _clickedItem = null;
                             return;
                         }
                         // overwrite: a marker left from an earlier removal that couldn't be deleted yet
                         File.Move(pluginPath, deleteMarkerPath, overwrite: true);
-                        MessageBox.Show($"{plugin.Name} marked for deletion. It will be removed on next start.", "Marked", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                        DarkMessageBox.Show($"{plugin.Name} marked for deletion. It will be removed on next start.", "Marked", MessageBoxButtons.OK, MessageBoxIcon.Information);
                     }
                     catch (Exception ex)
                     {
-                        MessageBox.Show($"Failed to mark plugin for deletion: {ex.Message}", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        DarkMessageBox.Show($"Failed to mark plugin for deletion: {ex.Message}", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                     }
 
                     _clickedItem = null;
@@ -169,7 +169,7 @@ namespace ProjectsPlugin
 
                 if (usedBy.Count > 0)
                 {
-                    var result = MessageBox.Show($"{mapaddoninfo.Name} is used by: {string.Join(", ", usedBy)}.\nAre you sure you want to remove it?",
+                    var result = DarkMessageBox.Show($"{mapaddoninfo.Name} is used by: {string.Join(", ", usedBy)}.\nAre you sure you want to remove it?",
                                                  "Confirm Removal",
                                                  MessageBoxButtons.YesNo,
                                                  MessageBoxIcon.Question);
@@ -188,7 +188,7 @@ namespace ProjectsPlugin
                 catch (Exception ex)
                 {
                     // Usually the map is open in a map view; it can be removed once that is closed
-                    MessageBox.Show($"{mapaddoninfo.Name} could not be removed:\n\n{ex.Message}\n\nClose any map views using it and try again.",
+                    DarkMessageBox.Show($"{mapaddoninfo.Name} could not be removed:\n\n{ex.Message}\n\nClose any map views using it and try again.",
                         "Remove MapAddon", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 }
             }
@@ -294,7 +294,7 @@ namespace ProjectsPlugin
                 string ProjectName = ProjectNameTB.Text.Trim();
                 if (ProjectFolder == "" || ProjectName == "")
                 {
-                    MessageBox.Show("Please select both a Project name and a directory where to save it.");
+                    DarkMessageBox.Show("Please select both a Project name and a directory where to save it.");
                     return;
                 }
                 if (!CheckNewProjectName(ProjectName, usedAsFolder: true))
@@ -302,7 +302,7 @@ namespace ProjectsPlugin
 
                 if (ProjectProfileTB.Text.Trim() == "" || ProjectMissionFolderTB.Text.Trim() == "")
                 {
-                    MessageBox.Show("Please select both a Profile name and an exact mpmission name.");
+                    DarkMessageBox.Show("Please select both a Profile name and an exact mpmission name.");
                     return;
                 }
                 Directory.CreateDirectory(Path.Combine(ProjectFolder, ProjectName));
@@ -334,7 +334,7 @@ namespace ProjectsPlugin
                 string ProjectName = ProjectNameTB.Text.Trim();
                 if (ProjectName == "")
                 {
-                    MessageBox.Show("Please select a Project name.");
+                    DarkMessageBox.Show("Please select a Project name.");
                     return;
                 }
                 if (!CheckNewProjectName(ProjectName, usedAsFolder: false))
@@ -344,12 +344,12 @@ namespace ProjectsPlugin
                 // The text boxes start out holding placeholder text, so make sure real folders were picked
                 if (!Directory.Exists(ProjectProfileTB.Text) || !Directory.Exists(missionsfolder))
                 {
-                    MessageBox.Show("Please select both the profile folder and the mission folder using the buttons.");
+                    DarkMessageBox.Show("Please select both the profile folder and the mission folder using the buttons.");
                     return;
                 }
                 if (!Directory.Exists(ProjectPath))
                 {
-                    MessageBox.Show("The project folder could not be worked out. The mission folder must be inside an \"mpmissions\" folder, " +
+                    DarkMessageBox.Show("The project folder could not be worked out. The mission folder must be inside an \"mpmissions\" folder, " +
                                     "and the profile folder must be in the same server folder as that \"mpmissions\" folder.");
                     return;
                 }
@@ -366,7 +366,7 @@ namespace ProjectsPlugin
                 project.ProjectRoot = ProjectPath;
                 if (!AddNewProject(project))
                     return;
-                MessageBox.Show("Project created, select the project from the list and load....");
+                DarkMessageBox.Show("Project created, select the project from the list and load....");
             }
         }
         // Refuses names already used by a project, and names that can't be a folder name
@@ -374,13 +374,13 @@ namespace ProjectsPlugin
         {
             if (_ProjectManager.ProjectExists(projectName))
             {
-                MessageBox.Show($"A project called {projectName} already exists. Please choose another name.",
+                DarkMessageBox.Show($"A project called {projectName} already exists. Please choose another name.",
                     "Create Project", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return false;
             }
             if (usedAsFolder && projectName.IndexOfAny(Path.GetInvalidFileNameChars()) >= 0)
             {
-                MessageBox.Show("The project name is used as a folder name, so it can't contain any of these: \\ / : * ? \" < > |",
+                DarkMessageBox.Show("The project name is used as a folder name, so it can't contain any of these: \\ / : * ? \" < > |",
                     "Create Project", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return false;
             }
@@ -390,7 +390,7 @@ namespace ProjectsPlugin
         {
             if (!_ProjectManager.AddProject(project))
             {
-                MessageBox.Show($"A project called {project.ProjectName} already exists. Please choose another name.",
+                DarkMessageBox.Show($"A project called {project.ProjectName} already exists. Please choose another name.",
                     "Create Project", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return false;
             }
@@ -436,7 +436,7 @@ namespace ProjectsPlugin
             }
             catch (Exception ex)
             {
-                MessageBox.Show($"The map for this project could not be downloaded:\n\n{ex.Message}\n\nYou can install it later from the Map Addons list.",
+                DarkMessageBox.Show($"The map for this project could not be downloaded:\n\n{ex.Message}\n\nYou can install it later from the Map Addons list.",
                     "MapAddon Download", MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
         }
@@ -503,7 +503,7 @@ namespace ProjectsPlugin
             {
                 ProjectFolderTB.Text = NotWorkedOut;
                 if (showMismatch)
-                    MessageBox.Show("The mission folder must be inside a folder called \"mpmissions\", e.g. ...\\mpmissions\\dayzOffline.chernarusplus.",
+                    DarkMessageBox.Show("The mission folder must be inside a folder called \"mpmissions\", e.g. ...\\mpmissions\\dayzOffline.chernarusplus.",
                         "Mission Folder", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
@@ -517,7 +517,7 @@ namespace ProjectsPlugin
 
             ProjectFolderTB.Text = NotWorkedOut;
             if (showMismatch)
-                MessageBox.Show("The profile folder and the mpmissions folder don't seem to be in the same server folder. Check you have selected the correct folders.",
+                DarkMessageBox.Show("The profile folder and the mpmissions folder don't seem to be in the same server folder. Check you have selected the correct folders.",
                     "Project Folder", MessageBoxButtons.OK, MessageBoxIcon.Warning);
         }
         private void listBoxProjects_MouseDown(object sender, MouseEventArgs e)
@@ -544,13 +544,13 @@ namespace ProjectsPlugin
             if (_ProjectManager.CurrentProject?.ProjectName == selected.ProjectName)
             {
                 // Already active, do nothing
-                MessageBox.Show($"{selected.ProjectName} is already the active project.", "Info", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                DarkMessageBox.Show($"{selected.ProjectName} is already the active project.", "Info", MessageBoxButtons.OK, MessageBoxIcon.Information);
                 return;
             }
 
             _ProjectManager.SetCurrentProject(selected);
             UpdateEditLock(selected);
-            MessageBox.Show($"{selected.ProjectName} is now the active project.");
+            DarkMessageBox.Show($"{selected.ProjectName} is now the active project.");
 
             AppServices.GetRequired<IHostShell>().SetStatusText($"Active Project:{selected.ProjectName}");
         }
@@ -563,12 +563,12 @@ namespace ProjectsPlugin
                 string missionDir = Path.Combine(selected.ProjectRoot, "mpmissions", selected.MpMissionPath);
                 string profileDir = Path.Combine(selected.ProjectRoot, selected.ProfileName);
 
-                DialogResult result = MessageBox.Show($"Yes will remove the project and delete its mission and profile folders:\n{missionDir}\n{profileDir}\n\nNo will only remove the project from the editor\nCancel will return with no changes", "Delete All Files.....", MessageBoxButtons.YesNoCancel, MessageBoxIcon.Warning);
+                DialogResult result = DarkMessageBox.Show($"Yes will remove the project and delete its mission and profile folders:\n{missionDir}\n{profileDir}\n\nNo will only remove the project from the editor\nCancel will return with no changes", "Delete All Files.....", MessageBoxButtons.YesNoCancel, MessageBoxIcon.Warning);
                 if (result == DialogResult.Yes)
                 {
 
                     bool filesDeleted = false;
-                    if (MessageBox.Show("Double checking you want to remove all files\nselecting no will still remove the project from the editor but keep all files in the project folder\nAre you sure you want to do this?", "Warning", MessageBoxButtons.YesNo, MessageBoxIcon.Warning) == DialogResult.Yes)
+                    if (DarkMessageBox.Show("Double checking you want to remove all files\nselecting no will still remove the project from the editor but keep all files in the project folder\nAre you sure you want to do this?", "Warning", MessageBoxButtons.YesNo, MessageBoxIcon.Warning) == DialogResult.Yes)
                     {
                         filesDeleted = true;
                         // Only delete the folders the project owns. For a project made from existing files,
@@ -589,17 +589,17 @@ namespace ProjectsPlugin
                         catch (Exception ex)
                         {
                             filesDeleted = false;
-                            MessageBox.Show($"Some project files could not be deleted:\n\n{ex.Message}", "Delete Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                            DarkMessageBox.Show($"Some project files could not be deleted:\n\n{ex.Message}", "Delete Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                         }
                     }
                     RemoveProject(selected);
-                    MessageBox.Show(filesDeleted ? "Project and files Removed...." : "Project Removed. Its files were kept....",
+                    DarkMessageBox.Show(filesDeleted ? "Project and files Removed...." : "Project Removed. Its files were kept....",
                         "Done", MessageBoxButtons.OK, MessageBoxIcon.Asterisk);
                 }
                 else if (result == DialogResult.No)
                 {
                     RemoveProject(selected);
-                    MessageBox.Show("Project Removed....", "Done", MessageBoxButtons.OK, MessageBoxIcon.Asterisk);
+                    DarkMessageBox.Show("Project Removed....", "Done", MessageBoxButtons.OK, MessageBoxIcon.Asterisk);
                 }
                 else if (result == DialogResult.Cancel)
                 {
@@ -686,7 +686,7 @@ namespace ProjectsPlugin
             // Renaming goes through ProjectManager so the active project and pending uploads follow the new name
             if (!_ProjectManager.RenameProject(p, newName))
             {
-                MessageBox.Show($"A project called {newName} already exists.", "Rename", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                DarkMessageBox.Show($"A project called {newName} already exists.", "Rename", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
             if (_ProjectManager.CurrentProject == p)
@@ -711,7 +711,7 @@ namespace ProjectsPlugin
             // Keep the saved project selected, so the boxes and the highlighted project agree
             listBoxProjects.SelectedItem = p;
             listBoxProjects.Invalidate();
-            MessageBox.Show("Projects Json has now been saved.");
+            DarkMessageBox.Show("Projects Json has now been saved.");
         }
         private void button1_Click(object sender, EventArgs e)
         {
@@ -742,13 +742,13 @@ namespace ProjectsPlugin
             var project = _ProjectManager.CurrentProject;
             if (project == null)
             {
-                MessageBox.Show($"Set a project as active first: {action} uses the active project's map.",
+                DarkMessageBox.Show($"Set a project as active first: {action} uses the active project's map.",
                     "No Active Project", MessageBoxButtons.OK, MessageBoxIcon.Information);
                 return null;
             }
             if (string.IsNullOrWhiteSpace(project.MapPath))
             {
-                MessageBox.Show("The active project has no map file name set. Set its Map Path first.",
+                DarkMessageBox.Show("The active project has no map file name set. Set its Map Path first.",
                     "No Map Path", MessageBoxButtons.OK, MessageBoxIcon.Information);
                 return null;
             }
@@ -763,7 +763,7 @@ namespace ProjectsPlugin
             string sourcefile = Path.Combine(project.ProjectRoot, project.ProfileName, "map_output.txt");
             if (!File.Exists(sourcefile))
             {
-                MessageBox.Show($"map_output.txt wasn't found for {project.ProjectName}:\n\n{sourcefile}\n\n" +
+                DarkMessageBox.Show($"map_output.txt wasn't found for {project.ProjectName}:\n\n{sourcefile}\n\n" +
                                 "Download it from the server with the DayZ File Manager first.",
                     "Create XYZ", MessageBoxButtons.OK, MessageBoxIcon.Information);
                 return;
@@ -777,7 +777,7 @@ namespace ProjectsPlugin
                 MapData.CreateNewData(sourcefile, outputFile);
 
                 Cursor.Current = Cursors.Default;
-                MessageBox.Show(
+                DarkMessageBox.Show(
                         "XYZ Converted successfully.",
                         "Import Complete",
                         MessageBoxButtons.OK,
@@ -786,7 +786,7 @@ namespace ProjectsPlugin
             catch (Exception ex)
             {
                 Cursor.Current = Cursors.Default;
-                MessageBox.Show($"The XYZ could not be created from map_output.txt:\n\n{ex.Message}",
+                DarkMessageBox.Show($"The XYZ could not be created from map_output.txt:\n\n{ex.Message}",
                     "Create XYZ", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
             finally
@@ -831,12 +831,12 @@ namespace ProjectsPlugin
                 catch (Exception ex)
                 {
                     // Usually the map is open in a map view
-                    MessageBox.Show($"The map could not be imported:\n\n{ex.Message}\n\nClose any map views using it and try again.",
+                    DarkMessageBox.Show($"The map could not be imported:\n\n{ex.Message}\n\nClose any map views using it and try again.",
                         "Import Map", MessageBoxButtons.OK, MessageBoxIcon.Error);
                     return;
                 }
 
-                MessageBox.Show(
+                DarkMessageBox.Show(
                     "Map imported successfully.",
                     "Import Complete",
                     MessageBoxButtons.OK,

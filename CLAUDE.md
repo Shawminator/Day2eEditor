@@ -8,6 +8,8 @@ Wiki: separate clone at `..\Day2eEditor.wiki` (push it on its own).
 
 - **WinForms: always use the designer.** Controls go in `.Designer.cs` /
   `InitializeComponent` so the form opens in Visual Studio. Never build forms in code at runtime.
+- **Message boxes: `DarkMessageBox.Show`, never `MessageBox.Show`.** Same arguments and results;
+  Windows' own box is drawn light. Only Core (no CoreUI) and the Updater still use the Windows one.
 - **Commit and push only when asked.** Every push to `master` can publish a release (below).
 - Commit messages end with `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
   No model names elsewhere in commits or code.

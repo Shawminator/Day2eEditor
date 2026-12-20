@@ -76,6 +76,7 @@ namespace ExpansionPlugin
             treeView1.Location = new Point(14, 6);
             treeView1.BorderStyle = BorderStyle.None;
             treeView1.Name = "treeView1";
+            treeView1.ShowLines = false;
             treeView1.Size = new Size(470, 427);
             treeView1.TabIndex = 14;
             treeView1.AfterCheck += treeView1_AfterCheck;

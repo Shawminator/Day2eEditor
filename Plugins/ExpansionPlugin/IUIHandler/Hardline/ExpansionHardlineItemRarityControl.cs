@@ -242,7 +242,7 @@ namespace ExpansionPlugin
                     }
                     else
                     {
-                        MessageBox.Show($"{l} is allready in {Typelist}");
+                        DarkMessageBox.Show($"{l} is allready in {Typelist}");
                     }
                 }
                 

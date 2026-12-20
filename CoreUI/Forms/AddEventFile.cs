@@ -116,7 +116,7 @@ namespace Day2eEditor
         }
         private static void ShowImportError(string fileName, string error, string title)
         {
-            MessageBox.Show($"{Path.GetFileName(fileName)} could not be read, so nothing was imported.\n\n{error}", title, MessageBoxButtons.OK, MessageBoxIcon.Error);
+            DarkMessageBox.Show($"{Path.GetFileName(fileName)} could not be read, so nothing was imported.\n\n{error}", title, MessageBoxButtons.OK, MessageBoxIcon.Error);
         }
     }
 

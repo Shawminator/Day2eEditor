@@ -31,6 +31,7 @@
             groupBox1 = new Day2eEditor.DarkGroupBox();
             ClassNameL = new Label();
             ClassNameTB = new Day2eEditor.DarkTextBox();
+            PickTypeButton = new Button();
             BasketL = new Label();
             BasketComboBox = new Day2eEditor.DarkComboBox();
             groupBox1.SuspendLayout();
@@ -41,6 +42,7 @@
             //
             groupBox1.Controls.Add(ClassNameL);
             groupBox1.Controls.Add(ClassNameTB);
+            groupBox1.Controls.Add(PickTypeButton);
             groupBox1.Controls.Add(BasketL);
             groupBox1.Controls.Add(BasketComboBox);
             groupBox1.Location = new Point(0, 0);
@@ -71,9 +73,25 @@
             ClassNameTB.Margin = new Padding(4, 3, 4, 3);
             ClassNameTB.BorderStyle = BorderStyle.FixedSingle;
             ClassNameTB.Name = "ClassNameTB";
-            ClassNameTB.Size = new Size(230, 23);
+            ClassNameTB.Size = new Size(196, 23);
             ClassNameTB.TabIndex = 1;
             ClassNameTB.TextChanged += ClassNameTB_TextChanged;
+            //
+            // PickTypeButton
+            //
+            PickTypeButton.BackColor = Color.FromArgb(56, 56, 56);
+            PickTypeButton.FlatAppearance.BorderSize = 0;
+            PickTypeButton.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            PickTypeButton.FlatStyle = FlatStyle.Flat;
+            PickTypeButton.ForeColor = Color.FromArgb(230, 230, 230);
+            PickTypeButton.Location = new Point(390, 33);
+            PickTypeButton.Margin = new Padding(4, 3, 4, 3);
+            PickTypeButton.Name = "PickTypeButton";
+            PickTypeButton.Size = new Size(30, 25);
+            PickTypeButton.TabIndex = 50;
+            PickTypeButton.Text = "...";
+            PickTypeButton.UseVisualStyleBackColor = false;
+            PickTypeButton.Click += PickTypeButton_Click;
             //
             // BasketL
             //
@@ -119,6 +137,7 @@
         private Day2eEditor.DarkGroupBox groupBox1;
         private Label ClassNameL;
         private Day2eEditor.DarkTextBox ClassNameTB;
+        private Button PickTypeButton;
         private Label BasketL;
         private Day2eEditor.DarkComboBox BasketComboBox;
     }

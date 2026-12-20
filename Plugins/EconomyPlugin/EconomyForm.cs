@@ -116,7 +116,7 @@ namespace EconomyPlugin
                     var latest = matches.LastOrDefault();
                     if (latest != default && !ReferenceEquals(latest.Entry, typentry))
                     {
-                        if (MessageBox.Show(
+                        if (DarkMessageBox.Show(
                                 $"This type is overridden by a later definition in:\n{latest.File.FileName}\n\nJump to it?",
                                 "Type Override Found", MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes)
                         {
@@ -142,7 +142,7 @@ namespace EconomyPlugin
                     var latest = matches.LastOrDefault();
                     if (latest != default && !ReferenceEquals(latest.Event, ev))
                     {
-                        if (MessageBox.Show(
+                        if (DarkMessageBox.Show(
                                 $"This Event is overridden by a later definition in:\n{latest.File.FileName}\n\nJump to it?",
                                 "Event Override Found", MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes)
                         {
@@ -1100,7 +1100,7 @@ namespace EconomyPlugin
 
                 BeginInvoke(new Action(() =>
                 {
-                    MessageBox.Show(
+                    DarkMessageBox.Show(
                         "Some economy files didn't load, so the Economy Manager won't open in case they get overwritten.\n\n" +
                         list +
                         "\n\nFix these files, then open the Economy Manager again. It reloads them when it opens.",
@@ -1114,7 +1114,7 @@ namespace EconomyPlugin
             string imagePath = Path.Combine(appDirectory, "MapAddons", _projectManager.CurrentProject.MapPath);
             if (!File.Exists(imagePath))
             {
-                MessageBox.Show($"Map File does not exist for {_projectManager.CurrentProject.ProjectName}\nPlease download it from the Projects Manager");
+                DarkMessageBox.Show($"Map File does not exist for {_projectManager.CurrentProject.ProjectName}\nPlease download it from the Projects Manager");
                 this.BeginInvoke(new Action(Close)); // defer until safe
                 return;
             }
@@ -1136,7 +1136,7 @@ namespace EconomyPlugin
             }
             catch (Exception ex)
             {
-                MessageBox.Show($"Saving failed:\n\n{ex.Message}", "Save Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                DarkMessageBox.Show($"Saving failed:\n\n{ex.Message}", "Save Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return false;
             }
             Console.WriteLine("Saved files:");
@@ -1194,7 +1194,7 @@ namespace EconomyPlugin
                                Environment.NewLine + $"...and {fileNames.Count - 15} more";
             }
 
-            MessageBox.Show(
+            DarkMessageBox.Show(
                 $"The following files were saved successfully:\n\n{fileListText}",
                 "Save Complete",
                 MessageBoxButtons.OK,
@@ -1210,7 +1210,7 @@ namespace EconomyPlugin
 
             if (_economyManager.needToSave())
             {
-                DialogResult dialogResult = MessageBox.Show("You have Unsaved Changes, do you wish to save", "Unsaved Changes found", MessageBoxButtons.YesNo);
+                DialogResult dialogResult = DarkMessageBox.Show("You have Unsaved Changes, do you wish to save", "Unsaved Changes found", MessageBoxButtons.YesNo);
                 if (dialogResult == DialogResult.Yes)
                 {
                     // Keep the form open if the save failed, so the changes aren't lost
@@ -2952,7 +2952,7 @@ namespace EconomyPlugin
             catch (Exception ex)
             {
                 Console.WriteLine($"[ERROR] Could not display {primaryData}: {ex}");
-                MessageBox.Show($"This entry can't be displayed:\n\n{ex.Message}\n\nCheck its values in the file.", "Display Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                DarkMessageBox.Show($"This entry can't be displayed:\n\n{ex.Message}\n\nCheck its values in the file.", "Display Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return false;
             }
         }
@@ -3066,6 +3066,8 @@ namespace EconomyPlugin
                 ResetMapControl();
 
                 currentTreeNode = e.Node;
+                // A types file also shows how many types it holds
+                StatusContext.ShowFileOf(e.Node, n => n.Tag is TypesFile tf ? $"{tf.Data.TypeList.Count:N0} types" : null);
                 var selectedNodes = EconomyTV.SelectedNodes.Cast<TreeNode>().ToList();
 
                 if (e.Node.Tag is EconomyWarning warning)
@@ -3130,7 +3132,7 @@ namespace EconomyPlugin
             sb.AppendLine();
             sb.AppendLine("Do you want to navigate to this item?");
 
-            var result = MessageBox.Show(
+            var result = DarkMessageBox.Show(
                 sb.ToString(),
                 "Warning Details",
                 MessageBoxButtons.YesNo,
@@ -3870,7 +3872,7 @@ namespace EconomyPlugin
                     }
                 }
 
-                //MessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
+                //DarkMessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
             }
         }
         private void MapControl_EventSpawnDoubleclicked(object sender, MapClickEventArgs e)
@@ -3953,7 +3955,7 @@ namespace EconomyPlugin
                     }
                 }
 
-                //MessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
+                //DarkMessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
             }
         }
         private void MapControl_EffectSafePositionsDoubleclicked(object sender, MapClickEventArgs e)
@@ -4031,7 +4033,7 @@ namespace EconomyPlugin
                     }
                 }
 
-                //MessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
+                //DarkMessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
             }
         }
         private void MapControl_EffectAreaDoubleclicked(object sender, MapClickEventArgs e)
@@ -4118,7 +4120,7 @@ namespace EconomyPlugin
                     }
                 }
 
-                //MessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
+                //DarkMessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
             }
         }
         private void MapControl_EffectPRASafePositionsDoubleclicked(object sender, MapClickEventArgs e)
@@ -4206,7 +4208,7 @@ namespace EconomyPlugin
                     }
                 }
 
-                //MessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
+                //DarkMessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
             }
         }
         private void MapControl_EffectPRABoxDoubleclicked(object sender, MapClickEventArgs e)
@@ -4308,7 +4310,7 @@ namespace EconomyPlugin
                         }
                     }
 
-                    //MessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
+                    //DarkMessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
                 }
             }
             else
@@ -4347,7 +4349,7 @@ namespace EconomyPlugin
                         }
                     }
 
-                    //MessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
+                    //DarkMessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
                 }
             }
         }
@@ -4417,7 +4419,7 @@ namespace EconomyPlugin
                         }
                     }
 
-                    //MessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
+                    //DarkMessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
                 }
             }
             else if (currentTreeNode.Parent.Tag is mapgroupposConfig)
@@ -4460,7 +4462,7 @@ namespace EconomyPlugin
                         }
                     }
 
-                    //MessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
+                    //DarkMessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
                 }
             }
             else
@@ -4505,7 +4507,7 @@ namespace EconomyPlugin
                         }
                     }
 
-                    //MessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
+                    //DarkMessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
                 }
             }
         }
@@ -4591,7 +4593,7 @@ namespace EconomyPlugin
                             }
                         }
 
-                        //MessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
+                        //DarkMessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
                     }
                 }
             }
@@ -4633,7 +4635,7 @@ namespace EconomyPlugin
                             }
                         }
 
-                        //MessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
+                        //DarkMessageBox.Show($"Selected closest node at X:{closestPos.x:0.##}, Z:{closestPos.z:0.##}");
                     }
                 }
             }
@@ -4984,7 +4986,7 @@ namespace EconomyPlugin
             {
                 if (!typefile.IsModded && !_projectManager.CurrentProject.CanEditVanillaFiles)
                 {
-                    var result = MessageBox.Show(
+                    var result = DarkMessageBox.Show(
                                 $"This is the Vanilla types file, I suggest you add new types to a custom type file......\n\nIf you dont have any custom types yet you can create one by right clicking on {Path.GetFileName(_economyManager.basePath)} and selecting add new types.",
                                 "Vanilla Types File",
                                 MessageBoxButtons.OK,
@@ -5042,7 +5044,7 @@ namespace EconomyPlugin
             {
                 if (typefile.IsModded == false)
                 {
-                    var result = MessageBox.Show(
+                    var result = DarkMessageBox.Show(
                                 $"Type TypeFile is in the vanilla types file, You cant delete it......",
                                 "Vanilla Types File",
                                 MessageBoxButtons.OK,
@@ -5052,7 +5054,7 @@ namespace EconomyPlugin
                 }
                 else if (typefile.IsModded == true)
                 {
-                    var result = MessageBox.Show(
+                    var result = DarkMessageBox.Show(
                                $"Are you sure you want to delete this full Types file?",
                                "Modded Types File",
                                MessageBoxButtons.YesNo,
@@ -5078,7 +5080,7 @@ namespace EconomyPlugin
                 TypesFile _typefile = currentTreeNode.Parent.Parent.Tag as TypesFile;
                 if (_typefile.IsModded == false && !_projectManager.CurrentProject.CanEditVanillaFiles)
                 {
-                    var result = MessageBox.Show(
+                    var result = DarkMessageBox.Show(
                                 $"Type entry(s) is in the vanilla types file, are you sure you want to delete it?",
                                 "Vanilla Types File",
                                 MessageBoxButtons.YesNo,
@@ -5152,7 +5154,7 @@ namespace EconomyPlugin
                         message.AppendLine($"Skipped {skipped.Count} that already exist:");
                         message.AppendLine(ShortList(skipped));
                     }
-                    MessageBox.Show(message.ToString().TrimEnd(), "Import Complete", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    DarkMessageBox.Show(message.ToString().TrimEnd(), "Import Complete", MessageBoxButtons.OK, MessageBoxIcon.Information);
                 }
             }
         }
@@ -5322,7 +5324,7 @@ namespace EconomyPlugin
 
         private static void ShowImportError(string filePath, Exception ex)
         {
-            MessageBox.Show(
+            DarkMessageBox.Show(
                 $"Couldn't import {Path.GetFileName(filePath)}:\n\n{ex.Message}\n\nNothing was imported.",
                 "Import failed", MessageBoxButtons.OK, MessageBoxIcon.Error);
         }
@@ -5334,7 +5336,7 @@ namespace EconomyPlugin
             if (eventSpawn.pos.Count == 0)
                 return true;
 
-            DialogResult answer = MessageBox.Show(
+            DialogResult answer = DarkMessageBox.Show(
                 "Clear the existing positions first?\n\nYes replaces them, No adds the imported ones to them.",
                 "Clear positions", MessageBoxButtons.YesNoCancel, MessageBoxIcon.Question);
             if (answer == DialogResult.Cancel)
@@ -5384,7 +5386,7 @@ namespace EconomyPlugin
             {
                 if (!eventfile.IsModded && !_projectManager.CurrentProject.CanEditVanillaFiles)
                 {
-                    var result = MessageBox.Show(
+                    var result = DarkMessageBox.Show(
                                 $"This is the Vanilla Events file, I suggest you add new Events to a custom Event file......\n\nIf you dont have any custom Events files yet you can create one by right clicking on {Path.GetFileName(_economyManager.basePath)} and selecting add new events.",
                                 "Vanilla Types File",
                                 MessageBoxButtons.OK,
@@ -5452,7 +5454,7 @@ namespace EconomyPlugin
             {
                 if (eventfile.IsModded == false)
                 {
-                    var result = MessageBox.Show(
+                    var result = DarkMessageBox.Show(
                                 $"this is in the vanilla Events file, You cant delete it......",
                                 "Vanilla Event File",
                                 MessageBoxButtons.OK,
@@ -5462,7 +5464,7 @@ namespace EconomyPlugin
                 }
                 else if (eventfile.IsModded == true)
                 {
-                    var result = MessageBox.Show(
+                    var result = DarkMessageBox.Show(
                                $"Are you sure you want to delete this full Events file?",
                                "Modded event File",
                                MessageBoxButtons.YesNo,
@@ -5472,7 +5474,7 @@ namespace EconomyPlugin
                 }
                 //delete any eventspawns that go along with these events inside this file,
                 //we will check to make sure that no other events are using the eventspawn file prior to removing it.
-                var spawnresult = MessageBox.Show(
+                var spawnresult = DarkMessageBox.Show(
                                $"Do you want me to remove any associated event spawn entries if they are not associated with any other events?",
                                "remove events spawns",
                                MessageBoxButtons.YesNo,
@@ -5519,7 +5521,7 @@ namespace EconomyPlugin
                 EventsFile _eventfile = currentTreeNode.Parent.Tag as EventsFile;
                 if (_eventfile.IsModded == false && !_projectManager.CurrentProject.CanEditVanillaFiles)
                 {
-                    var result = MessageBox.Show(
+                    var result = DarkMessageBox.Show(
                                 $"Event entry(s) is in the vanilla types file, are you sure you want to delete it?\n perhaps just disabling would be better....",
                                 "Vanilla Events File",
                                 MessageBoxButtons.YesNo,
@@ -5539,7 +5541,7 @@ namespace EconomyPlugin
                         List<eventsEvent> events = _economyManager.eventsConfig.getalleventsfromgroup(evg);
                         if (events.Count() == 1)
                         {
-                            var result = MessageBox.Show(
+                            var result = DarkMessageBox.Show(
                                     $"i have found an associated event Group spawn, do you want me to remove that as well?",
                                     "Event Group Spawn Found.",
                                     MessageBoxButtons.YesNo,
@@ -5564,7 +5566,7 @@ namespace EconomyPlugin
                     }
                     if (count == 1)
                     {
-                        var result = MessageBox.Show(
+                        var result = DarkMessageBox.Show(
                                     $"i have found an associated event spawn, do yo uwant me to remove that as well?",
                                     "Event Spawn Found.",
                                     MessageBoxButtons.YesNo,
@@ -5606,7 +5608,7 @@ namespace EconomyPlugin
                     if (evg == null || !asked.Add(evg.name) || IsGroupUsedOutside(evg.name, eventposdefEvent.pos))
                         continue;
 
-                    var result = MessageBox.Show(
+                    var result = DarkMessageBox.Show(
                                 $"No other event spawn uses the event group {evg.name}. Remove that as well?",
                                 "Event Group Spawn Found.",
                                 MessageBoxButtons.YesNo,
@@ -5748,7 +5750,7 @@ namespace EconomyPlugin
                     }
                     if (missingGroups.Count > 0)
                     {
-                        MessageBox.Show(
+                        DarkMessageBox.Show(
                             "These positions weren't exported because their event group isn't in cfgeventgroups.xml:\n\n" +
                             string.Join("\n", missingGroups),
                             "Some positions skipped", MessageBoxButtons.OK, MessageBoxIcon.Warning);
@@ -5847,7 +5849,7 @@ namespace EconomyPlugin
             eventgroupdefGroup evg = _economyManager.cfgeventgroupsConfig.getassociatedgroup(eventposdefEventPos.group);
             if (evg != null && !IsGroupUsedOutside(evg.name, new[] { eventposdefEventPos }))
             {
-                var result = MessageBox.Show(
+                var result = DarkMessageBox.Show(
                             $"No other position uses the event group {evg.name}. Remove that as well?",
                             "Event Group Spawn Found.",
                             MessageBoxButtons.YesNo,
@@ -5974,7 +5976,7 @@ namespace EconomyPlugin
                 _economyManager.cfgeventspawnsConfig.Data.@event.Remove(eventSpawn);
 
             Console.WriteLine($"Removed {unused.Count} unused event spawns.");
-            MessageBox.Show($"Removed {unused.Count} unused event spawns. Save to keep the change.", "Remove Unused Event Spawns", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            DarkMessageBox.Show($"Removed {unused.Count} unused event spawns. Save to keep the change.", "Remove Unused Event Spawns", MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
         private void removeUnusedGroupSpawnsToolStripMenuItem_Click(object sender, EventArgs e)
         {
@@ -6000,7 +6002,7 @@ namespace EconomyPlugin
                 _economyManager.cfgeventgroupsConfig.Data.group.Remove(group);
 
             Console.WriteLine($"Removed {unused.Count} unused event groups.");
-            MessageBox.Show($"Removed {unused.Count} unused event groups. Save to keep the change.", "Remove Unused Group Spawns", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            DarkMessageBox.Show($"Removed {unused.Count} unused event groups. Save to keep the change.", "Remove Unused Group Spawns", MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
 
         // Lists what would be removed and asks first. Returns false if there's nothing to remove or the user says no.
@@ -6008,13 +6010,13 @@ namespace EconomyPlugin
         {
             if (names.Count == 0)
             {
-                MessageBox.Show($"There are no unused {what}.", "Nothing to remove", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                DarkMessageBox.Show($"There are no unused {what}.", "Nothing to remove", MessageBoxButtons.OK, MessageBoxIcon.Information);
                 return false;
             }
             foreach (string name in names)
                 Console.WriteLine($"Unused: {name}");
 
-            return MessageBox.Show(
+            return DarkMessageBox.Show(
                 $"Remove these {names.Count} unused {what}?\n\n{ShortList(names)}",
                 $"Remove unused {what}", MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes;
         }
@@ -6052,7 +6054,7 @@ namespace EconomyPlugin
             CfgrandompresetsFile rpf = currentTreeNode.FindParentOfType<CfgrandompresetsFile>();
             if (!rpf.IsModded && !_projectManager.CurrentProject.CanEditVanillaFiles)
             {
-                var ismoddedresult = MessageBox.Show(
+                var ismoddedresult = DarkMessageBox.Show(
                                 $"This is the Vanilla Random Preset file, I suggest you add new Attchemnts to a custom Random Preset file......\n\nIf you dont have any custom Random Presets yet you can create one by right clicking on {Path.GetFileName(_economyManager.basePath)} and selecting add new Random Preset.",
                                 "Vanilla Random Presets File",
                                 MessageBoxButtons.OK,
@@ -6082,7 +6084,7 @@ namespace EconomyPlugin
             {
                 if (!rpf.IsModded && !_projectManager.CurrentProject.CanEditVanillaFiles)
                 {
-                    var ismoddedresult = MessageBox.Show(
+                    var ismoddedresult = DarkMessageBox.Show(
                                     $"This is the Vanilla Random Preset file, I suggest you add new Cargo items to a custom Random Preset file......\n\nIf you dont have any custom Random Presets yet you can create one by right clicking on {Path.GetFileName(_economyManager.basePath)} and selecting add new Random Preset.",
                                     "Vanilla Random Presets File",
                                     MessageBoxButtons.OK,
@@ -6144,7 +6146,7 @@ namespace EconomyPlugin
             {
                 if (randompresetsfile.IsModded == false)
                 {
-                    var result = MessageBox.Show(
+                    var result = DarkMessageBox.Show(
                                 $"This Random Preset file is in the vanilla file, You cant delete it......",
                                 "Vanilla Random Preset File",
                                 MessageBoxButtons.OK,
@@ -6154,7 +6156,7 @@ namespace EconomyPlugin
                 }
                 else if (randompresetsfile.IsModded == true)
                 {
-                    var result = MessageBox.Show(
+                    var result = DarkMessageBox.Show(
                                $"Are you sure you want to delete this full Random Preset file?",
                                "Modded Random Preset File",
                                MessageBoxButtons.YesNo,
@@ -6180,7 +6182,7 @@ namespace EconomyPlugin
                 CfgrandompresetsFile _randompresetsfile = currentTreeNode.FindParentOfType<CfgrandompresetsFile>();
                 if (_randompresetsfile.IsModded == false && !_projectManager.CurrentProject.CanEditVanillaFiles)
                 {
-                    var result = MessageBox.Show(
+                    var result = DarkMessageBox.Show(
                                 $"Preset Attchment is in the vanilla Random Preset file, are you sure you want to delete it?",
                                 "Vanilla Random Preset File",
                                 MessageBoxButtons.YesNo,
@@ -6197,7 +6199,7 @@ namespace EconomyPlugin
                 CfgrandompresetsFile _randompresetsfile = currentTreeNode.FindParentOfType<CfgrandompresetsFile>();
                 if (_randompresetsfile.IsModded == false && !_projectManager.CurrentProject.CanEditVanillaFiles)
                 {
-                    var result = MessageBox.Show(
+                    var result = DarkMessageBox.Show(
                                 $"Preset Cargo is in the vanilla Random Preset file, are you sure you want to delete it?",
                                 "Vanilla Random Preset File",
                                 MessageBoxButtons.YesNo,
@@ -6214,7 +6216,7 @@ namespace EconomyPlugin
                 CfgrandompresetsFile _randompresetsfile = currentTreeNode.FindParentOfType<CfgrandompresetsFile>();
                 if (_randompresetsfile.IsModded == false)
                 {
-                    var result = MessageBox.Show(
+                    var result = DarkMessageBox.Show(
                                 $"Preset Item is in the vanilla Random Preset file, are you sure you want to delete it?",
                                 "Vanilla Random Preset File",
                                 MessageBoxButtons.YesNo,
@@ -6269,7 +6271,7 @@ namespace EconomyPlugin
             CfgSpawnableTypesFile spf = currentTreeNode.FindParentOfType<CfgSpawnableTypesFile>();
             if (!spf.IsModded && !_projectManager.CurrentProject.CanEditVanillaFiles)
             {
-                var ismoddedresult = MessageBox.Show(
+                var ismoddedresult = DarkMessageBox.Show(
                                 $"This is the Vanilla Spawnable Types file, I suggest you add new Spawnable Types to a custom SpawnableTypes file......\n\nIf you dont have any custom SpawnableTypes yet you can create one by right clicking on {Path.GetFileName(_economyManager.basePath)} and selecting add new Spawnable Types.",
                                 "Vanilla Spawnable Types File",
                                 MessageBoxButtons.OK,
@@ -6431,7 +6433,7 @@ namespace EconomyPlugin
             {
                 if (spawnabletypesfile.IsModded == false)
                 {
-                    var result = MessageBox.Show(
+                    var result = DarkMessageBox.Show(
                                 $"This Spawnable Types file is in the vanilla file, You cant delete it......",
                                 "Vanilla Spawnable Types File",
                                 MessageBoxButtons.OK,
@@ -6441,7 +6443,7 @@ namespace EconomyPlugin
                 }
                 else if (spawnabletypesfile.IsModded == true)
                 {
-                    var result = MessageBox.Show(
+                    var result = DarkMessageBox.Show(
                                $"Are you sure you want to delete this full Spawnable Types file?",
                                "Modded Spawnable Types File",
                                MessageBoxButtons.YesNo,
@@ -6468,7 +6470,7 @@ namespace EconomyPlugin
                 CfgSpawnableTypesFile _spawnabletypesfile = currentTreeNode.FindParentOfType<CfgSpawnableTypesFile>();
                 if (_spawnabletypesfile.IsModded == false && !_projectManager.CurrentProject.CanEditVanillaFiles)
                 {
-                    var result = MessageBox.Show(
+                    var result = DarkMessageBox.Show(
                                 $"Spawnable Type is in the vanilla Spawnable Types file, are you sure you want to delete it?",
                                 "Vanilla Spawnable Types File",
                                 MessageBoxButtons.YesNo,
@@ -6484,7 +6486,7 @@ namespace EconomyPlugin
                 CfgSpawnableTypesFile _spawnabletypesfile = currentTreeNode.FindParentOfType<CfgSpawnableTypesFile>();
                 if (_spawnabletypesfile.IsModded == false && !_projectManager.CurrentProject.CanEditVanillaFiles)
                 {
-                    var result = MessageBox.Show(
+                    var result = DarkMessageBox.Show(
                                 $"Spawnable Type is in the vanilla Spawnable Types file, are you sure you want to delete it?",
                                 "Vanilla Spawnable Types File",
                                 MessageBoxButtons.YesNo,
@@ -6500,7 +6502,7 @@ namespace EconomyPlugin
                 CfgSpawnableTypesFile _spawnabletypesfile = currentTreeNode.FindParentOfType<CfgSpawnableTypesFile>();
                 if (_spawnabletypesfile.IsModded == false && !_projectManager.CurrentProject.CanEditVanillaFiles)
                 {
-                    var result = MessageBox.Show(
+                    var result = DarkMessageBox.Show(
                                 $"Spawnable Type is in the vanilla Spawnable Types file, are you sure you want to delete it?",
                                 "Vanilla Spawnable Types File",
                                 MessageBoxButtons.YesNo,
@@ -6519,7 +6521,7 @@ namespace EconomyPlugin
                 CfgSpawnableTypesFile _spawnabletypesfile = currentTreeNode.FindParentOfType<CfgSpawnableTypesFile>();
                 if (_spawnabletypesfile.IsModded == false && !_projectManager.CurrentProject.CanEditVanillaFiles)
                 {
-                    var result = MessageBox.Show(
+                    var result = DarkMessageBox.Show(
                                 $"Spawnable Type is in the vanilla Spawnable Types file, are you sure you want to delete it?",
                                 "Vanilla Spawnable Types File",
                                 MessageBoxButtons.YesNo,
@@ -6554,7 +6556,7 @@ namespace EconomyPlugin
                 CfgSpawnableTypesFile _spawnabletypesfile = currentTreeNode.FindParentOfType<CfgSpawnableTypesFile>();
                 if (_spawnabletypesfile.IsModded == false && !_projectManager.CurrentProject.CanEditVanillaFiles)
                 {
-                    var result = MessageBox.Show(
+                    var result = DarkMessageBox.Show(
                                 $"Spawnable Type is in the vanilla Spawnable Types file, are you sure you want to delete it?",
                                 "Vanilla Spawnable Types File",
                                 MessageBoxButtons.YesNo,
@@ -6577,7 +6579,7 @@ namespace EconomyPlugin
                 CfgSpawnableTypesFile _spawnabletypesfile = currentTreeNode.FindParentOfType<CfgSpawnableTypesFile>();
                 if (_spawnabletypesfile.IsModded == false && !_projectManager.CurrentProject.CanEditVanillaFiles)
                 {
-                    var result = MessageBox.Show(
+                    var result = DarkMessageBox.Show(
                                 $"Spawnable Type is in the vanilla Spawnable Types file, are you sure you want to delete it?",
                                 "Vanilla Spawnable Types File",
                                 MessageBoxButtons.YesNo,
@@ -6600,7 +6602,7 @@ namespace EconomyPlugin
                 CfgSpawnableTypesFile _spawnabletypesfile = currentTreeNode.FindParentOfType<CfgSpawnableTypesFile>();
                 if (_spawnabletypesfile.IsModded == false && !_projectManager.CurrentProject.CanEditVanillaFiles)
                 {
-                    var result = MessageBox.Show(
+                    var result = DarkMessageBox.Show(
                                 $"Spawnable Type is in the vanilla Spawnable Types file, are you sure you want to delete it?",
                                 "Vanilla Spawnable Types File",
                                 MessageBoxButtons.YesNo,
@@ -6628,7 +6630,7 @@ namespace EconomyPlugin
 
             if (itemDump == null)
             {
-                MessageBox.Show($"{currentst.name} isn't in the Universal Attachment dump.", "Add From Dump Attach", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                DarkMessageBox.Show($"{currentst.name} isn't in the Universal Attachment dump.", "Add From Dump Attach", MessageBoxButtons.OK, MessageBoxIcon.Information);
                 return;
             }
 
@@ -6795,7 +6797,7 @@ namespace EconomyPlugin
                 }
                 else
                 {
-                    MessageBox.Show($"File with the same modfolder and filename allready exist.\nPlease choose differently next time.");
+                    DarkMessageBox.Show($"File with the same modfolder and filename allready exist.\nPlease choose differently next time.");
                 }
             }
         }
@@ -6962,7 +6964,7 @@ namespace EconomyPlugin
                 }
                 else
                 {
-                    MessageBox.Show($"File with the same modfolder and filename allready exist.\nPlease choose differently next time.");
+                    DarkMessageBox.Show($"File with the same modfolder and filename allready exist.\nPlease choose differently next time.");
                 }
             }
         }
@@ -7077,7 +7079,7 @@ namespace EconomyPlugin
                     }
                     else
                     {
-                        MessageBox.Show($"File with the same modfolder and filename allready exist.\nPlease choose differently next time.");
+                        DarkMessageBox.Show($"File with the same modfolder and filename allready exist.\nPlease choose differently next time.");
                     }
                 }
             }
@@ -7279,7 +7281,7 @@ namespace EconomyPlugin
                     }
                     else
                     {
-                        MessageBox.Show(newignoretype.name + " Allready exists.....");
+                        DarkMessageBox.Show(newignoretype.name + " Allready exists.....");
                     }
                 }
             }
@@ -7407,17 +7409,17 @@ namespace EconomyPlugin
         private void button2_Click(object sender, EventArgs e)
         {
             if (!TreeSearch.Find(txtSearch.Text) && txtSearch.Text.Trim().Length > 0)
-                MessageBox.Show("No matches found.");
+                DarkMessageBox.Show("No matches found.");
         }
         private void button3_Click(object sender, EventArgs e)
         {
             switch (TreeSearch.Next(txtSearch.Text, wrap: false))
             {
                 case TreeSearchStep.AtEnd:
-                    MessageBox.Show("No more matches.");
+                    DarkMessageBox.Show("No more matches.");
                     break;
                 case TreeSearchStep.NoMatches when txtSearch.Text.Trim().Length > 0:
-                    MessageBox.Show("No matches found.");
+                    DarkMessageBox.Show("No matches found.");
                     break;
             }
         }

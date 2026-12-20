@@ -146,7 +146,7 @@ namespace EconomyPlugin
                 // Skip if name hasn't actually changed
                 if (string.Equals(_data.name, points.name, StringComparison.Ordinal))
                     return;
-                DialogResult dialogResult = MessageBox.Show(
+                DialogResult dialogResult = DarkMessageBox.Show(
                     "You renamed this event and i have found existing Event spawn , do you want me to rename that as well?",
                     "Rename Event Spawn",
                     MessageBoxButtons.YesNo);

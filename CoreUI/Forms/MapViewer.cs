@@ -92,7 +92,7 @@ namespace Day2eEditor
                 else
                 {
                     // Single-click action
-                    //MessageBox.Show($"Left-click at Map Coord:\nX: {mapCoord.X:0.##}, Z: {mapCoord.Y:0.##}","Map Coordinate");
+                    //DarkMessageBox.Show($"Left-click at Map Coord:\nX: {mapCoord.X:0.##}, Z: {mapCoord.Y:0.##}","Map Coordinate");
                     MapsingleClicked?.Invoke(this, new MapClickEventArgs(mapCoord));
                 }
 

@@ -39,6 +39,10 @@ namespace CaparePlugin
             _suppressEvents = true;
 
             NameTB.Text = _data.Name ?? "";
+            // Only class names get the pick button; other names keep the full-width box
+            PickTypeButton.Visible = _data.PickFromTypes;
+            if (!_data.PickFromTypes)
+                NameTB.Width = PickTypeButton.Right - NameTB.Left;
 
             _suppressEvents = false;
         }
@@ -67,6 +71,12 @@ namespace CaparePlugin
             _data.Name = NameTB.Text;
             UpdateTreeNodeText();
             DataChanged?.Invoke();
+        }
+        private void PickTypeButton_Click(object sender, EventArgs e)
+        {
+            string? item = CapareTypePicker.PickOne();
+            if (item != null)
+                NameTB.Text = item; // NameTB_TextChanged saves it and updates the tree
         }
     }
 }

@@ -74,6 +74,12 @@ namespace CaparePlugin
             UpdateTreeNodeText();
             DataChanged?.Invoke();
         }
+        private void PickTypeButton_Click(object sender, EventArgs e)
+        {
+            string? item = CapareTypePicker.PickOne();
+            if (item != null)
+                IngredientNameTB.Text = item; // IngredientNameTB_TextChanged saves it and updates the tree
+        }
         private void PreviewImageTB_TextChanged(object sender, EventArgs e)
         {
             if (_suppressEvents) return;

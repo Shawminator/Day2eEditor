@@ -59,7 +59,7 @@ namespace EconomyPlugin
                 }
                 else
                 {
-                    MessageBox.Show("Slot Name allready in Use.....");
+                    DarkMessageBox.Show("Slot Name allready in Use.....");
                 }
             }
         }

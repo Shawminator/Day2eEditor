@@ -310,7 +310,7 @@ namespace Day2eEditor
                 newtypes.Data = TypesConfig.LoadTypesXmlCustom(openfile.FileName, newtypes);
                 if (newtypes.HasErrors)
                 {
-                    MessageBox.Show($"{Path.GetFileName(openfile.FileName)} could not be read, so nothing was imported.\n\n{string.Join("\n", newtypes.Errors)}",
+                    DarkMessageBox.Show($"{Path.GetFileName(openfile.FileName)} could not be read, so nothing was imported.\n\n{string.Join("\n", newtypes.Errors)}",
                         "Import Types", MessageBoxButtons.OK, MessageBoxIcon.Error);
                     return;
                 }

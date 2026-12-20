@@ -113,7 +113,7 @@ namespace ExpansionPlugin
             int newid = (int)StorageIDNUD.Value;
             if (AllPSIDs.Contains(newid))
             {
-                MessageBox.Show($"Personal Storage ID {newid} is allready in use, Please select a different ID");
+                DarkMessageBox.Show($"Personal Storage ID {newid} is allready in use, Please select a different ID");
                 _suppressEvents = true;
                 StorageIDNUD.Value = (int)_data.StorageID;
                 _suppressEvents = false;

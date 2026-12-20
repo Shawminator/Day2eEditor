@@ -31,6 +31,9 @@
             components = new System.ComponentModel.Container();
             statusStrip1 = new StatusStrip();
             toolStripStatusLabel1 = new ToolStripStatusLabel();
+            ContextStatusL = new ToolStripStatusLabel();
+            PluginsStatusL = new ToolStripStatusLabel();
+            VersionStatusL = new ToolStripStatusLabel();
             ShowConsoleCB = new CheckBox();
             slidePanel = new Panel();
             listView1 = new ListView();
@@ -48,7 +51,7 @@
             statusStrip1.AutoSize = false;
             statusStrip1.BackColor = Color.FromArgb(28, 28, 28);
             statusStrip1.Font = new Font("Segoe UI", 9F);
-            statusStrip1.Items.AddRange(new ToolStripItem[] { toolStripStatusLabel1 });
+            statusStrip1.Items.AddRange(new ToolStripItem[] { toolStripStatusLabel1, ContextStatusL, PluginsStatusL, VersionStatusL });
             statusStrip1.Location = new Point(0, 667);
             statusStrip1.Name = "statusStrip1";
             statusStrip1.RenderMode = ToolStripRenderMode.ManagerRenderMode;
@@ -64,7 +67,32 @@
             toolStripStatusLabel1.Name = "toolStripStatusLabel1";
             toolStripStatusLabel1.Size = new Size(118, 23);
             toolStripStatusLabel1.Text = "toolStripStatusLabel1";
-            // 
+            //
+            // ContextStatusL
+            //
+            ContextStatusL.ForeColor = Color.FromArgb(170, 170, 170);
+            ContextStatusL.Margin = new Padding(0, 3, 0, 2);
+            ContextStatusL.Name = "ContextStatusL";
+            ContextStatusL.Size = new Size(70, 23);
+            ContextStatusL.Text = "·  types.xml";
+            ContextStatusL.Visible = false;
+            //
+            // PluginsStatusL
+            //
+            PluginsStatusL.ForeColor = Color.FromArgb(170, 170, 170);
+            PluginsStatusL.Margin = new Padding(0, 3, 0, 2);
+            PluginsStatusL.Name = "PluginsStatusL";
+            PluginsStatusL.Size = new Size(110, 23);
+            PluginsStatusL.Text = "·  0 plugins loaded";
+            //
+            // VersionStatusL
+            //
+            VersionStatusL.ForeColor = Color.FromArgb(170, 170, 170);
+            VersionStatusL.Margin = new Padding(0, 3, 0, 2);
+            VersionStatusL.Name = "VersionStatusL";
+            VersionStatusL.Size = new Size(50, 23);
+            VersionStatusL.Text = "·  v1.0.0";
+            //
             // ShowConsoleCB
             // 
             ShowConsoleCB.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
@@ -189,6 +217,9 @@
         #endregion
         private StatusStrip statusStrip1;
         public ToolStripStatusLabel toolStripStatusLabel1;
+        private ToolStripStatusLabel ContextStatusL;
+        private ToolStripStatusLabel PluginsStatusL;
+        private ToolStripStatusLabel VersionStatusL;
         private CheckBox ShowConsoleCB;
         private Panel slidePanel;
         private Label Slidelabel;

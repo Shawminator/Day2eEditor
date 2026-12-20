@@ -31,13 +31,13 @@
             components = new System.ComponentModel.Container();
             searchBox = new Panel();
             searchIcon = new Label();
+            txtSearch = new Day2eEditor.DarkTextBox();
             toolTip1 = new ToolTip(components);
+            OpenFolderButton = new Button();
+            SaveButton = new Button();
             panel1 = new Panel();
             button3 = new Button();
             button2 = new Button();
-            txtSearch = new Day2eEditor.DarkTextBox();
-            OpenFolderButton = new Button();
-            SaveButton = new Button();
             splitContainer1 = new SplitContainer();
             ExpansionTV = new Day2eEditor.MultiSelectTreeView();
             _mapOverlayPanel = new Panel();
@@ -149,10 +149,10 @@
             removeNotificationToolStripMenuItem = new ToolStripMenuItem();
             addNewAirdropMissionToolStripMenuItem = new ToolStripMenuItem();
             addNewContaminatedMissionToolStripMenuItem = new ToolStripMenuItem();
-            removeMissionToolStripMenuItem = new ToolStripMenuItem();
             addNewHordeMissionToolStripMenuItem = new ToolStripMenuItem();
             addHordeWaypointToolStripMenuItem = new ToolStripMenuItem();
             removeHordeWaypointToolStripMenuItem = new ToolStripMenuItem();
+            removeMissionToolStripMenuItem = new ToolStripMenuItem();
             removeP2PWaypointToolStripMenuItem = new ToolStripMenuItem();
             moveP2PWaypointUpToolStripMenuItem = new ToolStripMenuItem();
             moveP2PWaypointDownToolStripMenuItem = new ToolStripMenuItem();
@@ -342,6 +342,7 @@
             removeQuestToolStripMenuItem = new ToolStripMenuItem();
             addQuestNPCToolStripMenuItem = new ToolStripMenuItem();
             removeQuestNPCToolStripMenuItem = new ToolStripMenuItem();
+            searchBox.SuspendLayout();
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)splitContainer1).BeginInit();
             splitContainer1.Panel1.SuspendLayout();
@@ -361,52 +362,7 @@
             MarketCM.SuspendLayout();
             QuestsCM.SuspendLayout();
             ObjectivesCM.SuspendLayout();
-            searchBox.SuspendLayout();
             SuspendLayout();
-            // 
-            // panel1
-            // 
-            panel1.Controls.Add(button3);
-            panel1.Controls.Add(button2);
-            panel1.Controls.Add(searchBox);
-            panel1.Controls.Add(OpenFolderButton);
-            panel1.Controls.Add(SaveButton);
-            panel1.Dock = DockStyle.Top;
-            panel1.Location = new Point(0, 0);
-            panel1.Name = "panel1";
-            panel1.BackColor = Color.FromArgb(32, 32, 32);
-            panel1.Size = new Size(1192, 42);
-            panel1.TabIndex = 6;
-            // 
-            // button3
-            // 
-            button3.FlatStyle = FlatStyle.Flat;
-            button3.Location = new Point(348, 7);
-            button3.BackColor = Color.FromArgb(56, 56, 56);
-            button3.FlatAppearance.BorderSize = 0;
-            button3.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
-            button3.ForeColor = Color.FromArgb(230, 230, 230);
-            button3.Name = "button3";
-            button3.Size = new Size(56, 28);
-            button3.TabIndex = 9;
-            button3.Text = "Next";
-            button3.UseVisualStyleBackColor = false;
-            button3.Click += button3_Click;
-            // 
-            // button2
-            // 
-            button2.FlatStyle = FlatStyle.Flat;
-            button2.Location = new Point(288, 7);
-            button2.BackColor = Color.FromArgb(56, 56, 56);
-            button2.FlatAppearance.BorderSize = 0;
-            button2.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
-            button2.ForeColor = Color.FromArgb(230, 230, 230);
-            button2.Name = "button2";
-            button2.Size = new Size(56, 28);
-            button2.TabIndex = 8;
-            button2.Text = "Find";
-            button2.UseVisualStyleBackColor = false;
-            button2.Click += button2_Click;
             // 
             // searchBox
             // 
@@ -425,91 +381,135 @@
             searchIcon.ForeColor = Color.FromArgb(160, 160, 160);
             searchIcon.Location = new Point(6, 7);
             searchIcon.Name = "searchIcon";
-            searchIcon.Size = new Size(16, 16);
+            searchIcon.Size = new Size(17, 12);
             searchIcon.TabIndex = 0;
             searchIcon.Text = "";
             // 
             // txtSearch
             // 
             txtSearch.BackColor = Color.FromArgb(56, 56, 56);
+            txtSearch.BorderStyle = BorderStyle.None;
             txtSearch.ForeColor = Color.FromArgb(230, 230, 230);
             txtSearch.Location = new Point(28, 6);
-            txtSearch.BorderStyle = BorderStyle.None;
             txtSearch.Name = "txtSearch";
-            txtSearch.KeyDown += txtSearch_KeyDown;
             txtSearch.Size = new Size(164, 16);
             txtSearch.TabIndex = 7;
+            txtSearch.KeyDown += txtSearch_KeyDown;
             // 
             // OpenFolderButton
             // 
-            OpenFolderButton.FlatStyle = FlatStyle.Flat;
-            OpenFolderButton.Location = new Point(46, 7);
             OpenFolderButton.BackColor = Color.FromArgb(56, 56, 56);
             OpenFolderButton.FlatAppearance.BorderSize = 0;
             OpenFolderButton.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
-            OpenFolderButton.ForeColor = Color.FromArgb(230, 230, 230);
-            OpenFolderButton.Name = "OpenFolderButton";
-            OpenFolderButton.Text = "";
-            toolTip1.SetToolTip(OpenFolderButton, "Open the folder");
+            OpenFolderButton.FlatStyle = FlatStyle.Flat;
             OpenFolderButton.Font = new Font("Segoe MDL2 Assets", 11F);
+            OpenFolderButton.ForeColor = Color.FromArgb(230, 230, 230);
+            OpenFolderButton.Location = new Point(46, 7);
+            OpenFolderButton.Name = "OpenFolderButton";
             OpenFolderButton.Size = new Size(32, 28);
             OpenFolderButton.TabIndex = 1;
+            OpenFolderButton.Text = "";
+            toolTip1.SetToolTip(OpenFolderButton, "Open the folder");
             OpenFolderButton.UseVisualStyleBackColor = false;
             OpenFolderButton.Click += OpenFolderButton_Click;
             // 
             // SaveButton
             // 
-            SaveButton.FlatStyle = FlatStyle.Flat;
-            SaveButton.Location = new Point(8, 7);
             SaveButton.BackColor = Color.FromArgb(56, 56, 56);
             SaveButton.FlatAppearance.BorderSize = 0;
             SaveButton.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
-            SaveButton.ForeColor = Color.FromArgb(230, 230, 230);
-            SaveButton.Name = "SaveButton";
-            SaveButton.Text = "";
-            toolTip1.SetToolTip(SaveButton, "Save");
+            SaveButton.FlatStyle = FlatStyle.Flat;
             SaveButton.Font = new Font("Segoe MDL2 Assets", 11F);
+            SaveButton.ForeColor = Color.FromArgb(230, 230, 230);
+            SaveButton.Location = new Point(8, 7);
+            SaveButton.Name = "SaveButton";
             SaveButton.Size = new Size(32, 28);
             SaveButton.TabIndex = 0;
+            SaveButton.Text = "";
+            toolTip1.SetToolTip(SaveButton, "Save");
             SaveButton.UseVisualStyleBackColor = false;
             SaveButton.Click += SaveButton_Click;
             // 
+            // panel1
+            // 
+            panel1.BackColor = Color.FromArgb(32, 32, 32);
+            panel1.Controls.Add(button3);
+            panel1.Controls.Add(button2);
+            panel1.Controls.Add(searchBox);
+            panel1.Controls.Add(OpenFolderButton);
+            panel1.Controls.Add(SaveButton);
+            panel1.Dock = DockStyle.Top;
+            panel1.Location = new Point(0, 0);
+            panel1.Name = "panel1";
+            panel1.Size = new Size(1192, 42);
+            panel1.TabIndex = 6;
+            // 
+            // button3
+            // 
+            button3.BackColor = Color.FromArgb(56, 56, 56);
+            button3.FlatAppearance.BorderSize = 0;
+            button3.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            button3.FlatStyle = FlatStyle.Flat;
+            button3.ForeColor = Color.FromArgb(230, 230, 230);
+            button3.Location = new Point(348, 7);
+            button3.Name = "button3";
+            button3.Size = new Size(56, 28);
+            button3.TabIndex = 9;
+            button3.Text = "Next";
+            button3.UseVisualStyleBackColor = false;
+            button3.Click += button3_Click;
+            // 
+            // button2
+            // 
+            button2.BackColor = Color.FromArgb(56, 56, 56);
+            button2.FlatAppearance.BorderSize = 0;
+            button2.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            button2.FlatStyle = FlatStyle.Flat;
+            button2.ForeColor = Color.FromArgb(230, 230, 230);
+            button2.Location = new Point(288, 7);
+            button2.Name = "button2";
+            button2.Size = new Size(56, 28);
+            button2.TabIndex = 8;
+            button2.Text = "Find";
+            button2.UseVisualStyleBackColor = false;
+            button2.Click += button2_Click;
+            // 
             // splitContainer1
             // 
+            splitContainer1.BackColor = Color.FromArgb(32, 32, 32);
             splitContainer1.Dock = DockStyle.Fill;
             splitContainer1.Location = new Point(0, 42);
             splitContainer1.Name = "splitContainer1";
-            splitContainer1.BackColor = Color.FromArgb(32, 32, 32);
             // 
             // splitContainer1.Panel1
             // 
+            splitContainer1.Panel1.BackColor = Color.FromArgb(43, 43, 43);
             splitContainer1.Panel1.Controls.Add(ExpansionTV);
             splitContainer1.Panel1.Padding = new Padding(6, 6, 0, 6);
-            splitContainer1.Panel1.BackColor = Color.FromArgb(43, 43, 43);
             // 
             // splitContainer1.Panel2
             // 
-            splitContainer1.Panel2.Controls.Add(_mapOverlayPanel);
-            splitContainer1.Panel2.Controls.Add(_mapControl);
             splitContainer1.Panel2.AutoScroll = true;
             splitContainer1.Panel2.BackColor = Color.FromArgb(32, 32, 32);
-            splitContainer1.Size = new Size(1192, 657);
-            splitContainer1.SplitterDistance = 394;
+            splitContainer1.Panel2.Controls.Add(_mapOverlayPanel);
+            splitContainer1.Panel2.Controls.Add(_mapControl);
+            splitContainer1.Size = new Size(1192, 646);
+            splitContainer1.SplitterDistance = 245;
             splitContainer1.SplitterWidth = 6;
             splitContainer1.TabIndex = 5;
             // 
             // ExpansionTV
             // 
             ExpansionTV.BackColor = Color.FromArgb(43, 43, 43);
+            ExpansionTV.BorderStyle = BorderStyle.None;
             ExpansionTV.CollapseSelectedNodeOnly = true;
             ExpansionTV.Dock = DockStyle.Fill;
             ExpansionTV.ForeColor = Color.FromArgb(230, 230, 230);
             ExpansionTV.HideSelection = false;
             ExpansionTV.LineColor = Color.FromArgb(110, 110, 110);
-            ExpansionTV.Location = new Point(0, 0);
-            ExpansionTV.BorderStyle = BorderStyle.None;
+            ExpansionTV.Location = new Point(6, 6);
             ExpansionTV.Name = "ExpansionTV";
-            ExpansionTV.Size = new Size(394, 657);
+            ExpansionTV.Size = new Size(239, 634);
             ExpansionTV.TabIndex = 0;
             ExpansionTV.AfterSelect += ExpansionTV_AfterSelect;
             ExpansionTV.NodeMouseClick += ExpansionTV_NodeMouseClick;
@@ -521,7 +521,7 @@
             _mapOverlayPanel.Controls.Add(ShowAllCB);
             _mapOverlayPanel.Controls.Add(button6);
             _mapOverlayPanel.Controls.Add(button5);
-            _mapOverlayPanel.Location = new Point(0, 598);
+            _mapOverlayPanel.Location = new Point(0, 587);
             _mapOverlayPanel.Name = "_mapOverlayPanel";
             _mapOverlayPanel.Size = new Size(267, 58);
             _mapOverlayPanel.TabIndex = 3;
@@ -532,7 +532,7 @@
             ShowAllCB.AutoSize = true;
             ShowAllCB.Location = new Point(3, 3);
             ShowAllCB.Name = "ShowAllCB";
-            ShowAllCB.Size = new Size(72, 19);
+            ShowAllCB.Size = new Size(73, 17);
             ShowAllCB.TabIndex = 10;
             ShowAllCB.Text = "Show All";
             ShowAllCB.Visible = false;
@@ -540,12 +540,12 @@
             // 
             // button6
             // 
-            button6.FlatStyle = FlatStyle.Flat;
-            button6.Location = new Point(134, 27);
             button6.BackColor = Color.FromArgb(56, 56, 56);
             button6.FlatAppearance.BorderSize = 0;
             button6.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            button6.FlatStyle = FlatStyle.Flat;
             button6.ForeColor = Color.FromArgb(230, 230, 230);
+            button6.Location = new Point(134, 27);
             button6.Name = "button6";
             button6.Size = new Size(125, 23);
             button6.TabIndex = 9;
@@ -555,12 +555,12 @@
             // 
             // button5
             // 
-            button5.FlatStyle = FlatStyle.Flat;
-            button5.Location = new Point(3, 27);
             button5.BackColor = Color.FromArgb(76, 194, 255);
             button5.FlatAppearance.BorderSize = 0;
             button5.FlatAppearance.MouseOverBackColor = Color.FromArgb(110, 207, 255);
+            button5.FlatStyle = FlatStyle.Flat;
             button5.ForeColor = Color.Black;
+            button5.Location = new Point(3, 27);
             button5.Name = "button5";
             button5.Size = new Size(125, 23);
             button5.TabIndex = 8;
@@ -573,7 +573,7 @@
             _mapControl.Dock = DockStyle.Fill;
             _mapControl.Location = new Point(0, 0);
             _mapControl.Name = "_mapControl";
-            _mapControl.Size = new Size(788, 657);
+            _mapControl.Size = new Size(941, 646);
             _mapControl.TabIndex = 1;
             _mapControl.Text = "mapViewerControl1";
             // 
@@ -583,7 +583,7 @@
             ExpansionSettingsCM.Items.AddRange(new ToolStripItem[] { addNewAirdropContainerToolStripMenuItem, removeAirdropContainerToolStripMenuItem, addAIAdminToolStripMenuItem, addAIPreventClimbToolStripMenuItem, addAIPlayerFactionToolStripMenuItem, removeAIAdminToolStripMenuItem, removeAIPreventClimbToolStripMenuItem, removeAIPlayerFactionToolStripMenuItem, addNewDeployableOutsideTerritoryToolStripMenuItem, removeDeployableOutsideTerritoryToolStripMenuItem, addNewDeployableInsideEnemyTerritoryToolStripMenuItem, removeDeployableInsideEnemyTerritoryToolStripMenuItem, addNewVirtualStorageExcludedContainerToolStripMenuItem, removeVirtualStorageExcludedContainerToolStripMenuItem, addNewNoBuildZoneToolStripMenuItem, RemoveNoBuildZoneToolStripMenuItem, addBuildZoneItemToolStripMenuItem, removeBuildZoneItemToolStripMenuItem, addNewDescriptionCategoryToolStripMenuItem, removeDescriptionCategoryToolStripMenuItem, addNewLinkToolStripMenuItem, removeLinkToolStripMenuItem, addNewCraftingCategoryToolStripMenuItem, removeCraftingCategoryToolStripMenuItem, addNewRuleCategoryToolStripMenuItem, addNewSettingCategoryToolStripMenuItem, removeRuleCategoryToolStripMenuItem, removeSettingCategoryToolStripMenuItem, addNewRuleParagraphToolStripMenuItem, addNewBookSettingToolStripMenuItem, removeRuleParagrapghToolStripMenuItem, removeBookSettingToolStripMenuItem });
             ExpansionSettingsCM.Name = "TypesCM";
             ExpansionSettingsCM.ShowImageMargin = false;
-            ExpansionSettingsCM.Size = new Size(282, 620);
+            ExpansionSettingsCM.Size = new Size(282, 708);
             // 
             // addNewAirdropContainerToolStripMenuItem
             // 
@@ -1205,7 +1205,7 @@
             ExpansionAICM.Items.AddRange(new ToolStripItem[] { addNewPatrolToolStripMenuItem, removePatrolToolStripMenuItem, addWaypointToolStripMenuItem, removeWaypointToolStripMenuItem, importWaypointsToolStripMenuItem, exportWaypointsToolStripMenuItem, moveWaypointUpToolStripMenuItem, moveWaypointDownToolStripMenuItem, addUnitToolStripMenuItem, removeUnitToolStripMenuItem, addNewLoadBalancingCategoryToolStripMenuItem, removeCategoryToolStripMenuItem, addNewLoadBalancingCountsToolStripMenuItem, removeCountsToolStripMenuItem, addAiNoGoAreaToolStripMenuItem, removeAINoGoAreaToolStripMenuItem, addAIExcludedBuildingsToolStripMenuItem, removeAIExludedBuildingsToolStripMenuItem });
             ExpansionAICM.Name = "ExpansionAICM";
             ExpansionAICM.ShowImageMargin = false;
-            ExpansionAICM.Size = new Size(224, 422);
+            ExpansionAICM.Size = new Size(224, 400);
             // 
             // addNewPatrolToolStripMenuItem
             // 
@@ -1357,7 +1357,7 @@
             ChatCM.Items.AddRange(new ToolStripItem[] { addNewBlacklistedWordToolStripMenuItem, removeBlacklistedWordToolStripMenuItem, addNewNotificationToolStripMenuItem, removeNotificationToolStripMenuItem, addNewAirdropMissionToolStripMenuItem, addNewContaminatedMissionToolStripMenuItem, addNewHordeMissionToolStripMenuItem, addHordeWaypointToolStripMenuItem, removeHordeWaypointToolStripMenuItem, removeMissionToolStripMenuItem, removeP2PWaypointToolStripMenuItem, moveP2PWaypointUpToolStripMenuItem, moveP2PWaypointDownToolStripMenuItem, removeHardlinePlayerFactionRepToolStripMenuItem });
             ChatCM.Name = "ChatCM";
             ChatCM.ShowImageMargin = false;
-            ChatCM.Size = new Size(222, 290);
+            ChatCM.Size = new Size(222, 312);
             // 
             // addNewBlacklistedWordToolStripMenuItem
             // 
@@ -1407,14 +1407,6 @@
             addNewContaminatedMissionToolStripMenuItem.Text = "Add New Contaminated Mission";
             addNewContaminatedMissionToolStripMenuItem.Click += addNewContaminatedMissionToolStripMenuItem_Click;
             // 
-            // removeMissionToolStripMenuItem
-            // 
-            removeMissionToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
-            removeMissionToolStripMenuItem.Name = "removeMissionToolStripMenuItem";
-            removeMissionToolStripMenuItem.Size = new Size(221, 22);
-            removeMissionToolStripMenuItem.Text = "Remove Mission";
-            removeMissionToolStripMenuItem.Click += removeMissionToolStripMenuItem_Click;
-            // 
             // addNewHordeMissionToolStripMenuItem
             // 
             addNewHordeMissionToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
@@ -1438,6 +1430,14 @@
             removeHordeWaypointToolStripMenuItem.Size = new Size(221, 22);
             removeHordeWaypointToolStripMenuItem.Text = "Remove Horde Waypoint";
             removeHordeWaypointToolStripMenuItem.Click += removeHordeWaypointToolStripMenuItem_Click;
+            // 
+            // removeMissionToolStripMenuItem
+            // 
+            removeMissionToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
+            removeMissionToolStripMenuItem.Name = "removeMissionToolStripMenuItem";
+            removeMissionToolStripMenuItem.Size = new Size(221, 22);
+            removeMissionToolStripMenuItem.Text = "Remove Mission";
+            removeMissionToolStripMenuItem.Click += removeMissionToolStripMenuItem_Click;
             // 
             // removeP2PWaypointToolStripMenuItem
             // 
@@ -2965,7 +2965,6 @@
             searchBox.ResumeLayout(false);
             searchBox.PerformLayout();
             panel1.ResumeLayout(false);
-            panel1.PerformLayout();
             splitContainer1.Panel1.ResumeLayout(false);
             splitContainer1.Panel2.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)splitContainer1).EndInit();

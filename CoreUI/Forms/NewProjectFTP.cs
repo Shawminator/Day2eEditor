@@ -46,7 +46,7 @@ namespace Day2eEditor
             }
             catch (Exception ex)
             {
-                MessageBox.Show($"Could not list the server's folders:\n\n{ex.Message}", "Remote Browser", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                DarkMessageBox.Show($"Could not list the server's folders:\n\n{ex.Message}", "Remote Browser", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 BeginInvoke(new Action(Close));
                 return;
             }
@@ -131,7 +131,7 @@ namespace Day2eEditor
             }
             catch (Exception ex)
             {
-                MessageBox.Show(
+                DarkMessageBox.Show(
                     ex.Message,
                     "Remote Browser",
                     MessageBoxButtons.OK,
@@ -171,7 +171,7 @@ namespace Day2eEditor
             // Continue without a folder would save an empty server root to the project
             if (DialogResult == DialogResult.OK && string.IsNullOrWhiteSpace(MpMissionDirectory))
             {
-                MessageBox.Show("Pick the server root folder first: open it in the list, then press +.", "Remote Browser", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                DarkMessageBox.Show("Pick the server root folder first: open it in the list, then press +.", "Remote Browser", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 DialogResult = DialogResult.None;
                 e.Cancel = true;
             }

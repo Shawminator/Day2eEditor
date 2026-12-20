@@ -9,11 +9,14 @@ namespace CaparePlugin
         private readonly Func<string> _get;
         private readonly Action<string> _set;
 
-        public CapareNamedItem(Func<string> get, Action<string> set)
+        public CapareNamedItem(Func<string> get, Action<string> set, bool pickFromTypes = false)
         {
             _get = get;
             _set = set;
+            PickFromTypes = pickFromTypes;
         }
+        // The name is a class name, so the card offers a button to pick it from the economy types
+        public bool PickFromTypes { get; }
         public string Name
         {
             get => _get();

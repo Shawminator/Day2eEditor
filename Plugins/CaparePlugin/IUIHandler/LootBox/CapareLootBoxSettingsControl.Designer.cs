@@ -31,6 +31,7 @@
             groupBox1 = new Day2eEditor.DarkGroupBox();
             LootBoxNameL = new Label();
             LootBoxNameTB = new Day2eEditor.DarkTextBox();
+            PickTypeButton = new Button();
             groupBox1.SuspendLayout();
 
             SuspendLayout();
@@ -39,6 +40,7 @@
             //
             groupBox1.Controls.Add(LootBoxNameL);
             groupBox1.Controls.Add(LootBoxNameTB);
+            groupBox1.Controls.Add(PickTypeButton);
             groupBox1.Location = new Point(0, 0);
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
@@ -67,9 +69,25 @@
             LootBoxNameTB.Margin = new Padding(4, 3, 4, 3);
             LootBoxNameTB.BorderStyle = BorderStyle.FixedSingle;
             LootBoxNameTB.Name = "LootBoxNameTB";
-            LootBoxNameTB.Size = new Size(230, 23);
+            LootBoxNameTB.Size = new Size(196, 23);
             LootBoxNameTB.TabIndex = 1;
             LootBoxNameTB.TextChanged += LootBoxNameTB_TextChanged;
+            //
+            // PickTypeButton
+            //
+            PickTypeButton.BackColor = Color.FromArgb(56, 56, 56);
+            PickTypeButton.FlatAppearance.BorderSize = 0;
+            PickTypeButton.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            PickTypeButton.FlatStyle = FlatStyle.Flat;
+            PickTypeButton.ForeColor = Color.FromArgb(230, 230, 230);
+            PickTypeButton.Location = new Point(390, 33);
+            PickTypeButton.Margin = new Padding(4, 3, 4, 3);
+            PickTypeButton.Name = "PickTypeButton";
+            PickTypeButton.Size = new Size(30, 25);
+            PickTypeButton.TabIndex = 50;
+            PickTypeButton.Text = "...";
+            PickTypeButton.UseVisualStyleBackColor = false;
+            PickTypeButton.Click += PickTypeButton_Click;
             //
             // CapareLootBoxSettingsControl
             //
@@ -91,5 +109,6 @@
         private Day2eEditor.DarkGroupBox groupBox1;
         private Label LootBoxNameL;
         private Day2eEditor.DarkTextBox LootBoxNameTB;
+        private Button PickTypeButton;
     }
 }

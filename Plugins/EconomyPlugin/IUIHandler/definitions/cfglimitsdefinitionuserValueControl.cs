@@ -114,7 +114,7 @@ namespace EconomyPlugin
             if (economyManager.DefinitionFlagExists(DefinitionFlagKind.UserValue, newName))
             {
                 Cursor.Current = Cursors.Default;
-                MessageBox.Show($"'{newName}' already exists. Choose a different name.", "Rename", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                DarkMessageBox.Show($"'{newName}' already exists. Choose a different name.", "Rename", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
             uu.name = newName;
@@ -135,7 +135,7 @@ namespace EconomyPlugin
             // An empty user flag does nothing, so advise deleting it
             if (uu.value.Count == 0)
             {
-                MessageBox.Show(
+                DarkMessageBox.Show(
                     $"'{uu.name}' no longer contains any value flags.\n\n" +
                     "An empty user flag does nothing, but any types and map group prototypes that use it still reference it. " +
                     "Delete it with the delete button for the user flag, which also removes it from those types and prototypes.",
