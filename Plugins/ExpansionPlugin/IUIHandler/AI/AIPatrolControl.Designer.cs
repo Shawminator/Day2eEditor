@@ -222,7 +222,6 @@
             groupBox1.Controls.Add(darkLabel48);
             groupBox1.Controls.Add(StaticPatrolWaypointInterpolationCB);
             groupBox1.Controls.Add(StaticPatrolUseRandomWaypointAsStartPointCB);
-            groupBox1.Dock = DockStyle.Fill;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
