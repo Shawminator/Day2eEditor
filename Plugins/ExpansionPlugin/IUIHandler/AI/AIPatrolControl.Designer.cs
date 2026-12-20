@@ -101,7 +101,7 @@
             StaticPatrolLoadBalancingCategoryCB = new Day2eEditor.DarkComboBox();
             darkLabel179 = new Label();
             groupBox19 = new Day2eEditor.DarkGroupBox();
-            StaticPatrolLootingBehaviousCLB = new CheckedListBox();
+            StaticPatrolLootingBehaviousCLB = new Day2eEditor.DarkCheckedListBox();
             StaticPatrolCanBeTriggeredByAICB = new Day2eEditor.DarkCheckBox();
             StaticPatrolURVehiclesCB = new Day2eEditor.DarkCheckBox();
             StaticPatrolURPlayersCB = new Day2eEditor.DarkCheckBox();
@@ -1752,7 +1752,7 @@
         private Label darkLabel178;
         private Day2eEditor.DarkNumericUpDown StaticPatrolFormationScaleNUD;
         private Day2eEditor.DarkGroupBox groupBox19;
-        private CheckedListBox StaticPatrolLootingBehaviousCLB;
+        private Day2eEditor.DarkCheckedListBox StaticPatrolLootingBehaviousCLB;
         private Day2eEditor.DarkCheckBox StaticPatrolCanBeTriggeredByAICB;
         private Day2eEditor.DarkGroupBox groupBox16;
         private Day2eEditor.DarkCheckBox StaticPatrolURVehiclesCB;

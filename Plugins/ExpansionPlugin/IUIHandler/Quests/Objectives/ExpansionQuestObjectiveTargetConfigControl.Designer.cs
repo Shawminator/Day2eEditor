@@ -31,7 +31,7 @@
             ObjectivesTargetGB = new Day2eEditor.DarkGroupBox();
             label2 = new Label();
             label3 = new Label();
-            AllowedTargetFactionsCLB = new CheckedListBox();
+            AllowedTargetFactionsCLB = new Day2eEditor.DarkCheckedListBox();
             label1 = new Label();
             darkLabel189 = new Label();
             ObjectivesTargetMinDistanceNUD = new Day2eEditor.DarkNumericUpDown();
@@ -251,6 +251,6 @@
         private Label label2;
         private Label label1;
         private Label label3;
-        private CheckedListBox AllowedTargetFactionsCLB;
+        private Day2eEditor.DarkCheckedListBox AllowedTargetFactionsCLB;
     }
 }

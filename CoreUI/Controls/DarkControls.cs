@@ -842,6 +842,68 @@ namespace Day2eEditor
     }
 
     /// <summary>
+    /// A tick list drawn dark, with the same tick boxes as DarkCheckBox. It is a CheckedListBox and only draws
+    /// differently, so ticking and unticking, CheckOnClick, ItemCheck, SetItemChecked and Items.Add(item, checked)
+    /// all behave exactly as before.
+    /// </summary>
+    [ToolboxItem(true)]
+    public class DarkCheckedListBox : CheckedListBox
+    {
+        public DarkCheckedListBox()
+        {
+            BackColor = DarkTheme.Input;
+            ForeColor = DarkTheme.Text;
+            BorderStyle = BorderStyle.None;
+        }
+
+        protected override void OnDrawItem(DrawItemEventArgs e)
+        {
+            Graphics g = e.Graphics;
+            Rectangle row = e.Bounds;
+            bool selected = (e.State & DrawItemState.Selected) == DrawItemState.Selected;
+            using (var back = new SolidBrush(selected ? DarkTheme.InputHover : BackColor))
+                g.FillRectangle(back, row);
+            if (e.Index < 0 || e.Index >= Items.Count)
+                return;
+
+            int size = Math.Min(LogicalToDeviceUnits(14), row.Height - 2);
+            var box = new Rectangle(row.Left + LogicalToDeviceUnits(2), row.Top + (row.Height - size) / 2, size - 1, size - 1);
+            CheckState state = GetItemCheckState(e.Index);
+            g.SmoothingMode = SmoothingMode.AntiAlias;
+            using (var path = DarkCheckBox.RoundedRect(box, 3))
+            {
+                if (state != CheckState.Unchecked)
+                {
+                    using var fill = new SolidBrush(Enabled ? DarkTheme.Accent : DarkTheme.Border);
+                    g.FillPath(fill, path);
+                    using var pen = new Pen(DarkTheme.AccentText, Math.Max(1.6f, size / 7f)) { StartCap = LineCap.Round, EndCap = LineCap.Round, LineJoin = LineJoin.Round };
+                    if (state == CheckState.Checked)
+                        g.DrawLines(pen, new[]
+                        {
+                            new PointF(box.Left + size * 0.24f, box.Top + size * 0.52f),
+                            new PointF(box.Left + size * 0.42f, box.Top + size * 0.70f),
+                            new PointF(box.Left + size * 0.76f, box.Top + size * 0.32f)
+                        });
+                    else
+                        g.DrawLine(pen, box.Left + size * 0.28f, box.Top + size * 0.5f, box.Left + size * 0.72f, box.Top + size * 0.5f);
+                }
+                else
+                {
+                    using var fill = new SolidBrush(DarkTheme.Card);
+                    g.FillPath(fill, path);
+                    using var pen = new Pen(DarkTheme.Border);
+                    g.DrawPath(pen, path);
+                }
+            }
+            g.SmoothingMode = SmoothingMode.Default;
+
+            var textRect = new Rectangle(box.Right + LogicalToDeviceUnits(6), row.Top, row.Right - box.Right - LogicalToDeviceUnits(6), row.Height);
+            TextRenderer.DrawText(g, GetItemText(Items[e.Index]), Font, textRect, Enabled ? ForeColor : DarkTheme.DimText,
+                TextFormatFlags.Left | TextFormatFlags.VerticalCenter | TextFormatFlags.NoPrefix | TextFormatFlags.EndEllipsis);
+        }
+    }
+
+    /// <summary>
     /// A text box with no border, like the types screen's boxes, that keeps the height a bordered one has in the
     /// designer, so screens laid out for bordered boxes don't move.
     /// </summary>
