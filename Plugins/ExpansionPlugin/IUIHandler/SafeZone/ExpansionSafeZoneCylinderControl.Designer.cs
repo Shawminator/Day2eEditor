@@ -75,7 +75,7 @@
             CircleZNUD.Margin = new Padding(4, 3, 4, 3);
             CircleZNUD.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
             CircleZNUD.Minimum = new decimal(new int[] { 50000, 0, 0, int.MinValue });
-            CircleZNUD.BorderStyle = BorderStyle.FixedSingle;
+            CircleZNUD.BorderStyle = BorderStyle.None;
             CircleZNUD.Name = "CircleZNUD";
             CircleZNUD.Size = new Size(148, 23);
             CircleZNUD.TabIndex = 16;
@@ -91,7 +91,7 @@
             CircleYNUD.Margin = new Padding(4, 3, 4, 3);
             CircleYNUD.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
             CircleYNUD.Minimum = new decimal(new int[] { 50000, 0, 0, int.MinValue });
-            CircleYNUD.BorderStyle = BorderStyle.FixedSingle;
+            CircleYNUD.BorderStyle = BorderStyle.None;
             CircleYNUD.Name = "CircleYNUD";
             CircleYNUD.Size = new Size(148, 23);
             CircleYNUD.TabIndex = 14;
@@ -107,7 +107,7 @@
             CircleXNUD.Margin = new Padding(4, 3, 4, 3);
             CircleXNUD.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
             CircleXNUD.Minimum = new decimal(new int[] { 50000, 0, 0, int.MinValue });
-            CircleXNUD.BorderStyle = BorderStyle.FixedSingle;
+            CircleXNUD.BorderStyle = BorderStyle.None;
             CircleXNUD.Name = "CircleXNUD";
             CircleXNUD.Size = new Size(148, 23);
             CircleXNUD.TabIndex = 12;
@@ -133,7 +133,7 @@
             CircleRadiusNUD.Location = new Point(101, 112);
             CircleRadiusNUD.Margin = new Padding(4, 3, 4, 3);
             CircleRadiusNUD.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
-            CircleRadiusNUD.BorderStyle = BorderStyle.FixedSingle;
+            CircleRadiusNUD.BorderStyle = BorderStyle.None;
             CircleRadiusNUD.Name = "CircleRadiusNUD";
             CircleRadiusNUD.Size = new Size(148, 23);
             CircleRadiusNUD.TabIndex = 18;
@@ -182,7 +182,7 @@
             CircleHeightNUD.Margin = new Padding(4, 3, 4, 3);
             CircleHeightNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             CircleHeightNUD.Minimum = new decimal(new int[] { 20000, 0, 0, int.MinValue });
-            CircleHeightNUD.BorderStyle = BorderStyle.FixedSingle;
+            CircleHeightNUD.BorderStyle = BorderStyle.None;
             CircleHeightNUD.Name = "CircleHeightNUD";
             CircleHeightNUD.Size = new Size(148, 23);
             CircleHeightNUD.TabIndex = 20;

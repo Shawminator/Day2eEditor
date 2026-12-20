@@ -161,7 +161,7 @@
             InitStockPercentNUD.ForeColor = Color.FromArgb(230, 230, 230);
             InitStockPercentNUD.Location = new Point(132, 313);
             InitStockPercentNUD.Margin = new Padding(4, 3, 4, 3);
-            InitStockPercentNUD.BorderStyle = BorderStyle.FixedSingle;
+            InitStockPercentNUD.BorderStyle = BorderStyle.None;
             InitStockPercentNUD.Name = "InitStockPercentNUD";
             InitStockPercentNUD.Size = new Size(132, 23);
             InitStockPercentNUD.TabIndex = 111;

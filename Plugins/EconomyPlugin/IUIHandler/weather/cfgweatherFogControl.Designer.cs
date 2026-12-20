@@ -121,7 +121,7 @@
             FCLmaxNUD.Margin = new Padding(4, 3, 4, 3);
             FCLmaxNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             FCLmaxNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            FCLmaxNUD.BorderStyle = BorderStyle.FixedSingle;
+            FCLmaxNUD.BorderStyle = BorderStyle.None;
             FCLmaxNUD.Name = "FCLmaxNUD";
             FCLmaxNUD.Size = new Size(91, 23);
             FCLmaxNUD.TabIndex = 72;
@@ -138,7 +138,7 @@
             FCLminNUD.Margin = new Padding(4, 3, 4, 3);
             FCLminNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             FCLminNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            FCLminNUD.BorderStyle = BorderStyle.FixedSingle;
+            FCLminNUD.BorderStyle = BorderStyle.None;
             FCLminNUD.Name = "FCLminNUD";
             FCLminNUD.Size = new Size(91, 23);
             FCLminNUD.TabIndex = 71;
@@ -198,7 +198,7 @@
             FTLmaxNUD.Margin = new Padding(4, 3, 4, 3);
             FTLmaxNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             FTLmaxNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            FTLmaxNUD.BorderStyle = BorderStyle.FixedSingle;
+            FTLmaxNUD.BorderStyle = BorderStyle.None;
             FTLmaxNUD.Name = "FTLmaxNUD";
             FTLmaxNUD.Size = new Size(91, 23);
             FTLmaxNUD.TabIndex = 72;
@@ -213,7 +213,7 @@
             FTLminNUD.Margin = new Padding(4, 3, 4, 3);
             FTLminNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             FTLminNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            FTLminNUD.BorderStyle = BorderStyle.FixedSingle;
+            FTLminNUD.BorderStyle = BorderStyle.None;
             FTLminNUD.Name = "FTLminNUD";
             FTLminNUD.Size = new Size(91, 23);
             FTLminNUD.TabIndex = 71;
@@ -275,7 +275,7 @@
             FLmaxNUD.Margin = new Padding(4, 3, 4, 3);
             FLmaxNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             FLmaxNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            FLmaxNUD.BorderStyle = BorderStyle.FixedSingle;
+            FLmaxNUD.BorderStyle = BorderStyle.None;
             FLmaxNUD.Name = "FLmaxNUD";
             FLmaxNUD.Size = new Size(91, 23);
             FLmaxNUD.TabIndex = 72;
@@ -292,7 +292,7 @@
             FLminNUD.Margin = new Padding(4, 3, 4, 3);
             FLminNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             FLminNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            FLminNUD.BorderStyle = BorderStyle.FixedSingle;
+            FLminNUD.BorderStyle = BorderStyle.None;
             FLminNUD.Name = "FLminNUD";
             FLminNUD.Size = new Size(91, 23);
             FLminNUD.TabIndex = 71;
@@ -354,7 +354,7 @@
             FCdurationNUD.Margin = new Padding(4, 3, 4, 3);
             FCdurationNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             FCdurationNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            FCdurationNUD.BorderStyle = BorderStyle.FixedSingle;
+            FCdurationNUD.BorderStyle = BorderStyle.None;
             FCdurationNUD.Name = "FCdurationNUD";
             FCdurationNUD.Size = new Size(91, 23);
             FCdurationNUD.TabIndex = 73;
@@ -369,7 +369,7 @@
             FCtimeNUD.Margin = new Padding(4, 3, 4, 3);
             FCtimeNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             FCtimeNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            FCtimeNUD.BorderStyle = BorderStyle.FixedSingle;
+            FCtimeNUD.BorderStyle = BorderStyle.None;
             FCtimeNUD.Name = "FCtimeNUD";
             FCtimeNUD.Size = new Size(91, 23);
             FCtimeNUD.TabIndex = 72;
@@ -385,7 +385,7 @@
             FCactualNUD.Margin = new Padding(4, 3, 4, 3);
             FCactualNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             FCactualNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            FCactualNUD.BorderStyle = BorderStyle.FixedSingle;
+            FCactualNUD.BorderStyle = BorderStyle.None;
             FCactualNUD.Name = "FCactualNUD";
             FCactualNUD.Size = new Size(91, 23);
             FCactualNUD.TabIndex = 71;

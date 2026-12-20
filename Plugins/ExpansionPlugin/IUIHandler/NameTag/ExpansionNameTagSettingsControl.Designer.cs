@@ -310,7 +310,7 @@
             PlayerTagViewRangeNUD.Location = new Point(226, 55);
             PlayerTagViewRangeNUD.Margin = new Padding(4, 3, 4, 3);
             PlayerTagViewRangeNUD.Maximum = new decimal(new int[] { 40000, 0, 0, 0 });
-            PlayerTagViewRangeNUD.BorderStyle = BorderStyle.FixedSingle;
+            PlayerTagViewRangeNUD.BorderStyle = BorderStyle.None;
             PlayerTagViewRangeNUD.Name = "PlayerTagViewRangeNUD";
             PlayerTagViewRangeNUD.Size = new Size(130, 23);
             PlayerTagViewRangeNUD.TabIndex = 3;

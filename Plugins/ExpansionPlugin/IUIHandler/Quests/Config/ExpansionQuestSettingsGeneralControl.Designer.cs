@@ -149,7 +149,7 @@
             MaxActiveQuestsNUD.Margin = new Padding(4, 3, 4, 3);
             MaxActiveQuestsNUD.Maximum = new decimal(new int[] { 1410065407, 2, 0, 0 });
             MaxActiveQuestsNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            MaxActiveQuestsNUD.BorderStyle = BorderStyle.FixedSingle;
+            MaxActiveQuestsNUD.BorderStyle = BorderStyle.None;
             MaxActiveQuestsNUD.Name = "MaxActiveQuestsNUD";
             MaxActiveQuestsNUD.Size = new Size(121, 23);
             MaxActiveQuestsNUD.TabIndex = 14;

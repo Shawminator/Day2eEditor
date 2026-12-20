@@ -53,7 +53,7 @@
             spawnWeightNUD.Location = new Point(7, 22);
             spawnWeightNUD.Margin = new Padding(4, 3, 4, 3);
             spawnWeightNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            spawnWeightNUD.BorderStyle = BorderStyle.FixedSingle;
+            spawnWeightNUD.BorderStyle = BorderStyle.None;
             spawnWeightNUD.Name = "spawnWeightNUD";
             spawnWeightNUD.Size = new Size(122, 23);
             spawnWeightNUD.TabIndex = 186;

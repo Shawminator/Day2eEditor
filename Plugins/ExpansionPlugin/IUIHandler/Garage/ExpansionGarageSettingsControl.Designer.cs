@@ -162,7 +162,7 @@
             GarageMaxRangeTier3NUD.Location = new Point(604, 324);
             GarageMaxRangeTier3NUD.Margin = new Padding(4, 3, 4, 3);
             GarageMaxRangeTier3NUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            GarageMaxRangeTier3NUD.BorderStyle = BorderStyle.FixedSingle;
+            GarageMaxRangeTier3NUD.BorderStyle = BorderStyle.None;
             GarageMaxRangeTier3NUD.Name = "GarageMaxRangeTier3NUD";
             GarageMaxRangeTier3NUD.Size = new Size(118, 23);
             GarageMaxRangeTier3NUD.TabIndex = 24;
@@ -190,7 +190,7 @@
             GarageMaxRangeTier2NUD.Location = new Point(604, 294);
             GarageMaxRangeTier2NUD.Margin = new Padding(4, 3, 4, 3);
             GarageMaxRangeTier2NUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            GarageMaxRangeTier2NUD.BorderStyle = BorderStyle.FixedSingle;
+            GarageMaxRangeTier2NUD.BorderStyle = BorderStyle.None;
             GarageMaxRangeTier2NUD.Name = "GarageMaxRangeTier2NUD";
             GarageMaxRangeTier2NUD.Size = new Size(118, 23);
             GarageMaxRangeTier2NUD.TabIndex = 23;
@@ -218,7 +218,7 @@
             GarageMaxRangeTier1NUD.Location = new Point(604, 264);
             GarageMaxRangeTier1NUD.Margin = new Padding(4, 3, 4, 3);
             GarageMaxRangeTier1NUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            GarageMaxRangeTier1NUD.BorderStyle = BorderStyle.FixedSingle;
+            GarageMaxRangeTier1NUD.BorderStyle = BorderStyle.None;
             GarageMaxRangeTier1NUD.Name = "GarageMaxRangeTier1NUD";
             GarageMaxRangeTier1NUD.Size = new Size(118, 23);
             GarageMaxRangeTier1NUD.TabIndex = 22;
@@ -245,7 +245,7 @@
             GarageMaxStorableTier3NUD.Location = new Point(604, 234);
             GarageMaxStorableTier3NUD.Margin = new Padding(4, 3, 4, 3);
             GarageMaxStorableTier3NUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            GarageMaxStorableTier3NUD.BorderStyle = BorderStyle.FixedSingle;
+            GarageMaxStorableTier3NUD.BorderStyle = BorderStyle.None;
             GarageMaxStorableTier3NUD.Name = "GarageMaxStorableTier3NUD";
             GarageMaxStorableTier3NUD.Size = new Size(118, 23);
             GarageMaxStorableTier3NUD.TabIndex = 21;
@@ -272,7 +272,7 @@
             GarageMaxStorableTier2NUD.Location = new Point(604, 204);
             GarageMaxStorableTier2NUD.Margin = new Padding(4, 3, 4, 3);
             GarageMaxStorableTier2NUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            GarageMaxStorableTier2NUD.BorderStyle = BorderStyle.FixedSingle;
+            GarageMaxStorableTier2NUD.BorderStyle = BorderStyle.None;
             GarageMaxStorableTier2NUD.Name = "GarageMaxStorableTier2NUD";
             GarageMaxStorableTier2NUD.Size = new Size(118, 23);
             GarageMaxStorableTier2NUD.TabIndex = 20;
@@ -299,7 +299,7 @@
             GarageMaxStorableTier1NUD.Location = new Point(604, 174);
             GarageMaxStorableTier1NUD.Margin = new Padding(4, 3, 4, 3);
             GarageMaxStorableTier1NUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            GarageMaxStorableTier1NUD.BorderStyle = BorderStyle.FixedSingle;
+            GarageMaxStorableTier1NUD.BorderStyle = BorderStyle.None;
             GarageMaxStorableTier1NUD.Name = "GarageMaxStorableTier1NUD";
             GarageMaxStorableTier1NUD.Size = new Size(118, 23);
             GarageMaxStorableTier1NUD.TabIndex = 19;
@@ -326,7 +326,7 @@
             GarageStaticStorePriceNUD.Location = new Point(604, 144);
             GarageStaticStorePriceNUD.Margin = new Padding(4, 3, 4, 3);
             GarageStaticStorePriceNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            GarageStaticStorePriceNUD.BorderStyle = BorderStyle.FixedSingle;
+            GarageStaticStorePriceNUD.BorderStyle = BorderStyle.None;
             GarageStaticStorePriceNUD.Name = "GarageStaticStorePriceNUD";
             GarageStaticStorePriceNUD.Size = new Size(118, 23);
             GarageStaticStorePriceNUD.TabIndex = 18;
@@ -424,7 +424,7 @@
             GarageStorePricePercentNUD.Location = new Point(604, 114);
             GarageStorePricePercentNUD.Margin = new Padding(4, 3, 4, 3);
             GarageStorePricePercentNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            GarageStorePricePercentNUD.BorderStyle = BorderStyle.FixedSingle;
+            GarageStorePricePercentNUD.BorderStyle = BorderStyle.None;
             GarageStorePricePercentNUD.Name = "GarageStorePricePercentNUD";
             GarageStorePricePercentNUD.Size = new Size(118, 23);
             GarageStorePricePercentNUD.TabIndex = 17;
@@ -452,7 +452,7 @@
             GarageMaxDistanceFromStoredPositionNUD.Location = new Point(229, 256);
             GarageMaxDistanceFromStoredPositionNUD.Margin = new Padding(4, 3, 4, 3);
             GarageMaxDistanceFromStoredPositionNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            GarageMaxDistanceFromStoredPositionNUD.BorderStyle = BorderStyle.FixedSingle;
+            GarageMaxDistanceFromStoredPositionNUD.BorderStyle = BorderStyle.None;
             GarageMaxDistanceFromStoredPositionNUD.Name = "GarageMaxDistanceFromStoredPositionNUD";
             GarageMaxDistanceFromStoredPositionNUD.Size = new Size(118, 23);
             GarageMaxDistanceFromStoredPositionNUD.TabIndex = 7;
@@ -480,7 +480,7 @@
             GarageVehicleSearchRadiusNUD.Location = new Point(229, 226);
             GarageVehicleSearchRadiusNUD.Margin = new Padding(4, 3, 4, 3);
             GarageVehicleSearchRadiusNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            GarageVehicleSearchRadiusNUD.BorderStyle = BorderStyle.FixedSingle;
+            GarageVehicleSearchRadiusNUD.BorderStyle = BorderStyle.None;
             GarageVehicleSearchRadiusNUD.Name = "GarageVehicleSearchRadiusNUD";
             GarageVehicleSearchRadiusNUD.Size = new Size(118, 23);
             GarageVehicleSearchRadiusNUD.TabIndex = 6;
@@ -507,7 +507,7 @@
             MaxStorableVehiclesNUD.Location = new Point(229, 196);
             MaxStorableVehiclesNUD.Margin = new Padding(4, 3, 4, 3);
             MaxStorableVehiclesNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            MaxStorableVehiclesNUD.BorderStyle = BorderStyle.FixedSingle;
+            MaxStorableVehiclesNUD.BorderStyle = BorderStyle.None;
             MaxStorableVehiclesNUD.Name = "MaxStorableVehiclesNUD";
             MaxStorableVehiclesNUD.Size = new Size(118, 23);
             MaxStorableVehiclesNUD.TabIndex = 5;

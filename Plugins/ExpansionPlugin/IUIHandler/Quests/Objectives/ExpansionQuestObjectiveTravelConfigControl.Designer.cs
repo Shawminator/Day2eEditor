@@ -141,7 +141,7 @@
             ObjectivesTravelMaxDistanceNUD.Margin = new Padding(4, 3, 4, 3);
             ObjectivesTravelMaxDistanceNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             ObjectivesTravelMaxDistanceNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            ObjectivesTravelMaxDistanceNUD.BorderStyle = BorderStyle.FixedSingle;
+            ObjectivesTravelMaxDistanceNUD.BorderStyle = BorderStyle.None;
             ObjectivesTravelMaxDistanceNUD.Name = "ObjectivesTravelMaxDistanceNUD";
             ObjectivesTravelMaxDistanceNUD.Size = new Size(124, 23);
             ObjectivesTravelMaxDistanceNUD.TabIndex = 341;

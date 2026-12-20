@@ -121,7 +121,7 @@
             MissionDropZoneSpeedNUD.Location = new Point(167, 138);
             MissionDropZoneSpeedNUD.Margin = new Padding(4, 3, 4, 3);
             MissionDropZoneSpeedNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            MissionDropZoneSpeedNUD.BorderStyle = BorderStyle.FixedSingle;
+            MissionDropZoneSpeedNUD.BorderStyle = BorderStyle.None;
             MissionDropZoneSpeedNUD.Name = "MissionDropZoneSpeedNUD";
             MissionDropZoneSpeedNUD.Size = new Size(140, 23);
             MissionDropZoneSpeedNUD.TabIndex = 28;
@@ -148,7 +148,7 @@
             MIssionDropZoneHeightNUD.Location = new Point(167, 78);
             MIssionDropZoneHeightNUD.Margin = new Padding(4, 3, 4, 3);
             MIssionDropZoneHeightNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            MIssionDropZoneHeightNUD.BorderStyle = BorderStyle.FixedSingle;
+            MIssionDropZoneHeightNUD.BorderStyle = BorderStyle.None;
             MIssionDropZoneHeightNUD.Name = "MIssionDropZoneHeightNUD";
             MIssionDropZoneHeightNUD.Size = new Size(140, 23);
             MIssionDropZoneHeightNUD.TabIndex = 26;
@@ -176,7 +176,7 @@
             MissionFallSpeedNUD.Location = new Point(167, 198);
             MissionFallSpeedNUD.Margin = new Padding(4, 3, 4, 3);
             MissionFallSpeedNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            MissionFallSpeedNUD.BorderStyle = BorderStyle.FixedSingle;
+            MissionFallSpeedNUD.BorderStyle = BorderStyle.None;
             MissionFallSpeedNUD.Name = "MissionFallSpeedNUD";
             MissionFallSpeedNUD.Size = new Size(140, 23);
             MissionFallSpeedNUD.TabIndex = 17;
@@ -202,7 +202,7 @@
             MissionInfectedCountNUD.Location = new Point(167, 258);
             MissionInfectedCountNUD.Margin = new Padding(4, 3, 4, 3);
             MissionInfectedCountNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            MissionInfectedCountNUD.BorderStyle = BorderStyle.FixedSingle;
+            MissionInfectedCountNUD.BorderStyle = BorderStyle.None;
             MissionInfectedCountNUD.Name = "MissionInfectedCountNUD";
             MissionInfectedCountNUD.Size = new Size(140, 23);
             MissionInfectedCountNUD.TabIndex = 22;
@@ -227,7 +227,7 @@
             MissionItemCountNUD.Location = new Point(167, 228);
             MissionItemCountNUD.Margin = new Padding(4, 3, 4, 3);
             MissionItemCountNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            MissionItemCountNUD.BorderStyle = BorderStyle.FixedSingle;
+            MissionItemCountNUD.BorderStyle = BorderStyle.None;
             MissionItemCountNUD.Name = "MissionItemCountNUD";
             MissionItemCountNUD.Size = new Size(140, 23);
             MissionItemCountNUD.TabIndex = 20;
@@ -291,7 +291,7 @@
             MissionHeightNUD.Location = new Point(167, 48);
             MissionHeightNUD.Margin = new Padding(4, 3, 4, 3);
             MissionHeightNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            MissionHeightNUD.BorderStyle = BorderStyle.FixedSingle;
+            MissionHeightNUD.BorderStyle = BorderStyle.None;
             MissionHeightNUD.Name = "MissionHeightNUD";
             MissionHeightNUD.Size = new Size(140, 23);
             MissionHeightNUD.TabIndex = 11;
@@ -330,7 +330,7 @@
             MissionSpeedNUD.Location = new Point(167, 108);
             MissionSpeedNUD.Margin = new Padding(4, 3, 4, 3);
             MissionSpeedNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            MissionSpeedNUD.BorderStyle = BorderStyle.FixedSingle;
+            MissionSpeedNUD.BorderStyle = BorderStyle.None;
             MissionSpeedNUD.Name = "MissionSpeedNUD";
             MissionSpeedNUD.Size = new Size(140, 23);
             MissionSpeedNUD.TabIndex = 13;

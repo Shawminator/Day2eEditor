@@ -349,7 +349,7 @@
             AIGeneralMaxFlankingDistanceNUD.Location = new Point(321, 383);
             AIGeneralMaxFlankingDistanceNUD.Margin = new Padding(4, 3, 4, 3);
             AIGeneralMaxFlankingDistanceNUD.Maximum = new decimal(new int[] { 200000, 0, 0, 0 });
-            AIGeneralMaxFlankingDistanceNUD.BorderStyle = BorderStyle.FixedSingle;
+            AIGeneralMaxFlankingDistanceNUD.BorderStyle = BorderStyle.None;
             AIGeneralMaxFlankingDistanceNUD.Name = "AIGeneralMaxFlankingDistanceNUD";
             AIGeneralMaxFlankingDistanceNUD.Size = new Size(169, 23);
             AIGeneralMaxFlankingDistanceNUD.TabIndex = 206;
@@ -386,7 +386,7 @@
             AIGeneralFormationScaleNUD.Location = new Point(321, 85);
             AIGeneralFormationScaleNUD.Margin = new Padding(4, 3, 4, 3);
             AIGeneralFormationScaleNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
-            AIGeneralFormationScaleNUD.BorderStyle = BorderStyle.FixedSingle;
+            AIGeneralFormationScaleNUD.BorderStyle = BorderStyle.None;
             AIGeneralFormationScaleNUD.Name = "AIGeneralFormationScaleNUD";
             AIGeneralFormationScaleNUD.Size = new Size(169, 23);
             AIGeneralFormationScaleNUD.TabIndex = 204;
@@ -403,7 +403,7 @@
             AIGeneralDamageReceivedMultiplierNUD.Margin = new Padding(4, 3, 4, 3);
             AIGeneralDamageReceivedMultiplierNUD.Maximum = new decimal(new int[] { 200000, 0, 0, 0 });
             AIGeneralDamageReceivedMultiplierNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            AIGeneralDamageReceivedMultiplierNUD.BorderStyle = BorderStyle.FixedSingle;
+            AIGeneralDamageReceivedMultiplierNUD.BorderStyle = BorderStyle.None;
             AIGeneralDamageReceivedMultiplierNUD.Name = "AIGeneralDamageReceivedMultiplierNUD";
             AIGeneralDamageReceivedMultiplierNUD.Size = new Size(169, 23);
             AIGeneralDamageReceivedMultiplierNUD.TabIndex = 202;
@@ -431,7 +431,7 @@
             AIGeneralNoiseInvestigationDistanceLimitNUD.Margin = new Padding(4, 3, 4, 3);
             AIGeneralNoiseInvestigationDistanceLimitNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             AIGeneralNoiseInvestigationDistanceLimitNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            AIGeneralNoiseInvestigationDistanceLimitNUD.BorderStyle = BorderStyle.FixedSingle;
+            AIGeneralNoiseInvestigationDistanceLimitNUD.BorderStyle = BorderStyle.None;
             AIGeneralNoiseInvestigationDistanceLimitNUD.Name = "AIGeneralNoiseInvestigationDistanceLimitNUD";
             AIGeneralNoiseInvestigationDistanceLimitNUD.Size = new Size(169, 23);
             AIGeneralNoiseInvestigationDistanceLimitNUD.TabIndex = 146;
@@ -448,7 +448,7 @@
             AIGeneralDanageMultiplierNUD.Margin = new Padding(4, 3, 4, 3);
             AIGeneralDanageMultiplierNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             AIGeneralDanageMultiplierNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            AIGeneralDanageMultiplierNUD.BorderStyle = BorderStyle.FixedSingle;
+            AIGeneralDanageMultiplierNUD.BorderStyle = BorderStyle.None;
             AIGeneralDanageMultiplierNUD.Name = "AIGeneralDanageMultiplierNUD";
             AIGeneralDanageMultiplierNUD.Size = new Size(169, 23);
             AIGeneralDanageMultiplierNUD.TabIndex = 143;
@@ -498,7 +498,7 @@
             AIGeneralThreatDistanceLimitNUD.Margin = new Padding(4, 3, 4, 3);
             AIGeneralThreatDistanceLimitNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             AIGeneralThreatDistanceLimitNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            AIGeneralThreatDistanceLimitNUD.BorderStyle = BorderStyle.FixedSingle;
+            AIGeneralThreatDistanceLimitNUD.BorderStyle = BorderStyle.None;
             AIGeneralThreatDistanceLimitNUD.Name = "AIGeneralThreatDistanceLimitNUD";
             AIGeneralThreatDistanceLimitNUD.Size = new Size(169, 23);
             AIGeneralThreatDistanceLimitNUD.TabIndex = 141;
@@ -525,7 +525,7 @@
             AIGeneralDespawnRadiusNUD.Margin = new Padding(4, 3, 4, 3);
             AIGeneralDespawnRadiusNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             AIGeneralDespawnRadiusNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            AIGeneralDespawnRadiusNUD.BorderStyle = BorderStyle.FixedSingle;
+            AIGeneralDespawnRadiusNUD.BorderStyle = BorderStyle.None;
             AIGeneralDespawnRadiusNUD.Name = "AIGeneralDespawnRadiusNUD";
             AIGeneralDespawnRadiusNUD.Size = new Size(169, 23);
             AIGeneralDespawnRadiusNUD.TabIndex = 139;
@@ -553,7 +553,7 @@
             AIGeneralAccuracyMaxNUD.Margin = new Padding(4, 3, 4, 3);
             AIGeneralAccuracyMaxNUD.Maximum = new decimal(new int[] { 1, 0, 0, 0 });
             AIGeneralAccuracyMaxNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            AIGeneralAccuracyMaxNUD.BorderStyle = BorderStyle.FixedSingle;
+            AIGeneralAccuracyMaxNUD.BorderStyle = BorderStyle.None;
             AIGeneralAccuracyMaxNUD.Name = "AIGeneralAccuracyMaxNUD";
             AIGeneralAccuracyMaxNUD.Size = new Size(169, 23);
             AIGeneralAccuracyMaxNUD.TabIndex = 137;
@@ -570,7 +570,7 @@
             AIGeneralAccuracyMinNUD.Margin = new Padding(4, 3, 4, 3);
             AIGeneralAccuracyMinNUD.Maximum = new decimal(new int[] { 1, 0, 0, 0 });
             AIGeneralAccuracyMinNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            AIGeneralAccuracyMinNUD.BorderStyle = BorderStyle.FixedSingle;
+            AIGeneralAccuracyMinNUD.BorderStyle = BorderStyle.None;
             AIGeneralAccuracyMinNUD.Name = "AIGeneralAccuracyMinNUD";
             AIGeneralAccuracyMinNUD.Size = new Size(169, 23);
             AIGeneralAccuracyMinNUD.TabIndex = 135;
@@ -607,7 +607,7 @@
             AIGeneralDespawnTimeNUD.Location = new Point(321, 113);
             AIGeneralDespawnTimeNUD.Margin = new Padding(4, 3, 4, 3);
             AIGeneralDespawnTimeNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
-            AIGeneralDespawnTimeNUD.BorderStyle = BorderStyle.FixedSingle;
+            AIGeneralDespawnTimeNUD.BorderStyle = BorderStyle.None;
             AIGeneralDespawnTimeNUD.Name = "AIGeneralDespawnTimeNUD";
             AIGeneralDespawnTimeNUD.Size = new Size(169, 23);
             AIGeneralDespawnTimeNUD.TabIndex = 133;
@@ -634,7 +634,7 @@
             AIGeneralMaxDistRadiusNUD.Margin = new Padding(4, 3, 4, 3);
             AIGeneralMaxDistRadiusNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             AIGeneralMaxDistRadiusNUD.Minimum = new decimal(new int[] { 1000000, 0, 0, int.MinValue });
-            AIGeneralMaxDistRadiusNUD.BorderStyle = BorderStyle.FixedSingle;
+            AIGeneralMaxDistRadiusNUD.BorderStyle = BorderStyle.None;
             AIGeneralMaxDistRadiusNUD.Name = "AIGeneralMaxDistRadiusNUD";
             AIGeneralMaxDistRadiusNUD.Size = new Size(169, 23);
             AIGeneralMaxDistRadiusNUD.TabIndex = 131;
@@ -661,7 +661,7 @@
             AIGeneralMinDistRadiusNUD.Margin = new Padding(4, 3, 4, 3);
             AIGeneralMinDistRadiusNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             AIGeneralMinDistRadiusNUD.Minimum = new decimal(new int[] { 1000000, 0, 0, int.MinValue });
-            AIGeneralMinDistRadiusNUD.BorderStyle = BorderStyle.FixedSingle;
+            AIGeneralMinDistRadiusNUD.BorderStyle = BorderStyle.None;
             AIGeneralMinDistRadiusNUD.Name = "AIGeneralMinDistRadiusNUD";
             AIGeneralMinDistRadiusNUD.Size = new Size(169, 23);
             AIGeneralMinDistRadiusNUD.TabIndex = 129;
@@ -702,7 +702,7 @@
             AIGeneralRespawnTimeNUD.Margin = new Padding(4, 3, 4, 3);
             AIGeneralRespawnTimeNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             AIGeneralRespawnTimeNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            AIGeneralRespawnTimeNUD.BorderStyle = BorderStyle.FixedSingle;
+            AIGeneralRespawnTimeNUD.BorderStyle = BorderStyle.None;
             AIGeneralRespawnTimeNUD.Name = "AIGeneralRespawnTimeNUD";
             AIGeneralRespawnTimeNUD.Size = new Size(169, 23);
             AIGeneralRespawnTimeNUD.TabIndex = 121;
@@ -733,7 +733,7 @@
             AIGeneralShoryukenChanceNUD.Margin = new Padding(4, 3, 4, 3);
             AIGeneralShoryukenChanceNUD.Maximum = new decimal(new int[] { 200000, 0, 0, 0 });
             AIGeneralShoryukenChanceNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            AIGeneralShoryukenChanceNUD.BorderStyle = BorderStyle.FixedSingle;
+            AIGeneralShoryukenChanceNUD.BorderStyle = BorderStyle.None;
             AIGeneralShoryukenChanceNUD.Name = "AIGeneralShoryukenChanceNUD";
             AIGeneralShoryukenChanceNUD.Size = new Size(169, 23);
             AIGeneralShoryukenChanceNUD.TabIndex = 405;
@@ -775,7 +775,7 @@
             AIGeneralShoryukenDamageMultiplierNUD.Margin = new Padding(4, 3, 4, 3);
             AIGeneralShoryukenDamageMultiplierNUD.Maximum = new decimal(new int[] { 200000, 0, 0, 0 });
             AIGeneralShoryukenDamageMultiplierNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            AIGeneralShoryukenDamageMultiplierNUD.BorderStyle = BorderStyle.FixedSingle;
+            AIGeneralShoryukenDamageMultiplierNUD.BorderStyle = BorderStyle.None;
             AIGeneralShoryukenDamageMultiplierNUD.Name = "AIGeneralShoryukenDamageMultiplierNUD";
             AIGeneralShoryukenDamageMultiplierNUD.Size = new Size(169, 23);
             AIGeneralShoryukenDamageMultiplierNUD.TabIndex = 408;

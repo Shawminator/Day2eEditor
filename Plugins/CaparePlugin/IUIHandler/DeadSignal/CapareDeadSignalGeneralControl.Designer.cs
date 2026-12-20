@@ -224,7 +224,7 @@
             EventWeightNUD.Location = new Point(190, 54);
             EventWeightNUD.Margin = new Padding(4, 3, 4, 3);
             EventWeightNUD.Maximum = new decimal(new int[] { 1000, 0, 0, 0 });
-            EventWeightNUD.BorderStyle = BorderStyle.FixedSingle;
+            EventWeightNUD.BorderStyle = BorderStyle.None;
             EventWeightNUD.Name = "EventWeightNUD";
             EventWeightNUD.Size = new Size(230, 23);
             EventWeightNUD.TabIndex = 11;
@@ -248,7 +248,7 @@
             EventCooldownSecondsNUD.Location = new Point(190, 83);
             EventCooldownSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             EventCooldownSecondsNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
-            EventCooldownSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
+            EventCooldownSecondsNUD.BorderStyle = BorderStyle.None;
             EventCooldownSecondsNUD.Name = "EventCooldownSecondsNUD";
             EventCooldownSecondsNUD.Size = new Size(230, 23);
             EventCooldownSecondsNUD.TabIndex = 13;
@@ -273,7 +273,7 @@
             RestartIntervalHoursNUD.Location = new Point(190, 112);
             RestartIntervalHoursNUD.Margin = new Padding(4, 3, 4, 3);
             RestartIntervalHoursNUD.Maximum = new decimal(new int[] { 1000, 0, 0, 0 });
-            RestartIntervalHoursNUD.BorderStyle = BorderStyle.FixedSingle;
+            RestartIntervalHoursNUD.BorderStyle = BorderStyle.None;
             RestartIntervalHoursNUD.Name = "RestartIntervalHoursNUD";
             RestartIntervalHoursNUD.Size = new Size(230, 23);
             RestartIntervalHoursNUD.TabIndex = 15;
@@ -298,7 +298,7 @@
             MinRealHoursBetweenEventsNUD.Location = new Point(190, 141);
             MinRealHoursBetweenEventsNUD.Margin = new Padding(4, 3, 4, 3);
             MinRealHoursBetweenEventsNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
-            MinRealHoursBetweenEventsNUD.BorderStyle = BorderStyle.FixedSingle;
+            MinRealHoursBetweenEventsNUD.BorderStyle = BorderStyle.None;
             MinRealHoursBetweenEventsNUD.Name = "MinRealHoursBetweenEventsNUD";
             MinRealHoursBetweenEventsNUD.Size = new Size(230, 23);
             MinRealHoursBetweenEventsNUD.TabIndex = 17;
@@ -339,7 +339,7 @@
             InitPhaseSecondsNUD.Location = new Point(190, 25);
             InitPhaseSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             InitPhaseSecondsNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
-            InitPhaseSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
+            InitPhaseSecondsNUD.BorderStyle = BorderStyle.None;
             InitPhaseSecondsNUD.Name = "InitPhaseSecondsNUD";
             InitPhaseSecondsNUD.Size = new Size(230, 23);
             InitPhaseSecondsNUD.TabIndex = 19;
@@ -363,7 +363,7 @@
             MidPhaseSecondsNUD.Location = new Point(190, 54);
             MidPhaseSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             MidPhaseSecondsNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
-            MidPhaseSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
+            MidPhaseSecondsNUD.BorderStyle = BorderStyle.None;
             MidPhaseSecondsNUD.Name = "MidPhaseSecondsNUD";
             MidPhaseSecondsNUD.Size = new Size(230, 23);
             MidPhaseSecondsNUD.TabIndex = 21;
@@ -388,7 +388,7 @@
             QuestContainerRefillMinutesNUD.Location = new Point(190, 83);
             QuestContainerRefillMinutesNUD.Margin = new Padding(4, 3, 4, 3);
             QuestContainerRefillMinutesNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
-            QuestContainerRefillMinutesNUD.BorderStyle = BorderStyle.FixedSingle;
+            QuestContainerRefillMinutesNUD.BorderStyle = BorderStyle.None;
             QuestContainerRefillMinutesNUD.Name = "QuestContainerRefillMinutesNUD";
             QuestContainerRefillMinutesNUD.Size = new Size(230, 23);
             QuestContainerRefillMinutesNUD.TabIndex = 23;

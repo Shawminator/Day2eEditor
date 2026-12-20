@@ -59,7 +59,7 @@
             HardlineFactionIDNUD.Margin = new Padding(4, 3, 4, 3);
             HardlineFactionIDNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             HardlineFactionIDNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            HardlineFactionIDNUD.BorderStyle = BorderStyle.FixedSingle;
+            HardlineFactionIDNUD.BorderStyle = BorderStyle.None;
             HardlineFactionIDNUD.Name = "HardlineFactionIDNUD";
             HardlineFactionIDNUD.Size = new Size(118, 23);
             HardlineFactionIDNUD.TabIndex = 23;
@@ -83,7 +83,7 @@
             HardlineReputationNUD.Location = new Point(139, 53);
             HardlineReputationNUD.Margin = new Padding(4, 3, 4, 3);
             HardlineReputationNUD.Maximum = new decimal(new int[] { 1569325055, 23283064, 0, 0 });
-            HardlineReputationNUD.BorderStyle = BorderStyle.FixedSingle;
+            HardlineReputationNUD.BorderStyle = BorderStyle.None;
             HardlineReputationNUD.Name = "HardlineReputationNUD";
             HardlineReputationNUD.Size = new Size(118, 23);
             HardlineReputationNUD.TabIndex = 19;

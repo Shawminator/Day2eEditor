@@ -70,7 +70,7 @@
             QuestRandomRewardAmountNUD.Margin = new Padding(4, 3, 4, 3);
             QuestRandomRewardAmountNUD.Maximum = new decimal(new int[] { 1000000000, 0, 0, 0 });
             QuestRandomRewardAmountNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            QuestRandomRewardAmountNUD.BorderStyle = BorderStyle.FixedSingle;
+            QuestRandomRewardAmountNUD.BorderStyle = BorderStyle.None;
             QuestRandomRewardAmountNUD.Name = "QuestRandomRewardAmountNUD";
             QuestRandomRewardAmountNUD.Size = new Size(140, 23);
             QuestRandomRewardAmountNUD.TabIndex = 179;

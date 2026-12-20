@@ -182,7 +182,7 @@
             IngredientAmountNUD.Margin = new Padding(4, 3, 4, 3);
             IngredientAmountNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             IngredientAmountNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
-            IngredientAmountNUD.BorderStyle = BorderStyle.FixedSingle;
+            IngredientAmountNUD.BorderStyle = BorderStyle.None;
             IngredientAmountNUD.Name = "IngredientAmountNUD";
             IngredientAmountNUD.Size = new Size(230, 23);
             IngredientAmountNUD.TabIndex = 9;
@@ -230,7 +230,7 @@
             HealthDecreaseNUD.Margin = new Padding(4, 3, 4, 3);
             HealthDecreaseNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             HealthDecreaseNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
-            HealthDecreaseNUD.BorderStyle = BorderStyle.FixedSingle;
+            HealthDecreaseNUD.BorderStyle = BorderStyle.None;
             HealthDecreaseNUD.Name = "HealthDecreaseNUD";
             HealthDecreaseNUD.Size = new Size(230, 23);
             HealthDecreaseNUD.TabIndex = 13;

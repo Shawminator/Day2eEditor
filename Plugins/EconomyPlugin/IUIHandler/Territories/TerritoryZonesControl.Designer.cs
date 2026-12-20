@@ -104,7 +104,7 @@
             TerritoriesZonesRadiusNUD.Location = new Point(116, 24);
             TerritoriesZonesRadiusNUD.Margin = new Padding(4, 3, 4, 3);
             TerritoriesZonesRadiusNUD.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
-            TerritoriesZonesRadiusNUD.BorderStyle = BorderStyle.FixedSingle;
+            TerritoriesZonesRadiusNUD.BorderStyle = BorderStyle.None;
             TerritoriesZonesRadiusNUD.Name = "TerritoriesZonesRadiusNUD";
             TerritoriesZonesRadiusNUD.Size = new Size(131, 23);
             TerritoriesZonesRadiusNUD.TabIndex = 168;
@@ -159,7 +159,7 @@
             TerritoriesZonesPOSXNUD.Margin = new Padding(4, 3, 4, 3);
             TerritoriesZonesPOSXNUD.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
             TerritoriesZonesPOSXNUD.Minimum = new decimal(new int[] { 50000, 0, 0, int.MinValue });
-            TerritoriesZonesPOSXNUD.BorderStyle = BorderStyle.FixedSingle;
+            TerritoriesZonesPOSXNUD.BorderStyle = BorderStyle.None;
             TerritoriesZonesPOSXNUD.Name = "TerritoriesZonesPOSXNUD";
             TerritoriesZonesPOSXNUD.Size = new Size(186, 23);
             TerritoriesZonesPOSXNUD.TabIndex = 160;
@@ -175,7 +175,7 @@
             TerritoriesZonesPOSZNUD.Margin = new Padding(4, 3, 4, 3);
             TerritoriesZonesPOSZNUD.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
             TerritoriesZonesPOSZNUD.Minimum = new decimal(new int[] { 50000, 0, 0, int.MinValue });
-            TerritoriesZonesPOSZNUD.BorderStyle = BorderStyle.FixedSingle;
+            TerritoriesZonesPOSZNUD.BorderStyle = BorderStyle.None;
             TerritoriesZonesPOSZNUD.Name = "TerritoriesZonesPOSZNUD";
             TerritoriesZonesPOSZNUD.Size = new Size(186, 23);
             TerritoriesZonesPOSZNUD.TabIndex = 161;
@@ -191,7 +191,7 @@
             TerritoriesZonesPOSYNUD.Margin = new Padding(4, 3, 4, 3);
             TerritoriesZonesPOSYNUD.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
             TerritoriesZonesPOSYNUD.Minimum = new decimal(new int[] { 50000, 0, 0, int.MinValue });
-            TerritoriesZonesPOSYNUD.BorderStyle = BorderStyle.FixedSingle;
+            TerritoriesZonesPOSYNUD.BorderStyle = BorderStyle.None;
             TerritoriesZonesPOSYNUD.Name = "TerritoriesZonesPOSYNUD";
             TerritoriesZonesPOSYNUD.Size = new Size(186, 23);
             TerritoriesZonesPOSYNUD.TabIndex = 164;
@@ -244,7 +244,7 @@
             TerritoriesZonesDynamicMaxNUD.Margin = new Padding(4, 3, 4, 3);
             TerritoriesZonesDynamicMaxNUD.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
             TerritoriesZonesDynamicMaxNUD.Minimum = new decimal(new int[] { 30000, 0, 0, int.MinValue });
-            TerritoriesZonesDynamicMaxNUD.BorderStyle = BorderStyle.FixedSingle;
+            TerritoriesZonesDynamicMaxNUD.BorderStyle = BorderStyle.None;
             TerritoriesZonesDynamicMaxNUD.Name = "TerritoriesZonesDynamicMaxNUD";
             TerritoriesZonesDynamicMaxNUD.Size = new Size(79, 23);
             TerritoriesZonesDynamicMaxNUD.TabIndex = 132;
@@ -259,7 +259,7 @@
             TerritoriesZonesDynamicMinNUD.Margin = new Padding(4, 3, 4, 3);
             TerritoriesZonesDynamicMinNUD.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
             TerritoriesZonesDynamicMinNUD.Minimum = new decimal(new int[] { 30000, 0, 0, int.MinValue });
-            TerritoriesZonesDynamicMinNUD.BorderStyle = BorderStyle.FixedSingle;
+            TerritoriesZonesDynamicMinNUD.BorderStyle = BorderStyle.None;
             TerritoriesZonesDynamicMinNUD.Name = "TerritoriesZonesDynamicMinNUD";
             TerritoriesZonesDynamicMinNUD.Size = new Size(79, 23);
             TerritoriesZonesDynamicMinNUD.TabIndex = 131;
@@ -311,7 +311,7 @@
             TerritoriesZonesStaticMaxNUD.Margin = new Padding(4, 3, 4, 3);
             TerritoriesZonesStaticMaxNUD.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
             TerritoriesZonesStaticMaxNUD.Minimum = new decimal(new int[] { 30000, 0, 0, int.MinValue });
-            TerritoriesZonesStaticMaxNUD.BorderStyle = BorderStyle.FixedSingle;
+            TerritoriesZonesStaticMaxNUD.BorderStyle = BorderStyle.None;
             TerritoriesZonesStaticMaxNUD.Name = "TerritoriesZonesStaticMaxNUD";
             TerritoriesZonesStaticMaxNUD.Size = new Size(79, 23);
             TerritoriesZonesStaticMaxNUD.TabIndex = 132;
@@ -326,7 +326,7 @@
             TerritoriesZonesStaticMInNUD.Margin = new Padding(4, 3, 4, 3);
             TerritoriesZonesStaticMInNUD.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
             TerritoriesZonesStaticMInNUD.Minimum = new decimal(new int[] { 30000, 0, 0, int.MinValue });
-            TerritoriesZonesStaticMInNUD.BorderStyle = BorderStyle.FixedSingle;
+            TerritoriesZonesStaticMInNUD.BorderStyle = BorderStyle.None;
             TerritoriesZonesStaticMInNUD.Name = "TerritoriesZonesStaticMInNUD";
             TerritoriesZonesStaticMInNUD.Size = new Size(79, 23);
             TerritoriesZonesStaticMInNUD.TabIndex = 131;

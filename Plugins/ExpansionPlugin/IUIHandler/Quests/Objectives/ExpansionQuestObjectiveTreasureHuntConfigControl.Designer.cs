@@ -196,7 +196,7 @@
             numericUpDown16.Margin = new Padding(4, 3, 4, 3);
             numericUpDown16.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             numericUpDown16.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            numericUpDown16.BorderStyle = BorderStyle.FixedSingle;
+            numericUpDown16.BorderStyle = BorderStyle.None;
             numericUpDown16.Name = "numericUpDown16";
             numericUpDown16.Size = new Size(124, 23);
             numericUpDown16.TabIndex = 341;
@@ -232,7 +232,7 @@
             ObjectivesTreasureHuntAmountNUD.Location = new Point(159, 173);
             ObjectivesTreasureHuntAmountNUD.Margin = new Padding(4, 3, 4, 3);
             ObjectivesTreasureHuntAmountNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            ObjectivesTreasureHuntAmountNUD.BorderStyle = BorderStyle.FixedSingle;
+            ObjectivesTreasureHuntAmountNUD.BorderStyle = BorderStyle.None;
             ObjectivesTreasureHuntAmountNUD.Name = "ObjectivesTreasureHuntAmountNUD";
             ObjectivesTreasureHuntAmountNUD.Size = new Size(124, 23);
             ObjectivesTreasureHuntAmountNUD.TabIndex = 324;

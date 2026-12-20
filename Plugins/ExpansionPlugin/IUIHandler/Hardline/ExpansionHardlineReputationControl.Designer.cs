@@ -104,7 +104,7 @@
             EntityReputationNUD.Margin = new Padding(4, 3, 4, 3);
             EntityReputationNUD.Maximum = new decimal(new int[] { 999999999, 0, 0, 0 });
             EntityReputationNUD.Minimum = new decimal(new int[] { 999999999, 0, 0, int.MinValue });
-            EntityReputationNUD.BorderStyle = BorderStyle.FixedSingle;
+            EntityReputationNUD.BorderStyle = BorderStyle.None;
             EntityReputationNUD.Name = "EntityReputationNUD";
             EntityReputationNUD.Size = new Size(118, 23);
             EntityReputationNUD.TabIndex = 6;
@@ -146,7 +146,7 @@
             ReputationLossOnDeathNUD.Location = new Point(167, 23);
             ReputationLossOnDeathNUD.Margin = new Padding(4, 3, 4, 3);
             ReputationLossOnDeathNUD.Maximum = new decimal(new int[] { int.MaxValue, 0, 0, 0 });
-            ReputationLossOnDeathNUD.BorderStyle = BorderStyle.FixedSingle;
+            ReputationLossOnDeathNUD.BorderStyle = BorderStyle.None;
             ReputationLossOnDeathNUD.Name = "ReputationLossOnDeathNUD";
             ReputationLossOnDeathNUD.Size = new Size(118, 23);
             ReputationLossOnDeathNUD.TabIndex = 1;
@@ -173,7 +173,7 @@
             ReputationMaxReputationNUD.Location = new Point(167, 53);
             ReputationMaxReputationNUD.Margin = new Padding(4, 3, 4, 3);
             ReputationMaxReputationNUD.Maximum = new decimal(new int[] { int.MaxValue, 0, 0, 0 });
-            ReputationMaxReputationNUD.BorderStyle = BorderStyle.FixedSingle;
+            ReputationMaxReputationNUD.BorderStyle = BorderStyle.None;
             ReputationMaxReputationNUD.Name = "ReputationMaxReputationNUD";
             ReputationMaxReputationNUD.Size = new Size(118, 23);
             ReputationMaxReputationNUD.TabIndex = 3;

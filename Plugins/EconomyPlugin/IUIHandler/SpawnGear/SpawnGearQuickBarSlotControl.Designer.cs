@@ -54,7 +54,7 @@
             quickBarSlotNUD.Margin = new Padding(4, 3, 4, 3);
             quickBarSlotNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             quickBarSlotNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            quickBarSlotNUD.BorderStyle = BorderStyle.FixedSingle;
+            quickBarSlotNUD.BorderStyle = BorderStyle.None;
             quickBarSlotNUD.Name = "quickBarSlotNUD";
             quickBarSlotNUD.Size = new Size(122, 23);
             quickBarSlotNUD.TabIndex = 186;

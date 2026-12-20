@@ -76,7 +76,7 @@
             QuestObjectovesInfectedDeletionRadiusNUD.Location = new Point(174, 23);
             QuestObjectovesInfectedDeletionRadiusNUD.Margin = new Padding(4, 3, 4, 3);
             QuestObjectovesInfectedDeletionRadiusNUD.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
-            QuestObjectovesInfectedDeletionRadiusNUD.BorderStyle = BorderStyle.FixedSingle;
+            QuestObjectovesInfectedDeletionRadiusNUD.BorderStyle = BorderStyle.None;
             QuestObjectovesInfectedDeletionRadiusNUD.Name = "QuestObjectovesInfectedDeletionRadiusNUD";
             QuestObjectovesInfectedDeletionRadiusNUD.Size = new Size(124, 23);
             QuestObjectovesInfectedDeletionRadiusNUD.TabIndex = 278;
@@ -114,7 +114,7 @@
             ObjectivesAICampMinDistanceNUD.Margin = new Padding(4, 3, 4, 3);
             ObjectivesAICampMinDistanceNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             ObjectivesAICampMinDistanceNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            ObjectivesAICampMinDistanceNUD.BorderStyle = BorderStyle.FixedSingle;
+            ObjectivesAICampMinDistanceNUD.BorderStyle = BorderStyle.None;
             ObjectivesAICampMinDistanceNUD.Name = "ObjectivesAICampMinDistanceNUD";
             ObjectivesAICampMinDistanceNUD.Size = new Size(124, 23);
             ObjectivesAICampMinDistanceNUD.TabIndex = 274;
@@ -130,7 +130,7 @@
             ObjectivesAICampMaxDistanceNUD.Margin = new Padding(4, 3, 4, 3);
             ObjectivesAICampMaxDistanceNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             ObjectivesAICampMaxDistanceNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            ObjectivesAICampMaxDistanceNUD.BorderStyle = BorderStyle.FixedSingle;
+            ObjectivesAICampMaxDistanceNUD.BorderStyle = BorderStyle.None;
             ObjectivesAICampMaxDistanceNUD.Name = "ObjectivesAICampMaxDistanceNUD";
             ObjectivesAICampMaxDistanceNUD.Size = new Size(124, 23);
             ObjectivesAICampMaxDistanceNUD.TabIndex = 275;

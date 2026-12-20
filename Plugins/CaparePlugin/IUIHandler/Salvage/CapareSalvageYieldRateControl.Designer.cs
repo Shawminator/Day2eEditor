@@ -97,7 +97,7 @@
             RateNUD.Margin = new Padding(4, 3, 4, 3);
             RateNUD.Maximum = new decimal(new int[] { 1000, 0, 0, 0 });
             RateNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
-            RateNUD.BorderStyle = BorderStyle.FixedSingle;
+            RateNUD.BorderStyle = BorderStyle.None;
             RateNUD.Name = "RateNUD";
             RateNUD.Size = new Size(230, 23);
             RateNUD.TabIndex = 3;

@@ -227,7 +227,7 @@
             ResultCountNUD.Margin = new Padding(4, 3, 4, 3);
             ResultCountNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             ResultCountNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
-            ResultCountNUD.BorderStyle = BorderStyle.FixedSingle;
+            ResultCountNUD.BorderStyle = BorderStyle.None;
             ResultCountNUD.Name = "ResultCountNUD";
             ResultCountNUD.Size = new Size(230, 23);
             ResultCountNUD.TabIndex = 11;
@@ -301,7 +301,7 @@
             CraftTimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             CraftTimeSecondsNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             CraftTimeSecondsNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
-            CraftTimeSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
+            CraftTimeSecondsNUD.BorderStyle = BorderStyle.None;
             CraftTimeSecondsNUD.Name = "CraftTimeSecondsNUD";
             CraftTimeSecondsNUD.Size = new Size(230, 23);
             CraftTimeSecondsNUD.TabIndex = 17;
@@ -328,7 +328,7 @@
             PowerConsumptionNUD.Margin = new Padding(4, 3, 4, 3);
             PowerConsumptionNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             PowerConsumptionNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
-            PowerConsumptionNUD.BorderStyle = BorderStyle.FixedSingle;
+            PowerConsumptionNUD.BorderStyle = BorderStyle.None;
             PowerConsumptionNUD.Name = "PowerConsumptionNUD";
             PowerConsumptionNUD.Size = new Size(230, 23);
             PowerConsumptionNUD.TabIndex = 19;
@@ -355,7 +355,7 @@
             GasConsumptionNUD.Margin = new Padding(4, 3, 4, 3);
             GasConsumptionNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             GasConsumptionNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
-            GasConsumptionNUD.BorderStyle = BorderStyle.FixedSingle;
+            GasConsumptionNUD.BorderStyle = BorderStyle.None;
             GasConsumptionNUD.Name = "GasConsumptionNUD";
             GasConsumptionNUD.Size = new Size(230, 23);
             GasConsumptionNUD.TabIndex = 21;

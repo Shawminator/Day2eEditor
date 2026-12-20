@@ -92,7 +92,7 @@
             QuestRewardChanceNUD.Location = new Point(129, 173);
             QuestRewardChanceNUD.Margin = new Padding(4, 3, 4, 3);
             QuestRewardChanceNUD.Maximum = new decimal(new int[] { 1, 0, 0, 0 });
-            QuestRewardChanceNUD.BorderStyle = BorderStyle.FixedSingle;
+            QuestRewardChanceNUD.BorderStyle = BorderStyle.None;
             QuestRewardChanceNUD.Name = "QuestRewardChanceNUD";
             QuestRewardChanceNUD.Size = new Size(140, 23);
             QuestRewardChanceNUD.TabIndex = 108;
@@ -118,7 +118,7 @@
             QuestRewardsQuestIDNUD.Margin = new Padding(4, 3, 4, 3);
             QuestRewardsQuestIDNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             QuestRewardsQuestIDNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            QuestRewardsQuestIDNUD.BorderStyle = BorderStyle.FixedSingle;
+            QuestRewardsQuestIDNUD.BorderStyle = BorderStyle.None;
             QuestRewardsQuestIDNUD.Name = "QuestRewardsQuestIDNUD";
             QuestRewardsQuestIDNUD.Size = new Size(140, 23);
             QuestRewardsQuestIDNUD.TabIndex = 108;
@@ -142,7 +142,7 @@
             QuestRewardsDamagePercentNUD.ForeColor = Color.FromArgb(230, 230, 230);
             QuestRewardsDamagePercentNUD.Location = new Point(129, 113);
             QuestRewardsDamagePercentNUD.Margin = new Padding(4, 3, 4, 3);
-            QuestRewardsDamagePercentNUD.BorderStyle = BorderStyle.FixedSingle;
+            QuestRewardsDamagePercentNUD.BorderStyle = BorderStyle.None;
             QuestRewardsDamagePercentNUD.Name = "QuestRewardsDamagePercentNUD";
             QuestRewardsDamagePercentNUD.Size = new Size(140, 23);
             QuestRewardsDamagePercentNUD.TabIndex = 108;
@@ -166,7 +166,7 @@
             QuestRewardsHealthPercentNUD.ForeColor = Color.FromArgb(230, 230, 230);
             QuestRewardsHealthPercentNUD.Location = new Point(129, 83);
             QuestRewardsHealthPercentNUD.Margin = new Padding(4, 3, 4, 3);
-            QuestRewardsHealthPercentNUD.BorderStyle = BorderStyle.FixedSingle;
+            QuestRewardsHealthPercentNUD.BorderStyle = BorderStyle.None;
             QuestRewardsHealthPercentNUD.Name = "QuestRewardsHealthPercentNUD";
             QuestRewardsHealthPercentNUD.Size = new Size(140, 23);
             QuestRewardsHealthPercentNUD.TabIndex = 108;
@@ -191,7 +191,7 @@
             QuestRewardsAmountNUD.Location = new Point(129, 53);
             QuestRewardsAmountNUD.Margin = new Padding(4, 3, 4, 3);
             QuestRewardsAmountNUD.Maximum = new decimal(new int[] { 1000000000, 0, 0, 0 });
-            QuestRewardsAmountNUD.BorderStyle = BorderStyle.FixedSingle;
+            QuestRewardsAmountNUD.BorderStyle = BorderStyle.None;
             QuestRewardsAmountNUD.Name = "QuestRewardsAmountNUD";
             QuestRewardsAmountNUD.Size = new Size(140, 23);
             QuestRewardsAmountNUD.TabIndex = 108;

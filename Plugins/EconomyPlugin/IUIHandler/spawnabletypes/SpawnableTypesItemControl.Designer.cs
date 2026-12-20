@@ -145,7 +145,7 @@
             ItemChanceNUD.Location = new Point(144, 0);
             ItemChanceNUD.Margin = new Padding(4, 3, 4, 3);
             ItemChanceNUD.Maximum = new decimal(new int[] { 1, 0, 0, 0 });
-            ItemChanceNUD.BorderStyle = BorderStyle.FixedSingle;
+            ItemChanceNUD.BorderStyle = BorderStyle.None;
             ItemChanceNUD.Name = "ItemChanceNUD";
             ItemChanceNUD.Size = new Size(111, 23);
             ItemChanceNUD.TabIndex = 64;
@@ -182,7 +182,7 @@
             numericUpDown4.ForeColor = Color.FromArgb(230, 230, 230);
             numericUpDown4.Location = new Point(28, 0);
             numericUpDown4.Margin = new Padding(4, 3, 4, 3);
-            numericUpDown4.BorderStyle = BorderStyle.FixedSingle;
+            numericUpDown4.BorderStyle = BorderStyle.None;
             numericUpDown4.Name = "numericUpDown4";
             numericUpDown4.Size = new Size(96, 23);
             numericUpDown4.TabIndex = 76;
@@ -206,7 +206,7 @@
             numericUpDown3.ForeColor = Color.FromArgb(230, 230, 230);
             numericUpDown3.Location = new Point(161, 0);
             numericUpDown3.Margin = new Padding(4, 3, 4, 3);
-            numericUpDown3.BorderStyle = BorderStyle.FixedSingle;
+            numericUpDown3.BorderStyle = BorderStyle.None;
             numericUpDown3.Name = "numericUpDown3";
             numericUpDown3.Size = new Size(94, 23);
             numericUpDown3.TabIndex = 78;

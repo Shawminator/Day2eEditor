@@ -163,7 +163,7 @@
             QuestObjectivesConfigVersionNUD.Location = new Point(108, 0);
             QuestObjectivesConfigVersionNUD.Margin = new Padding(4, 3, 4, 3);
             QuestObjectivesConfigVersionNUD.Maximum = new decimal(new int[] { 1000000000, 0, 0, 0 });
-            QuestObjectivesConfigVersionNUD.BorderStyle = BorderStyle.FixedSingle;
+            QuestObjectivesConfigVersionNUD.BorderStyle = BorderStyle.None;
             QuestObjectivesConfigVersionNUD.Name = "QuestObjectivesConfigVersionNUD";
             QuestObjectivesConfigVersionNUD.ReadOnly = true;
             QuestObjectivesConfigVersionNUD.Size = new Size(140, 23);
@@ -199,7 +199,7 @@
             QuestObjectivesTimeLimitNUD.Margin = new Padding(4, 3, 4, 3);
             QuestObjectivesTimeLimitNUD.Maximum = new decimal(new int[] { 1000000000, 0, 0, 0 });
             QuestObjectivesTimeLimitNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            QuestObjectivesTimeLimitNUD.BorderStyle = BorderStyle.FixedSingle;
+            QuestObjectivesTimeLimitNUD.BorderStyle = BorderStyle.None;
             QuestObjectivesTimeLimitNUD.Name = "QuestObjectivesTimeLimitNUD";
             QuestObjectivesTimeLimitNUD.Size = new Size(140, 23);
             QuestObjectivesTimeLimitNUD.TabIndex = 107;
@@ -234,7 +234,7 @@
             QuestsObjectivesIDNUD.Location = new Point(108, 0);
             QuestsObjectivesIDNUD.Margin = new Padding(4, 3, 4, 3);
             QuestsObjectivesIDNUD.Maximum = new decimal(new int[] { 1000000000, 0, 0, 0 });
-            QuestsObjectivesIDNUD.BorderStyle = BorderStyle.FixedSingle;
+            QuestsObjectivesIDNUD.BorderStyle = BorderStyle.None;
             QuestsObjectivesIDNUD.Name = "QuestsObjectivesIDNUD";
             QuestsObjectivesIDNUD.Size = new Size(140, 23);
             QuestsObjectivesIDNUD.TabIndex = 107;

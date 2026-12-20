@@ -90,7 +90,7 @@
             AttachmentchanceNUD.Location = new Point(154, 25);
             AttachmentchanceNUD.Margin = new Padding(4, 3, 4, 3);
             AttachmentchanceNUD.Maximum = new decimal(new int[] { 1, 0, 0, 0 });
-            AttachmentchanceNUD.BorderStyle = BorderStyle.FixedSingle;
+            AttachmentchanceNUD.BorderStyle = BorderStyle.None;
             AttachmentchanceNUD.Name = "AttachmentchanceNUD";
             AttachmentchanceNUD.Size = new Size(111, 23);
             AttachmentchanceNUD.TabIndex = 64;

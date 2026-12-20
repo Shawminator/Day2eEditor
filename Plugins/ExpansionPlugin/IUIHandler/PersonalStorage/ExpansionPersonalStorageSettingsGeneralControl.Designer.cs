@@ -118,7 +118,7 @@
             MaxItemsPerStorageNUD.Location = new Point(198, 83);
             MaxItemsPerStorageNUD.Margin = new Padding(4, 3, 4, 3);
             MaxItemsPerStorageNUD.Maximum = new decimal(new int[] { 1000, 0, 0, 0 });
-            MaxItemsPerStorageNUD.BorderStyle = BorderStyle.FixedSingle;
+            MaxItemsPerStorageNUD.BorderStyle = BorderStyle.None;
             MaxItemsPerStorageNUD.Name = "MaxItemsPerStorageNUD";
             MaxItemsPerStorageNUD.Size = new Size(151, 23);
             MaxItemsPerStorageNUD.TabIndex = 53;

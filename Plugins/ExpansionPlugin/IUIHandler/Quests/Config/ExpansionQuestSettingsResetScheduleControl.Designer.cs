@@ -92,7 +92,7 @@
             WeeklyResetMinuteNUD.Location = new Point(183, 83);
             WeeklyResetMinuteNUD.Margin = new Padding(4, 3, 4, 3);
             WeeklyResetMinuteNUD.Maximum = new decimal(new int[] { 59, 0, 0, 0 });
-            WeeklyResetMinuteNUD.BorderStyle = BorderStyle.FixedSingle;
+            WeeklyResetMinuteNUD.BorderStyle = BorderStyle.None;
             WeeklyResetMinuteNUD.Name = "WeeklyResetMinuteNUD";
             WeeklyResetMinuteNUD.Size = new Size(121, 23);
             WeeklyResetMinuteNUD.TabIndex = 14;
@@ -162,7 +162,7 @@
             WeeklyResetHourNUD.Location = new Point(183, 53);
             WeeklyResetHourNUD.Margin = new Padding(4, 3, 4, 3);
             WeeklyResetHourNUD.Maximum = new decimal(new int[] { 23, 0, 0, 0 });
-            WeeklyResetHourNUD.BorderStyle = BorderStyle.FixedSingle;
+            WeeklyResetHourNUD.BorderStyle = BorderStyle.None;
             WeeklyResetHourNUD.Name = "WeeklyResetHourNUD";
             WeeklyResetHourNUD.Size = new Size(121, 23);
             WeeklyResetHourNUD.TabIndex = 16;
@@ -176,7 +176,7 @@
             DailyResetHourNUD.Location = new Point(183, 113);
             DailyResetHourNUD.Margin = new Padding(4, 3, 4, 3);
             DailyResetHourNUD.Maximum = new decimal(new int[] { 23, 0, 0, 0 });
-            DailyResetHourNUD.BorderStyle = BorderStyle.FixedSingle;
+            DailyResetHourNUD.BorderStyle = BorderStyle.None;
             DailyResetHourNUD.Name = "DailyResetHourNUD";
             DailyResetHourNUD.Size = new Size(121, 23);
             DailyResetHourNUD.TabIndex = 20;
@@ -190,7 +190,7 @@
             DailyResetMinuteNUD.Location = new Point(183, 143);
             DailyResetMinuteNUD.Margin = new Padding(4, 3, 4, 3);
             DailyResetMinuteNUD.Maximum = new decimal(new int[] { 59, 0, 0, 0 });
-            DailyResetMinuteNUD.BorderStyle = BorderStyle.FixedSingle;
+            DailyResetMinuteNUD.BorderStyle = BorderStyle.None;
             DailyResetMinuteNUD.Name = "DailyResetMinuteNUD";
             DailyResetMinuteNUD.Size = new Size(121, 23);
             DailyResetMinuteNUD.TabIndex = 19;

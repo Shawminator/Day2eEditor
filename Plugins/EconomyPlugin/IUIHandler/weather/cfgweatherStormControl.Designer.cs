@@ -78,7 +78,7 @@
             StimeoutNUD.Margin = new Padding(4, 3, 4, 3);
             StimeoutNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             StimeoutNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            StimeoutNUD.BorderStyle = BorderStyle.FixedSingle;
+            StimeoutNUD.BorderStyle = BorderStyle.None;
             StimeoutNUD.Name = "StimeoutNUD";
             StimeoutNUD.Size = new Size(91, 23);
             StimeoutNUD.TabIndex = 73;
@@ -95,7 +95,7 @@
             SdensityNUD.Margin = new Padding(4, 3, 4, 3);
             SdensityNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             SdensityNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            SdensityNUD.BorderStyle = BorderStyle.FixedSingle;
+            SdensityNUD.BorderStyle = BorderStyle.None;
             SdensityNUD.Name = "SdensityNUD";
             SdensityNUD.Size = new Size(91, 23);
             SdensityNUD.TabIndex = 71;
@@ -112,7 +112,7 @@
             SthresholdNUD.Margin = new Padding(4, 3, 4, 3);
             SthresholdNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             SthresholdNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            SthresholdNUD.BorderStyle = BorderStyle.FixedSingle;
+            SthresholdNUD.BorderStyle = BorderStyle.None;
             SthresholdNUD.Name = "SthresholdNUD";
             SthresholdNUD.Size = new Size(91, 23);
             SthresholdNUD.TabIndex = 72;

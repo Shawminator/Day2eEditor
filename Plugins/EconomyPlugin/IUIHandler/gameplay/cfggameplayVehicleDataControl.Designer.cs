@@ -162,7 +162,7 @@
             boatDecayMultiplierNUD.Location = new Point(271, 23);
             boatDecayMultiplierNUD.Margin = new Padding(4, 3, 4, 3);
             boatDecayMultiplierNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            boatDecayMultiplierNUD.BorderStyle = BorderStyle.FixedSingle;
+            boatDecayMultiplierNUD.BorderStyle = BorderStyle.None;
             boatDecayMultiplierNUD.Name = "boatDecayMultiplierNUD";
             boatDecayMultiplierNUD.Size = new Size(113, 23);
             boatDecayMultiplierNUD.TabIndex = 70;
@@ -188,7 +188,7 @@
             motorbikeDecayMultiplierNUD.Location = new Point(271, 53);
             motorbikeDecayMultiplierNUD.Margin = new Padding(4, 3, 4, 3);
             motorbikeDecayMultiplierNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            motorbikeDecayMultiplierNUD.BorderStyle = BorderStyle.FixedSingle;
+            motorbikeDecayMultiplierNUD.BorderStyle = BorderStyle.None;
             motorbikeDecayMultiplierNUD.Name = "motorbikeDecayMultiplierNUD";
             motorbikeDecayMultiplierNUD.Size = new Size(113, 23);
             motorbikeDecayMultiplierNUD.TabIndex = 80;
@@ -214,7 +214,7 @@
             carDecayMultiplierNUD.Location = new Point(271, 83);
             carDecayMultiplierNUD.Margin = new Padding(4, 3, 4, 3);
             carDecayMultiplierNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            carDecayMultiplierNUD.BorderStyle = BorderStyle.FixedSingle;
+            carDecayMultiplierNUD.BorderStyle = BorderStyle.None;
             carDecayMultiplierNUD.Name = "carDecayMultiplierNUD";
             carDecayMultiplierNUD.Size = new Size(113, 23);
             carDecayMultiplierNUD.TabIndex = 82;

@@ -282,7 +282,7 @@
             numericUpDown24.Margin = new Padding(4, 3, 4, 3);
             numericUpDown24.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
             numericUpDown24.Minimum = new decimal(new int[] { 50000, 0, 0, int.MinValue });
-            numericUpDown24.BorderStyle = BorderStyle.FixedSingle;
+            numericUpDown24.BorderStyle = BorderStyle.None;
             numericUpDown24.Name = "numericUpDown24";
             numericUpDown24.Size = new Size(83, 23);
             numericUpDown24.TabIndex = 15;
@@ -298,7 +298,7 @@
             numericUpDown25.Margin = new Padding(4, 3, 4, 3);
             numericUpDown25.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
             numericUpDown25.Minimum = new decimal(new int[] { 500000, 0, 0, int.MinValue });
-            numericUpDown25.BorderStyle = BorderStyle.FixedSingle;
+            numericUpDown25.BorderStyle = BorderStyle.None;
             numericUpDown25.Name = "numericUpDown25";
             numericUpDown25.Size = new Size(83, 23);
             numericUpDown25.TabIndex = 16;
@@ -314,7 +314,7 @@
             numericUpDown26.Margin = new Padding(4, 3, 4, 3);
             numericUpDown26.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
             numericUpDown26.Minimum = new decimal(new int[] { 50000, 0, 0, int.MinValue });
-            numericUpDown26.BorderStyle = BorderStyle.FixedSingle;
+            numericUpDown26.BorderStyle = BorderStyle.None;
             numericUpDown26.Name = "numericUpDown26";
             numericUpDown26.Size = new Size(83, 23);
             numericUpDown26.TabIndex = 17;

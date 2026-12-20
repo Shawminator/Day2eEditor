@@ -134,7 +134,7 @@
             STendNUD.Margin = new Padding(4, 3, 4, 3);
             STendNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             STendNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            STendNUD.BorderStyle = BorderStyle.FixedSingle;
+            STendNUD.BorderStyle = BorderStyle.None;
             STendNUD.Name = "STendNUD";
             STendNUD.Size = new Size(91, 23);
             STendNUD.TabIndex = 73;
@@ -150,7 +150,7 @@
             STmaxNUD.Margin = new Padding(4, 3, 4, 3);
             STmaxNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             STmaxNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            STmaxNUD.BorderStyle = BorderStyle.FixedSingle;
+            STmaxNUD.BorderStyle = BorderStyle.None;
             STmaxNUD.Name = "STmaxNUD";
             STmaxNUD.Size = new Size(91, 23);
             STmaxNUD.TabIndex = 72;
@@ -166,7 +166,7 @@
             STminNUD.Margin = new Padding(4, 3, 4, 3);
             STminNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             STminNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            STminNUD.BorderStyle = BorderStyle.FixedSingle;
+            STminNUD.BorderStyle = BorderStyle.None;
             STminNUD.Name = "STminNUD";
             STminNUD.Size = new Size(91, 23);
             STminNUD.TabIndex = 71;
@@ -238,7 +238,7 @@
             SCLmaxNUD.Margin = new Padding(4, 3, 4, 3);
             SCLmaxNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             SCLmaxNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            SCLmaxNUD.BorderStyle = BorderStyle.FixedSingle;
+            SCLmaxNUD.BorderStyle = BorderStyle.None;
             SCLmaxNUD.Name = "SCLmaxNUD";
             SCLmaxNUD.Size = new Size(91, 23);
             SCLmaxNUD.TabIndex = 72;
@@ -255,7 +255,7 @@
             SCLminNUD.Margin = new Padding(4, 3, 4, 3);
             SCLminNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             SCLminNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            SCLminNUD.BorderStyle = BorderStyle.FixedSingle;
+            SCLminNUD.BorderStyle = BorderStyle.None;
             SCLminNUD.Name = "SCLminNUD";
             SCLminNUD.Size = new Size(91, 23);
             SCLminNUD.TabIndex = 71;
@@ -315,7 +315,7 @@
             STLmaxNUD.Margin = new Padding(4, 3, 4, 3);
             STLmaxNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             STLmaxNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            STLmaxNUD.BorderStyle = BorderStyle.FixedSingle;
+            STLmaxNUD.BorderStyle = BorderStyle.None;
             STLmaxNUD.Name = "STLmaxNUD";
             STLmaxNUD.Size = new Size(91, 23);
             STLmaxNUD.TabIndex = 72;
@@ -330,7 +330,7 @@
             STLminNUD.Margin = new Padding(4, 3, 4, 3);
             STLminNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             STLminNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            STLminNUD.BorderStyle = BorderStyle.FixedSingle;
+            STLminNUD.BorderStyle = BorderStyle.None;
             STLminNUD.Name = "STLminNUD";
             STLminNUD.Size = new Size(91, 23);
             STLminNUD.TabIndex = 71;
@@ -392,7 +392,7 @@
             SLmaxNUD.Margin = new Padding(4, 3, 4, 3);
             SLmaxNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             SLmaxNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            SLmaxNUD.BorderStyle = BorderStyle.FixedSingle;
+            SLmaxNUD.BorderStyle = BorderStyle.None;
             SLmaxNUD.Name = "SLmaxNUD";
             SLmaxNUD.Size = new Size(91, 23);
             SLmaxNUD.TabIndex = 72;
@@ -409,7 +409,7 @@
             SLminNUD.Margin = new Padding(4, 3, 4, 3);
             SLminNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             SLminNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            SLminNUD.BorderStyle = BorderStyle.FixedSingle;
+            SLminNUD.BorderStyle = BorderStyle.None;
             SLminNUD.Name = "SLminNUD";
             SLminNUD.Size = new Size(91, 23);
             SLminNUD.TabIndex = 71;
@@ -471,7 +471,7 @@
             SCdurationNUD.Margin = new Padding(4, 3, 4, 3);
             SCdurationNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             SCdurationNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            SCdurationNUD.BorderStyle = BorderStyle.FixedSingle;
+            SCdurationNUD.BorderStyle = BorderStyle.None;
             SCdurationNUD.Name = "SCdurationNUD";
             SCdurationNUD.Size = new Size(91, 23);
             SCdurationNUD.TabIndex = 73;
@@ -486,7 +486,7 @@
             SCtimeNUD.Margin = new Padding(4, 3, 4, 3);
             SCtimeNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             SCtimeNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            SCtimeNUD.BorderStyle = BorderStyle.FixedSingle;
+            SCtimeNUD.BorderStyle = BorderStyle.None;
             SCtimeNUD.Name = "SCtimeNUD";
             SCtimeNUD.Size = new Size(91, 23);
             SCtimeNUD.TabIndex = 72;
@@ -502,7 +502,7 @@
             SCactualNUD.Margin = new Padding(4, 3, 4, 3);
             SCactualNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             SCactualNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            SCactualNUD.BorderStyle = BorderStyle.FixedSingle;
+            SCactualNUD.BorderStyle = BorderStyle.None;
             SCactualNUD.Name = "SCactualNUD";
             SCactualNUD.Size = new Size(91, 23);
             SCactualNUD.TabIndex = 71;

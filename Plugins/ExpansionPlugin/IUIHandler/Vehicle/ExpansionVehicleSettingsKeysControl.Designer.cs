@@ -190,7 +190,7 @@
             MasterKeyUsesNUD.Location = new Point(328, 173);
             MasterKeyUsesNUD.Margin = new Padding(4, 3, 4, 3);
             MasterKeyUsesNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            MasterKeyUsesNUD.BorderStyle = BorderStyle.FixedSingle;
+            MasterKeyUsesNUD.BorderStyle = BorderStyle.None;
             MasterKeyUsesNUD.Name = "MasterKeyUsesNUD";
             MasterKeyUsesNUD.Size = new Size(158, 23);
             MasterKeyUsesNUD.TabIndex = 8;

@@ -85,7 +85,7 @@
             PositionXNUD.Margin = new Padding(4, 3, 4, 3);
             PositionXNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             PositionXNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
-            PositionXNUD.BorderStyle = BorderStyle.FixedSingle;
+            PositionXNUD.BorderStyle = BorderStyle.None;
             PositionXNUD.Name = "PositionXNUD";
             PositionXNUD.Size = new Size(74, 23);
             PositionXNUD.TabIndex = 1;
@@ -101,7 +101,7 @@
             PositionYNUD.Margin = new Padding(4, 3, 4, 3);
             PositionYNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             PositionYNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
-            PositionYNUD.BorderStyle = BorderStyle.FixedSingle;
+            PositionYNUD.BorderStyle = BorderStyle.None;
             PositionYNUD.Name = "PositionYNUD";
             PositionYNUD.Size = new Size(74, 23);
             PositionYNUD.TabIndex = 2;
@@ -117,7 +117,7 @@
             PositionZNUD.Margin = new Padding(4, 3, 4, 3);
             PositionZNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             PositionZNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
-            PositionZNUD.BorderStyle = BorderStyle.FixedSingle;
+            PositionZNUD.BorderStyle = BorderStyle.None;
             PositionZNUD.Name = "PositionZNUD";
             PositionZNUD.Size = new Size(74, 23);
             PositionZNUD.TabIndex = 3;
@@ -144,7 +144,7 @@
             OrientationXNUD.Margin = new Padding(4, 3, 4, 3);
             OrientationXNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             OrientationXNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
-            OrientationXNUD.BorderStyle = BorderStyle.FixedSingle;
+            OrientationXNUD.BorderStyle = BorderStyle.None;
             OrientationXNUD.Name = "OrientationXNUD";
             OrientationXNUD.Size = new Size(74, 23);
             OrientationXNUD.TabIndex = 6;
@@ -160,7 +160,7 @@
             OrientationYNUD.Margin = new Padding(4, 3, 4, 3);
             OrientationYNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             OrientationYNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
-            OrientationYNUD.BorderStyle = BorderStyle.FixedSingle;
+            OrientationYNUD.BorderStyle = BorderStyle.None;
             OrientationYNUD.Name = "OrientationYNUD";
             OrientationYNUD.Size = new Size(74, 23);
             OrientationYNUD.TabIndex = 7;
@@ -176,7 +176,7 @@
             OrientationZNUD.Margin = new Padding(4, 3, 4, 3);
             OrientationZNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             OrientationZNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
-            OrientationZNUD.BorderStyle = BorderStyle.FixedSingle;
+            OrientationZNUD.BorderStyle = BorderStyle.None;
             OrientationZNUD.Name = "OrientationZNUD";
             OrientationZNUD.Size = new Size(74, 23);
             OrientationZNUD.TabIndex = 8;

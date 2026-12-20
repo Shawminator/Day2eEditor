@@ -225,7 +225,7 @@
             shockDepletionSpeedNUD.Location = new Point(250, 82);
             shockDepletionSpeedNUD.Margin = new Padding(4, 3, 4, 3);
             shockDepletionSpeedNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            shockDepletionSpeedNUD.BorderStyle = BorderStyle.FixedSingle;
+            shockDepletionSpeedNUD.BorderStyle = BorderStyle.None;
             shockDepletionSpeedNUD.Name = "shockDepletionSpeedNUD";
             shockDepletionSpeedNUD.Size = new Size(79, 23);
             shockDepletionSpeedNUD.TabIndex = 72;
@@ -251,7 +251,7 @@
             healthDepletionSpeedNUD.Location = new Point(250, 52);
             healthDepletionSpeedNUD.Margin = new Padding(4, 3, 4, 3);
             healthDepletionSpeedNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            healthDepletionSpeedNUD.BorderStyle = BorderStyle.FixedSingle;
+            healthDepletionSpeedNUD.BorderStyle = BorderStyle.None;
             healthDepletionSpeedNUD.Name = "healthDepletionSpeedNUD";
             healthDepletionSpeedNUD.Size = new Size(79, 23);
             healthDepletionSpeedNUD.TabIndex = 70;
@@ -277,7 +277,7 @@
             staminaDepletionSpeedNUD.Location = new Point(250, 22);
             staminaDepletionSpeedNUD.Margin = new Padding(4, 3, 4, 3);
             staminaDepletionSpeedNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            staminaDepletionSpeedNUD.BorderStyle = BorderStyle.FixedSingle;
+            staminaDepletionSpeedNUD.BorderStyle = BorderStyle.None;
             staminaDepletionSpeedNUD.Name = "staminaDepletionSpeedNUD";
             staminaDepletionSpeedNUD.Size = new Size(79, 23);
             staminaDepletionSpeedNUD.TabIndex = 68;
@@ -336,7 +336,7 @@
             rotationSpeedSprintNUD.Location = new Point(240, 144);
             rotationSpeedSprintNUD.Margin = new Padding(4, 3, 4, 3);
             rotationSpeedSprintNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            rotationSpeedSprintNUD.BorderStyle = BorderStyle.FixedSingle;
+            rotationSpeedSprintNUD.BorderStyle = BorderStyle.None;
             rotationSpeedSprintNUD.Name = "rotationSpeedSprintNUD";
             rotationSpeedSprintNUD.Size = new Size(79, 23);
             rotationSpeedSprintNUD.TabIndex = 76;
@@ -362,7 +362,7 @@
             timeToStrafeSprintNUD.Location = new Point(240, 114);
             timeToStrafeSprintNUD.Margin = new Padding(4, 3, 4, 3);
             timeToStrafeSprintNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            timeToStrafeSprintNUD.BorderStyle = BorderStyle.FixedSingle;
+            timeToStrafeSprintNUD.BorderStyle = BorderStyle.None;
             timeToStrafeSprintNUD.Name = "timeToStrafeSprintNUD";
             timeToStrafeSprintNUD.Size = new Size(79, 23);
             timeToStrafeSprintNUD.TabIndex = 74;
@@ -388,7 +388,7 @@
             timeToSprintNUD.Location = new Point(240, 84);
             timeToSprintNUD.Margin = new Padding(4, 3, 4, 3);
             timeToSprintNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
-            timeToSprintNUD.BorderStyle = BorderStyle.FixedSingle;
+            timeToSprintNUD.BorderStyle = BorderStyle.None;
             timeToSprintNUD.Name = "timeToSprintNUD";
             timeToSprintNUD.Size = new Size(79, 23);
             timeToSprintNUD.TabIndex = 72;
@@ -414,7 +414,7 @@
             rotationSpeedJogNUD.Location = new Point(240, 54);
             rotationSpeedJogNUD.Margin = new Padding(4, 3, 4, 3);
             rotationSpeedJogNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            rotationSpeedJogNUD.BorderStyle = BorderStyle.FixedSingle;
+            rotationSpeedJogNUD.BorderStyle = BorderStyle.None;
             rotationSpeedJogNUD.Name = "rotationSpeedJogNUD";
             rotationSpeedJogNUD.Size = new Size(79, 23);
             rotationSpeedJogNUD.TabIndex = 70;
@@ -440,7 +440,7 @@
             timeToStrafeJogNUD.Location = new Point(240, 24);
             timeToStrafeJogNUD.Margin = new Padding(4, 3, 4, 3);
             timeToStrafeJogNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            timeToStrafeJogNUD.BorderStyle = BorderStyle.FixedSingle;
+            timeToStrafeJogNUD.BorderStyle = BorderStyle.None;
             timeToStrafeJogNUD.Name = "timeToStrafeJogNUD";
             timeToStrafeJogNUD.Size = new Size(79, 23);
             timeToStrafeJogNUD.TabIndex = 68;
@@ -493,7 +493,7 @@
             shockRefillSpeedUnconsciousNUD.Location = new Point(250, 52);
             shockRefillSpeedUnconsciousNUD.Margin = new Padding(4, 3, 4, 3);
             shockRefillSpeedUnconsciousNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            shockRefillSpeedUnconsciousNUD.BorderStyle = BorderStyle.FixedSingle;
+            shockRefillSpeedUnconsciousNUD.BorderStyle = BorderStyle.None;
             shockRefillSpeedUnconsciousNUD.Name = "shockRefillSpeedUnconsciousNUD";
             shockRefillSpeedUnconsciousNUD.Size = new Size(79, 23);
             shockRefillSpeedUnconsciousNUD.TabIndex = 70;
@@ -519,7 +519,7 @@
             shockRefillSpeedConsciousNUD.Location = new Point(250, 22);
             shockRefillSpeedConsciousNUD.Margin = new Padding(4, 3, 4, 3);
             shockRefillSpeedConsciousNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            shockRefillSpeedConsciousNUD.BorderStyle = BorderStyle.FixedSingle;
+            shockRefillSpeedConsciousNUD.BorderStyle = BorderStyle.None;
             shockRefillSpeedConsciousNUD.Name = "shockRefillSpeedConsciousNUD";
             shockRefillSpeedConsciousNUD.Size = new Size(79, 23);
             shockRefillSpeedConsciousNUD.TabIndex = 68;
@@ -589,7 +589,7 @@
             holdBreathStaminaModifierNUD.Location = new Point(592, 142);
             holdBreathStaminaModifierNUD.Margin = new Padding(4, 3, 4, 3);
             holdBreathStaminaModifierNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            holdBreathStaminaModifierNUD.BorderStyle = BorderStyle.FixedSingle;
+            holdBreathStaminaModifierNUD.BorderStyle = BorderStyle.None;
             holdBreathStaminaModifierNUD.Name = "holdBreathStaminaModifierNUD";
             holdBreathStaminaModifierNUD.Size = new Size(79, 23);
             holdBreathStaminaModifierNUD.TabIndex = 85;
@@ -615,7 +615,7 @@
             obstacleTraversalStaminaModifierNUD.Location = new Point(592, 112);
             obstacleTraversalStaminaModifierNUD.Margin = new Padding(4, 3, 4, 3);
             obstacleTraversalStaminaModifierNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            obstacleTraversalStaminaModifierNUD.BorderStyle = BorderStyle.FixedSingle;
+            obstacleTraversalStaminaModifierNUD.BorderStyle = BorderStyle.None;
             obstacleTraversalStaminaModifierNUD.Name = "obstacleTraversalStaminaModifierNUD";
             obstacleTraversalStaminaModifierNUD.Size = new Size(79, 23);
             obstacleTraversalStaminaModifierNUD.TabIndex = 83;
@@ -630,7 +630,7 @@
             meleeStaminaModifierNUD.Location = new Point(592, 82);
             meleeStaminaModifierNUD.Margin = new Padding(4, 3, 4, 3);
             meleeStaminaModifierNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
-            meleeStaminaModifierNUD.BorderStyle = BorderStyle.FixedSingle;
+            meleeStaminaModifierNUD.BorderStyle = BorderStyle.None;
             meleeStaminaModifierNUD.Name = "meleeStaminaModifierNUD";
             meleeStaminaModifierNUD.Size = new Size(79, 23);
             meleeStaminaModifierNUD.TabIndex = 82;
@@ -656,7 +656,7 @@
             sprintLadderStaminaModifierNUD.Location = new Point(592, 52);
             sprintLadderStaminaModifierNUD.Margin = new Padding(4, 3, 4, 3);
             sprintLadderStaminaModifierNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            sprintLadderStaminaModifierNUD.BorderStyle = BorderStyle.FixedSingle;
+            sprintLadderStaminaModifierNUD.BorderStyle = BorderStyle.None;
             sprintLadderStaminaModifierNUD.Name = "sprintLadderStaminaModifierNUD";
             sprintLadderStaminaModifierNUD.Size = new Size(79, 23);
             sprintLadderStaminaModifierNUD.TabIndex = 80;
@@ -682,7 +682,7 @@
             sprintSwimmingStaminaModifierNUD.Location = new Point(592, 22);
             sprintSwimmingStaminaModifierNUD.Margin = new Padding(4, 3, 4, 3);
             sprintSwimmingStaminaModifierNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            sprintSwimmingStaminaModifierNUD.BorderStyle = BorderStyle.FixedSingle;
+            sprintSwimmingStaminaModifierNUD.BorderStyle = BorderStyle.None;
             sprintSwimmingStaminaModifierNUD.Name = "sprintSwimmingStaminaModifierNUD";
             sprintSwimmingStaminaModifierNUD.Size = new Size(79, 23);
             sprintSwimmingStaminaModifierNUD.TabIndex = 78;
@@ -708,7 +708,7 @@
             staminaMinCapNUD.Location = new Point(250, 172);
             staminaMinCapNUD.Margin = new Padding(4, 3, 4, 3);
             staminaMinCapNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            staminaMinCapNUD.BorderStyle = BorderStyle.FixedSingle;
+            staminaMinCapNUD.BorderStyle = BorderStyle.None;
             staminaMinCapNUD.Name = "staminaMinCapNUD";
             staminaMinCapNUD.Size = new Size(79, 23);
             staminaMinCapNUD.TabIndex = 70;
@@ -734,7 +734,7 @@
             staminaKgToStaminaPercentPenaltyNUD.Location = new Point(250, 142);
             staminaKgToStaminaPercentPenaltyNUD.Margin = new Padding(4, 3, 4, 3);
             staminaKgToStaminaPercentPenaltyNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            staminaKgToStaminaPercentPenaltyNUD.BorderStyle = BorderStyle.FixedSingle;
+            staminaKgToStaminaPercentPenaltyNUD.BorderStyle = BorderStyle.None;
             staminaKgToStaminaPercentPenaltyNUD.Name = "staminaKgToStaminaPercentPenaltyNUD";
             staminaKgToStaminaPercentPenaltyNUD.Size = new Size(79, 23);
             staminaKgToStaminaPercentPenaltyNUD.TabIndex = 76;
@@ -760,7 +760,7 @@
             staminaMaxNUD.Location = new Point(250, 112);
             staminaMaxNUD.Margin = new Padding(4, 3, 4, 3);
             staminaMaxNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            staminaMaxNUD.BorderStyle = BorderStyle.FixedSingle;
+            staminaMaxNUD.BorderStyle = BorderStyle.None;
             staminaMaxNUD.Name = "staminaMaxNUD";
             staminaMaxNUD.Size = new Size(79, 23);
             staminaMaxNUD.TabIndex = 74;
@@ -786,7 +786,7 @@
             staminaWeightLimitThresholdNUD.Location = new Point(250, 82);
             staminaWeightLimitThresholdNUD.Margin = new Padding(4, 3, 4, 3);
             staminaWeightLimitThresholdNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
-            staminaWeightLimitThresholdNUD.BorderStyle = BorderStyle.FixedSingle;
+            staminaWeightLimitThresholdNUD.BorderStyle = BorderStyle.None;
             staminaWeightLimitThresholdNUD.Name = "staminaWeightLimitThresholdNUD";
             staminaWeightLimitThresholdNUD.Size = new Size(79, 23);
             staminaWeightLimitThresholdNUD.TabIndex = 72;
@@ -812,7 +812,7 @@
             sprintStaminaModifierCroNUD.Location = new Point(250, 52);
             sprintStaminaModifierCroNUD.Margin = new Padding(4, 3, 4, 3);
             sprintStaminaModifierCroNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            sprintStaminaModifierCroNUD.BorderStyle = BorderStyle.FixedSingle;
+            sprintStaminaModifierCroNUD.BorderStyle = BorderStyle.None;
             sprintStaminaModifierCroNUD.Name = "sprintStaminaModifierCroNUD";
             sprintStaminaModifierCroNUD.Size = new Size(79, 23);
             sprintStaminaModifierCroNUD.TabIndex = 70;
@@ -838,7 +838,7 @@
             sprintStaminaModifierErcNUD.Location = new Point(250, 22);
             sprintStaminaModifierErcNUD.Margin = new Padding(4, 3, 4, 3);
             sprintStaminaModifierErcNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            sprintStaminaModifierErcNUD.BorderStyle = BorderStyle.FixedSingle;
+            sprintStaminaModifierErcNUD.BorderStyle = BorderStyle.None;
             sprintStaminaModifierErcNUD.Name = "sprintStaminaModifierErcNUD";
             sprintStaminaModifierErcNUD.Size = new Size(79, 23);
             sprintStaminaModifierErcNUD.TabIndex = 68;

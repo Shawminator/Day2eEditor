@@ -467,7 +467,7 @@
             PortNUD.ForeColor = Color.FromArgb(230, 230, 230);
             PortNUD.Location = new Point(132, 51);
             PortNUD.Maximum = new decimal(new int[] { 65535, 0, 0, 0 });
-            PortNUD.BorderStyle = BorderStyle.FixedSingle;
+            PortNUD.BorderStyle = BorderStyle.None;
             PortNUD.Name = "PortNUD";
             PortNUD.Size = new Size(148, 23);
             PortNUD.TabIndex = 19;
@@ -590,7 +590,7 @@
             EditMapSizeNUD.ForeColor = Color.FromArgb(230, 230, 230);
             EditMapSizeNUD.Location = new Point(147, 167);
             EditMapSizeNUD.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
-            EditMapSizeNUD.BorderStyle = BorderStyle.FixedSingle;
+            EditMapSizeNUD.BorderStyle = BorderStyle.None;
             EditMapSizeNUD.Name = "EditMapSizeNUD";
             EditMapSizeNUD.Size = new Size(148, 23);
             EditMapSizeNUD.TabIndex = 17;

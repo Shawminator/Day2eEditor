@@ -67,7 +67,7 @@
             NumberOfExtraMagsForDefinedWeaponsNUD.Margin = new Padding(4, 3, 4, 3);
             NumberOfExtraMagsForDefinedWeaponsNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             NumberOfExtraMagsForDefinedWeaponsNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
-            NumberOfExtraMagsForDefinedWeaponsNUD.BorderStyle = BorderStyle.FixedSingle;
+            NumberOfExtraMagsForDefinedWeaponsNUD.BorderStyle = BorderStyle.None;
             NumberOfExtraMagsForDefinedWeaponsNUD.Name = "NumberOfExtraMagsForDefinedWeaponsNUD";
             NumberOfExtraMagsForDefinedWeaponsNUD.Size = new Size(230, 23);
             NumberOfExtraMagsForDefinedWeaponsNUD.TabIndex = 1;

@@ -91,7 +91,7 @@
             numericUpDown1.Location = new Point(122, 227);
             numericUpDown1.Margin = new Padding(4, 3, 4, 3);
             numericUpDown1.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            numericUpDown1.BorderStyle = BorderStyle.FixedSingle;
+            numericUpDown1.BorderStyle = BorderStyle.None;
             numericUpDown1.Name = "numericUpDown1";
             numericUpDown1.Size = new Size(79, 23);
             numericUpDown1.TabIndex = 20;
@@ -117,7 +117,7 @@
             numericUpDown2.Location = new Point(122, 197);
             numericUpDown2.Margin = new Padding(4, 3, 4, 3);
             numericUpDown2.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            numericUpDown2.BorderStyle = BorderStyle.FixedSingle;
+            numericUpDown2.BorderStyle = BorderStyle.None;
             numericUpDown2.Name = "numericUpDown2";
             numericUpDown2.Size = new Size(79, 23);
             numericUpDown2.TabIndex = 18;
@@ -143,7 +143,7 @@
             SpawnParamsmax_dist_staticNUD.Location = new Point(122, 167);
             SpawnParamsmax_dist_staticNUD.Margin = new Padding(4, 3, 4, 3);
             SpawnParamsmax_dist_staticNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            SpawnParamsmax_dist_staticNUD.BorderStyle = BorderStyle.FixedSingle;
+            SpawnParamsmax_dist_staticNUD.BorderStyle = BorderStyle.None;
             SpawnParamsmax_dist_staticNUD.Name = "SpawnParamsmax_dist_staticNUD";
             SpawnParamsmax_dist_staticNUD.Size = new Size(79, 23);
             SpawnParamsmax_dist_staticNUD.TabIndex = 16;
@@ -158,7 +158,7 @@
             SpawnParamsmin_dist_infectedNUD.Location = new Point(122, 17);
             SpawnParamsmin_dist_infectedNUD.Margin = new Padding(4, 3, 4, 3);
             SpawnParamsmin_dist_infectedNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            SpawnParamsmin_dist_infectedNUD.BorderStyle = BorderStyle.FixedSingle;
+            SpawnParamsmin_dist_infectedNUD.BorderStyle = BorderStyle.None;
             SpawnParamsmin_dist_infectedNUD.Name = "SpawnParamsmin_dist_infectedNUD";
             SpawnParamsmin_dist_infectedNUD.Size = new Size(79, 23);
             SpawnParamsmin_dist_infectedNUD.TabIndex = 6;
@@ -195,7 +195,7 @@
             SpawnParamsmin_dist_staticNUD.Location = new Point(122, 137);
             SpawnParamsmin_dist_staticNUD.Margin = new Padding(4, 3, 4, 3);
             SpawnParamsmin_dist_staticNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            SpawnParamsmin_dist_staticNUD.BorderStyle = BorderStyle.FixedSingle;
+            SpawnParamsmin_dist_staticNUD.BorderStyle = BorderStyle.None;
             SpawnParamsmin_dist_staticNUD.Name = "SpawnParamsmin_dist_staticNUD";
             SpawnParamsmin_dist_staticNUD.Size = new Size(79, 23);
             SpawnParamsmin_dist_staticNUD.TabIndex = 14;
@@ -232,7 +232,7 @@
             SpawnParamsmax_dist_infectedNUD.Location = new Point(122, 47);
             SpawnParamsmax_dist_infectedNUD.Margin = new Padding(4, 3, 4, 3);
             SpawnParamsmax_dist_infectedNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            SpawnParamsmax_dist_infectedNUD.BorderStyle = BorderStyle.FixedSingle;
+            SpawnParamsmax_dist_infectedNUD.BorderStyle = BorderStyle.None;
             SpawnParamsmax_dist_infectedNUD.Name = "SpawnParamsmax_dist_infectedNUD";
             SpawnParamsmax_dist_infectedNUD.Size = new Size(79, 23);
             SpawnParamsmax_dist_infectedNUD.TabIndex = 8;
@@ -247,7 +247,7 @@
             SpawnParamsmax_dist_playerNUD.Location = new Point(122, 107);
             SpawnParamsmax_dist_playerNUD.Margin = new Padding(4, 3, 4, 3);
             SpawnParamsmax_dist_playerNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            SpawnParamsmax_dist_playerNUD.BorderStyle = BorderStyle.FixedSingle;
+            SpawnParamsmax_dist_playerNUD.BorderStyle = BorderStyle.None;
             SpawnParamsmax_dist_playerNUD.Name = "SpawnParamsmax_dist_playerNUD";
             SpawnParamsmax_dist_playerNUD.Size = new Size(79, 23);
             SpawnParamsmax_dist_playerNUD.TabIndex = 12;
@@ -284,7 +284,7 @@
             SpawnParamsmin_dist_playerNUD.Location = new Point(122, 77);
             SpawnParamsmin_dist_playerNUD.Margin = new Padding(4, 3, 4, 3);
             SpawnParamsmin_dist_playerNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            SpawnParamsmin_dist_playerNUD.BorderStyle = BorderStyle.FixedSingle;
+            SpawnParamsmin_dist_playerNUD.BorderStyle = BorderStyle.None;
             SpawnParamsmin_dist_playerNUD.Name = "SpawnParamsmin_dist_playerNUD";
             SpawnParamsmin_dist_playerNUD.Size = new Size(79, 23);
             SpawnParamsmin_dist_playerNUD.TabIndex = 10;

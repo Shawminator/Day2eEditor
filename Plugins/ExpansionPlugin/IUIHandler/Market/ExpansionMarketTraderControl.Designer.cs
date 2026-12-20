@@ -178,7 +178,7 @@
             DisplayCurrencyValueNUD.Margin = new Padding(4, 3, 4, 3);
             DisplayCurrencyValueNUD.Maximum = new decimal(new int[] { int.MaxValue, 0, 0, 0 });
             DisplayCurrencyValueNUD.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
-            DisplayCurrencyValueNUD.BorderStyle = BorderStyle.FixedSingle;
+            DisplayCurrencyValueNUD.BorderStyle = BorderStyle.None;
             DisplayCurrencyValueNUD.Name = "DisplayCurrencyValueNUD";
             DisplayCurrencyValueNUD.Size = new Size(256, 23);
             DisplayCurrencyValueNUD.TabIndex = 181;
@@ -193,7 +193,7 @@
             RequiredCompletedQuestIDNUD.Margin = new Padding(4, 3, 4, 3);
             RequiredCompletedQuestIDNUD.Maximum = new decimal(new int[] { int.MaxValue, 0, 0, 0 });
             RequiredCompletedQuestIDNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            RequiredCompletedQuestIDNUD.BorderStyle = BorderStyle.FixedSingle;
+            RequiredCompletedQuestIDNUD.BorderStyle = BorderStyle.None;
             RequiredCompletedQuestIDNUD.Name = "RequiredCompletedQuestIDNUD";
             RequiredCompletedQuestIDNUD.Size = new Size(256, 23);
             RequiredCompletedQuestIDNUD.TabIndex = 181;
@@ -242,7 +242,7 @@
             MaxRequiredHumanityNUD.Margin = new Padding(4, 3, 4, 3);
             MaxRequiredHumanityNUD.Maximum = new decimal(new int[] { int.MaxValue, 0, 0, 0 });
             MaxRequiredHumanityNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            MaxRequiredHumanityNUD.BorderStyle = BorderStyle.FixedSingle;
+            MaxRequiredHumanityNUD.BorderStyle = BorderStyle.None;
             MaxRequiredHumanityNUD.Name = "MaxRequiredHumanityNUD";
             MaxRequiredHumanityNUD.Size = new Size(256, 23);
             MaxRequiredHumanityNUD.TabIndex = 179;
@@ -268,7 +268,7 @@
             MinRequiredHumanityNUD.Margin = new Padding(4, 3, 4, 3);
             MinRequiredHumanityNUD.Maximum = new decimal(new int[] { int.MaxValue, 0, 0, 0 });
             MinRequiredHumanityNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            MinRequiredHumanityNUD.BorderStyle = BorderStyle.FixedSingle;
+            MinRequiredHumanityNUD.BorderStyle = BorderStyle.None;
             MinRequiredHumanityNUD.Name = "MinRequiredHumanityNUD";
             MinRequiredHumanityNUD.Size = new Size(256, 23);
             MinRequiredHumanityNUD.TabIndex = 178;

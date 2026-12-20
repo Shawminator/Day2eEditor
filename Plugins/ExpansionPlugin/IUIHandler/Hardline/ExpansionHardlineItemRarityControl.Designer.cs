@@ -190,7 +190,7 @@
             ItemRequirementNUD.Margin = new Padding(4, 3, 4, 3);
             ItemRequirementNUD.Maximum = new decimal(new int[] { 999999999, 0, 0, 0 });
             ItemRequirementNUD.Minimum = new decimal(new int[] { 999999999, 0, 0, int.MinValue });
-            ItemRequirementNUD.BorderStyle = BorderStyle.FixedSingle;
+            ItemRequirementNUD.BorderStyle = BorderStyle.None;
             ItemRequirementNUD.Name = "ItemRequirementNUD";
             ItemRequirementNUD.Size = new Size(118, 23);
             ItemRequirementNUD.TabIndex = 3;

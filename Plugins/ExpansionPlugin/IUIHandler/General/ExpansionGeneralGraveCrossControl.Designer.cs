@@ -89,7 +89,7 @@
             GravecrossSpawnTimeDelayNUD.Location = new Point(19, 165);
             GravecrossSpawnTimeDelayNUD.Margin = new Padding(4, 3, 4, 3);
             GravecrossSpawnTimeDelayNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            GravecrossSpawnTimeDelayNUD.BorderStyle = BorderStyle.FixedSingle;
+            GravecrossSpawnTimeDelayNUD.BorderStyle = BorderStyle.None;
             GravecrossSpawnTimeDelayNUD.Name = "GravecrossSpawnTimeDelayNUD";
             GravecrossSpawnTimeDelayNUD.Size = new Size(130, 23);
             GravecrossSpawnTimeDelayNUD.TabIndex = 6;
@@ -137,7 +137,7 @@
             GravecrossTimeThresholdNUD.Location = new Point(19, 117);
             GravecrossTimeThresholdNUD.Margin = new Padding(4, 3, 4, 3);
             GravecrossTimeThresholdNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            GravecrossTimeThresholdNUD.BorderStyle = BorderStyle.FixedSingle;
+            GravecrossTimeThresholdNUD.BorderStyle = BorderStyle.None;
             GravecrossTimeThresholdNUD.Name = "GravecrossTimeThresholdNUD";
             GravecrossTimeThresholdNUD.Size = new Size(130, 23);
             GravecrossTimeThresholdNUD.TabIndex = 4;

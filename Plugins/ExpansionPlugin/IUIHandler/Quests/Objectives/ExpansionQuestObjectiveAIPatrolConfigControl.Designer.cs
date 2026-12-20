@@ -84,7 +84,7 @@
             ObjectivesAIPatrolMaxDistanceNUD.Margin = new Padding(4, 3, 4, 3);
             ObjectivesAIPatrolMaxDistanceNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             ObjectivesAIPatrolMaxDistanceNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            ObjectivesAIPatrolMaxDistanceNUD.BorderStyle = BorderStyle.FixedSingle;
+            ObjectivesAIPatrolMaxDistanceNUD.BorderStyle = BorderStyle.None;
             ObjectivesAIPatrolMaxDistanceNUD.Name = "ObjectivesAIPatrolMaxDistanceNUD";
             ObjectivesAIPatrolMaxDistanceNUD.Size = new Size(124, 23);
             ObjectivesAIPatrolMaxDistanceNUD.TabIndex = 274;
@@ -100,7 +100,7 @@
             ObjectivesAIPatrolMinDistanceNUD.Margin = new Padding(4, 3, 4, 3);
             ObjectivesAIPatrolMinDistanceNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             ObjectivesAIPatrolMinDistanceNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            ObjectivesAIPatrolMinDistanceNUD.BorderStyle = BorderStyle.FixedSingle;
+            ObjectivesAIPatrolMinDistanceNUD.BorderStyle = BorderStyle.None;
             ObjectivesAIPatrolMinDistanceNUD.Name = "ObjectivesAIPatrolMinDistanceNUD";
             ObjectivesAIPatrolMinDistanceNUD.Size = new Size(124, 23);
             ObjectivesAIPatrolMinDistanceNUD.TabIndex = 275;

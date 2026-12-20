@@ -113,7 +113,7 @@
             ObjectivesDeliveryMaxDistanceNUD.Location = new Point(216, 23);
             ObjectivesDeliveryMaxDistanceNUD.Margin = new Padding(4, 3, 4, 3);
             ObjectivesDeliveryMaxDistanceNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            ObjectivesDeliveryMaxDistanceNUD.BorderStyle = BorderStyle.FixedSingle;
+            ObjectivesDeliveryMaxDistanceNUD.BorderStyle = BorderStyle.None;
             ObjectivesDeliveryMaxDistanceNUD.Name = "ObjectivesDeliveryMaxDistanceNUD";
             ObjectivesDeliveryMaxDistanceNUD.Size = new Size(124, 23);
             ObjectivesDeliveryMaxDistanceNUD.TabIndex = 337;

@@ -236,7 +236,7 @@
             m_TraderIDNUD.Location = new Point(191, 53);
             m_TraderIDNUD.Margin = new Padding(4, 3, 4, 3);
             m_TraderIDNUD.Maximum = new decimal(new int[] { 500, 0, 0, 0 });
-            m_TraderIDNUD.BorderStyle = BorderStyle.FixedSingle;
+            m_TraderIDNUD.BorderStyle = BorderStyle.None;
             m_TraderIDNUD.Name = "m_TraderIDNUD";
             m_TraderIDNUD.Size = new Size(117, 23);
             m_TraderIDNUD.TabIndex = 333;
@@ -319,7 +319,7 @@
             m_MaxRequiredReputationNUD.Margin = new Padding(4, 3, 4, 3);
             m_MaxRequiredReputationNUD.Maximum = new decimal(new int[] { 1410065407, 2, 0, 0 });
             m_MaxRequiredReputationNUD.Minimum = new decimal(new int[] { 1410065407, 2, 0, int.MinValue });
-            m_MaxRequiredReputationNUD.BorderStyle = BorderStyle.FixedSingle;
+            m_MaxRequiredReputationNUD.BorderStyle = BorderStyle.None;
             m_MaxRequiredReputationNUD.Name = "m_MaxRequiredReputationNUD";
             m_MaxRequiredReputationNUD.Size = new Size(202, 23);
             m_MaxRequiredReputationNUD.TabIndex = 375;
@@ -356,7 +356,7 @@
             m_MinRequiredReputationNUD.Margin = new Padding(4, 3, 4, 3);
             m_MinRequiredReputationNUD.Maximum = new decimal(new int[] { 1410065407, 2, 0, 0 });
             m_MinRequiredReputationNUD.Minimum = new decimal(new int[] { 1410065407, 2, 0, int.MinValue });
-            m_MinRequiredReputationNUD.BorderStyle = BorderStyle.FixedSingle;
+            m_MinRequiredReputationNUD.BorderStyle = BorderStyle.None;
             m_MinRequiredReputationNUD.Name = "m_MinRequiredReputationNUD";
             m_MinRequiredReputationNUD.Size = new Size(202, 23);
             m_MinRequiredReputationNUD.TabIndex = 374;
@@ -370,7 +370,7 @@
             m_DisplayCurrencyValueNUD.Location = new Point(191, 613);
             m_DisplayCurrencyValueNUD.Margin = new Padding(4, 3, 4, 3);
             m_DisplayCurrencyValueNUD.Maximum = new decimal(new int[] { 500, 0, 0, 0 });
-            m_DisplayCurrencyValueNUD.BorderStyle = BorderStyle.FixedSingle;
+            m_DisplayCurrencyValueNUD.BorderStyle = BorderStyle.None;
             m_DisplayCurrencyValueNUD.Name = "m_DisplayCurrencyValueNUD";
             m_DisplayCurrencyValueNUD.Size = new Size(117, 23);
             m_DisplayCurrencyValueNUD.TabIndex = 373;
@@ -473,7 +473,7 @@
             m_EmoteIDNUD.Margin = new Padding(4, 3, 4, 3);
             m_EmoteIDNUD.Maximum = new decimal(new int[] { int.MaxValue, 0, 0, 0 });
             m_EmoteIDNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            m_EmoteIDNUD.BorderStyle = BorderStyle.FixedSingle;
+            m_EmoteIDNUD.BorderStyle = BorderStyle.None;
             m_EmoteIDNUD.Name = "m_EmoteIDNUD";
             m_EmoteIDNUD.Size = new Size(117, 23);
             m_EmoteIDNUD.TabIndex = 348;

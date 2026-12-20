@@ -121,7 +121,7 @@
             WMCLmaxNUD.Margin = new Padding(4, 3, 4, 3);
             WMCLmaxNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             WMCLmaxNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            WMCLmaxNUD.BorderStyle = BorderStyle.FixedSingle;
+            WMCLmaxNUD.BorderStyle = BorderStyle.None;
             WMCLmaxNUD.Name = "WMCLmaxNUD";
             WMCLmaxNUD.Size = new Size(91, 23);
             WMCLmaxNUD.TabIndex = 72;
@@ -138,7 +138,7 @@
             WMCLminNUD.Margin = new Padding(4, 3, 4, 3);
             WMCLminNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             WMCLminNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            WMCLminNUD.BorderStyle = BorderStyle.FixedSingle;
+            WMCLminNUD.BorderStyle = BorderStyle.None;
             WMCLminNUD.Name = "WMCLminNUD";
             WMCLminNUD.Size = new Size(91, 23);
             WMCLminNUD.TabIndex = 71;
@@ -198,7 +198,7 @@
             WMTLmaxNUD.Margin = new Padding(4, 3, 4, 3);
             WMTLmaxNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             WMTLmaxNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            WMTLmaxNUD.BorderStyle = BorderStyle.FixedSingle;
+            WMTLmaxNUD.BorderStyle = BorderStyle.None;
             WMTLmaxNUD.Name = "WMTLmaxNUD";
             WMTLmaxNUD.Size = new Size(91, 23);
             WMTLmaxNUD.TabIndex = 72;
@@ -213,7 +213,7 @@
             WMTLminNUD.Margin = new Padding(4, 3, 4, 3);
             WMTLminNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             WMTLminNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            WMTLminNUD.BorderStyle = BorderStyle.FixedSingle;
+            WMTLminNUD.BorderStyle = BorderStyle.None;
             WMTLminNUD.Name = "WMTLminNUD";
             WMTLminNUD.Size = new Size(91, 23);
             WMTLminNUD.TabIndex = 71;
@@ -275,7 +275,7 @@
             WMLmaxNUD.Margin = new Padding(4, 3, 4, 3);
             WMLmaxNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             WMLmaxNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            WMLmaxNUD.BorderStyle = BorderStyle.FixedSingle;
+            WMLmaxNUD.BorderStyle = BorderStyle.None;
             WMLmaxNUD.Name = "WMLmaxNUD";
             WMLmaxNUD.Size = new Size(91, 23);
             WMLmaxNUD.TabIndex = 72;
@@ -292,7 +292,7 @@
             WMLminNUD.Margin = new Padding(4, 3, 4, 3);
             WMLminNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             WMLminNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            WMLminNUD.BorderStyle = BorderStyle.FixedSingle;
+            WMLminNUD.BorderStyle = BorderStyle.None;
             WMLminNUD.Name = "WMLminNUD";
             WMLminNUD.Size = new Size(91, 23);
             WMLminNUD.TabIndex = 71;
@@ -354,7 +354,7 @@
             WMCdurationNUD.Margin = new Padding(4, 3, 4, 3);
             WMCdurationNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             WMCdurationNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            WMCdurationNUD.BorderStyle = BorderStyle.FixedSingle;
+            WMCdurationNUD.BorderStyle = BorderStyle.None;
             WMCdurationNUD.Name = "WMCdurationNUD";
             WMCdurationNUD.Size = new Size(91, 23);
             WMCdurationNUD.TabIndex = 73;
@@ -369,7 +369,7 @@
             WMCtimeNUD.Margin = new Padding(4, 3, 4, 3);
             WMCtimeNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             WMCtimeNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            WMCtimeNUD.BorderStyle = BorderStyle.FixedSingle;
+            WMCtimeNUD.BorderStyle = BorderStyle.None;
             WMCtimeNUD.Name = "WMCtimeNUD";
             WMCtimeNUD.Size = new Size(91, 23);
             WMCtimeNUD.TabIndex = 72;
@@ -385,7 +385,7 @@
             WMCactualNUD.Margin = new Padding(4, 3, 4, 3);
             WMCactualNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             WMCactualNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            WMCactualNUD.BorderStyle = BorderStyle.FixedSingle;
+            WMCactualNUD.BorderStyle = BorderStyle.None;
             WMCactualNUD.Name = "WMCactualNUD";
             WMCactualNUD.Size = new Size(91, 23);
             WMCactualNUD.TabIndex = 71;

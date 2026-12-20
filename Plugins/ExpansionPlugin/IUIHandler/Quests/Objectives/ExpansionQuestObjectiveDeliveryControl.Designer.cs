@@ -123,7 +123,7 @@
             ObjectivesDeliveryMinQuantityPerentNUD.Margin = new Padding(4, 3, 4, 3);
             ObjectivesDeliveryMinQuantityPerentNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             ObjectivesDeliveryMinQuantityPerentNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            ObjectivesDeliveryMinQuantityPerentNUD.BorderStyle = BorderStyle.FixedSingle;
+            ObjectivesDeliveryMinQuantityPerentNUD.BorderStyle = BorderStyle.None;
             ObjectivesDeliveryMinQuantityPerentNUD.Name = "ObjectivesDeliveryMinQuantityPerentNUD";
             ObjectivesDeliveryMinQuantityPerentNUD.Size = new Size(124, 23);
             ObjectivesDeliveryMinQuantityPerentNUD.TabIndex = 342;
@@ -137,7 +137,7 @@
             ObjectivesDeliveryAmountNUD.Location = new Point(156, 23);
             ObjectivesDeliveryAmountNUD.Margin = new Padding(4, 3, 4, 3);
             ObjectivesDeliveryAmountNUD.Maximum = new decimal(new int[] { int.MaxValue, 0, 0, 0 });
-            ObjectivesDeliveryAmountNUD.BorderStyle = BorderStyle.FixedSingle;
+            ObjectivesDeliveryAmountNUD.BorderStyle = BorderStyle.None;
             ObjectivesDeliveryAmountNUD.Name = "ObjectivesDeliveryAmountNUD";
             ObjectivesDeliveryAmountNUD.Size = new Size(124, 23);
             ObjectivesDeliveryAmountNUD.TabIndex = 328;
@@ -174,7 +174,7 @@
             ObjectivesDeliveryQuantityPercentNUD.Margin = new Padding(4, 3, 4, 3);
             ObjectivesDeliveryQuantityPercentNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             ObjectivesDeliveryQuantityPercentNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            ObjectivesDeliveryQuantityPercentNUD.BorderStyle = BorderStyle.FixedSingle;
+            ObjectivesDeliveryQuantityPercentNUD.BorderStyle = BorderStyle.None;
             ObjectivesDeliveryQuantityPercentNUD.Name = "ObjectivesDeliveryQuantityPercentNUD";
             ObjectivesDeliveryQuantityPercentNUD.Size = new Size(124, 23);
             ObjectivesDeliveryQuantityPercentNUD.TabIndex = 340;

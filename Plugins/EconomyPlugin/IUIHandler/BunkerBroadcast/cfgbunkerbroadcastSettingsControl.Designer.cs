@@ -75,7 +75,7 @@
             numberOfActiveNUD.Margin = new Padding(4, 3, 4, 3);
             numberOfActiveNUD.Maximum = new decimal(new int[] { 30, 0, 0, 0 });
             numberOfActiveNUD.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
-            numberOfActiveNUD.BorderStyle = BorderStyle.FixedSingle;
+            numberOfActiveNUD.BorderStyle = BorderStyle.None;
             numberOfActiveNUD.Name = "numberOfActiveNUD";
             numberOfActiveNUD.Size = new Size(113, 23);
             numberOfActiveNUD.TabIndex = 2;
@@ -100,7 +100,7 @@
             lockCodeLengthNUD.Margin = new Padding(4, 3, 4, 3);
             lockCodeLengthNUD.Maximum = new decimal(new int[] { 6, 0, 0, 0 });
             lockCodeLengthNUD.Minimum = new decimal(new int[] { 3, 0, 0, 0 });
-            lockCodeLengthNUD.BorderStyle = BorderStyle.FixedSingle;
+            lockCodeLengthNUD.BorderStyle = BorderStyle.None;
             lockCodeLengthNUD.Name = "lockCodeLengthNUD";
             lockCodeLengthNUD.Size = new Size(113, 23);
             lockCodeLengthNUD.TabIndex = 4;

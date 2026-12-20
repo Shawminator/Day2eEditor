@@ -96,7 +96,7 @@
             ServerUpdateRateLimitNUD.Location = new Point(8, 22);
             ServerUpdateRateLimitNUD.Margin = new Padding(4, 3, 4, 3);
             ServerUpdateRateLimitNUD.Maximum = new decimal(new int[] { 1000, 0, 0, 0 });
-            ServerUpdateRateLimitNUD.BorderStyle = BorderStyle.FixedSingle;
+            ServerUpdateRateLimitNUD.BorderStyle = BorderStyle.None;
             ServerUpdateRateLimitNUD.Name = "ServerUpdateRateLimitNUD";
             ServerUpdateRateLimitNUD.Size = new Size(76, 23);
             ServerUpdateRateLimitNUD.TabIndex = 1;

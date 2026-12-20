@@ -78,7 +78,7 @@
             XNUD.Margin = new Padding(4, 3, 4, 3);
             XNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             XNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
-            XNUD.BorderStyle = BorderStyle.FixedSingle;
+            XNUD.BorderStyle = BorderStyle.None;
             XNUD.Name = "XNUD";
             XNUD.Size = new Size(230, 23);
             XNUD.TabIndex = 1;
@@ -105,7 +105,7 @@
             YNUD.Margin = new Padding(4, 3, 4, 3);
             YNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             YNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
-            YNUD.BorderStyle = BorderStyle.FixedSingle;
+            YNUD.BorderStyle = BorderStyle.None;
             YNUD.Name = "YNUD";
             YNUD.Size = new Size(230, 23);
             YNUD.TabIndex = 3;
@@ -132,7 +132,7 @@
             ZNUD.Margin = new Padding(4, 3, 4, 3);
             ZNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             ZNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
-            ZNUD.BorderStyle = BorderStyle.FixedSingle;
+            ZNUD.BorderStyle = BorderStyle.None;
             ZNUD.Name = "ZNUD";
             ZNUD.Size = new Size(230, 23);
             ZNUD.TabIndex = 5;

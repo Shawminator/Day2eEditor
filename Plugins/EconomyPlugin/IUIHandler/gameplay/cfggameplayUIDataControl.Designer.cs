@@ -177,7 +177,7 @@
             hitDirectionScatterNUD.Location = new Point(509, 81);
             hitDirectionScatterNUD.Margin = new Padding(4, 3, 4, 3);
             hitDirectionScatterNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            hitDirectionScatterNUD.BorderStyle = BorderStyle.FixedSingle;
+            hitDirectionScatterNUD.BorderStyle = BorderStyle.None;
             hitDirectionScatterNUD.Name = "hitDirectionScatterNUD";
             hitDirectionScatterNUD.Size = new Size(79, 23);
             hitDirectionScatterNUD.TabIndex = 76;
@@ -225,7 +225,7 @@
             hitDirectionMaxDurationNUD.Location = new Point(509, 20);
             hitDirectionMaxDurationNUD.Margin = new Padding(4, 3, 4, 3);
             hitDirectionMaxDurationNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            hitDirectionMaxDurationNUD.BorderStyle = BorderStyle.FixedSingle;
+            hitDirectionMaxDurationNUD.BorderStyle = BorderStyle.None;
             hitDirectionMaxDurationNUD.Name = "hitDirectionMaxDurationNUD";
             hitDirectionMaxDurationNUD.Size = new Size(79, 23);
             hitDirectionMaxDurationNUD.TabIndex = 70;
@@ -240,7 +240,7 @@
             hitDirectionBreakPointRelativeNUD.Location = new Point(509, 51);
             hitDirectionBreakPointRelativeNUD.Margin = new Padding(4, 3, 4, 3);
             hitDirectionBreakPointRelativeNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            hitDirectionBreakPointRelativeNUD.BorderStyle = BorderStyle.FixedSingle;
+            hitDirectionBreakPointRelativeNUD.BorderStyle = BorderStyle.None;
             hitDirectionBreakPointRelativeNUD.Name = "hitDirectionBreakPointRelativeNUD";
             hitDirectionBreakPointRelativeNUD.Size = new Size(79, 23);
             hitDirectionBreakPointRelativeNUD.TabIndex = 70;

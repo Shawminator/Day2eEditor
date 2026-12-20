@@ -173,7 +173,7 @@
             VehicleLifetimeInSafeZoneNUD.Location = new Point(232, 263);
             VehicleLifetimeInSafeZoneNUD.Margin = new Padding(4, 3, 4, 3);
             VehicleLifetimeInSafeZoneNUD.Maximum = new decimal(new int[] { int.MaxValue, 0, 0, 0 });
-            VehicleLifetimeInSafeZoneNUD.BorderStyle = BorderStyle.FixedSingle;
+            VehicleLifetimeInSafeZoneNUD.BorderStyle = BorderStyle.None;
             VehicleLifetimeInSafeZoneNUD.Name = "VehicleLifetimeInSafeZoneNUD";
             VehicleLifetimeInSafeZoneNUD.Size = new Size(122, 23);
             VehicleLifetimeInSafeZoneNUD.TabIndex = 9;
@@ -210,7 +210,7 @@
             ItemLifetimeInSafeZoneNUD.Location = new Point(232, 203);
             ItemLifetimeInSafeZoneNUD.Margin = new Padding(4, 3, 4, 3);
             ItemLifetimeInSafeZoneNUD.Maximum = new decimal(new int[] { int.MaxValue, 0, 0, 0 });
-            ItemLifetimeInSafeZoneNUD.BorderStyle = BorderStyle.FixedSingle;
+            ItemLifetimeInSafeZoneNUD.BorderStyle = BorderStyle.None;
             ItemLifetimeInSafeZoneNUD.Name = "ItemLifetimeInSafeZoneNUD";
             ItemLifetimeInSafeZoneNUD.Size = new Size(122, 23);
             ItemLifetimeInSafeZoneNUD.TabIndex = 7;
@@ -236,7 +236,7 @@
             ActorsPerTickNUD.Location = new Point(232, 83);
             ActorsPerTickNUD.Margin = new Padding(4, 3, 4, 3);
             ActorsPerTickNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
-            ActorsPerTickNUD.BorderStyle = BorderStyle.FixedSingle;
+            ActorsPerTickNUD.BorderStyle = BorderStyle.None;
             ActorsPerTickNUD.Name = "ActorsPerTickNUD";
             ActorsPerTickNUD.Size = new Size(122, 23);
             ActorsPerTickNUD.TabIndex = 10;
@@ -260,7 +260,7 @@
             FrameRateCheckSafeZoneInMsNUD.Location = new Point(232, 53);
             FrameRateCheckSafeZoneInMsNUD.Margin = new Padding(4, 3, 4, 3);
             FrameRateCheckSafeZoneInMsNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
-            FrameRateCheckSafeZoneInMsNUD.BorderStyle = BorderStyle.FixedSingle;
+            FrameRateCheckSafeZoneInMsNUD.BorderStyle = BorderStyle.None;
             FrameRateCheckSafeZoneInMsNUD.Name = "FrameRateCheckSafeZoneInMsNUD";
             FrameRateCheckSafeZoneInMsNUD.Size = new Size(122, 23);
             FrameRateCheckSafeZoneInMsNUD.TabIndex = 2;

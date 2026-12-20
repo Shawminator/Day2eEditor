@@ -118,7 +118,7 @@
             PickLockChancePercentNUD.Location = new Point(227, 53);
             PickLockChancePercentNUD.Margin = new Padding(4, 3, 4, 3);
             PickLockChancePercentNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            PickLockChancePercentNUD.BorderStyle = BorderStyle.FixedSingle;
+            PickLockChancePercentNUD.BorderStyle = BorderStyle.None;
             PickLockChancePercentNUD.Name = "PickLockChancePercentNUD";
             PickLockChancePercentNUD.Size = new Size(149, 23);
             PickLockChancePercentNUD.TabIndex = 6;
@@ -144,7 +144,7 @@
             PickLockTimeSecondsNUD.Location = new Point(227, 83);
             PickLockTimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             PickLockTimeSecondsNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            PickLockTimeSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
+            PickLockTimeSecondsNUD.BorderStyle = BorderStyle.None;
             PickLockTimeSecondsNUD.Name = "PickLockTimeSecondsNUD";
             PickLockTimeSecondsNUD.Size = new Size(149, 23);
             PickLockTimeSecondsNUD.TabIndex = 8;
@@ -182,7 +182,7 @@
             PickLockToolDamagePercentNUD.Location = new Point(227, 113);
             PickLockToolDamagePercentNUD.Margin = new Padding(4, 3, 4, 3);
             PickLockToolDamagePercentNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            PickLockToolDamagePercentNUD.BorderStyle = BorderStyle.FixedSingle;
+            PickLockToolDamagePercentNUD.BorderStyle = BorderStyle.None;
             PickLockToolDamagePercentNUD.Name = "PickLockToolDamagePercentNUD";
             PickLockToolDamagePercentNUD.Size = new Size(149, 23);
             PickLockToolDamagePercentNUD.TabIndex = 10;
@@ -198,7 +198,7 @@
             ChangeLockToolDamagePercentNUD.Location = new Point(227, 203);
             ChangeLockToolDamagePercentNUD.Margin = new Padding(4, 3, 4, 3);
             ChangeLockToolDamagePercentNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            ChangeLockToolDamagePercentNUD.BorderStyle = BorderStyle.FixedSingle;
+            ChangeLockToolDamagePercentNUD.BorderStyle = BorderStyle.None;
             ChangeLockToolDamagePercentNUD.Name = "ChangeLockToolDamagePercentNUD";
             ChangeLockToolDamagePercentNUD.Size = new Size(149, 23);
             ChangeLockToolDamagePercentNUD.TabIndex = 19;
@@ -247,7 +247,7 @@
             ChangeLockTimeSecondsNUD.Location = new Point(227, 173);
             ChangeLockTimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             ChangeLockTimeSecondsNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            ChangeLockTimeSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
+            ChangeLockTimeSecondsNUD.BorderStyle = BorderStyle.None;
             ChangeLockTimeSecondsNUD.Name = "ChangeLockTimeSecondsNUD";
             ChangeLockTimeSecondsNUD.Size = new Size(149, 23);
             ChangeLockTimeSecondsNUD.TabIndex = 17;

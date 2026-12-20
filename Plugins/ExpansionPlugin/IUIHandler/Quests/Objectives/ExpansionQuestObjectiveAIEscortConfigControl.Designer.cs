@@ -182,7 +182,7 @@
             ObjectivesAIVIPMaxDistanceNUD.Margin = new Padding(4, 3, 4, 3);
             ObjectivesAIVIPMaxDistanceNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             ObjectivesAIVIPMaxDistanceNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            ObjectivesAIVIPMaxDistanceNUD.BorderStyle = BorderStyle.FixedSingle;
+            ObjectivesAIVIPMaxDistanceNUD.BorderStyle = BorderStyle.None;
             ObjectivesAIVIPMaxDistanceNUD.Name = "ObjectivesAIVIPMaxDistanceNUD";
             ObjectivesAIVIPMaxDistanceNUD.Size = new Size(124, 23);
             ObjectivesAIVIPMaxDistanceNUD.TabIndex = 311;

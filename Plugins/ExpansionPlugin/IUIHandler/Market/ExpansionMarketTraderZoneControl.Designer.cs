@@ -114,7 +114,7 @@
             SellPricePercentNUD.Margin = new Padding(4, 3, 4, 3);
             SellPricePercentNUD.Maximum = new decimal(new int[] { 200, 0, 0, 0 });
             SellPricePercentNUD.Minimum = new decimal(new int[] { 200, 0, 0, int.MinValue });
-            SellPricePercentNUD.BorderStyle = BorderStyle.FixedSingle;
+            SellPricePercentNUD.BorderStyle = BorderStyle.None;
             SellPricePercentNUD.Name = "SellPricePercentNUD";
             SellPricePercentNUD.Size = new Size(73, 23);
             SellPricePercentNUD.TabIndex = 179;
@@ -142,7 +142,7 @@
             BuyPricePercentNUD.Margin = new Padding(4, 3, 4, 3);
             BuyPricePercentNUD.Maximum = new decimal(new int[] { 200, 0, 0, 0 });
             BuyPricePercentNUD.Minimum = new decimal(new int[] { 200, 0, 0, int.MinValue });
-            BuyPricePercentNUD.BorderStyle = BorderStyle.FixedSingle;
+            BuyPricePercentNUD.BorderStyle = BorderStyle.None;
             BuyPricePercentNUD.Name = "BuyPricePercentNUD";
             BuyPricePercentNUD.Size = new Size(73, 23);
             BuyPricePercentNUD.TabIndex = 178;

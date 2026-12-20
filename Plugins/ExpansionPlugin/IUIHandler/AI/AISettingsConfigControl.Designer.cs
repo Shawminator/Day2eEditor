@@ -150,7 +150,7 @@
             ShoryukenDamageMultiplierNUD.Location = new Point(567, 113);
             ShoryukenDamageMultiplierNUD.Margin = new Padding(4, 3, 4, 3);
             ShoryukenDamageMultiplierNUD.Maximum = new decimal(new int[] { 200000, 0, 0, 0 });
-            ShoryukenDamageMultiplierNUD.BorderStyle = BorderStyle.FixedSingle;
+            ShoryukenDamageMultiplierNUD.BorderStyle = BorderStyle.None;
             ShoryukenDamageMultiplierNUD.Name = "ShoryukenDamageMultiplierNUD";
             ShoryukenDamageMultiplierNUD.Size = new Size(124, 23);
             ShoryukenDamageMultiplierNUD.TabIndex = 221;
@@ -177,7 +177,7 @@
             ShoryukenChanceNUD.Location = new Point(224, 111);
             ShoryukenChanceNUD.Margin = new Padding(4, 3, 4, 3);
             ShoryukenChanceNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
-            ShoryukenChanceNUD.BorderStyle = BorderStyle.FixedSingle;
+            ShoryukenChanceNUD.BorderStyle = BorderStyle.None;
             ShoryukenChanceNUD.Name = "ShoryukenChanceNUD";
             ShoryukenChanceNUD.Size = new Size(124, 23);
             ShoryukenChanceNUD.TabIndex = 219;
@@ -216,7 +216,7 @@
             MaxFlankingDistanceNUD.Location = new Point(224, 227);
             MaxFlankingDistanceNUD.Margin = new Padding(4, 3, 4, 3);
             MaxFlankingDistanceNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            MaxFlankingDistanceNUD.BorderStyle = BorderStyle.FixedSingle;
+            MaxFlankingDistanceNUD.BorderStyle = BorderStyle.None;
             MaxFlankingDistanceNUD.Name = "MaxFlankingDistanceNUD";
             MaxFlankingDistanceNUD.Size = new Size(124, 23);
             MaxFlankingDistanceNUD.TabIndex = 216;
@@ -242,7 +242,7 @@
             GuardAggressionTimeoutNUD.Location = new Point(567, 200);
             GuardAggressionTimeoutNUD.Margin = new Padding(4, 3, 4, 3);
             GuardAggressionTimeoutNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            GuardAggressionTimeoutNUD.BorderStyle = BorderStyle.FixedSingle;
+            GuardAggressionTimeoutNUD.BorderStyle = BorderStyle.None;
             GuardAggressionTimeoutNUD.Name = "GuardAggressionTimeoutNUD";
             GuardAggressionTimeoutNUD.Size = new Size(124, 23);
             GuardAggressionTimeoutNUD.TabIndex = 214;
@@ -268,7 +268,7 @@
             AggressionTimeoutNUD.Location = new Point(224, 198);
             AggressionTimeoutNUD.Margin = new Padding(4, 3, 4, 3);
             AggressionTimeoutNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            AggressionTimeoutNUD.BorderStyle = BorderStyle.FixedSingle;
+            AggressionTimeoutNUD.BorderStyle = BorderStyle.None;
             AggressionTimeoutNUD.Name = "AggressionTimeoutNUD";
             AggressionTimeoutNUD.Size = new Size(124, 23);
             AggressionTimeoutNUD.TabIndex = 212;
@@ -320,7 +320,7 @@
             MaxRecruitableAINUD.Location = new Point(567, 169);
             MaxRecruitableAINUD.Margin = new Padding(4, 3, 4, 3);
             MaxRecruitableAINUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            MaxRecruitableAINUD.BorderStyle = BorderStyle.FixedSingle;
+            MaxRecruitableAINUD.BorderStyle = BorderStyle.None;
             MaxRecruitableAINUD.Name = "MaxRecruitableAINUD";
             MaxRecruitableAINUD.Size = new Size(124, 23);
             MaxRecruitableAINUD.TabIndex = 208;
@@ -345,7 +345,7 @@
             MemeLevelNUD.Location = new Point(224, 169);
             MemeLevelNUD.Margin = new Padding(4, 3, 4, 3);
             MemeLevelNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            MemeLevelNUD.BorderStyle = BorderStyle.FixedSingle;
+            MemeLevelNUD.BorderStyle = BorderStyle.None;
             MemeLevelNUD.Name = "MemeLevelNUD";
             MemeLevelNUD.Size = new Size(124, 23);
             MemeLevelNUD.TabIndex = 206;
@@ -424,7 +424,7 @@
             DamageReceivedMultiplierNUD.Location = new Point(567, 84);
             DamageReceivedMultiplierNUD.Margin = new Padding(4, 3, 4, 3);
             DamageReceivedMultiplierNUD.Maximum = new decimal(new int[] { 200000, 0, 0, 0 });
-            DamageReceivedMultiplierNUD.BorderStyle = BorderStyle.FixedSingle;
+            DamageReceivedMultiplierNUD.BorderStyle = BorderStyle.None;
             DamageReceivedMultiplierNUD.Name = "DamageReceivedMultiplierNUD";
             DamageReceivedMultiplierNUD.Size = new Size(124, 23);
             DamageReceivedMultiplierNUD.TabIndex = 200;
@@ -452,7 +452,7 @@
             NoiseInvestigationDistanceLimitNUD.Margin = new Padding(4, 3, 4, 3);
             NoiseInvestigationDistanceLimitNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             NoiseInvestigationDistanceLimitNUD.Minimum = new decimal(new int[] { 2, 0, 0, int.MinValue });
-            NoiseInvestigationDistanceLimitNUD.BorderStyle = BorderStyle.FixedSingle;
+            NoiseInvestigationDistanceLimitNUD.BorderStyle = BorderStyle.None;
             NoiseInvestigationDistanceLimitNUD.Name = "NoiseInvestigationDistanceLimitNUD";
             NoiseInvestigationDistanceLimitNUD.Size = new Size(124, 23);
             NoiseInvestigationDistanceLimitNUD.TabIndex = 199;
@@ -492,7 +492,7 @@
             SniperProneDistanceThresholdNUD.Location = new Point(224, 140);
             SniperProneDistanceThresholdNUD.Margin = new Padding(4, 3, 4, 3);
             SniperProneDistanceThresholdNUD.Maximum = new decimal(new int[] { 200000, 0, 0, 0 });
-            SniperProneDistanceThresholdNUD.BorderStyle = BorderStyle.FixedSingle;
+            SniperProneDistanceThresholdNUD.BorderStyle = BorderStyle.None;
             SniperProneDistanceThresholdNUD.Name = "SniperProneDistanceThresholdNUD";
             SniperProneDistanceThresholdNUD.Size = new Size(124, 23);
             SniperProneDistanceThresholdNUD.TabIndex = 140;
@@ -532,7 +532,7 @@
             DamageMultiplierNUD.Location = new Point(224, 82);
             DamageMultiplierNUD.Margin = new Padding(4, 3, 4, 3);
             DamageMultiplierNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
-            DamageMultiplierNUD.BorderStyle = BorderStyle.FixedSingle;
+            DamageMultiplierNUD.BorderStyle = BorderStyle.None;
             DamageMultiplierNUD.Name = "DamageMultiplierNUD";
             DamageMultiplierNUD.Size = new Size(124, 23);
             DamageMultiplierNUD.TabIndex = 137;
@@ -559,7 +559,7 @@
             ThreatDistanceLimitNUD.Location = new Point(224, 52);
             ThreatDistanceLimitNUD.Margin = new Padding(4, 3, 4, 3);
             ThreatDistanceLimitNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
-            ThreatDistanceLimitNUD.BorderStyle = BorderStyle.FixedSingle;
+            ThreatDistanceLimitNUD.BorderStyle = BorderStyle.None;
             ThreatDistanceLimitNUD.Name = "ThreatDistanceLimitNUD";
             ThreatDistanceLimitNUD.Size = new Size(124, 23);
             ThreatDistanceLimitNUD.TabIndex = 135;
@@ -623,7 +623,7 @@
             AccuracyMaxNUD.Location = new Point(567, 22);
             AccuracyMaxNUD.Margin = new Padding(4, 3, 4, 3);
             AccuracyMaxNUD.Maximum = new decimal(new int[] { 1, 0, 0, 0 });
-            AccuracyMaxNUD.BorderStyle = BorderStyle.FixedSingle;
+            AccuracyMaxNUD.BorderStyle = BorderStyle.None;
             AccuracyMaxNUD.Name = "AccuracyMaxNUD";
             AccuracyMaxNUD.Size = new Size(124, 23);
             AccuracyMaxNUD.TabIndex = 126;
@@ -639,7 +639,7 @@
             AccuracyMinNUD.Location = new Point(224, 22);
             AccuracyMinNUD.Margin = new Padding(4, 3, 4, 3);
             AccuracyMinNUD.Maximum = new decimal(new int[] { 1, 0, 0, 0 });
-            AccuracyMinNUD.BorderStyle = BorderStyle.FixedSingle;
+            AccuracyMinNUD.BorderStyle = BorderStyle.None;
             AccuracyMinNUD.Name = "AccuracyMinNUD";
             AccuracyMinNUD.Size = new Size(124, 23);
             AccuracyMinNUD.TabIndex = 121;
@@ -665,7 +665,7 @@
             FormationScaleNUD.Location = new Point(567, 140);
             FormationScaleNUD.Margin = new Padding(4, 3, 4, 3);
             FormationScaleNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            FormationScaleNUD.BorderStyle = BorderStyle.FixedSingle;
+            FormationScaleNUD.BorderStyle = BorderStyle.None;
             FormationScaleNUD.Name = "FormationScaleNUD";
             FormationScaleNUD.Size = new Size(124, 23);
             FormationScaleNUD.TabIndex = 123;

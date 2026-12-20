@@ -162,7 +162,7 @@
             MaxCodeLocksOnItemsPerTerritoryTNUD.Margin = new Padding(4, 3, 4, 3);
             MaxCodeLocksOnItemsPerTerritoryTNUD.Maximum = new decimal(new int[] { 99999999, 0, 0, 0 });
             MaxCodeLocksOnItemsPerTerritoryTNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            MaxCodeLocksOnItemsPerTerritoryTNUD.BorderStyle = BorderStyle.FixedSingle;
+            MaxCodeLocksOnItemsPerTerritoryTNUD.BorderStyle = BorderStyle.None;
             MaxCodeLocksOnItemsPerTerritoryTNUD.Name = "MaxCodeLocksOnItemsPerTerritoryTNUD";
             MaxCodeLocksOnItemsPerTerritoryTNUD.Size = new Size(151, 23);
             MaxCodeLocksOnItemsPerTerritoryTNUD.TabIndex = 45;
@@ -188,7 +188,7 @@
             MaxCodeLocksOnBBPerTerritoryTNUD.Margin = new Padding(4, 3, 4, 3);
             MaxCodeLocksOnBBPerTerritoryTNUD.Maximum = new decimal(new int[] { 1410065407, 2, 0, 0 });
             MaxCodeLocksOnBBPerTerritoryTNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            MaxCodeLocksOnBBPerTerritoryTNUD.BorderStyle = BorderStyle.FixedSingle;
+            MaxCodeLocksOnBBPerTerritoryTNUD.BorderStyle = BorderStyle.None;
             MaxCodeLocksOnBBPerTerritoryTNUD.Name = "MaxCodeLocksOnBBPerTerritoryTNUD";
             MaxCodeLocksOnBBPerTerritoryTNUD.Size = new Size(151, 23);
             MaxCodeLocksOnBBPerTerritoryTNUD.TabIndex = 43;
@@ -224,7 +224,7 @@
             TerritoryInviteCooldownNUD.ForeColor = Color.FromArgb(230, 230, 230);
             TerritoryInviteCooldownNUD.Location = new Point(269, 263);
             TerritoryInviteCooldownNUD.Margin = new Padding(4, 3, 4, 3);
-            TerritoryInviteCooldownNUD.BorderStyle = BorderStyle.FixedSingle;
+            TerritoryInviteCooldownNUD.BorderStyle = BorderStyle.None;
             TerritoryInviteCooldownNUD.Name = "TerritoryInviteCooldownNUD";
             TerritoryInviteCooldownNUD.Size = new Size(151, 23);
             TerritoryInviteCooldownNUD.TabIndex = 9;
@@ -262,7 +262,7 @@
             TerritoryInviteAcceptRadiusTNUD.Location = new Point(269, 203);
             TerritoryInviteAcceptRadiusTNUD.Margin = new Padding(4, 3, 4, 3);
             TerritoryInviteAcceptRadiusTNUD.Maximum = new decimal(new int[] { 1000, 0, 0, 0 });
-            TerritoryInviteAcceptRadiusTNUD.BorderStyle = BorderStyle.FixedSingle;
+            TerritoryInviteAcceptRadiusTNUD.BorderStyle = BorderStyle.None;
             TerritoryInviteAcceptRadiusTNUD.Name = "TerritoryInviteAcceptRadiusTNUD";
             TerritoryInviteAcceptRadiusTNUD.Size = new Size(151, 23);
             TerritoryInviteAcceptRadiusTNUD.TabIndex = 7;
@@ -288,7 +288,7 @@
             TerritorySizeTNUD.Location = new Point(269, 83);
             TerritorySizeTNUD.Margin = new Padding(4, 3, 4, 3);
             TerritorySizeTNUD.Maximum = new decimal(new int[] { 1000, 0, 0, 0 });
-            TerritorySizeTNUD.BorderStyle = BorderStyle.FixedSingle;
+            TerritorySizeTNUD.BorderStyle = BorderStyle.None;
             TerritorySizeTNUD.Name = "TerritorySizeTNUD";
             TerritorySizeTNUD.Size = new Size(151, 23);
             TerritorySizeTNUD.TabIndex = 3;
@@ -312,7 +312,7 @@
             MaxTerritoryPerPlayerTNUD.ForeColor = Color.FromArgb(230, 230, 230);
             MaxTerritoryPerPlayerTNUD.Location = new Point(269, 173);
             MaxTerritoryPerPlayerTNUD.Margin = new Padding(4, 3, 4, 3);
-            MaxTerritoryPerPlayerTNUD.BorderStyle = BorderStyle.FixedSingle;
+            MaxTerritoryPerPlayerTNUD.BorderStyle = BorderStyle.None;
             MaxTerritoryPerPlayerTNUD.Name = "MaxTerritoryPerPlayerTNUD";
             MaxTerritoryPerPlayerTNUD.Size = new Size(151, 23);
             MaxTerritoryPerPlayerTNUD.TabIndex = 6;
@@ -336,7 +336,7 @@
             MaxMembersInTerritoryTNUD.ForeColor = Color.FromArgb(230, 230, 230);
             MaxMembersInTerritoryTNUD.Location = new Point(269, 143);
             MaxMembersInTerritoryTNUD.Margin = new Padding(4, 3, 4, 3);
-            MaxMembersInTerritoryTNUD.BorderStyle = BorderStyle.FixedSingle;
+            MaxMembersInTerritoryTNUD.BorderStyle = BorderStyle.None;
             MaxMembersInTerritoryTNUD.Name = "MaxMembersInTerritoryTNUD";
             MaxMembersInTerritoryTNUD.Size = new Size(151, 23);
             MaxMembersInTerritoryTNUD.TabIndex = 5;
@@ -362,7 +362,7 @@
             TerritoryPerimeterSizeTNUD.Location = new Point(269, 113);
             TerritoryPerimeterSizeTNUD.Margin = new Padding(4, 3, 4, 3);
             TerritoryPerimeterSizeTNUD.Maximum = new decimal(new int[] { 1000, 0, 0, 0 });
-            TerritoryPerimeterSizeTNUD.BorderStyle = BorderStyle.FixedSingle;
+            TerritoryPerimeterSizeTNUD.BorderStyle = BorderStyle.None;
             TerritoryPerimeterSizeTNUD.Name = "TerritoryPerimeterSizeTNUD";
             TerritoryPerimeterSizeTNUD.Size = new Size(151, 23);
             TerritoryPerimeterSizeTNUD.TabIndex = 4;

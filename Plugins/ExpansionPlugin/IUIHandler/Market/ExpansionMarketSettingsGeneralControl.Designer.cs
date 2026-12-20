@@ -159,7 +159,7 @@
             MaxdepositUpDown.Location = new Point(239, 83);
             MaxdepositUpDown.Margin = new Padding(4, 3, 4, 3);
             MaxdepositUpDown.Maximum = new decimal(new int[] { -727379969, 232, 0, 0 });
-            MaxdepositUpDown.BorderStyle = BorderStyle.FixedSingle;
+            MaxdepositUpDown.BorderStyle = BorderStyle.None;
             MaxdepositUpDown.Name = "MaxdepositUpDown";
             MaxdepositUpDown.Size = new Size(191, 23);
             MaxdepositUpDown.TabIndex = 2;
@@ -183,7 +183,7 @@
             DefaultDepositUpDown.Location = new Point(239, 113);
             DefaultDepositUpDown.Margin = new Padding(4, 3, 4, 3);
             DefaultDepositUpDown.Maximum = new decimal(new int[] { -727379969, 232, 0, 0 });
-            DefaultDepositUpDown.BorderStyle = BorderStyle.FixedSingle;
+            DefaultDepositUpDown.BorderStyle = BorderStyle.None;
             DefaultDepositUpDown.Name = "DefaultDepositUpDown";
             DefaultDepositUpDown.Size = new Size(191, 23);
             DefaultDepositUpDown.TabIndex = 3;
@@ -229,7 +229,7 @@
             MaxPartyDepositMoneyUpDown.Location = new Point(239, 203);
             MaxPartyDepositMoneyUpDown.Margin = new Padding(4, 3, 4, 3);
             MaxPartyDepositMoneyUpDown.Maximum = new decimal(new int[] { -727379969, 232, 0, 0 });
-            MaxPartyDepositMoneyUpDown.BorderStyle = BorderStyle.FixedSingle;
+            MaxPartyDepositMoneyUpDown.BorderStyle = BorderStyle.None;
             MaxPartyDepositMoneyUpDown.Name = "MaxPartyDepositMoneyUpDown";
             MaxPartyDepositMoneyUpDown.Size = new Size(191, 23);
             MaxPartyDepositMoneyUpDown.TabIndex = 6;
@@ -267,7 +267,7 @@
             SellPricePercentNUD.Margin = new Padding(4, 3, 4, 3);
             SellPricePercentNUD.Maximum = new decimal(new int[] { 200, 0, 0, 0 });
             SellPricePercentNUD.Minimum = new decimal(new int[] { 200, 0, 0, int.MinValue });
-            SellPricePercentNUD.BorderStyle = BorderStyle.FixedSingle;
+            SellPricePercentNUD.BorderStyle = BorderStyle.None;
             SellPricePercentNUD.Name = "SellPricePercentNUD";
             SellPricePercentNUD.Size = new Size(191, 23);
             SellPricePercentNUD.TabIndex = 7;
@@ -291,7 +291,7 @@
             NetworkBatchSizeNUD.Location = new Point(239, 293);
             NetworkBatchSizeNUD.Margin = new Padding(4, 3, 4, 3);
             NetworkBatchSizeNUD.Maximum = new decimal(new int[] { -727379969, 232, 0, 0 });
-            NetworkBatchSizeNUD.BorderStyle = BorderStyle.FixedSingle;
+            NetworkBatchSizeNUD.BorderStyle = BorderStyle.None;
             NetworkBatchSizeNUD.Name = "NetworkBatchSizeNUD";
             NetworkBatchSizeNUD.Size = new Size(191, 23);
             NetworkBatchSizeNUD.TabIndex = 9;
@@ -316,7 +316,7 @@
             MaxVehicleDistanceToTraderNUD.Location = new Point(239, 323);
             MaxVehicleDistanceToTraderNUD.Margin = new Padding(4, 3, 4, 3);
             MaxVehicleDistanceToTraderNUD.Maximum = new decimal(new int[] { -727379969, 232, 0, 0 });
-            MaxVehicleDistanceToTraderNUD.BorderStyle = BorderStyle.FixedSingle;
+            MaxVehicleDistanceToTraderNUD.BorderStyle = BorderStyle.None;
             MaxVehicleDistanceToTraderNUD.Name = "MaxVehicleDistanceToTraderNUD";
             MaxVehicleDistanceToTraderNUD.Size = new Size(191, 23);
             MaxVehicleDistanceToTraderNUD.TabIndex = 10;
@@ -341,7 +341,7 @@
             MaxLargeVehicleDistanceToTraderNUD.Location = new Point(239, 353);
             MaxLargeVehicleDistanceToTraderNUD.Margin = new Padding(4, 3, 4, 3);
             MaxLargeVehicleDistanceToTraderNUD.Maximum = new decimal(new int[] { -727379969, 232, 0, 0 });
-            MaxLargeVehicleDistanceToTraderNUD.BorderStyle = BorderStyle.FixedSingle;
+            MaxLargeVehicleDistanceToTraderNUD.BorderStyle = BorderStyle.None;
             MaxLargeVehicleDistanceToTraderNUD.Name = "MaxLargeVehicleDistanceToTraderNUD";
             MaxLargeVehicleDistanceToTraderNUD.Size = new Size(191, 23);
             MaxLargeVehicleDistanceToTraderNUD.TabIndex = 11;
@@ -366,7 +366,7 @@
             MaxSZVehicleParkingTimeNUD.Location = new Point(239, 383);
             MaxSZVehicleParkingTimeNUD.Margin = new Padding(4, 3, 4, 3);
             MaxSZVehicleParkingTimeNUD.Maximum = new decimal(new int[] { -727379969, 232, 0, 0 });
-            MaxSZVehicleParkingTimeNUD.BorderStyle = BorderStyle.FixedSingle;
+            MaxSZVehicleParkingTimeNUD.BorderStyle = BorderStyle.None;
             MaxSZVehicleParkingTimeNUD.Name = "MaxSZVehicleParkingTimeNUD";
             MaxSZVehicleParkingTimeNUD.Size = new Size(191, 23);
             MaxSZVehicleParkingTimeNUD.TabIndex = 12;
@@ -390,7 +390,7 @@
             SZVehicleParkingTicketFineNUD.Location = new Point(239, 413);
             SZVehicleParkingTicketFineNUD.Margin = new Padding(4, 3, 4, 3);
             SZVehicleParkingTicketFineNUD.Maximum = new decimal(new int[] { -727379969, 232, 0, 0 });
-            SZVehicleParkingTicketFineNUD.BorderStyle = BorderStyle.FixedSingle;
+            SZVehicleParkingTicketFineNUD.BorderStyle = BorderStyle.None;
             SZVehicleParkingTicketFineNUD.Name = "SZVehicleParkingTicketFineNUD";
             SZVehicleParkingTicketFineNUD.Size = new Size(191, 23);
             SZVehicleParkingTicketFineNUD.TabIndex = 13;

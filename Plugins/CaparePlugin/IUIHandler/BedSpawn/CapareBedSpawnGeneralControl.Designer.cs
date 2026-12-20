@@ -116,7 +116,7 @@
             NumberOfBedspawnAllowedNUD.Margin = new Padding(4, 3, 4, 3);
             NumberOfBedspawnAllowedNUD.Maximum = new decimal(new int[] { 1000, 0, 0, 0 });
             NumberOfBedspawnAllowedNUD.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
-            NumberOfBedspawnAllowedNUD.BorderStyle = BorderStyle.FixedSingle;
+            NumberOfBedspawnAllowedNUD.BorderStyle = BorderStyle.None;
             NumberOfBedspawnAllowedNUD.Name = "NumberOfBedspawnAllowedNUD";
             NumberOfBedspawnAllowedNUD.Size = new Size(230, 23);
             NumberOfBedspawnAllowedNUD.TabIndex = 1;
@@ -162,7 +162,7 @@
             SpawnHeightOffsetNUD.Location = new Point(190, 83);
             SpawnHeightOffsetNUD.Margin = new Padding(4, 3, 4, 3);
             SpawnHeightOffsetNUD.Maximum = new decimal(new int[] { 10, 0, 0, 0 });
-            SpawnHeightOffsetNUD.BorderStyle = BorderStyle.FixedSingle;
+            SpawnHeightOffsetNUD.BorderStyle = BorderStyle.None;
             SpawnHeightOffsetNUD.Name = "SpawnHeightOffsetNUD";
             SpawnHeightOffsetNUD.Size = new Size(230, 23);
             SpawnHeightOffsetNUD.TabIndex = 5;
@@ -186,7 +186,7 @@
             BedLifetimeSecondsNUD.Location = new Point(190, 112);
             BedLifetimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             BedLifetimeSecondsNUD.Maximum = new decimal(new int[] { 100000000, 0, 0, 0 });
-            BedLifetimeSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
+            BedLifetimeSecondsNUD.BorderStyle = BorderStyle.None;
             BedLifetimeSecondsNUD.Name = "BedLifetimeSecondsNUD";
             BedLifetimeSecondsNUD.Size = new Size(230, 23);
             BedLifetimeSecondsNUD.TabIndex = 7;
@@ -286,7 +286,7 @@
             DestroyTimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             DestroyTimeSecondsNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             DestroyTimeSecondsNUD.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
-            DestroyTimeSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
+            DestroyTimeSecondsNUD.BorderStyle = BorderStyle.None;
             DestroyTimeSecondsNUD.Name = "DestroyTimeSecondsNUD";
             DestroyTimeSecondsNUD.Size = new Size(230, 23);
             DestroyTimeSecondsNUD.TabIndex = 15;
@@ -356,7 +356,7 @@
             SpawnSelectTimeoutSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             SpawnSelectTimeoutSecondsNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             SpawnSelectTimeoutSecondsNUD.Minimum = new decimal(new int[] { 10, 0, 0, 0 });
-            SpawnSelectTimeoutSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
+            SpawnSelectTimeoutSecondsNUD.BorderStyle = BorderStyle.None;
             SpawnSelectTimeoutSecondsNUD.Name = "SpawnSelectTimeoutSecondsNUD";
             SpawnSelectTimeoutSecondsNUD.Size = new Size(230, 23);
             SpawnSelectTimeoutSecondsNUD.TabIndex = 19;
@@ -380,7 +380,7 @@
             BedRespawnCooldownSecondsNUD.Location = new Point(190, 83);
             BedRespawnCooldownSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             BedRespawnCooldownSecondsNUD.Maximum = new decimal(new int[] { 100000000, 0, 0, 0 });
-            BedRespawnCooldownSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
+            BedRespawnCooldownSecondsNUD.BorderStyle = BorderStyle.None;
             BedRespawnCooldownSecondsNUD.Name = "BedRespawnCooldownSecondsNUD";
             BedRespawnCooldownSecondsNUD.Size = new Size(230, 23);
             BedRespawnCooldownSecondsNUD.TabIndex = 21;
@@ -426,7 +426,7 @@
             HoldXNUD.Margin = new Padding(4, 3, 4, 3);
             HoldXNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             HoldXNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
-            HoldXNUD.BorderStyle = BorderStyle.FixedSingle;
+            HoldXNUD.BorderStyle = BorderStyle.None;
             HoldXNUD.Name = "HoldXNUD";
             HoldXNUD.Size = new Size(230, 23);
             HoldXNUD.TabIndex = 25;
@@ -452,7 +452,7 @@
             HoldYNUD.Margin = new Padding(4, 3, 4, 3);
             HoldYNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             HoldYNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
-            HoldYNUD.BorderStyle = BorderStyle.FixedSingle;
+            HoldYNUD.BorderStyle = BorderStyle.None;
             HoldYNUD.Name = "HoldYNUD";
             HoldYNUD.Size = new Size(230, 23);
             HoldYNUD.TabIndex = 27;
@@ -478,7 +478,7 @@
             HoldZNUD.Margin = new Padding(4, 3, 4, 3);
             HoldZNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             HoldZNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
-            HoldZNUD.BorderStyle = BorderStyle.FixedSingle;
+            HoldZNUD.BorderStyle = BorderStyle.None;
             HoldZNUD.Name = "HoldZNUD";
             HoldZNUD.Size = new Size(230, 23);
             HoldZNUD.TabIndex = 29;

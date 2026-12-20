@@ -62,7 +62,7 @@
             DamageMaxNUD.Location = new Point(186, 25);
             DamageMaxNUD.Margin = new Padding(4, 3, 4, 3);
             DamageMaxNUD.Maximum = new decimal(new int[] { 1, 0, 0, 0 });
-            DamageMaxNUD.BorderStyle = BorderStyle.FixedSingle;
+            DamageMaxNUD.BorderStyle = BorderStyle.None;
             DamageMaxNUD.Name = "DamageMaxNUD";
             DamageMaxNUD.Size = new Size(79, 23);
             DamageMaxNUD.TabIndex = 8;
@@ -100,7 +100,7 @@
             DamageMinNUD.Location = new Point(59, 25);
             DamageMinNUD.Margin = new Padding(4, 3, 4, 3);
             DamageMinNUD.Maximum = new decimal(new int[] { 1, 0, 0, 0 });
-            DamageMinNUD.BorderStyle = BorderStyle.FixedSingle;
+            DamageMinNUD.BorderStyle = BorderStyle.None;
             DamageMinNUD.Name = "DamageMinNUD";
             DamageMinNUD.Size = new Size(79, 23);
             DamageMinNUD.TabIndex = 6;

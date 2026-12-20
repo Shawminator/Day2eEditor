@@ -118,7 +118,7 @@
             InviteCooldownNUD.Location = new Point(296, 232);
             InviteCooldownNUD.Margin = new Padding(4, 3, 4, 3);
             InviteCooldownNUD.Maximum = new decimal(new int[] { 4000000, 0, 0, 0 });
-            InviteCooldownNUD.BorderStyle = BorderStyle.FixedSingle;
+            InviteCooldownNUD.BorderStyle = BorderStyle.None;
             InviteCooldownNUD.Name = "InviteCooldownNUD";
             InviteCooldownNUD.Size = new Size(126, 23);
             InviteCooldownNUD.TabIndex = 17;
@@ -220,7 +220,7 @@
             MaxMembersInPartyNUD.ForeColor = Color.FromArgb(230, 230, 230);
             MaxMembersInPartyNUD.Location = new Point(9, 45);
             MaxMembersInPartyNUD.Margin = new Padding(4, 3, 4, 3);
-            MaxMembersInPartyNUD.BorderStyle = BorderStyle.FixedSingle;
+            MaxMembersInPartyNUD.BorderStyle = BorderStyle.None;
             MaxMembersInPartyNUD.Name = "MaxMembersInPartyNUD";
             MaxMembersInPartyNUD.Size = new Size(76, 23);
             MaxMembersInPartyNUD.TabIndex = 1;

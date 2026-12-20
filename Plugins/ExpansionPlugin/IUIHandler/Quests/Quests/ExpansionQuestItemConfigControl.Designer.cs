@@ -76,7 +76,7 @@
             QuestQuestItemsAmountNUD.Location = new Point(103, 53);
             QuestQuestItemsAmountNUD.Margin = new Padding(4, 3, 4, 3);
             QuestQuestItemsAmountNUD.Maximum = new decimal(new int[] { 1000000000, 0, 0, 0 });
-            QuestQuestItemsAmountNUD.BorderStyle = BorderStyle.FixedSingle;
+            QuestQuestItemsAmountNUD.BorderStyle = BorderStyle.None;
             QuestQuestItemsAmountNUD.Name = "QuestQuestItemsAmountNUD";
             QuestQuestItemsAmountNUD.Size = new Size(140, 23);
             QuestQuestItemsAmountNUD.TabIndex = 111;

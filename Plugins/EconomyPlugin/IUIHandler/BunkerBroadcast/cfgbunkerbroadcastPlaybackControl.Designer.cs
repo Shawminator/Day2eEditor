@@ -98,7 +98,7 @@
             dotDurationNUD.Margin = new Padding(4, 3, 4, 3);
             dotDurationNUD.Maximum = new decimal(new int[] { 5, 0, 0, 0 });
             dotDurationNUD.Minimum = new decimal(new int[] { 1, 0, 0, 65536 });
-            dotDurationNUD.BorderStyle = BorderStyle.FixedSingle;
+            dotDurationNUD.BorderStyle = BorderStyle.None;
             dotDurationNUD.Name = "dotDurationNUD";
             dotDurationNUD.Size = new Size(113, 23);
             dotDurationNUD.TabIndex = 2;
@@ -125,7 +125,7 @@
             dashDurationNUD.Margin = new Padding(4, 3, 4, 3);
             dashDurationNUD.Maximum = new decimal(new int[] { 5, 0, 0, 0 });
             dashDurationNUD.Minimum = new decimal(new int[] { 1, 0, 0, 65536 });
-            dashDurationNUD.BorderStyle = BorderStyle.FixedSingle;
+            dashDurationNUD.BorderStyle = BorderStyle.None;
             dashDurationNUD.Name = "dashDurationNUD";
             dashDurationNUD.Size = new Size(113, 23);
             dashDurationNUD.TabIndex = 4;
@@ -152,7 +152,7 @@
             symbolGapDurationNUD.Margin = new Padding(4, 3, 4, 3);
             symbolGapDurationNUD.Maximum = new decimal(new int[] { 5, 0, 0, 0 });
             symbolGapDurationNUD.Minimum = new decimal(new int[] { 1, 0, 0, 65536 });
-            symbolGapDurationNUD.BorderStyle = BorderStyle.FixedSingle;
+            symbolGapDurationNUD.BorderStyle = BorderStyle.None;
             symbolGapDurationNUD.Name = "symbolGapDurationNUD";
             symbolGapDurationNUD.Size = new Size(113, 23);
             symbolGapDurationNUD.TabIndex = 6;
@@ -179,7 +179,7 @@
             wordGapDurationNUD.Margin = new Padding(4, 3, 4, 3);
             wordGapDurationNUD.Maximum = new decimal(new int[] { 5, 0, 0, 0 });
             wordGapDurationNUD.Minimum = new decimal(new int[] { 1, 0, 0, 65536 });
-            wordGapDurationNUD.BorderStyle = BorderStyle.FixedSingle;
+            wordGapDurationNUD.BorderStyle = BorderStyle.None;
             wordGapDurationNUD.Name = "wordGapDurationNUD";
             wordGapDurationNUD.Size = new Size(113, 23);
             wordGapDurationNUD.TabIndex = 8;
@@ -206,7 +206,7 @@
             pauseBetweenBunkersNUD.Margin = new Padding(4, 3, 4, 3);
             pauseBetweenBunkersNUD.Maximum = new decimal(new int[] { 10, 0, 0, 0 });
             pauseBetweenBunkersNUD.Minimum = new decimal(new int[] { 5, 0, 0, 65536 });
-            pauseBetweenBunkersNUD.BorderStyle = BorderStyle.FixedSingle;
+            pauseBetweenBunkersNUD.BorderStyle = BorderStyle.None;
             pauseBetweenBunkersNUD.Name = "pauseBetweenBunkersNUD";
             pauseBetweenBunkersNUD.Size = new Size(113, 23);
             pauseBetweenBunkersNUD.TabIndex = 10;
@@ -230,7 +230,7 @@
             messageRepetitionsNUD.Location = new Point(271, 173);
             messageRepetitionsNUD.Margin = new Padding(4, 3, 4, 3);
             messageRepetitionsNUD.Maximum = new decimal(new int[] { 5, 0, 0, 0 });
-            messageRepetitionsNUD.BorderStyle = BorderStyle.FixedSingle;
+            messageRepetitionsNUD.BorderStyle = BorderStyle.None;
             messageRepetitionsNUD.Name = "messageRepetitionsNUD";
             messageRepetitionsNUD.Size = new Size(113, 23);
             messageRepetitionsNUD.TabIndex = 12;
@@ -254,7 +254,7 @@
             bunkerRepetitionsNUD.Location = new Point(271, 203);
             bunkerRepetitionsNUD.Margin = new Padding(4, 3, 4, 3);
             bunkerRepetitionsNUD.Maximum = new decimal(new int[] { 3, 0, 0, 0 });
-            bunkerRepetitionsNUD.BorderStyle = BorderStyle.FixedSingle;
+            bunkerRepetitionsNUD.BorderStyle = BorderStyle.None;
             bunkerRepetitionsNUD.Name = "bunkerRepetitionsNUD";
             bunkerRepetitionsNUD.Size = new Size(113, 23);
             bunkerRepetitionsNUD.TabIndex = 14;

@@ -201,7 +201,7 @@
             ReputationNUD.Location = new Point(135, 347);
             ReputationNUD.Margin = new Padding(4, 3, 4, 3);
             ReputationNUD.Maximum = new decimal(new int[] { int.MaxValue, 0, 0, 0 });
-            ReputationNUD.BorderStyle = BorderStyle.FixedSingle;
+            ReputationNUD.BorderStyle = BorderStyle.None;
             ReputationNUD.Name = "ReputationNUD";
             ReputationNUD.Size = new Size(160, 23);
             ReputationNUD.TabIndex = 54;
@@ -248,7 +248,7 @@
             StorageIDNUD.Location = new Point(135, 53);
             StorageIDNUD.Margin = new Padding(4, 3, 4, 3);
             StorageIDNUD.Maximum = new decimal(new int[] { 500, 0, 0, 0 });
-            StorageIDNUD.BorderStyle = BorderStyle.FixedSingle;
+            StorageIDNUD.BorderStyle = BorderStyle.None;
             StorageIDNUD.Name = "StorageIDNUD";
             StorageIDNUD.ReadOnly = true;
             StorageIDNUD.Size = new Size(159, 23);

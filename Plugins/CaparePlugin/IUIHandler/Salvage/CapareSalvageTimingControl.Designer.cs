@@ -88,7 +88,7 @@
             BaseSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             BaseSecondsNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             BaseSecondsNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
-            BaseSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
+            BaseSecondsNUD.BorderStyle = BorderStyle.None;
             BaseSecondsNUD.Name = "BaseSecondsNUD";
             BaseSecondsNUD.Size = new Size(230, 23);
             BaseSecondsNUD.TabIndex = 1;
@@ -115,7 +115,7 @@
             SecondsPerScrapNUD.Margin = new Padding(4, 3, 4, 3);
             SecondsPerScrapNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             SecondsPerScrapNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
-            SecondsPerScrapNUD.BorderStyle = BorderStyle.FixedSingle;
+            SecondsPerScrapNUD.BorderStyle = BorderStyle.None;
             SecondsPerScrapNUD.Name = "SecondsPerScrapNUD";
             SecondsPerScrapNUD.Size = new Size(230, 23);
             SecondsPerScrapNUD.TabIndex = 3;
@@ -142,7 +142,7 @@
             SecondsPerKgNUD.Margin = new Padding(4, 3, 4, 3);
             SecondsPerKgNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             SecondsPerKgNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
-            SecondsPerKgNUD.BorderStyle = BorderStyle.FixedSingle;
+            SecondsPerKgNUD.BorderStyle = BorderStyle.None;
             SecondsPerKgNUD.Name = "SecondsPerKgNUD";
             SecondsPerKgNUD.Size = new Size(230, 23);
             SecondsPerKgNUD.TabIndex = 5;
@@ -169,7 +169,7 @@
             MinSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             MinSecondsNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             MinSecondsNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
-            MinSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
+            MinSecondsNUD.BorderStyle = BorderStyle.None;
             MinSecondsNUD.Name = "MinSecondsNUD";
             MinSecondsNUD.Size = new Size(230, 23);
             MinSecondsNUD.TabIndex = 7;
@@ -196,7 +196,7 @@
             MaxSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             MaxSecondsNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             MaxSecondsNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
-            MaxSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
+            MaxSecondsNUD.BorderStyle = BorderStyle.None;
             MaxSecondsNUD.Name = "MaxSecondsNUD";
             MaxSecondsNUD.Size = new Size(230, 23);
             MaxSecondsNUD.TabIndex = 9;

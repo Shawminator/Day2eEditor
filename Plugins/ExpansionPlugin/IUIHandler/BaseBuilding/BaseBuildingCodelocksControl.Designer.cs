@@ -102,7 +102,7 @@
             DamageWhenEnterWrongCodeLockNUD.ForeColor = Color.FromArgb(230, 230, 230);
             DamageWhenEnterWrongCodeLockNUD.Location = new Point(18, 162);
             DamageWhenEnterWrongCodeLockNUD.Margin = new Padding(4, 3, 4, 3);
-            DamageWhenEnterWrongCodeLockNUD.BorderStyle = BorderStyle.FixedSingle;
+            DamageWhenEnterWrongCodeLockNUD.BorderStyle = BorderStyle.None;
             DamageWhenEnterWrongCodeLockNUD.Name = "DamageWhenEnterWrongCodeLockNUD";
             DamageWhenEnterWrongCodeLockNUD.Size = new Size(86, 23);
             DamageWhenEnterWrongCodeLockNUD.TabIndex = 4;
@@ -126,7 +126,7 @@
             CodeLockLengthNUD.Location = new Point(18, 105);
             CodeLockLengthNUD.Margin = new Padding(4, 3, 4, 3);
             CodeLockLengthNUD.Maximum = new decimal(new int[] { 10, 0, 0, 0 });
-            CodeLockLengthNUD.BorderStyle = BorderStyle.FixedSingle;
+            CodeLockLengthNUD.BorderStyle = BorderStyle.None;
             CodeLockLengthNUD.Name = "CodeLockLengthNUD";
             CodeLockLengthNUD.Size = new Size(86, 23);
             CodeLockLengthNUD.TabIndex = 2;

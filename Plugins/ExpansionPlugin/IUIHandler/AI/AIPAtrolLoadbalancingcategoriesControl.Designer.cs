@@ -67,7 +67,7 @@
             MaxPatrolsLBCNUD.Margin = new Padding(4, 3, 4, 3);
             MaxPatrolsLBCNUD.Maximum = new decimal(new int[] { 255, 0, 0, 0 });
             MaxPatrolsLBCNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            MaxPatrolsLBCNUD.BorderStyle = BorderStyle.FixedSingle;
+            MaxPatrolsLBCNUD.BorderStyle = BorderStyle.None;
             MaxPatrolsLBCNUD.Name = "MaxPatrolsLBCNUD";
             MaxPatrolsLBCNUD.Size = new Size(139, 23);
             MaxPatrolsLBCNUD.TabIndex = 206;
@@ -94,7 +94,7 @@
             MaxPlayersLBCNUD.Margin = new Padding(4, 3, 4, 3);
             MaxPlayersLBCNUD.Maximum = new decimal(new int[] { 255, 0, 0, 0 });
             MaxPlayersLBCNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            MaxPlayersLBCNUD.BorderStyle = BorderStyle.FixedSingle;
+            MaxPlayersLBCNUD.BorderStyle = BorderStyle.None;
             MaxPlayersLBCNUD.Name = "MaxPlayersLBCNUD";
             MaxPlayersLBCNUD.Size = new Size(139, 23);
             MaxPlayersLBCNUD.TabIndex = 204;
@@ -120,7 +120,7 @@
             MinPlayersLBCNUD.Margin = new Padding(4, 3, 4, 3);
             MinPlayersLBCNUD.Maximum = new decimal(new int[] { 255, 0, 0, 0 });
             MinPlayersLBCNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            MinPlayersLBCNUD.BorderStyle = BorderStyle.FixedSingle;
+            MinPlayersLBCNUD.BorderStyle = BorderStyle.None;
             MinPlayersLBCNUD.Name = "MinPlayersLBCNUD";
             MinPlayersLBCNUD.Size = new Size(139, 23);
             MinPlayersLBCNUD.TabIndex = 202;

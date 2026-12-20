@@ -152,7 +152,7 @@
             PilotlessAutoHoverEngineStopDelaySecondsNUD.Location = new Point(285, 502);
             PilotlessAutoHoverEngineStopDelaySecondsNUD.Margin = new Padding(4, 3, 4, 3);
             PilotlessAutoHoverEngineStopDelaySecondsNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            PilotlessAutoHoverEngineStopDelaySecondsNUD.BorderStyle = BorderStyle.FixedSingle;
+            PilotlessAutoHoverEngineStopDelaySecondsNUD.BorderStyle = BorderStyle.None;
             PilotlessAutoHoverEngineStopDelaySecondsNUD.Name = "PilotlessAutoHoverEngineStopDelaySecondsNUD";
             PilotlessAutoHoverEngineStopDelaySecondsNUD.Size = new Size(148, 23);
             PilotlessAutoHoverEngineStopDelaySecondsNUD.TabIndex = 41;
@@ -179,7 +179,7 @@
             RoughLandingVerticalSpeedThresholdNUD.Location = new Point(285, 533);
             RoughLandingVerticalSpeedThresholdNUD.Margin = new Padding(4, 3, 4, 3);
             RoughLandingVerticalSpeedThresholdNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            RoughLandingVerticalSpeedThresholdNUD.BorderStyle = BorderStyle.FixedSingle;
+            RoughLandingVerticalSpeedThresholdNUD.BorderStyle = BorderStyle.None;
             RoughLandingVerticalSpeedThresholdNUD.Name = "RoughLandingVerticalSpeedThresholdNUD";
             RoughLandingVerticalSpeedThresholdNUD.Size = new Size(148, 23);
             RoughLandingVerticalSpeedThresholdNUD.TabIndex = 39;
@@ -316,7 +316,7 @@
             FuelConsumptionPercentNUD.Location = new Point(285, 653);
             FuelConsumptionPercentNUD.Margin = new Padding(4, 3, 4, 3);
             FuelConsumptionPercentNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            FuelConsumptionPercentNUD.BorderStyle = BorderStyle.FixedSingle;
+            FuelConsumptionPercentNUD.BorderStyle = BorderStyle.None;
             FuelConsumptionPercentNUD.Name = "FuelConsumptionPercentNUD";
             FuelConsumptionPercentNUD.Size = new Size(148, 23);
             FuelConsumptionPercentNUD.TabIndex = 27;
@@ -390,7 +390,7 @@
             CollisionDamageMinSpeedKmhNUD.Location = new Point(285, 323);
             CollisionDamageMinSpeedKmhNUD.Margin = new Padding(4, 3, 4, 3);
             CollisionDamageMinSpeedKmhNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            CollisionDamageMinSpeedKmhNUD.BorderStyle = BorderStyle.FixedSingle;
+            CollisionDamageMinSpeedKmhNUD.BorderStyle = BorderStyle.None;
             CollisionDamageMinSpeedKmhNUD.Name = "CollisionDamageMinSpeedKmhNUD";
             CollisionDamageMinSpeedKmhNUD.Size = new Size(148, 23);
             CollisionDamageMinSpeedKmhNUD.TabIndex = 14;
@@ -417,7 +417,7 @@
             DamagedEngineStartupChancePercentNUD.Location = new Point(285, 563);
             DamagedEngineStartupChancePercentNUD.Margin = new Padding(4, 3, 4, 3);
             DamagedEngineStartupChancePercentNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            DamagedEngineStartupChancePercentNUD.BorderStyle = BorderStyle.FixedSingle;
+            DamagedEngineStartupChancePercentNUD.BorderStyle = BorderStyle.None;
             DamagedEngineStartupChancePercentNUD.Name = "DamagedEngineStartupChancePercentNUD";
             DamagedEngineStartupChancePercentNUD.Size = new Size(148, 23);
             DamagedEngineStartupChancePercentNUD.TabIndex = 23;
@@ -444,7 +444,7 @@
             VehicleRoadKillDamageMultiplierNUD.Location = new Point(285, 263);
             VehicleRoadKillDamageMultiplierNUD.Margin = new Padding(4, 3, 4, 3);
             VehicleRoadKillDamageMultiplierNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            VehicleRoadKillDamageMultiplierNUD.BorderStyle = BorderStyle.FixedSingle;
+            VehicleRoadKillDamageMultiplierNUD.BorderStyle = BorderStyle.None;
             VehicleRoadKillDamageMultiplierNUD.Name = "VehicleRoadKillDamageMultiplierNUD";
             VehicleRoadKillDamageMultiplierNUD.Size = new Size(148, 23);
             VehicleRoadKillDamageMultiplierNUD.TabIndex = 11;
@@ -471,7 +471,7 @@
             DesyncInvulnerabilityTimeoutSecondsNUD.Location = new Point(285, 473);
             DesyncInvulnerabilityTimeoutSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             DesyncInvulnerabilityTimeoutSecondsNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            DesyncInvulnerabilityTimeoutSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
+            DesyncInvulnerabilityTimeoutSecondsNUD.BorderStyle = BorderStyle.None;
             DesyncInvulnerabilityTimeoutSecondsNUD.Name = "DesyncInvulnerabilityTimeoutSecondsNUD";
             DesyncInvulnerabilityTimeoutSecondsNUD.Size = new Size(148, 23);
             DesyncInvulnerabilityTimeoutSecondsNUD.TabIndex = 21;
@@ -674,7 +674,7 @@
             VehicleCrewDamageMultiplierNUD.Location = new Point(285, 203);
             VehicleCrewDamageMultiplierNUD.Margin = new Padding(4, 3, 4, 3);
             VehicleCrewDamageMultiplierNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            VehicleCrewDamageMultiplierNUD.BorderStyle = BorderStyle.FixedSingle;
+            VehicleCrewDamageMultiplierNUD.BorderStyle = BorderStyle.None;
             VehicleCrewDamageMultiplierNUD.Name = "VehicleCrewDamageMultiplierNUD";
             VehicleCrewDamageMultiplierNUD.Size = new Size(148, 23);
             VehicleCrewDamageMultiplierNUD.TabIndex = 7;
@@ -690,7 +690,7 @@
             VehicleSpeedDamageMultiplierNUD.Location = new Point(285, 233);
             VehicleSpeedDamageMultiplierNUD.Margin = new Padding(4, 3, 4, 3);
             VehicleSpeedDamageMultiplierNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            VehicleSpeedDamageMultiplierNUD.BorderStyle = BorderStyle.FixedSingle;
+            VehicleSpeedDamageMultiplierNUD.BorderStyle = BorderStyle.None;
             VehicleSpeedDamageMultiplierNUD.Name = "VehicleSpeedDamageMultiplierNUD";
             VehicleSpeedDamageMultiplierNUD.Size = new Size(148, 23);
             VehicleSpeedDamageMultiplierNUD.TabIndex = 9;

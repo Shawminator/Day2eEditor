@@ -208,7 +208,7 @@
             numericUpDown31.Location = new Point(133, 72);
             numericUpDown31.Margin = new Padding(4, 3, 4, 3);
             numericUpDown31.Minimum = new decimal(new int[] { 2, 0, 0, int.MinValue });
-            numericUpDown31.BorderStyle = BorderStyle.FixedSingle;
+            numericUpDown31.BorderStyle = BorderStyle.None;
             numericUpDown31.Name = "numericUpDown31";
             numericUpDown31.Size = new Size(173, 23);
             numericUpDown31.TabIndex = 220;
@@ -244,7 +244,7 @@
             numericUpDown33.Location = new Point(133, 129);
             numericUpDown33.Margin = new Padding(4, 3, 4, 3);
             numericUpDown33.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            numericUpDown33.BorderStyle = BorderStyle.FixedSingle;
+            numericUpDown33.BorderStyle = BorderStyle.None;
             numericUpDown33.Name = "numericUpDown33";
             numericUpDown33.Size = new Size(172, 23);
             numericUpDown33.TabIndex = 222;
@@ -293,7 +293,7 @@
             numericUpDown12.Location = new Point(133, 99);
             numericUpDown12.Margin = new Padding(4, 3, 4, 3);
             numericUpDown12.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            numericUpDown12.BorderStyle = BorderStyle.FixedSingle;
+            numericUpDown12.BorderStyle = BorderStyle.None;
             numericUpDown12.Name = "numericUpDown12";
             numericUpDown12.Size = new Size(173, 23);
             numericUpDown12.TabIndex = 218;

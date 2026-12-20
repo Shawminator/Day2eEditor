@@ -62,7 +62,7 @@
             LockComplexityNUD.Location = new Point(126, 53);
             LockComplexityNUD.Margin = new Padding(4, 3, 4, 3);
             LockComplexityNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            LockComplexityNUD.BorderStyle = BorderStyle.FixedSingle;
+            LockComplexityNUD.BorderStyle = BorderStyle.None;
             LockComplexityNUD.Name = "LockComplexityNUD";
             LockComplexityNUD.Size = new Size(112, 23);
             LockComplexityNUD.TabIndex = 6;

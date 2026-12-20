@@ -134,7 +134,7 @@
             RTendNUD.Margin = new Padding(4, 3, 4, 3);
             RTendNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             RTendNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            RTendNUD.BorderStyle = BorderStyle.FixedSingle;
+            RTendNUD.BorderStyle = BorderStyle.None;
             RTendNUD.Name = "RTendNUD";
             RTendNUD.Size = new Size(91, 23);
             RTendNUD.TabIndex = 73;
@@ -150,7 +150,7 @@
             RTmaxNUD.Margin = new Padding(4, 3, 4, 3);
             RTmaxNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             RTmaxNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            RTmaxNUD.BorderStyle = BorderStyle.FixedSingle;
+            RTmaxNUD.BorderStyle = BorderStyle.None;
             RTmaxNUD.Name = "RTmaxNUD";
             RTmaxNUD.Size = new Size(91, 23);
             RTmaxNUD.TabIndex = 72;
@@ -166,7 +166,7 @@
             RTminNUD.Margin = new Padding(4, 3, 4, 3);
             RTminNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             RTminNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            RTminNUD.BorderStyle = BorderStyle.FixedSingle;
+            RTminNUD.BorderStyle = BorderStyle.None;
             RTminNUD.Name = "RTminNUD";
             RTminNUD.Size = new Size(91, 23);
             RTminNUD.TabIndex = 71;
@@ -238,7 +238,7 @@
             RCLmaxNUD.Margin = new Padding(4, 3, 4, 3);
             RCLmaxNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             RCLmaxNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            RCLmaxNUD.BorderStyle = BorderStyle.FixedSingle;
+            RCLmaxNUD.BorderStyle = BorderStyle.None;
             RCLmaxNUD.Name = "RCLmaxNUD";
             RCLmaxNUD.Size = new Size(91, 23);
             RCLmaxNUD.TabIndex = 72;
@@ -255,7 +255,7 @@
             RCLminNUD.Margin = new Padding(4, 3, 4, 3);
             RCLminNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             RCLminNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            RCLminNUD.BorderStyle = BorderStyle.FixedSingle;
+            RCLminNUD.BorderStyle = BorderStyle.None;
             RCLminNUD.Name = "RCLminNUD";
             RCLminNUD.Size = new Size(91, 23);
             RCLminNUD.TabIndex = 71;
@@ -315,7 +315,7 @@
             RTLmaxNUD.Margin = new Padding(4, 3, 4, 3);
             RTLmaxNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             RTLmaxNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            RTLmaxNUD.BorderStyle = BorderStyle.FixedSingle;
+            RTLmaxNUD.BorderStyle = BorderStyle.None;
             RTLmaxNUD.Name = "RTLmaxNUD";
             RTLmaxNUD.Size = new Size(91, 23);
             RTLmaxNUD.TabIndex = 72;
@@ -330,7 +330,7 @@
             RTLminNUD.Margin = new Padding(4, 3, 4, 3);
             RTLminNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             RTLminNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            RTLminNUD.BorderStyle = BorderStyle.FixedSingle;
+            RTLminNUD.BorderStyle = BorderStyle.None;
             RTLminNUD.Name = "RTLminNUD";
             RTLminNUD.Size = new Size(91, 23);
             RTLminNUD.TabIndex = 71;
@@ -392,7 +392,7 @@
             RLmaxNUD.Margin = new Padding(4, 3, 4, 3);
             RLmaxNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             RLmaxNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            RLmaxNUD.BorderStyle = BorderStyle.FixedSingle;
+            RLmaxNUD.BorderStyle = BorderStyle.None;
             RLmaxNUD.Name = "RLmaxNUD";
             RLmaxNUD.Size = new Size(91, 23);
             RLmaxNUD.TabIndex = 72;
@@ -409,7 +409,7 @@
             RLminNUD.Margin = new Padding(4, 3, 4, 3);
             RLminNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             RLminNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            RLminNUD.BorderStyle = BorderStyle.FixedSingle;
+            RLminNUD.BorderStyle = BorderStyle.None;
             RLminNUD.Name = "RLminNUD";
             RLminNUD.Size = new Size(91, 23);
             RLminNUD.TabIndex = 71;
@@ -471,7 +471,7 @@
             RCdurationNUD.Margin = new Padding(4, 3, 4, 3);
             RCdurationNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             RCdurationNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            RCdurationNUD.BorderStyle = BorderStyle.FixedSingle;
+            RCdurationNUD.BorderStyle = BorderStyle.None;
             RCdurationNUD.Name = "RCdurationNUD";
             RCdurationNUD.Size = new Size(91, 23);
             RCdurationNUD.TabIndex = 73;
@@ -486,7 +486,7 @@
             RCtimeNUD.Margin = new Padding(4, 3, 4, 3);
             RCtimeNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             RCtimeNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            RCtimeNUD.BorderStyle = BorderStyle.FixedSingle;
+            RCtimeNUD.BorderStyle = BorderStyle.None;
             RCtimeNUD.Name = "RCtimeNUD";
             RCtimeNUD.Size = new Size(91, 23);
             RCtimeNUD.TabIndex = 72;
@@ -502,7 +502,7 @@
             RCactualNUD.Margin = new Padding(4, 3, 4, 3);
             RCactualNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             RCactualNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            RCactualNUD.BorderStyle = BorderStyle.FixedSingle;
+            RCactualNUD.BorderStyle = BorderStyle.None;
             RCactualNUD.Name = "RCactualNUD";
             RCactualNUD.Size = new Size(91, 23);
             RCactualNUD.TabIndex = 71;

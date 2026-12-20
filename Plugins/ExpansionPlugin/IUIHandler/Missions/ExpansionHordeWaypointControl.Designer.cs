@@ -105,7 +105,7 @@
             CenterXNUD.Location = new Point(151, 22);
             CenterXNUD.Margin = new Padding(4, 3, 4, 3);
             CenterXNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
-            CenterXNUD.BorderStyle = BorderStyle.FixedSingle;
+            CenterXNUD.BorderStyle = BorderStyle.None;
             CenterXNUD.Name = "CenterXNUD";
             CenterXNUD.Size = new Size(148, 23);
             CenterXNUD.TabIndex = 4;
@@ -121,7 +121,7 @@
             CenterYNUD.Margin = new Padding(4, 3, 4, 3);
             CenterYNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             CenterYNUD.Minimum = new decimal(new int[] { 10000, 0, 0, int.MinValue });
-            CenterYNUD.BorderStyle = BorderStyle.FixedSingle;
+            CenterYNUD.BorderStyle = BorderStyle.None;
             CenterYNUD.Name = "CenterYNUD";
             CenterYNUD.Size = new Size(148, 23);
             CenterYNUD.TabIndex = 5;
@@ -136,7 +136,7 @@
             CenterZNUD.Location = new Point(151, 82);
             CenterZNUD.Margin = new Padding(4, 3, 4, 3);
             CenterZNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
-            CenterZNUD.BorderStyle = BorderStyle.FixedSingle;
+            CenterZNUD.BorderStyle = BorderStyle.None;
             CenterZNUD.Name = "CenterZNUD";
             CenterZNUD.Size = new Size(148, 23);
             CenterZNUD.TabIndex = 6;
@@ -151,7 +151,7 @@
             RadiusNUD.Location = new Point(151, 112);
             RadiusNUD.Margin = new Padding(4, 3, 4, 3);
             RadiusNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
-            RadiusNUD.BorderStyle = BorderStyle.FixedSingle;
+            RadiusNUD.BorderStyle = BorderStyle.None;
             RadiusNUD.Name = "RadiusNUD";
             RadiusNUD.Size = new Size(148, 23);
             RadiusNUD.TabIndex = 7;

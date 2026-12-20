@@ -81,7 +81,7 @@
             BarbedWireRaidToolDamagePercentNUD.Location = new Point(231, 107);
             BarbedWireRaidToolDamagePercentNUD.Margin = new Padding(4, 3, 4, 3);
             BarbedWireRaidToolDamagePercentNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            BarbedWireRaidToolDamagePercentNUD.BorderStyle = BorderStyle.FixedSingle;
+            BarbedWireRaidToolDamagePercentNUD.BorderStyle = BorderStyle.None;
             BarbedWireRaidToolDamagePercentNUD.Name = "BarbedWireRaidToolDamagePercentNUD";
             BarbedWireRaidToolDamagePercentNUD.Size = new Size(83, 23);
             BarbedWireRaidToolDamagePercentNUD.TabIndex = 10;
@@ -106,7 +106,7 @@
             BarbedWireRaidToolCyclesNUD.Location = new Point(231, 77);
             BarbedWireRaidToolCyclesNUD.Margin = new Padding(4, 3, 4, 3);
             BarbedWireRaidToolCyclesNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            BarbedWireRaidToolCyclesNUD.BorderStyle = BorderStyle.FixedSingle;
+            BarbedWireRaidToolCyclesNUD.BorderStyle = BorderStyle.None;
             BarbedWireRaidToolCyclesNUD.Name = "BarbedWireRaidToolCyclesNUD";
             BarbedWireRaidToolCyclesNUD.Size = new Size(83, 23);
             BarbedWireRaidToolCyclesNUD.TabIndex = 8;
@@ -131,7 +131,7 @@
             BarbedWireRaidToolTimeSecondsNUD.Location = new Point(231, 47);
             BarbedWireRaidToolTimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             BarbedWireRaidToolTimeSecondsNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            BarbedWireRaidToolTimeSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
+            BarbedWireRaidToolTimeSecondsNUD.BorderStyle = BorderStyle.None;
             BarbedWireRaidToolTimeSecondsNUD.Name = "BarbedWireRaidToolTimeSecondsNUD";
             BarbedWireRaidToolTimeSecondsNUD.Size = new Size(83, 23);
             BarbedWireRaidToolTimeSecondsNUD.TabIndex = 6;

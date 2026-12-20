@@ -79,7 +79,7 @@
             generatorposbubblescounterNUD.Margin = new Padding(4, 3, 4, 3);
             generatorposbubblescounterNUD.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
             generatorposbubblescounterNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            generatorposbubblescounterNUD.BorderStyle = BorderStyle.FixedSingle;
+            generatorposbubblescounterNUD.BorderStyle = BorderStyle.None;
             generatorposbubblescounterNUD.Name = "generatorposbubblescounterNUD";
             generatorposbubblescounterNUD.Size = new Size(108, 23);
             generatorposbubblescounterNUD.TabIndex = 114;
@@ -120,7 +120,7 @@
             generatorposbubbleslifetiemNUD.Margin = new Padding(4, 3, 4, 3);
             generatorposbubbleslifetiemNUD.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
             generatorposbubbleslifetiemNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            generatorposbubbleslifetiemNUD.BorderStyle = BorderStyle.FixedSingle;
+            generatorposbubbleslifetiemNUD.BorderStyle = BorderStyle.None;
             generatorposbubbleslifetiemNUD.Name = "generatorposbubbleslifetiemNUD";
             generatorposbubbleslifetiemNUD.Size = new Size(108, 23);
             generatorposbubbleslifetiemNUD.TabIndex = 111;

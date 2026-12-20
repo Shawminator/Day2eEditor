@@ -77,7 +77,7 @@
             StartDecayLifetimeNUD.Location = new Point(151, 22);
             StartDecayLifetimeNUD.Margin = new Padding(4, 3, 4, 3);
             StartDecayLifetimeNUD.Maximum = new decimal(new int[] { 1410065407, 2, 0, 0 });
-            StartDecayLifetimeNUD.BorderStyle = BorderStyle.FixedSingle;
+            StartDecayLifetimeNUD.BorderStyle = BorderStyle.None;
             StartDecayLifetimeNUD.Name = "StartDecayLifetimeNUD";
             StartDecayLifetimeNUD.Size = new Size(148, 23);
             StartDecayLifetimeNUD.TabIndex = 13;
@@ -92,7 +92,7 @@
             FinishDecayLifetimeNUD.Location = new Point(151, 51);
             FinishDecayLifetimeNUD.Margin = new Padding(4, 3, 4, 3);
             FinishDecayLifetimeNUD.Maximum = new decimal(new int[] { 1410065407, 2, 0, 0 });
-            FinishDecayLifetimeNUD.BorderStyle = BorderStyle.FixedSingle;
+            FinishDecayLifetimeNUD.BorderStyle = BorderStyle.None;
             FinishDecayLifetimeNUD.Name = "FinishDecayLifetimeNUD";
             FinishDecayLifetimeNUD.Size = new Size(148, 23);
             FinishDecayLifetimeNUD.TabIndex = 14;

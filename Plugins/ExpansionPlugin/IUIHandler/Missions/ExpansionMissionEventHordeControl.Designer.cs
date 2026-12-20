@@ -146,7 +146,7 @@
             MinInfectedAmountNUD.Location = new Point(151, 22);
             MinInfectedAmountNUD.Margin = new Padding(4, 3, 4, 3);
             MinInfectedAmountNUD.Maximum = new decimal(new int[] { 1000, 0, 0, 0 });
-            MinInfectedAmountNUD.BorderStyle = BorderStyle.FixedSingle;
+            MinInfectedAmountNUD.BorderStyle = BorderStyle.None;
             MinInfectedAmountNUD.Name = "MinInfectedAmountNUD";
             MinInfectedAmountNUD.Size = new Size(148, 23);
             MinInfectedAmountNUD.TabIndex = 7;
@@ -160,7 +160,7 @@
             MaxInfectedAmountNUD.Location = new Point(151, 52);
             MaxInfectedAmountNUD.Margin = new Padding(4, 3, 4, 3);
             MaxInfectedAmountNUD.Maximum = new decimal(new int[] { 1000, 0, 0, 0 });
-            MaxInfectedAmountNUD.BorderStyle = BorderStyle.FixedSingle;
+            MaxInfectedAmountNUD.BorderStyle = BorderStyle.None;
             MaxInfectedAmountNUD.Name = "MaxInfectedAmountNUD";
             MaxInfectedAmountNUD.Size = new Size(148, 23);
             MaxInfectedAmountNUD.TabIndex = 8;
@@ -175,7 +175,7 @@
             PositionXNUD.Location = new Point(151, 82);
             PositionXNUD.Margin = new Padding(4, 3, 4, 3);
             PositionXNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
-            PositionXNUD.BorderStyle = BorderStyle.FixedSingle;
+            PositionXNUD.BorderStyle = BorderStyle.None;
             PositionXNUD.Name = "PositionXNUD";
             PositionXNUD.Size = new Size(148, 23);
             PositionXNUD.TabIndex = 9;
@@ -191,7 +191,7 @@
             PositionYNUD.Margin = new Padding(4, 3, 4, 3);
             PositionYNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             PositionYNUD.Minimum = new decimal(new int[] { 10000, 0, 0, int.MinValue });
-            PositionYNUD.BorderStyle = BorderStyle.FixedSingle;
+            PositionYNUD.BorderStyle = BorderStyle.None;
             PositionYNUD.Name = "PositionYNUD";
             PositionYNUD.Size = new Size(148, 23);
             PositionYNUD.TabIndex = 10;
@@ -206,7 +206,7 @@
             PositionZNUD.Location = new Point(151, 142);
             PositionZNUD.Margin = new Padding(4, 3, 4, 3);
             PositionZNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
-            PositionZNUD.BorderStyle = BorderStyle.FixedSingle;
+            PositionZNUD.BorderStyle = BorderStyle.None;
             PositionZNUD.Name = "PositionZNUD";
             PositionZNUD.Size = new Size(148, 23);
             PositionZNUD.TabIndex = 11;
@@ -221,7 +221,7 @@
             MinimumSpawnRadiusNUD.Location = new Point(151, 172);
             MinimumSpawnRadiusNUD.Margin = new Padding(4, 3, 4, 3);
             MinimumSpawnRadiusNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
-            MinimumSpawnRadiusNUD.BorderStyle = BorderStyle.FixedSingle;
+            MinimumSpawnRadiusNUD.BorderStyle = BorderStyle.None;
             MinimumSpawnRadiusNUD.Name = "MinimumSpawnRadiusNUD";
             MinimumSpawnRadiusNUD.Size = new Size(148, 23);
             MinimumSpawnRadiusNUD.TabIndex = 12;
@@ -236,7 +236,7 @@
             MaximumSpawnRadiusNUD.Location = new Point(151, 202);
             MaximumSpawnRadiusNUD.Margin = new Padding(4, 3, 4, 3);
             MaximumSpawnRadiusNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
-            MaximumSpawnRadiusNUD.BorderStyle = BorderStyle.FixedSingle;
+            MaximumSpawnRadiusNUD.BorderStyle = BorderStyle.None;
             MaximumSpawnRadiusNUD.Name = "MaximumSpawnRadiusNUD";
             MaximumSpawnRadiusNUD.Size = new Size(148, 23);
             MaximumSpawnRadiusNUD.TabIndex = 13;

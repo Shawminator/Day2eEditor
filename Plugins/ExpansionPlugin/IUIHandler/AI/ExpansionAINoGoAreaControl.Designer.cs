@@ -101,7 +101,7 @@
             HieghtNUD.Margin = new Padding(4, 3, 4, 3);
             HieghtNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             HieghtNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
-            HieghtNUD.BorderStyle = BorderStyle.FixedSingle;
+            HieghtNUD.BorderStyle = BorderStyle.None;
             HieghtNUD.Name = "HieghtNUD";
             HieghtNUD.Size = new Size(318, 23);
             HieghtNUD.TabIndex = 211;
@@ -117,7 +117,7 @@
             RadiusNUD.Margin = new Padding(4, 3, 4, 3);
             RadiusNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             RadiusNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
-            RadiusNUD.BorderStyle = BorderStyle.FixedSingle;
+            RadiusNUD.BorderStyle = BorderStyle.None;
             RadiusNUD.Name = "RadiusNUD";
             RadiusNUD.Size = new Size(318, 23);
             RadiusNUD.TabIndex = 210;
@@ -133,7 +133,7 @@
             POSXNUD.Margin = new Padding(4, 3, 4, 3);
             POSXNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             POSXNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
-            POSXNUD.BorderStyle = BorderStyle.FixedSingle;
+            POSXNUD.BorderStyle = BorderStyle.None;
             POSXNUD.Name = "POSXNUD";
             POSXNUD.Size = new Size(318, 23);
             POSXNUD.TabIndex = 206;
@@ -171,7 +171,7 @@
             POSZNUD.Margin = new Padding(4, 3, 4, 3);
             POSZNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             POSZNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
-            POSZNUD.BorderStyle = BorderStyle.FixedSingle;
+            POSZNUD.BorderStyle = BorderStyle.None;
             POSZNUD.Name = "POSZNUD";
             POSZNUD.Size = new Size(318, 23);
             POSZNUD.TabIndex = 209;
@@ -198,7 +198,7 @@
             POSYNUD.Margin = new Padding(4, 3, 4, 3);
             POSYNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             POSYNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
-            POSYNUD.BorderStyle = BorderStyle.FixedSingle;
+            POSYNUD.BorderStyle = BorderStyle.None;
             POSYNUD.Name = "POSYNUD";
             POSYNUD.Size = new Size(318, 23);
             POSYNUD.TabIndex = 204;

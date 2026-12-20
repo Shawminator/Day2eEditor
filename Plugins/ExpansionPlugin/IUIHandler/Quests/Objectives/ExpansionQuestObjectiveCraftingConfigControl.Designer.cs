@@ -66,7 +66,7 @@
             ExecutionAmountNUD.Location = new Point(159, 23);
             ExecutionAmountNUD.Margin = new Padding(4, 3, 4, 3);
             ExecutionAmountNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            ExecutionAmountNUD.BorderStyle = BorderStyle.FixedSingle;
+            ExecutionAmountNUD.BorderStyle = BorderStyle.None;
             ExecutionAmountNUD.Name = "ExecutionAmountNUD";
             ExecutionAmountNUD.Size = new Size(124, 23);
             ExecutionAmountNUD.TabIndex = 324;

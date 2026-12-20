@@ -69,7 +69,7 @@
             RandomPresetAttachmentChanceNUD.Location = new Point(117, 51);
             RandomPresetAttachmentChanceNUD.Margin = new Padding(4, 3, 4, 3);
             RandomPresetAttachmentChanceNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            RandomPresetAttachmentChanceNUD.BorderStyle = BorderStyle.FixedSingle;
+            RandomPresetAttachmentChanceNUD.BorderStyle = BorderStyle.None;
             RandomPresetAttachmentChanceNUD.Name = "RandomPresetAttachmentChanceNUD";
             RandomPresetAttachmentChanceNUD.Size = new Size(116, 23);
             RandomPresetAttachmentChanceNUD.TabIndex = 63;

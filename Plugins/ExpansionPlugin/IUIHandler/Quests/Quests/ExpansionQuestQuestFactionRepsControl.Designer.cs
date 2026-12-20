@@ -69,7 +69,7 @@
             ReputationNUD.Location = new Point(216, 53);
             ReputationNUD.Margin = new Padding(4, 3, 4, 3);
             ReputationNUD.Maximum = new decimal(new int[] { 1000000000, 0, 0, 0 });
-            ReputationNUD.BorderStyle = BorderStyle.FixedSingle;
+            ReputationNUD.BorderStyle = BorderStyle.None;
             ReputationNUD.Name = "ReputationNUD";
             ReputationNUD.Size = new Size(140, 23);
             ReputationNUD.TabIndex = 183;

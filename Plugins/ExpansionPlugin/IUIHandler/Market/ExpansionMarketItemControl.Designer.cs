@@ -103,7 +103,7 @@
             numericUpDown24.Margin = new Padding(4, 3, 4, 3);
             numericUpDown24.Maximum = new decimal(new int[] { 1000000000, 0, 0, 0 });
             numericUpDown24.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            numericUpDown24.BorderStyle = BorderStyle.FixedSingle;
+            numericUpDown24.BorderStyle = BorderStyle.None;
             numericUpDown24.Name = "numericUpDown24";
             numericUpDown24.Size = new Size(243, 23);
             numericUpDown24.TabIndex = 6;
@@ -141,7 +141,7 @@
             numericUpDown23.Margin = new Padding(4, 3, 4, 3);
             numericUpDown23.Maximum = new decimal(new int[] { 200, 0, 0, 0 });
             numericUpDown23.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            numericUpDown23.BorderStyle = BorderStyle.FixedSingle;
+            numericUpDown23.BorderStyle = BorderStyle.None;
             numericUpDown23.Name = "numericUpDown23";
             numericUpDown23.Size = new Size(243, 23);
             numericUpDown23.TabIndex = 3;
@@ -178,7 +178,7 @@
             numericUpDown6.Location = new Point(132, 53);
             numericUpDown6.Margin = new Padding(4, 3, 4, 3);
             numericUpDown6.Maximum = new decimal(new int[] { 1000000000, 0, 0, 0 });
-            numericUpDown6.BorderStyle = BorderStyle.FixedSingle;
+            numericUpDown6.BorderStyle = BorderStyle.None;
             numericUpDown6.Name = "numericUpDown6";
             numericUpDown6.Size = new Size(243, 23);
             numericUpDown6.TabIndex = 1;
@@ -192,7 +192,7 @@
             numericUpDown7.Location = new Point(132, 83);
             numericUpDown7.Margin = new Padding(4, 3, 4, 3);
             numericUpDown7.Maximum = new decimal(new int[] { 1000000000, 0, 0, 0 });
-            numericUpDown7.BorderStyle = BorderStyle.FixedSingle;
+            numericUpDown7.BorderStyle = BorderStyle.None;
             numericUpDown7.Name = "numericUpDown7";
             numericUpDown7.Size = new Size(243, 23);
             numericUpDown7.TabIndex = 2;
@@ -206,7 +206,7 @@
             numericUpDown8.Location = new Point(131, 143);
             numericUpDown8.Margin = new Padding(4, 3, 4, 3);
             numericUpDown8.Maximum = new decimal(new int[] { 100000000, 0, 0, 0 });
-            numericUpDown8.BorderStyle = BorderStyle.FixedSingle;
+            numericUpDown8.BorderStyle = BorderStyle.None;
             numericUpDown8.Name = "numericUpDown8";
             numericUpDown8.Size = new Size(243, 23);
             numericUpDown8.TabIndex = 4;
@@ -220,7 +220,7 @@
             numericUpDown9.Location = new Point(131, 173);
             numericUpDown9.Margin = new Padding(4, 3, 4, 3);
             numericUpDown9.Maximum = new decimal(new int[] { 1000000000, 0, 0, 0 });
-            numericUpDown9.BorderStyle = BorderStyle.FixedSingle;
+            numericUpDown9.BorderStyle = BorderStyle.None;
             numericUpDown9.Name = "numericUpDown9";
             numericUpDown9.Size = new Size(243, 23);
             numericUpDown9.TabIndex = 5;
@@ -379,7 +379,7 @@
             numericUpDown1.Location = new Point(101, 173);
             numericUpDown1.Margin = new Padding(4, 3, 4, 3);
             numericUpDown1.Maximum = new decimal(new int[] { 1000000000, 0, 0, 0 });
-            numericUpDown1.BorderStyle = BorderStyle.FixedSingle;
+            numericUpDown1.BorderStyle = BorderStyle.None;
             numericUpDown1.Name = "numericUpDown1";
             numericUpDown1.Size = new Size(243, 23);
             numericUpDown1.TabIndex = 80;
@@ -392,7 +392,7 @@
             numericUpDown2.Location = new Point(101, 203);
             numericUpDown2.Margin = new Padding(4, 3, 4, 3);
             numericUpDown2.Maximum = new decimal(new int[] { 1000000000, 0, 0, 0 });
-            numericUpDown2.BorderStyle = BorderStyle.FixedSingle;
+            numericUpDown2.BorderStyle = BorderStyle.None;
             numericUpDown2.Name = "numericUpDown2";
             numericUpDown2.Size = new Size(243, 23);
             numericUpDown2.TabIndex = 81;

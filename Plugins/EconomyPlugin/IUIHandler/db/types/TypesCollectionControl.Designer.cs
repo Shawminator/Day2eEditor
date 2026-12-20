@@ -144,7 +144,7 @@
             CollectionCustomNUD.ForeColor = Color.FromArgb(230, 230, 230);
             CollectionCustomNUD.Location = new Point(180, 76);
             CollectionCustomNUD.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
-            CollectionCustomNUD.BorderStyle = BorderStyle.FixedSingle;
+            CollectionCustomNUD.BorderStyle = BorderStyle.None;
             CollectionCustomNUD.Name = "CollectionCustomNUD";
             CollectionCustomNUD.Size = new Size(159, 23);
             CollectionCustomNUD.TabIndex = 29;

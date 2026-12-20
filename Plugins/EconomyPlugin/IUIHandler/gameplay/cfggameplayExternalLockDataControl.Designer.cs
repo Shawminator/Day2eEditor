@@ -71,7 +71,7 @@
             protectionResetTimeNUD.Location = new Point(250, 111);
             protectionResetTimeNUD.Margin = new Padding(4, 3, 4, 3);
             protectionResetTimeNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            protectionResetTimeNUD.BorderStyle = BorderStyle.FixedSingle;
+            protectionResetTimeNUD.BorderStyle = BorderStyle.None;
             protectionResetTimeNUD.Name = "protectionResetTimeNUD";
             protectionResetTimeNUD.Size = new Size(79, 23);
             protectionResetTimeNUD.TabIndex = 74;
@@ -97,7 +97,7 @@
             protectionTimeNUD.Location = new Point(250, 82);
             protectionTimeNUD.Margin = new Padding(4, 3, 4, 3);
             protectionTimeNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            protectionTimeNUD.BorderStyle = BorderStyle.FixedSingle;
+            protectionTimeNUD.BorderStyle = BorderStyle.None;
             protectionTimeNUD.Name = "protectionTimeNUD";
             protectionTimeNUD.Size = new Size(79, 23);
             protectionTimeNUD.TabIndex = 72;
@@ -122,7 +122,7 @@
             protectionCountStageTwoNUD.Location = new Point(250, 52);
             protectionCountStageTwoNUD.Margin = new Padding(4, 3, 4, 3);
             protectionCountStageTwoNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            protectionCountStageTwoNUD.BorderStyle = BorderStyle.FixedSingle;
+            protectionCountStageTwoNUD.BorderStyle = BorderStyle.None;
             protectionCountStageTwoNUD.Name = "protectionCountStageTwoNUD";
             protectionCountStageTwoNUD.Size = new Size(79, 23);
             protectionCountStageTwoNUD.TabIndex = 70;
@@ -147,7 +147,7 @@
             protectionCountStageOneNUD.Location = new Point(250, 22);
             protectionCountStageOneNUD.Margin = new Padding(4, 3, 4, 3);
             protectionCountStageOneNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            protectionCountStageOneNUD.BorderStyle = BorderStyle.FixedSingle;
+            protectionCountStageOneNUD.BorderStyle = BorderStyle.None;
             protectionCountStageOneNUD.Name = "protectionCountStageOneNUD";
             protectionCountStageOneNUD.Size = new Size(79, 23);
             protectionCountStageOneNUD.TabIndex = 68;

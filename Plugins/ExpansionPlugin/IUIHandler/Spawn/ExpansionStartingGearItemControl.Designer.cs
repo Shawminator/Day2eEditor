@@ -89,7 +89,7 @@
             GearItemQuantityNUD.Margin = new Padding(4, 3, 4, 3);
             GearItemQuantityNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             GearItemQuantityNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            GearItemQuantityNUD.BorderStyle = BorderStyle.FixedSingle;
+            GearItemQuantityNUD.BorderStyle = BorderStyle.None;
             GearItemQuantityNUD.Name = "GearItemQuantityNUD";
             GearItemQuantityNUD.Size = new Size(127, 23);
             GearItemQuantityNUD.TabIndex = 4;

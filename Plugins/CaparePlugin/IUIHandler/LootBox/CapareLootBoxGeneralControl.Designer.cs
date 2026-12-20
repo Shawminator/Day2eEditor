@@ -71,7 +71,7 @@
             LootBoxLifetimeNUD.Margin = new Padding(4, 3, 4, 3);
             LootBoxLifetimeNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             LootBoxLifetimeNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
-            LootBoxLifetimeNUD.BorderStyle = BorderStyle.FixedSingle;
+            LootBoxLifetimeNUD.BorderStyle = BorderStyle.None;
             LootBoxLifetimeNUD.Name = "LootBoxLifetimeNUD";
             LootBoxLifetimeNUD.Size = new Size(230, 23);
             LootBoxLifetimeNUD.TabIndex = 1;

@@ -94,7 +94,7 @@
             MaxInitialLootSpawnsNUD.Margin = new Padding(4, 3, 4, 3);
             MaxInitialLootSpawnsNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             MaxInitialLootSpawnsNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
-            MaxInitialLootSpawnsNUD.BorderStyle = BorderStyle.FixedSingle;
+            MaxInitialLootSpawnsNUD.BorderStyle = BorderStyle.None;
             MaxInitialLootSpawnsNUD.Name = "MaxInitialLootSpawnsNUD";
             MaxInitialLootSpawnsNUD.Size = new Size(230, 23);
             MaxInitialLootSpawnsNUD.TabIndex = 3;

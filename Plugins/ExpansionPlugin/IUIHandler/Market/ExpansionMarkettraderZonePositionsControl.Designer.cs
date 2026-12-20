@@ -70,7 +70,7 @@
             ZoneZNUD.Margin = new Padding(4, 3, 4, 3);
             ZoneZNUD.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
             ZoneZNUD.Minimum = new decimal(new int[] { 50000, 0, 0, int.MinValue });
-            ZoneZNUD.BorderStyle = BorderStyle.FixedSingle;
+            ZoneZNUD.BorderStyle = BorderStyle.None;
             ZoneZNUD.Name = "ZoneZNUD";
             ZoneZNUD.Size = new Size(148, 23);
             ZoneZNUD.TabIndex = 16;
@@ -86,7 +86,7 @@
             ZoneYNUD.Margin = new Padding(4, 3, 4, 3);
             ZoneYNUD.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
             ZoneYNUD.Minimum = new decimal(new int[] { 50000, 0, 0, int.MinValue });
-            ZoneYNUD.BorderStyle = BorderStyle.FixedSingle;
+            ZoneYNUD.BorderStyle = BorderStyle.None;
             ZoneYNUD.Name = "ZoneYNUD";
             ZoneYNUD.Size = new Size(148, 23);
             ZoneYNUD.TabIndex = 14;
@@ -102,7 +102,7 @@
             ZoneXNUD.Margin = new Padding(4, 3, 4, 3);
             ZoneXNUD.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
             ZoneXNUD.Minimum = new decimal(new int[] { 50000, 0, 0, int.MinValue });
-            ZoneXNUD.BorderStyle = BorderStyle.FixedSingle;
+            ZoneXNUD.BorderStyle = BorderStyle.None;
             ZoneXNUD.Name = "ZoneXNUD";
             ZoneXNUD.Size = new Size(148, 23);
             ZoneXNUD.TabIndex = 12;
@@ -128,7 +128,7 @@
             ZoneRadiusNUD.Location = new Point(101, 112);
             ZoneRadiusNUD.Margin = new Padding(4, 3, 4, 3);
             ZoneRadiusNUD.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
-            ZoneRadiusNUD.BorderStyle = BorderStyle.FixedSingle;
+            ZoneRadiusNUD.BorderStyle = BorderStyle.None;
             ZoneRadiusNUD.Name = "ZoneRadiusNUD";
             ZoneRadiusNUD.Size = new Size(148, 23);
             ZoneRadiusNUD.TabIndex = 18;

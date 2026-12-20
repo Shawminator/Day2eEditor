@@ -151,7 +151,7 @@
             GlobalMinWaitTimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             GlobalMinWaitTimeSecondsNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             GlobalMinWaitTimeSecondsNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
-            GlobalMinWaitTimeSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
+            GlobalMinWaitTimeSecondsNUD.BorderStyle = BorderStyle.None;
             GlobalMinWaitTimeSecondsNUD.Name = "GlobalMinWaitTimeSecondsNUD";
             GlobalMinWaitTimeSecondsNUD.Size = new Size(230, 23);
             GlobalMinWaitTimeSecondsNUD.TabIndex = 1;
@@ -178,7 +178,7 @@
             GlobalMaxWaitTimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             GlobalMaxWaitTimeSecondsNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             GlobalMaxWaitTimeSecondsNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
-            GlobalMaxWaitTimeSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
+            GlobalMaxWaitTimeSecondsNUD.BorderStyle = BorderStyle.None;
             GlobalMaxWaitTimeSecondsNUD.Name = "GlobalMaxWaitTimeSecondsNUD";
             GlobalMaxWaitTimeSecondsNUD.Size = new Size(230, 23);
             GlobalMaxWaitTimeSecondsNUD.TabIndex = 3;
@@ -205,7 +205,7 @@
             MenuMinWaitTimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             MenuMinWaitTimeSecondsNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             MenuMinWaitTimeSecondsNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
-            MenuMinWaitTimeSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
+            MenuMinWaitTimeSecondsNUD.BorderStyle = BorderStyle.None;
             MenuMinWaitTimeSecondsNUD.Name = "MenuMinWaitTimeSecondsNUD";
             MenuMinWaitTimeSecondsNUD.Size = new Size(230, 23);
             MenuMinWaitTimeSecondsNUD.TabIndex = 6;
@@ -232,7 +232,7 @@
             MenuMaxWaitTimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             MenuMaxWaitTimeSecondsNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             MenuMaxWaitTimeSecondsNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
-            MenuMaxWaitTimeSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
+            MenuMaxWaitTimeSecondsNUD.BorderStyle = BorderStyle.None;
             MenuMaxWaitTimeSecondsNUD.Name = "MenuMaxWaitTimeSecondsNUD";
             MenuMaxWaitTimeSecondsNUD.Size = new Size(230, 23);
             MenuMaxWaitTimeSecondsNUD.TabIndex = 8;
@@ -259,7 +259,7 @@
             TimeMinWaitTimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             TimeMinWaitTimeSecondsNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             TimeMinWaitTimeSecondsNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
-            TimeMinWaitTimeSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
+            TimeMinWaitTimeSecondsNUD.BorderStyle = BorderStyle.None;
             TimeMinWaitTimeSecondsNUD.Name = "TimeMinWaitTimeSecondsNUD";
             TimeMinWaitTimeSecondsNUD.Size = new Size(230, 23);
             TimeMinWaitTimeSecondsNUD.TabIndex = 11;
@@ -286,7 +286,7 @@
             TimeMaxWaitTimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             TimeMaxWaitTimeSecondsNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             TimeMaxWaitTimeSecondsNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
-            TimeMaxWaitTimeSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
+            TimeMaxWaitTimeSecondsNUD.BorderStyle = BorderStyle.None;
             TimeMaxWaitTimeSecondsNUD.Name = "TimeMaxWaitTimeSecondsNUD";
             TimeMaxWaitTimeSecondsNUD.Size = new Size(230, 23);
             TimeMaxWaitTimeSecondsNUD.TabIndex = 13;
@@ -334,7 +334,7 @@
             StaticMinWaitTimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             StaticMinWaitTimeSecondsNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             StaticMinWaitTimeSecondsNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
-            StaticMinWaitTimeSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
+            StaticMinWaitTimeSecondsNUD.BorderStyle = BorderStyle.None;
             StaticMinWaitTimeSecondsNUD.Name = "StaticMinWaitTimeSecondsNUD";
             StaticMinWaitTimeSecondsNUD.Size = new Size(230, 23);
             StaticMinWaitTimeSecondsNUD.TabIndex = 18;
@@ -361,7 +361,7 @@
             StaticMaxWaitTimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             StaticMaxWaitTimeSecondsNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             StaticMaxWaitTimeSecondsNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
-            StaticMaxWaitTimeSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
+            StaticMaxWaitTimeSecondsNUD.BorderStyle = BorderStyle.None;
             StaticMaxWaitTimeSecondsNUD.Name = "StaticMaxWaitTimeSecondsNUD";
             StaticMaxWaitTimeSecondsNUD.Size = new Size(230, 23);
             StaticMaxWaitTimeSecondsNUD.TabIndex = 20;
@@ -388,7 +388,7 @@
             StaticPreviousTrackFadeoutSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             StaticPreviousTrackFadeoutSecondsNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             StaticPreviousTrackFadeoutSecondsNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
-            StaticPreviousTrackFadeoutSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
+            StaticPreviousTrackFadeoutSecondsNUD.BorderStyle = BorderStyle.None;
             StaticPreviousTrackFadeoutSecondsNUD.Name = "StaticPreviousTrackFadeoutSecondsNUD";
             StaticPreviousTrackFadeoutSecondsNUD.Size = new Size(230, 23);
             StaticPreviousTrackFadeoutSecondsNUD.TabIndex = 22;

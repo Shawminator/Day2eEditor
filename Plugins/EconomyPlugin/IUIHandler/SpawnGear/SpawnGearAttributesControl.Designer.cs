@@ -72,7 +72,7 @@
             SpawnGearQuanityMaxNUD.Margin = new Padding(4, 3, 4, 3);
             SpawnGearQuanityMaxNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             SpawnGearQuanityMaxNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
-            SpawnGearQuanityMaxNUD.BorderStyle = BorderStyle.FixedSingle;
+            SpawnGearQuanityMaxNUD.BorderStyle = BorderStyle.None;
             SpawnGearQuanityMaxNUD.Name = "SpawnGearQuanityMaxNUD";
             SpawnGearQuanityMaxNUD.Size = new Size(122, 23);
             SpawnGearQuanityMaxNUD.TabIndex = 195;
@@ -99,7 +99,7 @@
             SpawnGearQuanityMinNUD.Margin = new Padding(4, 3, 4, 3);
             SpawnGearQuanityMinNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             SpawnGearQuanityMinNUD.Minimum = new decimal(new int[] { 1000000, 0, 0, int.MinValue });
-            SpawnGearQuanityMinNUD.BorderStyle = BorderStyle.FixedSingle;
+            SpawnGearQuanityMinNUD.BorderStyle = BorderStyle.None;
             SpawnGearQuanityMinNUD.Name = "SpawnGearQuanityMinNUD";
             SpawnGearQuanityMinNUD.Size = new Size(122, 23);
             SpawnGearQuanityMinNUD.TabIndex = 197;
@@ -126,7 +126,7 @@
             SpawnGearhealthMaxNUD.Margin = new Padding(4, 3, 4, 3);
             SpawnGearhealthMaxNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             SpawnGearhealthMaxNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
-            SpawnGearhealthMaxNUD.BorderStyle = BorderStyle.FixedSingle;
+            SpawnGearhealthMaxNUD.BorderStyle = BorderStyle.None;
             SpawnGearhealthMaxNUD.Name = "SpawnGearhealthMaxNUD";
             SpawnGearhealthMaxNUD.Size = new Size(122, 23);
             SpawnGearhealthMaxNUD.TabIndex = 191;
@@ -153,7 +153,7 @@
             SpawnGearhealthMinNUD.Margin = new Padding(4, 3, 4, 3);
             SpawnGearhealthMinNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             SpawnGearhealthMinNUD.Minimum = new decimal(new int[] { 1000000, 0, 0, int.MinValue });
-            SpawnGearhealthMinNUD.BorderStyle = BorderStyle.FixedSingle;
+            SpawnGearhealthMinNUD.BorderStyle = BorderStyle.None;
             SpawnGearhealthMinNUD.Name = "SpawnGearhealthMinNUD";
             SpawnGearhealthMinNUD.Size = new Size(122, 23);
             SpawnGearhealthMinNUD.TabIndex = 193;

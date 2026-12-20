@@ -98,7 +98,7 @@
             NumberOfPositionsNUD.Margin = new Padding(4, 3, 4, 3);
             NumberOfPositionsNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             NumberOfPositionsNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
-            NumberOfPositionsNUD.BorderStyle = BorderStyle.FixedSingle;
+            NumberOfPositionsNUD.BorderStyle = BorderStyle.None;
             NumberOfPositionsNUD.Name = "NumberOfPositionsNUD";
             NumberOfPositionsNUD.Size = new Size(230, 23);
             NumberOfPositionsNUD.TabIndex = 3;

@@ -70,7 +70,7 @@
             MaleChanceNUD.Location = new Point(93, 23);
             MaleChanceNUD.Margin = new Padding(4, 3, 4, 3);
             MaleChanceNUD.Maximum = new decimal(new int[] { 1, 0, 0, 0 });
-            MaleChanceNUD.BorderStyle = BorderStyle.FixedSingle;
+            MaleChanceNUD.BorderStyle = BorderStyle.None;
             MaleChanceNUD.Name = "MaleChanceNUD";
             MaleChanceNUD.Size = new Size(184, 23);
             MaleChanceNUD.TabIndex = 6;

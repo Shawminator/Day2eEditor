@@ -277,7 +277,7 @@
             CminNUD.Location = new Point(91, 163);
             CminNUD.Margin = new Padding(4, 3, 4, 3);
             CminNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            CminNUD.BorderStyle = BorderStyle.FixedSingle;
+            CminNUD.BorderStyle = BorderStyle.None;
             CminNUD.Name = "CminNUD";
             CminNUD.Size = new Size(79, 23);
             CminNUD.TabIndex = 9;
@@ -325,7 +325,7 @@
             CmaxNUD.Location = new Point(91, 133);
             CmaxNUD.Margin = new Padding(4, 3, 4, 3);
             CmaxNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            CmaxNUD.BorderStyle = BorderStyle.FixedSingle;
+            CmaxNUD.BorderStyle = BorderStyle.None;
             CmaxNUD.Name = "CmaxNUD";
             CmaxNUD.Size = new Size(79, 23);
             CmaxNUD.TabIndex = 7;
@@ -339,7 +339,7 @@
             ClootmaxNUD.Location = new Point(91, 73);
             ClootmaxNUD.Margin = new Padding(4, 3, 4, 3);
             ClootmaxNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            ClootmaxNUD.BorderStyle = BorderStyle.FixedSingle;
+            ClootmaxNUD.BorderStyle = BorderStyle.None;
             ClootmaxNUD.Name = "ClootmaxNUD";
             ClootmaxNUD.Size = new Size(79, 23);
             ClootmaxNUD.TabIndex = 3;
@@ -375,7 +375,7 @@
             ClootminNUD.Location = new Point(91, 103);
             ClootminNUD.Margin = new Padding(4, 3, 4, 3);
             ClootminNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            ClootminNUD.BorderStyle = BorderStyle.FixedSingle;
+            ClootminNUD.BorderStyle = BorderStyle.None;
             ClootminNUD.Name = "ClootminNUD";
             ClootminNUD.Size = new Size(79, 23);
             ClootminNUD.TabIndex = 5;
@@ -517,7 +517,7 @@
             cleanupradiusNUD.Location = new Point(299, 106);
             cleanupradiusNUD.Margin = new Padding(4, 3, 4, 3);
             cleanupradiusNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
-            cleanupradiusNUD.BorderStyle = BorderStyle.FixedSingle;
+            cleanupradiusNUD.BorderStyle = BorderStyle.None;
             cleanupradiusNUD.Name = "cleanupradiusNUD";
             cleanupradiusNUD.Size = new Size(133, 23);
             cleanupradiusNUD.TabIndex = 71;
@@ -542,7 +542,7 @@
             distanceradiusNUD.Location = new Point(299, 76);
             distanceradiusNUD.Margin = new Padding(4, 3, 4, 3);
             distanceradiusNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
-            distanceradiusNUD.BorderStyle = BorderStyle.FixedSingle;
+            distanceradiusNUD.BorderStyle = BorderStyle.None;
             distanceradiusNUD.Name = "distanceradiusNUD";
             distanceradiusNUD.Size = new Size(133, 23);
             distanceradiusNUD.TabIndex = 67;
@@ -567,7 +567,7 @@
             saferadiusNUD.Location = new Point(299, 46);
             saferadiusNUD.Margin = new Padding(4, 3, 4, 3);
             saferadiusNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            saferadiusNUD.BorderStyle = BorderStyle.FixedSingle;
+            saferadiusNUD.BorderStyle = BorderStyle.None;
             saferadiusNUD.Name = "saferadiusNUD";
             saferadiusNUD.Size = new Size(133, 23);
             saferadiusNUD.TabIndex = 62;
@@ -616,7 +616,7 @@
             restockNUD.Location = new Point(103, 166);
             restockNUD.Margin = new Padding(4, 3, 4, 3);
             restockNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
-            restockNUD.BorderStyle = BorderStyle.FixedSingle;
+            restockNUD.BorderStyle = BorderStyle.None;
             restockNUD.Name = "restockNUD";
             restockNUD.Size = new Size(79, 23);
             restockNUD.TabIndex = 77;
@@ -641,7 +641,7 @@
             lifetimeNUD.Location = new Point(103, 136);
             lifetimeNUD.Margin = new Padding(4, 3, 4, 3);
             lifetimeNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
-            lifetimeNUD.BorderStyle = BorderStyle.FixedSingle;
+            lifetimeNUD.BorderStyle = BorderStyle.None;
             lifetimeNUD.Name = "lifetimeNUD";
             lifetimeNUD.Size = new Size(79, 23);
             lifetimeNUD.TabIndex = 73;
@@ -666,7 +666,7 @@
             maxNUD.Location = new Point(103, 106);
             maxNUD.Margin = new Padding(4, 3, 4, 3);
             maxNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            maxNUD.BorderStyle = BorderStyle.FixedSingle;
+            maxNUD.BorderStyle = BorderStyle.None;
             maxNUD.Name = "maxNUD";
             maxNUD.Size = new Size(79, 23);
             maxNUD.TabIndex = 69;
@@ -691,7 +691,7 @@
             minNUD.Location = new Point(103, 76);
             minNUD.Margin = new Padding(4, 3, 4, 3);
             minNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            minNUD.BorderStyle = BorderStyle.FixedSingle;
+            minNUD.BorderStyle = BorderStyle.None;
             minNUD.Name = "minNUD";
             minNUD.Size = new Size(79, 23);
             minNUD.TabIndex = 65;
@@ -716,7 +716,7 @@
             nominalNUD.Location = new Point(103, 46);
             nominalNUD.Margin = new Padding(4, 3, 4, 3);
             nominalNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            nominalNUD.BorderStyle = BorderStyle.FixedSingle;
+            nominalNUD.BorderStyle = BorderStyle.None;
             nominalNUD.Name = "nominalNUD";
             nominalNUD.Size = new Size(79, 23);
             nominalNUD.TabIndex = 60;

@@ -104,7 +104,7 @@
             MapgroupProtoGroupcontainerUseLootMaxNUD.Location = new Point(119, 48);
             MapgroupProtoGroupcontainerUseLootMaxNUD.Margin = new Padding(4, 3, 4, 3);
             MapgroupProtoGroupcontainerUseLootMaxNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            MapgroupProtoGroupcontainerUseLootMaxNUD.BorderStyle = BorderStyle.FixedSingle;
+            MapgroupProtoGroupcontainerUseLootMaxNUD.BorderStyle = BorderStyle.None;
             MapgroupProtoGroupcontainerUseLootMaxNUD.Name = "MapgroupProtoGroupcontainerUseLootMaxNUD";
             MapgroupProtoGroupcontainerUseLootMaxNUD.Size = new Size(79, 23);
             MapgroupProtoGroupcontainerUseLootMaxNUD.TabIndex = 14;

@@ -146,7 +146,7 @@
             LockRaidToolDamagePercentNUD.Location = new Point(251, 233);
             LockRaidToolDamagePercentNUD.Margin = new Padding(4, 3, 4, 3);
             LockRaidToolDamagePercentNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            LockRaidToolDamagePercentNUD.BorderStyle = BorderStyle.FixedSingle;
+            LockRaidToolDamagePercentNUD.BorderStyle = BorderStyle.None;
             LockRaidToolDamagePercentNUD.Name = "LockRaidToolDamagePercentNUD";
             LockRaidToolDamagePercentNUD.Size = new Size(83, 23);
             LockRaidToolDamagePercentNUD.TabIndex = 17;
@@ -171,7 +171,7 @@
             LockRaidToolCyclesNUD.Location = new Point(251, 203);
             LockRaidToolCyclesNUD.Margin = new Padding(4, 3, 4, 3);
             LockRaidToolCyclesNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            LockRaidToolCyclesNUD.BorderStyle = BorderStyle.FixedSingle;
+            LockRaidToolCyclesNUD.BorderStyle = BorderStyle.None;
             LockRaidToolCyclesNUD.Name = "LockRaidToolCyclesNUD";
             LockRaidToolCyclesNUD.Size = new Size(83, 23);
             LockRaidToolCyclesNUD.TabIndex = 15;
@@ -196,7 +196,7 @@
             LockOnTentRaidToolTimeSecondsNUD.Location = new Point(251, 173);
             LockOnTentRaidToolTimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             LockOnTentRaidToolTimeSecondsNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            LockOnTentRaidToolTimeSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
+            LockOnTentRaidToolTimeSecondsNUD.BorderStyle = BorderStyle.None;
             LockOnTentRaidToolTimeSecondsNUD.Name = "LockOnTentRaidToolTimeSecondsNUD";
             LockOnTentRaidToolTimeSecondsNUD.Size = new Size(83, 23);
             LockOnTentRaidToolTimeSecondsNUD.TabIndex = 13;
@@ -221,7 +221,7 @@
             LockOnFenceRaidToolTimeSecondsNUD.Location = new Point(251, 143);
             LockOnFenceRaidToolTimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             LockOnFenceRaidToolTimeSecondsNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            LockOnFenceRaidToolTimeSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
+            LockOnFenceRaidToolTimeSecondsNUD.BorderStyle = BorderStyle.None;
             LockOnFenceRaidToolTimeSecondsNUD.Name = "LockOnFenceRaidToolTimeSecondsNUD";
             LockOnFenceRaidToolTimeSecondsNUD.Size = new Size(83, 23);
             LockOnFenceRaidToolTimeSecondsNUD.TabIndex = 11;
@@ -246,7 +246,7 @@
             LockOnWallRaidToolTimeSecondsNUD.Location = new Point(251, 113);
             LockOnWallRaidToolTimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             LockOnWallRaidToolTimeSecondsNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            LockOnWallRaidToolTimeSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
+            LockOnWallRaidToolTimeSecondsNUD.BorderStyle = BorderStyle.None;
             LockOnWallRaidToolTimeSecondsNUD.Name = "LockOnWallRaidToolTimeSecondsNUD";
             LockOnWallRaidToolTimeSecondsNUD.Size = new Size(83, 23);
             LockOnWallRaidToolTimeSecondsNUD.TabIndex = 9;

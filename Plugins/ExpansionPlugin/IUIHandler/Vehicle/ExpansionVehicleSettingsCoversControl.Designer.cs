@@ -114,7 +114,7 @@
             VehicleAutoCoverTimeSecondsNUD.Location = new Point(247, 143);
             VehicleAutoCoverTimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             VehicleAutoCoverTimeSecondsNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            VehicleAutoCoverTimeSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
+            VehicleAutoCoverTimeSecondsNUD.BorderStyle = BorderStyle.None;
             VehicleAutoCoverTimeSecondsNUD.Name = "VehicleAutoCoverTimeSecondsNUD";
             VehicleAutoCoverTimeSecondsNUD.Size = new Size(128, 23);
             VehicleAutoCoverTimeSecondsNUD.TabIndex = 5;

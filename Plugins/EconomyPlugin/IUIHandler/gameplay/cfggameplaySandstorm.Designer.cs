@@ -56,7 +56,7 @@
             sandstormFrequencyNUD.Location = new Point(250, 22);
             sandstormFrequencyNUD.Margin = new Padding(4, 3, 4, 3);
             sandstormFrequencyNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            sandstormFrequencyNUD.BorderStyle = BorderStyle.FixedSingle;
+            sandstormFrequencyNUD.BorderStyle = BorderStyle.None;
             sandstormFrequencyNUD.Name = "sandstormFrequencyNUD";
             sandstormFrequencyNUD.Size = new Size(79, 23);
             sandstormFrequencyNUD.TabIndex = 68;

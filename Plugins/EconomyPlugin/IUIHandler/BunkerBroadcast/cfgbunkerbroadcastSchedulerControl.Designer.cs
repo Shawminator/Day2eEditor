@@ -87,7 +87,7 @@
             batchLifetimeLengthNUD.Margin = new Padding(4, 3, 4, 3);
             batchLifetimeLengthNUD.Maximum = new decimal(new int[] { 1000, 0, 0, 0 });
             batchLifetimeLengthNUD.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
-            batchLifetimeLengthNUD.BorderStyle = BorderStyle.FixedSingle;
+            batchLifetimeLengthNUD.BorderStyle = BorderStyle.None;
             batchLifetimeLengthNUD.Name = "batchLifetimeLengthNUD";
             batchLifetimeLengthNUD.Size = new Size(113, 23);
             batchLifetimeLengthNUD.TabIndex = 2;
@@ -112,7 +112,7 @@
             reportIntervalNUD.Margin = new Padding(4, 3, 4, 3);
             reportIntervalNUD.Maximum = new decimal(new int[] { 120, 0, 0, 0 });
             reportIntervalNUD.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
-            reportIntervalNUD.BorderStyle = BorderStyle.FixedSingle;
+            reportIntervalNUD.BorderStyle = BorderStyle.None;
             reportIntervalNUD.Name = "reportIntervalNUD";
             reportIntervalNUD.Size = new Size(113, 23);
             reportIntervalNUD.TabIndex = 4;

@@ -52,7 +52,7 @@
             variablesvarvalueNUD.Location = new Point(71, 22);
             variablesvarvalueNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             variablesvarvalueNUD.Minimum = new decimal(new int[] { 100000000, 0, 0, int.MinValue });
-            variablesvarvalueNUD.BorderStyle = BorderStyle.FixedSingle;
+            variablesvarvalueNUD.BorderStyle = BorderStyle.None;
             variablesvarvalueNUD.Name = "variablesvarvalueNUD";
             variablesvarvalueNUD.Size = new Size(218, 23);
             variablesvarvalueNUD.TabIndex = 72;

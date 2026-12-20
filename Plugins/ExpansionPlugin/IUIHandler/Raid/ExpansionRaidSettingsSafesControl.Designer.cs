@@ -107,7 +107,7 @@
             SafeRaidToolDamagePercentNUD.Location = new Point(211, 192);
             SafeRaidToolDamagePercentNUD.Margin = new Padding(4, 3, 4, 3);
             SafeRaidToolDamagePercentNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            SafeRaidToolDamagePercentNUD.BorderStyle = BorderStyle.FixedSingle;
+            SafeRaidToolDamagePercentNUD.BorderStyle = BorderStyle.None;
             SafeRaidToolDamagePercentNUD.Name = "SafeRaidToolDamagePercentNUD";
             SafeRaidToolDamagePercentNUD.Size = new Size(126, 23);
             SafeRaidToolDamagePercentNUD.TabIndex = 15;
@@ -132,7 +132,7 @@
             SafeRaidToolCyclesNUD.Location = new Point(211, 162);
             SafeRaidToolCyclesNUD.Margin = new Padding(4, 3, 4, 3);
             SafeRaidToolCyclesNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            SafeRaidToolCyclesNUD.BorderStyle = BorderStyle.FixedSingle;
+            SafeRaidToolCyclesNUD.BorderStyle = BorderStyle.None;
             SafeRaidToolCyclesNUD.Name = "SafeRaidToolCyclesNUD";
             SafeRaidToolCyclesNUD.Size = new Size(126, 23);
             SafeRaidToolCyclesNUD.TabIndex = 13;
@@ -157,7 +157,7 @@
             SafeRaidToolTimeSecondsNUD.Location = new Point(211, 132);
             SafeRaidToolTimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             SafeRaidToolTimeSecondsNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            SafeRaidToolTimeSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
+            SafeRaidToolTimeSecondsNUD.BorderStyle = BorderStyle.None;
             SafeRaidToolTimeSecondsNUD.Name = "SafeRaidToolTimeSecondsNUD";
             SafeRaidToolTimeSecondsNUD.Size = new Size(126, 23);
             SafeRaidToolTimeSecondsNUD.TabIndex = 11;
@@ -183,7 +183,7 @@
             SafeProjectileDamageMultiplierNUD.Location = new Point(211, 102);
             SafeProjectileDamageMultiplierNUD.Margin = new Padding(4, 3, 4, 3);
             SafeProjectileDamageMultiplierNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            SafeProjectileDamageMultiplierNUD.BorderStyle = BorderStyle.FixedSingle;
+            SafeProjectileDamageMultiplierNUD.BorderStyle = BorderStyle.None;
             SafeProjectileDamageMultiplierNUD.Name = "SafeProjectileDamageMultiplierNUD";
             SafeProjectileDamageMultiplierNUD.Size = new Size(126, 23);
             SafeProjectileDamageMultiplierNUD.TabIndex = 9;
@@ -209,7 +209,7 @@
             SafeExplosionDamageMultiplierNUD.Location = new Point(211, 72);
             SafeExplosionDamageMultiplierNUD.Margin = new Padding(4, 3, 4, 3);
             SafeExplosionDamageMultiplierNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            SafeExplosionDamageMultiplierNUD.BorderStyle = BorderStyle.FixedSingle;
+            SafeExplosionDamageMultiplierNUD.BorderStyle = BorderStyle.None;
             SafeExplosionDamageMultiplierNUD.Name = "SafeExplosionDamageMultiplierNUD";
             SafeExplosionDamageMultiplierNUD.Size = new Size(126, 23);
             SafeExplosionDamageMultiplierNUD.TabIndex = 7;

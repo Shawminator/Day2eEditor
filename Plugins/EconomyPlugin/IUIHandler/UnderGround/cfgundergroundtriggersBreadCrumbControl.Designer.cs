@@ -159,7 +159,7 @@
             CFGUBreadCrumbRadiusNUD.Margin = new Padding(4, 3, 4, 3);
             CFGUBreadCrumbRadiusNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             CFGUBreadCrumbRadiusNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
-            CFGUBreadCrumbRadiusNUD.BorderStyle = BorderStyle.FixedSingle;
+            CFGUBreadCrumbRadiusNUD.BorderStyle = BorderStyle.None;
             CFGUBreadCrumbRadiusNUD.Name = "CFGUBreadCrumbRadiusNUD";
             CFGUBreadCrumbRadiusNUD.Size = new Size(122, 23);
             CFGUBreadCrumbRadiusNUD.TabIndex = 208;
@@ -208,7 +208,7 @@
             CFGUBreadCrumbEyeAccommodationNUD.Margin = new Padding(4, 3, 4, 3);
             CFGUBreadCrumbEyeAccommodationNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             CFGUBreadCrumbEyeAccommodationNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
-            CFGUBreadCrumbEyeAccommodationNUD.BorderStyle = BorderStyle.FixedSingle;
+            CFGUBreadCrumbEyeAccommodationNUD.BorderStyle = BorderStyle.None;
             CFGUBreadCrumbEyeAccommodationNUD.Name = "CFGUBreadCrumbEyeAccommodationNUD";
             CFGUBreadCrumbEyeAccommodationNUD.Size = new Size(122, 23);
             CFGUBreadCrumbEyeAccommodationNUD.TabIndex = 204;
@@ -224,7 +224,7 @@
             CFGUBreadCrumbPositionZNUD.Margin = new Padding(4, 3, 4, 3);
             CFGUBreadCrumbPositionZNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             CFGUBreadCrumbPositionZNUD.Minimum = new decimal(new int[] { 1000000, 0, 0, int.MinValue });
-            CFGUBreadCrumbPositionZNUD.BorderStyle = BorderStyle.FixedSingle;
+            CFGUBreadCrumbPositionZNUD.BorderStyle = BorderStyle.None;
             CFGUBreadCrumbPositionZNUD.Name = "CFGUBreadCrumbPositionZNUD";
             CFGUBreadCrumbPositionZNUD.Size = new Size(122, 23);
             CFGUBreadCrumbPositionZNUD.TabIndex = 200;
@@ -240,7 +240,7 @@
             CFGUBreadCrumbPositionYNUD.Margin = new Padding(4, 3, 4, 3);
             CFGUBreadCrumbPositionYNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             CFGUBreadCrumbPositionYNUD.Minimum = new decimal(new int[] { 1000000, 0, 0, int.MinValue });
-            CFGUBreadCrumbPositionYNUD.BorderStyle = BorderStyle.FixedSingle;
+            CFGUBreadCrumbPositionYNUD.BorderStyle = BorderStyle.None;
             CFGUBreadCrumbPositionYNUD.Name = "CFGUBreadCrumbPositionYNUD";
             CFGUBreadCrumbPositionYNUD.Size = new Size(122, 23);
             CFGUBreadCrumbPositionYNUD.TabIndex = 199;
@@ -278,7 +278,7 @@
             CFGUBreadCrumbPositionXNUD.Margin = new Padding(4, 3, 4, 3);
             CFGUBreadCrumbPositionXNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             CFGUBreadCrumbPositionXNUD.Minimum = new decimal(new int[] { 1000000, 0, 0, int.MinValue });
-            CFGUBreadCrumbPositionXNUD.BorderStyle = BorderStyle.FixedSingle;
+            CFGUBreadCrumbPositionXNUD.BorderStyle = BorderStyle.None;
             CFGUBreadCrumbPositionXNUD.Name = "CFGUBreadCrumbPositionXNUD";
             CFGUBreadCrumbPositionXNUD.Size = new Size(122, 23);
             CFGUBreadCrumbPositionXNUD.TabIndex = 193;

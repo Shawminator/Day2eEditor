@@ -90,7 +90,7 @@
             CarcgoChanceNUD.Location = new Point(154, 25);
             CarcgoChanceNUD.Margin = new Padding(4, 3, 4, 3);
             CarcgoChanceNUD.Maximum = new decimal(new int[] { 1, 0, 0, 0 });
-            CarcgoChanceNUD.BorderStyle = BorderStyle.FixedSingle;
+            CarcgoChanceNUD.BorderStyle = BorderStyle.None;
             CarcgoChanceNUD.Name = "CarcgoChanceNUD";
             CarcgoChanceNUD.Size = new Size(112, 23);
             CarcgoChanceNUD.TabIndex = 64;

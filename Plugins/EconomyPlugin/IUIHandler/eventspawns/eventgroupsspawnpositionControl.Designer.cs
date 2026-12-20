@@ -123,7 +123,7 @@
             EventSpawnPosXNUD.Margin = new Padding(4, 3, 4, 3);
             EventSpawnPosXNUD.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
             EventSpawnPosXNUD.Minimum = new decimal(new int[] { 30000, 0, 0, int.MinValue });
-            EventSpawnPosXNUD.BorderStyle = BorderStyle.FixedSingle;
+            EventSpawnPosXNUD.BorderStyle = BorderStyle.None;
             EventSpawnPosXNUD.Name = "EventSpawnPosXNUD";
             EventSpawnPosXNUD.Size = new Size(115, 23);
             EventSpawnPosXNUD.TabIndex = 1;
@@ -150,7 +150,7 @@
             EventSpawnPosYNUD.Margin = new Padding(4, 3, 4, 3);
             EventSpawnPosYNUD.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
             EventSpawnPosYNUD.Minimum = new decimal(new int[] { 30000, 0, 0, int.MinValue });
-            EventSpawnPosYNUD.BorderStyle = BorderStyle.FixedSingle;
+            EventSpawnPosYNUD.BorderStyle = BorderStyle.None;
             EventSpawnPosYNUD.Name = "EventSpawnPosYNUD";
             EventSpawnPosYNUD.Size = new Size(115, 23);
             EventSpawnPosYNUD.TabIndex = 5;
@@ -166,7 +166,7 @@
             EventSpawnPosZNUD.Margin = new Padding(4, 3, 4, 3);
             EventSpawnPosZNUD.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
             EventSpawnPosZNUD.Minimum = new decimal(new int[] { 30000, 0, 0, int.MinValue });
-            EventSpawnPosZNUD.BorderStyle = BorderStyle.FixedSingle;
+            EventSpawnPosZNUD.BorderStyle = BorderStyle.None;
             EventSpawnPosZNUD.Name = "EventSpawnPosZNUD";
             EventSpawnPosZNUD.Size = new Size(115, 23);
             EventSpawnPosZNUD.TabIndex = 3;
@@ -193,7 +193,7 @@
             EventSpawnPosANUD.Margin = new Padding(4, 3, 4, 3);
             EventSpawnPosANUD.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
             EventSpawnPosANUD.Minimum = new decimal(new int[] { 30000, 0, 0, int.MinValue });
-            EventSpawnPosANUD.BorderStyle = BorderStyle.FixedSingle;
+            EventSpawnPosANUD.BorderStyle = BorderStyle.None;
             EventSpawnPosANUD.Name = "EventSpawnPosANUD";
             EventSpawnPosANUD.Size = new Size(115, 23);
             EventSpawnPosANUD.TabIndex = 7;

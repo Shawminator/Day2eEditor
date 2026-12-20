@@ -81,7 +81,7 @@
             ProjectileDamageMultiplierNUD.Location = new Point(178, 113);
             ProjectileDamageMultiplierNUD.Margin = new Padding(4, 3, 4, 3);
             ProjectileDamageMultiplierNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            ProjectileDamageMultiplierNUD.BorderStyle = BorderStyle.FixedSingle;
+            ProjectileDamageMultiplierNUD.BorderStyle = BorderStyle.None;
             ProjectileDamageMultiplierNUD.Name = "ProjectileDamageMultiplierNUD";
             ProjectileDamageMultiplierNUD.Size = new Size(135, 23);
             ProjectileDamageMultiplierNUD.TabIndex = 10;
@@ -107,7 +107,7 @@
             ExplosionDamageMultiplierNUD.Location = new Point(178, 83);
             ExplosionDamageMultiplierNUD.Margin = new Padding(4, 3, 4, 3);
             ExplosionDamageMultiplierNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            ExplosionDamageMultiplierNUD.BorderStyle = BorderStyle.FixedSingle;
+            ExplosionDamageMultiplierNUD.BorderStyle = BorderStyle.None;
             ExplosionDamageMultiplierNUD.Name = "ExplosionDamageMultiplierNUD";
             ExplosionDamageMultiplierNUD.Size = new Size(135, 23);
             ExplosionDamageMultiplierNUD.TabIndex = 8;
@@ -133,7 +133,7 @@
             ExplosionTimeNUD.Location = new Point(178, 53);
             ExplosionTimeNUD.Margin = new Padding(4, 3, 4, 3);
             ExplosionTimeNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            ExplosionTimeNUD.BorderStyle = BorderStyle.FixedSingle;
+            ExplosionTimeNUD.BorderStyle = BorderStyle.None;
             ExplosionTimeNUD.Name = "ExplosionTimeNUD";
             ExplosionTimeNUD.Size = new Size(135, 23);
             ExplosionTimeNUD.TabIndex = 6;

@@ -93,7 +93,7 @@
             NumberOfLootPointsNUD.Location = new Point(190, 54);
             NumberOfLootPointsNUD.Margin = new Padding(4, 3, 4, 3);
             NumberOfLootPointsNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
-            NumberOfLootPointsNUD.BorderStyle = BorderStyle.FixedSingle;
+            NumberOfLootPointsNUD.BorderStyle = BorderStyle.None;
             NumberOfLootPointsNUD.Name = "NumberOfLootPointsNUD";
             NumberOfLootPointsNUD.Size = new Size(230, 23);
             NumberOfLootPointsNUD.TabIndex = 3;

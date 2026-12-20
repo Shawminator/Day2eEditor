@@ -95,7 +95,7 @@
             MissionDropXNUD.Margin = new Padding(4, 3, 4, 3);
             MissionDropXNUD.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
             MissionDropXNUD.Minimum = new decimal(new int[] { 50000, 0, 0, int.MinValue });
-            MissionDropXNUD.BorderStyle = BorderStyle.FixedSingle;
+            MissionDropXNUD.BorderStyle = BorderStyle.None;
             MissionDropXNUD.Name = "MissionDropXNUD";
             MissionDropXNUD.Size = new Size(172, 23);
             MissionDropXNUD.TabIndex = 3;
@@ -133,7 +133,7 @@
             MissionDropRadiusNUD.Location = new Point(93, 113);
             MissionDropRadiusNUD.Margin = new Padding(4, 3, 4, 3);
             MissionDropRadiusNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            MissionDropRadiusNUD.BorderStyle = BorderStyle.FixedSingle;
+            MissionDropRadiusNUD.BorderStyle = BorderStyle.None;
             MissionDropRadiusNUD.Name = "MissionDropRadiusNUD";
             MissionDropRadiusNUD.Size = new Size(172, 23);
             MissionDropRadiusNUD.TabIndex = 7;
@@ -150,7 +150,7 @@
             MissionDropYNUD.Margin = new Padding(4, 3, 4, 3);
             MissionDropYNUD.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
             MissionDropYNUD.Minimum = new decimal(new int[] { 50000, 0, 0, int.MinValue });
-            MissionDropYNUD.BorderStyle = BorderStyle.FixedSingle;
+            MissionDropYNUD.BorderStyle = BorderStyle.None;
             MissionDropYNUD.Name = "MissionDropYNUD";
             MissionDropYNUD.Size = new Size(172, 23);
             MissionDropYNUD.TabIndex = 5;

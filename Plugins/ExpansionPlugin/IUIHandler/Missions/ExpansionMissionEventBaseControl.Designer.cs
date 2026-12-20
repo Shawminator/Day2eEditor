@@ -96,7 +96,7 @@
             ObjectiveNUD.Location = new Point(184, 172);
             ObjectiveNUD.Margin = new Padding(4, 3, 4, 3);
             ObjectiveNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            ObjectiveNUD.BorderStyle = BorderStyle.FixedSingle;
+            ObjectiveNUD.BorderStyle = BorderStyle.None;
             ObjectiveNUD.Name = "ObjectiveNUD";
             ObjectiveNUD.Size = new Size(151, 23);
             ObjectiveNUD.TabIndex = 14;
@@ -112,7 +112,7 @@
             DifficultyNUD.Location = new Point(184, 143);
             DifficultyNUD.Margin = new Padding(4, 3, 4, 3);
             DifficultyNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            DifficultyNUD.BorderStyle = BorderStyle.FixedSingle;
+            DifficultyNUD.BorderStyle = BorderStyle.None;
             DifficultyNUD.Name = "DifficultyNUD";
             DifficultyNUD.Size = new Size(151, 23);
             DifficultyNUD.TabIndex = 13;
@@ -231,7 +231,7 @@
             WeightNUD.Location = new Point(184, 47);
             WeightNUD.Margin = new Padding(4, 3, 4, 3);
             WeightNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            WeightNUD.BorderStyle = BorderStyle.FixedSingle;
+            WeightNUD.BorderStyle = BorderStyle.None;
             WeightNUD.Name = "WeightNUD";
             WeightNUD.Size = new Size(118, 23);
             WeightNUD.TabIndex = 7;
@@ -246,7 +246,7 @@
             MissionMaxTimeNUD.Location = new Point(184, 83);
             MissionMaxTimeNUD.Margin = new Padding(4, 3, 4, 3);
             MissionMaxTimeNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            MissionMaxTimeNUD.BorderStyle = BorderStyle.FixedSingle;
+            MissionMaxTimeNUD.BorderStyle = BorderStyle.None;
             MissionMaxTimeNUD.Name = "MissionMaxTimeNUD";
             MissionMaxTimeNUD.Size = new Size(118, 23);
             MissionMaxTimeNUD.TabIndex = 9;

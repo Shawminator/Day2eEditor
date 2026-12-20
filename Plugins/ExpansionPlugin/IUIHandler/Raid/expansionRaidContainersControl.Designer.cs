@@ -97,7 +97,7 @@
             LockOnContainerRaidToolDamagePercentNUD.Location = new Point(288, 136);
             LockOnContainerRaidToolDamagePercentNUD.Margin = new Padding(4, 3, 4, 3);
             LockOnContainerRaidToolDamagePercentNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            LockOnContainerRaidToolDamagePercentNUD.BorderStyle = BorderStyle.FixedSingle;
+            LockOnContainerRaidToolDamagePercentNUD.BorderStyle = BorderStyle.None;
             LockOnContainerRaidToolDamagePercentNUD.Name = "LockOnContainerRaidToolDamagePercentNUD";
             LockOnContainerRaidToolDamagePercentNUD.Size = new Size(121, 23);
             LockOnContainerRaidToolDamagePercentNUD.TabIndex = 11;
@@ -122,7 +122,7 @@
             LockOnContainerRaidToolCyclesNUD.Location = new Point(288, 107);
             LockOnContainerRaidToolCyclesNUD.Margin = new Padding(4, 3, 4, 3);
             LockOnContainerRaidToolCyclesNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            LockOnContainerRaidToolCyclesNUD.BorderStyle = BorderStyle.FixedSingle;
+            LockOnContainerRaidToolCyclesNUD.BorderStyle = BorderStyle.None;
             LockOnContainerRaidToolCyclesNUD.Name = "LockOnContainerRaidToolCyclesNUD";
             LockOnContainerRaidToolCyclesNUD.Size = new Size(121, 23);
             LockOnContainerRaidToolCyclesNUD.TabIndex = 9;
@@ -147,7 +147,7 @@
             LockOnContainerRaidToolTimeSecondsNUD.Location = new Point(288, 78);
             LockOnContainerRaidToolTimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             LockOnContainerRaidToolTimeSecondsNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            LockOnContainerRaidToolTimeSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
+            LockOnContainerRaidToolTimeSecondsNUD.BorderStyle = BorderStyle.None;
             LockOnContainerRaidToolTimeSecondsNUD.Name = "LockOnContainerRaidToolTimeSecondsNUD";
             LockOnContainerRaidToolTimeSecondsNUD.Size = new Size(121, 23);
             LockOnContainerRaidToolTimeSecondsNUD.TabIndex = 7;

@@ -87,7 +87,7 @@
             eventzonedNUD.Margin = new Padding(4, 3, 4, 3);
             eventzonedNUD.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
             eventzonedNUD.Minimum = new decimal(new int[] { 30000, 0, 0, int.MinValue });
-            eventzonedNUD.BorderStyle = BorderStyle.FixedSingle;
+            eventzonedNUD.BorderStyle = BorderStyle.None;
             eventzonedNUD.Name = "eventzonedNUD";
             eventzonedNUD.Size = new Size(115, 23);
             eventzonedNUD.TabIndex = 9;
@@ -124,7 +124,7 @@
             eventzonesminNUD.Margin = new Padding(4, 3, 4, 3);
             eventzonesminNUD.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
             eventzonesminNUD.Minimum = new decimal(new int[] { 30000, 0, 0, int.MinValue });
-            eventzonesminNUD.BorderStyle = BorderStyle.FixedSingle;
+            eventzonesminNUD.BorderStyle = BorderStyle.None;
             eventzonesminNUD.Name = "eventzonesminNUD";
             eventzonesminNUD.Size = new Size(115, 23);
             eventzonesminNUD.TabIndex = 1;
@@ -161,7 +161,7 @@
             eventzonedmaxNUD.Margin = new Padding(4, 3, 4, 3);
             eventzonedmaxNUD.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
             eventzonedmaxNUD.Minimum = new decimal(new int[] { 30000, 0, 0, int.MinValue });
-            eventzonedmaxNUD.BorderStyle = BorderStyle.FixedSingle;
+            eventzonedmaxNUD.BorderStyle = BorderStyle.None;
             eventzonedmaxNUD.Name = "eventzonedmaxNUD";
             eventzonedmaxNUD.Size = new Size(115, 23);
             eventzonedmaxNUD.TabIndex = 7;
@@ -176,7 +176,7 @@
             eventzonesmaxNUD.Margin = new Padding(4, 3, 4, 3);
             eventzonesmaxNUD.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
             eventzonesmaxNUD.Minimum = new decimal(new int[] { 30000, 0, 0, int.MinValue });
-            eventzonesmaxNUD.BorderStyle = BorderStyle.FixedSingle;
+            eventzonesmaxNUD.BorderStyle = BorderStyle.None;
             eventzonesmaxNUD.Name = "eventzonesmaxNUD";
             eventzonesmaxNUD.Size = new Size(115, 23);
             eventzonesmaxNUD.TabIndex = 3;
@@ -191,7 +191,7 @@
             eventzonedminNUD.Margin = new Padding(4, 3, 4, 3);
             eventzonedminNUD.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
             eventzonedminNUD.Minimum = new decimal(new int[] { 30000, 0, 0, int.MinValue });
-            eventzonedminNUD.BorderStyle = BorderStyle.FixedSingle;
+            eventzonedminNUD.BorderStyle = BorderStyle.None;
             eventzonedminNUD.Name = "eventzonedminNUD";
             eventzonedminNUD.Size = new Size(115, 23);
             eventzonedminNUD.TabIndex = 5;

@@ -81,7 +81,7 @@
             BlackoutSecondsNUD.Location = new Point(190, 25);
             BlackoutSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             BlackoutSecondsNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
-            BlackoutSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
+            BlackoutSecondsNUD.BorderStyle = BorderStyle.None;
             BlackoutSecondsNUD.Name = "BlackoutSecondsNUD";
             BlackoutSecondsNUD.Size = new Size(230, 23);
             BlackoutSecondsNUD.TabIndex = 1;
@@ -106,7 +106,7 @@
             ReducedBlackoutSecondsNUD.Location = new Point(190, 54);
             ReducedBlackoutSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             ReducedBlackoutSecondsNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
-            ReducedBlackoutSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
+            ReducedBlackoutSecondsNUD.BorderStyle = BorderStyle.None;
             ReducedBlackoutSecondsNUD.Name = "ReducedBlackoutSecondsNUD";
             ReducedBlackoutSecondsNUD.Size = new Size(230, 23);
             ReducedBlackoutSecondsNUD.TabIndex = 3;
@@ -131,7 +131,7 @@
             GroundZeroRadiusNUD.Location = new Point(190, 83);
             GroundZeroRadiusNUD.Margin = new Padding(4, 3, 4, 3);
             GroundZeroRadiusNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
-            GroundZeroRadiusNUD.BorderStyle = BorderStyle.FixedSingle;
+            GroundZeroRadiusNUD.BorderStyle = BorderStyle.None;
             GroundZeroRadiusNUD.Name = "GroundZeroRadiusNUD";
             GroundZeroRadiusNUD.Size = new Size(230, 23);
             GroundZeroRadiusNUD.TabIndex = 5;
@@ -156,7 +156,7 @@
             ShockwaveRadiusNUD.Location = new Point(190, 112);
             ShockwaveRadiusNUD.Margin = new Padding(4, 3, 4, 3);
             ShockwaveRadiusNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
-            ShockwaveRadiusNUD.BorderStyle = BorderStyle.FixedSingle;
+            ShockwaveRadiusNUD.BorderStyle = BorderStyle.None;
             ShockwaveRadiusNUD.Name = "ShockwaveRadiusNUD";
             ShockwaveRadiusNUD.Size = new Size(230, 23);
             ShockwaveRadiusNUD.TabIndex = 7;

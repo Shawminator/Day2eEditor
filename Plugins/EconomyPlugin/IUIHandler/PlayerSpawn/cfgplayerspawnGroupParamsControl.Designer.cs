@@ -111,7 +111,7 @@
             GroupParamscounterNUD.Margin = new Padding(4, 3, 4, 3);
             GroupParamscounterNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             GroupParamscounterNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            GroupParamscounterNUD.BorderStyle = BorderStyle.FixedSingle;
+            GroupParamscounterNUD.BorderStyle = BorderStyle.None;
             GroupParamscounterNUD.Name = "GroupParamscounterNUD";
             GroupParamscounterNUD.Size = new Size(79, 23);
             GroupParamscounterNUD.TabIndex = 10;
@@ -148,7 +148,7 @@
             GroupParamslifetimeNUD.Margin = new Padding(4, 3, 4, 3);
             GroupParamslifetimeNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             GroupParamslifetimeNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            GroupParamslifetimeNUD.BorderStyle = BorderStyle.FixedSingle;
+            GroupParamslifetimeNUD.BorderStyle = BorderStyle.None;
             GroupParamslifetimeNUD.Name = "GroupParamslifetimeNUD";
             GroupParamslifetimeNUD.Size = new Size(79, 23);
             GroupParamslifetimeNUD.TabIndex = 8;

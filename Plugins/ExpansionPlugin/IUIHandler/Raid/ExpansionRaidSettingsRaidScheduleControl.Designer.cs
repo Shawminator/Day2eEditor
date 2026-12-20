@@ -80,7 +80,7 @@
             DurationMinutesNUD.Location = new Point(133, 112);
             DurationMinutesNUD.Margin = new Padding(4, 3, 4, 3);
             DurationMinutesNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            DurationMinutesNUD.BorderStyle = BorderStyle.FixedSingle;
+            DurationMinutesNUD.BorderStyle = BorderStyle.None;
             DurationMinutesNUD.Name = "DurationMinutesNUD";
             DurationMinutesNUD.Size = new Size(141, 23);
             DurationMinutesNUD.TabIndex = 10;
@@ -105,7 +105,7 @@
             StartMinuteNUD.Location = new Point(133, 82);
             StartMinuteNUD.Margin = new Padding(4, 3, 4, 3);
             StartMinuteNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            StartMinuteNUD.BorderStyle = BorderStyle.FixedSingle;
+            StartMinuteNUD.BorderStyle = BorderStyle.None;
             StartMinuteNUD.Name = "StartMinuteNUD";
             StartMinuteNUD.Size = new Size(141, 23);
             StartMinuteNUD.TabIndex = 8;
@@ -130,7 +130,7 @@
             StartHourNUD.Location = new Point(133, 52);
             StartHourNUD.Margin = new Padding(4, 3, 4, 3);
             StartHourNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            StartHourNUD.BorderStyle = BorderStyle.FixedSingle;
+            StartHourNUD.BorderStyle = BorderStyle.None;
             StartHourNUD.Name = "StartHourNUD";
             StartHourNUD.Size = new Size(141, 23);
             StartHourNUD.TabIndex = 6;

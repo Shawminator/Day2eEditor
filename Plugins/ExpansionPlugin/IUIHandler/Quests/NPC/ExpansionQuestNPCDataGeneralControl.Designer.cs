@@ -226,7 +226,7 @@
             ConfigVersionNUD.Location = new Point(120, 53);
             ConfigVersionNUD.Margin = new Padding(4, 3, 4, 3);
             ConfigVersionNUD.Maximum = new decimal(new int[] { 1000000000, 0, 0, 0 });
-            ConfigVersionNUD.BorderStyle = BorderStyle.FixedSingle;
+            ConfigVersionNUD.BorderStyle = BorderStyle.None;
             ConfigVersionNUD.Name = "ConfigVersionNUD";
             ConfigVersionNUD.ReadOnly = true;
             ConfigVersionNUD.Size = new Size(140, 23);
@@ -241,7 +241,7 @@
             IDNUD.Location = new Point(120, 83);
             IDNUD.Margin = new Padding(4, 3, 4, 3);
             IDNUD.Maximum = new decimal(new int[] { 1000000000, 0, 0, 0 });
-            IDNUD.BorderStyle = BorderStyle.FixedSingle;
+            IDNUD.BorderStyle = BorderStyle.None;
             IDNUD.Name = "IDNUD";
             IDNUD.Size = new Size(140, 23);
             IDNUD.TabIndex = 107;

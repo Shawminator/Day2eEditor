@@ -88,7 +88,7 @@
             MAPXNUD.Margin = new Padding(4, 3, 4, 3);
             MAPXNUD.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
             MAPXNUD.Minimum = new decimal(new int[] { 30000, 0, 0, int.MinValue });
-            MAPXNUD.BorderStyle = BorderStyle.FixedSingle;
+            MAPXNUD.BorderStyle = BorderStyle.None;
             MAPXNUD.Name = "MAPXNUD";
             MAPXNUD.Size = new Size(217, 23);
             MAPXNUD.TabIndex = 1;
@@ -115,7 +115,7 @@
             RESOLUTIONNUD.Margin = new Padding(4, 3, 4, 3);
             RESOLUTIONNUD.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
             RESOLUTIONNUD.Minimum = new decimal(new int[] { 30000, 0, 0, int.MinValue });
-            RESOLUTIONNUD.BorderStyle = BorderStyle.FixedSingle;
+            RESOLUTIONNUD.BorderStyle = BorderStyle.None;
             RESOLUTIONNUD.Name = "RESOLUTIONNUD";
             RESOLUTIONNUD.Size = new Size(217, 23);
             RESOLUTIONNUD.TabIndex = 5;
@@ -130,7 +130,7 @@
             MAPZNUD.Margin = new Padding(4, 3, 4, 3);
             MAPZNUD.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
             MAPZNUD.Minimum = new decimal(new int[] { 30000, 0, 0, int.MinValue });
-            MAPZNUD.BorderStyle = BorderStyle.FixedSingle;
+            MAPZNUD.BorderStyle = BorderStyle.None;
             MAPZNUD.Name = "MAPZNUD";
             MAPZNUD.Size = new Size(217, 23);
             MAPZNUD.TabIndex = 3;

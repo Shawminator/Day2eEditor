@@ -154,7 +154,7 @@
             eventgrouplootmaxNUD.Location = new Point(99, 288);
             eventgrouplootmaxNUD.Margin = new Padding(4, 3, 4, 3);
             eventgrouplootmaxNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
-            eventgrouplootmaxNUD.BorderStyle = BorderStyle.FixedSingle;
+            eventgrouplootmaxNUD.BorderStyle = BorderStyle.None;
             eventgrouplootmaxNUD.Name = "eventgrouplootmaxNUD";
             eventgrouplootmaxNUD.Size = new Size(159, 23);
             eventgrouplootmaxNUD.TabIndex = 18;
@@ -193,7 +193,7 @@
             eventgroupLootminNUD.Location = new Point(99, 258);
             eventgroupLootminNUD.Margin = new Padding(4, 3, 4, 3);
             eventgroupLootminNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            eventgroupLootminNUD.BorderStyle = BorderStyle.FixedSingle;
+            eventgroupLootminNUD.BorderStyle = BorderStyle.None;
             eventgroupLootminNUD.Name = "eventgroupLootminNUD";
             eventgroupLootminNUD.Size = new Size(159, 23);
             eventgroupLootminNUD.TabIndex = 15;
@@ -233,7 +233,7 @@
             eventgroupANUD.Margin = new Padding(4, 3, 4, 3);
             eventgroupANUD.Maximum = new decimal(new int[] { 100000000, 0, 0, 0 });
             eventgroupANUD.Minimum = new decimal(new int[] { 1000000, 0, 0, int.MinValue });
-            eventgroupANUD.BorderStyle = BorderStyle.FixedSingle;
+            eventgroupANUD.BorderStyle = BorderStyle.None;
             eventgroupANUD.Name = "eventgroupANUD";
             eventgroupANUD.Size = new Size(159, 23);
             eventgroupANUD.TabIndex = 10;
@@ -260,7 +260,7 @@
             eventgroupZNUD.Margin = new Padding(4, 3, 4, 3);
             eventgroupZNUD.Maximum = new decimal(new int[] { 100000000, 0, 0, 0 });
             eventgroupZNUD.Minimum = new decimal(new int[] { 1000000, 0, 0, int.MinValue });
-            eventgroupZNUD.BorderStyle = BorderStyle.FixedSingle;
+            eventgroupZNUD.BorderStyle = BorderStyle.None;
             eventgroupZNUD.Name = "eventgroupZNUD";
             eventgroupZNUD.Size = new Size(159, 23);
             eventgroupZNUD.TabIndex = 8;
@@ -287,7 +287,7 @@
             eventgroupYNUD.Margin = new Padding(4, 3, 4, 3);
             eventgroupYNUD.Maximum = new decimal(new int[] { 100000000, 0, 0, 0 });
             eventgroupYNUD.Minimum = new decimal(new int[] { 1000000, 0, 0, int.MinValue });
-            eventgroupYNUD.BorderStyle = BorderStyle.FixedSingle;
+            eventgroupYNUD.BorderStyle = BorderStyle.None;
             eventgroupYNUD.Name = "eventgroupYNUD";
             eventgroupYNUD.Size = new Size(159, 23);
             eventgroupYNUD.TabIndex = 5;
@@ -314,7 +314,7 @@
             eventgroupXNUD.Margin = new Padding(4, 3, 4, 3);
             eventgroupXNUD.Maximum = new decimal(new int[] { 100000000, 0, 0, 0 });
             eventgroupXNUD.Minimum = new decimal(new int[] { 1000000, 0, 0, int.MinValue });
-            eventgroupXNUD.BorderStyle = BorderStyle.FixedSingle;
+            eventgroupXNUD.BorderStyle = BorderStyle.None;
             eventgroupXNUD.Name = "eventgroupXNUD";
             eventgroupXNUD.Size = new Size(159, 23);
             eventgroupXNUD.TabIndex = 3;

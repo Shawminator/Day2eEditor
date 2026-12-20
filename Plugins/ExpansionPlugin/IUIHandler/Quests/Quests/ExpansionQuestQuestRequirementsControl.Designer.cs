@@ -79,7 +79,7 @@
             ReputationRequirementNUD.Margin = new Padding(4, 3, 4, 3);
             ReputationRequirementNUD.Maximum = new decimal(new int[] { 1000000000, 0, 0, 0 });
             ReputationRequirementNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            ReputationRequirementNUD.BorderStyle = BorderStyle.FixedSingle;
+            ReputationRequirementNUD.BorderStyle = BorderStyle.None;
             ReputationRequirementNUD.Name = "ReputationRequirementNUD";
             ReputationRequirementNUD.Size = new Size(140, 23);
             ReputationRequirementNUD.TabIndex = 183;
@@ -94,7 +94,7 @@
             ReputationRewardNUD.Location = new Point(216, 23);
             ReputationRewardNUD.Margin = new Padding(4, 3, 4, 3);
             ReputationRewardNUD.Maximum = new decimal(new int[] { 1000000000, 0, 0, 0 });
-            ReputationRewardNUD.BorderStyle = BorderStyle.FixedSingle;
+            ReputationRewardNUD.BorderStyle = BorderStyle.None;
             ReputationRewardNUD.Name = "ReputationRewardNUD";
             ReputationRewardNUD.Size = new Size(140, 23);
             ReputationRewardNUD.TabIndex = 182;

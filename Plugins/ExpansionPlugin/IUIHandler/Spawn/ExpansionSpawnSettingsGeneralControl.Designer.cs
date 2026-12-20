@@ -202,7 +202,7 @@
             TerritoryRespawnCooldownNUD.Location = new Point(190, 263);
             TerritoryRespawnCooldownNUD.Margin = new Padding(4, 3, 4, 3);
             TerritoryRespawnCooldownNUD.Maximum = new decimal(new int[] { 200000, 0, 0, 0 });
-            TerritoryRespawnCooldownNUD.BorderStyle = BorderStyle.FixedSingle;
+            TerritoryRespawnCooldownNUD.BorderStyle = BorderStyle.None;
             TerritoryRespawnCooldownNUD.Name = "TerritoryRespawnCooldownNUD";
             TerritoryRespawnCooldownNUD.Size = new Size(131, 23);
             TerritoryRespawnCooldownNUD.TabIndex = 18;
@@ -271,7 +271,7 @@
             PunishTimeframeNUD.Location = new Point(190, 353);
             PunishTimeframeNUD.Margin = new Padding(4, 3, 4, 3);
             PunishTimeframeNUD.Maximum = new decimal(new int[] { 200000, 0, 0, 0 });
-            PunishTimeframeNUD.BorderStyle = BorderStyle.FixedSingle;
+            PunishTimeframeNUD.BorderStyle = BorderStyle.None;
             PunishTimeframeNUD.Name = "PunishTimeframeNUD";
             PunishTimeframeNUD.Size = new Size(131, 23);
             PunishTimeframeNUD.TabIndex = 16;
@@ -297,7 +297,7 @@
             PunishCooldownNUD.Location = new Point(190, 323);
             PunishCooldownNUD.Margin = new Padding(4, 3, 4, 3);
             PunishCooldownNUD.Maximum = new decimal(new int[] { 200000, 0, 0, 0 });
-            PunishCooldownNUD.BorderStyle = BorderStyle.FixedSingle;
+            PunishCooldownNUD.BorderStyle = BorderStyle.None;
             PunishCooldownNUD.Name = "PunishCooldownNUD";
             PunishCooldownNUD.Size = new Size(131, 23);
             PunishCooldownNUD.TabIndex = 12;
@@ -323,7 +323,7 @@
             RespawnCooldownNUD.Location = new Point(190, 233);
             RespawnCooldownNUD.Margin = new Padding(4, 3, 4, 3);
             RespawnCooldownNUD.Maximum = new decimal(new int[] { 200000, 0, 0, 0 });
-            RespawnCooldownNUD.BorderStyle = BorderStyle.FixedSingle;
+            RespawnCooldownNUD.BorderStyle = BorderStyle.None;
             RespawnCooldownNUD.Name = "RespawnCooldownNUD";
             RespawnCooldownNUD.Size = new Size(131, 23);
             RespawnCooldownNUD.TabIndex = 8;
@@ -360,7 +360,7 @@
             SpawnWaterValueNUD.Location = new Point(190, 173);
             SpawnWaterValueNUD.Margin = new Padding(4, 3, 4, 3);
             SpawnWaterValueNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            SpawnWaterValueNUD.BorderStyle = BorderStyle.FixedSingle;
+            SpawnWaterValueNUD.BorderStyle = BorderStyle.None;
             SpawnWaterValueNUD.Name = "SpawnWaterValueNUD";
             SpawnWaterValueNUD.Size = new Size(131, 23);
             SpawnWaterValueNUD.TabIndex = 15;
@@ -386,7 +386,7 @@
             SpawnEnergyValueNUD.Location = new Point(190, 143);
             SpawnEnergyValueNUD.Margin = new Padding(4, 3, 4, 3);
             SpawnEnergyValueNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            SpawnEnergyValueNUD.BorderStyle = BorderStyle.FixedSingle;
+            SpawnEnergyValueNUD.BorderStyle = BorderStyle.None;
             SpawnEnergyValueNUD.Name = "SpawnEnergyValueNUD";
             SpawnEnergyValueNUD.Size = new Size(131, 23);
             SpawnEnergyValueNUD.TabIndex = 11;
@@ -412,7 +412,7 @@
             SpawnHealthValueNUD.Location = new Point(190, 113);
             SpawnHealthValueNUD.Margin = new Padding(4, 3, 4, 3);
             SpawnHealthValueNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            SpawnHealthValueNUD.BorderStyle = BorderStyle.FixedSingle;
+            SpawnHealthValueNUD.BorderStyle = BorderStyle.None;
             SpawnHealthValueNUD.Name = "SpawnHealthValueNUD";
             SpawnHealthValueNUD.Size = new Size(131, 23);
             SpawnHealthValueNUD.TabIndex = 7;

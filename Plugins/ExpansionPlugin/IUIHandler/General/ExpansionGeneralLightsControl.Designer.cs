@@ -101,7 +101,7 @@
             numericUpDown34.Location = new Point(177, 114);
             numericUpDown34.Margin = new Padding(4, 3, 4, 3);
             numericUpDown34.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            numericUpDown34.BorderStyle = BorderStyle.FixedSingle;
+            numericUpDown34.BorderStyle = BorderStyle.None;
             numericUpDown34.Name = "numericUpDown34";
             numericUpDown34.Size = new Size(122, 23);
             numericUpDown34.TabIndex = 5;

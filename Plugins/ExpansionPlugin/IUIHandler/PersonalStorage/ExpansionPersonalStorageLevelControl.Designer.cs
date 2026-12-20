@@ -62,7 +62,7 @@
             QuestIDNUD.Location = new Point(205, 53);
             QuestIDNUD.Margin = new Padding(4, 3, 4, 3);
             QuestIDNUD.Maximum = new decimal(new int[] { 1874919423, 2328306, 0, 0 });
-            QuestIDNUD.BorderStyle = BorderStyle.FixedSingle;
+            QuestIDNUD.BorderStyle = BorderStyle.None;
             QuestIDNUD.Name = "QuestIDNUD";
             QuestIDNUD.Size = new Size(151, 23);
             QuestIDNUD.TabIndex = 59;
@@ -88,7 +88,7 @@
             ReputationRequirementNUD.Margin = new Padding(4, 3, 4, 3);
             ReputationRequirementNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             ReputationRequirementNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            ReputationRequirementNUD.BorderStyle = BorderStyle.FixedSingle;
+            ReputationRequirementNUD.BorderStyle = BorderStyle.None;
             ReputationRequirementNUD.Name = "ReputationRequirementNUD";
             ReputationRequirementNUD.Size = new Size(151, 23);
             ReputationRequirementNUD.TabIndex = 57;

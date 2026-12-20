@@ -138,7 +138,7 @@
             ObjectivesTargetMinDistanceNUD.Margin = new Padding(4, 3, 4, 3);
             ObjectivesTargetMinDistanceNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             ObjectivesTargetMinDistanceNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            ObjectivesTargetMinDistanceNUD.BorderStyle = BorderStyle.FixedSingle;
+            ObjectivesTargetMinDistanceNUD.BorderStyle = BorderStyle.None;
             ObjectivesTargetMinDistanceNUD.Name = "ObjectivesTargetMinDistanceNUD";
             ObjectivesTargetMinDistanceNUD.Size = new Size(124, 23);
             ObjectivesTargetMinDistanceNUD.TabIndex = 362;
@@ -185,7 +185,7 @@
             ObjectivesTargetAmountNUD.Location = new Point(130, 23);
             ObjectivesTargetAmountNUD.Margin = new Padding(4, 3, 4, 3);
             ObjectivesTargetAmountNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            ObjectivesTargetAmountNUD.BorderStyle = BorderStyle.FixedSingle;
+            ObjectivesTargetAmountNUD.BorderStyle = BorderStyle.None;
             ObjectivesTargetAmountNUD.Name = "ObjectivesTargetAmountNUD";
             ObjectivesTargetAmountNUD.Size = new Size(124, 23);
             ObjectivesTargetAmountNUD.TabIndex = 341;
@@ -213,7 +213,7 @@
             ObjectivesTargetMaxDistanceNUD.Margin = new Padding(4, 3, 4, 3);
             ObjectivesTargetMaxDistanceNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             ObjectivesTargetMaxDistanceNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            ObjectivesTargetMaxDistanceNUD.BorderStyle = BorderStyle.FixedSingle;
+            ObjectivesTargetMaxDistanceNUD.BorderStyle = BorderStyle.None;
             ObjectivesTargetMaxDistanceNUD.Name = "ObjectivesTargetMaxDistanceNUD";
             ObjectivesTargetMaxDistanceNUD.Size = new Size(124, 23);
             ObjectivesTargetMaxDistanceNUD.TabIndex = 339;

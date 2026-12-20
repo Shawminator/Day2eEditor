@@ -121,7 +121,7 @@
             OCLmaxNUD.Margin = new Padding(4, 3, 4, 3);
             OCLmaxNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             OCLmaxNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            OCLmaxNUD.BorderStyle = BorderStyle.FixedSingle;
+            OCLmaxNUD.BorderStyle = BorderStyle.None;
             OCLmaxNUD.Name = "OCLmaxNUD";
             OCLmaxNUD.Size = new Size(91, 23);
             OCLmaxNUD.TabIndex = 72;
@@ -138,7 +138,7 @@
             OCLminNUD.Margin = new Padding(4, 3, 4, 3);
             OCLminNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             OCLminNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            OCLminNUD.BorderStyle = BorderStyle.FixedSingle;
+            OCLminNUD.BorderStyle = BorderStyle.None;
             OCLminNUD.Name = "OCLminNUD";
             OCLminNUD.Size = new Size(91, 23);
             OCLminNUD.TabIndex = 71;
@@ -198,7 +198,7 @@
             OTLmaxNUD.Margin = new Padding(4, 3, 4, 3);
             OTLmaxNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             OTLmaxNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            OTLmaxNUD.BorderStyle = BorderStyle.FixedSingle;
+            OTLmaxNUD.BorderStyle = BorderStyle.None;
             OTLmaxNUD.Name = "OTLmaxNUD";
             OTLmaxNUD.Size = new Size(91, 23);
             OTLmaxNUD.TabIndex = 72;
@@ -213,7 +213,7 @@
             OTLminNUD.Margin = new Padding(4, 3, 4, 3);
             OTLminNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             OTLminNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            OTLminNUD.BorderStyle = BorderStyle.FixedSingle;
+            OTLminNUD.BorderStyle = BorderStyle.None;
             OTLminNUD.Name = "OTLminNUD";
             OTLminNUD.Size = new Size(91, 23);
             OTLminNUD.TabIndex = 71;
@@ -275,7 +275,7 @@
             OLmaxNUD.Margin = new Padding(4, 3, 4, 3);
             OLmaxNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             OLmaxNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            OLmaxNUD.BorderStyle = BorderStyle.FixedSingle;
+            OLmaxNUD.BorderStyle = BorderStyle.None;
             OLmaxNUD.Name = "OLmaxNUD";
             OLmaxNUD.Size = new Size(91, 23);
             OLmaxNUD.TabIndex = 72;
@@ -292,7 +292,7 @@
             OLminNUD.Margin = new Padding(4, 3, 4, 3);
             OLminNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             OLminNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            OLminNUD.BorderStyle = BorderStyle.FixedSingle;
+            OLminNUD.BorderStyle = BorderStyle.None;
             OLminNUD.Name = "OLminNUD";
             OLminNUD.Size = new Size(91, 23);
             OLminNUD.TabIndex = 71;
@@ -354,7 +354,7 @@
             OCdurationNUD.Margin = new Padding(4, 3, 4, 3);
             OCdurationNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             OCdurationNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            OCdurationNUD.BorderStyle = BorderStyle.FixedSingle;
+            OCdurationNUD.BorderStyle = BorderStyle.None;
             OCdurationNUD.Name = "OCdurationNUD";
             OCdurationNUD.Size = new Size(91, 23);
             OCdurationNUD.TabIndex = 73;
@@ -369,7 +369,7 @@
             OCtimeNUD.Margin = new Padding(4, 3, 4, 3);
             OCtimeNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             OCtimeNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            OCtimeNUD.BorderStyle = BorderStyle.FixedSingle;
+            OCtimeNUD.BorderStyle = BorderStyle.None;
             OCtimeNUD.Name = "OCtimeNUD";
             OCtimeNUD.Size = new Size(91, 23);
             OCtimeNUD.TabIndex = 72;
@@ -385,7 +385,7 @@
             OCactualNUD.Margin = new Padding(4, 3, 4, 3);
             OCactualNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             OCactualNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            OCactualNUD.BorderStyle = BorderStyle.FixedSingle;
+            OCactualNUD.BorderStyle = BorderStyle.None;
             OCactualNUD.Name = "OCactualNUD";
             OCactualNUD.Size = new Size(91, 23);
             OCactualNUD.TabIndex = 71;

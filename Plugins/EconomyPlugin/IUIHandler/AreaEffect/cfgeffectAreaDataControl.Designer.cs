@@ -254,7 +254,7 @@
             EffectIntervalNUD.Location = new Point(216, 332);
             EffectIntervalNUD.Margin = new Padding(4, 3, 4, 3);
             EffectIntervalNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            EffectIntervalNUD.BorderStyle = BorderStyle.FixedSingle;
+            EffectIntervalNUD.BorderStyle = BorderStyle.None;
             EffectIntervalNUD.Name = "EffectIntervalNUD";
             EffectIntervalNUD.Size = new Size(106, 23);
             EffectIntervalNUD.TabIndex = 153;
@@ -270,7 +270,7 @@
             EffectDurationNUD.Margin = new Padding(4, 3, 4, 3);
             EffectDurationNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             EffectDurationNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            EffectDurationNUD.BorderStyle = BorderStyle.FixedSingle;
+            EffectDurationNUD.BorderStyle = BorderStyle.None;
             EffectDurationNUD.Name = "EffectDurationNUD";
             EffectDurationNUD.Size = new Size(106, 23);
             EffectDurationNUD.TabIndex = 154;
@@ -334,7 +334,7 @@
             VerticalOffsetNUD.Margin = new Padding(4, 3, 4, 3);
             VerticalOffsetNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             VerticalOffsetNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            VerticalOffsetNUD.BorderStyle = BorderStyle.FixedSingle;
+            VerticalOffsetNUD.BorderStyle = BorderStyle.None;
             VerticalOffsetNUD.Name = "VerticalOffsetNUD";
             VerticalOffsetNUD.Size = new Size(106, 23);
             VerticalOffsetNUD.TabIndex = 142;
@@ -410,7 +410,7 @@
             OuterPartDistNUD.Margin = new Padding(4, 3, 4, 3);
             OuterPartDistNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             OuterPartDistNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            OuterPartDistNUD.BorderStyle = BorderStyle.FixedSingle;
+            OuterPartDistNUD.BorderStyle = BorderStyle.None;
             OuterPartDistNUD.Name = "OuterPartDistNUD";
             OuterPartDistNUD.Size = new Size(106, 23);
             OuterPartDistNUD.TabIndex = 136;
@@ -426,7 +426,7 @@
             VerticalLayersNUD.Margin = new Padding(4, 3, 4, 3);
             VerticalLayersNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             VerticalLayersNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            VerticalLayersNUD.BorderStyle = BorderStyle.FixedSingle;
+            VerticalLayersNUD.BorderStyle = BorderStyle.None;
             VerticalLayersNUD.Name = "VerticalLayersNUD";
             VerticalLayersNUD.Size = new Size(106, 23);
             VerticalLayersNUD.TabIndex = 140;
@@ -453,7 +453,7 @@
             InnerRingCountNUD.Location = new Point(216, 99);
             InnerRingCountNUD.Margin = new Padding(4, 3, 4, 3);
             InnerRingCountNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            InnerRingCountNUD.BorderStyle = BorderStyle.FixedSingle;
+            InnerRingCountNUD.BorderStyle = BorderStyle.None;
             InnerRingCountNUD.Name = "InnerRingCountNUD";
             InnerRingCountNUD.Size = new Size(106, 23);
             InnerRingCountNUD.TabIndex = 130;
@@ -470,7 +470,7 @@
             NegHeightNUD.Margin = new Padding(4, 3, 4, 3);
             NegHeightNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             NegHeightNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            NegHeightNUD.BorderStyle = BorderStyle.FixedSingle;
+            NegHeightNUD.BorderStyle = BorderStyle.None;
             NegHeightNUD.Name = "NegHeightNUD";
             NegHeightNUD.Size = new Size(158, 23);
             NegHeightNUD.TabIndex = 128;
@@ -497,7 +497,7 @@
             PosHeightNUD.Margin = new Padding(4, 3, 4, 3);
             PosHeightNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             PosHeightNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            PosHeightNUD.BorderStyle = BorderStyle.FixedSingle;
+            PosHeightNUD.BorderStyle = BorderStyle.None;
             PosHeightNUD.Name = "PosHeightNUD";
             PosHeightNUD.Size = new Size(160, 23);
             PosHeightNUD.TabIndex = 126;
@@ -524,7 +524,7 @@
             RadiusNUD.Margin = new Padding(4, 3, 4, 3);
             RadiusNUD.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
             RadiusNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            RadiusNUD.BorderStyle = BorderStyle.FixedSingle;
+            RadiusNUD.BorderStyle = BorderStyle.None;
             RadiusNUD.Name = "RadiusNUD";
             RadiusNUD.Size = new Size(160, 23);
             RadiusNUD.TabIndex = 124;
@@ -551,7 +551,7 @@
             posZNUD.Margin = new Padding(4, 3, 4, 3);
             posZNUD.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
             posZNUD.Minimum = new decimal(new int[] { 50000, 0, 0, int.MinValue });
-            posZNUD.BorderStyle = BorderStyle.FixedSingle;
+            posZNUD.BorderStyle = BorderStyle.None;
             posZNUD.Name = "posZNUD";
             posZNUD.Size = new Size(160, 23);
             posZNUD.TabIndex = 123;
@@ -566,7 +566,7 @@
             OuterOffsetNUD.Margin = new Padding(4, 3, 4, 3);
             OuterOffsetNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             OuterOffsetNUD.Minimum = new decimal(new int[] { 20000, 0, 0, int.MinValue });
-            OuterOffsetNUD.BorderStyle = BorderStyle.FixedSingle;
+            OuterOffsetNUD.BorderStyle = BorderStyle.None;
             OuterOffsetNUD.Name = "OuterOffsetNUD";
             OuterOffsetNUD.Size = new Size(106, 23);
             OuterOffsetNUD.TabIndex = 138;
@@ -583,7 +583,7 @@
             posYNUD.Margin = new Padding(4, 3, 4, 3);
             posYNUD.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
             posYNUD.Minimum = new decimal(new int[] { 50000, 0, 0, int.MinValue });
-            posYNUD.BorderStyle = BorderStyle.FixedSingle;
+            posYNUD.BorderStyle = BorderStyle.None;
             posYNUD.Name = "posYNUD";
             posYNUD.Size = new Size(160, 23);
             posYNUD.TabIndex = 122;
@@ -599,7 +599,7 @@
             PosXNUD.Margin = new Padding(4, 3, 4, 3);
             PosXNUD.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
             PosXNUD.Minimum = new decimal(new int[] { 50000, 0, 0, int.MinValue });
-            PosXNUD.BorderStyle = BorderStyle.FixedSingle;
+            PosXNUD.BorderStyle = BorderStyle.None;
             PosXNUD.Name = "PosXNUD";
             PosXNUD.Size = new Size(160, 23);
             PosXNUD.TabIndex = 120;
@@ -625,7 +625,7 @@
             InnerPartDistNUD.Margin = new Padding(4, 3, 4, 3);
             InnerPartDistNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             InnerPartDistNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
-            InnerPartDistNUD.BorderStyle = BorderStyle.FixedSingle;
+            InnerPartDistNUD.BorderStyle = BorderStyle.None;
             InnerPartDistNUD.Name = "InnerPartDistNUD";
             InnerPartDistNUD.Size = new Size(106, 23);
             InnerPartDistNUD.TabIndex = 132;

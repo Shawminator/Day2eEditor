@@ -88,7 +88,7 @@
             numericUpDown16.Margin = new Padding(4, 3, 4, 3);
             numericUpDown16.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
             numericUpDown16.Minimum = new decimal(new int[] { 50000, 0, 0, int.MinValue });
-            numericUpDown16.BorderStyle = BorderStyle.FixedSingle;
+            numericUpDown16.BorderStyle = BorderStyle.None;
             numericUpDown16.Name = "numericUpDown16";
             numericUpDown16.Size = new Size(83, 23);
             numericUpDown16.TabIndex = 117;
@@ -116,7 +116,7 @@
             numericUpDown15.Margin = new Padding(4, 3, 4, 3);
             numericUpDown15.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
             numericUpDown15.Minimum = new decimal(new int[] { 50000, 0, 0, int.MinValue });
-            numericUpDown15.BorderStyle = BorderStyle.FixedSingle;
+            numericUpDown15.BorderStyle = BorderStyle.None;
             numericUpDown15.Name = "numericUpDown15";
             numericUpDown15.Size = new Size(83, 23);
             numericUpDown15.TabIndex = 116;
@@ -143,7 +143,7 @@
             numericUpDown14.Margin = new Padding(4, 3, 4, 3);
             numericUpDown14.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
             numericUpDown14.Minimum = new decimal(new int[] { 50000, 0, 0, int.MinValue });
-            numericUpDown14.BorderStyle = BorderStyle.FixedSingle;
+            numericUpDown14.BorderStyle = BorderStyle.None;
             numericUpDown14.Name = "numericUpDown14";
             numericUpDown14.Size = new Size(83, 23);
             numericUpDown14.TabIndex = 115;
@@ -203,7 +203,7 @@
             numericUpDown13.Location = new Point(123, 80);
             numericUpDown13.Margin = new Padding(4, 3, 4, 3);
             numericUpDown13.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
-            numericUpDown13.BorderStyle = BorderStyle.FixedSingle;
+            numericUpDown13.BorderStyle = BorderStyle.None;
             numericUpDown13.Name = "numericUpDown13";
             numericUpDown13.Size = new Size(83, 23);
             numericUpDown13.TabIndex = 118;

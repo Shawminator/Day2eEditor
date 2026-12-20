@@ -95,7 +95,7 @@
             QuestConfigVersionNUD.Location = new Point(114, 53);
             QuestConfigVersionNUD.Margin = new Padding(4, 3, 4, 3);
             QuestConfigVersionNUD.Maximum = new decimal(new int[] { 1000000000, 0, 0, 0 });
-            QuestConfigVersionNUD.BorderStyle = BorderStyle.FixedSingle;
+            QuestConfigVersionNUD.BorderStyle = BorderStyle.None;
             QuestConfigVersionNUD.Name = "QuestConfigVersionNUD";
             QuestConfigVersionNUD.ReadOnly = true;
             QuestConfigVersionNUD.Size = new Size(140, 23);
@@ -110,7 +110,7 @@
             QuestsIDNUD.Location = new Point(114, 83);
             QuestsIDNUD.Margin = new Padding(4, 3, 4, 3);
             QuestsIDNUD.Maximum = new decimal(new int[] { 1000000000, 0, 0, 0 });
-            QuestsIDNUD.BorderStyle = BorderStyle.FixedSingle;
+            QuestsIDNUD.BorderStyle = BorderStyle.None;
             QuestsIDNUD.Name = "QuestsIDNUD";
             QuestsIDNUD.Size = new Size(140, 23);
             QuestsIDNUD.TabIndex = 107;

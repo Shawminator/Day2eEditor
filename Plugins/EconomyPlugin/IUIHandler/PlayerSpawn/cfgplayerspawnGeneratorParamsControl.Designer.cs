@@ -112,7 +112,7 @@
             generatorparamsmax_steepnessNUD.Margin = new Padding(4, 3, 4, 3);
             generatorparamsmax_steepnessNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             generatorparamsmax_steepnessNUD.Minimum = new decimal(new int[] { 10000, 0, 0, int.MinValue });
-            generatorparamsmax_steepnessNUD.BorderStyle = BorderStyle.FixedSingle;
+            generatorparamsmax_steepnessNUD.BorderStyle = BorderStyle.None;
             generatorparamsmax_steepnessNUD.Name = "generatorparamsmax_steepnessNUD";
             generatorparamsmax_steepnessNUD.Size = new Size(79, 23);
             generatorparamsmax_steepnessNUD.TabIndex = 18;
@@ -127,7 +127,7 @@
             generatorparamsgrid_densityNUD.Location = new Point(122, 22);
             generatorparamsgrid_densityNUD.Margin = new Padding(4, 3, 4, 3);
             generatorparamsgrid_densityNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            generatorparamsgrid_densityNUD.BorderStyle = BorderStyle.FixedSingle;
+            generatorparamsgrid_densityNUD.BorderStyle = BorderStyle.None;
             generatorparamsgrid_densityNUD.Name = "generatorparamsgrid_densityNUD";
             generatorparamsgrid_densityNUD.Size = new Size(79, 23);
             generatorparamsgrid_densityNUD.TabIndex = 6;
@@ -164,7 +164,7 @@
             generatorparamsmax_dist_staticNUD.Location = new Point(122, 144);
             generatorparamsmax_dist_staticNUD.Margin = new Padding(4, 3, 4, 3);
             generatorparamsmax_dist_staticNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            generatorparamsmax_dist_staticNUD.BorderStyle = BorderStyle.FixedSingle;
+            generatorparamsmax_dist_staticNUD.BorderStyle = BorderStyle.None;
             generatorparamsmax_dist_staticNUD.Name = "generatorparamsmax_dist_staticNUD";
             generatorparamsmax_dist_staticNUD.Size = new Size(79, 23);
             generatorparamsmax_dist_staticNUD.TabIndex = 16;
@@ -201,7 +201,7 @@
             generatorparamsgrid_widthNUD.Location = new Point(122, 52);
             generatorparamsgrid_widthNUD.Margin = new Padding(4, 3, 4, 3);
             generatorparamsgrid_widthNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            generatorparamsgrid_widthNUD.BorderStyle = BorderStyle.FixedSingle;
+            generatorparamsgrid_widthNUD.BorderStyle = BorderStyle.None;
             generatorparamsgrid_widthNUD.Name = "generatorparamsgrid_widthNUD";
             generatorparamsgrid_widthNUD.Size = new Size(79, 23);
             generatorparamsgrid_widthNUD.TabIndex = 8;
@@ -216,7 +216,7 @@
             generatorparamsmin_dist_staticNUD.Location = new Point(122, 114);
             generatorparamsmin_dist_staticNUD.Margin = new Padding(4, 3, 4, 3);
             generatorparamsmin_dist_staticNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            generatorparamsmin_dist_staticNUD.BorderStyle = BorderStyle.FixedSingle;
+            generatorparamsmin_dist_staticNUD.BorderStyle = BorderStyle.None;
             generatorparamsmin_dist_staticNUD.Name = "generatorparamsmin_dist_staticNUD";
             generatorparamsmin_dist_staticNUD.Size = new Size(79, 23);
             generatorparamsmin_dist_staticNUD.TabIndex = 14;
@@ -253,7 +253,7 @@
             generatorparamsgrid_heightNUD.Location = new Point(122, 82);
             generatorparamsgrid_heightNUD.Margin = new Padding(4, 3, 4, 3);
             generatorparamsgrid_heightNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            generatorparamsgrid_heightNUD.BorderStyle = BorderStyle.FixedSingle;
+            generatorparamsgrid_heightNUD.BorderStyle = BorderStyle.None;
             generatorparamsgrid_heightNUD.Name = "generatorparamsgrid_heightNUD";
             generatorparamsgrid_heightNUD.Size = new Size(79, 23);
             generatorparamsgrid_heightNUD.TabIndex = 10;
@@ -269,7 +269,7 @@
             generatorparamsmin_steepnessNUD.Margin = new Padding(4, 3, 4, 3);
             generatorparamsmin_steepnessNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             generatorparamsmin_steepnessNUD.Minimum = new decimal(new int[] { 10000, 0, 0, int.MinValue });
-            generatorparamsmin_steepnessNUD.BorderStyle = BorderStyle.FixedSingle;
+            generatorparamsmin_steepnessNUD.BorderStyle = BorderStyle.None;
             generatorparamsmin_steepnessNUD.Name = "generatorparamsmin_steepnessNUD";
             generatorparamsmin_steepnessNUD.Size = new Size(79, 23);
             generatorparamsmin_steepnessNUD.TabIndex = 12;

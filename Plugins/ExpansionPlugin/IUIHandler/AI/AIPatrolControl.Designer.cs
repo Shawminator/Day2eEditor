@@ -337,7 +337,7 @@
             StaticPatrolShoryukenDamageMultiplierNID.Location = new Point(226, 446);
             StaticPatrolShoryukenDamageMultiplierNID.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolShoryukenDamageMultiplierNID.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
-            StaticPatrolShoryukenDamageMultiplierNID.BorderStyle = BorderStyle.FixedSingle;
+            StaticPatrolShoryukenDamageMultiplierNID.BorderStyle = BorderStyle.None;
             StaticPatrolShoryukenDamageMultiplierNID.Name = "StaticPatrolShoryukenDamageMultiplierNID";
             StaticPatrolShoryukenDamageMultiplierNID.Size = new Size(139, 23);
             StaticPatrolShoryukenDamageMultiplierNID.TabIndex = 408;
@@ -377,7 +377,7 @@
             StaticPatrolShoryukenChanceNUD.Location = new Point(226, 417);
             StaticPatrolShoryukenChanceNUD.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolShoryukenChanceNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
-            StaticPatrolShoryukenChanceNUD.BorderStyle = BorderStyle.FixedSingle;
+            StaticPatrolShoryukenChanceNUD.BorderStyle = BorderStyle.None;
             StaticPatrolShoryukenChanceNUD.Name = "StaticPatrolShoryukenChanceNUD";
             StaticPatrolShoryukenChanceNUD.Size = new Size(139, 23);
             StaticPatrolShoryukenChanceNUD.TabIndex = 405;
@@ -414,7 +414,7 @@
             StaticPatrolDespawnTimeNUD.Location = new Point(226, 121);
             StaticPatrolDespawnTimeNUD.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolDespawnTimeNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
-            StaticPatrolDespawnTimeNUD.BorderStyle = BorderStyle.FixedSingle;
+            StaticPatrolDespawnTimeNUD.BorderStyle = BorderStyle.None;
             StaticPatrolDespawnTimeNUD.Name = "StaticPatrolDespawnTimeNUD";
             StaticPatrolDespawnTimeNUD.Size = new Size(139, 23);
             StaticPatrolDespawnTimeNUD.TabIndex = 340;
@@ -466,7 +466,7 @@
             StaticPatrolAccuracyMinNUD.Location = new Point(226, 237);
             StaticPatrolAccuracyMinNUD.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolAccuracyMinNUD.Maximum = new decimal(new int[] { 1, 0, 0, 0 });
-            StaticPatrolAccuracyMinNUD.BorderStyle = BorderStyle.FixedSingle;
+            StaticPatrolAccuracyMinNUD.BorderStyle = BorderStyle.None;
             StaticPatrolAccuracyMinNUD.Name = "StaticPatrolAccuracyMinNUD";
             StaticPatrolAccuracyMinNUD.Size = new Size(139, 23);
             StaticPatrolAccuracyMinNUD.TabIndex = 342;
@@ -520,7 +520,7 @@
             StaticPatrolThreatDistanceLimitNUD.Location = new Point(226, 297);
             StaticPatrolThreatDistanceLimitNUD.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolThreatDistanceLimitNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
-            StaticPatrolThreatDistanceLimitNUD.BorderStyle = BorderStyle.FixedSingle;
+            StaticPatrolThreatDistanceLimitNUD.BorderStyle = BorderStyle.None;
             StaticPatrolThreatDistanceLimitNUD.Name = "StaticPatrolThreatDistanceLimitNUD";
             StaticPatrolThreatDistanceLimitNUD.Size = new Size(139, 23);
             StaticPatrolThreatDistanceLimitNUD.TabIndex = 346;
@@ -550,7 +550,7 @@
             StaticPatrolAccuracyMaxNUD.Location = new Point(226, 266);
             StaticPatrolAccuracyMaxNUD.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolAccuracyMaxNUD.Maximum = new decimal(new int[] { 1, 0, 0, 0 });
-            StaticPatrolAccuracyMaxNUD.BorderStyle = BorderStyle.FixedSingle;
+            StaticPatrolAccuracyMaxNUD.BorderStyle = BorderStyle.None;
             StaticPatrolAccuracyMaxNUD.Name = "StaticPatrolAccuracyMaxNUD";
             StaticPatrolAccuracyMaxNUD.Size = new Size(139, 23);
             StaticPatrolAccuracyMaxNUD.TabIndex = 344;
@@ -579,7 +579,7 @@
             StaticPatrolMinDistRadiusNUD.Location = new Point(226, 150);
             StaticPatrolMinDistRadiusNUD.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolMinDistRadiusNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
-            StaticPatrolMinDistRadiusNUD.BorderStyle = BorderStyle.FixedSingle;
+            StaticPatrolMinDistRadiusNUD.BorderStyle = BorderStyle.None;
             StaticPatrolMinDistRadiusNUD.Name = "StaticPatrolMinDistRadiusNUD";
             StaticPatrolMinDistRadiusNUD.Size = new Size(139, 23);
             StaticPatrolMinDistRadiusNUD.TabIndex = 321;
@@ -652,7 +652,7 @@
             StaticPatrolDespawnRadiusNUD.Location = new Point(226, 208);
             StaticPatrolDespawnRadiusNUD.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolDespawnRadiusNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
-            StaticPatrolDespawnRadiusNUD.BorderStyle = BorderStyle.FixedSingle;
+            StaticPatrolDespawnRadiusNUD.BorderStyle = BorderStyle.None;
             StaticPatrolDespawnRadiusNUD.Name = "StaticPatrolDespawnRadiusNUD";
             StaticPatrolDespawnRadiusNUD.Size = new Size(139, 23);
             StaticPatrolDespawnRadiusNUD.TabIndex = 334;
@@ -692,7 +692,7 @@
             StaticPatrolMaxDistRadiusNUD.Location = new Point(226, 179);
             StaticPatrolMaxDistRadiusNUD.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolMaxDistRadiusNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
-            StaticPatrolMaxDistRadiusNUD.BorderStyle = BorderStyle.FixedSingle;
+            StaticPatrolMaxDistRadiusNUD.BorderStyle = BorderStyle.None;
             StaticPatrolMaxDistRadiusNUD.Name = "StaticPatrolMaxDistRadiusNUD";
             StaticPatrolMaxDistRadiusNUD.Size = new Size(139, 23);
             StaticPatrolMaxDistRadiusNUD.TabIndex = 323;
@@ -721,7 +721,7 @@
             StaticPatrolDamageMultiplierNUD.Location = new Point(226, 355);
             StaticPatrolDamageMultiplierNUD.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolDamageMultiplierNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
-            StaticPatrolDamageMultiplierNUD.BorderStyle = BorderStyle.FixedSingle;
+            StaticPatrolDamageMultiplierNUD.BorderStyle = BorderStyle.None;
             StaticPatrolDamageMultiplierNUD.Name = "StaticPatrolDamageMultiplierNUD";
             StaticPatrolDamageMultiplierNUD.Size = new Size(139, 23);
             StaticPatrolDamageMultiplierNUD.TabIndex = 348;
@@ -785,7 +785,7 @@
             StaticPatrolRespawnTimeNUD.Location = new Point(226, 89);
             StaticPatrolRespawnTimeNUD.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolRespawnTimeNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
-            StaticPatrolRespawnTimeNUD.BorderStyle = BorderStyle.FixedSingle;
+            StaticPatrolRespawnTimeNUD.BorderStyle = BorderStyle.None;
             StaticPatrolRespawnTimeNUD.Name = "StaticPatrolRespawnTimeNUD";
             StaticPatrolRespawnTimeNUD.Size = new Size(139, 23);
             StaticPatrolRespawnTimeNUD.TabIndex = 330;
@@ -826,7 +826,7 @@
             StsticPatrolMaxFlankingDistanceNUD.Location = new Point(226, 475);
             StsticPatrolMaxFlankingDistanceNUD.Margin = new Padding(4, 3, 4, 3);
             StsticPatrolMaxFlankingDistanceNUD.Maximum = new decimal(new int[] { 200000, 0, 0, 0 });
-            StsticPatrolMaxFlankingDistanceNUD.BorderStyle = BorderStyle.FixedSingle;
+            StsticPatrolMaxFlankingDistanceNUD.BorderStyle = BorderStyle.None;
             StsticPatrolMaxFlankingDistanceNUD.Name = "StsticPatrolMaxFlankingDistanceNUD";
             StsticPatrolMaxFlankingDistanceNUD.Size = new Size(139, 23);
             StsticPatrolMaxFlankingDistanceNUD.TabIndex = 383;
@@ -840,7 +840,7 @@
             StaticPatrolDamageReceivedMultiplierNUD.Location = new Point(226, 388);
             StaticPatrolDamageReceivedMultiplierNUD.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolDamageReceivedMultiplierNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
-            StaticPatrolDamageReceivedMultiplierNUD.BorderStyle = BorderStyle.FixedSingle;
+            StaticPatrolDamageReceivedMultiplierNUD.BorderStyle = BorderStyle.None;
             StaticPatrolDamageReceivedMultiplierNUD.Name = "StaticPatrolDamageReceivedMultiplierNUD";
             StaticPatrolDamageReceivedMultiplierNUD.Size = new Size(139, 23);
             StaticPatrolDamageReceivedMultiplierNUD.TabIndex = 356;
@@ -880,7 +880,7 @@
             StaticPatrolNoiseInvestigationDistanceLimitNUD.Location = new Point(226, 326);
             StaticPatrolNoiseInvestigationDistanceLimitNUD.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolNoiseInvestigationDistanceLimitNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
-            StaticPatrolNoiseInvestigationDistanceLimitNUD.BorderStyle = BorderStyle.FixedSingle;
+            StaticPatrolNoiseInvestigationDistanceLimitNUD.BorderStyle = BorderStyle.None;
             StaticPatrolNoiseInvestigationDistanceLimitNUD.Name = "StaticPatrolNoiseInvestigationDistanceLimitNUD";
             StaticPatrolNoiseInvestigationDistanceLimitNUD.Size = new Size(139, 23);
             StaticPatrolNoiseInvestigationDistanceLimitNUD.TabIndex = 358;
@@ -920,7 +920,7 @@
             StaticPatrolFormationScaleNUD.Location = new Point(226, 60);
             StaticPatrolFormationScaleNUD.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolFormationScaleNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
-            StaticPatrolFormationScaleNUD.BorderStyle = BorderStyle.FixedSingle;
+            StaticPatrolFormationScaleNUD.BorderStyle = BorderStyle.None;
             StaticPatrolFormationScaleNUD.Name = "StaticPatrolFormationScaleNUD";
             StaticPatrolFormationScaleNUD.Size = new Size(139, 23);
             StaticPatrolFormationScaleNUD.TabIndex = 366;
@@ -988,7 +988,7 @@
             StaticPatrolNumberOfAIMaxNUD.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolNumberOfAIMaxNUD.Maximum = new decimal(new int[] { 50, 0, 0, 0 });
             StaticPatrolNumberOfAIMaxNUD.Minimum = new decimal(new int[] { 50, 0, 0, int.MinValue });
-            StaticPatrolNumberOfAIMaxNUD.BorderStyle = BorderStyle.FixedSingle;
+            StaticPatrolNumberOfAIMaxNUD.BorderStyle = BorderStyle.None;
             StaticPatrolNumberOfAIMaxNUD.Name = "StaticPatrolNumberOfAIMaxNUD";
             StaticPatrolNumberOfAIMaxNUD.Size = new Size(122, 23);
             StaticPatrolNumberOfAIMaxNUD.TabIndex = 405;
@@ -1070,7 +1070,7 @@
             StaticPatrolDefaultLookAngleNUD.Location = new Point(254, 378);
             StaticPatrolDefaultLookAngleNUD.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolDefaultLookAngleNUD.Maximum = new decimal(new int[] { 360, 0, 0, 0 });
-            StaticPatrolDefaultLookAngleNUD.BorderStyle = BorderStyle.FixedSingle;
+            StaticPatrolDefaultLookAngleNUD.BorderStyle = BorderStyle.None;
             StaticPatrolDefaultLookAngleNUD.Name = "StaticPatrolDefaultLookAngleNUD";
             StaticPatrolDefaultLookAngleNUD.Size = new Size(122, 23);
             StaticPatrolDefaultLookAngleNUD.TabIndex = 379;
@@ -1119,7 +1119,7 @@
             StaticPatrolHeadshotResistanceNUD.Location = new Point(252, 486);
             StaticPatrolHeadshotResistanceNUD.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolHeadshotResistanceNUD.Maximum = new decimal(new int[] { 1, 0, 0, 0 });
-            StaticPatrolHeadshotResistanceNUD.BorderStyle = BorderStyle.FixedSingle;
+            StaticPatrolHeadshotResistanceNUD.BorderStyle = BorderStyle.None;
             StaticPatrolHeadshotResistanceNUD.Name = "StaticPatrolHeadshotResistanceNUD";
             StaticPatrolHeadshotResistanceNUD.Size = new Size(122, 23);
             StaticPatrolHeadshotResistanceNUD.TabIndex = 375;
@@ -1371,7 +1371,7 @@
             StaticPatrolSniperProneDistanceThresholdNUD.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolSniperProneDistanceThresholdNUD.Maximum = new decimal(new int[] { 200000, 0, 0, 0 });
             StaticPatrolSniperProneDistanceThresholdNUD.Minimum = new decimal(new int[] { 2, 0, 0, int.MinValue });
-            StaticPatrolSniperProneDistanceThresholdNUD.BorderStyle = BorderStyle.FixedSingle;
+            StaticPatrolSniperProneDistanceThresholdNUD.BorderStyle = BorderStyle.None;
             StaticPatrolSniperProneDistanceThresholdNUD.Name = "StaticPatrolSniperProneDistanceThresholdNUD";
             StaticPatrolSniperProneDistanceThresholdNUD.Size = new Size(122, 23);
             StaticPatrolSniperProneDistanceThresholdNUD.TabIndex = 354;
@@ -1408,7 +1408,7 @@
             StaticPatrolNumberOfAINUD.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolNumberOfAINUD.Maximum = new decimal(new int[] { 50, 0, 0, 0 });
             StaticPatrolNumberOfAINUD.Minimum = new decimal(new int[] { 50, 0, 0, int.MinValue });
-            StaticPatrolNumberOfAINUD.BorderStyle = BorderStyle.FixedSingle;
+            StaticPatrolNumberOfAINUD.BorderStyle = BorderStyle.None;
             StaticPatrolNumberOfAINUD.Name = "StaticPatrolNumberOfAINUD";
             StaticPatrolNumberOfAINUD.Size = new Size(122, 23);
             StaticPatrolNumberOfAINUD.TabIndex = 313;
@@ -1482,7 +1482,7 @@
             StaticPatrolFormationLoosenessNUD.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolFormationLoosenessNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             StaticPatrolFormationLoosenessNUD.Minimum = new decimal(new int[] { 2, 0, 0, int.MinValue });
-            StaticPatrolFormationLoosenessNUD.BorderStyle = BorderStyle.FixedSingle;
+            StaticPatrolFormationLoosenessNUD.BorderStyle = BorderStyle.None;
             StaticPatrolFormationLoosenessNUD.Name = "StaticPatrolFormationLoosenessNUD";
             StaticPatrolFormationLoosenessNUD.Size = new Size(122, 23);
             StaticPatrolFormationLoosenessNUD.TabIndex = 350;
@@ -1562,7 +1562,7 @@
             StaticPatrolMinSpreadRadiusNUD.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolMinSpreadRadiusNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             StaticPatrolMinSpreadRadiusNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            StaticPatrolMinSpreadRadiusNUD.BorderStyle = BorderStyle.FixedSingle;
+            StaticPatrolMinSpreadRadiusNUD.BorderStyle = BorderStyle.None;
             StaticPatrolMinSpreadRadiusNUD.Name = "StaticPatrolMinSpreadRadiusNUD";
             StaticPatrolMinSpreadRadiusNUD.Size = new Size(122, 23);
             StaticPatrolMinSpreadRadiusNUD.TabIndex = 328;
@@ -1589,7 +1589,7 @@
             StaticPatrolMaxSpreadRadiusNUD.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolMaxSpreadRadiusNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             StaticPatrolMaxSpreadRadiusNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
-            StaticPatrolMaxSpreadRadiusNUD.BorderStyle = BorderStyle.FixedSingle;
+            StaticPatrolMaxSpreadRadiusNUD.BorderStyle = BorderStyle.None;
             StaticPatrolMaxSpreadRadiusNUD.Name = "StaticPatrolMaxSpreadRadiusNUD";
             StaticPatrolMaxSpreadRadiusNUD.Size = new Size(122, 23);
             StaticPatrolMaxSpreadRadiusNUD.TabIndex = 332;
@@ -1626,7 +1626,7 @@
             StaticPatrolChanceCB.Location = new Point(252, 618);
             StaticPatrolChanceCB.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolChanceCB.Maximum = new decimal(new int[] { 1, 0, 0, 0 });
-            StaticPatrolChanceCB.BorderStyle = BorderStyle.FixedSingle;
+            StaticPatrolChanceCB.BorderStyle = BorderStyle.None;
             StaticPatrolChanceCB.Name = "StaticPatrolChanceCB";
             StaticPatrolChanceCB.Size = new Size(122, 23);
             StaticPatrolChanceCB.TabIndex = 326;

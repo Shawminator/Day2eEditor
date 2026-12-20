@@ -87,7 +87,7 @@
             RandomPresetItemChanceNUD.Location = new Point(117, 51);
             RandomPresetItemChanceNUD.Margin = new Padding(4, 3, 4, 3);
             RandomPresetItemChanceNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            RandomPresetItemChanceNUD.BorderStyle = BorderStyle.FixedSingle;
+            RandomPresetItemChanceNUD.BorderStyle = BorderStyle.None;
             RandomPresetItemChanceNUD.Name = "RandomPresetItemChanceNUD";
             RandomPresetItemChanceNUD.Size = new Size(116, 23);
             RandomPresetItemChanceNUD.TabIndex = 63;

@@ -174,7 +174,7 @@
             numericUpDown1.Location = new Point(102, 52);
             numericUpDown1.Margin = new Padding(4, 3, 4, 3);
             numericUpDown1.Maximum = new decimal(new int[] { 1, 0, 0, 0 });
-            numericUpDown1.BorderStyle = BorderStyle.FixedSingle;
+            numericUpDown1.BorderStyle = BorderStyle.None;
             numericUpDown1.Name = "numericUpDown1";
             numericUpDown1.Size = new Size(122, 23);
             numericUpDown1.TabIndex = 186;
@@ -206,7 +206,7 @@
             numericUpDown2.Margin = new Padding(4, 3, 4, 3);
             numericUpDown2.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             numericUpDown2.Minimum = new decimal(new int[] { 1000000, 0, 0, int.MinValue });
-            numericUpDown2.BorderStyle = BorderStyle.FixedSingle;
+            numericUpDown2.BorderStyle = BorderStyle.None;
             numericUpDown2.Name = "numericUpDown2";
             numericUpDown2.Size = new Size(122, 23);
             numericUpDown2.TabIndex = 184;
@@ -245,7 +245,7 @@
             numericUpDown3.Margin = new Padding(4, 3, 4, 3);
             numericUpDown3.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             numericUpDown3.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
-            numericUpDown3.BorderStyle = BorderStyle.FixedSingle;
+            numericUpDown3.BorderStyle = BorderStyle.None;
             numericUpDown3.Name = "numericUpDown3";
             numericUpDown3.Size = new Size(122, 23);
             numericUpDown3.TabIndex = 182;
@@ -445,7 +445,7 @@
             numericUpDown5.Location = new Point(148, 46);
             numericUpDown5.Margin = new Padding(4, 3, 4, 3);
             numericUpDown5.Maximum = new decimal(new int[] { 1, 0, 0, 0 });
-            numericUpDown5.BorderStyle = BorderStyle.FixedSingle;
+            numericUpDown5.BorderStyle = BorderStyle.None;
             numericUpDown5.Name = "numericUpDown5";
             numericUpDown5.Size = new Size(122, 23);
             numericUpDown5.TabIndex = 191;
@@ -461,7 +461,7 @@
             numericUpDown4.Location = new Point(149, 16);
             numericUpDown4.Margin = new Padding(4, 3, 4, 3);
             numericUpDown4.Maximum = new decimal(new int[] { 1, 0, 0, 0 });
-            numericUpDown4.BorderStyle = BorderStyle.FixedSingle;
+            numericUpDown4.BorderStyle = BorderStyle.None;
             numericUpDown4.Name = "numericUpDown4";
             numericUpDown4.Size = new Size(122, 23);
             numericUpDown4.TabIndex = 193;

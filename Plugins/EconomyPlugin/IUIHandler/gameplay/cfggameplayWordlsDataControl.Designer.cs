@@ -242,7 +242,7 @@
             wetnessWeightModifiers5NUD.Location = new Point(539, 193);
             wetnessWeightModifiers5NUD.Margin = new Padding(4, 3, 4, 3);
             wetnessWeightModifiers5NUD.Minimum = new decimal(new int[] { 100, 0, 0, int.MinValue });
-            wetnessWeightModifiers5NUD.BorderStyle = BorderStyle.FixedSingle;
+            wetnessWeightModifiers5NUD.BorderStyle = BorderStyle.None;
             wetnessWeightModifiers5NUD.Name = "wetnessWeightModifiers5NUD";
             wetnessWeightModifiers5NUD.Size = new Size(79, 23);
             wetnessWeightModifiers5NUD.TabIndex = 114;
@@ -257,7 +257,7 @@
             wetnessWeightModifiers4NUD.Location = new Point(452, 193);
             wetnessWeightModifiers4NUD.Margin = new Padding(4, 3, 4, 3);
             wetnessWeightModifiers4NUD.Minimum = new decimal(new int[] { 100, 0, 0, int.MinValue });
-            wetnessWeightModifiers4NUD.BorderStyle = BorderStyle.FixedSingle;
+            wetnessWeightModifiers4NUD.BorderStyle = BorderStyle.None;
             wetnessWeightModifiers4NUD.Name = "wetnessWeightModifiers4NUD";
             wetnessWeightModifiers4NUD.Size = new Size(79, 23);
             wetnessWeightModifiers4NUD.TabIndex = 113;
@@ -272,7 +272,7 @@
             wetnessWeightModifiers3NUD.Location = new Point(365, 193);
             wetnessWeightModifiers3NUD.Margin = new Padding(4, 3, 4, 3);
             wetnessWeightModifiers3NUD.Minimum = new decimal(new int[] { 100, 0, 0, int.MinValue });
-            wetnessWeightModifiers3NUD.BorderStyle = BorderStyle.FixedSingle;
+            wetnessWeightModifiers3NUD.BorderStyle = BorderStyle.None;
             wetnessWeightModifiers3NUD.Name = "wetnessWeightModifiers3NUD";
             wetnessWeightModifiers3NUD.Size = new Size(79, 23);
             wetnessWeightModifiers3NUD.TabIndex = 112;
@@ -287,7 +287,7 @@
             wetnessWeightModifiers2NUD.Location = new Point(278, 193);
             wetnessWeightModifiers2NUD.Margin = new Padding(4, 3, 4, 3);
             wetnessWeightModifiers2NUD.Minimum = new decimal(new int[] { 100, 0, 0, int.MinValue });
-            wetnessWeightModifiers2NUD.BorderStyle = BorderStyle.FixedSingle;
+            wetnessWeightModifiers2NUD.BorderStyle = BorderStyle.None;
             wetnessWeightModifiers2NUD.Name = "wetnessWeightModifiers2NUD";
             wetnessWeightModifiers2NUD.Size = new Size(79, 23);
             wetnessWeightModifiers2NUD.TabIndex = 111;
@@ -313,7 +313,7 @@
             wetnessWeightModifiers1NUD.Location = new Point(191, 193);
             wetnessWeightModifiers1NUD.Margin = new Padding(4, 3, 4, 3);
             wetnessWeightModifiers1NUD.Minimum = new decimal(new int[] { 100, 0, 0, int.MinValue });
-            wetnessWeightModifiers1NUD.BorderStyle = BorderStyle.FixedSingle;
+            wetnessWeightModifiers1NUD.BorderStyle = BorderStyle.None;
             wetnessWeightModifiers1NUD.Name = "wetnessWeightModifiers1NUD";
             wetnessWeightModifiers1NUD.Size = new Size(79, 23);
             wetnessWeightModifiers1NUD.TabIndex = 109;
@@ -328,7 +328,7 @@
             DecMaxNUD.Location = new Point(1061, 133);
             DecMaxNUD.Margin = new Padding(4, 3, 4, 3);
             DecMaxNUD.Minimum = new decimal(new int[] { 100, 0, 0, int.MinValue });
-            DecMaxNUD.BorderStyle = BorderStyle.FixedSingle;
+            DecMaxNUD.BorderStyle = BorderStyle.None;
             DecMaxNUD.Name = "DecMaxNUD";
             DecMaxNUD.Size = new Size(79, 23);
             DecMaxNUD.TabIndex = 108;
@@ -343,7 +343,7 @@
             DecMinNUD.Location = new Point(1061, 103);
             DecMinNUD.Margin = new Padding(4, 3, 4, 3);
             DecMinNUD.Minimum = new decimal(new int[] { 100, 0, 0, int.MinValue });
-            DecMinNUD.BorderStyle = BorderStyle.FixedSingle;
+            DecMinNUD.BorderStyle = BorderStyle.None;
             DecMinNUD.Name = "DecMinNUD";
             DecMinNUD.Size = new Size(79, 23);
             DecMinNUD.TabIndex = 107;
@@ -369,7 +369,7 @@
             NovMaxNUD.Location = new Point(974, 133);
             NovMaxNUD.Margin = new Padding(4, 3, 4, 3);
             NovMaxNUD.Minimum = new decimal(new int[] { 100, 0, 0, int.MinValue });
-            NovMaxNUD.BorderStyle = BorderStyle.FixedSingle;
+            NovMaxNUD.BorderStyle = BorderStyle.None;
             NovMaxNUD.Name = "NovMaxNUD";
             NovMaxNUD.Size = new Size(79, 23);
             NovMaxNUD.TabIndex = 105;
@@ -384,7 +384,7 @@
             NovMinNUD.Location = new Point(974, 103);
             NovMinNUD.Margin = new Padding(4, 3, 4, 3);
             NovMinNUD.Minimum = new decimal(new int[] { 100, 0, 0, int.MinValue });
-            NovMinNUD.BorderStyle = BorderStyle.FixedSingle;
+            NovMinNUD.BorderStyle = BorderStyle.None;
             NovMinNUD.Name = "NovMinNUD";
             NovMinNUD.Size = new Size(79, 23);
             NovMinNUD.TabIndex = 104;
@@ -410,7 +410,7 @@
             OctMaxNUD.Location = new Point(887, 133);
             OctMaxNUD.Margin = new Padding(4, 3, 4, 3);
             OctMaxNUD.Minimum = new decimal(new int[] { 100, 0, 0, int.MinValue });
-            OctMaxNUD.BorderStyle = BorderStyle.FixedSingle;
+            OctMaxNUD.BorderStyle = BorderStyle.None;
             OctMaxNUD.Name = "OctMaxNUD";
             OctMaxNUD.Size = new Size(79, 23);
             OctMaxNUD.TabIndex = 102;
@@ -425,7 +425,7 @@
             OctMinNUD.Location = new Point(887, 103);
             OctMinNUD.Margin = new Padding(4, 3, 4, 3);
             OctMinNUD.Minimum = new decimal(new int[] { 100, 0, 0, int.MinValue });
-            OctMinNUD.BorderStyle = BorderStyle.FixedSingle;
+            OctMinNUD.BorderStyle = BorderStyle.None;
             OctMinNUD.Name = "OctMinNUD";
             OctMinNUD.Size = new Size(79, 23);
             OctMinNUD.TabIndex = 101;
@@ -451,7 +451,7 @@
             SepMaxNUD.Location = new Point(800, 133);
             SepMaxNUD.Margin = new Padding(4, 3, 4, 3);
             SepMaxNUD.Minimum = new decimal(new int[] { 100, 0, 0, int.MinValue });
-            SepMaxNUD.BorderStyle = BorderStyle.FixedSingle;
+            SepMaxNUD.BorderStyle = BorderStyle.None;
             SepMaxNUD.Name = "SepMaxNUD";
             SepMaxNUD.Size = new Size(79, 23);
             SepMaxNUD.TabIndex = 99;
@@ -466,7 +466,7 @@
             SepMinNUD.Location = new Point(800, 103);
             SepMinNUD.Margin = new Padding(4, 3, 4, 3);
             SepMinNUD.Minimum = new decimal(new int[] { 100, 0, 0, int.MinValue });
-            SepMinNUD.BorderStyle = BorderStyle.FixedSingle;
+            SepMinNUD.BorderStyle = BorderStyle.None;
             SepMinNUD.Name = "SepMinNUD";
             SepMinNUD.Size = new Size(79, 23);
             SepMinNUD.TabIndex = 98;
@@ -492,7 +492,7 @@
             AugMaxNUD.Location = new Point(713, 133);
             AugMaxNUD.Margin = new Padding(4, 3, 4, 3);
             AugMaxNUD.Minimum = new decimal(new int[] { 100, 0, 0, int.MinValue });
-            AugMaxNUD.BorderStyle = BorderStyle.FixedSingle;
+            AugMaxNUD.BorderStyle = BorderStyle.None;
             AugMaxNUD.Name = "AugMaxNUD";
             AugMaxNUD.Size = new Size(79, 23);
             AugMaxNUD.TabIndex = 96;
@@ -507,7 +507,7 @@
             AugMinNUD.Location = new Point(713, 103);
             AugMinNUD.Margin = new Padding(4, 3, 4, 3);
             AugMinNUD.Minimum = new decimal(new int[] { 100, 0, 0, int.MinValue });
-            AugMinNUD.BorderStyle = BorderStyle.FixedSingle;
+            AugMinNUD.BorderStyle = BorderStyle.None;
             AugMinNUD.Name = "AugMinNUD";
             AugMinNUD.Size = new Size(79, 23);
             AugMinNUD.TabIndex = 95;
@@ -533,7 +533,7 @@
             JulMaxNUD.Location = new Point(626, 133);
             JulMaxNUD.Margin = new Padding(4, 3, 4, 3);
             JulMaxNUD.Minimum = new decimal(new int[] { 100, 0, 0, int.MinValue });
-            JulMaxNUD.BorderStyle = BorderStyle.FixedSingle;
+            JulMaxNUD.BorderStyle = BorderStyle.None;
             JulMaxNUD.Name = "JulMaxNUD";
             JulMaxNUD.Size = new Size(79, 23);
             JulMaxNUD.TabIndex = 93;
@@ -548,7 +548,7 @@
             JulMinNUD.Location = new Point(626, 103);
             JulMinNUD.Margin = new Padding(4, 3, 4, 3);
             JulMinNUD.Minimum = new decimal(new int[] { 100, 0, 0, int.MinValue });
-            JulMinNUD.BorderStyle = BorderStyle.FixedSingle;
+            JulMinNUD.BorderStyle = BorderStyle.None;
             JulMinNUD.Name = "JulMinNUD";
             JulMinNUD.Size = new Size(79, 23);
             JulMinNUD.TabIndex = 92;
@@ -574,7 +574,7 @@
             JunMaxNUD.Location = new Point(539, 133);
             JunMaxNUD.Margin = new Padding(4, 3, 4, 3);
             JunMaxNUD.Minimum = new decimal(new int[] { 100, 0, 0, int.MinValue });
-            JunMaxNUD.BorderStyle = BorderStyle.FixedSingle;
+            JunMaxNUD.BorderStyle = BorderStyle.None;
             JunMaxNUD.Name = "JunMaxNUD";
             JunMaxNUD.Size = new Size(79, 23);
             JunMaxNUD.TabIndex = 90;
@@ -589,7 +589,7 @@
             JunMinNUD.Location = new Point(539, 103);
             JunMinNUD.Margin = new Padding(4, 3, 4, 3);
             JunMinNUD.Minimum = new decimal(new int[] { 100, 0, 0, int.MinValue });
-            JunMinNUD.BorderStyle = BorderStyle.FixedSingle;
+            JunMinNUD.BorderStyle = BorderStyle.None;
             JunMinNUD.Name = "JunMinNUD";
             JunMinNUD.Size = new Size(79, 23);
             JunMinNUD.TabIndex = 89;
@@ -615,7 +615,7 @@
             MayMaxNUD.Location = new Point(452, 133);
             MayMaxNUD.Margin = new Padding(4, 3, 4, 3);
             MayMaxNUD.Minimum = new decimal(new int[] { 100, 0, 0, int.MinValue });
-            MayMaxNUD.BorderStyle = BorderStyle.FixedSingle;
+            MayMaxNUD.BorderStyle = BorderStyle.None;
             MayMaxNUD.Name = "MayMaxNUD";
             MayMaxNUD.Size = new Size(79, 23);
             MayMaxNUD.TabIndex = 87;
@@ -630,7 +630,7 @@
             MayMinNUD.Location = new Point(452, 103);
             MayMinNUD.Margin = new Padding(4, 3, 4, 3);
             MayMinNUD.Minimum = new decimal(new int[] { 100, 0, 0, int.MinValue });
-            MayMinNUD.BorderStyle = BorderStyle.FixedSingle;
+            MayMinNUD.BorderStyle = BorderStyle.None;
             MayMinNUD.Name = "MayMinNUD";
             MayMinNUD.Size = new Size(79, 23);
             MayMinNUD.TabIndex = 86;
@@ -656,7 +656,7 @@
             AprMaxNUD.Location = new Point(365, 133);
             AprMaxNUD.Margin = new Padding(4, 3, 4, 3);
             AprMaxNUD.Minimum = new decimal(new int[] { 100, 0, 0, int.MinValue });
-            AprMaxNUD.BorderStyle = BorderStyle.FixedSingle;
+            AprMaxNUD.BorderStyle = BorderStyle.None;
             AprMaxNUD.Name = "AprMaxNUD";
             AprMaxNUD.Size = new Size(79, 23);
             AprMaxNUD.TabIndex = 84;
@@ -671,7 +671,7 @@
             AprMinNUD.Location = new Point(365, 103);
             AprMinNUD.Margin = new Padding(4, 3, 4, 3);
             AprMinNUD.Minimum = new decimal(new int[] { 100, 0, 0, int.MinValue });
-            AprMinNUD.BorderStyle = BorderStyle.FixedSingle;
+            AprMinNUD.BorderStyle = BorderStyle.None;
             AprMinNUD.Name = "AprMinNUD";
             AprMinNUD.Size = new Size(79, 23);
             AprMinNUD.TabIndex = 83;
@@ -697,7 +697,7 @@
             MarMaxNUD.Location = new Point(278, 133);
             MarMaxNUD.Margin = new Padding(4, 3, 4, 3);
             MarMaxNUD.Minimum = new decimal(new int[] { 100, 0, 0, int.MinValue });
-            MarMaxNUD.BorderStyle = BorderStyle.FixedSingle;
+            MarMaxNUD.BorderStyle = BorderStyle.None;
             MarMaxNUD.Name = "MarMaxNUD";
             MarMaxNUD.Size = new Size(79, 23);
             MarMaxNUD.TabIndex = 81;
@@ -712,7 +712,7 @@
             MarMinNUD.Location = new Point(278, 103);
             MarMinNUD.Margin = new Padding(4, 3, 4, 3);
             MarMinNUD.Minimum = new decimal(new int[] { 100, 0, 0, int.MinValue });
-            MarMinNUD.BorderStyle = BorderStyle.FixedSingle;
+            MarMinNUD.BorderStyle = BorderStyle.None;
             MarMinNUD.Name = "MarMinNUD";
             MarMinNUD.Size = new Size(79, 23);
             MarMinNUD.TabIndex = 80;
@@ -738,7 +738,7 @@
             FebMaxNUD.Location = new Point(191, 133);
             FebMaxNUD.Margin = new Padding(4, 3, 4, 3);
             FebMaxNUD.Minimum = new decimal(new int[] { 100, 0, 0, int.MinValue });
-            FebMaxNUD.BorderStyle = BorderStyle.FixedSingle;
+            FebMaxNUD.BorderStyle = BorderStyle.None;
             FebMaxNUD.Name = "FebMaxNUD";
             FebMaxNUD.Size = new Size(79, 23);
             FebMaxNUD.TabIndex = 78;
@@ -753,7 +753,7 @@
             FebMinNUD.Location = new Point(191, 103);
             FebMinNUD.Margin = new Padding(4, 3, 4, 3);
             FebMinNUD.Minimum = new decimal(new int[] { 100, 0, 0, int.MinValue });
-            FebMinNUD.BorderStyle = BorderStyle.FixedSingle;
+            FebMinNUD.BorderStyle = BorderStyle.None;
             FebMinNUD.Name = "FebMinNUD";
             FebMinNUD.Size = new Size(79, 23);
             FebMinNUD.TabIndex = 77;
@@ -801,7 +801,7 @@
             JanMaxNUD.Location = new Point(104, 133);
             JanMaxNUD.Margin = new Padding(4, 3, 4, 3);
             JanMaxNUD.Minimum = new decimal(new int[] { 100, 0, 0, int.MinValue });
-            JanMaxNUD.BorderStyle = BorderStyle.FixedSingle;
+            JanMaxNUD.BorderStyle = BorderStyle.None;
             JanMaxNUD.Name = "JanMaxNUD";
             JanMaxNUD.Size = new Size(79, 23);
             JanMaxNUD.TabIndex = 73;
@@ -816,7 +816,7 @@
             JanMinNUD.Location = new Point(104, 103);
             JanMinNUD.Margin = new Padding(4, 3, 4, 3);
             JanMinNUD.Minimum = new decimal(new int[] { 100, 0, 0, int.MinValue });
-            JanMinNUD.BorderStyle = BorderStyle.FixedSingle;
+            JanMinNUD.BorderStyle = BorderStyle.None;
             JanMinNUD.Name = "JanMinNUD";
             JanMinNUD.Size = new Size(79, 23);
             JanMinNUD.TabIndex = 72;
@@ -841,7 +841,7 @@
             lightingConfigNUD.Location = new Point(191, 23);
             lightingConfigNUD.Margin = new Padding(4, 3, 4, 3);
             lightingConfigNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            lightingConfigNUD.BorderStyle = BorderStyle.FixedSingle;
+            lightingConfigNUD.BorderStyle = BorderStyle.None;
             lightingConfigNUD.Name = "lightingConfigNUD";
             lightingConfigNUD.Size = new Size(79, 23);
             lightingConfigNUD.TabIndex = 70;

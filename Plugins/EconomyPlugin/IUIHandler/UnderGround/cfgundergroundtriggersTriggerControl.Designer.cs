@@ -287,7 +287,7 @@
             CFGUTriggerInterpolationSpeedNUD.Margin = new Padding(4, 3, 4, 3);
             CFGUTriggerInterpolationSpeedNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             CFGUTriggerInterpolationSpeedNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
-            CFGUTriggerInterpolationSpeedNUD.BorderStyle = BorderStyle.FixedSingle;
+            CFGUTriggerInterpolationSpeedNUD.BorderStyle = BorderStyle.None;
             CFGUTriggerInterpolationSpeedNUD.Name = "CFGUTriggerInterpolationSpeedNUD";
             CFGUTriggerInterpolationSpeedNUD.Size = new Size(122, 23);
             CFGUTriggerInterpolationSpeedNUD.TabIndex = 206;
@@ -314,7 +314,7 @@
             CFGUTriggerEyeAccommodationNUD.Margin = new Padding(4, 3, 4, 3);
             CFGUTriggerEyeAccommodationNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             CFGUTriggerEyeAccommodationNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
-            CFGUTriggerEyeAccommodationNUD.BorderStyle = BorderStyle.FixedSingle;
+            CFGUTriggerEyeAccommodationNUD.BorderStyle = BorderStyle.None;
             CFGUTriggerEyeAccommodationNUD.Name = "CFGUTriggerEyeAccommodationNUD";
             CFGUTriggerEyeAccommodationNUD.Size = new Size(122, 23);
             CFGUTriggerEyeAccommodationNUD.TabIndex = 204;
@@ -330,7 +330,7 @@
             CFGUTriggerSizeZNUD.Margin = new Padding(4, 3, 4, 3);
             CFGUTriggerSizeZNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             CFGUTriggerSizeZNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
-            CFGUTriggerSizeZNUD.BorderStyle = BorderStyle.FixedSingle;
+            CFGUTriggerSizeZNUD.BorderStyle = BorderStyle.None;
             CFGUTriggerSizeZNUD.Name = "CFGUTriggerSizeZNUD";
             CFGUTriggerSizeZNUD.Size = new Size(122, 23);
             CFGUTriggerSizeZNUD.TabIndex = 202;
@@ -346,7 +346,7 @@
             CFGUTriggerSizeYNUD.Margin = new Padding(4, 3, 4, 3);
             CFGUTriggerSizeYNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             CFGUTriggerSizeYNUD.Minimum = new decimal(new int[] { 1000000, 0, 0, int.MinValue });
-            CFGUTriggerSizeYNUD.BorderStyle = BorderStyle.FixedSingle;
+            CFGUTriggerSizeYNUD.BorderStyle = BorderStyle.None;
             CFGUTriggerSizeYNUD.Name = "CFGUTriggerSizeYNUD";
             CFGUTriggerSizeYNUD.Size = new Size(122, 23);
             CFGUTriggerSizeYNUD.TabIndex = 203;
@@ -362,7 +362,7 @@
             CFGUTriggerSizeXNUD.Margin = new Padding(4, 3, 4, 3);
             CFGUTriggerSizeXNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             CFGUTriggerSizeXNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
-            CFGUTriggerSizeXNUD.BorderStyle = BorderStyle.FixedSingle;
+            CFGUTriggerSizeXNUD.BorderStyle = BorderStyle.None;
             CFGUTriggerSizeXNUD.Name = "CFGUTriggerSizeXNUD";
             CFGUTriggerSizeXNUD.Size = new Size(122, 23);
             CFGUTriggerSizeXNUD.TabIndex = 201;
@@ -378,7 +378,7 @@
             CFGUTriggerPositionZNUD.Margin = new Padding(4, 3, 4, 3);
             CFGUTriggerPositionZNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             CFGUTriggerPositionZNUD.Minimum = new decimal(new int[] { 1000000, 0, 0, int.MinValue });
-            CFGUTriggerPositionZNUD.BorderStyle = BorderStyle.FixedSingle;
+            CFGUTriggerPositionZNUD.BorderStyle = BorderStyle.None;
             CFGUTriggerPositionZNUD.Name = "CFGUTriggerPositionZNUD";
             CFGUTriggerPositionZNUD.Size = new Size(122, 23);
             CFGUTriggerPositionZNUD.TabIndex = 200;
@@ -394,7 +394,7 @@
             CFGUTriggerPositionYNUD.Margin = new Padding(4, 3, 4, 3);
             CFGUTriggerPositionYNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             CFGUTriggerPositionYNUD.Minimum = new decimal(new int[] { 1000000, 0, 0, int.MinValue });
-            CFGUTriggerPositionYNUD.BorderStyle = BorderStyle.FixedSingle;
+            CFGUTriggerPositionYNUD.BorderStyle = BorderStyle.None;
             CFGUTriggerPositionYNUD.Name = "CFGUTriggerPositionYNUD";
             CFGUTriggerPositionYNUD.Size = new Size(122, 23);
             CFGUTriggerPositionYNUD.TabIndex = 199;
@@ -410,7 +410,7 @@
             CFGUTriggerOrientationZNUD.Margin = new Padding(4, 3, 4, 3);
             CFGUTriggerOrientationZNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             CFGUTriggerOrientationZNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
-            CFGUTriggerOrientationZNUD.BorderStyle = BorderStyle.FixedSingle;
+            CFGUTriggerOrientationZNUD.BorderStyle = BorderStyle.None;
             CFGUTriggerOrientationZNUD.Name = "CFGUTriggerOrientationZNUD";
             CFGUTriggerOrientationZNUD.Size = new Size(122, 23);
             CFGUTriggerOrientationZNUD.TabIndex = 195;
@@ -437,7 +437,7 @@
             CFGUTriggerOrientationYNUD.Margin = new Padding(4, 3, 4, 3);
             CFGUTriggerOrientationYNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             CFGUTriggerOrientationYNUD.Minimum = new decimal(new int[] { 1000000, 0, 0, int.MinValue });
-            CFGUTriggerOrientationYNUD.BorderStyle = BorderStyle.FixedSingle;
+            CFGUTriggerOrientationYNUD.BorderStyle = BorderStyle.None;
             CFGUTriggerOrientationYNUD.Name = "CFGUTriggerOrientationYNUD";
             CFGUTriggerOrientationYNUD.Size = new Size(122, 23);
             CFGUTriggerOrientationYNUD.TabIndex = 197;
@@ -464,7 +464,7 @@
             CFGUTriggerOrientationXNUD.Margin = new Padding(4, 3, 4, 3);
             CFGUTriggerOrientationXNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             CFGUTriggerOrientationXNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
-            CFGUTriggerOrientationXNUD.BorderStyle = BorderStyle.FixedSingle;
+            CFGUTriggerOrientationXNUD.BorderStyle = BorderStyle.None;
             CFGUTriggerOrientationXNUD.Name = "CFGUTriggerOrientationXNUD";
             CFGUTriggerOrientationXNUD.Size = new Size(122, 23);
             CFGUTriggerOrientationXNUD.TabIndex = 191;
@@ -491,7 +491,7 @@
             CFGUTriggerPositionXNUD.Margin = new Padding(4, 3, 4, 3);
             CFGUTriggerPositionXNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             CFGUTriggerPositionXNUD.Minimum = new decimal(new int[] { 1000000, 0, 0, int.MinValue });
-            CFGUTriggerPositionXNUD.BorderStyle = BorderStyle.FixedSingle;
+            CFGUTriggerPositionXNUD.BorderStyle = BorderStyle.None;
             CFGUTriggerPositionXNUD.Name = "CFGUTriggerPositionXNUD";
             CFGUTriggerPositionXNUD.Size = new Size(122, 23);
             CFGUTriggerPositionXNUD.TabIndex = 193;

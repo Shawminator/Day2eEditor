@@ -125,7 +125,7 @@
             inside_xNUD.Margin = new Padding(4, 3, 4, 3);
             inside_xNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             inside_xNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
-            inside_xNUD.BorderStyle = BorderStyle.FixedSingle;
+            inside_xNUD.BorderStyle = BorderStyle.None;
             inside_xNUD.Name = "inside_xNUD";
             inside_xNUD.Size = new Size(230, 23);
             inside_xNUD.TabIndex = 5;
@@ -151,7 +151,7 @@
             inside_yNUD.Margin = new Padding(4, 3, 4, 3);
             inside_yNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             inside_yNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
-            inside_yNUD.BorderStyle = BorderStyle.FixedSingle;
+            inside_yNUD.BorderStyle = BorderStyle.None;
             inside_yNUD.Name = "inside_yNUD";
             inside_yNUD.Size = new Size(230, 23);
             inside_yNUD.TabIndex = 7;
@@ -177,7 +177,7 @@
             inside_zNUD.Margin = new Padding(4, 3, 4, 3);
             inside_zNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             inside_zNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
-            inside_zNUD.BorderStyle = BorderStyle.FixedSingle;
+            inside_zNUD.BorderStyle = BorderStyle.None;
             inside_zNUD.Name = "inside_zNUD";
             inside_zNUD.Size = new Size(230, 23);
             inside_zNUD.TabIndex = 9;

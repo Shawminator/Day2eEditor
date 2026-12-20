@@ -119,7 +119,7 @@
             DoorIndexNUD.Margin = new Padding(4, 3, 4, 3);
             DoorIndexNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             DoorIndexNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
-            DoorIndexNUD.BorderStyle = BorderStyle.FixedSingle;
+            DoorIndexNUD.BorderStyle = BorderStyle.None;
             DoorIndexNUD.Name = "DoorIndexNUD";
             DoorIndexNUD.Size = new Size(230, 23);
             DoorIndexNUD.TabIndex = 3;
@@ -257,7 +257,7 @@
             AutomaticCloseTimerNUD.Margin = new Padding(4, 3, 4, 3);
             AutomaticCloseTimerNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             AutomaticCloseTimerNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
-            AutomaticCloseTimerNUD.BorderStyle = BorderStyle.FixedSingle;
+            AutomaticCloseTimerNUD.BorderStyle = BorderStyle.None;
             AutomaticCloseTimerNUD.Name = "AutomaticCloseTimerNUD";
             AutomaticCloseTimerNUD.Size = new Size(230, 23);
             AutomaticCloseTimerNUD.TabIndex = 15;

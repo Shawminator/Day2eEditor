@@ -91,7 +91,7 @@
             MinPlayersToStartMissionsNUD.Location = new Point(257, 173);
             MinPlayersToStartMissionsNUD.Margin = new Padding(4, 3, 4, 3);
             MinPlayersToStartMissionsNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            MinPlayersToStartMissionsNUD.BorderStyle = BorderStyle.FixedSingle;
+            MinPlayersToStartMissionsNUD.BorderStyle = BorderStyle.None;
             MinPlayersToStartMissionsNUD.Name = "MinPlayersToStartMissionsNUD";
             MinPlayersToStartMissionsNUD.Size = new Size(150, 23);
             MinPlayersToStartMissionsNUD.TabIndex = 10;
@@ -118,7 +118,7 @@
             MaxMissionsNUD.Location = new Point(257, 143);
             MaxMissionsNUD.Margin = new Padding(4, 3, 4, 3);
             MaxMissionsNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            MaxMissionsNUD.BorderStyle = BorderStyle.FixedSingle;
+            MaxMissionsNUD.BorderStyle = BorderStyle.None;
             MaxMissionsNUD.Name = "MaxMissionsNUD";
             MaxMissionsNUD.Size = new Size(150, 23);
             MaxMissionsNUD.TabIndex = 8;
@@ -145,7 +145,7 @@
             MinMissionsNUD.Location = new Point(257, 113);
             MinMissionsNUD.Margin = new Padding(4, 3, 4, 3);
             MinMissionsNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            MinMissionsNUD.BorderStyle = BorderStyle.FixedSingle;
+            MinMissionsNUD.BorderStyle = BorderStyle.None;
             MinMissionsNUD.Name = "MinMissionsNUD";
             MinMissionsNUD.Size = new Size(150, 23);
             MinMissionsNUD.TabIndex = 6;
@@ -172,7 +172,7 @@
             TimeBetweenMissionsNUD.Location = new Point(257, 83);
             TimeBetweenMissionsNUD.Margin = new Padding(4, 3, 4, 3);
             TimeBetweenMissionsNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            TimeBetweenMissionsNUD.BorderStyle = BorderStyle.FixedSingle;
+            TimeBetweenMissionsNUD.BorderStyle = BorderStyle.None;
             TimeBetweenMissionsNUD.Name = "TimeBetweenMissionsNUD";
             TimeBetweenMissionsNUD.Size = new Size(150, 23);
             TimeBetweenMissionsNUD.TabIndex = 4;
@@ -199,7 +199,7 @@
             InitialMissionStartDelayNUD.Location = new Point(257, 53);
             InitialMissionStartDelayNUD.Margin = new Padding(4, 3, 4, 3);
             InitialMissionStartDelayNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
-            InitialMissionStartDelayNUD.BorderStyle = BorderStyle.FixedSingle;
+            InitialMissionStartDelayNUD.BorderStyle = BorderStyle.None;
             InitialMissionStartDelayNUD.Name = "InitialMissionStartDelayNUD";
             InitialMissionStartDelayNUD.Size = new Size(150, 23);
             InitialMissionStartDelayNUD.TabIndex = 2;

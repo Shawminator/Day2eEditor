@@ -103,7 +103,7 @@
             building_xNUD.Margin = new Padding(4, 3, 4, 3);
             building_xNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             building_xNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
-            building_xNUD.BorderStyle = BorderStyle.FixedSingle;
+            building_xNUD.BorderStyle = BorderStyle.None;
             building_xNUD.Name = "building_xNUD";
             building_xNUD.Size = new Size(230, 23);
             building_xNUD.TabIndex = 1;
@@ -129,7 +129,7 @@
             building_yNUD.Margin = new Padding(4, 3, 4, 3);
             building_yNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             building_yNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
-            building_yNUD.BorderStyle = BorderStyle.FixedSingle;
+            building_yNUD.BorderStyle = BorderStyle.None;
             building_yNUD.Name = "building_yNUD";
             building_yNUD.Size = new Size(230, 23);
             building_yNUD.TabIndex = 3;
@@ -155,7 +155,7 @@
             building_zNUD.Margin = new Padding(4, 3, 4, 3);
             building_zNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             building_zNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
-            building_zNUD.BorderStyle = BorderStyle.FixedSingle;
+            building_zNUD.BorderStyle = BorderStyle.None;
             building_zNUD.Name = "building_zNUD";
             building_zNUD.Size = new Size(230, 23);
             building_zNUD.TabIndex = 5;
@@ -201,7 +201,7 @@
             door_indexNUD.Location = new Point(190, 141);
             door_indexNUD.Margin = new Padding(4, 3, 4, 3);
             door_indexNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
-            door_indexNUD.BorderStyle = BorderStyle.FixedSingle;
+            door_indexNUD.BorderStyle = BorderStyle.None;
             door_indexNUD.Name = "door_indexNUD";
             door_indexNUD.Size = new Size(230, 23);
             door_indexNUD.TabIndex = 9;
@@ -268,7 +268,7 @@
             AutomaticCloseTimerNUD.Location = new Point(190, 228);
             AutomaticCloseTimerNUD.Margin = new Padding(4, 3, 4, 3);
             AutomaticCloseTimerNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
-            AutomaticCloseTimerNUD.BorderStyle = BorderStyle.FixedSingle;
+            AutomaticCloseTimerNUD.BorderStyle = BorderStyle.None;
             AutomaticCloseTimerNUD.Name = "AutomaticCloseTimerNUD";
             AutomaticCloseTimerNUD.Size = new Size(230, 23);
             AutomaticCloseTimerNUD.TabIndex = 15;

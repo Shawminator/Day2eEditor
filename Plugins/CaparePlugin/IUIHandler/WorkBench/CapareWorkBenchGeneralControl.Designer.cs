@@ -188,7 +188,7 @@
             RepairingRuinedPunishmentMultiplierNUD.Margin = new Padding(4, 3, 4, 3);
             RepairingRuinedPunishmentMultiplierNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             RepairingRuinedPunishmentMultiplierNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
-            RepairingRuinedPunishmentMultiplierNUD.BorderStyle = BorderStyle.FixedSingle;
+            RepairingRuinedPunishmentMultiplierNUD.BorderStyle = BorderStyle.None;
             RepairingRuinedPunishmentMultiplierNUD.Name = "RepairingRuinedPunishmentMultiplierNUD";
             RepairingRuinedPunishmentMultiplierNUD.Size = new Size(230, 23);
             RepairingRuinedPunishmentMultiplierNUD.TabIndex = 6;
@@ -214,7 +214,7 @@
             RepairingSewingKitUsageNUD.Margin = new Padding(4, 3, 4, 3);
             RepairingSewingKitUsageNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             RepairingSewingKitUsageNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
-            RepairingSewingKitUsageNUD.BorderStyle = BorderStyle.FixedSingle;
+            RepairingSewingKitUsageNUD.BorderStyle = BorderStyle.None;
             RepairingSewingKitUsageNUD.Name = "RepairingSewingKitUsageNUD";
             RepairingSewingKitUsageNUD.Size = new Size(230, 23);
             RepairingSewingKitUsageNUD.TabIndex = 8;
@@ -240,7 +240,7 @@
             RepairingLeatherSewingKitUsageNUD.Margin = new Padding(4, 3, 4, 3);
             RepairingLeatherSewingKitUsageNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             RepairingLeatherSewingKitUsageNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
-            RepairingLeatherSewingKitUsageNUD.BorderStyle = BorderStyle.FixedSingle;
+            RepairingLeatherSewingKitUsageNUD.BorderStyle = BorderStyle.None;
             RepairingLeatherSewingKitUsageNUD.Name = "RepairingLeatherSewingKitUsageNUD";
             RepairingLeatherSewingKitUsageNUD.Size = new Size(230, 23);
             RepairingLeatherSewingKitUsageNUD.TabIndex = 10;
@@ -266,7 +266,7 @@
             RepairingWeaponCleaningKitUsageNUD.Margin = new Padding(4, 3, 4, 3);
             RepairingWeaponCleaningKitUsageNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             RepairingWeaponCleaningKitUsageNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
-            RepairingWeaponCleaningKitUsageNUD.BorderStyle = BorderStyle.FixedSingle;
+            RepairingWeaponCleaningKitUsageNUD.BorderStyle = BorderStyle.None;
             RepairingWeaponCleaningKitUsageNUD.Name = "RepairingWeaponCleaningKitUsageNUD";
             RepairingWeaponCleaningKitUsageNUD.Size = new Size(230, 23);
             RepairingWeaponCleaningKitUsageNUD.TabIndex = 12;
@@ -292,7 +292,7 @@
             RepairingWhetstoneUsageNUD.Margin = new Padding(4, 3, 4, 3);
             RepairingWhetstoneUsageNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             RepairingWhetstoneUsageNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
-            RepairingWhetstoneUsageNUD.BorderStyle = BorderStyle.FixedSingle;
+            RepairingWhetstoneUsageNUD.BorderStyle = BorderStyle.None;
             RepairingWhetstoneUsageNUD.Name = "RepairingWhetstoneUsageNUD";
             RepairingWhetstoneUsageNUD.Size = new Size(230, 23);
             RepairingWhetstoneUsageNUD.TabIndex = 14;
@@ -318,7 +318,7 @@
             RepairingTireRepairKitUsageNUD.Margin = new Padding(4, 3, 4, 3);
             RepairingTireRepairKitUsageNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             RepairingTireRepairKitUsageNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
-            RepairingTireRepairKitUsageNUD.BorderStyle = BorderStyle.FixedSingle;
+            RepairingTireRepairKitUsageNUD.BorderStyle = BorderStyle.None;
             RepairingTireRepairKitUsageNUD.Name = "RepairingTireRepairKitUsageNUD";
             RepairingTireRepairKitUsageNUD.Size = new Size(230, 23);
             RepairingTireRepairKitUsageNUD.TabIndex = 16;
@@ -344,7 +344,7 @@
             RepairingElectronicRepairKitUsageNUD.Margin = new Padding(4, 3, 4, 3);
             RepairingElectronicRepairKitUsageNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             RepairingElectronicRepairKitUsageNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
-            RepairingElectronicRepairKitUsageNUD.BorderStyle = BorderStyle.FixedSingle;
+            RepairingElectronicRepairKitUsageNUD.BorderStyle = BorderStyle.None;
             RepairingElectronicRepairKitUsageNUD.Name = "RepairingElectronicRepairKitUsageNUD";
             RepairingElectronicRepairKitUsageNUD.Size = new Size(230, 23);
             RepairingElectronicRepairKitUsageNUD.TabIndex = 18;
@@ -370,7 +370,7 @@
             RepairingEpoxyPuttyUsageNUD.Margin = new Padding(4, 3, 4, 3);
             RepairingEpoxyPuttyUsageNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             RepairingEpoxyPuttyUsageNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
-            RepairingEpoxyPuttyUsageNUD.BorderStyle = BorderStyle.FixedSingle;
+            RepairingEpoxyPuttyUsageNUD.BorderStyle = BorderStyle.None;
             RepairingEpoxyPuttyUsageNUD.Name = "RepairingEpoxyPuttyUsageNUD";
             RepairingEpoxyPuttyUsageNUD.Size = new Size(230, 23);
             RepairingEpoxyPuttyUsageNUD.TabIndex = 20;
@@ -397,7 +397,7 @@
             ToolWearToolDamagePerUseNUD.Margin = new Padding(4, 3, 4, 3);
             ToolWearToolDamagePerUseNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             ToolWearToolDamagePerUseNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
-            ToolWearToolDamagePerUseNUD.BorderStyle = BorderStyle.FixedSingle;
+            ToolWearToolDamagePerUseNUD.BorderStyle = BorderStyle.None;
             ToolWearToolDamagePerUseNUD.Name = "ToolWearToolDamagePerUseNUD";
             ToolWearToolDamagePerUseNUD.Size = new Size(230, 23);
             ToolWearToolDamagePerUseNUD.TabIndex = 23;
@@ -424,7 +424,7 @@
             ToolWearWearPartDamagePerUseNUD.Margin = new Padding(4, 3, 4, 3);
             ToolWearWearPartDamagePerUseNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             ToolWearWearPartDamagePerUseNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
-            ToolWearWearPartDamagePerUseNUD.BorderStyle = BorderStyle.FixedSingle;
+            ToolWearWearPartDamagePerUseNUD.BorderStyle = BorderStyle.None;
             ToolWearWearPartDamagePerUseNUD.Name = "ToolWearWearPartDamagePerUseNUD";
             ToolWearWearPartDamagePerUseNUD.Size = new Size(230, 23);
             ToolWearWearPartDamagePerUseNUD.TabIndex = 25;
