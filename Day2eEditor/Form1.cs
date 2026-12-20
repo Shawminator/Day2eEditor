@@ -68,6 +68,8 @@ namespace Day2eEditor
                 mdiClient.BackColor = Color.FromArgb(32, 32, 32);
 
             statusStrip1.Renderer = new NoBorderRenderer();
+            // Every right-click menu in the editor and its plugins is drawn dark (menus that set their own renderer keep it)
+            ToolStripManager.Renderer = DarkTheme.MenuRenderer;
             slidePanel.Width = RailWidth;
             ShowLauncher(false);
             hidden = true;

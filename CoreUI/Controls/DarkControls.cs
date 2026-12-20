@@ -17,9 +17,17 @@ namespace Day2eEditor
         public static readonly Color Accent = Color.FromArgb(76, 194, 255);
         public static readonly Color AccentText = Color.FromArgb(20, 20, 20);
         public static readonly Color MenuHover = Color.FromArgb(65, 65, 65);
+        public static readonly Color Selection = Color.FromArgb(0, 95, 184);
+
+        /// <summary>Fill for the selected row in lists that draw their own rows.</summary>
+        public static readonly Brush SelectionBrush = new SolidBrush(Selection);
 
         /// <summary>Draws menus and right-click menus dark, with a dark highlight instead of the light blue one.</summary>
         public static readonly ToolStripRenderer MenuRenderer = new DarkMenuRenderer();
+
+        [DllImport("user32.dll")]
+        private static extern IntPtr SendMessage(IntPtr hWnd, int msg, IntPtr wParam, IntPtr lParam);
+        private const int LVM_GETHEADER = 0x101F;
 
         [DllImport("uxtheme.dll", CharSet = CharSet.Unicode)]
         private static extern int SetWindowTheme(IntPtr hWnd, string? appName, string? idList);
@@ -30,9 +38,35 @@ namespace Day2eEditor
         /// </summary>
         public static void UseDarkScrollBars(Control control)
         {
-            void Apply() { try { SetWindowTheme(control.Handle, "DarkMode_Explorer", null); } catch (DllNotFoundException) { } catch (EntryPointNotFoundException) { } }
+            void Apply()
+            {
+                try
+                {
+                    SetWindowTheme(control.Handle, "DarkMode_Explorer", null);
+                    // A list's column headers are a window of their own
+                    if (control is ListView)
+                    {
+                        IntPtr header = SendMessage(control.Handle, LVM_GETHEADER, IntPtr.Zero, IntPtr.Zero);
+                        if (header != IntPtr.Zero) SetWindowTheme(header, "DarkMode_ItemsView", null);
+                    }
+                }
+                catch (DllNotFoundException) { } catch (EntryPointNotFoundException) { }
+            }
             if (control.IsHandleCreated) Apply();
             control.HandleCreated += (_, _) => Apply();
+        }
+
+        /// <summary>
+        /// Gives every list, tree, grid and multi-line text box in a screen (and the screen itself, if it
+        /// scrolls) Windows' dark scroll bars.
+        /// </summary>
+        public static void UseDarkScrollBarsIn(Control root)
+        {
+            if (root is ScrollableControl { AutoScroll: true } || root is ListBox || root is TreeView || root is ListView ||
+                root is DataGridView || root is TextBoxBase { Multiline: true })
+                UseDarkScrollBars(root);
+            foreach (Control child in root.Controls)
+                UseDarkScrollBarsIn(child);
         }
 
         /// <summary>Sets the dark menu renderer on every right-click menu in a form's components.</summary>
@@ -70,6 +104,13 @@ namespace Day2eEditor
         private sealed class DarkMenuColours : ProfessionalColorTable
         {
             public override Color ToolStripDropDownBackground => Card;
+            public override Color MenuStripGradientBegin => Background;
+            public override Color MenuStripGradientEnd => Background;
+            public override Color MenuItemPressedGradientBegin => Card;
+            public override Color MenuItemPressedGradientEnd => Card;
+            public override Color MenuItemSelectedGradientBegin => MenuHover;
+            public override Color MenuItemSelectedGradientEnd => MenuHover;
+            public override Color ToolStripBorder => Background;
             public override Color MenuBorder => Color.FromArgb(70, 70, 70);
             public override Color MenuItemBorder => MenuHover;
             public override Color MenuItemSelected => MenuHover;
@@ -117,7 +158,10 @@ namespace Day2eEditor
                 g.FillRectangle(back, ClientRectangle);
 
             int size = BoxSize;
-            var box = new Rectangle(0, (Height - size) / 2, size - 1, size - 1);
+            // Box on the right when the tick box is set up that way (CheckAlign right, or right-to-left)
+            bool boxRight = RightToLeft == RightToLeft.Yes ||
+                CheckAlign is ContentAlignment.MiddleRight or ContentAlignment.TopRight or ContentAlignment.BottomRight;
+            var box = new Rectangle(boxRight ? Width - size : 0, (Height - size) / 2, size - 1, size - 1);
             g.SmoothingMode = SmoothingMode.AntiAlias;
 
             if (CheckState != CheckState.Unchecked)
@@ -148,9 +192,14 @@ namespace Day2eEditor
 
             if (!string.IsNullOrEmpty(Text))
             {
-                var textRect = new Rectangle(size + Gap, 0, Width - size - Gap, Height);
+                var textRect = boxRight ? new Rectangle(0, 0, Width - size - Gap, Height)
+                                        : new Rectangle(size + Gap, 0, Width - size - Gap, Height);
+                var align = boxRight ? TextFormatFlags.Right : TextFormatFlags.Left;
+                if (boxRight && RightToLeft != RightToLeft.Yes &&
+                    !(TextAlign is ContentAlignment.MiddleRight or ContentAlignment.TopRight or ContentAlignment.BottomRight))
+                    align = TextFormatFlags.Left;
                 TextRenderer.DrawText(g, Text, Font, textRect, Enabled ? ForeColor : DarkTheme.DimText,
-                    TextFormatFlags.Left | TextFormatFlags.VerticalCenter | TextFormatFlags.NoPrefix | TextFormatFlags.EndEllipsis);
+                    align | TextFormatFlags.VerticalCenter | TextFormatFlags.NoPrefix | TextFormatFlags.EndEllipsis);
             }
 
             if (Focused && ShowFocusCues)
@@ -267,6 +316,227 @@ namespace Day2eEditor
             g.SmoothingMode = SmoothingMode.AntiAlias;
             using var pen = new Pen(Enabled ? DarkTheme.Text : DarkTheme.Border, 1.5f) { StartCap = LineCap.Round, EndCap = LineCap.Round };
             g.DrawLines(pen, new[] { new PointF(cx - w, cy - h / 2), new PointF(cx, cy + h / 2), new PointF(cx + w, cy - h / 2) });
+        }
+    }
+
+    /// <summary>
+    /// A group box drawn as a borderless dark card with a bold title, in place of the light outlined box.
+    /// Children keep the positions they had in a normal group box. A group box inside another one is drawn a
+    /// shade lighter so it still stands out.
+    /// </summary>
+    [ToolboxItem(true)]
+    public class DarkGroupBox : GroupBox
+    {
+        public static readonly Color NestedCard = Color.FromArgb(50, 50, 50);
+        private Font? _titleFont;
+
+        public DarkGroupBox()
+        {
+            SetStyle(ControlStyles.UserPaint | ControlStyles.AllPaintingInWmPaint |
+                     ControlStyles.OptimizedDoubleBuffer | ControlStyles.ResizeRedraw |
+                     ControlStyles.SupportsTransparentBackColor, true);
+            BackColor = DarkTheme.Card;
+            ForeColor = DarkTheme.Text;
+        }
+
+        /// <summary>
+        /// A group box that holds other group boxes is only a heading on the background; the group boxes inside
+        /// it are the cards. So a screen reads as separate cards, never boxes inside a box.
+        /// </summary>
+        private bool IsWrapper => Controls.OfType<DarkGroupBox>().Any();
+
+        private void UpdateColour()
+        {
+            if (IsWrapper && (BackColor == DarkTheme.Card || BackColor == NestedCard))
+                BackColor = Color.Empty; // the colour of what it sits on
+            Invalidate();
+        }
+
+        protected override void OnControlAdded(ControlEventArgs e) { base.OnControlAdded(e); if (e.Control is DarkGroupBox) UpdateColour(); }
+        protected override void OnControlRemoved(ControlEventArgs e) { base.OnControlRemoved(e); if (e.Control is DarkGroupBox) UpdateColour(); }
+        protected override void OnParentChanged(EventArgs e) { base.OnParentChanged(e); UpdateColour(); }
+
+        protected override void OnFontChanged(EventArgs e)
+        {
+            _titleFont?.Dispose();
+            _titleFont = null;
+            base.OnFontChanged(e);
+        }
+
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing) _titleFont?.Dispose();
+            base.Dispose(disposing);
+        }
+
+        protected override void OnPaint(PaintEventArgs e)
+        {
+            Graphics g = e.Graphics;
+            using (var outside = new SolidBrush(Parent?.BackColor ?? DarkTheme.Background))
+                g.FillRectangle(outside, ClientRectangle);
+
+            if (!IsWrapper)
+            {
+                int radius = (int)Math.Round(6 * DeviceDpi / 96f);
+                g.SmoothingMode = SmoothingMode.AntiAlias;
+                using (var card = new SolidBrush(BackColor))
+                using (var path = DarkCheckBox.RoundedRect(new Rectangle(0, 0, Width - 1, Height - 1), radius))
+                    g.FillPath(card, path);
+                g.SmoothingMode = SmoothingMode.Default;
+            }
+            else
+            {
+                using var back = new SolidBrush(BackColor);
+                g.FillRectangle(back, ClientRectangle);
+            }
+
+            if (!string.IsNullOrEmpty(Text))
+            {
+                _titleFont ??= new Font(Font, FontStyle.Bold);
+                TextRenderer.DrawText(g, Text, _titleFont, new Point(LogicalToDeviceUnits(6), 1),
+                    Enabled ? ForeColor : DarkTheme.DimText, TextFormatFlags.NoPrefix);
+            }
+        }
+    }
+
+    /// <summary>Tabs drawn dark, with no light frame round the pages.</summary>
+    [ToolboxItem(true)]
+    public class DarkTabControl : TabControl
+    {
+        public DarkTabControl()
+        {
+            SetStyle(ControlStyles.UserPaint | ControlStyles.AllPaintingInWmPaint |
+                     ControlStyles.OptimizedDoubleBuffer | ControlStyles.ResizeRedraw, true);
+        }
+
+        protected override void OnSelectedIndexChanged(EventArgs e) { base.OnSelectedIndexChanged(e); Invalidate(); }
+
+        protected override void OnPaint(PaintEventArgs e)
+        {
+            Graphics g = e.Graphics;
+            using (var outside = new SolidBrush(Parent?.BackColor ?? DarkTheme.Background))
+                g.FillRectangle(outside, ClientRectangle);
+
+            Rectangle page = DisplayRectangle;
+            page.Inflate(4, 4);
+            using (var pageBrush = new SolidBrush(SelectedTab?.BackColor ?? DarkTheme.Card))
+                g.FillRectangle(pageBrush, page);
+
+            for (int i = 0; i < TabCount; i++)
+            {
+                Rectangle r = GetTabRect(i);
+                bool selected = i == SelectedIndex;
+                Color fill = selected ? (SelectedTab?.BackColor ?? DarkTheme.Card) : DarkTheme.Input;
+                using (var b = new SolidBrush(fill))
+                    g.FillRectangle(b, r.X, r.Y, r.Width - 2, r.Height + (selected ? 2 : 0));
+                if (selected)
+                    using (var accent = new SolidBrush(DarkTheme.Accent))
+                        g.FillRectangle(accent, r.X, r.Y, r.Width - 2, LogicalToDeviceUnits(2));
+                TextRenderer.DrawText(g, TabPages[i].Text, Font, new Rectangle(r.X, r.Y, r.Width - 2, r.Height),
+                    selected ? DarkTheme.Text : DarkTheme.DimText,
+                    TextFormatFlags.HorizontalCenter | TextFormatFlags.VerticalCenter | TextFormatFlags.NoPrefix);
+            }
+        }
+    }
+
+    /// <summary>A details list whose column headers are drawn dark with light text; rows draw as normal.</summary>
+    [ToolboxItem(true)]
+    public class DarkListView : ListView
+    {
+        public DarkListView()
+        {
+            OwnerDraw = true;
+            BackColor = DarkTheme.Input;
+            ForeColor = DarkTheme.Text;
+        }
+
+        protected override void OnDrawColumnHeader(DrawListViewColumnHeaderEventArgs e)
+        {
+            using (var back = new SolidBrush(DarkTheme.Card))
+                e.Graphics.FillRectangle(back, e.Bounds);
+            using (var line = new Pen(Color.FromArgb(75, 75, 75)))
+                e.Graphics.DrawLine(line, e.Bounds.Right - 1, e.Bounds.Top + 4, e.Bounds.Right - 1, e.Bounds.Bottom - 5);
+            var text = new Rectangle(e.Bounds.X + 6, e.Bounds.Y, e.Bounds.Width - 10, e.Bounds.Height);
+            TextRenderer.DrawText(e.Graphics, e.Header?.Text, Font, text, DarkTheme.Text,
+                TextFormatFlags.Left | TextFormatFlags.VerticalCenter | TextFormatFlags.EndEllipsis | TextFormatFlags.NoPrefix);
+            base.OnDrawColumnHeader(e);
+        }
+
+        protected override void OnDrawItem(DrawListViewItemEventArgs e) { e.DrawDefault = true; base.OnDrawItem(e); }
+        protected override void OnDrawSubItem(DrawListViewSubItemEventArgs e) { e.DrawDefault = true; base.OnDrawSubItem(e); }
+
+        protected override void OnHandleCreated(EventArgs e)
+        {
+            base.OnHandleCreated(e);
+            DarkTheme.UseDarkScrollBars(this);
+        }
+    }
+
+    /// <summary>A grid with dark cells, headers and background.</summary>
+    [ToolboxItem(true)]
+    public class DarkDataGridView : DataGridView
+    {
+        public DarkDataGridView()
+        {
+            BackgroundColor = DarkTheme.Input;
+            GridColor = Color.FromArgb(75, 75, 75);
+            BorderStyle = BorderStyle.None;
+            EnableHeadersVisualStyles = false;
+            ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.Single;
+            RowHeadersBorderStyle = DataGridViewHeaderBorderStyle.Single;
+            var header = new DataGridViewCellStyle
+            {
+                BackColor = DarkTheme.Card, ForeColor = DarkTheme.Text,
+                SelectionBackColor = DarkTheme.Card, SelectionForeColor = DarkTheme.Text
+            };
+            ColumnHeadersDefaultCellStyle = header;
+            RowHeadersDefaultCellStyle = header.Clone();
+            DefaultCellStyle = new DataGridViewCellStyle
+            {
+                BackColor = DarkTheme.Input, ForeColor = DarkTheme.Text,
+                SelectionBackColor = DarkTheme.Selection, SelectionForeColor = Color.White
+            };
+        }
+
+        protected override void OnHandleCreated(EventArgs e)
+        {
+            base.OnHandleCreated(e);
+            DarkTheme.UseDarkScrollBars(this);
+        }
+    }
+
+    /// <summary>
+    /// Base for pop-up windows: the normal Windows title bar and border, drawn dark like the main window's.
+    /// </summary>
+    public class DarkDialog : Form
+    {
+        [DllImport("dwmapi.dll")]
+        private static extern int DwmSetWindowAttribute(IntPtr hwnd, int attribute, ref int value, int size);
+        private const int DWMWA_USE_IMMERSIVE_DARK_MODE = 20;
+
+        public DarkDialog()
+        {
+            BackColor = DarkTheme.Background;
+            ForeColor = DarkTheme.Text;
+        }
+
+        /// <summary>Gives any window Windows' dark title bar (Windows 10 2004 and later; ignored elsewhere).</summary>
+        public static void UseDarkTitleBar(Form form)
+        {
+            int dark = 1;
+            _ = DwmSetWindowAttribute(form.Handle, DWMWA_USE_IMMERSIVE_DARK_MODE, ref dark, sizeof(int));
+        }
+
+        protected override void OnHandleCreated(EventArgs e)
+        {
+            base.OnHandleCreated(e);
+            UseDarkTitleBar(this);
+        }
+
+        protected override void OnLoad(EventArgs e)
+        {
+            DarkTheme.UseDarkScrollBarsIn(this);
+            base.OnLoad(e);
         }
     }
 }
