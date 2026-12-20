@@ -1,6 +1,6 @@
 # Day2eEditor — notes for Claude
 
-A C# .NET 9 WinForms editor for DayZ server files (economy, Expansion mod, file sync),
+A C# .NET 11 WinForms editor for DayZ server files (economy, Expansion mod, file sync),
 built from plugins. Repo: `github.com/Shawminator/Day2eEditor` (public), branch `master`.
 Wiki: separate clone at `..\Day2eEditor.wiki` (push it on its own).
 

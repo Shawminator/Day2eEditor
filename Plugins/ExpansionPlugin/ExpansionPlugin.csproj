@@ -2,7 +2,7 @@
 
   <PropertyGroup>
     <OutputType>Library</OutputType>
-    <TargetFramework>net9.0-windows7.0</TargetFramework>
+    <TargetFramework>net11.0-windows7.0</TargetFramework>
     <Nullable>annotations</Nullable>
     <UseWindowsForms>true</UseWindowsForms>
     <ImplicitUsings>enable</ImplicitUsings>
@@ -10,9 +10,9 @@
          reference-based on purpose: the objects change while being edited, and none are used
          as dictionary or hash-set keys. -->
     <NoWarn>$(NoWarn);CS0659</NoWarn>
-    <FileVersion>1.0.12</FileVersion>
-    <AssemblyVersion>1.0.12</AssemblyVersion>
-    <ProductVersion>1.0.12</ProductVersion>
+    <FileVersion>1.1.0</FileVersion>
+    <AssemblyVersion>1.1.0</AssemblyVersion>
+    <ProductVersion>1.1.0</ProductVersion>
   </PropertyGroup>
 
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
@@ -595,8 +595,8 @@
   </ItemGroup>
 
   <Target Name="copyToPluginsFolder" AfterTargets="Build">
-    <MakeDir Directories="$(SolutionDir)Day2eEditor\bin\$(Configuration)\net9.0-windows7.0\Plugins" />
-    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(SolutionDir)Day2eEditor\bin\$(Configuration)\net9.0-windows7.0\Plugins" SkipUnchangedFiles="true" />
+    <MakeDir Directories="$(SolutionDir)Day2eEditor\bin\$(Configuration)\$(TargetFramework)\Plugins" />
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(SolutionDir)Day2eEditor\bin\$(Configuration)\$(TargetFramework)\Plugins" SkipUnchangedFiles="true" />
   </Target>
 
 </Project>

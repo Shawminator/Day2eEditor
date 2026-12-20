@@ -7,10 +7,6 @@ namespace ExpansionPlugin
         /// Required designer variable.
         /// </summary>
         private System.ComponentModel.IContainer components = null;
-        private System.Windows.Forms.TreeView treeViewFolders;
-        private System.Windows.Forms.Button buttonOK;
-        private System.Windows.Forms.Button buttonCancel;
-
 
         /// <summary>
         /// Clean up any resources being used.
@@ -164,6 +160,9 @@ namespace ExpansionPlugin
 
         #endregion
 
+        private System.Windows.Forms.TreeView treeViewFolders;
+        private System.Windows.Forms.Button buttonOK;
+        private System.Windows.Forms.Button buttonCancel;
         private Panel panel1;
         private Button CloseButton;
         private Label TitleLabel;

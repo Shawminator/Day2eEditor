@@ -18,7 +18,7 @@ More detail on each is in the [wiki](https://github.com/Shawminator/Day2eEditor/
 
 ## Installing
 
-1. Install the [.NET 9 Desktop Runtime (x64)](https://dotnet.microsoft.com/download/dotnet/9.0)
+1. Install the [.NET 11 Desktop Runtime (x64)](https://dotnet.microsoft.com/download/dotnet/11.0)
    if you don't have it.
 2. Download `Day2eEditor.zip` from the
    [Day2eEditor release](https://github.com/Shawminator/Day2eEditor/releases/tag/Day2eEditor).
@@ -71,8 +71,8 @@ Without an internet connection the editor starts as normal, with what it already
 
 ## For developers
 
-Day2eEditor is a .NET 9 WinForms solution. Open `Day2eEditor.sln` in Visual Studio 2022
-or later, or build with:
+Day2eEditor is a .NET 11 WinForms solution. Open `Day2eEditor.sln` in Visual Studio 2026
+(Visual Studio 2022 can't build .NET 11 projects), or build with:
 
 ```powershell
 dotnet build Day2eEditor.sln
@@ -89,7 +89,7 @@ dotnet build Day2eEditor.sln
 | `Tools\ChecksumGenerator\` | Small tool that prints a file's SHA-256 checksum |
 | `build\` | The release script. See [build/README.md](build/README.md) |
 
-Building copies every plugin into `Day2eEditor\bin\<Configuration>\net9.0-windows7.0\Plugins`,
+Building copies every plugin into `Day2eEditor\bin\<Configuration>\net11.0-windows7.0\Plugins`,
 so running `Day2eEditor` from Visual Studio loads them all.
 
 ### Releases
