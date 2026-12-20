@@ -12,9 +12,8 @@ namespace CaparePlugin
     /// grouped by parent class, so the user can pick which ones become defined items.
     /// World objects, vehicles, deployed tents, placing ghosts and AI start unticked.
     /// </summary>
-    public partial class CapareDefinedItemCreateAllForm : Form
+    public partial class CapareDefinedItemCreateAllForm : Day2eEditor.DarkDialog
     {
-        private FormController controller;
         private bool _updatingChecks = false;
 
         /// <summary>
@@ -58,15 +57,6 @@ namespace CaparePlugin
         public CapareDefinedItemCreateAllForm()
         {
             InitializeComponent();
-            controller = new FormController(
-                this,
-                panel1,
-                null,
-                TitleLabel,
-                null,
-                CloseButton,
-                null
-            );
         }
 
         /// <summary>
@@ -136,7 +126,7 @@ namespace CaparePlugin
                     if (item.Checked) ticked++;
                 }
             }
-            TitleLabel.Text = $"Create Defined Items From Universal Attachments : {ticked} of {total} ticked";
+            Text = $"Create Defined Items From Universal Attachments : {ticked} of {total} ticked";
         }
         private void treeView1_AfterCheck(object sender, TreeViewEventArgs e)
         {

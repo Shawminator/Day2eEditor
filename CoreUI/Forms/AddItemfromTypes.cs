@@ -2,9 +2,8 @@
 
 namespace Day2eEditor
 {
-    public partial class AddItemfromTypes : Form
+    public partial class AddItemfromTypes : Day2eEditor.DarkDialog
     {
-        private readonly FormController controller;
         private readonly EconomyManager _economyManager;
 
         public TypeEntry CurrentLootPart { get; private set; }
@@ -30,15 +29,6 @@ namespace Day2eEditor
         {
             InitializeComponent();
 
-            controller = new FormController(
-                this,
-                panel1,
-                null,
-                TitleLabel,
-                TitleLabel,
-                CloseButton,
-                null
-            );
 
             _economyManager = AppServices.GetRequired<EconomyManager>();
             AddedTypes = new BindingList<string>();
@@ -65,15 +55,15 @@ namespace Day2eEditor
             if (e.Index < 0) return;
             ListBox lb = sender as ListBox;
             e.DrawBackground();
-            Brush myBrush = Brushes.Black;
+            Brush myBrush = Brushes.White;
             if ((e.State & DrawItemState.Selected) == DrawItemState.Selected)
             {
-                e.Graphics.FillRectangle(Brushes.White, e.Bounds);
+                e.Graphics.FillRectangle(DarkTheme.SelectionBrush, e.Bounds);
             }
             else
             {
                 myBrush = Brushes.White;
-                e.Graphics.FillRectangle(new SolidBrush(Color.FromArgb(60, 63, 65)), e.Bounds);
+                e.Graphics.FillRectangle(new SolidBrush(((Control)sender).BackColor), e.Bounds);
             }
             e.Graphics.DrawString(lb.Items[e.Index].ToString(), e.Font, myBrush, e.Bounds);
             e.DrawFocusRectangle();
@@ -277,5 +267,17 @@ namespace Day2eEditor
             richTextBox1.Clear();
         }
         #endregion
+        // The two buttons above the pages pick the page; the tab strip itself is hidden
+        private void TabModeRB_CheckedChanged(object sender, EventArgs e)
+        {
+            if (sender is RadioButton rb && rb.Checked)
+                tabControl1.SelectedIndex = rb == stringRB ? 1 : 0;
+        }
+
+        private void tabControl1_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            typesRB.Checked = tabControl1.SelectedIndex == 0;
+            stringRB.Checked = tabControl1.SelectedIndex == 1;
+        }
     }
 }

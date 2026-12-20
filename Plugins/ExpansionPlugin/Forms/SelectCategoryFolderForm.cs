@@ -7,7 +7,7 @@ using static System.Windows.Forms.VisualStyles.VisualStyleElement;
 
 namespace ExpansionPlugin
 {
-    public partial class SelectCategoryFolderForm : Form
+    public partial class SelectCategoryFolderForm : Day2eEditor.DarkDialog
     {
         public enum SelectionMode
         {

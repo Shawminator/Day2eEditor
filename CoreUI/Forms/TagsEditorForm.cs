@@ -4,7 +4,7 @@ using System.Xml.Linq;
 
 public partial class TagsEditorForm: Form
 {
-    private readonly Color _borderColor = SystemColors.Control;
+    private readonly Color _borderColor = DarkTheme.Border;
     private readonly int _borderWidth = 2;
 
     private readonly List<listsTag> _availableTags;
@@ -20,8 +20,8 @@ public partial class TagsEditorForm: Form
         _removeSelectedTag = removeSelectedTag;
 
 
-        this.BackColor = Color.FromArgb(60, 63, 65);
-        this.ForeColor = SystemColors.Control;
+        this.BackColor = DarkTheme.Card;
+        this.ForeColor = DarkTheme.Text;
         this.FormBorderStyle = FormBorderStyle.None;
         this.StartPosition = FormStartPosition.Manual;
         this.Padding = new Padding(_borderWidth);
@@ -36,7 +36,7 @@ public partial class TagsEditorForm: Form
         base.OnPaint(e);
 
         int borderWidth = 2;
-        using (var pen = new Pen(Color.White, borderWidth))
+        using (var pen = new Pen(DarkTheme.Border, borderWidth))
         {
             e.Graphics.DrawRectangle(
                 pen,
@@ -81,7 +81,7 @@ public partial class TagsEditorForm: Form
 
     private CheckBox AddCheckbox(FlowLayoutPanel panel, string name)
     {
-        var cb = new CheckBox
+        var cb = new DarkCheckBox
         {
             Text = name,
             AutoSize = true

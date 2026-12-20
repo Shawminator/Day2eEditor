@@ -12,24 +12,14 @@ using System.Windows.Forms;
 
 namespace Day2eEditor
 {
-    public partial class OpenWithExternalEditor : Form
+    public partial class OpenWithExternalEditor : Day2eEditor.DarkDialog
     {
-        private FormController controller;
         private Dictionary<string, string> editors = new Dictionary<string, string>();
         [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public string filePath { get; set; }
         public OpenWithExternalEditor()
         {
             InitializeComponent();
-            controller = new FormController(
-               this,
-               TitlePanel,
-               null,
-               null,
-               label1,
-               button2,
-               null
-           );
             LoadEditors();
         }
 

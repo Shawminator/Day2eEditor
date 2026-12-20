@@ -11,9 +11,8 @@ using System.Windows.Forms;
 
 namespace CoreUI.Forms
 {
-    public partial class AdvancedColorPickerForm : Form
+    public partial class AdvancedColorPickerForm : Day2eEditor.DarkDialog
     {
-        private FormController controller;
         private Color baseColor = Color.Red;
         private int alpha = 255;
         public string SelectedColorHex { get; private set; }
@@ -24,21 +23,11 @@ namespace CoreUI.Forms
             baseColor = Color.FromArgb(initialColor.A, initialColor.R, initialColor.G, initialColor.B);
             alpha = initialColor.A;
             InitializeComponent();
-            controller = new FormController(
-                this,
-                TitlePanel,
-                null,
-                TitleLabel,
-                label1,
-                CloseButton,
-                null
-            );
             UpdatePreview();
 
             trackBarAlpha.Value = alpha;
             lblAlphaValue.Text = $"Alpha: {alpha}";
             
-            this.Disposed += (s, e) => controller.Dispose();
         }
         private void btnPickColor_Click(object sender, EventArgs e)
         {

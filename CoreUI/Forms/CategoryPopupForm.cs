@@ -3,7 +3,7 @@
     // The popup form for selecting a single category
     public partial class CategoryPopupForm : Form
     {
-        private readonly Color _borderColor = Color.White;
+        private readonly Color _borderColor = DarkTheme.Border;
         private readonly int _borderWidth = 2;
 
         private readonly List<listsCategory> _categories;
@@ -17,8 +17,8 @@
             _onCategorySelected = onCategorySelected;
             _selectedCategory = current;
 
-            this.BackColor = Color.FromArgb(60, 63, 65);
-            this.ForeColor = SystemColors.Control;
+            this.BackColor = DarkTheme.Card;
+            this.ForeColor = DarkTheme.Text;
             this.FormBorderStyle = FormBorderStyle.None;
             this.StartPosition = FormStartPosition.Manual;
             this.Padding = new Padding(_borderWidth);
@@ -33,7 +33,7 @@
             base.OnPaint(e);
 
             int borderWidth = 2;
-            using (var pen = new Pen(Color.White, borderWidth))
+            using (var pen = new Pen(DarkTheme.Border, borderWidth))
             {
                 e.Graphics.DrawRectangle(
                     pen,

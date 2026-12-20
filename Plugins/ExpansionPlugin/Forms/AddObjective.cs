@@ -8,9 +8,8 @@ using System.Windows.Forms;
 
 namespace ExpansionPlugin
 {
-    public partial class AddObjectives : Form
+    public partial class AddObjectives : Day2eEditor.DarkDialog
     {
-        private FormController controller;
 
 
         [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
@@ -18,16 +17,6 @@ namespace ExpansionPlugin
         public AddObjectives()
         {
             InitializeComponent();
-            controller = new FormController(
-                this,
-                panel1,
-                null,
-                TitleLabel,
-                null,
-                CloseButton,
-                null
-            );
-            this.Disposed += (s, e) => controller.Dispose();
         }
 
         private void AddObjectives_Load(object sender, EventArgs e)

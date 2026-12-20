@@ -29,13 +29,7 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(AddTypes));
-            TitlePanel = new Panel();
-            button1 = new Button();
-            MinimiseButton = new Button();
-            CloseButton = new Button();
-            TitleLabel = new Label();
-            label1 = new Label();
-            _grid = new DataGridView();
+            _grid = new Day2eEditor.DarkDataGridView();
             NameGridColumn = new DataGridViewTextBoxColumn();
             nominal = new DataGridViewTextBoxColumn();
             lifetime = new DataGridViewTextBoxColumn();
@@ -49,7 +43,6 @@
             Tags = new DataGridViewTextBoxColumn();
             Usages = new DataGridViewTextBoxColumn();
             Values = new DataGridViewTextBoxColumn();
-            ResizePanel = new Panel();
             SelectProjectFolderbutton = new Button();
             label2 = new Label();
             textBox1 = new TextBox();
@@ -59,95 +52,16 @@
             button2 = new Button();
             button3 = new Button();
             button5 = new Button();
-            TitlePanel.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)_grid).BeginInit();
             SuspendLayout();
-            // 
-            // TitlePanel
-            // 
-            TitlePanel.BackColor = Color.Black;
-            TitlePanel.Controls.Add(button1);
-            TitlePanel.Controls.Add(MinimiseButton);
-            TitlePanel.Controls.Add(CloseButton);
-            TitlePanel.Controls.Add(TitleLabel);
-            TitlePanel.Controls.Add(label1);
-            TitlePanel.Dock = DockStyle.Top;
-            TitlePanel.Location = new Point(0, 0);
-            TitlePanel.Name = "TitlePanel";
-            TitlePanel.Size = new Size(1130, 28);
-            TitlePanel.TabIndex = 6;
-            // 
-            // button1
-            // 
-            button1.Anchor = AnchorStyles.Top | AnchorStyles.Right;
-            button1.BackColor = Color.Black;
-            button1.FlatStyle = FlatStyle.Popup;
-            button1.Font = new Font("Segoe UI", 12F);
-            button1.ForeColor = Color.DarkRed;
-            button1.Location = new Point(1489, -2);
-            button1.Name = "button1";
-            button1.Size = new Size(41, 28);
-            button1.TabIndex = 9;
-            button1.Text = "X";
-            button1.UseVisualStyleBackColor = false;
-            // 
-            // MinimiseButton
-            // 
-            MinimiseButton.Anchor = AnchorStyles.Top | AnchorStyles.Right;
-            MinimiseButton.BackColor = Color.Black;
-            MinimiseButton.FlatStyle = FlatStyle.Popup;
-            MinimiseButton.Font = new Font("Segoe UI", 12F);
-            MinimiseButton.ForeColor = Color.DarkRed;
-            MinimiseButton.Location = new Point(2395, -3);
-            MinimiseButton.Name = "MinimiseButton";
-            MinimiseButton.Size = new Size(41, 28);
-            MinimiseButton.TabIndex = 7;
-            MinimiseButton.Text = "_";
-            MinimiseButton.UseVisualStyleBackColor = false;
-            // 
-            // CloseButton
-            // 
-            CloseButton.Anchor = AnchorStyles.Top | AnchorStyles.Right;
-            CloseButton.BackColor = Color.Black;
-            CloseButton.FlatStyle = FlatStyle.Popup;
-            CloseButton.Font = new Font("Segoe UI", 12F);
-            CloseButton.ForeColor = Color.DarkRed;
-            CloseButton.Location = new Point(1086, 0);
-            CloseButton.Name = "CloseButton";
-            CloseButton.Size = new Size(41, 28);
-            CloseButton.TabIndex = 6;
-            CloseButton.Text = "X";
-            CloseButton.UseVisualStyleBackColor = false;
-            // 
-            // TitleLabel
-            // 
-            TitleLabel.AutoSize = true;
-            TitleLabel.ForeColor = Color.FromArgb(75, 110, 175);
-            TitleLabel.Location = new Point(5, 6);
-            TitleLabel.Name = "TitleLabel";
-            TitleLabel.Size = new Size(159, 15);
-            TitleLabel.TabIndex = 0;
-            TitleLabel.Text = "Day2eEditor by Shawminator";
-            // 
-            // label1
-            // 
-            label1.ForeColor = Color.FromArgb(75, 110, 175);
-            label1.Location = new Point(0, 0);
-            label1.Name = "label1";
-            label1.Size = new Size(655, 28);
-            label1.TabIndex = 8;
-            label1.Text = "Add Types";
-            label1.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // _grid
             // 
             _grid.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             _grid.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.AllCells;
-            _grid.BackgroundColor = Color.FromArgb(60, 63, 65);
             _grid.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             _grid.Columns.AddRange(new DataGridViewColumn[] { NameGridColumn, nominal, lifetime, restock, min, quantmin, quantmax, cost, Flags, Category, Tags, Usages, Values });
-            _grid.GridColor = SystemColors.ActiveCaptionText;
-            _grid.Location = new Point(12, 123);
+            _grid.Location = new Point(12, 95);
             _grid.Name = "_grid";
             _grid.Size = new Size(1094, 416);
             _grid.TabIndex = 7;
@@ -237,23 +151,15 @@
             Values.Name = "Values";
             Values.Width = 65;
             // 
-            // ResizePanel
-            // 
-            ResizePanel.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
-            ResizePanel.BackgroundImage = (Image)resources.GetObject("ResizePanel.BackgroundImage");
-            ResizePanel.BackgroundImageLayout = ImageLayout.Stretch;
-            ResizePanel.Location = new Point(1102, 536);
-            ResizePanel.Name = "ResizePanel";
-            ResizePanel.Size = new Size(25, 25);
-            ResizePanel.TabIndex = 26;
-            // 
             // SelectProjectFolderbutton
             // 
-            SelectProjectFolderbutton.BackColor = Color.FromArgb(60, 63, 65);
+            SelectProjectFolderbutton.BackColor = Color.FromArgb(56, 56, 56);
             SelectProjectFolderbutton.FlatStyle = FlatStyle.Flat;
             SelectProjectFolderbutton.Font = new Font("Microsoft Sans Serif", 8.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            SelectProjectFolderbutton.ForeColor = SystemColors.Control;
-            SelectProjectFolderbutton.Location = new Point(483, 94);
+            SelectProjectFolderbutton.ForeColor = Color.FromArgb(230, 230, 230);
+            SelectProjectFolderbutton.Location = new Point(483, 66);
+            SelectProjectFolderbutton.FlatAppearance.BorderSize = 0;
+            SelectProjectFolderbutton.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
             SelectProjectFolderbutton.Name = "SelectProjectFolderbutton";
             SelectProjectFolderbutton.Size = new Size(23, 23);
             SelectProjectFolderbutton.TabIndex = 27;
@@ -264,7 +170,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(12, 69);
+            label2.Location = new Point(12, 41);
             label2.Name = "label2";
             label2.Size = new Size(82, 15);
             label2.TabIndex = 28;
@@ -272,9 +178,10 @@
             // 
             // textBox1
             // 
-            textBox1.BackColor = Color.FromArgb(60, 63, 65);
-            textBox1.ForeColor = SystemColors.Control;
-            textBox1.Location = new Point(100, 66);
+            textBox1.BackColor = Color.FromArgb(56, 56, 56);
+            textBox1.ForeColor = Color.FromArgb(230, 230, 230);
+            textBox1.Location = new Point(100, 38);
+            textBox1.BorderStyle = BorderStyle.FixedSingle;
             textBox1.Name = "textBox1";
             textBox1.Size = new Size(406, 23);
             textBox1.TabIndex = 29;
@@ -282,9 +189,10 @@
             // 
             // textBox2
             // 
-            textBox2.BackColor = Color.FromArgb(60, 63, 65);
-            textBox2.ForeColor = SystemColors.Control;
-            textBox2.Location = new Point(100, 95);
+            textBox2.BackColor = Color.FromArgb(56, 56, 56);
+            textBox2.ForeColor = Color.FromArgb(230, 230, 230);
+            textBox2.Location = new Point(100, 67);
+            textBox2.BorderStyle = BorderStyle.FixedSingle;
             textBox2.Name = "textBox2";
             textBox2.ReadOnly = true;
             textBox2.Size = new Size(377, 23);
@@ -293,7 +201,7 @@
             // label3
             // 
             label3.AutoSize = true;
-            label3.Location = new Point(12, 98);
+            label3.Location = new Point(12, 70);
             label3.Name = "label3";
             label3.Size = new Size(48, 15);
             label3.TabIndex = 30;
@@ -301,9 +209,12 @@
             // 
             // button4
             // 
-            button4.BackColor = Color.FromArgb(60, 63, 65);
+            button4.BackColor = Color.FromArgb(56, 56, 56);
             button4.FlatStyle = FlatStyle.Flat;
-            button4.Location = new Point(12, 34);
+            button4.Location = new Point(12, 6);
+            button4.FlatAppearance.BorderSize = 0;
+            button4.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            button4.ForeColor = Color.FromArgb(230, 230, 230);
             button4.Name = "button4";
             button4.Size = new Size(117, 23);
             button4.TabIndex = 32;
@@ -313,9 +224,12 @@
             // 
             // button2
             // 
-            button2.BackColor = Color.FromArgb(60, 63, 65);
+            button2.BackColor = Color.FromArgb(56, 56, 56);
             button2.FlatStyle = FlatStyle.Flat;
-            button2.Location = new Point(135, 34);
+            button2.Location = new Point(135, 6);
+            button2.FlatAppearance.BorderSize = 0;
+            button2.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            button2.ForeColor = Color.FromArgb(230, 230, 230);
             button2.Name = "button2";
             button2.Size = new Size(179, 23);
             button2.TabIndex = 33;
@@ -325,9 +239,12 @@
             // 
             // button3
             // 
-            button3.BackColor = Color.FromArgb(60, 63, 65);
+            button3.BackColor = Color.FromArgb(56, 56, 56);
             button3.FlatStyle = FlatStyle.Flat;
-            button3.Location = new Point(320, 34);
+            button3.Location = new Point(320, 6);
+            button3.FlatAppearance.BorderSize = 0;
+            button3.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            button3.ForeColor = Color.FromArgb(230, 230, 230);
             button3.Name = "button3";
             button3.Size = new Size(179, 23);
             button3.TabIndex = 34;
@@ -337,10 +254,13 @@
             // 
             // button5
             // 
-            button5.BackColor = Color.FromArgb(60, 63, 65);
+            button5.BackColor = Color.FromArgb(76, 194, 255);
             button5.DialogResult = DialogResult.OK;
             button5.FlatStyle = FlatStyle.Flat;
-            button5.Location = new Point(927, 34);
+            button5.Location = new Point(927, 6);
+            button5.FlatAppearance.BorderSize = 0;
+            button5.FlatAppearance.MouseOverBackColor = Color.FromArgb(110, 207, 255);
+            button5.ForeColor = Color.Black;
             button5.Name = "button5";
             button5.Size = new Size(179, 79);
             button5.TabIndex = 35;
@@ -351,8 +271,8 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
-            ClientSize = new Size(1130, 562);
+            BackColor = Color.FromArgb(32, 32, 32);
+            ClientSize = new Size(1130, 534);
             Controls.Add(button5);
             Controls.Add(button3);
             Controls.Add(button2);
@@ -362,16 +282,14 @@
             Controls.Add(textBox1);
             Controls.Add(label2);
             Controls.Add(SelectProjectFolderbutton);
-            Controls.Add(ResizePanel);
             Controls.Add(_grid);
-            Controls.Add(TitlePanel);
-            ForeColor = SystemColors.Control;
-            FormBorderStyle = FormBorderStyle.None;
+            ForeColor = Color.FromArgb(230, 230, 230);
+            FormBorderStyle = FormBorderStyle.Sizable;
+            MinimizeBox = false;
+            ShowIcon = false;
             Name = "AddTypes";
-            Text = "AddTypes";
+            Text = "Add Types";
             Load += AddTypes_Load;
-            TitlePanel.ResumeLayout(false);
-            TitlePanel.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)_grid).EndInit();
             ResumeLayout(false);
             PerformLayout();
@@ -379,14 +297,7 @@
 
         #endregion
 
-        private Panel TitlePanel;
-        private Button button1;
-        private Button MinimiseButton;
-        private Button CloseButton;
-        private Label TitleLabel;
-        private Label label1;
-        private DataGridView _grid;
-        private Panel ResizePanel;
+        private Day2eEditor.DarkDataGridView _grid;
         private DataGridViewTextBoxColumn NameGridColumn;
         private DataGridViewTextBoxColumn nominal;
         private DataGridViewTextBoxColumn lifetime;

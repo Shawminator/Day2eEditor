@@ -11,9 +11,8 @@ namespace CaparePlugin
     /// Lets the user pick which magazines and attachments from the Universal Attachment dump
     /// are copied onto a defined item
     /// </summary>
-    public partial class CapareDefinedItemAttachmentPreview : Form
+    public partial class CapareDefinedItemAttachmentPreview : Day2eEditor.DarkDialog
     {
-        private FormController controller;
         private bool _updatingChecks = false;
 
         [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
@@ -34,20 +33,11 @@ namespace CaparePlugin
         public CapareDefinedItemAttachmentPreview()
         {
             InitializeComponent();
-            controller = new FormController(
-                this,
-                panel1,
-                null,
-                TitleLabel,
-                null,
-                CloseButton,
-                null
-            );
         }
 
         private void CapareDefinedItemAttachmentPreview_Load(object sender, EventArgs e)
         {
-            TitleLabel.Text = $"Universal Attachments : {DumpItem.name}";
+            Text = $"Universal Attachments : {DumpItem.name}";
 
             if (DumpItem.magazines.Count > 0)
             {

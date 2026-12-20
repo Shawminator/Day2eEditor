@@ -6,15 +6,14 @@ using System.Linq;
 
 namespace Day2eEditor
 {
-    public partial class AddFromList : Form
+    public partial class AddFromList : Day2eEditor.DarkDialog
     {
-        private FormController controller;
         [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public string TitleLable
         {
             set
             {
-                TitleLabel.Text = value;
+                Text = value;
             }
         }
         [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
@@ -46,15 +45,6 @@ namespace Day2eEditor
         public AddFromList()
         {
             InitializeComponent();
-            controller = new FormController(
-                this,
-                panel1,
-                null,
-                TitleLabel,
-                null,
-                CloseButton,
-                null
-            );
         }
 
         protected override void OnShown(EventArgs e)
@@ -69,15 +59,15 @@ namespace Day2eEditor
             if (e.Index < 0) return;
             ListBox lb = sender as ListBox;
             e.DrawBackground();
-            Brush myBrush = Brushes.Black;
+            Brush myBrush = Brushes.White;
             if ((e.State & DrawItemState.Selected) == DrawItemState.Selected)
             {
-                e.Graphics.FillRectangle(Brushes.White, e.Bounds);
+                e.Graphics.FillRectangle(DarkTheme.SelectionBrush, e.Bounds);
             }
             else
             {
                 myBrush = Brushes.White;
-                e.Graphics.FillRectangle(new SolidBrush(Color.FromArgb(60, 63, 65)), e.Bounds);
+                e.Graphics.FillRectangle(new SolidBrush(((Control)sender).BackColor), e.Bounds);
             }
             e.Graphics.DrawString(lb.Items[e.Index].ToString(), e.Font, myBrush, e.Bounds);
             e.DrawFocusRectangle();

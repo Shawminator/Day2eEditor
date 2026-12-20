@@ -6,15 +6,14 @@ using System.Linq;
 
 namespace Day2eEditor
 {
-    public partial class AddItemfromString : Form
+    public partial class AddItemfromString : Day2eEditor.DarkDialog
     {
-        private FormController controller;
         [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public string TitleLable
         {
             set
             {
-                TitleLabel.Text = value;
+                Text = value;
             }
         }
         [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
@@ -24,15 +23,6 @@ namespace Day2eEditor
         public AddItemfromString()
         {
             InitializeComponent();
-            controller = new FormController(
-                this,
-                panel1,
-                null,
-                TitleLabel,
-                null,
-                CloseButton,
-                null
-            );
             addedtypes = new List<string>();
         }
 

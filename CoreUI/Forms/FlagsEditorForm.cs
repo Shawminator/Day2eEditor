@@ -2,7 +2,7 @@
 
 public partial class FlagsEditorForm : Form
 {
-    private readonly Color _borderColor = SystemColors.Control;
+    private readonly Color _borderColor = DarkTheme.Border;
     private readonly int _borderWidth = 2;
 
     private readonly Flags _flags;                  // Original flags
@@ -29,8 +29,8 @@ public partial class FlagsEditorForm : Form
             deloot = flags.deloot
         };
 
-        this.BackColor = Color.FromArgb(60, 63, 65);
-        this.ForeColor = SystemColors.Control;
+        this.BackColor = DarkTheme.Card;
+        this.ForeColor = DarkTheme.Text;
         this.FormBorderStyle = FormBorderStyle.None;
         this.StartPosition = FormStartPosition.Manual;
         this.Padding = new Padding(_borderWidth);
@@ -45,7 +45,7 @@ public partial class FlagsEditorForm : Form
         base.OnPaint(e);
 
         int borderWidth = 2;
-        using (var pen = new Pen(Color.White, borderWidth))
+        using (var pen = new Pen(DarkTheme.Border, borderWidth))
         {
             e.Graphics.DrawRectangle(
                 pen,
@@ -86,7 +86,7 @@ public partial class FlagsEditorForm : Form
     private CheckBox AddCheckbox(FlowLayoutPanel panel, string name)
     {
         var value = (int)typeof(Flags).GetProperty(name).GetValue(_tempFlags);
-        var cb = new CheckBox
+        var cb = new DarkCheckBox
         {
             Text = name,
             Checked = value == 1,

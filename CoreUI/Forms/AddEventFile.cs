@@ -6,9 +6,8 @@ using static System.Windows.Forms.VisualStyles.VisualStyleElement;
 
 namespace Day2eEditor
 {
-    public partial class AddEventFile : Form
+    public partial class AddEventFile : Day2eEditor.DarkDialog
     {
-        private FormController controller;
         private readonly BindingSource _binding = new();
         public BindingList<eventsEvent> _eentries = new BindingList<eventsEvent>();
         public BindingList<SpawnableType> _stentries = new BindingList<SpawnableType>();
@@ -27,7 +26,7 @@ namespace Day2eEditor
         [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public string SetTitle
         {
-            set { label1.Text = value; }
+            set { Text = value; }
         }
         [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public string SetLaable2
@@ -47,16 +46,6 @@ namespace Day2eEditor
         public AddEventFile()
         {
             InitializeComponent();
-            controller = new FormController(
-                this,
-                TitlePanel,
-                null,
-                TitleLabel,
-                label1,
-                CloseButton,
-                null
-            );
-            this.Disposed += (s, e) => controller.Dispose();
         }
         public void HideCEStuff()
         {
@@ -88,7 +77,7 @@ namespace Day2eEditor
             OpenFileDialog openfile = new OpenFileDialog();
             if (openfile.ShowDialog() == DialogResult.OK)
             {
-                if (label1.Text == "Add New Event File")
+                if (Text == "Add New Event File")
                 {
                     string loadError = null;
                     events loaded = AppServices.GetRequired<FileService>().LoadOrCreateXml(
@@ -106,7 +95,7 @@ namespace Day2eEditor
                     textBox1.Text = Path.GetFileNameWithoutExtension(openfile.FileName);
                     MessageBoxAtCursor.Show("Events", $"{_eentries.Count} events loaded,\nplease import once you have set filename and directory");
                 }
-                else if (label1.Text == "Add new Spawnable Types")
+                else if (Text == "Add new Spawnable Types")
                 {
                     string loadError = null;
                     SpawnableTypes loaded = AppServices.GetRequired<FileService>().LoadOrCreateXml(

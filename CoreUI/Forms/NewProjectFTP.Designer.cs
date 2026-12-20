@@ -31,10 +31,7 @@ namespace Day2eEditor
         {
             components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(NewProjectFTP));
-            panel1 = new Panel();
-            CloseButton = new Button();
-            TitleLabel = new Label();
-            listView1 = new ListView();
+            listView1 = new Day2eEditor.DarkListView();
             columnHeader5 = new ColumnHeader();
             columnHeader6 = new ColumnHeader();
             columnHeader1 = new ColumnHeader();
@@ -43,56 +40,17 @@ namespace Day2eEditor
             darkTextBox2 = new TextBox();
             darkButton2 = new Button();
             darkButton3 = new Button();
-            panel1.SuspendLayout();
             SuspendLayout();
-            // 
-            // panel1
-            // 
-            panel1.BackColor = Color.Black;
-            panel1.Controls.Add(CloseButton);
-            panel1.Controls.Add(TitleLabel);
-            panel1.Dock = DockStyle.Top;
-            panel1.Location = new Point(0, 0);
-            panel1.Margin = new Padding(4, 3, 4, 3);
-            panel1.Name = "panel1";
-            panel1.Size = new Size(933, 32);
-            panel1.TabIndex = 99;
-            // 
-            // CloseButton
-            // 
-            CloseButton.Anchor = AnchorStyles.Top | AnchorStyles.Right;
-            CloseButton.BackColor = Color.Black;
-            CloseButton.FlatStyle = FlatStyle.Popup;
-            CloseButton.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            CloseButton.ForeColor = Color.DarkRed;
-            CloseButton.Location = new Point(882, -1);
-            CloseButton.Margin = new Padding(4, 3, 4, 3);
-            CloseButton.Name = "CloseButton";
-            CloseButton.Size = new Size(48, 32);
-            CloseButton.TabIndex = 7;
-            CloseButton.Text = "X";
-            CloseButton.UseVisualStyleBackColor = false;
-            // 
-            // TitleLabel
-            // 
-            TitleLabel.AutoSize = true;
-            TitleLabel.Font = new Font("Microsoft Sans Serif", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            TitleLabel.ForeColor = Color.FromArgb(75, 110, 175);
-            TitleLabel.Location = new Point(6, 7);
-            TitleLabel.Margin = new Padding(4, 0, 4, 0);
-            TitleLabel.Name = "TitleLabel";
-            TitleLabel.Size = new Size(126, 15);
-            TitleLabel.TabIndex = 6;
-            TitleLabel.Text = "New Project from FTP";
             // 
             // listView1
             // 
-            listView1.BackColor = Color.FromArgb(60, 63, 65);
+            listView1.BackColor = Color.FromArgb(56, 56, 56);
             listView1.Columns.AddRange(new ColumnHeader[] { columnHeader5, columnHeader6, columnHeader1 });
-            listView1.ForeColor = SystemColors.Control;
+            listView1.ForeColor = Color.FromArgb(230, 230, 230);
             listView1.FullRowSelect = true;
-            listView1.Location = new Point(0, 28);
+            listView1.Location = new Point(0, 0);
             listView1.Margin = new Padding(4, 3, 4, 3);
+            listView1.BorderStyle = BorderStyle.None;
             listView1.Name = "listView1";
             listView1.Size = new Size(450, 489);
             listView1.SmallImageList = imageList1;
@@ -126,8 +84,8 @@ namespace Day2eEditor
             // darkLabel2
             // 
             darkLabel2.AutoSize = true;
-            darkLabel2.ForeColor = Color.FromArgb(220, 220, 220);
-            darkLabel2.Location = new Point(458, 70);
+            darkLabel2.ForeColor = Color.FromArgb(230, 230, 230);
+            darkLabel2.Location = new Point(458, 38);
             darkLabel2.Margin = new Padding(4, 0, 4, 0);
             darkLabel2.Name = "darkLabel2";
             darkLabel2.Size = new Size(68, 15);
@@ -136,10 +94,10 @@ namespace Day2eEditor
             // 
             // darkTextBox2
             // 
-            darkTextBox2.BackColor = Color.FromArgb(69, 73, 74);
+            darkTextBox2.BackColor = Color.FromArgb(56, 56, 56);
             darkTextBox2.BorderStyle = BorderStyle.FixedSingle;
-            darkTextBox2.ForeColor = Color.FromArgb(220, 220, 220);
-            darkTextBox2.Location = new Point(554, 66);
+            darkTextBox2.ForeColor = Color.FromArgb(230, 230, 230);
+            darkTextBox2.Location = new Point(554, 34);
             darkTextBox2.Margin = new Padding(4, 3, 4, 3);
             darkTextBox2.Name = "darkTextBox2";
             darkTextBox2.ReadOnly = true;
@@ -150,8 +108,13 @@ namespace Day2eEditor
             // darkButton2
             // 
             darkButton2.FlatStyle = FlatStyle.Flat;
-            darkButton2.Location = new Point(897, 66);
+            darkButton2.Location = new Point(897, 34);
             darkButton2.Margin = new Padding(4, 3, 4, 3);
+            darkButton2.BackColor = Color.FromArgb(56, 56, 56);
+            darkButton2.FlatAppearance.BorderSize = 0;
+            darkButton2.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            darkButton2.ForeColor = Color.FromArgb(230, 230, 230);
+            darkButton2.UseVisualStyleBackColor = false;
             darkButton2.Name = "darkButton2";
             darkButton2.Size = new Size(26, 23);
             darkButton2.TabIndex = 107;
@@ -162,8 +125,13 @@ namespace Day2eEditor
             // 
             darkButton3.DialogResult = DialogResult.OK;
             darkButton3.FlatStyle = FlatStyle.Flat;
-            darkButton3.Location = new Point(796, 479);
+            darkButton3.Location = new Point(796, 447);
             darkButton3.Margin = new Padding(4, 3, 4, 3);
+            darkButton3.BackColor = Color.FromArgb(76, 194, 255);
+            darkButton3.FlatAppearance.BorderSize = 0;
+            darkButton3.FlatAppearance.MouseOverBackColor = Color.FromArgb(110, 207, 255);
+            darkButton3.ForeColor = Color.Black;
+            darkButton3.UseVisualStyleBackColor = false;
             darkButton3.Name = "darkButton3";
             darkButton3.Size = new Size(132, 27);
             darkButton3.TabIndex = 108;
@@ -173,23 +141,23 @@ namespace Day2eEditor
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
-            ClientSize = new Size(933, 519);
+            BackColor = Color.FromArgb(32, 32, 32);
+            ClientSize = new Size(933, 487);
             Controls.Add(darkButton3);
             Controls.Add(darkButton2);
             Controls.Add(darkTextBox2);
             Controls.Add(darkLabel2);
             Controls.Add(listView1);
-            Controls.Add(panel1);
-            ForeColor = SystemColors.Control;
-            FormBorderStyle = FormBorderStyle.None;
+            ForeColor = Color.FromArgb(230, 230, 230);
+            FormBorderStyle = FormBorderStyle.FixedDialog;
+            MaximizeBox = false;
+            MinimizeBox = false;
+            ShowIcon = false;
             Margin = new Padding(4, 3, 4, 3);
             Name = "NewProjectFTP";
             StartPosition = FormStartPosition.CenterParent;
-            Text = "NewProjectFTP";
+            Text = "New Project from FTP";
             Load += NewProjectFTP_Load;
-            panel1.ResumeLayout(false);
-            panel1.PerformLayout();
             ResumeLayout(false);
             PerformLayout();
 
@@ -197,10 +165,7 @@ namespace Day2eEditor
 
         #endregion
 
-        private System.Windows.Forms.Panel panel1;
-        private System.Windows.Forms.Button CloseButton;
-        private System.Windows.Forms.Label TitleLabel;
-        private System.Windows.Forms.ListView listView1;
+        private Day2eEditor.DarkListView listView1;
         private System.Windows.Forms.ColumnHeader columnHeader5;
         private System.Windows.Forms.ColumnHeader columnHeader6;
         private System.Windows.Forms.ColumnHeader columnHeader1;

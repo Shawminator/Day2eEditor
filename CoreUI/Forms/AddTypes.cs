@@ -5,9 +5,8 @@ using System.Xml.Serialization;
 
 namespace Day2eEditor
 {
-    public partial class AddTypes : Form
+    public partial class AddTypes : Day2eEditor.DarkDialog
     {
-        private FormController controller;
         private readonly BindingSource _binding = new();
         public BindingList<TypeEntry> _entries = new BindingList<TypeEntry>();
         [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
@@ -33,18 +32,8 @@ namespace Day2eEditor
         public AddTypes()
         {
             InitializeComponent();
-            controller = new FormController(
-                this,
-                TitlePanel,
-                ResizePanel,
-                TitleLabel,
-                label1,
-                CloseButton,
-                null
-            );
             PopulateDefs();
             SetupGrid();
-            this.Disposed += (s, e) => controller.Dispose();
         }
 
         private void PopulateDefs()

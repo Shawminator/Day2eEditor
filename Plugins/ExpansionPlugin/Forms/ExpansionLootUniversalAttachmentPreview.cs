@@ -6,15 +6,14 @@ using System.Linq;
 
 namespace ExpansionPlugin
 {
-    public partial class ExpansionLootUniversalAttachmentPreview : Form
+    public partial class ExpansionLootUniversalAttachmentPreview : Day2eEditor.DarkDialog
     {
-        private FormController controller;
         [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public string TitleLable
         {
             set
             {
-                TitleLabel.Text = value;
+                Text = value;
             }
         }
         private bool _updatingChecks = false;
@@ -22,15 +21,6 @@ namespace ExpansionPlugin
         public ExpansionLootUniversalAttachmentPreview()
         {
             InitializeComponent();
-            controller = new FormController(
-                this,
-                panel1,
-                null,
-                TitleLabel,
-                null,
-                CloseButton,
-                null
-            );
         }
 
         [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]

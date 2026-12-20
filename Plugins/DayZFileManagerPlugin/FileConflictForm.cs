@@ -14,7 +14,7 @@ namespace DayZFileManagerPlugin
 
     // Shows the local and server copies of a file side by side, with the differing lines
     // highlighted, and lets the user pick which copy is kept. Layout is in the designer file.
-    public partial class FileConflictForm : Form
+    public partial class FileConflictForm : Day2eEditor.DarkDialog
     {
         // Colours used inside the comparison text (the controls' own colours are set in the designer)
         private static readonly Color TextLight = SystemColors.Control;
@@ -27,7 +27,6 @@ namespace DayZFileManagerPlugin
         // differing middle part is shown as one changed block instead
         private const long MaxDiffCells = 4_000_000;
 
-        private readonly FormController _controller;
         private readonly List<int> _diffStarts = new();
         private int _currentDiff = -1;
         private bool _syncingScroll;
@@ -40,18 +39,7 @@ namespace DayZFileManagerPlugin
         {
             InitializeComponent();
 
-            // Title bar drag, double-click maximise, close button and resize grip, as on the other forms.
             // Closing with X leaves Choice as Skip.
-            _controller = new FormController(
-                this,
-                TitlePanel,
-                ResizePanel,
-                TitleLabel,
-                null,
-                CloseButton,
-                null
-            );
-            Disposed += (s, e) => _controller.Dispose();
         }
 
         public FileConflictForm(
@@ -66,7 +54,7 @@ namespace DayZFileManagerPlugin
             var serverInfo = new FileInfo(serverCopyPath);
 
             Text = $"File conflict - {displayName}";
-            TitleLabel.Text = $"File Conflict - {displayName}";
+            Text = $"File Conflict - {displayName}";
             reasonLabel.Text = reason;
             localHeaderLabel.Text =
                 $"Your copy (waiting to upload)  -  saved {localInfo.LastWriteTime:yyyy-MM-dd HH:mm:ss}  -  {FormatSize(localInfo.Length)}";

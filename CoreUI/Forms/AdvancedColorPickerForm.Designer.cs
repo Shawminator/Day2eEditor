@@ -28,11 +28,6 @@
         /// </summary>
         private void InitializeComponent()
         {
-            TitlePanel = new Panel();
-            MinimiseButton = new Button();
-            CloseButton = new Button();
-            TitleLabel = new Label();
-            label1 = new Label();
             btnPickColor = new Button();
             trackBarAlpha = new TrackBar();
             lblAlphaValue = new Label();
@@ -42,76 +37,20 @@
             panel1 = new Panel();
             panel2 = new Panel();
             lblColorCodeints = new Label();
-            TitlePanel.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)trackBarAlpha).BeginInit();
             panel1.SuspendLayout();
             panel2.SuspendLayout();
             SuspendLayout();
             // 
-            // TitlePanel
-            // 
-            TitlePanel.BackColor = Color.Black;
-            TitlePanel.Controls.Add(MinimiseButton);
-            TitlePanel.Controls.Add(CloseButton);
-            TitlePanel.Controls.Add(TitleLabel);
-            TitlePanel.Controls.Add(label1);
-            TitlePanel.Dock = DockStyle.Top;
-            TitlePanel.Location = new Point(0, 0);
-            TitlePanel.Name = "TitlePanel";
-            TitlePanel.Size = new Size(328, 28);
-            TitlePanel.TabIndex = 7;
-            // 
-            // MinimiseButton
-            // 
-            MinimiseButton.Anchor = AnchorStyles.Top | AnchorStyles.Right;
-            MinimiseButton.BackColor = Color.Black;
-            MinimiseButton.FlatStyle = FlatStyle.Popup;
-            MinimiseButton.Font = new Font("Segoe UI", 12F);
-            MinimiseButton.ForeColor = Color.DarkRed;
-            MinimiseButton.Location = new Point(1909, -3);
-            MinimiseButton.Name = "MinimiseButton";
-            MinimiseButton.Size = new Size(41, 28);
-            MinimiseButton.TabIndex = 7;
-            MinimiseButton.Text = "_";
-            MinimiseButton.UseVisualStyleBackColor = false;
-            // 
-            // CloseButton
-            // 
-            CloseButton.Anchor = AnchorStyles.Top | AnchorStyles.Right;
-            CloseButton.BackColor = Color.Black;
-            CloseButton.FlatStyle = FlatStyle.Popup;
-            CloseButton.Font = new Font("Segoe UI", 12F);
-            CloseButton.ForeColor = Color.DarkRed;
-            CloseButton.Location = new Point(287, -1);
-            CloseButton.Name = "CloseButton";
-            CloseButton.Size = new Size(41, 28);
-            CloseButton.TabIndex = 6;
-            CloseButton.Text = "X";
-            CloseButton.UseVisualStyleBackColor = false;
-            // 
-            // TitleLabel
-            // 
-            TitleLabel.AutoSize = true;
-            TitleLabel.ForeColor = Color.FromArgb(75, 110, 175);
-            TitleLabel.Location = new Point(5, 6);
-            TitleLabel.Name = "TitleLabel";
-            TitleLabel.Size = new Size(159, 15);
-            TitleLabel.TabIndex = 0;
-            TitleLabel.Text = "Day2eEditor by Shawminator";
-            // 
-            // label1
-            // 
-            label1.Dock = DockStyle.Fill;
-            label1.ForeColor = Color.FromArgb(75, 110, 175);
-            label1.Location = new Point(0, 0);
-            label1.Name = "label1";
-            label1.Size = new Size(328, 28);
-            label1.TabIndex = 8;
-            label1.TextAlign = ContentAlignment.MiddleCenter;
-            // 
             // btnPickColor
             // 
             btnPickColor.Location = new Point(18, 15);
+            btnPickColor.BackColor = Color.FromArgb(56, 56, 56);
+            btnPickColor.FlatStyle = FlatStyle.Flat;
+            btnPickColor.FlatAppearance.BorderSize = 0;
+            btnPickColor.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            btnPickColor.ForeColor = Color.FromArgb(230, 230, 230);
+            btnPickColor.UseVisualStyleBackColor = false;
             btnPickColor.Name = "btnPickColor";
             btnPickColor.Size = new Size(283, 23);
             btnPickColor.TabIndex = 8;
@@ -139,7 +78,6 @@
             // 
             // panelPreview
             // 
-            panelPreview.BackColor = SystemColors.Control;
             panelPreview.BorderStyle = BorderStyle.FixedSingle;
             panelPreview.Location = new Point(18, 101);
             panelPreview.Name = "panelPreview";
@@ -158,6 +96,12 @@
             // btnOK
             // 
             btnOK.Location = new Point(18, 213);
+            btnOK.BackColor = Color.FromArgb(76, 194, 255);
+            btnOK.FlatStyle = FlatStyle.Flat;
+            btnOK.FlatAppearance.BorderSize = 0;
+            btnOK.FlatAppearance.MouseOverBackColor = Color.FromArgb(110, 207, 255);
+            btnOK.ForeColor = Color.Black;
+            btnOK.UseVisualStyleBackColor = false;
             btnOK.Name = "btnOK";
             btnOK.Size = new Size(283, 23);
             btnOK.TabIndex = 13;
@@ -166,7 +110,6 @@
             // 
             // panel1
             // 
-            panel1.BackColor = SystemColors.Control;
             panel1.Controls.Add(panel2);
             panel1.Dock = DockStyle.Fill;
             panel1.Location = new Point(0, 28);
@@ -177,7 +120,6 @@
             // panel2
             // 
             panel2.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            panel2.BackColor = Color.FromArgb(60, 63, 65);
             panel2.Controls.Add(lblColorCodeints);
             panel2.Controls.Add(btnPickColor);
             panel2.Controls.Add(btnOK);
@@ -203,16 +145,16 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
-            ClientSize = new Size(328, 285);
+            BackColor = Color.FromArgb(32, 32, 32);
+            ClientSize = new Size(328, 257);
             Controls.Add(panel1);
-            Controls.Add(TitlePanel);
-            ForeColor = SystemColors.Control;
-            FormBorderStyle = FormBorderStyle.None;
+            ForeColor = Color.FromArgb(230, 230, 230);
+            FormBorderStyle = FormBorderStyle.FixedDialog;
+            MaximizeBox = false;
+            MinimizeBox = false;
+            ShowIcon = false;
             Name = "AdvancedColorPickerForm";
-            Text = "AdvancedColorPickerForm";
-            TitlePanel.ResumeLayout(false);
-            TitlePanel.PerformLayout();
+            Text = "Pick a Colour";
             ((System.ComponentModel.ISupportInitialize)trackBarAlpha).EndInit();
             panel1.ResumeLayout(false);
             panel2.ResumeLayout(false);
@@ -222,11 +164,6 @@
 
         #endregion
 
-        private Panel TitlePanel;
-        private Button MinimiseButton;
-        private Button CloseButton;
-        private Label TitleLabel;
-        private Label label1;
         private Button btnPickColor;
         private TrackBar trackBarAlpha;
         private Label lblAlphaValue;

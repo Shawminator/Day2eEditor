@@ -29,9 +29,6 @@ namespace DayZFileManagerPlugin
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FileConflictForm));
-            TitlePanel = new Panel();
-            CloseButton = new Button();
-            TitleLabel = new Label();
             reasonLabel = new Label();
             columnsTableLayoutPanel = new TableLayoutPanel();
             localHeaderLabel = new Label();
@@ -48,49 +45,11 @@ namespace DayZFileManagerPlugin
             useServerButton = new Button();
             skipButton = new Button();
             stopButton = new Button();
-            ResizePanel = new Panel();
-            TitlePanel.SuspendLayout();
             columnsTableLayoutPanel.SuspendLayout();
             buttonBarPanel.SuspendLayout();
             leftButtonsFlowLayoutPanel.SuspendLayout();
             rightButtonsFlowLayoutPanel.SuspendLayout();
             SuspendLayout();
-            //
-            // TitlePanel
-            //
-            TitlePanel.BackColor = Color.Black;
-            TitlePanel.Controls.Add(CloseButton);
-            TitlePanel.Controls.Add(TitleLabel);
-            TitlePanel.Dock = DockStyle.Top;
-            TitlePanel.Location = new Point(0, 0);
-            TitlePanel.Name = "TitlePanel";
-            TitlePanel.Size = new Size(1284, 28);
-            TitlePanel.TabIndex = 0;
-            //
-            // CloseButton
-            //
-            CloseButton.Anchor = AnchorStyles.Top | AnchorStyles.Right;
-            CloseButton.BackColor = Color.Black;
-            CloseButton.FlatStyle = FlatStyle.Popup;
-            CloseButton.Font = new Font("Segoe UI", 12F);
-            CloseButton.ForeColor = Color.DarkRed;
-            CloseButton.Location = new Point(1243, 0);
-            CloseButton.Name = "CloseButton";
-            CloseButton.Size = new Size(41, 28);
-            CloseButton.TabIndex = 1;
-            CloseButton.Text = "X";
-            CloseButton.UseVisualStyleBackColor = false;
-            //
-            // TitleLabel
-            //
-            TitleLabel.Dock = DockStyle.Fill;
-            TitleLabel.ForeColor = Color.FromArgb(75, 110, 175);
-            TitleLabel.Location = new Point(0, 0);
-            TitleLabel.Name = "TitleLabel";
-            TitleLabel.Size = new Size(1284, 28);
-            TitleLabel.TabIndex = 0;
-            TitleLabel.Text = "File Conflict";
-            TitleLabel.TextAlign = ContentAlignment.MiddleCenter;
             //
             // reasonLabel
             //
@@ -149,12 +108,13 @@ namespace DayZFileManagerPlugin
             //
             // localRichTextBox
             //
-            localRichTextBox.BackColor = Color.FromArgb(60, 63, 65);
+            localRichTextBox.BackColor = Color.FromArgb(56, 56, 56);
             localRichTextBox.DetectUrls = false;
             localRichTextBox.Dock = DockStyle.Fill;
             localRichTextBox.Font = new Font("Consolas", 9F);
-            localRichTextBox.ForeColor = SystemColors.Control;
+            localRichTextBox.ForeColor = Color.FromArgb(230, 230, 230);
             localRichTextBox.Location = new Point(9, 29);
+            localRichTextBox.BorderStyle = BorderStyle.None;
             localRichTextBox.Name = "localRichTextBox";
             localRichTextBox.ReadOnly = true;
             localRichTextBox.ScrollBars = RichTextBoxScrollBars.Both;
@@ -166,12 +126,13 @@ namespace DayZFileManagerPlugin
             //
             // serverRichTextBox
             //
-            serverRichTextBox.BackColor = Color.FromArgb(60, 63, 65);
+            serverRichTextBox.BackColor = Color.FromArgb(56, 56, 56);
             serverRichTextBox.DetectUrls = false;
             serverRichTextBox.Dock = DockStyle.Fill;
             serverRichTextBox.Font = new Font("Consolas", 9F);
-            serverRichTextBox.ForeColor = SystemColors.Control;
+            serverRichTextBox.ForeColor = Color.FromArgb(230, 230, 230);
             serverRichTextBox.Location = new Point(645, 29);
+            serverRichTextBox.BorderStyle = BorderStyle.None;
             serverRichTextBox.Name = "serverRichTextBox";
             serverRichTextBox.ReadOnly = true;
             serverRichTextBox.ScrollBars = RichTextBoxScrollBars.Both;
@@ -217,9 +178,12 @@ namespace DayZFileManagerPlugin
             //
             // nextDiffButton
             //
-            nextDiffButton.BackColor = Color.FromArgb(60, 63, 65);
+            nextDiffButton.BackColor = Color.FromArgb(56, 56, 56);
             nextDiffButton.FlatStyle = FlatStyle.Flat;
             nextDiffButton.Location = new Point(3, 3);
+            nextDiffButton.FlatAppearance.BorderSize = 0;
+            nextDiffButton.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            nextDiffButton.ForeColor = Color.FromArgb(230, 230, 230);
             nextDiffButton.Name = "nextDiffButton";
             nextDiffButton.Size = new Size(140, 23);
             nextDiffButton.TabIndex = 0;
@@ -253,9 +217,12 @@ namespace DayZFileManagerPlugin
             //
             // keepLocalButton
             //
-            keepLocalButton.BackColor = Color.FromArgb(60, 63, 65);
+            keepLocalButton.BackColor = Color.FromArgb(56, 56, 56);
             keepLocalButton.FlatStyle = FlatStyle.Flat;
             keepLocalButton.Location = new Point(3, 3);
+            keepLocalButton.FlatAppearance.BorderSize = 0;
+            keepLocalButton.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            keepLocalButton.ForeColor = Color.FromArgb(230, 230, 230);
             keepLocalButton.Name = "keepLocalButton";
             keepLocalButton.Size = new Size(170, 23);
             keepLocalButton.TabIndex = 0;
@@ -265,9 +232,12 @@ namespace DayZFileManagerPlugin
             //
             // useServerButton
             //
-            useServerButton.BackColor = Color.FromArgb(60, 63, 65);
+            useServerButton.BackColor = Color.FromArgb(56, 56, 56);
             useServerButton.FlatStyle = FlatStyle.Flat;
             useServerButton.Location = new Point(179, 3);
+            useServerButton.FlatAppearance.BorderSize = 0;
+            useServerButton.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            useServerButton.ForeColor = Color.FromArgb(230, 230, 230);
             useServerButton.Name = "useServerButton";
             useServerButton.Size = new Size(220, 23);
             useServerButton.TabIndex = 1;
@@ -277,9 +247,12 @@ namespace DayZFileManagerPlugin
             //
             // skipButton
             //
-            skipButton.BackColor = Color.FromArgb(60, 63, 65);
+            skipButton.BackColor = Color.FromArgb(56, 56, 56);
             skipButton.FlatStyle = FlatStyle.Flat;
             skipButton.Location = new Point(405, 3);
+            skipButton.FlatAppearance.BorderSize = 0;
+            skipButton.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            skipButton.ForeColor = Color.FromArgb(230, 230, 230);
             skipButton.Name = "skipButton";
             skipButton.Size = new Size(100, 23);
             skipButton.TabIndex = 2;
@@ -289,9 +262,12 @@ namespace DayZFileManagerPlugin
             //
             // stopButton
             //
-            stopButton.BackColor = Color.FromArgb(60, 63, 65);
+            stopButton.BackColor = Color.FromArgb(56, 56, 56);
             stopButton.FlatStyle = FlatStyle.Flat;
             stopButton.Location = new Point(511, 3);
+            stopButton.FlatAppearance.BorderSize = 0;
+            stopButton.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            stopButton.ForeColor = Color.FromArgb(230, 230, 230);
             stopButton.Name = "stopButton";
             stopButton.Size = new Size(82, 23);
             stopButton.TabIndex = 3;
@@ -299,40 +275,29 @@ namespace DayZFileManagerPlugin
             stopButton.UseVisualStyleBackColor = false;
             stopButton.Click += stopButton_Click;
             //
-            // ResizePanel
-            //
-            ResizePanel.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
-            ResizePanel.BackgroundImage = (Image)resources.GetObject("ResizePanel.BackgroundImage");
-            ResizePanel.BackgroundImageLayout = ImageLayout.Stretch;
-            ResizePanel.Location = new Point(1259, 736);
-            ResizePanel.Name = "ResizePanel";
-            ResizePanel.Size = new Size(25, 25);
-            ResizePanel.TabIndex = 5;
-            //
             // FileConflictForm
             //
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             CancelButton = skipButton;
-            ClientSize = new Size(1284, 761);
-            Controls.Add(ResizePanel);
+            ClientSize = new Size(1284, 733);
             Controls.Add(columnsTableLayoutPanel);
             Controls.Add(legendLabel);
             Controls.Add(buttonBarPanel);
             Controls.Add(reasonLabel);
-            Controls.Add(TitlePanel);
-            ForeColor = SystemColors.Control;
-            FormBorderStyle = FormBorderStyle.None;
+            ForeColor = Color.FromArgb(230, 230, 230);
+            FormBorderStyle = FormBorderStyle.Sizable;
+            MinimizeBox = false;
+            ShowIcon = false;
             KeyPreview = true;
             MinimumSize = new Size(800, 450);
             Name = "FileConflictForm";
             ShowInTaskbar = false;
             StartPosition = FormStartPosition.CenterParent;
-            Text = "FileConflictForm";
+            Text = "File Conflict";
             Shown += FileConflictForm_Shown;
             KeyDown += FileConflictForm_KeyDown;
-            TitlePanel.ResumeLayout(false);
             columnsTableLayoutPanel.ResumeLayout(false);
             buttonBarPanel.ResumeLayout(false);
             buttonBarPanel.PerformLayout();
@@ -345,9 +310,6 @@ namespace DayZFileManagerPlugin
 
         #endregion
 
-        private Panel TitlePanel;
-        private Button CloseButton;
-        private Label TitleLabel;
         private Label reasonLabel;
         private TableLayoutPanel columnsTableLayoutPanel;
         private Label localHeaderLabel;
@@ -364,6 +326,5 @@ namespace DayZFileManagerPlugin
         private Button useServerButton;
         private Button skipButton;
         private Button stopButton;
-        private Panel ResizePanel;
     }
 }

@@ -6,15 +6,14 @@ using System.Linq;
 
 namespace Day2eEditor
 {
-    public partial class UniversalAttachmentPreview : Form
+    public partial class UniversalAttachmentPreview : Day2eEditor.DarkDialog
     {
-        private FormController controller;
         [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public string TitleLable
         {
             set
             {
-                TitleLabel.Text = value;
+                Text = value;
             }
         }
         private bool _updatingChecks = false;
@@ -22,15 +21,6 @@ namespace Day2eEditor
         public UniversalAttachmentPreview()
         {
             InitializeComponent();
-            controller = new FormController(
-                this,
-                panel1,
-                null,
-                TitleLabel,
-                null,
-                CloseButton,
-                null
-            );
         }
 
         [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]

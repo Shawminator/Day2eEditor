@@ -8,9 +8,8 @@ using System.Windows.Forms;
 
 namespace Day2eEditor
 {
-    public partial class NewProjectFTP : Form
+    public partial class NewProjectFTP : Day2eEditor.DarkDialog
     {
-        private FormController controller;
         public bool isSFTP = true;
 
         [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
@@ -18,7 +17,7 @@ namespace Day2eEditor
         {
             set
             {
-                TitleLabel.Text = value;
+                Text = value;
             }
         }
         public string CurrentRemoteDirectory { get; private set; }
@@ -31,16 +30,6 @@ namespace Day2eEditor
         public NewProjectFTP()
         {
             InitializeComponent();
-            controller = new FormController(
-                this,
-                panel1,
-                null,
-                TitleLabel,
-                null,
-                CloseButton,
-                null
-            );
-            this.Disposed += (s, e) => controller.Dispose();
         }
 
         private void NewProjectFTP_Load(object sender, EventArgs e)
