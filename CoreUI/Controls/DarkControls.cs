@@ -377,18 +377,27 @@ namespace Day2eEditor
         protected override void OnControlAdded(ControlEventArgs e) { base.OnControlAdded(e); if (e.Control is DarkGroupBox) UpdateColour(); }
         protected override void OnControlRemoved(ControlEventArgs e) { base.OnControlRemoved(e); if (e.Control is DarkGroupBox) UpdateColour(); }
         protected override void OnParentChanged(EventArgs e) { base.OnParentChanged(e); UpdateColour(); }
-
-        protected override void OnFontChanged(EventArgs e)
-        {
-            _titleFont?.Dispose();
-            _titleFont = null;
-            base.OnFontChanged(e);
-        }
+        // Contents that move (docked ones shift below the title) must not leave stale drawing behind
+        protected override void OnLayout(LayoutEventArgs e) { base.OnLayout(e); Invalidate(); }
 
         protected override void Dispose(bool disposing)
         {
             if (disposing) _titleFont?.Dispose();
             base.Dispose(disposing);
+        }
+
+        /// <summary>How much lower than a normal group box the contents start, to make room for the larger title.</summary>
+        public const int TitleSpace = 12;
+
+        // Docked contents start below the larger title too
+        public override Rectangle DisplayRectangle
+        {
+            get
+            {
+                Rectangle r = base.DisplayRectangle;
+                int extra = LogicalToDeviceUnits(TitleSpace);
+                return new Rectangle(r.X, r.Y + extra, r.Width, Math.Max(0, r.Height - extra));
+            }
         }
 
         protected override void OnPaint(PaintEventArgs e)
@@ -414,8 +423,8 @@ namespace Day2eEditor
 
             if (!string.IsNullOrEmpty(Text))
             {
-                _titleFont ??= new Font(Font, FontStyle.Bold);
-                TextRenderer.DrawText(g, Text, _titleFont, new Point(LogicalToDeviceUnits(6), 1),
+                _titleFont ??= new Font("Segoe UI Semibold", 10.5f);
+                TextRenderer.DrawText(g, Text, _titleFont, new Point(LogicalToDeviceUnits(8), LogicalToDeviceUnits(7)),
                     Enabled ? ForeColor : DarkTheme.DimText, TextFormatFlags.NoPrefix);
             }
         }
@@ -459,6 +468,41 @@ namespace Day2eEditor
                     TextFormatFlags.HorizontalCenter | TextFormatFlags.VerticalCenter | TextFormatFlags.NoPrefix);
             }
         }
+    }
+
+    /// <summary>
+    /// A text box with no border, like the types screen's boxes, that keeps the height a bordered one has in the
+    /// designer, so screens laid out for bordered boxes don't move.
+    /// </summary>
+    [ToolboxItem(true)]
+    public class DarkTextBox : TextBox
+    {
+        public DarkTextBox()
+        {
+            BackColor = DarkTheme.Input;
+            ForeColor = DarkTheme.Text;
+        }
+
+        // No border at all, like the types screen's boxes; the text gets a little room on each side instead
+        protected override void OnHandleCreated(EventArgs e)
+        {
+            base.OnHandleCreated(e);
+            int pad = LogicalToDeviceUnits(4);
+            SendMessage(Handle, 0x00D3 /* EM_SETMARGINS */, (IntPtr)3, (IntPtr)((pad << 16) | pad));
+        }
+
+        protected override CreateParams CreateParams
+        {
+            get
+            {
+                CreateParams cp = base.CreateParams;
+                cp.Style &= ~0x00800000;     // WS_BORDER
+                cp.ExStyle &= ~0x00000200;   // WS_EX_CLIENTEDGE
+                return cp;
+            }
+        }
+
+        [DllImport("user32.dll")] private static extern IntPtr SendMessage(IntPtr hWnd, int msg, IntPtr wParam, IntPtr lParam);
     }
 
     /// <summary>A details list whose column headers are drawn dark with light text; rows draw as normal.</summary>
