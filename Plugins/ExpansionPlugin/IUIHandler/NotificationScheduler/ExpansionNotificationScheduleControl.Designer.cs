@@ -35,7 +35,7 @@
             darkButton81 = new Button();
             darkLabel252 = new Label();
             darkLabel107 = new Label();
-            dateTimePicker1 = new DateTimePicker();
+            dateTimePicker1 = new Day2eEditor.DarkTimePicker();
             NotfifcationIconComboBox = new Day2eEditor.DarkComboBox();
             ColorPB = new PictureBox();
             darkLabel167 = new Label();
@@ -45,7 +45,7 @@
             darkLabel164 = new Label();
             darkLabel163 = new Label();
             NSTitleTB = new Day2eEditor.DarkTextBox();
-            NSTimeTP = new DateTimePicker();
+            NSTimeTP = new Day2eEditor.DarkTimePicker();
             groupBox64.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             groupBox83.SuspendLayout();
@@ -150,9 +150,6 @@
             // 
             // dateTimePicker1
             // 
-            dateTimePicker1.CalendarForeColor = Color.FromArgb(60, 63, 65);
-            dateTimePicker1.CalendarMonthBackground = SystemColors.Control;
-            dateTimePicker1.CalendarTitleForeColor = SystemColors.Control;
             dateTimePicker1.Format = DateTimePickerFormat.Time;
             dateTimePicker1.Location = new Point(126, 34);
             dateTimePicker1.Margin = new Padding(4, 3, 4, 3);
@@ -266,9 +263,6 @@
             // 
             // NSTimeTP
             // 
-            NSTimeTP.CalendarForeColor = Color.FromArgb(60, 63, 65);
-            NSTimeTP.CalendarMonthBackground = SystemColors.Control;
-            NSTimeTP.CalendarTitleForeColor = SystemColors.Control;
             NSTimeTP.Format = DateTimePickerFormat.Time;
             NSTimeTP.Location = new Point(107, 65);
             NSTimeTP.Margin = new Padding(4, 3, 4, 3);
@@ -308,12 +302,12 @@
         private Label darkLabel164;
         private Label darkLabel163;
         private Day2eEditor.DarkTextBox NSTitleTB;
-        private DateTimePicker NSTimeTP;
+        private Day2eEditor.DarkTimePicker NSTimeTP;
         private Day2eEditor.DarkGroupBox groupBox83;
         private Button darkButton81;
         private Label darkLabel252;
         private Label darkLabel107;
-        private DateTimePicker dateTimePicker1;
+        private Day2eEditor.DarkTimePicker dateTimePicker1;
         private PictureBox pictureBox1;
         private Label label1;
     }

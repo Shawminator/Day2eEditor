@@ -38,9 +38,9 @@
             addPeriodButton = new Button();
             removePeriodButton = new Button();
             startTimeDTPLabel = new Label();
-            startTimeDTP = new DateTimePicker();
+            startTimeDTP = new Day2eEditor.DarkTimePicker();
             endTimeDTPLabel = new Label();
-            endTimeDTP = new DateTimePicker();
+            endTimeDTP = new Day2eEditor.DarkTimePicker();
             groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)batchLifetimeLengthNUD).BeginInit();
             ((System.ComponentModel.ISupportInitialize)reportIntervalNUD).BeginInit();
@@ -231,8 +231,8 @@
         private Button addPeriodButton;
         private Button removePeriodButton;
         private Label startTimeDTPLabel;
-        private DateTimePicker startTimeDTP;
+        private Day2eEditor.DarkTimePicker startTimeDTP;
         private Label endTimeDTPLabel;
-        private DateTimePicker endTimeDTP;
+        private Day2eEditor.DarkTimePicker endTimeDTP;
     }
 }

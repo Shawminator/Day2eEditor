@@ -471,6 +471,377 @@ namespace Day2eEditor
     }
 
     /// <summary>
+    /// A slider drawn dark: a thin track, the part up to the value in the accent colour, and a round handle.
+    /// Works like TrackBar (Minimum, Maximum, Value, SmallChange, LargeChange, TickFrequency, TickStyle, Scroll
+    /// and ValueChanged), horizontal only.
+    /// </summary>
+    [ToolboxItem(true)]
+    [DefaultEvent(nameof(Scroll))]
+    public class DarkTrackBar : Control, ISupportInitialize
+    {
+        private int _min, _max = 10, _value, _small = 1, _large = 5, _tickFrequency = 1;
+        private TickStyle _tickStyle = TickStyle.BottomRight;
+        private bool _dragging, _hover;
+
+        public event EventHandler? Scroll;
+        public event EventHandler? ValueChanged;
+
+        public DarkTrackBar()
+        {
+            SetStyle(ControlStyles.UserPaint | ControlStyles.AllPaintingInWmPaint | ControlStyles.OptimizedDoubleBuffer |
+                     ControlStyles.ResizeRedraw | ControlStyles.Selectable | ControlStyles.SupportsTransparentBackColor, true);
+            BackColor = Color.Transparent;
+            ForeColor = DarkTheme.Text;
+            TabStop = true;
+        }
+
+        protected override Size DefaultSize => new Size(104, 45);
+
+        [DefaultValue(0)]
+        public int Minimum { get => _min; set { _min = value; if (_max < _min) _max = _min; Value = _value; Invalidate(); } }
+        [DefaultValue(10)]
+        public int Maximum { get => _max; set { _max = value; if (_min > _max) _min = _max; Value = _value; Invalidate(); } }
+        [DefaultValue(1)]
+        public int SmallChange { get => _small; set => _small = Math.Max(0, value); }
+        [DefaultValue(5)]
+        public int LargeChange { get => _large; set => _large = Math.Max(0, value); }
+        [DefaultValue(1)]
+        public int TickFrequency { get => _tickFrequency; set { _tickFrequency = value; Invalidate(); } }
+        [DefaultValue(TickStyle.BottomRight)]
+        public TickStyle TickStyle { get => _tickStyle; set { _tickStyle = value; Invalidate(); } }
+
+        [DefaultValue(0)]
+        public int Value
+        {
+            get => _value;
+            set
+            {
+                int v = Math.Clamp(value, _min, _max);
+                if (v == _value) return;
+                _value = v;
+                Invalidate();
+                ValueChanged?.Invoke(this, EventArgs.Empty);
+            }
+        }
+
+        public void BeginInit() { }
+        public void EndInit() { }
+
+        private int Pad => LogicalToDeviceUnits(9);
+        private int TrackY => _tickStyle == TickStyle.None ? Height / 2 : Math.Min(Height / 2, LogicalToDeviceUnits(12));
+
+        private float XFor(int value)
+        {
+            float span = Math.Max(1, _max - _min);
+            return Pad + (Width - 2 * Pad) * ((value - _min) / span);
+        }
+
+        private int ValueAt(int x)
+        {
+            float t = (x - Pad) / (float)Math.Max(1, Width - 2 * Pad);
+            return Math.Clamp((int)Math.Round(_min + t * (_max - _min)), _min, _max);
+        }
+
+        private void UserSet(int value)
+        {
+            int before = _value;
+            Value = value;
+            if (_value != before) Scroll?.Invoke(this, EventArgs.Empty);
+        }
+
+        protected override void OnPaint(PaintEventArgs e)
+        {
+            Graphics g = e.Graphics;
+            g.SmoothingMode = SmoothingMode.AntiAlias;
+            int y = TrackY, h = LogicalToDeviceUnits(4);
+            float x = XFor(_value);
+            using (var track = new SolidBrush(Enabled ? DarkTheme.InputHover : DarkTheme.Input))
+                g.FillRectangle(track, Pad, y - h / 2f, Width - 2 * Pad, h);
+            using (var filled = new SolidBrush(Enabled ? DarkTheme.Accent : DarkTheme.Border))
+                g.FillRectangle(filled, Pad, y - h / 2f, x - Pad, h);
+
+            if (_tickStyle != TickStyle.None && _tickFrequency > 0 && _max > _min)
+            {
+                int count = (_max - _min) / _tickFrequency;
+                if (count <= (Width - 2 * Pad) / 3)
+                    using (var tick = new Pen(DarkTheme.Border))
+                        for (int v = _min; v <= _max; v += _tickFrequency)
+                        {
+                            float tx = XFor(v);
+                            g.DrawLine(tick, tx, y + LogicalToDeviceUnits(10), tx, y + LogicalToDeviceUnits(14));
+                        }
+            }
+
+            float r = LogicalToDeviceUnits(_dragging || _hover ? 8 : 7);
+            using (var thumb = new SolidBrush(Enabled ? DarkTheme.Accent : DarkTheme.Border))
+                g.FillEllipse(thumb, x - r, y - r, 2 * r, 2 * r);
+            if (Focused)
+                using (var ring = new Pen(DarkTheme.Text, 1.5f))
+                    g.DrawEllipse(ring, x - r, y - r, 2 * r, 2 * r);
+        }
+
+        protected override void OnMouseDown(MouseEventArgs e)
+        {
+            base.OnMouseDown(e);
+            if (e.Button != MouseButtons.Left) return;
+            Focus();
+            _dragging = true;
+            Capture = true;
+            UserSet(ValueAt(e.X));
+        }
+
+        protected override void OnMouseMove(MouseEventArgs e)
+        {
+            base.OnMouseMove(e);
+            if (_dragging) UserSet(ValueAt(e.X));
+        }
+
+        protected override void OnMouseUp(MouseEventArgs e)
+        {
+            _dragging = false;
+            Capture = false;
+            Invalidate();
+            base.OnMouseUp(e);
+        }
+
+        protected override void OnMouseEnter(EventArgs e) { base.OnMouseEnter(e); _hover = true; Invalidate(); }
+        protected override void OnMouseLeave(EventArgs e) { base.OnMouseLeave(e); _hover = false; Invalidate(); }
+        protected override void OnGotFocus(EventArgs e) { base.OnGotFocus(e); Invalidate(); }
+        protected override void OnLostFocus(EventArgs e) { base.OnLostFocus(e); Invalidate(); }
+        protected override void OnEnabledChanged(EventArgs e) { base.OnEnabledChanged(e); Invalidate(); }
+
+        protected override void OnMouseWheel(MouseEventArgs e)
+        {
+            base.OnMouseWheel(e);
+            UserSet(_value + Math.Sign(e.Delta) * Math.Max(1, _small));
+        }
+
+        protected override bool IsInputKey(Keys keyData) =>
+            (keyData & Keys.KeyCode) is Keys.Left or Keys.Right or Keys.Up or Keys.Down || base.IsInputKey(keyData);
+
+        protected override void OnKeyDown(KeyEventArgs e)
+        {
+            base.OnKeyDown(e);
+            switch (e.KeyCode)
+            {
+                case Keys.Left: case Keys.Down: UserSet(_value - _small); break;
+                case Keys.Right: case Keys.Up: UserSet(_value + _small); break;
+                case Keys.PageDown: UserSet(_value - _large); break;
+                case Keys.PageUp: UserSet(_value + _large); break;
+                case Keys.Home: UserSet(_min); break;
+                case Keys.End: UserSet(_max); break;
+                default: return;
+            }
+            e.Handled = true;
+        }
+    }
+
+    /// <summary>
+    /// A time box drawn dark, in place of DateTimePicker with ShowUpDown. Click a part (hours, minutes, seconds)
+    /// and change it with the arrows on the right, the arrow keys, the mouse wheel or by typing; left and right move
+    /// between parts. Works like DateTimePicker for Value, Format (Time or Custom), CustomFormat and ValueChanged.
+    /// </summary>
+    [ToolboxItem(true)]
+    [DefaultEvent(nameof(ValueChanged))]
+    public class DarkTimePicker : Control
+    {
+        private DateTime _value = DateTime.Now;
+        private DateTimePickerFormat _format = DateTimePickerFormat.Time;
+        private string? _customFormat;
+        private int _part;          // index into the editable parts
+        private string _typed = ""; // digits typed into the current part so far
+        private bool _hover;
+        private readonly List<(string text, char kind, Rectangle rect)> _layout = new();
+
+        public event EventHandler? ValueChanged;
+
+        public DarkTimePicker()
+        {
+            SetStyle(ControlStyles.UserPaint | ControlStyles.AllPaintingInWmPaint | ControlStyles.OptimizedDoubleBuffer |
+                     ControlStyles.ResizeRedraw | ControlStyles.Selectable, true);
+            BackColor = DarkTheme.Input;
+            ForeColor = DarkTheme.Text;
+            TabStop = true;
+        }
+
+        protected override Size DefaultSize => new Size(100, 23);
+
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
+        public DateTime Value
+        {
+            get => _value;
+            set { if (value == _value) return; _value = value; Invalidate(); ValueChanged?.Invoke(this, EventArgs.Empty); }
+        }
+
+        [DefaultValue(DateTimePickerFormat.Time)]
+        public DateTimePickerFormat Format { get => _format; set { _format = value; _part = 0; Invalidate(); } }
+
+        [DefaultValue(null)]
+        public string? CustomFormat { get => _customFormat; set { _customFormat = value; _part = 0; Invalidate(); } }
+
+        /// <summary>Kept so screens made for DateTimePicker still build; this box always has its own arrows.</summary>
+        [Browsable(false), DefaultValue(true)]
+        public bool ShowUpDown { get; set; } = true;
+
+        private string Pattern => _format == DateTimePickerFormat.Custom && !string.IsNullOrEmpty(_customFormat)
+            ? _customFormat! : "HH:mm:ss";
+
+        /// <summary>The pattern split into parts: 'H' hours, 'm' minutes, 's' seconds, ' ' fixed text.</summary>
+        private List<(string text, char kind)> Parts()
+        {
+            var parts = new List<(string, char)>();
+            string p = Pattern;
+            for (int i = 0; i < p.Length;)
+            {
+                char c = p[i];
+                int j = i;
+                while (j < p.Length && p[j] == c) j++;
+                string token = p.Substring(i, j - i);
+                switch (c)
+                {
+                    case 'H': case 'h': parts.Add((_value.Hour.ToString("00"), 'H')); break;
+                    case 'm': parts.Add((_value.Minute.ToString("00"), 'm')); break;
+                    case 's': parts.Add((_value.Second.ToString("00"), 's')); break;
+                    default: parts.Add((token, ' ')); break;
+                }
+                i = j;
+            }
+            return parts;
+        }
+
+        private int EditableCount => Parts().Count(p => p.kind != ' ');
+        private int ArrowWidth => LogicalToDeviceUnits(18);
+
+        protected override void OnPaint(PaintEventArgs e)
+        {
+            Graphics g = e.Graphics;
+            using (var back = new SolidBrush(_hover && Enabled ? DarkTheme.InputHover : BackColor))
+                g.FillRectangle(back, ClientRectangle);
+
+            _layout.Clear();
+            int x = LogicalToDeviceUnits(6), edit = 0;
+            var flags = TextFormatFlags.NoPadding | TextFormatFlags.NoPrefix;
+            foreach (var (text, kind) in Parts())
+            {
+                Size size = TextRenderer.MeasureText(g, text, Font, new Size(int.MaxValue, Height), flags);
+                var rect = new Rectangle(x, (Height - size.Height) / 2, size.Width, size.Height);
+                bool selected = kind != ' ' && edit == _part && Focused;
+                if (selected)
+                    using (var sel = new SolidBrush(DarkTheme.Selection))
+                        g.FillRectangle(sel, Rectangle.Inflate(rect, 1, 1));
+                TextRenderer.DrawText(g, text, Font, rect, Enabled ? ForeColor : DarkTheme.DimText, flags);
+                _layout.Add((text, kind, rect));
+                if (kind != ' ') edit++;
+                x += size.Width;
+            }
+
+            if (Focused)
+                using (var focus = new SolidBrush(DarkTheme.Accent))
+                    g.FillRectangle(focus, 0, Height - 2, Width, 2);
+
+            // up and down arrows on the right
+            g.SmoothingMode = SmoothingMode.AntiAlias;
+            float cx = Width - ArrowWidth / 2f, w = LogicalToDeviceUnits(3);
+            using var pen = new Pen(Enabled ? DarkTheme.Text : DarkTheme.Border, 1.3f) { StartCap = LineCap.Round, EndCap = LineCap.Round };
+            float up = Height * 0.30f, down = Height * 0.70f;
+            g.DrawLines(pen, new[] { new PointF(cx - w, up + w / 2), new PointF(cx, up - w / 2), new PointF(cx + w, up + w / 2) });
+            g.DrawLines(pen, new[] { new PointF(cx - w, down - w / 2), new PointF(cx, down + w / 2), new PointF(cx + w, down - w / 2) });
+        }
+
+        private void Step(int by)
+        {
+            char kind = Parts().Where(p => p.kind != ' ').Select(p => p.kind).ElementAtOrDefault(_part);
+            DateTime v = _value;
+            v = kind switch
+            {
+                'H' => v.Date + new TimeSpan(((v.Hour + by) % 24 + 24) % 24, v.Minute, v.Second),
+                'm' => v.Date + new TimeSpan(v.Hour, ((v.Minute + by) % 60 + 60) % 60, v.Second),
+                's' => v.Date + new TimeSpan(v.Hour, v.Minute, ((v.Second + by) % 60 + 60) % 60),
+                _ => v,
+            };
+            Value = v;
+        }
+
+        private void SetPart(int number)
+        {
+            char kind = Parts().Where(p => p.kind != ' ').Select(p => p.kind).ElementAtOrDefault(_part);
+            DateTime v = _value;
+            int limit = kind == 'H' ? 23 : 59;
+            number = Math.Min(number, limit);
+            v = kind switch
+            {
+                'H' => v.Date + new TimeSpan(number, v.Minute, v.Second),
+                'm' => v.Date + new TimeSpan(v.Hour, number, v.Second),
+                's' => v.Date + new TimeSpan(v.Hour, v.Minute, number),
+                _ => v,
+            };
+            Value = v;
+        }
+
+        private void MovePart(int by)
+        {
+            _typed = "";
+            _part = Math.Clamp(_part + by, 0, Math.Max(0, EditableCount - 1));
+            Invalidate();
+        }
+
+        protected override void OnMouseDown(MouseEventArgs e)
+        {
+            base.OnMouseDown(e);
+            Focus();
+            _typed = "";
+            if (e.X >= Width - ArrowWidth)
+            {
+                Step(e.Y < Height / 2 ? 1 : -1);
+                return;
+            }
+            int edit = 0;
+            foreach (var (text, kind, rect) in _layout)
+            {
+                if (kind == ' ') continue;
+                if (e.X < rect.Right + LogicalToDeviceUnits(3)) break;
+                edit++;
+            }
+            _part = Math.Min(edit, Math.Max(0, EditableCount - 1));
+            Invalidate();
+        }
+
+        protected override void OnMouseWheel(MouseEventArgs e) { base.OnMouseWheel(e); _typed = ""; Step(Math.Sign(e.Delta)); }
+        protected override void OnMouseEnter(EventArgs e) { base.OnMouseEnter(e); _hover = true; Invalidate(); }
+        protected override void OnMouseLeave(EventArgs e) { base.OnMouseLeave(e); _hover = false; Invalidate(); }
+        protected override void OnGotFocus(EventArgs e) { base.OnGotFocus(e); Invalidate(); }
+        protected override void OnLostFocus(EventArgs e) { base.OnLostFocus(e); _typed = ""; Invalidate(); }
+        protected override void OnEnabledChanged(EventArgs e) { base.OnEnabledChanged(e); Invalidate(); }
+
+        protected override bool IsInputKey(Keys keyData) =>
+            (keyData & Keys.KeyCode) is Keys.Left or Keys.Right or Keys.Up or Keys.Down || base.IsInputKey(keyData);
+
+        protected override void OnKeyDown(KeyEventArgs e)
+        {
+            base.OnKeyDown(e);
+            switch (e.KeyCode)
+            {
+                case Keys.Up: _typed = ""; Step(1); break;
+                case Keys.Down: _typed = ""; Step(-1); break;
+                case Keys.Left: MovePart(-1); break;
+                case Keys.Right: MovePart(1); break;
+                default: return;
+            }
+            e.Handled = true;
+        }
+
+        protected override void OnKeyPress(KeyPressEventArgs e)
+        {
+            base.OnKeyPress(e);
+            if (!char.IsDigit(e.KeyChar)) return;
+            _typed += e.KeyChar;
+            SetPart(int.Parse(_typed));
+            if (_typed.Length >= 2) MovePart(1);
+            e.Handled = true;
+        }
+    }
+
+    /// <summary>
     /// A text box with no border, like the types screen's boxes, that keeps the height a bordered one has in the
     /// designer, so screens laid out for bordered boxes don't move.
     /// </summary>

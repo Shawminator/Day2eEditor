@@ -36,13 +36,13 @@
             ExpansionLootitemSetAllChanceButton = new Button();
             darkLabel1 = new Label();
             darkLabel2 = new Label();
-            trackBar2 = new TrackBar();
+            trackBar2 = new Day2eEditor.DarkTrackBar();
             expansionLootItemGB = new Day2eEditor.DarkGroupBox();
             numericUpDown31 = new Day2eEditor.DarkNumericUpDown();
             darkLabel23 = new Label();
             darkLabel22 = new Label();
             numericUpDown33 = new Day2eEditor.DarkNumericUpDown();
-            trackBar1 = new TrackBar();
+            trackBar1 = new Day2eEditor.DarkTrackBar();
             darkLabel220 = new Label();
             darkLabel12 = new Label();
             numericUpDown12 = new Day2eEditor.DarkNumericUpDown();
@@ -391,7 +391,7 @@
         private Label darkLabel23;
         private Label darkLabel22;
         private Day2eEditor.DarkNumericUpDown numericUpDown33;
-        private TrackBar trackBar1;
+        private Day2eEditor.DarkTrackBar trackBar1;
         private Label darkLabel220;
         private Label darkLabel12;
         private Day2eEditor.DarkNumericUpDown numericUpDown12;
@@ -401,7 +401,7 @@
         private Button ExpansionLootitemSetAllChanceButton;
         private Label darkLabel1;
         private Label darkLabel2;
-        private TrackBar trackBar2;
+        private Day2eEditor.DarkTrackBar trackBar2;
         private ContextMenuStrip ExpansionLootCM;
         private ToolStripMenuItem addLootItemsToolStripMenuItem;
         private ToolStripMenuItem addLootVariantsToolStripMenuItem;

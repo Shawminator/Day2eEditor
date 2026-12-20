@@ -29,7 +29,7 @@
         private void InitializeComponent()
         {
             btnPickColor = new Button();
-            trackBarAlpha = new TrackBar();
+            trackBarAlpha = new Day2eEditor.DarkTrackBar();
             lblAlphaValue = new Label();
             panelPreview = new Panel();
             lblColorCode = new Label();
@@ -165,7 +165,7 @@
         #endregion
 
         private Button btnPickColor;
-        private TrackBar trackBarAlpha;
+        private Day2eEditor.DarkTrackBar trackBarAlpha;
         private Label lblAlphaValue;
         private Panel panelPreview;
         private Label lblColorCode;

@@ -29,8 +29,8 @@
         private void InitializeComponent()
         {
             groupBox1 = new Day2eEditor.DarkGroupBox();
-            trackBar2 = new TrackBar();
-            trackBar1 = new TrackBar();
+            trackBar2 = new Day2eEditor.DarkTrackBar();
+            trackBar1 = new Day2eEditor.DarkTrackBar();
             Label4 = new Label();
             SellPricePercentNUD = new Day2eEditor.DarkNumericUpDown();
             Label3 = new Label();
@@ -224,7 +224,7 @@
         private Day2eEditor.DarkNumericUpDown BuyPricePercentNUD;
         private Label Label4;
         private Day2eEditor.DarkNumericUpDown SellPricePercentNUD;
-        private TrackBar trackBar1;
-        private TrackBar trackBar2;
+        private Day2eEditor.DarkTrackBar trackBar1;
+        private Day2eEditor.DarkTrackBar trackBar2;
     }
 }

@@ -56,7 +56,7 @@
             label2 = new Label();
             label3 = new Label();
             label1 = new Label();
-            trackBar1 = new TrackBar();
+            trackBar1 = new Day2eEditor.DarkTrackBar();
             groupBox6.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)numericUpDown24).BeginInit();
             ((System.ComponentModel.ISupportInitialize)numericUpDown23).BeginInit();
@@ -484,7 +484,7 @@
         private Label darkLabel9;
         private Day2eEditor.DarkGroupBox groupBox1;
         private Label label1;
-        private TrackBar trackBar1;
+        private Day2eEditor.DarkTrackBar trackBar1;
         private Day2eEditor.DarkNumericUpDown numericUpDown1;
         private Day2eEditor.DarkNumericUpDown numericUpDown2;
         private Label label2;
