@@ -28,14 +28,14 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox24 = new GroupBox();
+            groupBox24 = new Day2eEditor.DarkGroupBox();
             darkLabel68 = new Label();
-            BarbedWireRaidToolDamagePercentNUD = new NumericUpDown();
+            BarbedWireRaidToolDamagePercentNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel69 = new Label();
-            BarbedWireRaidToolCyclesNUD = new NumericUpDown();
+            BarbedWireRaidToolCyclesNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel73 = new Label();
-            BarbedWireRaidToolTimeSecondsNUD = new NumericUpDown();
-            CanRaidBarbedWireCB = new CheckBox();
+            BarbedWireRaidToolTimeSecondsNUD = new Day2eEditor.DarkNumericUpDown();
+            CanRaidBarbedWireCB = new Day2eEditor.DarkCheckBox();
             label1 = new Label();
             groupBox24.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)BarbedWireRaidToolDamagePercentNUD).BeginInit();
@@ -53,7 +53,6 @@
             groupBox24.Controls.Add(darkLabel73);
             groupBox24.Controls.Add(BarbedWireRaidToolTimeSecondsNUD);
             groupBox24.Controls.Add(CanRaidBarbedWireCB);
-            groupBox24.ForeColor = SystemColors.Control;
             groupBox24.Location = new Point(0, 0);
             groupBox24.Margin = new Padding(4, 3, 4, 3);
             groupBox24.Name = "groupBox24";
@@ -66,7 +65,7 @@
             // darkLabel68
             // 
             darkLabel68.AutoSize = true;
-            darkLabel68.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel68.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel68.Location = new Point(8, 109);
             darkLabel68.Margin = new Padding(4, 0, 4, 0);
             darkLabel68.Name = "darkLabel68";
@@ -76,12 +75,13 @@
             // 
             // BarbedWireRaidToolDamagePercentNUD
             // 
-            BarbedWireRaidToolDamagePercentNUD.BackColor = Color.FromArgb(60, 63, 65);
+            BarbedWireRaidToolDamagePercentNUD.BackColor = Color.FromArgb(56, 56, 56);
             BarbedWireRaidToolDamagePercentNUD.DecimalPlaces = 1;
-            BarbedWireRaidToolDamagePercentNUD.ForeColor = SystemColors.Control;
+            BarbedWireRaidToolDamagePercentNUD.ForeColor = Color.FromArgb(230, 230, 230);
             BarbedWireRaidToolDamagePercentNUD.Location = new Point(231, 107);
             BarbedWireRaidToolDamagePercentNUD.Margin = new Padding(4, 3, 4, 3);
             BarbedWireRaidToolDamagePercentNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            BarbedWireRaidToolDamagePercentNUD.BorderStyle = BorderStyle.FixedSingle;
             BarbedWireRaidToolDamagePercentNUD.Name = "BarbedWireRaidToolDamagePercentNUD";
             BarbedWireRaidToolDamagePercentNUD.Size = new Size(83, 23);
             BarbedWireRaidToolDamagePercentNUD.TabIndex = 10;
@@ -91,7 +91,7 @@
             // darkLabel69
             // 
             darkLabel69.AutoSize = true;
-            darkLabel69.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel69.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel69.Location = new Point(8, 79);
             darkLabel69.Margin = new Padding(4, 0, 4, 0);
             darkLabel69.Name = "darkLabel69";
@@ -101,11 +101,12 @@
             // 
             // BarbedWireRaidToolCyclesNUD
             // 
-            BarbedWireRaidToolCyclesNUD.BackColor = Color.FromArgb(60, 63, 65);
-            BarbedWireRaidToolCyclesNUD.ForeColor = SystemColors.Control;
+            BarbedWireRaidToolCyclesNUD.BackColor = Color.FromArgb(56, 56, 56);
+            BarbedWireRaidToolCyclesNUD.ForeColor = Color.FromArgb(230, 230, 230);
             BarbedWireRaidToolCyclesNUD.Location = new Point(231, 77);
             BarbedWireRaidToolCyclesNUD.Margin = new Padding(4, 3, 4, 3);
             BarbedWireRaidToolCyclesNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            BarbedWireRaidToolCyclesNUD.BorderStyle = BorderStyle.FixedSingle;
             BarbedWireRaidToolCyclesNUD.Name = "BarbedWireRaidToolCyclesNUD";
             BarbedWireRaidToolCyclesNUD.Size = new Size(83, 23);
             BarbedWireRaidToolCyclesNUD.TabIndex = 8;
@@ -115,7 +116,7 @@
             // darkLabel73
             // 
             darkLabel73.AutoSize = true;
-            darkLabel73.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel73.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel73.Location = new Point(8, 49);
             darkLabel73.Margin = new Padding(4, 0, 4, 0);
             darkLabel73.Name = "darkLabel73";
@@ -125,11 +126,12 @@
             // 
             // BarbedWireRaidToolTimeSecondsNUD
             // 
-            BarbedWireRaidToolTimeSecondsNUD.BackColor = Color.FromArgb(60, 63, 65);
-            BarbedWireRaidToolTimeSecondsNUD.ForeColor = SystemColors.Control;
+            BarbedWireRaidToolTimeSecondsNUD.BackColor = Color.FromArgb(56, 56, 56);
+            BarbedWireRaidToolTimeSecondsNUD.ForeColor = Color.FromArgb(230, 230, 230);
             BarbedWireRaidToolTimeSecondsNUD.Location = new Point(231, 47);
             BarbedWireRaidToolTimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             BarbedWireRaidToolTimeSecondsNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            BarbedWireRaidToolTimeSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
             BarbedWireRaidToolTimeSecondsNUD.Name = "BarbedWireRaidToolTimeSecondsNUD";
             BarbedWireRaidToolTimeSecondsNUD.Size = new Size(83, 23);
             BarbedWireRaidToolTimeSecondsNUD.TabIndex = 6;
@@ -139,20 +141,19 @@
             // CanRaidBarbedWireCB
             // 
             CanRaidBarbedWireCB.AutoSize = true;
-            CanRaidBarbedWireCB.ForeColor = SystemColors.Control;
+            CanRaidBarbedWireCB.ForeColor = Color.FromArgb(230, 230, 230);
             CanRaidBarbedWireCB.Location = new Point(231, 22);
             CanRaidBarbedWireCB.Margin = new Padding(4, 3, 4, 3);
             CanRaidBarbedWireCB.Name = "CanRaidBarbedWireCB";
             CanRaidBarbedWireCB.Size = new Size(15, 14);
             CanRaidBarbedWireCB.TabIndex = 0;
             CanRaidBarbedWireCB.TextAlign = ContentAlignment.MiddleRight;
-            CanRaidBarbedWireCB.UseVisualStyleBackColor = true;
             CanRaidBarbedWireCB.CheckedChanged += CanRaidBarbedWireCB_CheckedChanged;
             // 
             // label1
             // 
             label1.AutoSize = true;
-            label1.ForeColor = Color.FromArgb(220, 220, 220);
+            label1.ForeColor = Color.FromArgb(230, 230, 230);
             label1.Location = new Point(8, 22);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
@@ -164,9 +165,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox24);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionRaidSettingsBarbedWireControl";
             Size = new Size(335, 150);
             groupBox24.ResumeLayout(false);
@@ -179,14 +180,14 @@
 
         #endregion
 
-        private GroupBox groupBox24;
+        private Day2eEditor.DarkGroupBox groupBox24;
         private Label darkLabel68;
-        private NumericUpDown BarbedWireRaidToolDamagePercentNUD;
+        private Day2eEditor.DarkNumericUpDown BarbedWireRaidToolDamagePercentNUD;
         private Label darkLabel69;
-        private NumericUpDown BarbedWireRaidToolCyclesNUD;
+        private Day2eEditor.DarkNumericUpDown BarbedWireRaidToolCyclesNUD;
         private Label darkLabel73;
-        private NumericUpDown BarbedWireRaidToolTimeSecondsNUD;
-        private CheckBox CanRaidBarbedWireCB;
+        private Day2eEditor.DarkNumericUpDown BarbedWireRaidToolTimeSecondsNUD;
+        private Day2eEditor.DarkCheckBox CanRaidBarbedWireCB;
         private Label label1;
     }
 }

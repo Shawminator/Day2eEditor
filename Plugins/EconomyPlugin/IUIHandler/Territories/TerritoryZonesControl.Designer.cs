@@ -28,28 +28,28 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
-            groupBox3 = new GroupBox();
-            TerritoriesZonesRadiusNUD = new NumericUpDown();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
+            groupBox3 = new Day2eEditor.DarkGroupBox();
+            TerritoriesZonesRadiusNUD = new Day2eEditor.DarkNumericUpDown();
             label151 = new Label();
-            groupBox2 = new GroupBox();
-            TerritoriesZonesUseYCB = new CheckBox();
-            TerritoriesZonesPOSXNUD = new NumericUpDown();
-            TerritoriesZonesPOSZNUD = new NumericUpDown();
-            TerritoriesZonesPOSYNUD = new NumericUpDown();
+            groupBox2 = new Day2eEditor.DarkGroupBox();
+            TerritoriesZonesUseYCB = new Day2eEditor.DarkCheckBox();
+            TerritoriesZonesPOSXNUD = new Day2eEditor.DarkNumericUpDown();
+            TerritoriesZonesPOSZNUD = new Day2eEditor.DarkNumericUpDown();
+            TerritoriesZonesPOSYNUD = new Day2eEditor.DarkNumericUpDown();
             label193 = new Label();
             label194 = new Label();
-            groupBox72 = new GroupBox();
-            TerritoriesZonesDynamicMaxNUD = new NumericUpDown();
-            TerritoriesZonesDynamicMinNUD = new NumericUpDown();
+            groupBox72 = new Day2eEditor.DarkGroupBox();
+            TerritoriesZonesDynamicMaxNUD = new Day2eEditor.DarkNumericUpDown();
+            TerritoriesZonesDynamicMinNUD = new Day2eEditor.DarkNumericUpDown();
             label150 = new Label();
             label149 = new Label();
-            groupBox73 = new GroupBox();
-            TerritoriesZonesStaticMaxNUD = new NumericUpDown();
-            TerritoriesZonesStaticMInNUD = new NumericUpDown();
+            groupBox73 = new Day2eEditor.DarkGroupBox();
+            TerritoriesZonesStaticMaxNUD = new Day2eEditor.DarkNumericUpDown();
+            TerritoriesZonesStaticMInNUD = new Day2eEditor.DarkNumericUpDown();
             label152 = new Label();
             label153 = new Label();
-            groupBox74 = new GroupBox();
+            groupBox74 = new Day2eEditor.DarkGroupBox();
             TerritoriesZonesDynamicRB = new RadioButton();
             TerritoriesZonesHuntingGroundRB = new RadioButton();
             TerritoriesZonesGrazeRB = new RadioButton();
@@ -79,7 +79,6 @@
             groupBox1.Controls.Add(groupBox72);
             groupBox1.Controls.Add(groupBox73);
             groupBox1.Controls.Add(groupBox74);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
             groupBox1.Size = new Size(1130, 155);
@@ -91,7 +90,6 @@
             // 
             groupBox3.Controls.Add(TerritoriesZonesRadiusNUD);
             groupBox3.Controls.Add(label151);
-            groupBox3.ForeColor = SystemColors.Control;
             groupBox3.Location = new Point(852, 26);
             groupBox3.Name = "groupBox3";
             groupBox3.Size = new Size(262, 59);
@@ -101,11 +99,12 @@
             // 
             // TerritoriesZonesRadiusNUD
             // 
-            TerritoriesZonesRadiusNUD.BackColor = Color.FromArgb(60, 63, 65);
-            TerritoriesZonesRadiusNUD.ForeColor = SystemColors.Control;
+            TerritoriesZonesRadiusNUD.BackColor = Color.FromArgb(56, 56, 56);
+            TerritoriesZonesRadiusNUD.ForeColor = Color.FromArgb(230, 230, 230);
             TerritoriesZonesRadiusNUD.Location = new Point(116, 24);
             TerritoriesZonesRadiusNUD.Margin = new Padding(4, 3, 4, 3);
             TerritoriesZonesRadiusNUD.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
+            TerritoriesZonesRadiusNUD.BorderStyle = BorderStyle.FixedSingle;
             TerritoriesZonesRadiusNUD.Name = "TerritoriesZonesRadiusNUD";
             TerritoriesZonesRadiusNUD.Size = new Size(131, 23);
             TerritoriesZonesRadiusNUD.TabIndex = 168;
@@ -115,7 +114,7 @@
             // label151
             // 
             label151.AutoSize = true;
-            label151.ForeColor = SystemColors.Control;
+            label151.ForeColor = Color.FromArgb(230, 230, 230);
             label151.Location = new Point(14, 26);
             label151.Margin = new Padding(4, 0, 4, 0);
             label151.Name = "label151";
@@ -131,7 +130,6 @@
             groupBox2.Controls.Add(TerritoriesZonesPOSYNUD);
             groupBox2.Controls.Add(label193);
             groupBox2.Controls.Add(label194);
-            groupBox2.ForeColor = SystemColors.Control;
             groupBox2.Location = new Point(567, 22);
             groupBox2.Name = "groupBox2";
             groupBox2.Size = new Size(279, 118);
@@ -150,18 +148,18 @@
             TerritoriesZonesUseYCB.Size = new Size(58, 19);
             TerritoriesZonesUseYCB.TabIndex = 169;
             TerritoriesZonesUseYCB.Text = ":Use Y";
-            TerritoriesZonesUseYCB.UseVisualStyleBackColor = true;
             TerritoriesZonesUseYCB.CheckedChanged += TerritoriesZonesUseYCB_CheckedChanged;
             // 
             // TerritoriesZonesPOSXNUD
             // 
-            TerritoriesZonesPOSXNUD.BackColor = Color.FromArgb(60, 63, 65);
+            TerritoriesZonesPOSXNUD.BackColor = Color.FromArgb(56, 56, 56);
             TerritoriesZonesPOSXNUD.DecimalPlaces = 6;
-            TerritoriesZonesPOSXNUD.ForeColor = SystemColors.Control;
+            TerritoriesZonesPOSXNUD.ForeColor = Color.FromArgb(230, 230, 230);
             TerritoriesZonesPOSXNUD.Location = new Point(74, 22);
             TerritoriesZonesPOSXNUD.Margin = new Padding(4, 3, 4, 3);
             TerritoriesZonesPOSXNUD.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
             TerritoriesZonesPOSXNUD.Minimum = new decimal(new int[] { 50000, 0, 0, int.MinValue });
+            TerritoriesZonesPOSXNUD.BorderStyle = BorderStyle.FixedSingle;
             TerritoriesZonesPOSXNUD.Name = "TerritoriesZonesPOSXNUD";
             TerritoriesZonesPOSXNUD.Size = new Size(186, 23);
             TerritoriesZonesPOSXNUD.TabIndex = 160;
@@ -170,13 +168,14 @@
             // 
             // TerritoriesZonesPOSZNUD
             // 
-            TerritoriesZonesPOSZNUD.BackColor = Color.FromArgb(60, 63, 65);
+            TerritoriesZonesPOSZNUD.BackColor = Color.FromArgb(56, 56, 56);
             TerritoriesZonesPOSZNUD.DecimalPlaces = 6;
-            TerritoriesZonesPOSZNUD.ForeColor = SystemColors.Control;
+            TerritoriesZonesPOSZNUD.ForeColor = Color.FromArgb(230, 230, 230);
             TerritoriesZonesPOSZNUD.Location = new Point(74, 82);
             TerritoriesZonesPOSZNUD.Margin = new Padding(4, 3, 4, 3);
             TerritoriesZonesPOSZNUD.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
             TerritoriesZonesPOSZNUD.Minimum = new decimal(new int[] { 50000, 0, 0, int.MinValue });
+            TerritoriesZonesPOSZNUD.BorderStyle = BorderStyle.FixedSingle;
             TerritoriesZonesPOSZNUD.Name = "TerritoriesZonesPOSZNUD";
             TerritoriesZonesPOSZNUD.Size = new Size(186, 23);
             TerritoriesZonesPOSZNUD.TabIndex = 161;
@@ -185,13 +184,14 @@
             // 
             // TerritoriesZonesPOSYNUD
             // 
-            TerritoriesZonesPOSYNUD.BackColor = Color.FromArgb(60, 63, 65);
+            TerritoriesZonesPOSYNUD.BackColor = Color.FromArgb(56, 56, 56);
             TerritoriesZonesPOSYNUD.DecimalPlaces = 6;
-            TerritoriesZonesPOSYNUD.ForeColor = SystemColors.Control;
+            TerritoriesZonesPOSYNUD.ForeColor = Color.FromArgb(230, 230, 230);
             TerritoriesZonesPOSYNUD.Location = new Point(74, 52);
             TerritoriesZonesPOSYNUD.Margin = new Padding(4, 3, 4, 3);
             TerritoriesZonesPOSYNUD.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
             TerritoriesZonesPOSYNUD.Minimum = new decimal(new int[] { 50000, 0, 0, int.MinValue });
+            TerritoriesZonesPOSYNUD.BorderStyle = BorderStyle.FixedSingle;
             TerritoriesZonesPOSYNUD.Name = "TerritoriesZonesPOSYNUD";
             TerritoriesZonesPOSYNUD.Size = new Size(186, 23);
             TerritoriesZonesPOSYNUD.TabIndex = 164;
@@ -207,7 +207,7 @@
             label193.Name = "label193";
             label193.Size = new Size(17, 15);
             label193.TabIndex = 162;
-            label193.Text = "X:";
+            label193.Text = "X";
             label193.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // label194
@@ -218,7 +218,7 @@
             label194.Name = "label194";
             label194.Size = new Size(17, 15);
             label194.TabIndex = 163;
-            label194.Text = "Z:";
+            label194.Text = "Z";
             label194.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // groupBox72
@@ -227,7 +227,6 @@
             groupBox72.Controls.Add(TerritoriesZonesDynamicMinNUD);
             groupBox72.Controls.Add(label150);
             groupBox72.Controls.Add(label149);
-            groupBox72.ForeColor = SystemColors.Control;
             groupBox72.Location = new Point(298, 84);
             groupBox72.Margin = new Padding(4, 3, 4, 3);
             groupBox72.Name = "groupBox72";
@@ -239,12 +238,13 @@
             // 
             // TerritoriesZonesDynamicMaxNUD
             // 
-            TerritoriesZonesDynamicMaxNUD.BackColor = Color.FromArgb(60, 63, 65);
-            TerritoriesZonesDynamicMaxNUD.ForeColor = SystemColors.Control;
+            TerritoriesZonesDynamicMaxNUD.BackColor = Color.FromArgb(56, 56, 56);
+            TerritoriesZonesDynamicMaxNUD.ForeColor = Color.FromArgb(230, 230, 230);
             TerritoriesZonesDynamicMaxNUD.Location = new Point(168, 22);
             TerritoriesZonesDynamicMaxNUD.Margin = new Padding(4, 3, 4, 3);
             TerritoriesZonesDynamicMaxNUD.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
             TerritoriesZonesDynamicMaxNUD.Minimum = new decimal(new int[] { 30000, 0, 0, int.MinValue });
+            TerritoriesZonesDynamicMaxNUD.BorderStyle = BorderStyle.FixedSingle;
             TerritoriesZonesDynamicMaxNUD.Name = "TerritoriesZonesDynamicMaxNUD";
             TerritoriesZonesDynamicMaxNUD.Size = new Size(79, 23);
             TerritoriesZonesDynamicMaxNUD.TabIndex = 132;
@@ -253,12 +253,13 @@
             // 
             // TerritoriesZonesDynamicMinNUD
             // 
-            TerritoriesZonesDynamicMinNUD.BackColor = Color.FromArgb(60, 63, 65);
-            TerritoriesZonesDynamicMinNUD.ForeColor = SystemColors.Control;
+            TerritoriesZonesDynamicMinNUD.BackColor = Color.FromArgb(56, 56, 56);
+            TerritoriesZonesDynamicMinNUD.ForeColor = Color.FromArgb(230, 230, 230);
             TerritoriesZonesDynamicMinNUD.Location = new Point(48, 22);
             TerritoriesZonesDynamicMinNUD.Margin = new Padding(4, 3, 4, 3);
             TerritoriesZonesDynamicMinNUD.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
             TerritoriesZonesDynamicMinNUD.Minimum = new decimal(new int[] { 30000, 0, 0, int.MinValue });
+            TerritoriesZonesDynamicMinNUD.BorderStyle = BorderStyle.FixedSingle;
             TerritoriesZonesDynamicMinNUD.Name = "TerritoriesZonesDynamicMinNUD";
             TerritoriesZonesDynamicMinNUD.Size = new Size(79, 23);
             TerritoriesZonesDynamicMinNUD.TabIndex = 131;
@@ -268,7 +269,7 @@
             // label150
             // 
             label150.AutoSize = true;
-            label150.ForeColor = SystemColors.Control;
+            label150.ForeColor = Color.FromArgb(230, 230, 230);
             label150.Location = new Point(14, 24);
             label150.Margin = new Padding(4, 0, 4, 0);
             label150.Name = "label150";
@@ -279,7 +280,7 @@
             // label149
             // 
             label149.AutoSize = true;
-            label149.ForeColor = SystemColors.Control;
+            label149.ForeColor = Color.FromArgb(230, 230, 230);
             label149.Location = new Point(131, 24);
             label149.Margin = new Padding(4, 0, 4, 0);
             label149.Name = "label149";
@@ -293,7 +294,6 @@
             groupBox73.Controls.Add(TerritoriesZonesStaticMInNUD);
             groupBox73.Controls.Add(label152);
             groupBox73.Controls.Add(label153);
-            groupBox73.ForeColor = SystemColors.Control;
             groupBox73.Location = new Point(298, 19);
             groupBox73.Margin = new Padding(4, 3, 4, 3);
             groupBox73.Name = "groupBox73";
@@ -305,12 +305,13 @@
             // 
             // TerritoriesZonesStaticMaxNUD
             // 
-            TerritoriesZonesStaticMaxNUD.BackColor = Color.FromArgb(60, 63, 65);
-            TerritoriesZonesStaticMaxNUD.ForeColor = SystemColors.Control;
+            TerritoriesZonesStaticMaxNUD.BackColor = Color.FromArgb(56, 56, 56);
+            TerritoriesZonesStaticMaxNUD.ForeColor = Color.FromArgb(230, 230, 230);
             TerritoriesZonesStaticMaxNUD.Location = new Point(168, 22);
             TerritoriesZonesStaticMaxNUD.Margin = new Padding(4, 3, 4, 3);
             TerritoriesZonesStaticMaxNUD.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
             TerritoriesZonesStaticMaxNUD.Minimum = new decimal(new int[] { 30000, 0, 0, int.MinValue });
+            TerritoriesZonesStaticMaxNUD.BorderStyle = BorderStyle.FixedSingle;
             TerritoriesZonesStaticMaxNUD.Name = "TerritoriesZonesStaticMaxNUD";
             TerritoriesZonesStaticMaxNUD.Size = new Size(79, 23);
             TerritoriesZonesStaticMaxNUD.TabIndex = 132;
@@ -319,12 +320,13 @@
             // 
             // TerritoriesZonesStaticMInNUD
             // 
-            TerritoriesZonesStaticMInNUD.BackColor = Color.FromArgb(60, 63, 65);
-            TerritoriesZonesStaticMInNUD.ForeColor = SystemColors.Control;
+            TerritoriesZonesStaticMInNUD.BackColor = Color.FromArgb(56, 56, 56);
+            TerritoriesZonesStaticMInNUD.ForeColor = Color.FromArgb(230, 230, 230);
             TerritoriesZonesStaticMInNUD.Location = new Point(48, 22);
             TerritoriesZonesStaticMInNUD.Margin = new Padding(4, 3, 4, 3);
             TerritoriesZonesStaticMInNUD.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
             TerritoriesZonesStaticMInNUD.Minimum = new decimal(new int[] { 30000, 0, 0, int.MinValue });
+            TerritoriesZonesStaticMInNUD.BorderStyle = BorderStyle.FixedSingle;
             TerritoriesZonesStaticMInNUD.Name = "TerritoriesZonesStaticMInNUD";
             TerritoriesZonesStaticMInNUD.Size = new Size(79, 23);
             TerritoriesZonesStaticMInNUD.TabIndex = 131;
@@ -334,7 +336,7 @@
             // label152
             // 
             label152.AutoSize = true;
-            label152.ForeColor = SystemColors.Control;
+            label152.ForeColor = Color.FromArgb(230, 230, 230);
             label152.Location = new Point(14, 24);
             label152.Margin = new Padding(4, 0, 4, 0);
             label152.Name = "label152";
@@ -345,7 +347,7 @@
             // label153
             // 
             label153.AutoSize = true;
-            label153.ForeColor = SystemColors.Control;
+            label153.ForeColor = Color.FromArgb(230, 230, 230);
             label153.Location = new Point(131, 24);
             label153.Margin = new Padding(4, 0, 4, 0);
             label153.Name = "label153";
@@ -361,7 +363,6 @@
             groupBox74.Controls.Add(TerritoriesZonesWaterRB);
             groupBox74.Controls.Add(TerritoriesZonesRestRB);
             groupBox74.Controls.Add(TerritoriesZonesDynamicTB);
-            groupBox74.ForeColor = SystemColors.Control;
             groupBox74.Location = new Point(11, 18);
             groupBox74.Margin = new Padding(4, 3, 4, 3);
             groupBox74.Name = "groupBox74";
@@ -381,7 +382,6 @@
             TerritoriesZonesDynamicRB.TabIndex = 7;
             TerritoriesZonesDynamicRB.TabStop = true;
             TerritoriesZonesDynamicRB.Text = "Dynamic";
-            TerritoriesZonesDynamicRB.UseVisualStyleBackColor = true;
             TerritoriesZonesDynamicRB.CheckedChanged += TerritoriesZonesAIUSage_CheckedChanged;
             // 
             // TerritoriesZonesHuntingGroundRB
@@ -394,7 +394,6 @@
             TerritoriesZonesHuntingGroundRB.TabIndex = 6;
             TerritoriesZonesHuntingGroundRB.TabStop = true;
             TerritoriesZonesHuntingGroundRB.Text = "HuntingGround";
-            TerritoriesZonesHuntingGroundRB.UseVisualStyleBackColor = true;
             TerritoriesZonesHuntingGroundRB.CheckedChanged += TerritoriesZonesAIUSage_CheckedChanged;
             // 
             // TerritoriesZonesGrazeRB
@@ -407,7 +406,6 @@
             TerritoriesZonesGrazeRB.TabIndex = 5;
             TerritoriesZonesGrazeRB.TabStop = true;
             TerritoriesZonesGrazeRB.Text = "Graze";
-            TerritoriesZonesGrazeRB.UseVisualStyleBackColor = true;
             TerritoriesZonesGrazeRB.CheckedChanged += TerritoriesZonesAIUSage_CheckedChanged;
             // 
             // TerritoriesZonesWaterRB
@@ -420,7 +418,6 @@
             TerritoriesZonesWaterRB.TabIndex = 4;
             TerritoriesZonesWaterRB.TabStop = true;
             TerritoriesZonesWaterRB.Text = "Water";
-            TerritoriesZonesWaterRB.UseVisualStyleBackColor = true;
             TerritoriesZonesWaterRB.CheckedChanged += TerritoriesZonesAIUSage_CheckedChanged;
             // 
             // TerritoriesZonesRestRB
@@ -433,14 +430,13 @@
             TerritoriesZonesRestRB.TabIndex = 3;
             TerritoriesZonesRestRB.TabStop = true;
             TerritoriesZonesRestRB.Text = "Rest";
-            TerritoriesZonesRestRB.UseVisualStyleBackColor = true;
             TerritoriesZonesRestRB.CheckedChanged += TerritoriesZonesAIUSage_CheckedChanged;
             // 
             // TerritoriesZonesDynamicTB
             // 
-            TerritoriesZonesDynamicTB.BackColor = Color.FromArgb(69, 73, 74);
+            TerritoriesZonesDynamicTB.BackColor = Color.FromArgb(56, 56, 56);
             TerritoriesZonesDynamicTB.BorderStyle = BorderStyle.FixedSingle;
-            TerritoriesZonesDynamicTB.ForeColor = SystemColors.Control;
+            TerritoriesZonesDynamicTB.ForeColor = Color.FromArgb(230, 230, 230);
             TerritoriesZonesDynamicTB.Location = new Point(7, 99);
             TerritoriesZonesDynamicTB.Margin = new Padding(4, 3, 4, 3);
             TerritoriesZonesDynamicTB.Name = "TerritoriesZonesDynamicTB";
@@ -452,9 +448,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "TerritoryZonesControl";
             Size = new Size(1137, 161);
             groupBox1.ResumeLayout(false);
@@ -481,33 +477,33 @@
 
         #endregion
 
-        private GroupBox groupBox1;
-        private GroupBox groupBox74;
+        private Day2eEditor.DarkGroupBox groupBox1;
+        private Day2eEditor.DarkGroupBox groupBox74;
         private RadioButton TerritoriesZonesDynamicRB;
         private RadioButton TerritoriesZonesHuntingGroundRB;
         private RadioButton TerritoriesZonesGrazeRB;
         private RadioButton TerritoriesZonesWaterRB;
         private RadioButton TerritoriesZonesRestRB;
         private TextBox TerritoriesZonesDynamicTB;
-        private GroupBox groupBox72;
-        private NumericUpDown TerritoriesZonesDynamicMaxNUD;
-        private NumericUpDown TerritoriesZonesDynamicMinNUD;
+        private Day2eEditor.DarkGroupBox groupBox72;
+        private Day2eEditor.DarkNumericUpDown TerritoriesZonesDynamicMaxNUD;
+        private Day2eEditor.DarkNumericUpDown TerritoriesZonesDynamicMinNUD;
         private Label label150;
         private Label label149;
-        private GroupBox groupBox73;
-        private NumericUpDown TerritoriesZonesStaticMaxNUD;
-        private NumericUpDown TerritoriesZonesStaticMInNUD;
+        private Day2eEditor.DarkGroupBox groupBox73;
+        private Day2eEditor.DarkNumericUpDown TerritoriesZonesStaticMaxNUD;
+        private Day2eEditor.DarkNumericUpDown TerritoriesZonesStaticMInNUD;
         private Label label152;
         private Label label153;
-        private GroupBox groupBox2;
-        private NumericUpDown TerritoriesZonesPOSXNUD;
-        private NumericUpDown TerritoriesZonesPOSZNUD;
-        private NumericUpDown TerritoriesZonesPOSYNUD;
+        private Day2eEditor.DarkGroupBox groupBox2;
+        private Day2eEditor.DarkNumericUpDown TerritoriesZonesPOSXNUD;
+        private Day2eEditor.DarkNumericUpDown TerritoriesZonesPOSZNUD;
+        private Day2eEditor.DarkNumericUpDown TerritoriesZonesPOSYNUD;
         private Label label193;
         private Label label194;
-        private CheckBox TerritoriesZonesUseYCB;
+        private Day2eEditor.DarkCheckBox TerritoriesZonesUseYCB;
         private Label label151;
-        private NumericUpDown TerritoriesZonesRadiusNUD;
-        private GroupBox groupBox3;
+        private Day2eEditor.DarkNumericUpDown TerritoriesZonesRadiusNUD;
+        private Day2eEditor.DarkGroupBox groupBox3;
     }
 }

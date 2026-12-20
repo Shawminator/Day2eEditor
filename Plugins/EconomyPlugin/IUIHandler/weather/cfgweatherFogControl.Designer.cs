@@ -28,30 +28,30 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox43 = new GroupBox();
-            groupBox44 = new GroupBox();
+            groupBox43 = new Day2eEditor.DarkGroupBox();
+            groupBox44 = new Day2eEditor.DarkGroupBox();
             label4 = new Label();
-            FCLmaxNUD = new NumericUpDown();
-            FCLminNUD = new NumericUpDown();
+            FCLmaxNUD = new Day2eEditor.DarkNumericUpDown();
+            FCLminNUD = new Day2eEditor.DarkNumericUpDown();
             label72 = new Label();
             label73 = new Label();
-            groupBox45 = new GroupBox();
+            groupBox45 = new Day2eEditor.DarkGroupBox();
             label3 = new Label();
-            FTLmaxNUD = new NumericUpDown();
-            FTLminNUD = new NumericUpDown();
+            FTLmaxNUD = new Day2eEditor.DarkNumericUpDown();
+            FTLminNUD = new Day2eEditor.DarkNumericUpDown();
             label74 = new Label();
             label75 = new Label();
-            groupBox46 = new GroupBox();
+            groupBox46 = new Day2eEditor.DarkGroupBox();
             label2 = new Label();
-            FLmaxNUD = new NumericUpDown();
-            FLminNUD = new NumericUpDown();
+            FLmaxNUD = new Day2eEditor.DarkNumericUpDown();
+            FLminNUD = new Day2eEditor.DarkNumericUpDown();
             label76 = new Label();
             label77 = new Label();
-            groupBox47 = new GroupBox();
+            groupBox47 = new Day2eEditor.DarkGroupBox();
             label1 = new Label();
-            FCdurationNUD = new NumericUpDown();
-            FCtimeNUD = new NumericUpDown();
-            FCactualNUD = new NumericUpDown();
+            FCdurationNUD = new Day2eEditor.DarkNumericUpDown();
+            FCtimeNUD = new Day2eEditor.DarkNumericUpDown();
+            FCactualNUD = new Day2eEditor.DarkNumericUpDown();
             label78 = new Label();
             label79 = new Label();
             label80 = new Label();
@@ -77,7 +77,6 @@
             groupBox43.Controls.Add(groupBox45);
             groupBox43.Controls.Add(groupBox46);
             groupBox43.Controls.Add(groupBox47);
-            groupBox43.ForeColor = SystemColors.Control;
             groupBox43.Location = new Point(0, 0);
             groupBox43.Margin = new Padding(4, 3, 4, 3);
             groupBox43.Name = "groupBox43";
@@ -94,7 +93,6 @@
             groupBox44.Controls.Add(FCLminNUD);
             groupBox44.Controls.Add(label72);
             groupBox44.Controls.Add(label73);
-            groupBox44.ForeColor = SystemColors.Control;
             groupBox44.Location = new Point(7, 331);
             groupBox44.Margin = new Padding(4, 3, 4, 3);
             groupBox44.Name = "groupBox44";
@@ -115,14 +113,15 @@
             // 
             // FCLmaxNUD
             // 
-            FCLmaxNUD.BackColor = Color.FromArgb(60, 63, 65);
+            FCLmaxNUD.BackColor = Color.FromArgb(56, 56, 56);
             FCLmaxNUD.DecimalPlaces = 2;
-            FCLmaxNUD.ForeColor = SystemColors.Control;
+            FCLmaxNUD.ForeColor = Color.FromArgb(230, 230, 230);
             FCLmaxNUD.Increment = new decimal(new int[] { 1, 0, 0, 131072 });
             FCLmaxNUD.Location = new Point(112, 59);
             FCLmaxNUD.Margin = new Padding(4, 3, 4, 3);
             FCLmaxNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             FCLmaxNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
+            FCLmaxNUD.BorderStyle = BorderStyle.FixedSingle;
             FCLmaxNUD.Name = "FCLmaxNUD";
             FCLmaxNUD.Size = new Size(91, 23);
             FCLmaxNUD.TabIndex = 72;
@@ -131,14 +130,15 @@
             // 
             // FCLminNUD
             // 
-            FCLminNUD.BackColor = Color.FromArgb(60, 63, 65);
+            FCLminNUD.BackColor = Color.FromArgb(56, 56, 56);
             FCLminNUD.DecimalPlaces = 2;
-            FCLminNUD.ForeColor = SystemColors.Control;
+            FCLminNUD.ForeColor = Color.FromArgb(230, 230, 230);
             FCLminNUD.Increment = new decimal(new int[] { 1, 0, 0, 131072 });
             FCLminNUD.Location = new Point(13, 59);
             FCLminNUD.Margin = new Padding(4, 3, 4, 3);
             FCLminNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             FCLminNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
+            FCLminNUD.BorderStyle = BorderStyle.FixedSingle;
             FCLminNUD.Name = "FCLminNUD";
             FCLminNUD.Size = new Size(91, 23);
             FCLminNUD.TabIndex = 71;
@@ -172,7 +172,6 @@
             groupBox45.Controls.Add(FTLminNUD);
             groupBox45.Controls.Add(label74);
             groupBox45.Controls.Add(label75);
-            groupBox45.ForeColor = SystemColors.Control;
             groupBox45.Location = new Point(7, 228);
             groupBox45.Margin = new Padding(4, 3, 4, 3);
             groupBox45.Name = "groupBox45";
@@ -193,12 +192,13 @@
             // 
             // FTLmaxNUD
             // 
-            FTLmaxNUD.BackColor = Color.FromArgb(60, 63, 65);
-            FTLmaxNUD.ForeColor = SystemColors.Control;
+            FTLmaxNUD.BackColor = Color.FromArgb(56, 56, 56);
+            FTLmaxNUD.ForeColor = Color.FromArgb(230, 230, 230);
             FTLmaxNUD.Location = new Point(112, 59);
             FTLmaxNUD.Margin = new Padding(4, 3, 4, 3);
             FTLmaxNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             FTLmaxNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
+            FTLmaxNUD.BorderStyle = BorderStyle.FixedSingle;
             FTLmaxNUD.Name = "FTLmaxNUD";
             FTLmaxNUD.Size = new Size(91, 23);
             FTLmaxNUD.TabIndex = 72;
@@ -207,12 +207,13 @@
             // 
             // FTLminNUD
             // 
-            FTLminNUD.BackColor = Color.FromArgb(60, 63, 65);
-            FTLminNUD.ForeColor = SystemColors.Control;
+            FTLminNUD.BackColor = Color.FromArgb(56, 56, 56);
+            FTLminNUD.ForeColor = Color.FromArgb(230, 230, 230);
             FTLminNUD.Location = new Point(13, 59);
             FTLminNUD.Margin = new Padding(4, 3, 4, 3);
             FTLminNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             FTLminNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
+            FTLminNUD.BorderStyle = BorderStyle.FixedSingle;
             FTLminNUD.Name = "FTLminNUD";
             FTLminNUD.Size = new Size(91, 23);
             FTLminNUD.TabIndex = 71;
@@ -246,7 +247,6 @@
             groupBox46.Controls.Add(FLminNUD);
             groupBox46.Controls.Add(label76);
             groupBox46.Controls.Add(label77);
-            groupBox46.ForeColor = SystemColors.Control;
             groupBox46.Location = new Point(7, 125);
             groupBox46.Margin = new Padding(4, 3, 4, 3);
             groupBox46.Name = "groupBox46";
@@ -267,14 +267,15 @@
             // 
             // FLmaxNUD
             // 
-            FLmaxNUD.BackColor = Color.FromArgb(60, 63, 65);
+            FLmaxNUD.BackColor = Color.FromArgb(56, 56, 56);
             FLmaxNUD.DecimalPlaces = 2;
-            FLmaxNUD.ForeColor = SystemColors.Control;
+            FLmaxNUD.ForeColor = Color.FromArgb(230, 230, 230);
             FLmaxNUD.Increment = new decimal(new int[] { 1, 0, 0, 131072 });
             FLmaxNUD.Location = new Point(112, 59);
             FLmaxNUD.Margin = new Padding(4, 3, 4, 3);
             FLmaxNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             FLmaxNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
+            FLmaxNUD.BorderStyle = BorderStyle.FixedSingle;
             FLmaxNUD.Name = "FLmaxNUD";
             FLmaxNUD.Size = new Size(91, 23);
             FLmaxNUD.TabIndex = 72;
@@ -283,14 +284,15 @@
             // 
             // FLminNUD
             // 
-            FLminNUD.BackColor = Color.FromArgb(60, 63, 65);
+            FLminNUD.BackColor = Color.FromArgb(56, 56, 56);
             FLminNUD.DecimalPlaces = 2;
-            FLminNUD.ForeColor = SystemColors.Control;
+            FLminNUD.ForeColor = Color.FromArgb(230, 230, 230);
             FLminNUD.Increment = new decimal(new int[] { 1, 0, 0, 131072 });
             FLminNUD.Location = new Point(13, 59);
             FLminNUD.Margin = new Padding(4, 3, 4, 3);
             FLminNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             FLminNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
+            FLminNUD.BorderStyle = BorderStyle.FixedSingle;
             FLminNUD.Name = "FLminNUD";
             FLminNUD.Size = new Size(91, 23);
             FLminNUD.TabIndex = 71;
@@ -326,7 +328,6 @@
             groupBox47.Controls.Add(label78);
             groupBox47.Controls.Add(label79);
             groupBox47.Controls.Add(label80);
-            groupBox47.ForeColor = SystemColors.Control;
             groupBox47.Location = new Point(7, 22);
             groupBox47.Margin = new Padding(4, 3, 4, 3);
             groupBox47.Name = "groupBox47";
@@ -347,12 +348,13 @@
             // 
             // FCdurationNUD
             // 
-            FCdurationNUD.BackColor = Color.FromArgb(60, 63, 65);
-            FCdurationNUD.ForeColor = SystemColors.Control;
+            FCdurationNUD.BackColor = Color.FromArgb(56, 56, 56);
+            FCdurationNUD.ForeColor = Color.FromArgb(230, 230, 230);
             FCdurationNUD.Location = new Point(211, 59);
             FCdurationNUD.Margin = new Padding(4, 3, 4, 3);
             FCdurationNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             FCdurationNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
+            FCdurationNUD.BorderStyle = BorderStyle.FixedSingle;
             FCdurationNUD.Name = "FCdurationNUD";
             FCdurationNUD.Size = new Size(91, 23);
             FCdurationNUD.TabIndex = 73;
@@ -361,12 +363,13 @@
             // 
             // FCtimeNUD
             // 
-            FCtimeNUD.BackColor = Color.FromArgb(60, 63, 65);
-            FCtimeNUD.ForeColor = SystemColors.Control;
+            FCtimeNUD.BackColor = Color.FromArgb(56, 56, 56);
+            FCtimeNUD.ForeColor = Color.FromArgb(230, 230, 230);
             FCtimeNUD.Location = new Point(112, 59);
             FCtimeNUD.Margin = new Padding(4, 3, 4, 3);
             FCtimeNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             FCtimeNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
+            FCtimeNUD.BorderStyle = BorderStyle.FixedSingle;
             FCtimeNUD.Name = "FCtimeNUD";
             FCtimeNUD.Size = new Size(91, 23);
             FCtimeNUD.TabIndex = 72;
@@ -375,13 +378,14 @@
             // 
             // FCactualNUD
             // 
-            FCactualNUD.BackColor = Color.FromArgb(60, 63, 65);
+            FCactualNUD.BackColor = Color.FromArgb(56, 56, 56);
             FCactualNUD.DecimalPlaces = 2;
-            FCactualNUD.ForeColor = SystemColors.Control;
+            FCactualNUD.ForeColor = Color.FromArgb(230, 230, 230);
             FCactualNUD.Location = new Point(13, 59);
             FCactualNUD.Margin = new Padding(4, 3, 4, 3);
             FCactualNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             FCactualNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
+            FCactualNUD.BorderStyle = BorderStyle.FixedSingle;
             FCactualNUD.Name = "FCactualNUD";
             FCactualNUD.Size = new Size(91, 23);
             FCactualNUD.TabIndex = 71;
@@ -422,9 +426,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox43);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "cfgweatherFogControl";
             Size = new Size(526, 448);
             groupBox43.ResumeLayout(false);
@@ -450,26 +454,26 @@
 
         #endregion
 
-        private GroupBox groupBox43;
-        private GroupBox groupBox44;
-        private NumericUpDown FCLmaxNUD;
-        private NumericUpDown FCLminNUD;
+        private Day2eEditor.DarkGroupBox groupBox43;
+        private Day2eEditor.DarkGroupBox groupBox44;
+        private Day2eEditor.DarkNumericUpDown FCLmaxNUD;
+        private Day2eEditor.DarkNumericUpDown FCLminNUD;
         private Label label72;
         private Label label73;
-        private GroupBox groupBox45;
-        private NumericUpDown FTLmaxNUD;
-        private NumericUpDown FTLminNUD;
+        private Day2eEditor.DarkGroupBox groupBox45;
+        private Day2eEditor.DarkNumericUpDown FTLmaxNUD;
+        private Day2eEditor.DarkNumericUpDown FTLminNUD;
         private Label label74;
         private Label label75;
-        private GroupBox groupBox46;
-        private NumericUpDown FLmaxNUD;
-        private NumericUpDown FLminNUD;
+        private Day2eEditor.DarkGroupBox groupBox46;
+        private Day2eEditor.DarkNumericUpDown FLmaxNUD;
+        private Day2eEditor.DarkNumericUpDown FLminNUD;
         private Label label76;
         private Label label77;
-        private GroupBox groupBox47;
-        private NumericUpDown FCdurationNUD;
-        private NumericUpDown FCtimeNUD;
-        private NumericUpDown FCactualNUD;
+        private Day2eEditor.DarkGroupBox groupBox47;
+        private Day2eEditor.DarkNumericUpDown FCdurationNUD;
+        private Day2eEditor.DarkNumericUpDown FCtimeNUD;
+        private Day2eEditor.DarkNumericUpDown FCactualNUD;
         private Label label78;
         private Label label79;
         private Label label80;

@@ -28,13 +28,13 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
             label1 = new Label();
-            posXNUD = new NumericUpDown();
+            posXNUD = new Day2eEditor.DarkNumericUpDown();
             label2 = new Label();
-            posYNUD = new NumericUpDown();
+            posYNUD = new Day2eEditor.DarkNumericUpDown();
             label3 = new Label();
-            posZNUD = new NumericUpDown();
+            posZNUD = new Day2eEditor.DarkNumericUpDown();
             groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)posXNUD).BeginInit();
             ((System.ComponentModel.ISupportInitialize)posYNUD).BeginInit();
@@ -49,7 +49,6 @@
             groupBox1.Controls.Add(posYNUD);
             groupBox1.Controls.Add(label3);
             groupBox1.Controls.Add(posZNUD);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
@@ -62,7 +61,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.ForeColor = SystemColors.Control;
+            label1.ForeColor = Color.FromArgb(230, 230, 230);
             label1.Location = new Point(14, 25);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
@@ -71,13 +70,14 @@
             // 
             // posXNUD
             // 
-            posXNUD.BackColor = Color.FromArgb(60, 63, 65);
+            posXNUD.BackColor = Color.FromArgb(56, 56, 56);
             posXNUD.DecimalPlaces = 3;
-            posXNUD.ForeColor = SystemColors.Control;
+            posXNUD.ForeColor = Color.FromArgb(230, 230, 230);
             posXNUD.Location = new Point(271, 23);
             posXNUD.Margin = new Padding(4, 3, 4, 3);
             posXNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             posXNUD.Minimum = new decimal(new int[] { 100000, 0, 0, unchecked((int)0x80000000) });
+            posXNUD.BorderStyle = BorderStyle.FixedSingle;
             posXNUD.Name = "posXNUD";
             posXNUD.Size = new Size(113, 23);
             posXNUD.TabIndex = 2;
@@ -87,7 +87,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.ForeColor = SystemColors.Control;
+            label2.ForeColor = Color.FromArgb(230, 230, 230);
             label2.Location = new Point(14, 55);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
@@ -96,13 +96,14 @@
             // 
             // posYNUD
             // 
-            posYNUD.BackColor = Color.FromArgb(60, 63, 65);
+            posYNUD.BackColor = Color.FromArgb(56, 56, 56);
             posYNUD.DecimalPlaces = 3;
-            posYNUD.ForeColor = SystemColors.Control;
+            posYNUD.ForeColor = Color.FromArgb(230, 230, 230);
             posYNUD.Location = new Point(271, 53);
             posYNUD.Margin = new Padding(4, 3, 4, 3);
             posYNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             posYNUD.Minimum = new decimal(new int[] { 100000, 0, 0, unchecked((int)0x80000000) });
+            posYNUD.BorderStyle = BorderStyle.FixedSingle;
             posYNUD.Name = "posYNUD";
             posYNUD.Size = new Size(113, 23);
             posYNUD.TabIndex = 4;
@@ -112,7 +113,7 @@
             // label3
             // 
             label3.AutoSize = true;
-            label3.ForeColor = SystemColors.Control;
+            label3.ForeColor = Color.FromArgb(230, 230, 230);
             label3.Location = new Point(14, 85);
             label3.Margin = new Padding(4, 0, 4, 0);
             label3.Name = "label3";
@@ -121,13 +122,14 @@
             // 
             // posZNUD
             // 
-            posZNUD.BackColor = Color.FromArgb(60, 63, 65);
+            posZNUD.BackColor = Color.FromArgb(56, 56, 56);
             posZNUD.DecimalPlaces = 3;
-            posZNUD.ForeColor = SystemColors.Control;
+            posZNUD.ForeColor = Color.FromArgb(230, 230, 230);
             posZNUD.Location = new Point(271, 83);
             posZNUD.Margin = new Padding(4, 3, 4, 3);
             posZNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             posZNUD.Minimum = new decimal(new int[] { 100000, 0, 0, unchecked((int)0x80000000) });
+            posZNUD.BorderStyle = BorderStyle.FixedSingle;
             posZNUD.Name = "posZNUD";
             posZNUD.Size = new Size(113, 23);
             posZNUD.TabIndex = 6;
@@ -138,9 +140,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "cfgbunkerbroadcastProxyControl";
             Size = new Size(414, 121);
             groupBox1.ResumeLayout(false);
@@ -153,12 +155,12 @@
 
         #endregion
 
-        private GroupBox groupBox1;
+        private Day2eEditor.DarkGroupBox groupBox1;
         private Label label1;
-        private NumericUpDown posXNUD;
+        private Day2eEditor.DarkNumericUpDown posXNUD;
         private Label label2;
-        private NumericUpDown posYNUD;
+        private Day2eEditor.DarkNumericUpDown posYNUD;
         private Label label3;
-        private NumericUpDown posZNUD;
+        private Day2eEditor.DarkNumericUpDown posZNUD;
     }
 }

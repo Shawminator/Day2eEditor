@@ -28,23 +28,23 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
             BuildingClassNameL = new Label();
             BuildingClassNameTB = new TextBox();
             DoorIndexL = new Label();
-            DoorIndexNUD = new NumericUpDown();
+            DoorIndexNUD = new Day2eEditor.DarkNumericUpDown();
             AreaNameL = new Label();
             AreaNameTB = new TextBox();
             KeycardClassNameL = new Label();
-            KeycardClassNameComboBox = new ComboBox();
+            KeycardClassNameComboBox = new Day2eEditor.DarkComboBox();
             AlarmSoundL = new Label();
             AlarmSoundTB = new TextBox();
             AlarmMapwideL = new Label();
-            AlarmMapwideCB = new CheckBox();
+            AlarmMapwideCB = new Day2eEditor.DarkCheckBox();
             SingleUseL = new Label();
-            SingleUseCB = new CheckBox();
+            SingleUseCB = new Day2eEditor.DarkCheckBox();
             AutomaticCloseTimerL = new Label();
-            AutomaticCloseTimerNUD = new NumericUpDown();
+            AutomaticCloseTimerNUD = new Day2eEditor.DarkNumericUpDown();
             groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)DoorIndexNUD).BeginInit();
             ((System.ComponentModel.ISupportInitialize)AutomaticCloseTimerNUD).BeginInit();
@@ -68,7 +68,6 @@
             groupBox1.Controls.Add(SingleUseCB);
             groupBox1.Controls.Add(AutomaticCloseTimerL);
             groupBox1.Controls.Add(AutomaticCloseTimerNUD);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
@@ -81,7 +80,7 @@
             // BuildingClassNameL
             //
             BuildingClassNameL.AutoSize = true;
-            BuildingClassNameL.ForeColor = Color.FromArgb(220, 220, 220);
+            BuildingClassNameL.ForeColor = Color.FromArgb(230, 230, 230);
             BuildingClassNameL.Location = new Point(11, 25);
             BuildingClassNameL.Margin = new Padding(4, 0, 4, 0);
             BuildingClassNameL.Name = "BuildingClassNameL";
@@ -91,10 +90,11 @@
             //
             // BuildingClassNameTB
             //
-            BuildingClassNameTB.BackColor = Color.FromArgb(60, 63, 65);
-            BuildingClassNameTB.ForeColor = SystemColors.Control;
+            BuildingClassNameTB.BackColor = Color.FromArgb(56, 56, 56);
+            BuildingClassNameTB.ForeColor = Color.FromArgb(230, 230, 230);
             BuildingClassNameTB.Location = new Point(190, 22);
             BuildingClassNameTB.Margin = new Padding(4, 3, 4, 3);
+            BuildingClassNameTB.BorderStyle = BorderStyle.FixedSingle;
             BuildingClassNameTB.Name = "BuildingClassNameTB";
             BuildingClassNameTB.Size = new Size(230, 23);
             BuildingClassNameTB.TabIndex = 1;
@@ -103,7 +103,7 @@
             // DoorIndexL
             //
             DoorIndexL.AutoSize = true;
-            DoorIndexL.ForeColor = Color.FromArgb(220, 220, 220);
+            DoorIndexL.ForeColor = Color.FromArgb(230, 230, 230);
             DoorIndexL.Location = new Point(11, 54);
             DoorIndexL.Margin = new Padding(4, 0, 4, 0);
             DoorIndexL.Name = "DoorIndexL";
@@ -113,12 +113,13 @@
             //
             // DoorIndexNUD
             //
-            DoorIndexNUD.BackColor = Color.FromArgb(60, 63, 65);
-            DoorIndexNUD.ForeColor = SystemColors.Control;
+            DoorIndexNUD.BackColor = Color.FromArgb(56, 56, 56);
+            DoorIndexNUD.ForeColor = Color.FromArgb(230, 230, 230);
             DoorIndexNUD.Location = new Point(190, 51);
             DoorIndexNUD.Margin = new Padding(4, 3, 4, 3);
             DoorIndexNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             DoorIndexNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
+            DoorIndexNUD.BorderStyle = BorderStyle.FixedSingle;
             DoorIndexNUD.Name = "DoorIndexNUD";
             DoorIndexNUD.Size = new Size(230, 23);
             DoorIndexNUD.TabIndex = 3;
@@ -128,7 +129,7 @@
             // AreaNameL
             //
             AreaNameL.AutoSize = true;
-            AreaNameL.ForeColor = Color.FromArgb(220, 220, 220);
+            AreaNameL.ForeColor = Color.FromArgb(230, 230, 230);
             AreaNameL.Location = new Point(11, 83);
             AreaNameL.Margin = new Padding(4, 0, 4, 0);
             AreaNameL.Name = "AreaNameL";
@@ -138,10 +139,11 @@
             //
             // AreaNameTB
             //
-            AreaNameTB.BackColor = Color.FromArgb(60, 63, 65);
-            AreaNameTB.ForeColor = SystemColors.Control;
+            AreaNameTB.BackColor = Color.FromArgb(56, 56, 56);
+            AreaNameTB.ForeColor = Color.FromArgb(230, 230, 230);
             AreaNameTB.Location = new Point(190, 80);
             AreaNameTB.Margin = new Padding(4, 3, 4, 3);
+            AreaNameTB.BorderStyle = BorderStyle.FixedSingle;
             AreaNameTB.Name = "AreaNameTB";
             AreaNameTB.Size = new Size(230, 23);
             AreaNameTB.TabIndex = 5;
@@ -150,7 +152,7 @@
             // KeycardClassNameL
             //
             KeycardClassNameL.AutoSize = true;
-            KeycardClassNameL.ForeColor = Color.FromArgb(220, 220, 220);
+            KeycardClassNameL.ForeColor = Color.FromArgb(230, 230, 230);
             KeycardClassNameL.Location = new Point(11, 112);
             KeycardClassNameL.Margin = new Padding(4, 0, 4, 0);
             KeycardClassNameL.Name = "KeycardClassNameL";
@@ -160,10 +162,9 @@
             //
             // KeycardClassNameComboBox
             //
-            KeycardClassNameComboBox.BackColor = Color.FromArgb(60, 63, 65);
+            KeycardClassNameComboBox.BackColor = Color.FromArgb(56, 56, 56);
             KeycardClassNameComboBox.DropDownStyle = ComboBoxStyle.DropDown;
-            KeycardClassNameComboBox.FlatStyle = FlatStyle.Flat;
-            KeycardClassNameComboBox.ForeColor = SystemColors.Control;
+            KeycardClassNameComboBox.ForeColor = Color.FromArgb(230, 230, 230);
             KeycardClassNameComboBox.FormattingEnabled = true;
             KeycardClassNameComboBox.Location = new Point(190, 109);
             KeycardClassNameComboBox.Margin = new Padding(4, 3, 4, 3);
@@ -175,7 +176,7 @@
             // AlarmSoundL
             //
             AlarmSoundL.AutoSize = true;
-            AlarmSoundL.ForeColor = Color.FromArgb(220, 220, 220);
+            AlarmSoundL.ForeColor = Color.FromArgb(230, 230, 230);
             AlarmSoundL.Location = new Point(11, 141);
             AlarmSoundL.Margin = new Padding(4, 0, 4, 0);
             AlarmSoundL.Name = "AlarmSoundL";
@@ -185,10 +186,11 @@
             //
             // AlarmSoundTB
             //
-            AlarmSoundTB.BackColor = Color.FromArgb(60, 63, 65);
-            AlarmSoundTB.ForeColor = SystemColors.Control;
+            AlarmSoundTB.BackColor = Color.FromArgb(56, 56, 56);
+            AlarmSoundTB.ForeColor = Color.FromArgb(230, 230, 230);
             AlarmSoundTB.Location = new Point(190, 138);
             AlarmSoundTB.Margin = new Padding(4, 3, 4, 3);
+            AlarmSoundTB.BorderStyle = BorderStyle.FixedSingle;
             AlarmSoundTB.Name = "AlarmSoundTB";
             AlarmSoundTB.Size = new Size(230, 23);
             AlarmSoundTB.TabIndex = 9;
@@ -197,7 +199,7 @@
             // AlarmMapwideL
             //
             AlarmMapwideL.AutoSize = true;
-            AlarmMapwideL.ForeColor = Color.FromArgb(220, 220, 220);
+            AlarmMapwideL.ForeColor = Color.FromArgb(230, 230, 230);
             AlarmMapwideL.Location = new Point(11, 170);
             AlarmMapwideL.Margin = new Padding(4, 0, 4, 0);
             AlarmMapwideL.Name = "AlarmMapwideL";
@@ -213,13 +215,12 @@
             AlarmMapwideCB.Name = "AlarmMapwideCB";
             AlarmMapwideCB.Size = new Size(15, 14);
             AlarmMapwideCB.TabIndex = 11;
-            AlarmMapwideCB.UseVisualStyleBackColor = true;
             AlarmMapwideCB.CheckedChanged += AlarmMapwideCB_CheckedChanged;
             //
             // SingleUseL
             //
             SingleUseL.AutoSize = true;
-            SingleUseL.ForeColor = Color.FromArgb(220, 220, 220);
+            SingleUseL.ForeColor = Color.FromArgb(230, 230, 230);
             SingleUseL.Location = new Point(11, 199);
             SingleUseL.Margin = new Padding(4, 0, 4, 0);
             SingleUseL.Name = "SingleUseL";
@@ -235,13 +236,12 @@
             SingleUseCB.Name = "SingleUseCB";
             SingleUseCB.Size = new Size(15, 14);
             SingleUseCB.TabIndex = 13;
-            SingleUseCB.UseVisualStyleBackColor = true;
             SingleUseCB.CheckedChanged += SingleUseCB_CheckedChanged;
             //
             // AutomaticCloseTimerL
             //
             AutomaticCloseTimerL.AutoSize = true;
-            AutomaticCloseTimerL.ForeColor = Color.FromArgb(220, 220, 220);
+            AutomaticCloseTimerL.ForeColor = Color.FromArgb(230, 230, 230);
             AutomaticCloseTimerL.Location = new Point(11, 228);
             AutomaticCloseTimerL.Margin = new Padding(4, 0, 4, 0);
             AutomaticCloseTimerL.Name = "AutomaticCloseTimerL";
@@ -251,12 +251,13 @@
             //
             // AutomaticCloseTimerNUD
             //
-            AutomaticCloseTimerNUD.BackColor = Color.FromArgb(60, 63, 65);
-            AutomaticCloseTimerNUD.ForeColor = SystemColors.Control;
+            AutomaticCloseTimerNUD.BackColor = Color.FromArgb(56, 56, 56);
+            AutomaticCloseTimerNUD.ForeColor = Color.FromArgb(230, 230, 230);
             AutomaticCloseTimerNUD.Location = new Point(190, 225);
             AutomaticCloseTimerNUD.Margin = new Padding(4, 3, 4, 3);
             AutomaticCloseTimerNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             AutomaticCloseTimerNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
+            AutomaticCloseTimerNUD.BorderStyle = BorderStyle.FixedSingle;
             AutomaticCloseTimerNUD.Name = "AutomaticCloseTimerNUD";
             AutomaticCloseTimerNUD.Size = new Size(230, 23);
             AutomaticCloseTimerNUD.TabIndex = 15;
@@ -267,9 +268,9 @@
             //
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "CapareKeyCardScanTargetControl";
             Size = new Size(435, 266);
             groupBox1.ResumeLayout(false);
@@ -281,22 +282,22 @@
 
         #endregion
 
-        private GroupBox groupBox1;
+        private Day2eEditor.DarkGroupBox groupBox1;
         private Label BuildingClassNameL;
         private TextBox BuildingClassNameTB;
         private Label DoorIndexL;
-        private NumericUpDown DoorIndexNUD;
+        private Day2eEditor.DarkNumericUpDown DoorIndexNUD;
         private Label AreaNameL;
         private TextBox AreaNameTB;
         private Label KeycardClassNameL;
-        private ComboBox KeycardClassNameComboBox;
+        private Day2eEditor.DarkComboBox KeycardClassNameComboBox;
         private Label AlarmSoundL;
         private TextBox AlarmSoundTB;
         private Label AlarmMapwideL;
-        private CheckBox AlarmMapwideCB;
+        private Day2eEditor.DarkCheckBox AlarmMapwideCB;
         private Label SingleUseL;
-        private CheckBox SingleUseCB;
+        private Day2eEditor.DarkCheckBox SingleUseCB;
         private Label AutomaticCloseTimerL;
-        private NumericUpDown AutomaticCloseTimerNUD;
+        private Day2eEditor.DarkNumericUpDown AutomaticCloseTimerNUD;
     }
 }

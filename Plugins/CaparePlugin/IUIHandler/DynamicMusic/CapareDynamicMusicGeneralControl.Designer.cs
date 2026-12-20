@@ -28,30 +28,30 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
             GlobalMinWaitTimeSecondsL = new Label();
-            GlobalMinWaitTimeSecondsNUD = new NumericUpDown();
+            GlobalMinWaitTimeSecondsNUD = new Day2eEditor.DarkNumericUpDown();
             GlobalMaxWaitTimeSecondsL = new Label();
-            GlobalMaxWaitTimeSecondsNUD = new NumericUpDown();
-            groupBox2 = new GroupBox();
+            GlobalMaxWaitTimeSecondsNUD = new Day2eEditor.DarkNumericUpDown();
+            groupBox2 = new Day2eEditor.DarkGroupBox();
             MenuMinWaitTimeSecondsL = new Label();
-            MenuMinWaitTimeSecondsNUD = new NumericUpDown();
+            MenuMinWaitTimeSecondsNUD = new Day2eEditor.DarkNumericUpDown();
             MenuMaxWaitTimeSecondsL = new Label();
-            MenuMaxWaitTimeSecondsNUD = new NumericUpDown();
-            groupBox3 = new GroupBox();
+            MenuMaxWaitTimeSecondsNUD = new Day2eEditor.DarkNumericUpDown();
+            groupBox3 = new Day2eEditor.DarkGroupBox();
             TimeMinWaitTimeSecondsL = new Label();
-            TimeMinWaitTimeSecondsNUD = new NumericUpDown();
+            TimeMinWaitTimeSecondsNUD = new Day2eEditor.DarkNumericUpDown();
             TimeMaxWaitTimeSecondsL = new Label();
-            TimeMaxWaitTimeSecondsNUD = new NumericUpDown();
+            TimeMaxWaitTimeSecondsNUD = new Day2eEditor.DarkNumericUpDown();
             UsedeafultTODTracksL = new Label();
-            UsedeafultTODTracksCB = new CheckBox();
-            groupBox4 = new GroupBox();
+            UsedeafultTODTracksCB = new Day2eEditor.DarkCheckBox();
+            groupBox4 = new Day2eEditor.DarkGroupBox();
             StaticMinWaitTimeSecondsL = new Label();
-            StaticMinWaitTimeSecondsNUD = new NumericUpDown();
+            StaticMinWaitTimeSecondsNUD = new Day2eEditor.DarkNumericUpDown();
             StaticMaxWaitTimeSecondsL = new Label();
-            StaticMaxWaitTimeSecondsNUD = new NumericUpDown();
+            StaticMaxWaitTimeSecondsNUD = new Day2eEditor.DarkNumericUpDown();
             StaticPreviousTrackFadeoutSecondsL = new Label();
-            StaticPreviousTrackFadeoutSecondsNUD = new NumericUpDown();
+            StaticPreviousTrackFadeoutSecondsNUD = new Day2eEditor.DarkNumericUpDown();
             groupBox1.SuspendLayout();
             groupBox2.SuspendLayout();
             groupBox3.SuspendLayout();
@@ -73,7 +73,6 @@
             groupBox1.Controls.Add(GlobalMinWaitTimeSecondsNUD);
             groupBox1.Controls.Add(GlobalMaxWaitTimeSecondsL);
             groupBox1.Controls.Add(GlobalMaxWaitTimeSecondsNUD);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
@@ -89,7 +88,6 @@
             groupBox2.Controls.Add(MenuMinWaitTimeSecondsNUD);
             groupBox2.Controls.Add(MenuMaxWaitTimeSecondsL);
             groupBox2.Controls.Add(MenuMaxWaitTimeSecondsNUD);
-            groupBox2.ForeColor = SystemColors.Control;
             groupBox2.Location = new Point(0, 92);
             groupBox2.Margin = new Padding(4, 3, 4, 3);
             groupBox2.Name = "groupBox2";
@@ -107,7 +105,6 @@
             groupBox3.Controls.Add(TimeMaxWaitTimeSecondsNUD);
             groupBox3.Controls.Add(UsedeafultTODTracksL);
             groupBox3.Controls.Add(UsedeafultTODTracksCB);
-            groupBox3.ForeColor = SystemColors.Control;
             groupBox3.Location = new Point(0, 184);
             groupBox3.Margin = new Padding(4, 3, 4, 3);
             groupBox3.Name = "groupBox3";
@@ -125,7 +122,6 @@
             groupBox4.Controls.Add(StaticMaxWaitTimeSecondsNUD);
             groupBox4.Controls.Add(StaticPreviousTrackFadeoutSecondsL);
             groupBox4.Controls.Add(StaticPreviousTrackFadeoutSecondsNUD);
-            groupBox4.ForeColor = SystemColors.Control;
             groupBox4.Location = new Point(0, 305);
             groupBox4.Margin = new Padding(4, 3, 4, 3);
             groupBox4.Name = "groupBox4";
@@ -138,7 +134,7 @@
             // GlobalMinWaitTimeSecondsL
             //
             GlobalMinWaitTimeSecondsL.AutoSize = true;
-            GlobalMinWaitTimeSecondsL.ForeColor = Color.FromArgb(220, 220, 220);
+            GlobalMinWaitTimeSecondsL.ForeColor = Color.FromArgb(230, 230, 230);
             GlobalMinWaitTimeSecondsL.Location = new Point(11, 25);
             GlobalMinWaitTimeSecondsL.Margin = new Padding(4, 0, 4, 0);
             GlobalMinWaitTimeSecondsL.Name = "GlobalMinWaitTimeSecondsL";
@@ -148,13 +144,14 @@
             //
             // GlobalMinWaitTimeSecondsNUD
             //
-            GlobalMinWaitTimeSecondsNUD.BackColor = Color.FromArgb(60, 63, 65);
+            GlobalMinWaitTimeSecondsNUD.BackColor = Color.FromArgb(56, 56, 56);
             GlobalMinWaitTimeSecondsNUD.DecimalPlaces = 2;
-            GlobalMinWaitTimeSecondsNUD.ForeColor = SystemColors.Control;
+            GlobalMinWaitTimeSecondsNUD.ForeColor = Color.FromArgb(230, 230, 230);
             GlobalMinWaitTimeSecondsNUD.Location = new Point(190, 22);
             GlobalMinWaitTimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             GlobalMinWaitTimeSecondsNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             GlobalMinWaitTimeSecondsNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
+            GlobalMinWaitTimeSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
             GlobalMinWaitTimeSecondsNUD.Name = "GlobalMinWaitTimeSecondsNUD";
             GlobalMinWaitTimeSecondsNUD.Size = new Size(230, 23);
             GlobalMinWaitTimeSecondsNUD.TabIndex = 1;
@@ -164,7 +161,7 @@
             // GlobalMaxWaitTimeSecondsL
             //
             GlobalMaxWaitTimeSecondsL.AutoSize = true;
-            GlobalMaxWaitTimeSecondsL.ForeColor = Color.FromArgb(220, 220, 220);
+            GlobalMaxWaitTimeSecondsL.ForeColor = Color.FromArgb(230, 230, 230);
             GlobalMaxWaitTimeSecondsL.Location = new Point(11, 54);
             GlobalMaxWaitTimeSecondsL.Margin = new Padding(4, 0, 4, 0);
             GlobalMaxWaitTimeSecondsL.Name = "GlobalMaxWaitTimeSecondsL";
@@ -174,13 +171,14 @@
             //
             // GlobalMaxWaitTimeSecondsNUD
             //
-            GlobalMaxWaitTimeSecondsNUD.BackColor = Color.FromArgb(60, 63, 65);
+            GlobalMaxWaitTimeSecondsNUD.BackColor = Color.FromArgb(56, 56, 56);
             GlobalMaxWaitTimeSecondsNUD.DecimalPlaces = 2;
-            GlobalMaxWaitTimeSecondsNUD.ForeColor = SystemColors.Control;
+            GlobalMaxWaitTimeSecondsNUD.ForeColor = Color.FromArgb(230, 230, 230);
             GlobalMaxWaitTimeSecondsNUD.Location = new Point(190, 51);
             GlobalMaxWaitTimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             GlobalMaxWaitTimeSecondsNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             GlobalMaxWaitTimeSecondsNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
+            GlobalMaxWaitTimeSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
             GlobalMaxWaitTimeSecondsNUD.Name = "GlobalMaxWaitTimeSecondsNUD";
             GlobalMaxWaitTimeSecondsNUD.Size = new Size(230, 23);
             GlobalMaxWaitTimeSecondsNUD.TabIndex = 3;
@@ -190,7 +188,7 @@
             // MenuMinWaitTimeSecondsL
             //
             MenuMinWaitTimeSecondsL.AutoSize = true;
-            MenuMinWaitTimeSecondsL.ForeColor = Color.FromArgb(220, 220, 220);
+            MenuMinWaitTimeSecondsL.ForeColor = Color.FromArgb(230, 230, 230);
             MenuMinWaitTimeSecondsL.Location = new Point(11, 25);
             MenuMinWaitTimeSecondsL.Margin = new Padding(4, 0, 4, 0);
             MenuMinWaitTimeSecondsL.Name = "MenuMinWaitTimeSecondsL";
@@ -200,13 +198,14 @@
             //
             // MenuMinWaitTimeSecondsNUD
             //
-            MenuMinWaitTimeSecondsNUD.BackColor = Color.FromArgb(60, 63, 65);
+            MenuMinWaitTimeSecondsNUD.BackColor = Color.FromArgb(56, 56, 56);
             MenuMinWaitTimeSecondsNUD.DecimalPlaces = 2;
-            MenuMinWaitTimeSecondsNUD.ForeColor = SystemColors.Control;
+            MenuMinWaitTimeSecondsNUD.ForeColor = Color.FromArgb(230, 230, 230);
             MenuMinWaitTimeSecondsNUD.Location = new Point(190, 22);
             MenuMinWaitTimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             MenuMinWaitTimeSecondsNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             MenuMinWaitTimeSecondsNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
+            MenuMinWaitTimeSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
             MenuMinWaitTimeSecondsNUD.Name = "MenuMinWaitTimeSecondsNUD";
             MenuMinWaitTimeSecondsNUD.Size = new Size(230, 23);
             MenuMinWaitTimeSecondsNUD.TabIndex = 6;
@@ -216,7 +215,7 @@
             // MenuMaxWaitTimeSecondsL
             //
             MenuMaxWaitTimeSecondsL.AutoSize = true;
-            MenuMaxWaitTimeSecondsL.ForeColor = Color.FromArgb(220, 220, 220);
+            MenuMaxWaitTimeSecondsL.ForeColor = Color.FromArgb(230, 230, 230);
             MenuMaxWaitTimeSecondsL.Location = new Point(11, 54);
             MenuMaxWaitTimeSecondsL.Margin = new Padding(4, 0, 4, 0);
             MenuMaxWaitTimeSecondsL.Name = "MenuMaxWaitTimeSecondsL";
@@ -226,13 +225,14 @@
             //
             // MenuMaxWaitTimeSecondsNUD
             //
-            MenuMaxWaitTimeSecondsNUD.BackColor = Color.FromArgb(60, 63, 65);
+            MenuMaxWaitTimeSecondsNUD.BackColor = Color.FromArgb(56, 56, 56);
             MenuMaxWaitTimeSecondsNUD.DecimalPlaces = 2;
-            MenuMaxWaitTimeSecondsNUD.ForeColor = SystemColors.Control;
+            MenuMaxWaitTimeSecondsNUD.ForeColor = Color.FromArgb(230, 230, 230);
             MenuMaxWaitTimeSecondsNUD.Location = new Point(190, 51);
             MenuMaxWaitTimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             MenuMaxWaitTimeSecondsNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             MenuMaxWaitTimeSecondsNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
+            MenuMaxWaitTimeSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
             MenuMaxWaitTimeSecondsNUD.Name = "MenuMaxWaitTimeSecondsNUD";
             MenuMaxWaitTimeSecondsNUD.Size = new Size(230, 23);
             MenuMaxWaitTimeSecondsNUD.TabIndex = 8;
@@ -242,7 +242,7 @@
             // TimeMinWaitTimeSecondsL
             //
             TimeMinWaitTimeSecondsL.AutoSize = true;
-            TimeMinWaitTimeSecondsL.ForeColor = Color.FromArgb(220, 220, 220);
+            TimeMinWaitTimeSecondsL.ForeColor = Color.FromArgb(230, 230, 230);
             TimeMinWaitTimeSecondsL.Location = new Point(11, 25);
             TimeMinWaitTimeSecondsL.Margin = new Padding(4, 0, 4, 0);
             TimeMinWaitTimeSecondsL.Name = "TimeMinWaitTimeSecondsL";
@@ -252,13 +252,14 @@
             //
             // TimeMinWaitTimeSecondsNUD
             //
-            TimeMinWaitTimeSecondsNUD.BackColor = Color.FromArgb(60, 63, 65);
+            TimeMinWaitTimeSecondsNUD.BackColor = Color.FromArgb(56, 56, 56);
             TimeMinWaitTimeSecondsNUD.DecimalPlaces = 2;
-            TimeMinWaitTimeSecondsNUD.ForeColor = SystemColors.Control;
+            TimeMinWaitTimeSecondsNUD.ForeColor = Color.FromArgb(230, 230, 230);
             TimeMinWaitTimeSecondsNUD.Location = new Point(190, 22);
             TimeMinWaitTimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             TimeMinWaitTimeSecondsNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             TimeMinWaitTimeSecondsNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
+            TimeMinWaitTimeSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
             TimeMinWaitTimeSecondsNUD.Name = "TimeMinWaitTimeSecondsNUD";
             TimeMinWaitTimeSecondsNUD.Size = new Size(230, 23);
             TimeMinWaitTimeSecondsNUD.TabIndex = 11;
@@ -268,7 +269,7 @@
             // TimeMaxWaitTimeSecondsL
             //
             TimeMaxWaitTimeSecondsL.AutoSize = true;
-            TimeMaxWaitTimeSecondsL.ForeColor = Color.FromArgb(220, 220, 220);
+            TimeMaxWaitTimeSecondsL.ForeColor = Color.FromArgb(230, 230, 230);
             TimeMaxWaitTimeSecondsL.Location = new Point(11, 54);
             TimeMaxWaitTimeSecondsL.Margin = new Padding(4, 0, 4, 0);
             TimeMaxWaitTimeSecondsL.Name = "TimeMaxWaitTimeSecondsL";
@@ -278,13 +279,14 @@
             //
             // TimeMaxWaitTimeSecondsNUD
             //
-            TimeMaxWaitTimeSecondsNUD.BackColor = Color.FromArgb(60, 63, 65);
+            TimeMaxWaitTimeSecondsNUD.BackColor = Color.FromArgb(56, 56, 56);
             TimeMaxWaitTimeSecondsNUD.DecimalPlaces = 2;
-            TimeMaxWaitTimeSecondsNUD.ForeColor = SystemColors.Control;
+            TimeMaxWaitTimeSecondsNUD.ForeColor = Color.FromArgb(230, 230, 230);
             TimeMaxWaitTimeSecondsNUD.Location = new Point(190, 51);
             TimeMaxWaitTimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             TimeMaxWaitTimeSecondsNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             TimeMaxWaitTimeSecondsNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
+            TimeMaxWaitTimeSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
             TimeMaxWaitTimeSecondsNUD.Name = "TimeMaxWaitTimeSecondsNUD";
             TimeMaxWaitTimeSecondsNUD.Size = new Size(230, 23);
             TimeMaxWaitTimeSecondsNUD.TabIndex = 13;
@@ -294,7 +296,7 @@
             // UsedeafultTODTracksL
             //
             UsedeafultTODTracksL.AutoSize = true;
-            UsedeafultTODTracksL.ForeColor = Color.FromArgb(220, 220, 220);
+            UsedeafultTODTracksL.ForeColor = Color.FromArgb(230, 230, 230);
             UsedeafultTODTracksL.Location = new Point(11, 83);
             UsedeafultTODTracksL.Margin = new Padding(4, 0, 4, 0);
             UsedeafultTODTracksL.Name = "UsedeafultTODTracksL";
@@ -310,13 +312,12 @@
             UsedeafultTODTracksCB.Name = "UsedeafultTODTracksCB";
             UsedeafultTODTracksCB.Size = new Size(15, 14);
             UsedeafultTODTracksCB.TabIndex = 15;
-            UsedeafultTODTracksCB.UseVisualStyleBackColor = true;
             UsedeafultTODTracksCB.CheckedChanged += UsedeafultTODTracksCB_CheckedChanged;
             //
             // StaticMinWaitTimeSecondsL
             //
             StaticMinWaitTimeSecondsL.AutoSize = true;
-            StaticMinWaitTimeSecondsL.ForeColor = Color.FromArgb(220, 220, 220);
+            StaticMinWaitTimeSecondsL.ForeColor = Color.FromArgb(230, 230, 230);
             StaticMinWaitTimeSecondsL.Location = new Point(11, 25);
             StaticMinWaitTimeSecondsL.Margin = new Padding(4, 0, 4, 0);
             StaticMinWaitTimeSecondsL.Name = "StaticMinWaitTimeSecondsL";
@@ -326,13 +327,14 @@
             //
             // StaticMinWaitTimeSecondsNUD
             //
-            StaticMinWaitTimeSecondsNUD.BackColor = Color.FromArgb(60, 63, 65);
+            StaticMinWaitTimeSecondsNUD.BackColor = Color.FromArgb(56, 56, 56);
             StaticMinWaitTimeSecondsNUD.DecimalPlaces = 2;
-            StaticMinWaitTimeSecondsNUD.ForeColor = SystemColors.Control;
+            StaticMinWaitTimeSecondsNUD.ForeColor = Color.FromArgb(230, 230, 230);
             StaticMinWaitTimeSecondsNUD.Location = new Point(190, 22);
             StaticMinWaitTimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             StaticMinWaitTimeSecondsNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             StaticMinWaitTimeSecondsNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
+            StaticMinWaitTimeSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
             StaticMinWaitTimeSecondsNUD.Name = "StaticMinWaitTimeSecondsNUD";
             StaticMinWaitTimeSecondsNUD.Size = new Size(230, 23);
             StaticMinWaitTimeSecondsNUD.TabIndex = 18;
@@ -342,7 +344,7 @@
             // StaticMaxWaitTimeSecondsL
             //
             StaticMaxWaitTimeSecondsL.AutoSize = true;
-            StaticMaxWaitTimeSecondsL.ForeColor = Color.FromArgb(220, 220, 220);
+            StaticMaxWaitTimeSecondsL.ForeColor = Color.FromArgb(230, 230, 230);
             StaticMaxWaitTimeSecondsL.Location = new Point(11, 54);
             StaticMaxWaitTimeSecondsL.Margin = new Padding(4, 0, 4, 0);
             StaticMaxWaitTimeSecondsL.Name = "StaticMaxWaitTimeSecondsL";
@@ -352,13 +354,14 @@
             //
             // StaticMaxWaitTimeSecondsNUD
             //
-            StaticMaxWaitTimeSecondsNUD.BackColor = Color.FromArgb(60, 63, 65);
+            StaticMaxWaitTimeSecondsNUD.BackColor = Color.FromArgb(56, 56, 56);
             StaticMaxWaitTimeSecondsNUD.DecimalPlaces = 2;
-            StaticMaxWaitTimeSecondsNUD.ForeColor = SystemColors.Control;
+            StaticMaxWaitTimeSecondsNUD.ForeColor = Color.FromArgb(230, 230, 230);
             StaticMaxWaitTimeSecondsNUD.Location = new Point(190, 51);
             StaticMaxWaitTimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             StaticMaxWaitTimeSecondsNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             StaticMaxWaitTimeSecondsNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
+            StaticMaxWaitTimeSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
             StaticMaxWaitTimeSecondsNUD.Name = "StaticMaxWaitTimeSecondsNUD";
             StaticMaxWaitTimeSecondsNUD.Size = new Size(230, 23);
             StaticMaxWaitTimeSecondsNUD.TabIndex = 20;
@@ -368,7 +371,7 @@
             // StaticPreviousTrackFadeoutSecondsL
             //
             StaticPreviousTrackFadeoutSecondsL.AutoSize = true;
-            StaticPreviousTrackFadeoutSecondsL.ForeColor = Color.FromArgb(220, 220, 220);
+            StaticPreviousTrackFadeoutSecondsL.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPreviousTrackFadeoutSecondsL.Location = new Point(11, 83);
             StaticPreviousTrackFadeoutSecondsL.Margin = new Padding(4, 0, 4, 0);
             StaticPreviousTrackFadeoutSecondsL.Name = "StaticPreviousTrackFadeoutSecondsL";
@@ -378,13 +381,14 @@
             //
             // StaticPreviousTrackFadeoutSecondsNUD
             //
-            StaticPreviousTrackFadeoutSecondsNUD.BackColor = Color.FromArgb(60, 63, 65);
+            StaticPreviousTrackFadeoutSecondsNUD.BackColor = Color.FromArgb(56, 56, 56);
             StaticPreviousTrackFadeoutSecondsNUD.DecimalPlaces = 2;
-            StaticPreviousTrackFadeoutSecondsNUD.ForeColor = SystemColors.Control;
+            StaticPreviousTrackFadeoutSecondsNUD.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPreviousTrackFadeoutSecondsNUD.Location = new Point(190, 80);
             StaticPreviousTrackFadeoutSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             StaticPreviousTrackFadeoutSecondsNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             StaticPreviousTrackFadeoutSecondsNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
+            StaticPreviousTrackFadeoutSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
             StaticPreviousTrackFadeoutSecondsNUD.Name = "StaticPreviousTrackFadeoutSecondsNUD";
             StaticPreviousTrackFadeoutSecondsNUD.Size = new Size(230, 23);
             StaticPreviousTrackFadeoutSecondsNUD.TabIndex = 22;
@@ -395,12 +399,12 @@
             //
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
             Controls.Add(groupBox2);
             Controls.Add(groupBox3);
             Controls.Add(groupBox4);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "CapareDynamicMusicGeneralControl";
             Size = new Size(435, 426);
             groupBox1.ResumeLayout(false);
@@ -425,29 +429,29 @@
 
         #endregion
 
-        private GroupBox groupBox1;
+        private Day2eEditor.DarkGroupBox groupBox1;
         private Label GlobalMinWaitTimeSecondsL;
-        private NumericUpDown GlobalMinWaitTimeSecondsNUD;
+        private Day2eEditor.DarkNumericUpDown GlobalMinWaitTimeSecondsNUD;
         private Label GlobalMaxWaitTimeSecondsL;
-        private NumericUpDown GlobalMaxWaitTimeSecondsNUD;
-        private GroupBox groupBox2;
+        private Day2eEditor.DarkNumericUpDown GlobalMaxWaitTimeSecondsNUD;
+        private Day2eEditor.DarkGroupBox groupBox2;
         private Label MenuMinWaitTimeSecondsL;
-        private NumericUpDown MenuMinWaitTimeSecondsNUD;
+        private Day2eEditor.DarkNumericUpDown MenuMinWaitTimeSecondsNUD;
         private Label MenuMaxWaitTimeSecondsL;
-        private NumericUpDown MenuMaxWaitTimeSecondsNUD;
-        private GroupBox groupBox3;
+        private Day2eEditor.DarkNumericUpDown MenuMaxWaitTimeSecondsNUD;
+        private Day2eEditor.DarkGroupBox groupBox3;
         private Label TimeMinWaitTimeSecondsL;
-        private NumericUpDown TimeMinWaitTimeSecondsNUD;
+        private Day2eEditor.DarkNumericUpDown TimeMinWaitTimeSecondsNUD;
         private Label TimeMaxWaitTimeSecondsL;
-        private NumericUpDown TimeMaxWaitTimeSecondsNUD;
+        private Day2eEditor.DarkNumericUpDown TimeMaxWaitTimeSecondsNUD;
         private Label UsedeafultTODTracksL;
-        private CheckBox UsedeafultTODTracksCB;
-        private GroupBox groupBox4;
+        private Day2eEditor.DarkCheckBox UsedeafultTODTracksCB;
+        private Day2eEditor.DarkGroupBox groupBox4;
         private Label StaticMinWaitTimeSecondsL;
-        private NumericUpDown StaticMinWaitTimeSecondsNUD;
+        private Day2eEditor.DarkNumericUpDown StaticMinWaitTimeSecondsNUD;
         private Label StaticMaxWaitTimeSecondsL;
-        private NumericUpDown StaticMaxWaitTimeSecondsNUD;
+        private Day2eEditor.DarkNumericUpDown StaticMaxWaitTimeSecondsNUD;
         private Label StaticPreviousTrackFadeoutSecondsL;
-        private NumericUpDown StaticPreviousTrackFadeoutSecondsNUD;
+        private Day2eEditor.DarkNumericUpDown StaticPreviousTrackFadeoutSecondsNUD;
     }
 }

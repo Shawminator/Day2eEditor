@@ -28,16 +28,16 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox5 = new GroupBox();
-            PreventItemAccessThroughObstructingItemsCB = new CheckBox();
+            groupBox5 = new Day2eEditor.DarkGroupBox();
+            PreventItemAccessThroughObstructingItemsCB = new Day2eEditor.DarkCheckBox();
             darkLabel129 = new Label();
-            FlagMenuModeComboBox = new ComboBox();
-            SimpleTerritoryCB = new CheckBox();
-            AllowBuildingWithoutATerritoryCB = new CheckBox();
-            CanBuildAnywhereCB = new CheckBox();
-            DismantleInsideTerritoryCB = new CheckBox();
-            DismantleOutsideTerritoryCB = new CheckBox();
-            AutomaticFlagOnCreationCB = new CheckBox();
+            FlagMenuModeComboBox = new Day2eEditor.DarkComboBox();
+            SimpleTerritoryCB = new Day2eEditor.DarkCheckBox();
+            AllowBuildingWithoutATerritoryCB = new Day2eEditor.DarkCheckBox();
+            CanBuildAnywhereCB = new Day2eEditor.DarkCheckBox();
+            DismantleInsideTerritoryCB = new Day2eEditor.DarkCheckBox();
+            DismantleOutsideTerritoryCB = new Day2eEditor.DarkCheckBox();
+            AutomaticFlagOnCreationCB = new Day2eEditor.DarkCheckBox();
             groupBox5.SuspendLayout();
             SuspendLayout();
             // 
@@ -52,7 +52,6 @@
             groupBox5.Controls.Add(DismantleInsideTerritoryCB);
             groupBox5.Controls.Add(DismantleOutsideTerritoryCB);
             groupBox5.Controls.Add(AutomaticFlagOnCreationCB);
-            groupBox5.ForeColor = SystemColors.Control;
             groupBox5.Location = new Point(0, 0);
             groupBox5.Margin = new Padding(4, 3, 4, 3);
             groupBox5.Name = "groupBox5";
@@ -65,7 +64,7 @@
             // PreventItemAccessThroughObstructingItemsCB
             // 
             PreventItemAccessThroughObstructingItemsCB.AutoSize = true;
-            PreventItemAccessThroughObstructingItemsCB.ForeColor = SystemColors.Control;
+            PreventItemAccessThroughObstructingItemsCB.ForeColor = Color.FromArgb(230, 230, 230);
             PreventItemAccessThroughObstructingItemsCB.Location = new Point(22, 226);
             PreventItemAccessThroughObstructingItemsCB.Margin = new Padding(4, 3, 4, 3);
             PreventItemAccessThroughObstructingItemsCB.Name = "PreventItemAccessThroughObstructingItemsCB";
@@ -73,13 +72,12 @@
             PreventItemAccessThroughObstructingItemsCB.TabIndex = 7;
             PreventItemAccessThroughObstructingItemsCB.Text = "Prevent Item Access Through Obstructing Items";
             PreventItemAccessThroughObstructingItemsCB.TextAlign = ContentAlignment.MiddleRight;
-            PreventItemAccessThroughObstructingItemsCB.UseVisualStyleBackColor = true;
             PreventItemAccessThroughObstructingItemsCB.CheckedChanged += PreventItemAccessThroughObstructingItemsCB_CheckedChanged;
             // 
             // darkLabel129
             // 
             darkLabel129.AutoSize = true;
-            darkLabel129.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel129.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel129.Location = new Point(19, 95);
             darkLabel129.Margin = new Padding(4, 0, 4, 0);
             darkLabel129.Name = "darkLabel129";
@@ -89,8 +87,8 @@
             // 
             // FlagMenuModeComboBox
             // 
-            FlagMenuModeComboBox.BackColor = Color.FromArgb(60, 63, 65);
-            FlagMenuModeComboBox.ForeColor = SystemColors.Control;
+            FlagMenuModeComboBox.BackColor = Color.FromArgb(56, 56, 56);
+            FlagMenuModeComboBox.ForeColor = Color.FromArgb(230, 230, 230);
             FlagMenuModeComboBox.FormattingEnabled = true;
             FlagMenuModeComboBox.Location = new Point(20, 113);
             FlagMenuModeComboBox.Margin = new Padding(4, 3, 4, 3);
@@ -102,7 +100,7 @@
             // SimpleTerritoryCB
             // 
             SimpleTerritoryCB.AutoSize = true;
-            SimpleTerritoryCB.ForeColor = SystemColors.Control;
+            SimpleTerritoryCB.ForeColor = Color.FromArgb(230, 230, 230);
             SimpleTerritoryCB.Location = new Point(22, 18);
             SimpleTerritoryCB.Margin = new Padding(4, 3, 4, 3);
             SimpleTerritoryCB.Name = "SimpleTerritoryCB";
@@ -110,13 +108,12 @@
             SimpleTerritoryCB.TabIndex = 0;
             SimpleTerritoryCB.Text = "Simple Territory";
             SimpleTerritoryCB.TextAlign = ContentAlignment.MiddleRight;
-            SimpleTerritoryCB.UseVisualStyleBackColor = true;
             SimpleTerritoryCB.CheckedChanged += SimpleTerritoryCB_CheckedChanged;
             // 
             // AllowBuildingWithoutATerritoryCB
             // 
             AllowBuildingWithoutATerritoryCB.AutoSize = true;
-            AllowBuildingWithoutATerritoryCB.ForeColor = SystemColors.Control;
+            AllowBuildingWithoutATerritoryCB.ForeColor = Color.FromArgb(230, 230, 230);
             AllowBuildingWithoutATerritoryCB.Location = new Point(22, 45);
             AllowBuildingWithoutATerritoryCB.Margin = new Padding(4, 3, 4, 3);
             AllowBuildingWithoutATerritoryCB.Name = "AllowBuildingWithoutATerritoryCB";
@@ -124,13 +121,12 @@
             AllowBuildingWithoutATerritoryCB.TabIndex = 1;
             AllowBuildingWithoutATerritoryCB.Text = "AllowBuilding Without A Territory";
             AllowBuildingWithoutATerritoryCB.TextAlign = ContentAlignment.MiddleRight;
-            AllowBuildingWithoutATerritoryCB.UseVisualStyleBackColor = true;
             AllowBuildingWithoutATerritoryCB.CheckedChanged += AllowBuildingWithoutATerritoryCB_CheckedChanged;
             // 
             // CanBuildAnywhereCB
             // 
             CanBuildAnywhereCB.AutoSize = true;
-            CanBuildAnywhereCB.ForeColor = SystemColors.Control;
+            CanBuildAnywhereCB.ForeColor = Color.FromArgb(230, 230, 230);
             CanBuildAnywhereCB.Location = new Point(22, 72);
             CanBuildAnywhereCB.Margin = new Padding(4, 3, 4, 3);
             CanBuildAnywhereCB.Name = "CanBuildAnywhereCB";
@@ -138,13 +134,12 @@
             CanBuildAnywhereCB.TabIndex = 2;
             CanBuildAnywhereCB.Text = "Can Build Anywhere";
             CanBuildAnywhereCB.TextAlign = ContentAlignment.MiddleRight;
-            CanBuildAnywhereCB.UseVisualStyleBackColor = true;
             CanBuildAnywhereCB.CheckedChanged += CanBuildAnywhereCB_CheckedChanged;
             // 
             // DismantleInsideTerritoryCB
             // 
             DismantleInsideTerritoryCB.AutoSize = true;
-            DismantleInsideTerritoryCB.ForeColor = SystemColors.Control;
+            DismantleInsideTerritoryCB.ForeColor = Color.FromArgb(230, 230, 230);
             DismantleInsideTerritoryCB.Location = new Point(22, 202);
             DismantleInsideTerritoryCB.Margin = new Padding(4, 3, 4, 3);
             DismantleInsideTerritoryCB.Name = "DismantleInsideTerritoryCB";
@@ -152,13 +147,12 @@
             DismantleInsideTerritoryCB.TabIndex = 6;
             DismantleInsideTerritoryCB.Text = "Dismantle Inside Territory";
             DismantleInsideTerritoryCB.TextAlign = ContentAlignment.MiddleRight;
-            DismantleInsideTerritoryCB.UseVisualStyleBackColor = true;
             DismantleInsideTerritoryCB.CheckedChanged += DismantleInsideTerritoryCB_CheckedChanged;
             // 
             // DismantleOutsideTerritoryCB
             // 
             DismantleOutsideTerritoryCB.AutoSize = true;
-            DismantleOutsideTerritoryCB.ForeColor = SystemColors.Control;
+            DismantleOutsideTerritoryCB.ForeColor = Color.FromArgb(230, 230, 230);
             DismantleOutsideTerritoryCB.Location = new Point(22, 175);
             DismantleOutsideTerritoryCB.Margin = new Padding(4, 3, 4, 3);
             DismantleOutsideTerritoryCB.Name = "DismantleOutsideTerritoryCB";
@@ -166,13 +160,12 @@
             DismantleOutsideTerritoryCB.TabIndex = 5;
             DismantleOutsideTerritoryCB.Text = "Dismantle Outside Territory";
             DismantleOutsideTerritoryCB.TextAlign = ContentAlignment.MiddleRight;
-            DismantleOutsideTerritoryCB.UseVisualStyleBackColor = true;
             DismantleOutsideTerritoryCB.CheckedChanged += DismantleOutsideTerritoryCB_CheckedChanged;
             // 
             // AutomaticFlagOnCreationCB
             // 
             AutomaticFlagOnCreationCB.AutoSize = true;
-            AutomaticFlagOnCreationCB.ForeColor = SystemColors.Control;
+            AutomaticFlagOnCreationCB.ForeColor = Color.FromArgb(230, 230, 230);
             AutomaticFlagOnCreationCB.Location = new Point(22, 149);
             AutomaticFlagOnCreationCB.Margin = new Padding(4, 3, 4, 3);
             AutomaticFlagOnCreationCB.Name = "AutomaticFlagOnCreationCB";
@@ -180,16 +173,15 @@
             AutomaticFlagOnCreationCB.TabIndex = 4;
             AutomaticFlagOnCreationCB.Text = "Automatic Flag On Creation";
             AutomaticFlagOnCreationCB.TextAlign = ContentAlignment.MiddleRight;
-            AutomaticFlagOnCreationCB.UseVisualStyleBackColor = true;
             AutomaticFlagOnCreationCB.CheckedChanged += AutomaticFlagOnCreationCB_CheckedChanged;
             // 
             // ExpansionBaseBuildingTerritoryControl
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox5);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionBaseBuildingTerritoryControl";
             Size = new Size(330, 256);
             groupBox5.ResumeLayout(false);
@@ -199,15 +191,15 @@
 
         #endregion
 
-        private GroupBox groupBox5;
-        private CheckBox PreventItemAccessThroughObstructingItemsCB;
+        private Day2eEditor.DarkGroupBox groupBox5;
+        private Day2eEditor.DarkCheckBox PreventItemAccessThroughObstructingItemsCB;
         private Label darkLabel129;
-        private ComboBox FlagMenuModeComboBox;
-        private CheckBox SimpleTerritoryCB;
-        private CheckBox AllowBuildingWithoutATerritoryCB;
-        private CheckBox CanBuildAnywhereCB;
-        private CheckBox DismantleInsideTerritoryCB;
-        private CheckBox DismantleOutsideTerritoryCB;
-        private CheckBox AutomaticFlagOnCreationCB;
+        private Day2eEditor.DarkComboBox FlagMenuModeComboBox;
+        private Day2eEditor.DarkCheckBox SimpleTerritoryCB;
+        private Day2eEditor.DarkCheckBox AllowBuildingWithoutATerritoryCB;
+        private Day2eEditor.DarkCheckBox CanBuildAnywhereCB;
+        private Day2eEditor.DarkCheckBox DismantleInsideTerritoryCB;
+        private Day2eEditor.DarkCheckBox DismantleOutsideTerritoryCB;
+        private Day2eEditor.DarkCheckBox AutomaticFlagOnCreationCB;
     }
 }

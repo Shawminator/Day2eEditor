@@ -28,11 +28,11 @@
         /// </summary>
         private void InitializeComponent()
         {
-            ObjectivesTresureHuntGB = new GroupBox();
+            ObjectivesTresureHuntGB = new Day2eEditor.DarkGroupBox();
             darkLabel64 = new Label();
             darkLabel65 = new Label();
-            ObjectivesAIPatrolMaxDistanceNUD = new NumericUpDown();
-            ObjectivesAIPatrolMinDistanceNUD = new NumericUpDown();
+            ObjectivesAIPatrolMaxDistanceNUD = new Day2eEditor.DarkNumericUpDown();
+            ObjectivesAIPatrolMinDistanceNUD = new Day2eEditor.DarkNumericUpDown();
             ObjectivesTresureHuntGB.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)ObjectivesAIPatrolMaxDistanceNUD).BeginInit();
             ((System.ComponentModel.ISupportInitialize)ObjectivesAIPatrolMinDistanceNUD).BeginInit();
@@ -44,7 +44,6 @@
             ObjectivesTresureHuntGB.Controls.Add(darkLabel65);
             ObjectivesTresureHuntGB.Controls.Add(ObjectivesAIPatrolMaxDistanceNUD);
             ObjectivesTresureHuntGB.Controls.Add(ObjectivesAIPatrolMinDistanceNUD);
-            ObjectivesTresureHuntGB.ForeColor = SystemColors.Control;
             ObjectivesTresureHuntGB.Location = new Point(0, 0);
             ObjectivesTresureHuntGB.Margin = new Padding(4, 3, 4, 3);
             ObjectivesTresureHuntGB.Name = "ObjectivesTresureHuntGB";
@@ -57,7 +56,7 @@
             // darkLabel64
             // 
             darkLabel64.AutoSize = true;
-            darkLabel64.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel64.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel64.Location = new Point(16, 55);
             darkLabel64.Margin = new Padding(4, 0, 4, 0);
             darkLabel64.Name = "darkLabel64";
@@ -68,7 +67,7 @@
             // darkLabel65
             // 
             darkLabel65.AutoSize = true;
-            darkLabel65.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel65.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel65.Location = new Point(16, 25);
             darkLabel65.Margin = new Padding(4, 0, 4, 0);
             darkLabel65.Name = "darkLabel65";
@@ -78,13 +77,14 @@
             // 
             // ObjectivesAIPatrolMaxDistanceNUD
             // 
-            ObjectivesAIPatrolMaxDistanceNUD.BackColor = Color.FromArgb(60, 63, 65);
+            ObjectivesAIPatrolMaxDistanceNUD.BackColor = Color.FromArgb(56, 56, 56);
             ObjectivesAIPatrolMaxDistanceNUD.DecimalPlaces = 2;
-            ObjectivesAIPatrolMaxDistanceNUD.ForeColor = SystemColors.Control;
+            ObjectivesAIPatrolMaxDistanceNUD.ForeColor = Color.FromArgb(230, 230, 230);
             ObjectivesAIPatrolMaxDistanceNUD.Location = new Point(174, 23);
             ObjectivesAIPatrolMaxDistanceNUD.Margin = new Padding(4, 3, 4, 3);
             ObjectivesAIPatrolMaxDistanceNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             ObjectivesAIPatrolMaxDistanceNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
+            ObjectivesAIPatrolMaxDistanceNUD.BorderStyle = BorderStyle.FixedSingle;
             ObjectivesAIPatrolMaxDistanceNUD.Name = "ObjectivesAIPatrolMaxDistanceNUD";
             ObjectivesAIPatrolMaxDistanceNUD.Size = new Size(124, 23);
             ObjectivesAIPatrolMaxDistanceNUD.TabIndex = 274;
@@ -93,13 +93,14 @@
             // 
             // ObjectivesAIPatrolMinDistanceNUD
             // 
-            ObjectivesAIPatrolMinDistanceNUD.BackColor = Color.FromArgb(60, 63, 65);
+            ObjectivesAIPatrolMinDistanceNUD.BackColor = Color.FromArgb(56, 56, 56);
             ObjectivesAIPatrolMinDistanceNUD.DecimalPlaces = 2;
-            ObjectivesAIPatrolMinDistanceNUD.ForeColor = SystemColors.Control;
+            ObjectivesAIPatrolMinDistanceNUD.ForeColor = Color.FromArgb(230, 230, 230);
             ObjectivesAIPatrolMinDistanceNUD.Location = new Point(174, 53);
             ObjectivesAIPatrolMinDistanceNUD.Margin = new Padding(4, 3, 4, 3);
             ObjectivesAIPatrolMinDistanceNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             ObjectivesAIPatrolMinDistanceNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
+            ObjectivesAIPatrolMinDistanceNUD.BorderStyle = BorderStyle.FixedSingle;
             ObjectivesAIPatrolMinDistanceNUD.Name = "ObjectivesAIPatrolMinDistanceNUD";
             ObjectivesAIPatrolMinDistanceNUD.Size = new Size(124, 23);
             ObjectivesAIPatrolMinDistanceNUD.TabIndex = 275;
@@ -110,9 +111,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(ObjectivesTresureHuntGB);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionQuestObjectiveAIPatrolConfigControl";
             Size = new Size(318, 87);
             ObjectivesTresureHuntGB.ResumeLayout(false);
@@ -124,10 +125,10 @@
 
         #endregion
 
-        private GroupBox ObjectivesTresureHuntGB;
+        private Day2eEditor.DarkGroupBox ObjectivesTresureHuntGB;
         private Label darkLabel64;
         private Label darkLabel65;
-        private NumericUpDown ObjectivesAIPatrolMaxDistanceNUD;
-        private NumericUpDown ObjectivesAIPatrolMinDistanceNUD;
+        private Day2eEditor.DarkNumericUpDown ObjectivesAIPatrolMaxDistanceNUD;
+        private Day2eEditor.DarkNumericUpDown ObjectivesAIPatrolMinDistanceNUD;
     }
 }

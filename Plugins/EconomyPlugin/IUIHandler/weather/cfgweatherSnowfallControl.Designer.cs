@@ -28,38 +28,38 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox89 = new GroupBox();
-            groupBox90 = new GroupBox();
+            groupBox89 = new Day2eEditor.DarkGroupBox();
+            groupBox90 = new Day2eEditor.DarkGroupBox();
             label5 = new Label();
-            STendNUD = new NumericUpDown();
-            STmaxNUD = new NumericUpDown();
-            STminNUD = new NumericUpDown();
+            STendNUD = new Day2eEditor.DarkNumericUpDown();
+            STmaxNUD = new Day2eEditor.DarkNumericUpDown();
+            STminNUD = new Day2eEditor.DarkNumericUpDown();
             label179 = new Label();
             label180 = new Label();
             label181 = new Label();
-            groupBox91 = new GroupBox();
+            groupBox91 = new Day2eEditor.DarkGroupBox();
             label4 = new Label();
-            SCLmaxNUD = new NumericUpDown();
-            SCLminNUD = new NumericUpDown();
+            SCLmaxNUD = new Day2eEditor.DarkNumericUpDown();
+            SCLminNUD = new Day2eEditor.DarkNumericUpDown();
             label182 = new Label();
             label183 = new Label();
-            groupBox92 = new GroupBox();
+            groupBox92 = new Day2eEditor.DarkGroupBox();
             label3 = new Label();
-            STLmaxNUD = new NumericUpDown();
-            STLminNUD = new NumericUpDown();
+            STLmaxNUD = new Day2eEditor.DarkNumericUpDown();
+            STLminNUD = new Day2eEditor.DarkNumericUpDown();
             label184 = new Label();
             label185 = new Label();
-            groupBox93 = new GroupBox();
+            groupBox93 = new Day2eEditor.DarkGroupBox();
             label2 = new Label();
-            SLmaxNUD = new NumericUpDown();
-            SLminNUD = new NumericUpDown();
+            SLmaxNUD = new Day2eEditor.DarkNumericUpDown();
+            SLminNUD = new Day2eEditor.DarkNumericUpDown();
             label186 = new Label();
             label187 = new Label();
-            groupBox94 = new GroupBox();
+            groupBox94 = new Day2eEditor.DarkGroupBox();
             label1 = new Label();
-            SCdurationNUD = new NumericUpDown();
-            SCtimeNUD = new NumericUpDown();
-            SCactualNUD = new NumericUpDown();
+            SCdurationNUD = new Day2eEditor.DarkNumericUpDown();
+            SCtimeNUD = new Day2eEditor.DarkNumericUpDown();
+            SCactualNUD = new Day2eEditor.DarkNumericUpDown();
             label188 = new Label();
             label189 = new Label();
             label190 = new Label();
@@ -90,7 +90,6 @@
             groupBox89.Controls.Add(groupBox92);
             groupBox89.Controls.Add(groupBox93);
             groupBox89.Controls.Add(groupBox94);
-            groupBox89.ForeColor = SystemColors.Control;
             groupBox89.Location = new Point(0, 0);
             groupBox89.Margin = new Padding(4, 3, 4, 3);
             groupBox89.Name = "groupBox89";
@@ -109,7 +108,6 @@
             groupBox90.Controls.Add(label179);
             groupBox90.Controls.Add(label180);
             groupBox90.Controls.Add(label181);
-            groupBox90.ForeColor = SystemColors.Control;
             groupBox90.Location = new Point(7, 434);
             groupBox90.Margin = new Padding(4, 3, 4, 3);
             groupBox90.Name = "groupBox90";
@@ -130,12 +128,13 @@
             // 
             // STendNUD
             // 
-            STendNUD.BackColor = Color.FromArgb(60, 63, 65);
-            STendNUD.ForeColor = SystemColors.Control;
+            STendNUD.BackColor = Color.FromArgb(56, 56, 56);
+            STendNUD.ForeColor = Color.FromArgb(230, 230, 230);
             STendNUD.Location = new Point(211, 59);
             STendNUD.Margin = new Padding(4, 3, 4, 3);
             STendNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             STendNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
+            STendNUD.BorderStyle = BorderStyle.FixedSingle;
             STendNUD.Name = "STendNUD";
             STendNUD.Size = new Size(91, 23);
             STendNUD.TabIndex = 73;
@@ -144,13 +143,14 @@
             // 
             // STmaxNUD
             // 
-            STmaxNUD.BackColor = Color.FromArgb(60, 63, 65);
+            STmaxNUD.BackColor = Color.FromArgb(56, 56, 56);
             STmaxNUD.DecimalPlaces = 2;
-            STmaxNUD.ForeColor = SystemColors.Control;
+            STmaxNUD.ForeColor = Color.FromArgb(230, 230, 230);
             STmaxNUD.Location = new Point(112, 59);
             STmaxNUD.Margin = new Padding(4, 3, 4, 3);
             STmaxNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             STmaxNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
+            STmaxNUD.BorderStyle = BorderStyle.FixedSingle;
             STmaxNUD.Name = "STmaxNUD";
             STmaxNUD.Size = new Size(91, 23);
             STmaxNUD.TabIndex = 72;
@@ -159,13 +159,14 @@
             // 
             // STminNUD
             // 
-            STminNUD.BackColor = Color.FromArgb(60, 63, 65);
+            STminNUD.BackColor = Color.FromArgb(56, 56, 56);
             STminNUD.DecimalPlaces = 2;
-            STminNUD.ForeColor = SystemColors.Control;
+            STminNUD.ForeColor = Color.FromArgb(230, 230, 230);
             STminNUD.Location = new Point(13, 59);
             STminNUD.Margin = new Padding(4, 3, 4, 3);
             STminNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             STminNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
+            STminNUD.BorderStyle = BorderStyle.FixedSingle;
             STminNUD.Name = "STminNUD";
             STminNUD.Size = new Size(91, 23);
             STminNUD.TabIndex = 71;
@@ -209,7 +210,6 @@
             groupBox91.Controls.Add(SCLminNUD);
             groupBox91.Controls.Add(label182);
             groupBox91.Controls.Add(label183);
-            groupBox91.ForeColor = SystemColors.Control;
             groupBox91.Location = new Point(7, 331);
             groupBox91.Margin = new Padding(4, 3, 4, 3);
             groupBox91.Name = "groupBox91";
@@ -230,14 +230,15 @@
             // 
             // SCLmaxNUD
             // 
-            SCLmaxNUD.BackColor = Color.FromArgb(60, 63, 65);
+            SCLmaxNUD.BackColor = Color.FromArgb(56, 56, 56);
             SCLmaxNUD.DecimalPlaces = 2;
-            SCLmaxNUD.ForeColor = SystemColors.Control;
+            SCLmaxNUD.ForeColor = Color.FromArgb(230, 230, 230);
             SCLmaxNUD.Increment = new decimal(new int[] { 1, 0, 0, 131072 });
             SCLmaxNUD.Location = new Point(112, 59);
             SCLmaxNUD.Margin = new Padding(4, 3, 4, 3);
             SCLmaxNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             SCLmaxNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
+            SCLmaxNUD.BorderStyle = BorderStyle.FixedSingle;
             SCLmaxNUD.Name = "SCLmaxNUD";
             SCLmaxNUD.Size = new Size(91, 23);
             SCLmaxNUD.TabIndex = 72;
@@ -246,14 +247,15 @@
             // 
             // SCLminNUD
             // 
-            SCLminNUD.BackColor = Color.FromArgb(60, 63, 65);
+            SCLminNUD.BackColor = Color.FromArgb(56, 56, 56);
             SCLminNUD.DecimalPlaces = 2;
-            SCLminNUD.ForeColor = SystemColors.Control;
+            SCLminNUD.ForeColor = Color.FromArgb(230, 230, 230);
             SCLminNUD.Increment = new decimal(new int[] { 1, 0, 0, 131072 });
             SCLminNUD.Location = new Point(13, 59);
             SCLminNUD.Margin = new Padding(4, 3, 4, 3);
             SCLminNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             SCLminNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
+            SCLminNUD.BorderStyle = BorderStyle.FixedSingle;
             SCLminNUD.Name = "SCLminNUD";
             SCLminNUD.Size = new Size(91, 23);
             SCLminNUD.TabIndex = 71;
@@ -287,7 +289,6 @@
             groupBox92.Controls.Add(STLminNUD);
             groupBox92.Controls.Add(label184);
             groupBox92.Controls.Add(label185);
-            groupBox92.ForeColor = SystemColors.Control;
             groupBox92.Location = new Point(7, 228);
             groupBox92.Margin = new Padding(4, 3, 4, 3);
             groupBox92.Name = "groupBox92";
@@ -308,12 +309,13 @@
             // 
             // STLmaxNUD
             // 
-            STLmaxNUD.BackColor = Color.FromArgb(60, 63, 65);
-            STLmaxNUD.ForeColor = SystemColors.Control;
+            STLmaxNUD.BackColor = Color.FromArgb(56, 56, 56);
+            STLmaxNUD.ForeColor = Color.FromArgb(230, 230, 230);
             STLmaxNUD.Location = new Point(112, 59);
             STLmaxNUD.Margin = new Padding(4, 3, 4, 3);
             STLmaxNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             STLmaxNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
+            STLmaxNUD.BorderStyle = BorderStyle.FixedSingle;
             STLmaxNUD.Name = "STLmaxNUD";
             STLmaxNUD.Size = new Size(91, 23);
             STLmaxNUD.TabIndex = 72;
@@ -322,12 +324,13 @@
             // 
             // STLminNUD
             // 
-            STLminNUD.BackColor = Color.FromArgb(60, 63, 65);
-            STLminNUD.ForeColor = SystemColors.Control;
+            STLminNUD.BackColor = Color.FromArgb(56, 56, 56);
+            STLminNUD.ForeColor = Color.FromArgb(230, 230, 230);
             STLminNUD.Location = new Point(13, 59);
             STLminNUD.Margin = new Padding(4, 3, 4, 3);
             STLminNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             STLminNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
+            STLminNUD.BorderStyle = BorderStyle.FixedSingle;
             STLminNUD.Name = "STLminNUD";
             STLminNUD.Size = new Size(91, 23);
             STLminNUD.TabIndex = 71;
@@ -361,7 +364,6 @@
             groupBox93.Controls.Add(SLminNUD);
             groupBox93.Controls.Add(label186);
             groupBox93.Controls.Add(label187);
-            groupBox93.ForeColor = SystemColors.Control;
             groupBox93.Location = new Point(7, 125);
             groupBox93.Margin = new Padding(4, 3, 4, 3);
             groupBox93.Name = "groupBox93";
@@ -382,14 +384,15 @@
             // 
             // SLmaxNUD
             // 
-            SLmaxNUD.BackColor = Color.FromArgb(60, 63, 65);
+            SLmaxNUD.BackColor = Color.FromArgb(56, 56, 56);
             SLmaxNUD.DecimalPlaces = 2;
-            SLmaxNUD.ForeColor = SystemColors.Control;
+            SLmaxNUD.ForeColor = Color.FromArgb(230, 230, 230);
             SLmaxNUD.Increment = new decimal(new int[] { 1, 0, 0, 131072 });
             SLmaxNUD.Location = new Point(112, 59);
             SLmaxNUD.Margin = new Padding(4, 3, 4, 3);
             SLmaxNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             SLmaxNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
+            SLmaxNUD.BorderStyle = BorderStyle.FixedSingle;
             SLmaxNUD.Name = "SLmaxNUD";
             SLmaxNUD.Size = new Size(91, 23);
             SLmaxNUD.TabIndex = 72;
@@ -398,14 +401,15 @@
             // 
             // SLminNUD
             // 
-            SLminNUD.BackColor = Color.FromArgb(60, 63, 65);
+            SLminNUD.BackColor = Color.FromArgb(56, 56, 56);
             SLminNUD.DecimalPlaces = 2;
-            SLminNUD.ForeColor = SystemColors.Control;
+            SLminNUD.ForeColor = Color.FromArgb(230, 230, 230);
             SLminNUD.Increment = new decimal(new int[] { 1, 0, 0, 131072 });
             SLminNUD.Location = new Point(13, 59);
             SLminNUD.Margin = new Padding(4, 3, 4, 3);
             SLminNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             SLminNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
+            SLminNUD.BorderStyle = BorderStyle.FixedSingle;
             SLminNUD.Name = "SLminNUD";
             SLminNUD.Size = new Size(91, 23);
             SLminNUD.TabIndex = 71;
@@ -441,7 +445,6 @@
             groupBox94.Controls.Add(label188);
             groupBox94.Controls.Add(label189);
             groupBox94.Controls.Add(label190);
-            groupBox94.ForeColor = SystemColors.Control;
             groupBox94.Location = new Point(7, 22);
             groupBox94.Margin = new Padding(4, 3, 4, 3);
             groupBox94.Name = "groupBox94";
@@ -462,12 +465,13 @@
             // 
             // SCdurationNUD
             // 
-            SCdurationNUD.BackColor = Color.FromArgb(60, 63, 65);
-            SCdurationNUD.ForeColor = SystemColors.Control;
+            SCdurationNUD.BackColor = Color.FromArgb(56, 56, 56);
+            SCdurationNUD.ForeColor = Color.FromArgb(230, 230, 230);
             SCdurationNUD.Location = new Point(211, 59);
             SCdurationNUD.Margin = new Padding(4, 3, 4, 3);
             SCdurationNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             SCdurationNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
+            SCdurationNUD.BorderStyle = BorderStyle.FixedSingle;
             SCdurationNUD.Name = "SCdurationNUD";
             SCdurationNUD.Size = new Size(91, 23);
             SCdurationNUD.TabIndex = 73;
@@ -476,12 +480,13 @@
             // 
             // SCtimeNUD
             // 
-            SCtimeNUD.BackColor = Color.FromArgb(60, 63, 65);
-            SCtimeNUD.ForeColor = SystemColors.Control;
+            SCtimeNUD.BackColor = Color.FromArgb(56, 56, 56);
+            SCtimeNUD.ForeColor = Color.FromArgb(230, 230, 230);
             SCtimeNUD.Location = new Point(112, 59);
             SCtimeNUD.Margin = new Padding(4, 3, 4, 3);
             SCtimeNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             SCtimeNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
+            SCtimeNUD.BorderStyle = BorderStyle.FixedSingle;
             SCtimeNUD.Name = "SCtimeNUD";
             SCtimeNUD.Size = new Size(91, 23);
             SCtimeNUD.TabIndex = 72;
@@ -490,13 +495,14 @@
             // 
             // SCactualNUD
             // 
-            SCactualNUD.BackColor = Color.FromArgb(60, 63, 65);
+            SCactualNUD.BackColor = Color.FromArgb(56, 56, 56);
             SCactualNUD.DecimalPlaces = 2;
-            SCactualNUD.ForeColor = SystemColors.Control;
+            SCactualNUD.ForeColor = Color.FromArgb(230, 230, 230);
             SCactualNUD.Location = new Point(13, 59);
             SCactualNUD.Margin = new Padding(4, 3, 4, 3);
             SCactualNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             SCactualNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
+            SCactualNUD.BorderStyle = BorderStyle.FixedSingle;
             SCactualNUD.Name = "SCactualNUD";
             SCactualNUD.Size = new Size(91, 23);
             SCactualNUD.TabIndex = 71;
@@ -537,9 +543,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox89);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "cfgweatherSnowfallControl";
             Size = new Size(1009, 551);
             groupBox89.ResumeLayout(false);
@@ -570,33 +576,33 @@
 
         #endregion
 
-        private GroupBox groupBox89;
-        private GroupBox groupBox90;
-        private NumericUpDown STendNUD;
-        private NumericUpDown STmaxNUD;
-        private NumericUpDown STminNUD;
+        private Day2eEditor.DarkGroupBox groupBox89;
+        private Day2eEditor.DarkGroupBox groupBox90;
+        private Day2eEditor.DarkNumericUpDown STendNUD;
+        private Day2eEditor.DarkNumericUpDown STmaxNUD;
+        private Day2eEditor.DarkNumericUpDown STminNUD;
         private Label label179;
         private Label label180;
         private Label label181;
-        private GroupBox groupBox91;
-        private NumericUpDown SCLmaxNUD;
-        private NumericUpDown SCLminNUD;
+        private Day2eEditor.DarkGroupBox groupBox91;
+        private Day2eEditor.DarkNumericUpDown SCLmaxNUD;
+        private Day2eEditor.DarkNumericUpDown SCLminNUD;
         private Label label182;
         private Label label183;
-        private GroupBox groupBox92;
-        private NumericUpDown STLmaxNUD;
-        private NumericUpDown STLminNUD;
+        private Day2eEditor.DarkGroupBox groupBox92;
+        private Day2eEditor.DarkNumericUpDown STLmaxNUD;
+        private Day2eEditor.DarkNumericUpDown STLminNUD;
         private Label label184;
         private Label label185;
-        private GroupBox groupBox93;
-        private NumericUpDown SLmaxNUD;
-        private NumericUpDown SLminNUD;
+        private Day2eEditor.DarkGroupBox groupBox93;
+        private Day2eEditor.DarkNumericUpDown SLmaxNUD;
+        private Day2eEditor.DarkNumericUpDown SLminNUD;
         private Label label186;
         private Label label187;
-        private GroupBox groupBox94;
-        private NumericUpDown SCdurationNUD;
-        private NumericUpDown SCtimeNUD;
-        private NumericUpDown SCactualNUD;
+        private Day2eEditor.DarkGroupBox groupBox94;
+        private Day2eEditor.DarkNumericUpDown SCdurationNUD;
+        private Day2eEditor.DarkNumericUpDown SCtimeNUD;
+        private Day2eEditor.DarkNumericUpDown SCactualNUD;
         private Label label188;
         private Label label189;
         private Label label190;

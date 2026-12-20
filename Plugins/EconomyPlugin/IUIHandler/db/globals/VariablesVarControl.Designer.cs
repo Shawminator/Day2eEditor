@@ -28,8 +28,8 @@
         /// </summary>
         private void InitializeComponent()
         {
-            globalsGB = new GroupBox();
-            variablesvarvalueNUD = new NumericUpDown();
+            globalsGB = new Day2eEditor.DarkGroupBox();
+            variablesvarvalueNUD = new Day2eEditor.DarkNumericUpDown();
             label63 = new Label();
             globalsGB.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)variablesvarvalueNUD).BeginInit();
@@ -39,7 +39,6 @@
             // 
             globalsGB.Controls.Add(variablesvarvalueNUD);
             globalsGB.Controls.Add(label63);
-            globalsGB.ForeColor = SystemColors.Control;
             globalsGB.Location = new Point(0, 0);
             globalsGB.Name = "globalsGB";
             globalsGB.Size = new Size(295, 59);
@@ -48,11 +47,12 @@
             // 
             // variablesvarvalueNUD
             // 
-            variablesvarvalueNUD.BackColor = Color.FromArgb(60, 63, 65);
-            variablesvarvalueNUD.ForeColor = SystemColors.Control;
+            variablesvarvalueNUD.BackColor = Color.FromArgb(56, 56, 56);
+            variablesvarvalueNUD.ForeColor = Color.FromArgb(230, 230, 230);
             variablesvarvalueNUD.Location = new Point(71, 22);
             variablesvarvalueNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             variablesvarvalueNUD.Minimum = new decimal(new int[] { 100000000, 0, 0, int.MinValue });
+            variablesvarvalueNUD.BorderStyle = BorderStyle.FixedSingle;
             variablesvarvalueNUD.Name = "variablesvarvalueNUD";
             variablesvarvalueNUD.Size = new Size(218, 23);
             variablesvarvalueNUD.TabIndex = 72;
@@ -62,7 +62,7 @@
             // label63
             // 
             label63.AutoSize = true;
-            label63.ForeColor = SystemColors.Control;
+            label63.ForeColor = Color.FromArgb(230, 230, 230);
             label63.Location = new Point(12, 24);
             label63.Name = "label63";
             label63.Size = new Size(35, 15);
@@ -73,9 +73,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(globalsGB);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "VariablesVarControl";
             Size = new Size(302, 66);
             globalsGB.ResumeLayout(false);
@@ -86,8 +86,8 @@
 
         #endregion
 
-        private GroupBox globalsGB;
-        private NumericUpDown variablesvarvalueNUD;
+        private Day2eEditor.DarkGroupBox globalsGB;
+        private Day2eEditor.DarkNumericUpDown variablesvarvalueNUD;
         private Label label63;
     }
 }

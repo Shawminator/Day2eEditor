@@ -28,21 +28,21 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox26 = new GroupBox();
-            CanRaidLocksOnWallsCB = new ComboBox();
+            groupBox26 = new Day2eEditor.DarkGroupBox();
+            CanRaidLocksOnWallsCB = new Day2eEditor.DarkComboBox();
             darkLabel295 = new Label();
-            CanRaidLocksOnTentsCB = new CheckBox();
-            CanRaidLocksOnFencesCB = new CheckBox();
+            CanRaidLocksOnTentsCB = new Day2eEditor.DarkCheckBox();
+            CanRaidLocksOnFencesCB = new Day2eEditor.DarkCheckBox();
             darkLabel72 = new Label();
-            LockRaidToolDamagePercentNUD = new NumericUpDown();
+            LockRaidToolDamagePercentNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel74 = new Label();
-            LockRaidToolCyclesNUD = new NumericUpDown();
+            LockRaidToolCyclesNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel76 = new Label();
-            LockOnTentRaidToolTimeSecondsNUD = new NumericUpDown();
+            LockOnTentRaidToolTimeSecondsNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel77 = new Label();
-            LockOnFenceRaidToolTimeSecondsNUD = new NumericUpDown();
+            LockOnFenceRaidToolTimeSecondsNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel78 = new Label();
-            LockOnWallRaidToolTimeSecondsNUD = new NumericUpDown();
+            LockOnWallRaidToolTimeSecondsNUD = new Day2eEditor.DarkNumericUpDown();
             label1 = new Label();
             label2 = new Label();
             groupBox26.SuspendLayout();
@@ -71,7 +71,6 @@
             groupBox26.Controls.Add(LockOnFenceRaidToolTimeSecondsNUD);
             groupBox26.Controls.Add(darkLabel78);
             groupBox26.Controls.Add(LockOnWallRaidToolTimeSecondsNUD);
-            groupBox26.ForeColor = SystemColors.Control;
             groupBox26.Location = new Point(0, 0);
             groupBox26.Margin = new Padding(4, 3, 4, 3);
             groupBox26.Name = "groupBox26";
@@ -86,6 +85,8 @@
             CanRaidLocksOnWallsCB.FormattingEnabled = true;
             CanRaidLocksOnWallsCB.Location = new Point(251, 22);
             CanRaidLocksOnWallsCB.Margin = new Padding(4, 3, 4, 3);
+            CanRaidLocksOnWallsCB.BackColor = Color.FromArgb(56, 56, 56);
+            CanRaidLocksOnWallsCB.ForeColor = Color.FromArgb(230, 230, 230);
             CanRaidLocksOnWallsCB.Name = "CanRaidLocksOnWallsCB";
             CanRaidLocksOnWallsCB.Size = new Size(269, 23);
             CanRaidLocksOnWallsCB.TabIndex = 1;
@@ -94,7 +95,7 @@
             // darkLabel295
             // 
             darkLabel295.AutoSize = true;
-            darkLabel295.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel295.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel295.Location = new Point(14, 25);
             darkLabel295.Margin = new Padding(4, 0, 4, 0);
             darkLabel295.Name = "darkLabel295";
@@ -105,33 +106,31 @@
             // CanRaidLocksOnTentsCB
             // 
             CanRaidLocksOnTentsCB.AutoSize = true;
-            CanRaidLocksOnTentsCB.ForeColor = SystemColors.Control;
+            CanRaidLocksOnTentsCB.ForeColor = Color.FromArgb(230, 230, 230);
             CanRaidLocksOnTentsCB.Location = new Point(251, 56);
             CanRaidLocksOnTentsCB.Margin = new Padding(4, 3, 4, 3);
             CanRaidLocksOnTentsCB.Name = "CanRaidLocksOnTentsCB";
             CanRaidLocksOnTentsCB.Size = new Size(15, 14);
             CanRaidLocksOnTentsCB.TabIndex = 2;
             CanRaidLocksOnTentsCB.TextAlign = ContentAlignment.MiddleRight;
-            CanRaidLocksOnTentsCB.UseVisualStyleBackColor = true;
             CanRaidLocksOnTentsCB.CheckedChanged += CanRaidLocksOnTentsCB_CheckedChanged;
             // 
             // CanRaidLocksOnFencesCB
             // 
             CanRaidLocksOnFencesCB.AutoSize = true;
-            CanRaidLocksOnFencesCB.ForeColor = SystemColors.Control;
+            CanRaidLocksOnFencesCB.ForeColor = Color.FromArgb(230, 230, 230);
             CanRaidLocksOnFencesCB.Location = new Point(251, 86);
             CanRaidLocksOnFencesCB.Margin = new Padding(4, 3, 4, 3);
             CanRaidLocksOnFencesCB.Name = "CanRaidLocksOnFencesCB";
             CanRaidLocksOnFencesCB.Size = new Size(15, 14);
             CanRaidLocksOnFencesCB.TabIndex = 3;
             CanRaidLocksOnFencesCB.TextAlign = ContentAlignment.MiddleRight;
-            CanRaidLocksOnFencesCB.UseVisualStyleBackColor = true;
             CanRaidLocksOnFencesCB.CheckedChanged += CanRaidLocksOnFencesCB_CheckedChanged;
             // 
             // darkLabel72
             // 
             darkLabel72.AutoSize = true;
-            darkLabel72.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel72.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel72.Location = new Point(14, 235);
             darkLabel72.Margin = new Padding(4, 0, 4, 0);
             darkLabel72.Name = "darkLabel72";
@@ -141,12 +140,13 @@
             // 
             // LockRaidToolDamagePercentNUD
             // 
-            LockRaidToolDamagePercentNUD.BackColor = Color.FromArgb(60, 63, 65);
+            LockRaidToolDamagePercentNUD.BackColor = Color.FromArgb(56, 56, 56);
             LockRaidToolDamagePercentNUD.DecimalPlaces = 1;
-            LockRaidToolDamagePercentNUD.ForeColor = SystemColors.Control;
+            LockRaidToolDamagePercentNUD.ForeColor = Color.FromArgb(230, 230, 230);
             LockRaidToolDamagePercentNUD.Location = new Point(251, 233);
             LockRaidToolDamagePercentNUD.Margin = new Padding(4, 3, 4, 3);
             LockRaidToolDamagePercentNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            LockRaidToolDamagePercentNUD.BorderStyle = BorderStyle.FixedSingle;
             LockRaidToolDamagePercentNUD.Name = "LockRaidToolDamagePercentNUD";
             LockRaidToolDamagePercentNUD.Size = new Size(83, 23);
             LockRaidToolDamagePercentNUD.TabIndex = 17;
@@ -156,7 +156,7 @@
             // darkLabel74
             // 
             darkLabel74.AutoSize = true;
-            darkLabel74.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel74.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel74.Location = new Point(14, 205);
             darkLabel74.Margin = new Padding(4, 0, 4, 0);
             darkLabel74.Name = "darkLabel74";
@@ -166,11 +166,12 @@
             // 
             // LockRaidToolCyclesNUD
             // 
-            LockRaidToolCyclesNUD.BackColor = Color.FromArgb(60, 63, 65);
-            LockRaidToolCyclesNUD.ForeColor = SystemColors.Control;
+            LockRaidToolCyclesNUD.BackColor = Color.FromArgb(56, 56, 56);
+            LockRaidToolCyclesNUD.ForeColor = Color.FromArgb(230, 230, 230);
             LockRaidToolCyclesNUD.Location = new Point(251, 203);
             LockRaidToolCyclesNUD.Margin = new Padding(4, 3, 4, 3);
             LockRaidToolCyclesNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            LockRaidToolCyclesNUD.BorderStyle = BorderStyle.FixedSingle;
             LockRaidToolCyclesNUD.Name = "LockRaidToolCyclesNUD";
             LockRaidToolCyclesNUD.Size = new Size(83, 23);
             LockRaidToolCyclesNUD.TabIndex = 15;
@@ -180,7 +181,7 @@
             // darkLabel76
             // 
             darkLabel76.AutoSize = true;
-            darkLabel76.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel76.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel76.Location = new Point(14, 175);
             darkLabel76.Margin = new Padding(4, 0, 4, 0);
             darkLabel76.Name = "darkLabel76";
@@ -190,11 +191,12 @@
             // 
             // LockOnTentRaidToolTimeSecondsNUD
             // 
-            LockOnTentRaidToolTimeSecondsNUD.BackColor = Color.FromArgb(60, 63, 65);
-            LockOnTentRaidToolTimeSecondsNUD.ForeColor = SystemColors.Control;
+            LockOnTentRaidToolTimeSecondsNUD.BackColor = Color.FromArgb(56, 56, 56);
+            LockOnTentRaidToolTimeSecondsNUD.ForeColor = Color.FromArgb(230, 230, 230);
             LockOnTentRaidToolTimeSecondsNUD.Location = new Point(251, 173);
             LockOnTentRaidToolTimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             LockOnTentRaidToolTimeSecondsNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            LockOnTentRaidToolTimeSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
             LockOnTentRaidToolTimeSecondsNUD.Name = "LockOnTentRaidToolTimeSecondsNUD";
             LockOnTentRaidToolTimeSecondsNUD.Size = new Size(83, 23);
             LockOnTentRaidToolTimeSecondsNUD.TabIndex = 13;
@@ -204,7 +206,7 @@
             // darkLabel77
             // 
             darkLabel77.AutoSize = true;
-            darkLabel77.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel77.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel77.Location = new Point(14, 145);
             darkLabel77.Margin = new Padding(4, 0, 4, 0);
             darkLabel77.Name = "darkLabel77";
@@ -214,11 +216,12 @@
             // 
             // LockOnFenceRaidToolTimeSecondsNUD
             // 
-            LockOnFenceRaidToolTimeSecondsNUD.BackColor = Color.FromArgb(60, 63, 65);
-            LockOnFenceRaidToolTimeSecondsNUD.ForeColor = SystemColors.Control;
+            LockOnFenceRaidToolTimeSecondsNUD.BackColor = Color.FromArgb(56, 56, 56);
+            LockOnFenceRaidToolTimeSecondsNUD.ForeColor = Color.FromArgb(230, 230, 230);
             LockOnFenceRaidToolTimeSecondsNUD.Location = new Point(251, 143);
             LockOnFenceRaidToolTimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             LockOnFenceRaidToolTimeSecondsNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            LockOnFenceRaidToolTimeSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
             LockOnFenceRaidToolTimeSecondsNUD.Name = "LockOnFenceRaidToolTimeSecondsNUD";
             LockOnFenceRaidToolTimeSecondsNUD.Size = new Size(83, 23);
             LockOnFenceRaidToolTimeSecondsNUD.TabIndex = 11;
@@ -228,7 +231,7 @@
             // darkLabel78
             // 
             darkLabel78.AutoSize = true;
-            darkLabel78.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel78.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel78.Location = new Point(14, 115);
             darkLabel78.Margin = new Padding(4, 0, 4, 0);
             darkLabel78.Name = "darkLabel78";
@@ -238,11 +241,12 @@
             // 
             // LockOnWallRaidToolTimeSecondsNUD
             // 
-            LockOnWallRaidToolTimeSecondsNUD.BackColor = Color.FromArgb(60, 63, 65);
-            LockOnWallRaidToolTimeSecondsNUD.ForeColor = SystemColors.Control;
+            LockOnWallRaidToolTimeSecondsNUD.BackColor = Color.FromArgb(56, 56, 56);
+            LockOnWallRaidToolTimeSecondsNUD.ForeColor = Color.FromArgb(230, 230, 230);
             LockOnWallRaidToolTimeSecondsNUD.Location = new Point(251, 113);
             LockOnWallRaidToolTimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             LockOnWallRaidToolTimeSecondsNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            LockOnWallRaidToolTimeSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
             LockOnWallRaidToolTimeSecondsNUD.Name = "LockOnWallRaidToolTimeSecondsNUD";
             LockOnWallRaidToolTimeSecondsNUD.Size = new Size(83, 23);
             LockOnWallRaidToolTimeSecondsNUD.TabIndex = 9;
@@ -252,7 +256,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.ForeColor = Color.FromArgb(220, 220, 220);
+            label1.ForeColor = Color.FromArgb(230, 230, 230);
             label1.Location = new Point(14, 85);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
@@ -263,7 +267,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.ForeColor = Color.FromArgb(220, 220, 220);
+            label2.ForeColor = Color.FromArgb(230, 230, 230);
             label2.Location = new Point(14, 55);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
@@ -275,9 +279,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox26);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionRaidSettingsLockControl";
             Size = new Size(531, 271);
             groupBox26.ResumeLayout(false);
@@ -292,22 +296,22 @@
 
         #endregion
 
-        private GroupBox groupBox26;
+        private Day2eEditor.DarkGroupBox groupBox26;
         private Label label2;
-        private ComboBox CanRaidLocksOnWallsCB;
+        private Day2eEditor.DarkComboBox CanRaidLocksOnWallsCB;
         private Label label1;
         private Label darkLabel295;
-        private CheckBox CanRaidLocksOnTentsCB;
+        private Day2eEditor.DarkCheckBox CanRaidLocksOnTentsCB;
         private Label darkLabel72;
-        private CheckBox CanRaidLocksOnFencesCB;
-        private NumericUpDown LockRaidToolDamagePercentNUD;
+        private Day2eEditor.DarkCheckBox CanRaidLocksOnFencesCB;
+        private Day2eEditor.DarkNumericUpDown LockRaidToolDamagePercentNUD;
         private Label darkLabel74;
-        private NumericUpDown LockRaidToolCyclesNUD;
+        private Day2eEditor.DarkNumericUpDown LockRaidToolCyclesNUD;
         private Label darkLabel76;
-        private NumericUpDown LockOnTentRaidToolTimeSecondsNUD;
+        private Day2eEditor.DarkNumericUpDown LockOnTentRaidToolTimeSecondsNUD;
         private Label darkLabel77;
-        private NumericUpDown LockOnFenceRaidToolTimeSecondsNUD;
+        private Day2eEditor.DarkNumericUpDown LockOnFenceRaidToolTimeSecondsNUD;
         private Label darkLabel78;
-        private NumericUpDown LockOnWallRaidToolTimeSecondsNUD;
+        private Day2eEditor.DarkNumericUpDown LockOnWallRaidToolTimeSecondsNUD;
     }
 }

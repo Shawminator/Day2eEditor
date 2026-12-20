@@ -24,15 +24,15 @@ namespace EconomyPlugin
             ListBox lb = sender as ListBox;
             e.DrawBackground();
             if (lb.Items.Count == 0) return;
-            Brush myBrush = Brushes.Black;
+            Brush myBrush = Brushes.White;
             if ((e.State & DrawItemState.Selected) == DrawItemState.Selected)
             {
-                e.Graphics.FillRectangle(Brushes.White, e.Bounds);
+                e.Graphics.FillRectangle(DarkTheme.SelectionBrush, e.Bounds);
             }
             else
             {
                 myBrush = Brushes.White;
-                e.Graphics.FillRectangle(new SolidBrush(Color.FromArgb(60, 63, 65)), e.Bounds);
+                e.Graphics.FillRectangle(new SolidBrush(((Control)sender).BackColor), e.Bounds);
             }
             e.Graphics.DrawString(lb.Items[e.Index].ToString(), e.Font, myBrush, e.Bounds);
             e.DrawFocusRectangle();
@@ -75,7 +75,7 @@ namespace EconomyPlugin
             MapgroupProtoGroupcontainerNameTB.Text = _data.name;
             MapgroupProtoGroupcontainerUseLootMaxNUD.Visible = MapgroupProtoGroupcontainerUseLootMaxCB.Checked = _data.lootmaxSpecified;
             MapgroupProtoGroupcontainerUseLootMaxNUD.Value = _data.lootmax;
-            label131.Text = "Number of Loot Points :- " + _data.point.Count();
+            label131.Text = "Number of Loot Points: " + _data.point.Count();
 
             MapgroupProtoGroupPopulatecategory();
             MapgroupProtoGroupPopulateTags();

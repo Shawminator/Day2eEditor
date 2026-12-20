@@ -28,30 +28,30 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox38 = new GroupBox();
-            groupBox42 = new GroupBox();
+            groupBox38 = new Day2eEditor.DarkGroupBox();
+            groupBox42 = new Day2eEditor.DarkGroupBox();
             label4 = new Label();
-            OCLmaxNUD = new NumericUpDown();
-            OCLminNUD = new NumericUpDown();
+            OCLmaxNUD = new Day2eEditor.DarkNumericUpDown();
+            OCLminNUD = new Day2eEditor.DarkNumericUpDown();
             label70 = new Label();
             label71 = new Label();
-            groupBox41 = new GroupBox();
+            groupBox41 = new Day2eEditor.DarkGroupBox();
             label3 = new Label();
-            OTLmaxNUD = new NumericUpDown();
-            OTLminNUD = new NumericUpDown();
+            OTLmaxNUD = new Day2eEditor.DarkNumericUpDown();
+            OTLminNUD = new Day2eEditor.DarkNumericUpDown();
             label66 = new Label();
             label69 = new Label();
-            groupBox40 = new GroupBox();
+            groupBox40 = new Day2eEditor.DarkGroupBox();
             label2 = new Label();
-            OLmaxNUD = new NumericUpDown();
-            OLminNUD = new NumericUpDown();
+            OLmaxNUD = new Day2eEditor.DarkNumericUpDown();
+            OLminNUD = new Day2eEditor.DarkNumericUpDown();
             label67 = new Label();
             label68 = new Label();
-            groupBox39 = new GroupBox();
+            groupBox39 = new Day2eEditor.DarkGroupBox();
             label1 = new Label();
-            OCdurationNUD = new NumericUpDown();
-            OCtimeNUD = new NumericUpDown();
-            OCactualNUD = new NumericUpDown();
+            OCdurationNUD = new Day2eEditor.DarkNumericUpDown();
+            OCtimeNUD = new Day2eEditor.DarkNumericUpDown();
+            OCactualNUD = new Day2eEditor.DarkNumericUpDown();
             label65 = new Label();
             label62 = new Label();
             label61 = new Label();
@@ -77,7 +77,6 @@
             groupBox38.Controls.Add(groupBox41);
             groupBox38.Controls.Add(groupBox40);
             groupBox38.Controls.Add(groupBox39);
-            groupBox38.ForeColor = SystemColors.Control;
             groupBox38.Location = new Point(0, 0);
             groupBox38.Margin = new Padding(4, 3, 4, 3);
             groupBox38.Name = "groupBox38";
@@ -94,7 +93,6 @@
             groupBox42.Controls.Add(OCLminNUD);
             groupBox42.Controls.Add(label70);
             groupBox42.Controls.Add(label71);
-            groupBox42.ForeColor = SystemColors.Control;
             groupBox42.Location = new Point(7, 331);
             groupBox42.Margin = new Padding(4, 3, 4, 3);
             groupBox42.Name = "groupBox42";
@@ -115,14 +113,15 @@
             // 
             // OCLmaxNUD
             // 
-            OCLmaxNUD.BackColor = Color.FromArgb(60, 63, 65);
+            OCLmaxNUD.BackColor = Color.FromArgb(56, 56, 56);
             OCLmaxNUD.DecimalPlaces = 2;
-            OCLmaxNUD.ForeColor = SystemColors.Control;
+            OCLmaxNUD.ForeColor = Color.FromArgb(230, 230, 230);
             OCLmaxNUD.Increment = new decimal(new int[] { 1, 0, 0, 131072 });
             OCLmaxNUD.Location = new Point(112, 59);
             OCLmaxNUD.Margin = new Padding(4, 3, 4, 3);
             OCLmaxNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             OCLmaxNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
+            OCLmaxNUD.BorderStyle = BorderStyle.FixedSingle;
             OCLmaxNUD.Name = "OCLmaxNUD";
             OCLmaxNUD.Size = new Size(91, 23);
             OCLmaxNUD.TabIndex = 72;
@@ -131,14 +130,15 @@
             // 
             // OCLminNUD
             // 
-            OCLminNUD.BackColor = Color.FromArgb(60, 63, 65);
+            OCLminNUD.BackColor = Color.FromArgb(56, 56, 56);
             OCLminNUD.DecimalPlaces = 2;
-            OCLminNUD.ForeColor = SystemColors.Control;
+            OCLminNUD.ForeColor = Color.FromArgb(230, 230, 230);
             OCLminNUD.Increment = new decimal(new int[] { 1, 0, 0, 131072 });
             OCLminNUD.Location = new Point(13, 59);
             OCLminNUD.Margin = new Padding(4, 3, 4, 3);
             OCLminNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             OCLminNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
+            OCLminNUD.BorderStyle = BorderStyle.FixedSingle;
             OCLminNUD.Name = "OCLminNUD";
             OCLminNUD.Size = new Size(91, 23);
             OCLminNUD.TabIndex = 71;
@@ -172,7 +172,6 @@
             groupBox41.Controls.Add(OTLminNUD);
             groupBox41.Controls.Add(label66);
             groupBox41.Controls.Add(label69);
-            groupBox41.ForeColor = SystemColors.Control;
             groupBox41.Location = new Point(7, 228);
             groupBox41.Margin = new Padding(4, 3, 4, 3);
             groupBox41.Name = "groupBox41";
@@ -193,12 +192,13 @@
             // 
             // OTLmaxNUD
             // 
-            OTLmaxNUD.BackColor = Color.FromArgb(60, 63, 65);
-            OTLmaxNUD.ForeColor = SystemColors.Control;
+            OTLmaxNUD.BackColor = Color.FromArgb(56, 56, 56);
+            OTLmaxNUD.ForeColor = Color.FromArgb(230, 230, 230);
             OTLmaxNUD.Location = new Point(112, 59);
             OTLmaxNUD.Margin = new Padding(4, 3, 4, 3);
             OTLmaxNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             OTLmaxNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
+            OTLmaxNUD.BorderStyle = BorderStyle.FixedSingle;
             OTLmaxNUD.Name = "OTLmaxNUD";
             OTLmaxNUD.Size = new Size(91, 23);
             OTLmaxNUD.TabIndex = 72;
@@ -207,12 +207,13 @@
             // 
             // OTLminNUD
             // 
-            OTLminNUD.BackColor = Color.FromArgb(60, 63, 65);
-            OTLminNUD.ForeColor = SystemColors.Control;
+            OTLminNUD.BackColor = Color.FromArgb(56, 56, 56);
+            OTLminNUD.ForeColor = Color.FromArgb(230, 230, 230);
             OTLminNUD.Location = new Point(13, 59);
             OTLminNUD.Margin = new Padding(4, 3, 4, 3);
             OTLminNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             OTLminNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
+            OTLminNUD.BorderStyle = BorderStyle.FixedSingle;
             OTLminNUD.Name = "OTLminNUD";
             OTLminNUD.Size = new Size(91, 23);
             OTLminNUD.TabIndex = 71;
@@ -246,7 +247,6 @@
             groupBox40.Controls.Add(OLminNUD);
             groupBox40.Controls.Add(label67);
             groupBox40.Controls.Add(label68);
-            groupBox40.ForeColor = SystemColors.Control;
             groupBox40.Location = new Point(7, 125);
             groupBox40.Margin = new Padding(4, 3, 4, 3);
             groupBox40.Name = "groupBox40";
@@ -267,14 +267,15 @@
             // 
             // OLmaxNUD
             // 
-            OLmaxNUD.BackColor = Color.FromArgb(60, 63, 65);
+            OLmaxNUD.BackColor = Color.FromArgb(56, 56, 56);
             OLmaxNUD.DecimalPlaces = 2;
-            OLmaxNUD.ForeColor = SystemColors.Control;
+            OLmaxNUD.ForeColor = Color.FromArgb(230, 230, 230);
             OLmaxNUD.Increment = new decimal(new int[] { 1, 0, 0, 65536 });
             OLmaxNUD.Location = new Point(112, 59);
             OLmaxNUD.Margin = new Padding(4, 3, 4, 3);
             OLmaxNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             OLmaxNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
+            OLmaxNUD.BorderStyle = BorderStyle.FixedSingle;
             OLmaxNUD.Name = "OLmaxNUD";
             OLmaxNUD.Size = new Size(91, 23);
             OLmaxNUD.TabIndex = 72;
@@ -283,14 +284,15 @@
             // 
             // OLminNUD
             // 
-            OLminNUD.BackColor = Color.FromArgb(60, 63, 65);
+            OLminNUD.BackColor = Color.FromArgb(56, 56, 56);
             OLminNUD.DecimalPlaces = 2;
-            OLminNUD.ForeColor = SystemColors.Control;
+            OLminNUD.ForeColor = Color.FromArgb(230, 230, 230);
             OLminNUD.Increment = new decimal(new int[] { 1, 0, 0, 65536 });
             OLminNUD.Location = new Point(13, 59);
             OLminNUD.Margin = new Padding(4, 3, 4, 3);
             OLminNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             OLminNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
+            OLminNUD.BorderStyle = BorderStyle.FixedSingle;
             OLminNUD.Name = "OLminNUD";
             OLminNUD.Size = new Size(91, 23);
             OLminNUD.TabIndex = 71;
@@ -326,7 +328,6 @@
             groupBox39.Controls.Add(label65);
             groupBox39.Controls.Add(label62);
             groupBox39.Controls.Add(label61);
-            groupBox39.ForeColor = SystemColors.Control;
             groupBox39.Location = new Point(7, 22);
             groupBox39.Margin = new Padding(4, 3, 4, 3);
             groupBox39.Name = "groupBox39";
@@ -347,12 +348,13 @@
             // 
             // OCdurationNUD
             // 
-            OCdurationNUD.BackColor = Color.FromArgb(60, 63, 65);
-            OCdurationNUD.ForeColor = SystemColors.Control;
+            OCdurationNUD.BackColor = Color.FromArgb(56, 56, 56);
+            OCdurationNUD.ForeColor = Color.FromArgb(230, 230, 230);
             OCdurationNUD.Location = new Point(211, 59);
             OCdurationNUD.Margin = new Padding(4, 3, 4, 3);
             OCdurationNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             OCdurationNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
+            OCdurationNUD.BorderStyle = BorderStyle.FixedSingle;
             OCdurationNUD.Name = "OCdurationNUD";
             OCdurationNUD.Size = new Size(91, 23);
             OCdurationNUD.TabIndex = 73;
@@ -361,12 +363,13 @@
             // 
             // OCtimeNUD
             // 
-            OCtimeNUD.BackColor = Color.FromArgb(60, 63, 65);
-            OCtimeNUD.ForeColor = SystemColors.Control;
+            OCtimeNUD.BackColor = Color.FromArgb(56, 56, 56);
+            OCtimeNUD.ForeColor = Color.FromArgb(230, 230, 230);
             OCtimeNUD.Location = new Point(112, 59);
             OCtimeNUD.Margin = new Padding(4, 3, 4, 3);
             OCtimeNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             OCtimeNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
+            OCtimeNUD.BorderStyle = BorderStyle.FixedSingle;
             OCtimeNUD.Name = "OCtimeNUD";
             OCtimeNUD.Size = new Size(91, 23);
             OCtimeNUD.TabIndex = 72;
@@ -375,13 +378,14 @@
             // 
             // OCactualNUD
             // 
-            OCactualNUD.BackColor = Color.FromArgb(60, 63, 65);
+            OCactualNUD.BackColor = Color.FromArgb(56, 56, 56);
             OCactualNUD.DecimalPlaces = 2;
-            OCactualNUD.ForeColor = SystemColors.Control;
+            OCactualNUD.ForeColor = Color.FromArgb(230, 230, 230);
             OCactualNUD.Location = new Point(13, 59);
             OCactualNUD.Margin = new Padding(4, 3, 4, 3);
             OCactualNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             OCactualNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
+            OCactualNUD.BorderStyle = BorderStyle.FixedSingle;
             OCactualNUD.Name = "OCactualNUD";
             OCactualNUD.Size = new Size(91, 23);
             OCactualNUD.TabIndex = 71;
@@ -422,9 +426,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox38);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "cfgweatherOvercastControl";
             Size = new Size(526, 448);
             groupBox38.ResumeLayout(false);
@@ -450,26 +454,26 @@
 
         #endregion
 
-        private GroupBox groupBox38;
-        private GroupBox groupBox42;
-        private NumericUpDown OCLmaxNUD;
-        private NumericUpDown OCLminNUD;
+        private Day2eEditor.DarkGroupBox groupBox38;
+        private Day2eEditor.DarkGroupBox groupBox42;
+        private Day2eEditor.DarkNumericUpDown OCLmaxNUD;
+        private Day2eEditor.DarkNumericUpDown OCLminNUD;
         private Label label70;
         private Label label71;
-        private GroupBox groupBox41;
-        private NumericUpDown OTLmaxNUD;
-        private NumericUpDown OTLminNUD;
+        private Day2eEditor.DarkGroupBox groupBox41;
+        private Day2eEditor.DarkNumericUpDown OTLmaxNUD;
+        private Day2eEditor.DarkNumericUpDown OTLminNUD;
         private Label label66;
         private Label label69;
-        private GroupBox groupBox40;
-        private NumericUpDown OLmaxNUD;
-        private NumericUpDown OLminNUD;
+        private Day2eEditor.DarkGroupBox groupBox40;
+        private Day2eEditor.DarkNumericUpDown OLmaxNUD;
+        private Day2eEditor.DarkNumericUpDown OLminNUD;
         private Label label67;
         private Label label68;
-        private GroupBox groupBox39;
-        private NumericUpDown OCdurationNUD;
-        private NumericUpDown OCtimeNUD;
-        private NumericUpDown OCactualNUD;
+        private Day2eEditor.DarkGroupBox groupBox39;
+        private Day2eEditor.DarkNumericUpDown OCdurationNUD;
+        private Day2eEditor.DarkNumericUpDown OCtimeNUD;
+        private Day2eEditor.DarkNumericUpDown OCactualNUD;
         private Label label65;
         private Label label62;
         private Label label61;

@@ -28,20 +28,20 @@
         /// </summary>
         private void InitializeComponent()
         {
-            ObjectivesAIVIPGB = new GroupBox();
-            ObjectivesAIVIPNPCNPCClassnameCB = new ComboBox();
+            ObjectivesAIVIPGB = new Day2eEditor.DarkGroupBox();
+            ObjectivesAIVIPNPCNPCClassnameCB = new Day2eEditor.DarkComboBox();
             label2 = new Label();
             label1 = new Label();
             ObjectivesAIVIPNPCNameTB = new TextBox();
             darkLabel191 = new Label();
             darkLabel160 = new Label();
-            QuestObjectivesAIVIPCanLootAICB = new CheckBox();
-            QuestObjectivesAIVIPShowDistanceCB = new CheckBox();
+            QuestObjectivesAIVIPCanLootAICB = new Day2eEditor.DarkCheckBox();
+            QuestObjectivesAIVIPShowDistanceCB = new Day2eEditor.DarkCheckBox();
             darkLabel108 = new Label();
-            ObjectivesAIVIPMaxDistanceNUD = new NumericUpDown();
+            ObjectivesAIVIPMaxDistanceNUD = new Day2eEditor.DarkNumericUpDown();
             ObjectivesAIVIPMarkerNameTB = new TextBox();
             darkLabel103 = new Label();
-            ObjectivesAIVIPNPCLoadoutFileCB = new ComboBox();
+            ObjectivesAIVIPNPCLoadoutFileCB = new Day2eEditor.DarkComboBox();
             darkLabel98 = new Label();
             ObjectivesAIVIPGB.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)ObjectivesAIVIPMaxDistanceNUD).BeginInit();
@@ -63,7 +63,6 @@
             ObjectivesAIVIPGB.Controls.Add(darkLabel103);
             ObjectivesAIVIPGB.Controls.Add(ObjectivesAIVIPNPCLoadoutFileCB);
             ObjectivesAIVIPGB.Controls.Add(darkLabel98);
-            ObjectivesAIVIPGB.ForeColor = SystemColors.Control;
             ObjectivesAIVIPGB.Location = new Point(0, 0);
             ObjectivesAIVIPGB.Margin = new Padding(4, 3, 4, 3);
             ObjectivesAIVIPGB.Name = "ObjectivesAIVIPGB";
@@ -75,8 +74,8 @@
             // 
             // ObjectivesAIVIPNPCNPCClassnameCB
             // 
-            ObjectivesAIVIPNPCNPCClassnameCB.BackColor = Color.FromArgb(60, 63, 65);
-            ObjectivesAIVIPNPCNPCClassnameCB.ForeColor = SystemColors.Control;
+            ObjectivesAIVIPNPCNPCClassnameCB.BackColor = Color.FromArgb(56, 56, 56);
+            ObjectivesAIVIPNPCNPCClassnameCB.ForeColor = Color.FromArgb(230, 230, 230);
             ObjectivesAIVIPNPCNPCClassnameCB.FormattingEnabled = true;
             ObjectivesAIVIPNPCNPCClassnameCB.Location = new Point(135, 112);
             ObjectivesAIVIPNPCNPCClassnameCB.Margin = new Padding(4, 3, 4, 3);
@@ -88,7 +87,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.ForeColor = Color.FromArgb(220, 220, 220);
+            label2.ForeColor = Color.FromArgb(230, 230, 230);
             label2.Location = new Point(15, 205);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
@@ -99,7 +98,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.ForeColor = Color.FromArgb(220, 220, 220);
+            label1.ForeColor = Color.FromArgb(230, 230, 230);
             label1.Location = new Point(15, 175);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
@@ -109,10 +108,11 @@
             // 
             // ObjectivesAIVIPNPCNameTB
             // 
-            ObjectivesAIVIPNPCNameTB.BackColor = Color.FromArgb(60, 63, 65);
-            ObjectivesAIVIPNPCNameTB.ForeColor = SystemColors.Control;
+            ObjectivesAIVIPNPCNameTB.BackColor = Color.FromArgb(56, 56, 56);
+            ObjectivesAIVIPNPCNameTB.ForeColor = Color.FromArgb(230, 230, 230);
             ObjectivesAIVIPNPCNameTB.Location = new Point(135, 52);
             ObjectivesAIVIPNPCNameTB.Margin = new Padding(4, 3, 4, 3);
+            ObjectivesAIVIPNPCNameTB.BorderStyle = BorderStyle.FixedSingle;
             ObjectivesAIVIPNPCNameTB.Name = "ObjectivesAIVIPNPCNameTB";
             ObjectivesAIVIPNPCNameTB.Size = new Size(257, 23);
             ObjectivesAIVIPNPCNameTB.TabIndex = 340;
@@ -121,7 +121,7 @@
             // darkLabel191
             // 
             darkLabel191.AutoSize = true;
-            darkLabel191.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel191.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel191.Location = new Point(15, 55);
             darkLabel191.Margin = new Padding(4, 0, 4, 0);
             darkLabel191.Name = "darkLabel191";
@@ -132,7 +132,7 @@
             // darkLabel160
             // 
             darkLabel160.AutoSize = true;
-            darkLabel160.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel160.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel160.Location = new Point(15, 115);
             darkLabel160.Margin = new Padding(4, 0, 4, 0);
             darkLabel160.Name = "darkLabel160";
@@ -143,31 +143,29 @@
             // QuestObjectivesAIVIPCanLootAICB
             // 
             QuestObjectivesAIVIPCanLootAICB.AutoSize = true;
-            QuestObjectivesAIVIPCanLootAICB.ForeColor = SystemColors.Control;
+            QuestObjectivesAIVIPCanLootAICB.ForeColor = Color.FromArgb(230, 230, 230);
             QuestObjectivesAIVIPCanLootAICB.Location = new Point(135, 204);
             QuestObjectivesAIVIPCanLootAICB.Margin = new Padding(4, 3, 4, 3);
             QuestObjectivesAIVIPCanLootAICB.Name = "QuestObjectivesAIVIPCanLootAICB";
             QuestObjectivesAIVIPCanLootAICB.Size = new Size(15, 14);
             QuestObjectivesAIVIPCanLootAICB.TabIndex = 336;
-            QuestObjectivesAIVIPCanLootAICB.UseVisualStyleBackColor = true;
             QuestObjectivesAIVIPCanLootAICB.CheckedChanged += QuestObjectivesAIVIPCanLootAICB_CheckedChanged;
             // 
             // QuestObjectivesAIVIPShowDistanceCB
             // 
             QuestObjectivesAIVIPShowDistanceCB.AutoSize = true;
-            QuestObjectivesAIVIPShowDistanceCB.ForeColor = SystemColors.Control;
+            QuestObjectivesAIVIPShowDistanceCB.ForeColor = Color.FromArgb(230, 230, 230);
             QuestObjectivesAIVIPShowDistanceCB.Location = new Point(135, 174);
             QuestObjectivesAIVIPShowDistanceCB.Margin = new Padding(4, 3, 4, 3);
             QuestObjectivesAIVIPShowDistanceCB.Name = "QuestObjectivesAIVIPShowDistanceCB";
             QuestObjectivesAIVIPShowDistanceCB.Size = new Size(15, 14);
             QuestObjectivesAIVIPShowDistanceCB.TabIndex = 335;
-            QuestObjectivesAIVIPShowDistanceCB.UseVisualStyleBackColor = true;
             QuestObjectivesAIVIPShowDistanceCB.CheckedChanged += QuestObjectivesAIVIPShowDistanceCB_CheckedChanged;
             // 
             // darkLabel108
             // 
             darkLabel108.AutoSize = true;
-            darkLabel108.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel108.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel108.Location = new Point(15, 25);
             darkLabel108.Margin = new Padding(4, 0, 4, 0);
             darkLabel108.Name = "darkLabel108";
@@ -177,13 +175,14 @@
             // 
             // ObjectivesAIVIPMaxDistanceNUD
             // 
-            ObjectivesAIVIPMaxDistanceNUD.BackColor = Color.FromArgb(60, 63, 65);
+            ObjectivesAIVIPMaxDistanceNUD.BackColor = Color.FromArgb(56, 56, 56);
             ObjectivesAIVIPMaxDistanceNUD.DecimalPlaces = 2;
-            ObjectivesAIVIPMaxDistanceNUD.ForeColor = SystemColors.Control;
+            ObjectivesAIVIPMaxDistanceNUD.ForeColor = Color.FromArgb(230, 230, 230);
             ObjectivesAIVIPMaxDistanceNUD.Location = new Point(135, 23);
             ObjectivesAIVIPMaxDistanceNUD.Margin = new Padding(4, 3, 4, 3);
             ObjectivesAIVIPMaxDistanceNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             ObjectivesAIVIPMaxDistanceNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
+            ObjectivesAIVIPMaxDistanceNUD.BorderStyle = BorderStyle.FixedSingle;
             ObjectivesAIVIPMaxDistanceNUD.Name = "ObjectivesAIVIPMaxDistanceNUD";
             ObjectivesAIVIPMaxDistanceNUD.Size = new Size(124, 23);
             ObjectivesAIVIPMaxDistanceNUD.TabIndex = 311;
@@ -192,10 +191,11 @@
             // 
             // ObjectivesAIVIPMarkerNameTB
             // 
-            ObjectivesAIVIPMarkerNameTB.BackColor = Color.FromArgb(60, 63, 65);
-            ObjectivesAIVIPMarkerNameTB.ForeColor = SystemColors.Control;
+            ObjectivesAIVIPMarkerNameTB.BackColor = Color.FromArgb(56, 56, 56);
+            ObjectivesAIVIPMarkerNameTB.ForeColor = Color.FromArgb(230, 230, 230);
             ObjectivesAIVIPMarkerNameTB.Location = new Point(135, 142);
             ObjectivesAIVIPMarkerNameTB.Margin = new Padding(4, 3, 4, 3);
+            ObjectivesAIVIPMarkerNameTB.BorderStyle = BorderStyle.FixedSingle;
             ObjectivesAIVIPMarkerNameTB.Name = "ObjectivesAIVIPMarkerNameTB";
             ObjectivesAIVIPMarkerNameTB.Size = new Size(257, 23);
             ObjectivesAIVIPMarkerNameTB.TabIndex = 301;
@@ -204,7 +204,7 @@
             // darkLabel103
             // 
             darkLabel103.AutoSize = true;
-            darkLabel103.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel103.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel103.Location = new Point(15, 145);
             darkLabel103.Margin = new Padding(4, 0, 4, 0);
             darkLabel103.Name = "darkLabel103";
@@ -214,8 +214,8 @@
             // 
             // ObjectivesAIVIPNPCLoadoutFileCB
             // 
-            ObjectivesAIVIPNPCLoadoutFileCB.BackColor = Color.FromArgb(60, 63, 65);
-            ObjectivesAIVIPNPCLoadoutFileCB.ForeColor = SystemColors.Control;
+            ObjectivesAIVIPNPCLoadoutFileCB.BackColor = Color.FromArgb(56, 56, 56);
+            ObjectivesAIVIPNPCLoadoutFileCB.ForeColor = Color.FromArgb(230, 230, 230);
             ObjectivesAIVIPNPCLoadoutFileCB.FormattingEnabled = true;
             ObjectivesAIVIPNPCLoadoutFileCB.Location = new Point(135, 82);
             ObjectivesAIVIPNPCLoadoutFileCB.Margin = new Padding(4, 3, 4, 3);
@@ -227,7 +227,7 @@
             // darkLabel98
             // 
             darkLabel98.AutoSize = true;
-            darkLabel98.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel98.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel98.Location = new Point(15, 85);
             darkLabel98.Margin = new Padding(4, 0, 4, 0);
             darkLabel98.Name = "darkLabel98";
@@ -239,9 +239,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(ObjectivesAIVIPGB);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionQuestObjectiveAIEscortConfigControl";
             Size = new Size(408, 233);
             ObjectivesAIVIPGB.ResumeLayout(false);
@@ -252,20 +252,20 @@
 
         #endregion
 
-        private GroupBox ObjectivesAIVIPGB;
+        private Day2eEditor.DarkGroupBox ObjectivesAIVIPGB;
         private Label label2;
         private Label label1;
         private TextBox ObjectivesAIVIPNPCNameTB;
         private Label darkLabel191;
         private Label darkLabel160;
-        private CheckBox QuestObjectivesAIVIPCanLootAICB;
-        private CheckBox QuestObjectivesAIVIPShowDistanceCB;
+        private Day2eEditor.DarkCheckBox QuestObjectivesAIVIPCanLootAICB;
+        private Day2eEditor.DarkCheckBox QuestObjectivesAIVIPShowDistanceCB;
         private Label darkLabel108;
-        private NumericUpDown ObjectivesAIVIPMaxDistanceNUD;
+        private Day2eEditor.DarkNumericUpDown ObjectivesAIVIPMaxDistanceNUD;
         private TextBox ObjectivesAIVIPMarkerNameTB;
         private Label darkLabel103;
-        private ComboBox ObjectivesAIVIPNPCLoadoutFileCB;
+        private Day2eEditor.DarkComboBox ObjectivesAIVIPNPCLoadoutFileCB;
         private Label darkLabel98;
-        private ComboBox ObjectivesAIVIPNPCNPCClassnameCB;
+        private Day2eEditor.DarkComboBox ObjectivesAIVIPNPCNPCClassnameCB;
     }
 }

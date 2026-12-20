@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
             LootBoxNameL = new Label();
             LootBoxNameTB = new TextBox();
             groupBox1.SuspendLayout();
@@ -39,7 +39,6 @@
             //
             groupBox1.Controls.Add(LootBoxNameL);
             groupBox1.Controls.Add(LootBoxNameTB);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
@@ -52,7 +51,7 @@
             // LootBoxNameL
             //
             LootBoxNameL.AutoSize = true;
-            LootBoxNameL.ForeColor = Color.FromArgb(220, 220, 220);
+            LootBoxNameL.ForeColor = Color.FromArgb(230, 230, 230);
             LootBoxNameL.Location = new Point(11, 25);
             LootBoxNameL.Margin = new Padding(4, 0, 4, 0);
             LootBoxNameL.Name = "LootBoxNameL";
@@ -62,10 +61,11 @@
             //
             // LootBoxNameTB
             //
-            LootBoxNameTB.BackColor = Color.FromArgb(60, 63, 65);
-            LootBoxNameTB.ForeColor = SystemColors.Control;
+            LootBoxNameTB.BackColor = Color.FromArgb(56, 56, 56);
+            LootBoxNameTB.ForeColor = Color.FromArgb(230, 230, 230);
             LootBoxNameTB.Location = new Point(190, 22);
             LootBoxNameTB.Margin = new Padding(4, 3, 4, 3);
+            LootBoxNameTB.BorderStyle = BorderStyle.FixedSingle;
             LootBoxNameTB.Name = "LootBoxNameTB";
             LootBoxNameTB.Size = new Size(230, 23);
             LootBoxNameTB.TabIndex = 1;
@@ -75,9 +75,9 @@
             //
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "CapareLootBoxSettingsControl";
             Size = new Size(435, 63);
             groupBox1.ResumeLayout(false);
@@ -88,7 +88,7 @@
 
         #endregion
 
-        private GroupBox groupBox1;
+        private Day2eEditor.DarkGroupBox groupBox1;
         private Label LootBoxNameL;
         private TextBox LootBoxNameTB;
     }

@@ -34,7 +34,7 @@
             // label
             // 
             label.Dock = DockStyle.Fill;
-            label.ForeColor = SystemColors.Control;
+            label.ForeColor = Color.FromArgb(230, 230, 230);
             label.Location = new Point(6, 6);
             label.Name = "label";
             label.Size = new Size(128, 48);
@@ -46,9 +46,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(70, 70, 70);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(label);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "NpcNodeControl";
             Padding = new Padding(6);
             Size = new Size(140, 60);

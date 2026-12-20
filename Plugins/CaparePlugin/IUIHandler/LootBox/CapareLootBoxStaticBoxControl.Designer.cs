@@ -28,13 +28,13 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
             LootBoxSetNameL = new Label();
             LootBoxSetNameTB = new TextBox();
             NumberOfPositionsL = new Label();
-            NumberOfPositionsNUD = new NumericUpDown();
+            NumberOfPositionsNUD = new Day2eEditor.DarkNumericUpDown();
             UseCustomLootListL = new Label();
-            UseCustomLootListCB = new CheckBox();
+            UseCustomLootListCB = new Day2eEditor.DarkCheckBox();
             groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)NumberOfPositionsNUD).BeginInit();
             SuspendLayout();
@@ -47,7 +47,6 @@
             groupBox1.Controls.Add(NumberOfPositionsNUD);
             groupBox1.Controls.Add(UseCustomLootListL);
             groupBox1.Controls.Add(UseCustomLootListCB);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
@@ -60,7 +59,7 @@
             // LootBoxSetNameL
             //
             LootBoxSetNameL.AutoSize = true;
-            LootBoxSetNameL.ForeColor = Color.FromArgb(220, 220, 220);
+            LootBoxSetNameL.ForeColor = Color.FromArgb(230, 230, 230);
             LootBoxSetNameL.Location = new Point(11, 25);
             LootBoxSetNameL.Margin = new Padding(4, 0, 4, 0);
             LootBoxSetNameL.Name = "LootBoxSetNameL";
@@ -70,10 +69,11 @@
             //
             // LootBoxSetNameTB
             //
-            LootBoxSetNameTB.BackColor = Color.FromArgb(60, 63, 65);
-            LootBoxSetNameTB.ForeColor = SystemColors.Control;
+            LootBoxSetNameTB.BackColor = Color.FromArgb(56, 56, 56);
+            LootBoxSetNameTB.ForeColor = Color.FromArgb(230, 230, 230);
             LootBoxSetNameTB.Location = new Point(190, 22);
             LootBoxSetNameTB.Margin = new Padding(4, 3, 4, 3);
+            LootBoxSetNameTB.BorderStyle = BorderStyle.FixedSingle;
             LootBoxSetNameTB.Name = "LootBoxSetNameTB";
             LootBoxSetNameTB.Size = new Size(230, 23);
             LootBoxSetNameTB.TabIndex = 1;
@@ -82,7 +82,7 @@
             // NumberOfPositionsL
             //
             NumberOfPositionsL.AutoSize = true;
-            NumberOfPositionsL.ForeColor = Color.FromArgb(220, 220, 220);
+            NumberOfPositionsL.ForeColor = Color.FromArgb(230, 230, 230);
             NumberOfPositionsL.Location = new Point(11, 54);
             NumberOfPositionsL.Margin = new Padding(4, 0, 4, 0);
             NumberOfPositionsL.Name = "NumberOfPositionsL";
@@ -92,12 +92,13 @@
             //
             // NumberOfPositionsNUD
             //
-            NumberOfPositionsNUD.BackColor = Color.FromArgb(60, 63, 65);
-            NumberOfPositionsNUD.ForeColor = SystemColors.Control;
+            NumberOfPositionsNUD.BackColor = Color.FromArgb(56, 56, 56);
+            NumberOfPositionsNUD.ForeColor = Color.FromArgb(230, 230, 230);
             NumberOfPositionsNUD.Location = new Point(190, 51);
             NumberOfPositionsNUD.Margin = new Padding(4, 3, 4, 3);
             NumberOfPositionsNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             NumberOfPositionsNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
+            NumberOfPositionsNUD.BorderStyle = BorderStyle.FixedSingle;
             NumberOfPositionsNUD.Name = "NumberOfPositionsNUD";
             NumberOfPositionsNUD.Size = new Size(230, 23);
             NumberOfPositionsNUD.TabIndex = 3;
@@ -107,7 +108,7 @@
             // UseCustomLootListL
             //
             UseCustomLootListL.AutoSize = true;
-            UseCustomLootListL.ForeColor = Color.FromArgb(220, 220, 220);
+            UseCustomLootListL.ForeColor = Color.FromArgb(230, 230, 230);
             UseCustomLootListL.Location = new Point(11, 83);
             UseCustomLootListL.Margin = new Padding(4, 0, 4, 0);
             UseCustomLootListL.Name = "UseCustomLootListL";
@@ -123,16 +124,15 @@
             UseCustomLootListCB.Name = "UseCustomLootListCB";
             UseCustomLootListCB.Size = new Size(15, 14);
             UseCustomLootListCB.TabIndex = 5;
-            UseCustomLootListCB.UseVisualStyleBackColor = true;
             UseCustomLootListCB.CheckedChanged += UseCustomLootListCB_CheckedChanged;
             //
             // CapareLootBoxStaticBoxControl
             //
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "CapareLootBoxStaticBoxControl";
             Size = new Size(435, 121);
             groupBox1.ResumeLayout(false);
@@ -143,12 +143,12 @@
 
         #endregion
 
-        private GroupBox groupBox1;
+        private Day2eEditor.DarkGroupBox groupBox1;
         private Label LootBoxSetNameL;
         private TextBox LootBoxSetNameTB;
         private Label NumberOfPositionsL;
-        private NumericUpDown NumberOfPositionsNUD;
+        private Day2eEditor.DarkNumericUpDown NumberOfPositionsNUD;
         private Label UseCustomLootListL;
-        private CheckBox UseCustomLootListCB;
+        private Day2eEditor.DarkCheckBox UseCustomLootListCB;
     }
 }

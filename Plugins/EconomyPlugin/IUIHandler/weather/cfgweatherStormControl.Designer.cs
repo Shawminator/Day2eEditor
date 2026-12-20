@@ -28,11 +28,11 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox55 = new GroupBox();
+            groupBox55 = new Day2eEditor.DarkGroupBox();
             label94 = new Label();
-            StimeoutNUD = new NumericUpDown();
-            SdensityNUD = new NumericUpDown();
-            SthresholdNUD = new NumericUpDown();
+            StimeoutNUD = new Day2eEditor.DarkNumericUpDown();
+            SdensityNUD = new Day2eEditor.DarkNumericUpDown();
+            SthresholdNUD = new Day2eEditor.DarkNumericUpDown();
             label96 = new Label();
             label95 = new Label();
             label1 = new Label();
@@ -51,7 +51,6 @@
             groupBox55.Controls.Add(SthresholdNUD);
             groupBox55.Controls.Add(label96);
             groupBox55.Controls.Add(label95);
-            groupBox55.ForeColor = SystemColors.Control;
             groupBox55.Location = new Point(0, 0);
             groupBox55.Margin = new Padding(4, 3, 4, 3);
             groupBox55.Name = "groupBox55";
@@ -73,12 +72,13 @@
             // 
             // StimeoutNUD
             // 
-            StimeoutNUD.BackColor = Color.FromArgb(60, 63, 65);
-            StimeoutNUD.ForeColor = SystemColors.Control;
+            StimeoutNUD.BackColor = Color.FromArgb(56, 56, 56);
+            StimeoutNUD.ForeColor = Color.FromArgb(230, 230, 230);
             StimeoutNUD.Location = new Point(211, 59);
             StimeoutNUD.Margin = new Padding(4, 3, 4, 3);
             StimeoutNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             StimeoutNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
+            StimeoutNUD.BorderStyle = BorderStyle.FixedSingle;
             StimeoutNUD.Name = "StimeoutNUD";
             StimeoutNUD.Size = new Size(91, 23);
             StimeoutNUD.TabIndex = 73;
@@ -87,14 +87,15 @@
             // 
             // SdensityNUD
             // 
-            SdensityNUD.BackColor = Color.FromArgb(60, 63, 65);
+            SdensityNUD.BackColor = Color.FromArgb(56, 56, 56);
             SdensityNUD.DecimalPlaces = 2;
-            SdensityNUD.ForeColor = SystemColors.Control;
+            SdensityNUD.ForeColor = Color.FromArgb(230, 230, 230);
             SdensityNUD.Increment = new decimal(new int[] { 1, 0, 0, 131072 });
             SdensityNUD.Location = new Point(13, 59);
             SdensityNUD.Margin = new Padding(4, 3, 4, 3);
             SdensityNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             SdensityNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
+            SdensityNUD.BorderStyle = BorderStyle.FixedSingle;
             SdensityNUD.Name = "SdensityNUD";
             SdensityNUD.Size = new Size(91, 23);
             SdensityNUD.TabIndex = 71;
@@ -103,14 +104,15 @@
             // 
             // SthresholdNUD
             // 
-            SthresholdNUD.BackColor = Color.FromArgb(60, 63, 65);
+            SthresholdNUD.BackColor = Color.FromArgb(56, 56, 56);
             SthresholdNUD.DecimalPlaces = 2;
-            SthresholdNUD.ForeColor = SystemColors.Control;
+            SthresholdNUD.ForeColor = Color.FromArgb(230, 230, 230);
             SthresholdNUD.Increment = new decimal(new int[] { 1, 0, 0, 131072 });
             SthresholdNUD.Location = new Point(112, 59);
             SthresholdNUD.Margin = new Padding(4, 3, 4, 3);
             SthresholdNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             SthresholdNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
+            SthresholdNUD.BorderStyle = BorderStyle.FixedSingle;
             SthresholdNUD.Name = "SthresholdNUD";
             SthresholdNUD.Size = new Size(91, 23);
             SthresholdNUD.TabIndex = 72;
@@ -150,9 +152,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox55);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "cfgweatherStormControl";
             Size = new Size(766, 100);
             groupBox55.ResumeLayout(false);
@@ -165,11 +167,11 @@
 
         #endregion
 
-        private GroupBox groupBox55;
+        private Day2eEditor.DarkGroupBox groupBox55;
         private Label label94;
-        private NumericUpDown StimeoutNUD;
-        private NumericUpDown SdensityNUD;
-        private NumericUpDown SthresholdNUD;
+        private Day2eEditor.DarkNumericUpDown StimeoutNUD;
+        private Day2eEditor.DarkNumericUpDown SdensityNUD;
+        private Day2eEditor.DarkNumericUpDown SthresholdNUD;
         private Label label96;
         private Label label95;
         private Label label1;

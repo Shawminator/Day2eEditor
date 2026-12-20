@@ -28,26 +28,26 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox17 = new GroupBox();
-            m_PersistCB = new CheckBox();
-            m_LockedCB = new CheckBox();
+            groupBox17 = new Day2eEditor.DarkGroupBox();
+            m_PersistCB = new Day2eEditor.DarkCheckBox();
+            m_LockedCB = new Day2eEditor.DarkCheckBox();
             m_ColorPB = new PictureBox();
             darkLabel54 = new Label();
-            m_Is3DCB = new CheckBox();
+            m_Is3DCB = new Day2eEditor.DarkCheckBox();
             darkLabel53 = new Label();
-            comboBox3 = new ComboBox();
+            comboBox3 = new Day2eEditor.DarkComboBox();
             textBox11 = new TextBox();
             darkLabel52 = new Label();
             darkLabel51 = new Label();
-            comboBox1 = new ComboBox();
+            comboBox1 = new Day2eEditor.DarkComboBox();
             textBox9 = new TextBox();
             darkLabel50 = new Label();
             darkLabel47 = new Label();
             darkLabel48 = new Label();
             darkLabel49 = new Label();
-            numericUpDown24 = new NumericUpDown();
-            numericUpDown25 = new NumericUpDown();
-            numericUpDown26 = new NumericUpDown();
+            numericUpDown24 = new Day2eEditor.DarkNumericUpDown();
+            numericUpDown25 = new Day2eEditor.DarkNumericUpDown();
+            numericUpDown26 = new Day2eEditor.DarkNumericUpDown();
             label1 = new Label();
             label2 = new Label();
             label3 = new Label();
@@ -82,7 +82,6 @@
             groupBox17.Controls.Add(numericUpDown24);
             groupBox17.Controls.Add(numericUpDown25);
             groupBox17.Controls.Add(numericUpDown26);
-            groupBox17.ForeColor = SystemColors.Control;
             groupBox17.Location = new Point(0, 0);
             groupBox17.Margin = new Padding(4, 3, 4, 3);
             groupBox17.Name = "groupBox17";
@@ -95,27 +94,25 @@
             // m_PersistCB
             // 
             m_PersistCB.AutoSize = true;
-            m_PersistCB.ForeColor = SystemColors.Control;
+            m_PersistCB.ForeColor = Color.FromArgb(230, 230, 230);
             m_PersistCB.Location = new Point(72, 26);
             m_PersistCB.Margin = new Padding(4, 3, 4, 3);
             m_PersistCB.Name = "m_PersistCB";
             m_PersistCB.Size = new Size(15, 14);
             m_PersistCB.TabIndex = 0;
             m_PersistCB.TextAlign = ContentAlignment.MiddleRight;
-            m_PersistCB.UseVisualStyleBackColor = true;
             m_PersistCB.CheckedChanged += m_PersistCB_CheckedChanged;
             // 
             // m_LockedCB
             // 
             m_LockedCB.AutoSize = true;
-            m_LockedCB.ForeColor = SystemColors.Control;
+            m_LockedCB.ForeColor = Color.FromArgb(230, 230, 230);
             m_LockedCB.Location = new Point(72, 56);
             m_LockedCB.Margin = new Padding(4, 3, 4, 3);
             m_LockedCB.Name = "m_LockedCB";
             m_LockedCB.Size = new Size(15, 14);
             m_LockedCB.TabIndex = 1;
             m_LockedCB.TextAlign = ContentAlignment.MiddleRight;
-            m_LockedCB.UseVisualStyleBackColor = true;
             m_LockedCB.CheckedChanged += m_LockedCB_CheckedChanged;
             // 
             // m_ColorPB
@@ -131,7 +128,7 @@
             // darkLabel54
             // 
             darkLabel54.AutoSize = true;
-            darkLabel54.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel54.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel54.Location = new Point(349, 85);
             darkLabel54.Margin = new Padding(4, 0, 4, 0);
             darkLabel54.Name = "darkLabel54";
@@ -142,20 +139,19 @@
             // m_Is3DCB
             // 
             m_Is3DCB.AutoSize = true;
-            m_Is3DCB.ForeColor = SystemColors.Control;
+            m_Is3DCB.ForeColor = Color.FromArgb(230, 230, 230);
             m_Is3DCB.Location = new Point(72, 86);
             m_Is3DCB.Margin = new Padding(4, 3, 4, 3);
             m_Is3DCB.Name = "m_Is3DCB";
             m_Is3DCB.Size = new Size(15, 14);
             m_Is3DCB.TabIndex = 2;
             m_Is3DCB.TextAlign = ContentAlignment.MiddleRight;
-            m_Is3DCB.UseVisualStyleBackColor = true;
             m_Is3DCB.CheckedChanged += m_Is3DCB_CheckedChanged;
             // 
             // darkLabel53
             // 
             darkLabel53.AutoSize = true;
-            darkLabel53.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel53.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel53.Location = new Point(349, 55);
             darkLabel53.Margin = new Padding(4, 0, 4, 0);
             darkLabel53.Name = "darkLabel53";
@@ -165,8 +161,8 @@
             // 
             // comboBox3
             // 
-            comboBox3.BackColor = Color.FromArgb(60, 63, 65);
-            comboBox3.ForeColor = SystemColors.Control;
+            comboBox3.BackColor = Color.FromArgb(56, 56, 56);
+            comboBox3.ForeColor = Color.FromArgb(230, 230, 230);
             comboBox3.FormattingEnabled = true;
             comboBox3.Location = new Point(419, 52);
             comboBox3.Margin = new Padding(4, 3, 4, 3);
@@ -177,10 +173,11 @@
             // 
             // textBox11
             // 
-            textBox11.BackColor = Color.FromArgb(60, 63, 65);
-            textBox11.ForeColor = SystemColors.Control;
+            textBox11.BackColor = Color.FromArgb(56, 56, 56);
+            textBox11.ForeColor = Color.FromArgb(230, 230, 230);
             textBox11.Location = new Point(72, 142);
             textBox11.Margin = new Padding(4, 3, 4, 3);
+            textBox11.BorderStyle = BorderStyle.FixedSingle;
             textBox11.Name = "textBox11";
             textBox11.Size = new Size(262, 23);
             textBox11.TabIndex = 6;
@@ -189,7 +186,7 @@
             // darkLabel52
             // 
             darkLabel52.AutoSize = true;
-            darkLabel52.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel52.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel52.Location = new Point(14, 145);
             darkLabel52.Margin = new Padding(4, 0, 4, 0);
             darkLabel52.Name = "darkLabel52";
@@ -200,7 +197,7 @@
             // darkLabel51
             // 
             darkLabel51.AutoSize = true;
-            darkLabel51.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel51.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel51.Location = new Point(349, 25);
             darkLabel51.Margin = new Padding(4, 0, 4, 0);
             darkLabel51.Name = "darkLabel51";
@@ -210,8 +207,8 @@
             // 
             // comboBox1
             // 
-            comboBox1.BackColor = Color.FromArgb(60, 63, 65);
-            comboBox1.ForeColor = SystemColors.Control;
+            comboBox1.BackColor = Color.FromArgb(56, 56, 56);
+            comboBox1.ForeColor = Color.FromArgb(230, 230, 230);
             comboBox1.FormattingEnabled = true;
             comboBox1.Location = new Point(419, 22);
             comboBox1.Margin = new Padding(4, 3, 4, 3);
@@ -222,10 +219,11 @@
             // 
             // textBox9
             // 
-            textBox9.BackColor = Color.FromArgb(60, 63, 65);
-            textBox9.ForeColor = SystemColors.Control;
+            textBox9.BackColor = Color.FromArgb(56, 56, 56);
+            textBox9.ForeColor = Color.FromArgb(230, 230, 230);
             textBox9.Location = new Point(72, 112);
             textBox9.Margin = new Padding(4, 3, 4, 3);
+            textBox9.BorderStyle = BorderStyle.FixedSingle;
             textBox9.Name = "textBox9";
             textBox9.Size = new Size(262, 23);
             textBox9.TabIndex = 4;
@@ -234,7 +232,7 @@
             // darkLabel50
             // 
             darkLabel50.AutoSize = true;
-            darkLabel50.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel50.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel50.Location = new Point(14, 25);
             darkLabel50.Margin = new Padding(4, 0, 4, 0);
             darkLabel50.Name = "darkLabel50";
@@ -245,7 +243,7 @@
             // darkLabel47
             // 
             darkLabel47.AutoSize = true;
-            darkLabel47.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel47.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel47.Location = new Point(538, 115);
             darkLabel47.Margin = new Padding(4, 0, 4, 0);
             darkLabel47.Name = "darkLabel47";
@@ -256,7 +254,7 @@
             // darkLabel48
             // 
             darkLabel48.AutoSize = true;
-            darkLabel48.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel48.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel48.Location = new Point(450, 115);
             darkLabel48.Margin = new Padding(4, 0, 4, 0);
             darkLabel48.Name = "darkLabel48";
@@ -267,7 +265,7 @@
             // darkLabel49
             // 
             darkLabel49.AutoSize = true;
-            darkLabel49.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel49.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel49.Location = new Point(356, 115);
             darkLabel49.Margin = new Padding(4, 0, 4, 0);
             darkLabel49.Name = "darkLabel49";
@@ -277,13 +275,14 @@
             // 
             // numericUpDown24
             // 
-            numericUpDown24.BackColor = Color.FromArgb(60, 63, 65);
+            numericUpDown24.BackColor = Color.FromArgb(56, 56, 56);
             numericUpDown24.DecimalPlaces = 3;
-            numericUpDown24.ForeColor = SystemColors.Control;
+            numericUpDown24.ForeColor = Color.FromArgb(230, 230, 230);
             numericUpDown24.Location = new Point(349, 143);
             numericUpDown24.Margin = new Padding(4, 3, 4, 3);
             numericUpDown24.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
             numericUpDown24.Minimum = new decimal(new int[] { 50000, 0, 0, int.MinValue });
+            numericUpDown24.BorderStyle = BorderStyle.FixedSingle;
             numericUpDown24.Name = "numericUpDown24";
             numericUpDown24.Size = new Size(83, 23);
             numericUpDown24.TabIndex = 15;
@@ -292,13 +291,14 @@
             // 
             // numericUpDown25
             // 
-            numericUpDown25.BackColor = Color.FromArgb(60, 63, 65);
+            numericUpDown25.BackColor = Color.FromArgb(56, 56, 56);
             numericUpDown25.DecimalPlaces = 3;
-            numericUpDown25.ForeColor = SystemColors.Control;
+            numericUpDown25.ForeColor = Color.FromArgb(230, 230, 230);
             numericUpDown25.Location = new Point(440, 143);
             numericUpDown25.Margin = new Padding(4, 3, 4, 3);
             numericUpDown25.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
             numericUpDown25.Minimum = new decimal(new int[] { 500000, 0, 0, int.MinValue });
+            numericUpDown25.BorderStyle = BorderStyle.FixedSingle;
             numericUpDown25.Name = "numericUpDown25";
             numericUpDown25.Size = new Size(83, 23);
             numericUpDown25.TabIndex = 16;
@@ -307,13 +307,14 @@
             // 
             // numericUpDown26
             // 
-            numericUpDown26.BackColor = Color.FromArgb(60, 63, 65);
+            numericUpDown26.BackColor = Color.FromArgb(56, 56, 56);
             numericUpDown26.DecimalPlaces = 3;
-            numericUpDown26.ForeColor = SystemColors.Control;
+            numericUpDown26.ForeColor = Color.FromArgb(230, 230, 230);
             numericUpDown26.Location = new Point(531, 143);
             numericUpDown26.Margin = new Padding(4, 3, 4, 3);
             numericUpDown26.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
             numericUpDown26.Minimum = new decimal(new int[] { 50000, 0, 0, int.MinValue });
+            numericUpDown26.BorderStyle = BorderStyle.FixedSingle;
             numericUpDown26.Name = "numericUpDown26";
             numericUpDown26.Size = new Size(83, 23);
             numericUpDown26.TabIndex = 17;
@@ -323,7 +324,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.ForeColor = Color.FromArgb(220, 220, 220);
+            label1.ForeColor = Color.FromArgb(230, 230, 230);
             label1.Location = new Point(14, 55);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
@@ -334,7 +335,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.ForeColor = Color.FromArgb(220, 220, 220);
+            label2.ForeColor = Color.FromArgb(230, 230, 230);
             label2.Location = new Point(14, 85);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
@@ -345,7 +346,7 @@
             // label3
             // 
             label3.AutoSize = true;
-            label3.ForeColor = Color.FromArgb(220, 220, 220);
+            label3.ForeColor = Color.FromArgb(230, 230, 230);
             label3.Location = new Point(14, 115);
             label3.Margin = new Padding(4, 0, 4, 0);
             label3.Name = "label3";
@@ -357,9 +358,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox17);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionMapServerMarkerInfoControl";
             Size = new Size(626, 179);
             groupBox17.ResumeLayout(false);
@@ -373,26 +374,26 @@
 
         #endregion
 
-        private GroupBox groupBox17;
-        private CheckBox m_PersistCB;
-        private CheckBox m_LockedCB;
+        private Day2eEditor.DarkGroupBox groupBox17;
+        private Day2eEditor.DarkCheckBox m_PersistCB;
+        private Day2eEditor.DarkCheckBox m_LockedCB;
         private PictureBox m_ColorPB;
         private Label darkLabel54;
-        private CheckBox m_Is3DCB;
+        private Day2eEditor.DarkCheckBox m_Is3DCB;
         private Label darkLabel53;
-        private ComboBox comboBox3;
+        private Day2eEditor.DarkComboBox comboBox3;
         private TextBox textBox11;
         private Label darkLabel52;
         private Label darkLabel51;
-        private ComboBox comboBox1;
+        private Day2eEditor.DarkComboBox comboBox1;
         private TextBox textBox9;
         private Label darkLabel50;
         private Label darkLabel47;
         private Label darkLabel48;
         private Label darkLabel49;
-        private NumericUpDown numericUpDown24;
-        private NumericUpDown numericUpDown25;
-        private NumericUpDown numericUpDown26;
+        private Day2eEditor.DarkNumericUpDown numericUpDown24;
+        private Day2eEditor.DarkNumericUpDown numericUpDown25;
+        private Day2eEditor.DarkNumericUpDown numericUpDown26;
         private Label label3;
         private Label label2;
         private Label label1;

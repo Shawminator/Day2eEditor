@@ -36,7 +36,7 @@
             // flags
             // 
             flags.Dock = DockStyle.Top;
-            flags.ForeColor = SystemColors.Control;
+            flags.ForeColor = Color.FromArgb(230, 230, 230);
             flags.Location = new Point(8, 114);
             flags.Name = "flags";
             flags.Size = new Size(284, 18);
@@ -46,7 +46,7 @@
             // title
             // 
             title.Dock = DockStyle.Top;
-            title.ForeColor = SystemColors.Control;
+            title.ForeColor = Color.FromArgb(230, 230, 230);
             title.Location = new Point(8, 23);
             title.Name = "title";
             title.Size = new Size(284, 91);
@@ -56,7 +56,7 @@
             // QuestID
             // 
             QuestID.Dock = DockStyle.Top;
-            QuestID.ForeColor = SystemColors.Control;
+            QuestID.ForeColor = Color.FromArgb(230, 230, 230);
             QuestID.Location = new Point(8, 8);
             QuestID.Name = "QuestID";
             QuestID.Size = new Size(284, 15);

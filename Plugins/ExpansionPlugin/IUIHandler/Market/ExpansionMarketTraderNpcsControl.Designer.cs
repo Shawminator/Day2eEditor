@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
             textBox2 = new TextBox();
             label1 = new Label();
             groupBox1.SuspendLayout();
@@ -38,7 +38,6 @@
             // 
             groupBox1.Controls.Add(textBox2);
             groupBox1.Controls.Add(label1);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
             groupBox1.Size = new Size(530, 58);
@@ -48,10 +47,11 @@
             // 
             // textBox2
             // 
-            textBox2.BackColor = Color.FromArgb(60, 63, 65);
-            textBox2.ForeColor = SystemColors.Control;
+            textBox2.BackColor = Color.FromArgb(56, 56, 56);
+            textBox2.ForeColor = Color.FromArgb(230, 230, 230);
             textBox2.Location = new Point(106, 22);
             textBox2.Margin = new Padding(4, 3, 4, 3);
+            textBox2.BorderStyle = BorderStyle.FixedSingle;
             textBox2.Name = "textBox2";
             textBox2.Size = new Size(417, 23);
             textBox2.TabIndex = 177;
@@ -70,9 +70,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionMarketTraderNpcsControl";
             Size = new Size(543, 66);
             groupBox1.ResumeLayout(false);
@@ -82,7 +82,7 @@
 
         #endregion
 
-        private GroupBox groupBox1;
+        private Day2eEditor.DarkGroupBox groupBox1;
         private Label label1;
         private TextBox textBox2;
     }

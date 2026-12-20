@@ -28,14 +28,14 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox33 = new GroupBox();
-            EnableAIGravecrossCB = new CheckBox();
+            groupBox33 = new Day2eEditor.DarkGroupBox();
+            EnableAIGravecrossCB = new Day2eEditor.DarkCheckBox();
             darkLabel228 = new Label();
-            GravecrossSpawnTimeDelayNUD = new NumericUpDown();
+            GravecrossSpawnTimeDelayNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel89 = new Label();
-            EnableGravecrossCB = new CheckBox();
-            GravecrossDeleteBodyCB = new CheckBox();
-            GravecrossTimeThresholdNUD = new NumericUpDown();
+            EnableGravecrossCB = new Day2eEditor.DarkCheckBox();
+            GravecrossDeleteBodyCB = new Day2eEditor.DarkCheckBox();
+            GravecrossTimeThresholdNUD = new Day2eEditor.DarkNumericUpDown();
             groupBox33.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)GravecrossSpawnTimeDelayNUD).BeginInit();
             ((System.ComponentModel.ISupportInitialize)GravecrossTimeThresholdNUD).BeginInit();
@@ -50,7 +50,6 @@
             groupBox33.Controls.Add(EnableGravecrossCB);
             groupBox33.Controls.Add(GravecrossDeleteBodyCB);
             groupBox33.Controls.Add(GravecrossTimeThresholdNUD);
-            groupBox33.ForeColor = SystemColors.Control;
             groupBox33.Location = new Point(0, 0);
             groupBox33.Margin = new Padding(4, 3, 4, 3);
             groupBox33.Name = "groupBox33";
@@ -69,13 +68,12 @@
             EnableAIGravecrossCB.Size = new Size(135, 19);
             EnableAIGravecrossCB.TabIndex = 1;
             EnableAIGravecrossCB.Text = "Enable AI Gravecross";
-            EnableAIGravecrossCB.UseVisualStyleBackColor = true;
             EnableAIGravecrossCB.CheckedChanged += EnableAIGravecrossCB_CheckedChanged;
             // 
             // darkLabel228
             // 
             darkLabel228.AutoSize = true;
-            darkLabel228.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel228.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel228.Location = new Point(16, 147);
             darkLabel228.Margin = new Padding(4, 0, 4, 0);
             darkLabel228.Name = "darkLabel228";
@@ -85,12 +83,13 @@
             // 
             // GravecrossSpawnTimeDelayNUD
             // 
-            GravecrossSpawnTimeDelayNUD.BackColor = Color.FromArgb(60, 63, 65);
+            GravecrossSpawnTimeDelayNUD.BackColor = Color.FromArgb(56, 56, 56);
             GravecrossSpawnTimeDelayNUD.DecimalPlaces = 1;
-            GravecrossSpawnTimeDelayNUD.ForeColor = SystemColors.Control;
+            GravecrossSpawnTimeDelayNUD.ForeColor = Color.FromArgb(230, 230, 230);
             GravecrossSpawnTimeDelayNUD.Location = new Point(19, 165);
             GravecrossSpawnTimeDelayNUD.Margin = new Padding(4, 3, 4, 3);
             GravecrossSpawnTimeDelayNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            GravecrossSpawnTimeDelayNUD.BorderStyle = BorderStyle.FixedSingle;
             GravecrossSpawnTimeDelayNUD.Name = "GravecrossSpawnTimeDelayNUD";
             GravecrossSpawnTimeDelayNUD.Size = new Size(130, 23);
             GravecrossSpawnTimeDelayNUD.TabIndex = 6;
@@ -100,7 +99,7 @@
             // darkLabel89
             // 
             darkLabel89.AutoSize = true;
-            darkLabel89.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel89.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel89.Location = new Point(16, 98);
             darkLabel89.Margin = new Padding(4, 0, 4, 0);
             darkLabel89.Name = "darkLabel89";
@@ -117,7 +116,6 @@
             EnableGravecrossCB.Size = new Size(121, 19);
             EnableGravecrossCB.TabIndex = 0;
             EnableGravecrossCB.Text = "Enable Gravecross";
-            EnableGravecrossCB.UseVisualStyleBackColor = true;
             EnableGravecrossCB.CheckedChanged += EnableGravecrossCB_CheckedChanged;
             // 
             // GravecrossDeleteBodyCB
@@ -129,17 +127,17 @@
             GravecrossDeleteBodyCB.Size = new Size(149, 19);
             GravecrossDeleteBodyCB.TabIndex = 2;
             GravecrossDeleteBodyCB.Text = "Gravecross Delete Body";
-            GravecrossDeleteBodyCB.UseVisualStyleBackColor = true;
             GravecrossDeleteBodyCB.CheckedChanged += GravecrossDeleteBodyCB_CheckedChanged;
             // 
             // GravecrossTimeThresholdNUD
             // 
-            GravecrossTimeThresholdNUD.BackColor = Color.FromArgb(60, 63, 65);
+            GravecrossTimeThresholdNUD.BackColor = Color.FromArgb(56, 56, 56);
             GravecrossTimeThresholdNUD.DecimalPlaces = 1;
-            GravecrossTimeThresholdNUD.ForeColor = SystemColors.Control;
+            GravecrossTimeThresholdNUD.ForeColor = Color.FromArgb(230, 230, 230);
             GravecrossTimeThresholdNUD.Location = new Point(19, 117);
             GravecrossTimeThresholdNUD.Margin = new Padding(4, 3, 4, 3);
             GravecrossTimeThresholdNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            GravecrossTimeThresholdNUD.BorderStyle = BorderStyle.FixedSingle;
             GravecrossTimeThresholdNUD.Name = "GravecrossTimeThresholdNUD";
             GravecrossTimeThresholdNUD.Size = new Size(130, 23);
             GravecrossTimeThresholdNUD.TabIndex = 4;
@@ -150,9 +148,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox33);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionGeneralGraveCrossControl";
             Size = new Size(278, 202);
             groupBox33.ResumeLayout(false);
@@ -164,13 +162,13 @@
 
         #endregion
 
-        private GroupBox groupBox33;
-        private CheckBox EnableAIGravecrossCB;
+        private Day2eEditor.DarkGroupBox groupBox33;
+        private Day2eEditor.DarkCheckBox EnableAIGravecrossCB;
         private Label darkLabel228;
-        private NumericUpDown GravecrossSpawnTimeDelayNUD;
+        private Day2eEditor.DarkNumericUpDown GravecrossSpawnTimeDelayNUD;
         private Label darkLabel89;
-        private CheckBox EnableGravecrossCB;
-        private CheckBox GravecrossDeleteBodyCB;
-        private NumericUpDown GravecrossTimeThresholdNUD;
+        private Day2eEditor.DarkCheckBox EnableGravecrossCB;
+        private Day2eEditor.DarkCheckBox GravecrossDeleteBodyCB;
+        private Day2eEditor.DarkNumericUpDown GravecrossTimeThresholdNUD;
     }
 }

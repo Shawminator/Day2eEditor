@@ -28,8 +28,8 @@
         /// </summary>
         private void InitializeComponent()
         {
-            quickBarSlotGB = new GroupBox();
-            quickBarSlotNUD = new NumericUpDown();
+            quickBarSlotGB = new Day2eEditor.DarkGroupBox();
+            quickBarSlotNUD = new Day2eEditor.DarkNumericUpDown();
             quickBarSlotGB.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)quickBarSlotNUD).BeginInit();
             SuspendLayout();
@@ -37,7 +37,6 @@
             // quickBarSlotGB
             // 
             quickBarSlotGB.Controls.Add(quickBarSlotNUD);
-            quickBarSlotGB.ForeColor = SystemColors.Control;
             quickBarSlotGB.Location = new Point(0, 0);
             quickBarSlotGB.Margin = new Padding(4, 3, 4, 3);
             quickBarSlotGB.Name = "quickBarSlotGB";
@@ -49,12 +48,13 @@
             // 
             // quickBarSlotNUD
             // 
-            quickBarSlotNUD.BackColor = Color.FromArgb(60, 63, 65);
-            quickBarSlotNUD.ForeColor = SystemColors.Control;
+            quickBarSlotNUD.BackColor = Color.FromArgb(56, 56, 56);
+            quickBarSlotNUD.ForeColor = Color.FromArgb(230, 230, 230);
             quickBarSlotNUD.Location = new Point(7, 22);
             quickBarSlotNUD.Margin = new Padding(4, 3, 4, 3);
             quickBarSlotNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             quickBarSlotNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
+            quickBarSlotNUD.BorderStyle = BorderStyle.FixedSingle;
             quickBarSlotNUD.Name = "quickBarSlotNUD";
             quickBarSlotNUD.Size = new Size(122, 23);
             quickBarSlotNUD.TabIndex = 186;
@@ -65,9 +65,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(quickBarSlotGB);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "SpawnGearQuickBarSlotControl";
             Size = new Size(148, 68);
             quickBarSlotGB.ResumeLayout(false);
@@ -77,7 +77,7 @@
 
         #endregion
 
-        private GroupBox quickBarSlotGB;
-        private NumericUpDown quickBarSlotNUD;
+        private Day2eEditor.DarkGroupBox quickBarSlotGB;
+        private Day2eEditor.DarkNumericUpDown quickBarSlotNUD;
     }
 }

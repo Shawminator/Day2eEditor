@@ -28,12 +28,12 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox32 = new GroupBox();
-            EnableEarPlugsCB = new CheckBox();
-            DisableShootToUnlockCB = new CheckBox();
-            DisableMagicCrosshairCB = new CheckBox();
-            EnableAutoRunCB = new CheckBox();
-            EnableHUDNightvisionOverlayCB = new CheckBox();
+            groupBox32 = new Day2eEditor.DarkGroupBox();
+            EnableEarPlugsCB = new Day2eEditor.DarkCheckBox();
+            DisableShootToUnlockCB = new Day2eEditor.DarkCheckBox();
+            DisableMagicCrosshairCB = new Day2eEditor.DarkCheckBox();
+            EnableAutoRunCB = new Day2eEditor.DarkCheckBox();
+            EnableHUDNightvisionOverlayCB = new Day2eEditor.DarkCheckBox();
             groupBox32.SuspendLayout();
             SuspendLayout();
             // 
@@ -44,7 +44,6 @@
             groupBox32.Controls.Add(DisableMagicCrosshairCB);
             groupBox32.Controls.Add(EnableAutoRunCB);
             groupBox32.Controls.Add(EnableHUDNightvisionOverlayCB);
-            groupBox32.ForeColor = SystemColors.Control;
             groupBox32.Location = new Point(0, 0);
             groupBox32.Margin = new Padding(4, 3, 4, 3);
             groupBox32.Name = "groupBox32";
@@ -63,7 +62,6 @@
             EnableEarPlugsCB.Size = new Size(112, 19);
             EnableEarPlugsCB.TabIndex = 4;
             EnableEarPlugsCB.Text = "Enable Ear Plugs";
-            EnableEarPlugsCB.UseVisualStyleBackColor = true;
             EnableEarPlugsCB.CheckedChanged += EnableEarPlugsCB_CheckedChanged;
             // 
             // DisableShootToUnlockCB
@@ -75,7 +73,6 @@
             DisableShootToUnlockCB.Size = new Size(153, 19);
             DisableShootToUnlockCB.TabIndex = 0;
             DisableShootToUnlockCB.Text = "Disable Shoot To Unlock";
-            DisableShootToUnlockCB.UseVisualStyleBackColor = true;
             DisableShootToUnlockCB.CheckedChanged += DisableShootToUnlockCB_CheckedChanged;
             // 
             // DisableMagicCrosshairCB
@@ -87,7 +84,6 @@
             DisableMagicCrosshairCB.Size = new Size(152, 19);
             DisableMagicCrosshairCB.TabIndex = 2;
             DisableMagicCrosshairCB.Text = "Disable Magic Crosshair";
-            DisableMagicCrosshairCB.UseVisualStyleBackColor = true;
             DisableMagicCrosshairCB.CheckedChanged += DisableMagicCrosshairCB_CheckedChanged;
             // 
             // EnableAutoRunCB
@@ -99,7 +95,6 @@
             EnableAutoRunCB.Size = new Size(114, 19);
             EnableAutoRunCB.TabIndex = 3;
             EnableAutoRunCB.Text = "Enable Auto Run";
-            EnableAutoRunCB.UseVisualStyleBackColor = true;
             EnableAutoRunCB.CheckedChanged += EnableAutoRunCB_CheckedChanged;
             // 
             // EnableHUDNightvisionOverlayCB
@@ -111,16 +106,15 @@
             EnableHUDNightvisionOverlayCB.Size = new Size(199, 19);
             EnableHUDNightvisionOverlayCB.TabIndex = 1;
             EnableHUDNightvisionOverlayCB.Text = "Enable HUD Night vision Overlay";
-            EnableHUDNightvisionOverlayCB.UseVisualStyleBackColor = true;
             EnableHUDNightvisionOverlayCB.CheckedChanged += EnableHUDNightvisionOverlayCB_CheckedChanged;
             // 
             // ExpansionGeneralGeneralControl
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox32);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionGeneralGeneralControl";
             Size = new Size(256, 155);
             groupBox32.ResumeLayout(false);
@@ -130,11 +124,11 @@
 
         #endregion
 
-        private GroupBox groupBox32;
-        private CheckBox EnableEarPlugsCB;
-        private CheckBox DisableShootToUnlockCB;
-        private CheckBox DisableMagicCrosshairCB;
-        private CheckBox EnableAutoRunCB;
-        private CheckBox EnableHUDNightvisionOverlayCB;
+        private Day2eEditor.DarkGroupBox groupBox32;
+        private Day2eEditor.DarkCheckBox EnableEarPlugsCB;
+        private Day2eEditor.DarkCheckBox DisableShootToUnlockCB;
+        private Day2eEditor.DarkCheckBox DisableMagicCrosshairCB;
+        private Day2eEditor.DarkCheckBox EnableAutoRunCB;
+        private Day2eEditor.DarkCheckBox EnableHUDNightvisionOverlayCB;
     }
 }

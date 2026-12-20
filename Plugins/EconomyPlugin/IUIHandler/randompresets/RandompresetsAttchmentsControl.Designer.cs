@@ -28,9 +28,9 @@
         /// </summary>
         private void InitializeComponent()
         {
-            economyGB = new GroupBox();
+            economyGB = new Day2eEditor.DarkGroupBox();
             RandomPresetAttchemntNameTB = new TextBox();
-            RandomPresetAttachmentChanceNUD = new NumericUpDown();
+            RandomPresetAttachmentChanceNUD = new Day2eEditor.DarkNumericUpDown();
             label23 = new Label();
             economyGB.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)RandomPresetAttachmentChanceNUD).BeginInit();
@@ -41,7 +41,6 @@
             economyGB.Controls.Add(RandomPresetAttchemntNameTB);
             economyGB.Controls.Add(RandomPresetAttachmentChanceNUD);
             economyGB.Controls.Add(label23);
-            economyGB.ForeColor = SystemColors.Control;
             economyGB.Location = new Point(0, 0);
             economyGB.Name = "economyGB";
             economyGB.Size = new Size(246, 84);
@@ -51,10 +50,11 @@
             // 
             // RandomPresetAttchemntNameTB
             // 
-            RandomPresetAttchemntNameTB.BackColor = Color.FromArgb(60, 63, 65);
-            RandomPresetAttchemntNameTB.ForeColor = SystemColors.Control;
+            RandomPresetAttchemntNameTB.BackColor = Color.FromArgb(56, 56, 56);
+            RandomPresetAttchemntNameTB.ForeColor = Color.FromArgb(230, 230, 230);
             RandomPresetAttchemntNameTB.Location = new Point(15, 22);
             RandomPresetAttchemntNameTB.Margin = new Padding(4, 3, 4, 3);
+            RandomPresetAttchemntNameTB.BorderStyle = BorderStyle.FixedSingle;
             RandomPresetAttchemntNameTB.Name = "RandomPresetAttchemntNameTB";
             RandomPresetAttchemntNameTB.Size = new Size(218, 23);
             RandomPresetAttchemntNameTB.TabIndex = 61;
@@ -62,13 +62,14 @@
             // 
             // RandomPresetAttachmentChanceNUD
             // 
-            RandomPresetAttachmentChanceNUD.BackColor = Color.FromArgb(60, 63, 65);
+            RandomPresetAttachmentChanceNUD.BackColor = Color.FromArgb(56, 56, 56);
             RandomPresetAttachmentChanceNUD.DecimalPlaces = 2;
-            RandomPresetAttachmentChanceNUD.ForeColor = SystemColors.Control;
+            RandomPresetAttachmentChanceNUD.ForeColor = Color.FromArgb(230, 230, 230);
             RandomPresetAttachmentChanceNUD.Increment = new decimal(new int[] { 5, 0, 0, 65536 });
             RandomPresetAttachmentChanceNUD.Location = new Point(117, 51);
             RandomPresetAttachmentChanceNUD.Margin = new Padding(4, 3, 4, 3);
             RandomPresetAttachmentChanceNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
+            RandomPresetAttachmentChanceNUD.BorderStyle = BorderStyle.FixedSingle;
             RandomPresetAttachmentChanceNUD.Name = "RandomPresetAttachmentChanceNUD";
             RandomPresetAttachmentChanceNUD.Size = new Size(116, 23);
             RandomPresetAttachmentChanceNUD.TabIndex = 63;
@@ -78,7 +79,7 @@
             // label23
             // 
             label23.AutoSize = true;
-            label23.ForeColor = SystemColors.Control;
+            label23.ForeColor = Color.FromArgb(230, 230, 230);
             label23.Location = new Point(15, 53);
             label23.Margin = new Padding(4, 0, 4, 0);
             label23.Name = "label23";
@@ -90,9 +91,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(economyGB);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "RandompresetsAttchments";
             Size = new Size(252, 90);
             economyGB.ResumeLayout(false);
@@ -103,9 +104,9 @@
 
         #endregion
 
-        private GroupBox economyGB;
+        private Day2eEditor.DarkGroupBox economyGB;
         private TextBox RandomPresetAttchemntNameTB;
-        private NumericUpDown RandomPresetAttachmentChanceNUD;
+        private Day2eEditor.DarkNumericUpDown RandomPresetAttachmentChanceNUD;
         private Label label23;
     }
 }

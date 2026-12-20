@@ -28,13 +28,13 @@
         /// </summary>
         private void InitializeComponent()
         {
-            CargoGB = new GroupBox();
+            CargoGB = new Day2eEditor.DarkGroupBox();
             CargoPresetTB = new TextBox();
-            UseCargoChanceCB = new CheckBox();
-            CarcgoChanceNUD = new NumericUpDown();
-            IsCargoPresetCB = new CheckBox();
-            CargoPresetGB = new GroupBox();
-            CargoPresetComboBox = new ComboBox();
+            UseCargoChanceCB = new Day2eEditor.DarkCheckBox();
+            CarcgoChanceNUD = new Day2eEditor.DarkNumericUpDown();
+            IsCargoPresetCB = new Day2eEditor.DarkCheckBox();
+            CargoPresetGB = new Day2eEditor.DarkGroupBox();
+            CargoPresetComboBox = new Day2eEditor.DarkComboBox();
             darkButton36 = new Button();
             CargoGB.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)CarcgoChanceNUD).BeginInit();
@@ -48,7 +48,6 @@
             CargoGB.Controls.Add(CarcgoChanceNUD);
             CargoGB.Controls.Add(IsCargoPresetCB);
             CargoGB.Controls.Add(CargoPresetGB);
-            CargoGB.ForeColor = SystemColors.ButtonHighlight;
             CargoGB.Location = new Point(0, 0);
             CargoGB.Margin = new Padding(4, 3, 4, 3);
             CargoGB.Name = "CargoGB";
@@ -60,10 +59,11 @@
             // 
             // CargoPresetTB
             // 
-            CargoPresetTB.BackColor = Color.FromArgb(60, 63, 65);
-            CargoPresetTB.ForeColor = SystemColors.Control;
+            CargoPresetTB.BackColor = Color.FromArgb(56, 56, 56);
+            CargoPresetTB.ForeColor = Color.FromArgb(230, 230, 230);
             CargoPresetTB.Location = new Point(10, 87);
             CargoPresetTB.Margin = new Padding(4, 3, 4, 3);
+            CargoPresetTB.BorderStyle = BorderStyle.FixedSingle;
             CargoPresetTB.Name = "CargoPresetTB";
             CargoPresetTB.ReadOnly = true;
             CargoPresetTB.Size = new Size(254, 23);
@@ -72,25 +72,25 @@
             // UseCargoChanceCB
             // 
             UseCargoChanceCB.AutoSize = true;
-            UseCargoChanceCB.ForeColor = SystemColors.Control;
+            UseCargoChanceCB.ForeColor = Color.FromArgb(230, 230, 230);
             UseCargoChanceCB.Location = new Point(13, 28);
             UseCargoChanceCB.Margin = new Padding(4, 3, 4, 3);
             UseCargoChanceCB.Name = "UseCargoChanceCB";
             UseCargoChanceCB.Size = new Size(86, 19);
             UseCargoChanceCB.TabIndex = 73;
             UseCargoChanceCB.Text = "Use chance";
-            UseCargoChanceCB.UseVisualStyleBackColor = true;
             UseCargoChanceCB.CheckedChanged += UseCargoChanceCB_CheckedChanged;
             // 
             // CarcgoChanceNUD
             // 
-            CarcgoChanceNUD.BackColor = Color.FromArgb(60, 63, 65);
+            CarcgoChanceNUD.BackColor = Color.FromArgb(56, 56, 56);
             CarcgoChanceNUD.DecimalPlaces = 2;
-            CarcgoChanceNUD.ForeColor = SystemColors.Control;
+            CarcgoChanceNUD.ForeColor = Color.FromArgb(230, 230, 230);
             CarcgoChanceNUD.Increment = new decimal(new int[] { 1, 0, 0, 131072 });
             CarcgoChanceNUD.Location = new Point(154, 25);
             CarcgoChanceNUD.Margin = new Padding(4, 3, 4, 3);
             CarcgoChanceNUD.Maximum = new decimal(new int[] { 1, 0, 0, 0 });
+            CarcgoChanceNUD.BorderStyle = BorderStyle.FixedSingle;
             CarcgoChanceNUD.Name = "CarcgoChanceNUD";
             CarcgoChanceNUD.Size = new Size(112, 23);
             CarcgoChanceNUD.TabIndex = 64;
@@ -100,21 +100,19 @@
             // IsCargoPresetCB
             // 
             IsCargoPresetCB.AutoSize = true;
-            IsCargoPresetCB.ForeColor = SystemColors.Control;
+            IsCargoPresetCB.ForeColor = Color.FromArgb(230, 230, 230);
             IsCargoPresetCB.Location = new Point(13, 62);
             IsCargoPresetCB.Margin = new Padding(4, 3, 4, 3);
             IsCargoPresetCB.Name = "IsCargoPresetCB";
             IsCargoPresetCB.Size = new Size(117, 19);
             IsCargoPresetCB.TabIndex = 62;
             IsCargoPresetCB.Text = "Is Random Preset";
-            IsCargoPresetCB.UseVisualStyleBackColor = true;
             IsCargoPresetCB.CheckedChanged += IsCargoPresetCB_CheckedChanged;
             // 
             // CargoPresetGB
             // 
             CargoPresetGB.Controls.Add(CargoPresetComboBox);
             CargoPresetGB.Controls.Add(darkButton36);
-            CargoPresetGB.ForeColor = SystemColors.ButtonHighlight;
             CargoPresetGB.Location = new Point(12, 118);
             CargoPresetGB.Margin = new Padding(4, 3, 4, 3);
             CargoPresetGB.Name = "CargoPresetGB";
@@ -126,8 +124,8 @@
             // 
             // CargoPresetComboBox
             // 
-            CargoPresetComboBox.BackColor = Color.FromArgb(60, 63, 65);
-            CargoPresetComboBox.ForeColor = SystemColors.Control;
+            CargoPresetComboBox.BackColor = Color.FromArgb(56, 56, 56);
+            CargoPresetComboBox.ForeColor = Color.FromArgb(230, 230, 230);
             CargoPresetComboBox.FormattingEnabled = true;
             CargoPresetComboBox.Location = new Point(12, 29);
             CargoPresetComboBox.Margin = new Padding(4, 3, 4, 3);
@@ -140,6 +138,11 @@
             darkButton36.FlatStyle = FlatStyle.Flat;
             darkButton36.Location = new Point(9, 60);
             darkButton36.Margin = new Padding(4, 3, 4, 3);
+            darkButton36.BackColor = Color.FromArgb(56, 56, 56);
+            darkButton36.FlatAppearance.BorderSize = 0;
+            darkButton36.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            darkButton36.ForeColor = Color.FromArgb(230, 230, 230);
+            darkButton36.UseVisualStyleBackColor = false;
             darkButton36.Name = "darkButton36";
             darkButton36.Size = new Size(238, 31);
             darkButton36.TabIndex = 5;
@@ -150,9 +153,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(CargoGB);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "SpawnableTypesCargoControl";
             Size = new Size(293, 248);
             CargoGB.ResumeLayout(false);
@@ -164,13 +167,13 @@
 
         #endregion
 
-        private GroupBox CargoGB;
+        private Day2eEditor.DarkGroupBox CargoGB;
         private TextBox CargoPresetTB;
-        private CheckBox UseCargoChanceCB;
-        private NumericUpDown CarcgoChanceNUD;
-        private CheckBox IsCargoPresetCB;
-        private GroupBox CargoPresetGB;
-        private ComboBox CargoPresetComboBox;
+        private Day2eEditor.DarkCheckBox UseCargoChanceCB;
+        private Day2eEditor.DarkNumericUpDown CarcgoChanceNUD;
+        private Day2eEditor.DarkCheckBox IsCargoPresetCB;
+        private Day2eEditor.DarkGroupBox CargoPresetGB;
+        private Day2eEditor.DarkComboBox CargoPresetComboBox;
         private Button darkButton36;
     }
 }

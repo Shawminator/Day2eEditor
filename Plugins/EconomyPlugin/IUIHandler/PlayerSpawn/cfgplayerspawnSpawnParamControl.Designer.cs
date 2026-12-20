@@ -28,23 +28,23 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox75 = new GroupBox();
-            numericUpDown1 = new NumericUpDown();
+            groupBox75 = new Day2eEditor.DarkGroupBox();
+            numericUpDown1 = new Day2eEditor.DarkNumericUpDown();
             label191 = new Label();
-            numericUpDown2 = new NumericUpDown();
+            numericUpDown2 = new Day2eEditor.DarkNumericUpDown();
             label192 = new Label();
-            SpawnParamsmax_dist_staticNUD = new NumericUpDown();
-            SpawnParamsmin_dist_infectedNUD = new NumericUpDown();
+            SpawnParamsmax_dist_staticNUD = new Day2eEditor.DarkNumericUpDown();
+            SpawnParamsmin_dist_infectedNUD = new Day2eEditor.DarkNumericUpDown();
             label30 = new Label();
             label27 = new Label();
-            SpawnParamsmin_dist_staticNUD = new NumericUpDown();
+            SpawnParamsmin_dist_staticNUD = new Day2eEditor.DarkNumericUpDown();
             label26 = new Label();
             label31 = new Label();
-            SpawnParamsmax_dist_infectedNUD = new NumericUpDown();
-            SpawnParamsmax_dist_playerNUD = new NumericUpDown();
+            SpawnParamsmax_dist_infectedNUD = new Day2eEditor.DarkNumericUpDown();
+            SpawnParamsmax_dist_playerNUD = new Day2eEditor.DarkNumericUpDown();
             label29 = new Label();
             label28 = new Label();
-            SpawnParamsmin_dist_playerNUD = new NumericUpDown();
+            SpawnParamsmin_dist_playerNUD = new Day2eEditor.DarkNumericUpDown();
             groupBox75.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)numericUpDown1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)numericUpDown2).BeginInit();
@@ -74,7 +74,6 @@
             groupBox75.Controls.Add(label29);
             groupBox75.Controls.Add(label28);
             groupBox75.Controls.Add(SpawnParamsmin_dist_playerNUD);
-            groupBox75.ForeColor = SystemColors.Control;
             groupBox75.Location = new Point(0, 0);
             groupBox75.Margin = new Padding(4, 3, 4, 3);
             groupBox75.Name = "groupBox75";
@@ -86,12 +85,13 @@
             // 
             // numericUpDown1
             // 
-            numericUpDown1.BackColor = Color.FromArgb(60, 63, 65);
+            numericUpDown1.BackColor = Color.FromArgb(56, 56, 56);
             numericUpDown1.DecimalPlaces = 1;
-            numericUpDown1.ForeColor = SystemColors.Control;
+            numericUpDown1.ForeColor = Color.FromArgb(230, 230, 230);
             numericUpDown1.Location = new Point(122, 227);
             numericUpDown1.Margin = new Padding(4, 3, 4, 3);
             numericUpDown1.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
+            numericUpDown1.BorderStyle = BorderStyle.FixedSingle;
             numericUpDown1.Name = "numericUpDown1";
             numericUpDown1.Size = new Size(79, 23);
             numericUpDown1.TabIndex = 20;
@@ -101,7 +101,7 @@
             // label191
             // 
             label191.AutoSize = true;
-            label191.ForeColor = SystemColors.Control;
+            label191.ForeColor = Color.FromArgb(230, 230, 230);
             label191.Location = new Point(20, 230);
             label191.Margin = new Padding(4, 0, 4, 0);
             label191.Name = "label191";
@@ -111,12 +111,13 @@
             // 
             // numericUpDown2
             // 
-            numericUpDown2.BackColor = Color.FromArgb(60, 63, 65);
+            numericUpDown2.BackColor = Color.FromArgb(56, 56, 56);
             numericUpDown2.DecimalPlaces = 1;
-            numericUpDown2.ForeColor = SystemColors.Control;
+            numericUpDown2.ForeColor = Color.FromArgb(230, 230, 230);
             numericUpDown2.Location = new Point(122, 197);
             numericUpDown2.Margin = new Padding(4, 3, 4, 3);
             numericUpDown2.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
+            numericUpDown2.BorderStyle = BorderStyle.FixedSingle;
             numericUpDown2.Name = "numericUpDown2";
             numericUpDown2.Size = new Size(79, 23);
             numericUpDown2.TabIndex = 18;
@@ -126,7 +127,7 @@
             // label192
             // 
             label192.AutoSize = true;
-            label192.ForeColor = SystemColors.Control;
+            label192.ForeColor = Color.FromArgb(230, 230, 230);
             label192.Location = new Point(20, 200);
             label192.Margin = new Padding(4, 0, 4, 0);
             label192.Name = "label192";
@@ -136,12 +137,13 @@
             // 
             // SpawnParamsmax_dist_staticNUD
             // 
-            SpawnParamsmax_dist_staticNUD.BackColor = Color.FromArgb(60, 63, 65);
+            SpawnParamsmax_dist_staticNUD.BackColor = Color.FromArgb(56, 56, 56);
             SpawnParamsmax_dist_staticNUD.DecimalPlaces = 1;
-            SpawnParamsmax_dist_staticNUD.ForeColor = SystemColors.Control;
+            SpawnParamsmax_dist_staticNUD.ForeColor = Color.FromArgb(230, 230, 230);
             SpawnParamsmax_dist_staticNUD.Location = new Point(122, 167);
             SpawnParamsmax_dist_staticNUD.Margin = new Padding(4, 3, 4, 3);
             SpawnParamsmax_dist_staticNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
+            SpawnParamsmax_dist_staticNUD.BorderStyle = BorderStyle.FixedSingle;
             SpawnParamsmax_dist_staticNUD.Name = "SpawnParamsmax_dist_staticNUD";
             SpawnParamsmax_dist_staticNUD.Size = new Size(79, 23);
             SpawnParamsmax_dist_staticNUD.TabIndex = 16;
@@ -150,12 +152,13 @@
             // 
             // SpawnParamsmin_dist_infectedNUD
             // 
-            SpawnParamsmin_dist_infectedNUD.BackColor = Color.FromArgb(60, 63, 65);
+            SpawnParamsmin_dist_infectedNUD.BackColor = Color.FromArgb(56, 56, 56);
             SpawnParamsmin_dist_infectedNUD.DecimalPlaces = 1;
-            SpawnParamsmin_dist_infectedNUD.ForeColor = SystemColors.Control;
+            SpawnParamsmin_dist_infectedNUD.ForeColor = Color.FromArgb(230, 230, 230);
             SpawnParamsmin_dist_infectedNUD.Location = new Point(122, 17);
             SpawnParamsmin_dist_infectedNUD.Margin = new Padding(4, 3, 4, 3);
             SpawnParamsmin_dist_infectedNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
+            SpawnParamsmin_dist_infectedNUD.BorderStyle = BorderStyle.FixedSingle;
             SpawnParamsmin_dist_infectedNUD.Name = "SpawnParamsmin_dist_infectedNUD";
             SpawnParamsmin_dist_infectedNUD.Size = new Size(79, 23);
             SpawnParamsmin_dist_infectedNUD.TabIndex = 6;
@@ -165,7 +168,7 @@
             // label30
             // 
             label30.AutoSize = true;
-            label30.ForeColor = SystemColors.Control;
+            label30.ForeColor = Color.FromArgb(230, 230, 230);
             label30.Location = new Point(20, 170);
             label30.Margin = new Padding(4, 0, 4, 0);
             label30.Name = "label30";
@@ -176,7 +179,7 @@
             // label27
             // 
             label27.AutoSize = true;
-            label27.ForeColor = SystemColors.Control;
+            label27.ForeColor = Color.FromArgb(230, 230, 230);
             label27.Location = new Point(20, 20);
             label27.Margin = new Padding(4, 0, 4, 0);
             label27.Name = "label27";
@@ -186,12 +189,13 @@
             // 
             // SpawnParamsmin_dist_staticNUD
             // 
-            SpawnParamsmin_dist_staticNUD.BackColor = Color.FromArgb(60, 63, 65);
+            SpawnParamsmin_dist_staticNUD.BackColor = Color.FromArgb(56, 56, 56);
             SpawnParamsmin_dist_staticNUD.DecimalPlaces = 1;
-            SpawnParamsmin_dist_staticNUD.ForeColor = SystemColors.Control;
+            SpawnParamsmin_dist_staticNUD.ForeColor = Color.FromArgb(230, 230, 230);
             SpawnParamsmin_dist_staticNUD.Location = new Point(122, 137);
             SpawnParamsmin_dist_staticNUD.Margin = new Padding(4, 3, 4, 3);
             SpawnParamsmin_dist_staticNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
+            SpawnParamsmin_dist_staticNUD.BorderStyle = BorderStyle.FixedSingle;
             SpawnParamsmin_dist_staticNUD.Name = "SpawnParamsmin_dist_staticNUD";
             SpawnParamsmin_dist_staticNUD.Size = new Size(79, 23);
             SpawnParamsmin_dist_staticNUD.TabIndex = 14;
@@ -201,7 +205,7 @@
             // label26
             // 
             label26.AutoSize = true;
-            label26.ForeColor = SystemColors.Control;
+            label26.ForeColor = Color.FromArgb(230, 230, 230);
             label26.Location = new Point(16, 50);
             label26.Margin = new Padding(4, 0, 4, 0);
             label26.Name = "label26";
@@ -212,7 +216,7 @@
             // label31
             // 
             label31.AutoSize = true;
-            label31.ForeColor = SystemColors.Control;
+            label31.ForeColor = Color.FromArgb(230, 230, 230);
             label31.Location = new Point(20, 140);
             label31.Margin = new Padding(4, 0, 4, 0);
             label31.Name = "label31";
@@ -222,12 +226,13 @@
             // 
             // SpawnParamsmax_dist_infectedNUD
             // 
-            SpawnParamsmax_dist_infectedNUD.BackColor = Color.FromArgb(60, 63, 65);
+            SpawnParamsmax_dist_infectedNUD.BackColor = Color.FromArgb(56, 56, 56);
             SpawnParamsmax_dist_infectedNUD.DecimalPlaces = 1;
-            SpawnParamsmax_dist_infectedNUD.ForeColor = SystemColors.Control;
+            SpawnParamsmax_dist_infectedNUD.ForeColor = Color.FromArgb(230, 230, 230);
             SpawnParamsmax_dist_infectedNUD.Location = new Point(122, 47);
             SpawnParamsmax_dist_infectedNUD.Margin = new Padding(4, 3, 4, 3);
             SpawnParamsmax_dist_infectedNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
+            SpawnParamsmax_dist_infectedNUD.BorderStyle = BorderStyle.FixedSingle;
             SpawnParamsmax_dist_infectedNUD.Name = "SpawnParamsmax_dist_infectedNUD";
             SpawnParamsmax_dist_infectedNUD.Size = new Size(79, 23);
             SpawnParamsmax_dist_infectedNUD.TabIndex = 8;
@@ -236,12 +241,13 @@
             // 
             // SpawnParamsmax_dist_playerNUD
             // 
-            SpawnParamsmax_dist_playerNUD.BackColor = Color.FromArgb(60, 63, 65);
+            SpawnParamsmax_dist_playerNUD.BackColor = Color.FromArgb(56, 56, 56);
             SpawnParamsmax_dist_playerNUD.DecimalPlaces = 1;
-            SpawnParamsmax_dist_playerNUD.ForeColor = SystemColors.Control;
+            SpawnParamsmax_dist_playerNUD.ForeColor = Color.FromArgb(230, 230, 230);
             SpawnParamsmax_dist_playerNUD.Location = new Point(122, 107);
             SpawnParamsmax_dist_playerNUD.Margin = new Padding(4, 3, 4, 3);
             SpawnParamsmax_dist_playerNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
+            SpawnParamsmax_dist_playerNUD.BorderStyle = BorderStyle.FixedSingle;
             SpawnParamsmax_dist_playerNUD.Name = "SpawnParamsmax_dist_playerNUD";
             SpawnParamsmax_dist_playerNUD.Size = new Size(79, 23);
             SpawnParamsmax_dist_playerNUD.TabIndex = 12;
@@ -251,7 +257,7 @@
             // label29
             // 
             label29.AutoSize = true;
-            label29.ForeColor = SystemColors.Control;
+            label29.ForeColor = Color.FromArgb(230, 230, 230);
             label29.Location = new Point(20, 80);
             label29.Margin = new Padding(4, 0, 4, 0);
             label29.Name = "label29";
@@ -262,7 +268,7 @@
             // label28
             // 
             label28.AutoSize = true;
-            label28.ForeColor = SystemColors.Control;
+            label28.ForeColor = Color.FromArgb(230, 230, 230);
             label28.Location = new Point(16, 110);
             label28.Margin = new Padding(4, 0, 4, 0);
             label28.Name = "label28";
@@ -272,12 +278,13 @@
             // 
             // SpawnParamsmin_dist_playerNUD
             // 
-            SpawnParamsmin_dist_playerNUD.BackColor = Color.FromArgb(60, 63, 65);
+            SpawnParamsmin_dist_playerNUD.BackColor = Color.FromArgb(56, 56, 56);
             SpawnParamsmin_dist_playerNUD.DecimalPlaces = 1;
-            SpawnParamsmin_dist_playerNUD.ForeColor = SystemColors.Control;
+            SpawnParamsmin_dist_playerNUD.ForeColor = Color.FromArgb(230, 230, 230);
             SpawnParamsmin_dist_playerNUD.Location = new Point(122, 77);
             SpawnParamsmin_dist_playerNUD.Margin = new Padding(4, 3, 4, 3);
             SpawnParamsmin_dist_playerNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
+            SpawnParamsmin_dist_playerNUD.BorderStyle = BorderStyle.FixedSingle;
             SpawnParamsmin_dist_playerNUD.Name = "SpawnParamsmin_dist_playerNUD";
             SpawnParamsmin_dist_playerNUD.Size = new Size(79, 23);
             SpawnParamsmin_dist_playerNUD.TabIndex = 10;
@@ -288,9 +295,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox75);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "cfgplayerspawnSpawnParamControl";
             Size = new Size(239, 275);
             groupBox75.ResumeLayout(false);
@@ -308,22 +315,22 @@
 
         #endregion
 
-        private GroupBox groupBox75;
-        private NumericUpDown numericUpDown1;
+        private Day2eEditor.DarkGroupBox groupBox75;
+        private Day2eEditor.DarkNumericUpDown numericUpDown1;
         private Label label191;
-        private NumericUpDown numericUpDown2;
+        private Day2eEditor.DarkNumericUpDown numericUpDown2;
         private Label label192;
-        private NumericUpDown SpawnParamsmax_dist_staticNUD;
-        private NumericUpDown SpawnParamsmin_dist_infectedNUD;
+        private Day2eEditor.DarkNumericUpDown SpawnParamsmax_dist_staticNUD;
+        private Day2eEditor.DarkNumericUpDown SpawnParamsmin_dist_infectedNUD;
         private Label label30;
         private Label label27;
-        private NumericUpDown SpawnParamsmin_dist_staticNUD;
+        private Day2eEditor.DarkNumericUpDown SpawnParamsmin_dist_staticNUD;
         private Label label26;
         private Label label31;
-        private NumericUpDown SpawnParamsmax_dist_infectedNUD;
-        private NumericUpDown SpawnParamsmax_dist_playerNUD;
+        private Day2eEditor.DarkNumericUpDown SpawnParamsmax_dist_infectedNUD;
+        private Day2eEditor.DarkNumericUpDown SpawnParamsmax_dist_playerNUD;
         private Label label29;
         private Label label28;
-        private NumericUpDown SpawnParamsmin_dist_playerNUD;
+        private Day2eEditor.DarkNumericUpDown SpawnParamsmin_dist_playerNUD;
     }
 }

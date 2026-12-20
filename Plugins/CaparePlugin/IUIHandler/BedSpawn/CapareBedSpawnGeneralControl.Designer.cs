@@ -28,39 +28,39 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
             NumberOfBedspawnAllowedNUDL = new Label();
-            NumberOfBedspawnAllowedNUD = new NumericUpDown();
+            NumberOfBedspawnAllowedNUD = new Day2eEditor.DarkNumericUpDown();
             UseRandomBedWhenMultipleCBL = new Label();
-            UseRandomBedWhenMultipleCB = new CheckBox();
+            UseRandomBedWhenMultipleCB = new Day2eEditor.DarkCheckBox();
             SpawnHeightOffsetNUDL = new Label();
-            SpawnHeightOffsetNUD = new NumericUpDown();
+            SpawnHeightOffsetNUD = new Day2eEditor.DarkNumericUpDown();
             BedLifetimeSecondsNUDL = new Label();
-            BedLifetimeSecondsNUD = new NumericUpDown();
+            BedLifetimeSecondsNUD = new Day2eEditor.DarkNumericUpDown();
             RefreshLifetimeOnUseCBL = new Label();
-            RefreshLifetimeOnUseCB = new CheckBox();
+            RefreshLifetimeOnUseCB = new Day2eEditor.DarkCheckBox();
             UseExpansionFlagRespawnCBL = new Label();
-            UseExpansionFlagRespawnCB = new CheckBox();
-            groupBox2 = new GroupBox();
+            UseExpansionFlagRespawnCB = new Day2eEditor.DarkCheckBox();
+            groupBox2 = new Day2eEditor.DarkGroupBox();
             CanDestroyOtherBedsCBL = new Label();
-            CanDestroyOtherBedsCB = new CheckBox();
+            CanDestroyOtherBedsCB = new Day2eEditor.DarkCheckBox();
             DestroyTimeSecondsNUDL = new Label();
-            DestroyTimeSecondsNUD = new NumericUpDown();
-            groupBox3 = new GroupBox();
+            DestroyTimeSecondsNUD = new Day2eEditor.DarkNumericUpDown();
+            groupBox3 = new Day2eEditor.DarkGroupBox();
             EnableSpawnSelectMenuCBL = new Label();
-            EnableSpawnSelectMenuCB = new CheckBox();
+            EnableSpawnSelectMenuCB = new Day2eEditor.DarkCheckBox();
             SpawnSelectTimeoutSecondsNUDL = new Label();
-            SpawnSelectTimeoutSecondsNUD = new NumericUpDown();
+            SpawnSelectTimeoutSecondsNUD = new Day2eEditor.DarkNumericUpDown();
             BedRespawnCooldownSecondsNUDL = new Label();
-            BedRespawnCooldownSecondsNUD = new NumericUpDown();
+            BedRespawnCooldownSecondsNUD = new Day2eEditor.DarkNumericUpDown();
             HideCharacterWhileSelectingCBL = new Label();
-            HideCharacterWhileSelectingCB = new CheckBox();
+            HideCharacterWhileSelectingCB = new Day2eEditor.DarkCheckBox();
             HoldXNUDL = new Label();
-            HoldXNUD = new NumericUpDown();
+            HoldXNUD = new Day2eEditor.DarkNumericUpDown();
             HoldYNUDL = new Label();
-            HoldYNUD = new NumericUpDown();
+            HoldYNUD = new Day2eEditor.DarkNumericUpDown();
             HoldZNUDL = new Label();
-            HoldZNUD = new NumericUpDown();
+            HoldZNUD = new Day2eEditor.DarkNumericUpDown();
             groupBox1.SuspendLayout();
             groupBox2.SuspendLayout();
             groupBox3.SuspendLayout();
@@ -89,7 +89,6 @@
             groupBox1.Controls.Add(RefreshLifetimeOnUseCB);
             groupBox1.Controls.Add(UseExpansionFlagRespawnCBL);
             groupBox1.Controls.Add(UseExpansionFlagRespawnCB);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
@@ -102,7 +101,7 @@
             // NumberOfBedspawnAllowedNUDL
             //
             NumberOfBedspawnAllowedNUDL.AutoSize = true;
-            NumberOfBedspawnAllowedNUDL.ForeColor = Color.FromArgb(220, 220, 220);
+            NumberOfBedspawnAllowedNUDL.ForeColor = Color.FromArgb(230, 230, 230);
             NumberOfBedspawnAllowedNUDL.Location = new Point(11, 28);
             NumberOfBedspawnAllowedNUDL.Margin = new Padding(4, 0, 4, 0);
             NumberOfBedspawnAllowedNUDL.Name = "NumberOfBedspawnAllowedNUDL";
@@ -111,12 +110,13 @@
             //
             // NumberOfBedspawnAllowedNUD
             //
-            NumberOfBedspawnAllowedNUD.BackColor = Color.FromArgb(60, 63, 65);
-            NumberOfBedspawnAllowedNUD.ForeColor = SystemColors.Control;
+            NumberOfBedspawnAllowedNUD.BackColor = Color.FromArgb(56, 56, 56);
+            NumberOfBedspawnAllowedNUD.ForeColor = Color.FromArgb(230, 230, 230);
             NumberOfBedspawnAllowedNUD.Location = new Point(190, 25);
             NumberOfBedspawnAllowedNUD.Margin = new Padding(4, 3, 4, 3);
             NumberOfBedspawnAllowedNUD.Maximum = new decimal(new int[] { 1000, 0, 0, 0 });
             NumberOfBedspawnAllowedNUD.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
+            NumberOfBedspawnAllowedNUD.BorderStyle = BorderStyle.FixedSingle;
             NumberOfBedspawnAllowedNUD.Name = "NumberOfBedspawnAllowedNUD";
             NumberOfBedspawnAllowedNUD.Size = new Size(230, 23);
             NumberOfBedspawnAllowedNUD.TabIndex = 1;
@@ -126,7 +126,7 @@
             // UseRandomBedWhenMultipleCBL
             //
             UseRandomBedWhenMultipleCBL.AutoSize = true;
-            UseRandomBedWhenMultipleCBL.ForeColor = Color.FromArgb(220, 220, 220);
+            UseRandomBedWhenMultipleCBL.ForeColor = Color.FromArgb(230, 230, 230);
             UseRandomBedWhenMultipleCBL.Location = new Point(11, 54);
             UseRandomBedWhenMultipleCBL.Margin = new Padding(4, 0, 4, 0);
             UseRandomBedWhenMultipleCBL.Name = "UseRandomBedWhenMultipleCBL";
@@ -141,13 +141,12 @@
             UseRandomBedWhenMultipleCB.Name = "UseRandomBedWhenMultipleCB";
             UseRandomBedWhenMultipleCB.Size = new Size(15, 14);
             UseRandomBedWhenMultipleCB.TabIndex = 3;
-            UseRandomBedWhenMultipleCB.UseVisualStyleBackColor = true;
             UseRandomBedWhenMultipleCB.CheckedChanged += UseRandomBedWhenMultipleCB_CheckedChanged;
             //
             // SpawnHeightOffsetNUDL
             //
             SpawnHeightOffsetNUDL.AutoSize = true;
-            SpawnHeightOffsetNUDL.ForeColor = Color.FromArgb(220, 220, 220);
+            SpawnHeightOffsetNUDL.ForeColor = Color.FromArgb(230, 230, 230);
             SpawnHeightOffsetNUDL.Location = new Point(11, 86);
             SpawnHeightOffsetNUDL.Margin = new Padding(4, 0, 4, 0);
             SpawnHeightOffsetNUDL.Name = "SpawnHeightOffsetNUDL";
@@ -156,13 +155,14 @@
             //
             // SpawnHeightOffsetNUD
             //
-            SpawnHeightOffsetNUD.BackColor = Color.FromArgb(60, 63, 65);
+            SpawnHeightOffsetNUD.BackColor = Color.FromArgb(56, 56, 56);
             SpawnHeightOffsetNUD.DecimalPlaces = 2;
-            SpawnHeightOffsetNUD.ForeColor = SystemColors.Control;
+            SpawnHeightOffsetNUD.ForeColor = Color.FromArgb(230, 230, 230);
             SpawnHeightOffsetNUD.Increment = new decimal(new int[] { 1, 0, 0, 65536 });
             SpawnHeightOffsetNUD.Location = new Point(190, 83);
             SpawnHeightOffsetNUD.Margin = new Padding(4, 3, 4, 3);
             SpawnHeightOffsetNUD.Maximum = new decimal(new int[] { 10, 0, 0, 0 });
+            SpawnHeightOffsetNUD.BorderStyle = BorderStyle.FixedSingle;
             SpawnHeightOffsetNUD.Name = "SpawnHeightOffsetNUD";
             SpawnHeightOffsetNUD.Size = new Size(230, 23);
             SpawnHeightOffsetNUD.TabIndex = 5;
@@ -172,7 +172,7 @@
             // BedLifetimeSecondsNUDL
             //
             BedLifetimeSecondsNUDL.AutoSize = true;
-            BedLifetimeSecondsNUDL.ForeColor = Color.FromArgb(220, 220, 220);
+            BedLifetimeSecondsNUDL.ForeColor = Color.FromArgb(230, 230, 230);
             BedLifetimeSecondsNUDL.Location = new Point(11, 115);
             BedLifetimeSecondsNUDL.Margin = new Padding(4, 0, 4, 0);
             BedLifetimeSecondsNUDL.Name = "BedLifetimeSecondsNUDL";
@@ -181,11 +181,12 @@
             //
             // BedLifetimeSecondsNUD
             //
-            BedLifetimeSecondsNUD.BackColor = Color.FromArgb(60, 63, 65);
-            BedLifetimeSecondsNUD.ForeColor = SystemColors.Control;
+            BedLifetimeSecondsNUD.BackColor = Color.FromArgb(56, 56, 56);
+            BedLifetimeSecondsNUD.ForeColor = Color.FromArgb(230, 230, 230);
             BedLifetimeSecondsNUD.Location = new Point(190, 112);
             BedLifetimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             BedLifetimeSecondsNUD.Maximum = new decimal(new int[] { 100000000, 0, 0, 0 });
+            BedLifetimeSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
             BedLifetimeSecondsNUD.Name = "BedLifetimeSecondsNUD";
             BedLifetimeSecondsNUD.Size = new Size(230, 23);
             BedLifetimeSecondsNUD.TabIndex = 7;
@@ -195,7 +196,7 @@
             // RefreshLifetimeOnUseCBL
             //
             RefreshLifetimeOnUseCBL.AutoSize = true;
-            RefreshLifetimeOnUseCBL.ForeColor = Color.FromArgb(220, 220, 220);
+            RefreshLifetimeOnUseCBL.ForeColor = Color.FromArgb(230, 230, 230);
             RefreshLifetimeOnUseCBL.Location = new Point(11, 141);
             RefreshLifetimeOnUseCBL.Margin = new Padding(4, 0, 4, 0);
             RefreshLifetimeOnUseCBL.Name = "RefreshLifetimeOnUseCBL";
@@ -210,13 +211,12 @@
             RefreshLifetimeOnUseCB.Name = "RefreshLifetimeOnUseCB";
             RefreshLifetimeOnUseCB.Size = new Size(15, 14);
             RefreshLifetimeOnUseCB.TabIndex = 9;
-            RefreshLifetimeOnUseCB.UseVisualStyleBackColor = true;
             RefreshLifetimeOnUseCB.CheckedChanged += RefreshLifetimeOnUseCB_CheckedChanged;
             //
             // UseExpansionFlagRespawnCBL
             //
             UseExpansionFlagRespawnCBL.AutoSize = true;
-            UseExpansionFlagRespawnCBL.ForeColor = Color.FromArgb(220, 220, 220);
+            UseExpansionFlagRespawnCBL.ForeColor = Color.FromArgb(230, 230, 230);
             UseExpansionFlagRespawnCBL.Location = new Point(11, 170);
             UseExpansionFlagRespawnCBL.Margin = new Padding(4, 0, 4, 0);
             UseExpansionFlagRespawnCBL.Name = "UseExpansionFlagRespawnCBL";
@@ -231,7 +231,6 @@
             UseExpansionFlagRespawnCB.Name = "UseExpansionFlagRespawnCB";
             UseExpansionFlagRespawnCB.Size = new Size(15, 14);
             UseExpansionFlagRespawnCB.TabIndex = 11;
-            UseExpansionFlagRespawnCB.UseVisualStyleBackColor = true;
             UseExpansionFlagRespawnCB.CheckedChanged += UseExpansionFlagRespawnCB_CheckedChanged;
             //
             // groupBox2
@@ -240,7 +239,6 @@
             groupBox2.Controls.Add(CanDestroyOtherBedsCB);
             groupBox2.Controls.Add(DestroyTimeSecondsNUDL);
             groupBox2.Controls.Add(DestroyTimeSecondsNUD);
-            groupBox2.ForeColor = SystemColors.Control;
             groupBox2.Location = new Point(0, 209);
             groupBox2.Margin = new Padding(4, 3, 4, 3);
             groupBox2.Name = "groupBox2";
@@ -253,7 +251,7 @@
             // CanDestroyOtherBedsCBL
             //
             CanDestroyOtherBedsCBL.AutoSize = true;
-            CanDestroyOtherBedsCBL.ForeColor = Color.FromArgb(220, 220, 220);
+            CanDestroyOtherBedsCBL.ForeColor = Color.FromArgb(230, 230, 230);
             CanDestroyOtherBedsCBL.Location = new Point(11, 25);
             CanDestroyOtherBedsCBL.Margin = new Padding(4, 0, 4, 0);
             CanDestroyOtherBedsCBL.Name = "CanDestroyOtherBedsCBL";
@@ -268,13 +266,12 @@
             CanDestroyOtherBedsCB.Name = "CanDestroyOtherBedsCB";
             CanDestroyOtherBedsCB.Size = new Size(15, 14);
             CanDestroyOtherBedsCB.TabIndex = 13;
-            CanDestroyOtherBedsCB.UseVisualStyleBackColor = true;
             CanDestroyOtherBedsCB.CheckedChanged += CanDestroyOtherBedsCB_CheckedChanged;
             //
             // DestroyTimeSecondsNUDL
             //
             DestroyTimeSecondsNUDL.AutoSize = true;
-            DestroyTimeSecondsNUDL.ForeColor = Color.FromArgb(220, 220, 220);
+            DestroyTimeSecondsNUDL.ForeColor = Color.FromArgb(230, 230, 230);
             DestroyTimeSecondsNUDL.Location = new Point(11, 57);
             DestroyTimeSecondsNUDL.Margin = new Padding(4, 0, 4, 0);
             DestroyTimeSecondsNUDL.Name = "DestroyTimeSecondsNUDL";
@@ -283,12 +280,13 @@
             //
             // DestroyTimeSecondsNUD
             //
-            DestroyTimeSecondsNUD.BackColor = Color.FromArgb(60, 63, 65);
-            DestroyTimeSecondsNUD.ForeColor = SystemColors.Control;
+            DestroyTimeSecondsNUD.BackColor = Color.FromArgb(56, 56, 56);
+            DestroyTimeSecondsNUD.ForeColor = Color.FromArgb(230, 230, 230);
             DestroyTimeSecondsNUD.Location = new Point(190, 54);
             DestroyTimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             DestroyTimeSecondsNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             DestroyTimeSecondsNUD.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
+            DestroyTimeSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
             DestroyTimeSecondsNUD.Name = "DestroyTimeSecondsNUD";
             DestroyTimeSecondsNUD.Size = new Size(230, 23);
             DestroyTimeSecondsNUD.TabIndex = 15;
@@ -311,7 +309,6 @@
             groupBox3.Controls.Add(HoldYNUD);
             groupBox3.Controls.Add(HoldZNUDL);
             groupBox3.Controls.Add(HoldZNUD);
-            groupBox3.ForeColor = SystemColors.Control;
             groupBox3.Location = new Point(0, 302);
             groupBox3.Margin = new Padding(4, 3, 4, 3);
             groupBox3.Name = "groupBox3";
@@ -324,7 +321,7 @@
             // EnableSpawnSelectMenuCBL
             //
             EnableSpawnSelectMenuCBL.AutoSize = true;
-            EnableSpawnSelectMenuCBL.ForeColor = Color.FromArgb(220, 220, 220);
+            EnableSpawnSelectMenuCBL.ForeColor = Color.FromArgb(230, 230, 230);
             EnableSpawnSelectMenuCBL.Location = new Point(11, 25);
             EnableSpawnSelectMenuCBL.Margin = new Padding(4, 0, 4, 0);
             EnableSpawnSelectMenuCBL.Name = "EnableSpawnSelectMenuCBL";
@@ -339,13 +336,12 @@
             EnableSpawnSelectMenuCB.Name = "EnableSpawnSelectMenuCB";
             EnableSpawnSelectMenuCB.Size = new Size(15, 14);
             EnableSpawnSelectMenuCB.TabIndex = 17;
-            EnableSpawnSelectMenuCB.UseVisualStyleBackColor = true;
             EnableSpawnSelectMenuCB.CheckedChanged += EnableSpawnSelectMenuCB_CheckedChanged;
             //
             // SpawnSelectTimeoutSecondsNUDL
             //
             SpawnSelectTimeoutSecondsNUDL.AutoSize = true;
-            SpawnSelectTimeoutSecondsNUDL.ForeColor = Color.FromArgb(220, 220, 220);
+            SpawnSelectTimeoutSecondsNUDL.ForeColor = Color.FromArgb(230, 230, 230);
             SpawnSelectTimeoutSecondsNUDL.Location = new Point(11, 57);
             SpawnSelectTimeoutSecondsNUDL.Margin = new Padding(4, 0, 4, 0);
             SpawnSelectTimeoutSecondsNUDL.Name = "SpawnSelectTimeoutSecondsNUDL";
@@ -354,12 +350,13 @@
             //
             // SpawnSelectTimeoutSecondsNUD
             //
-            SpawnSelectTimeoutSecondsNUD.BackColor = Color.FromArgb(60, 63, 65);
-            SpawnSelectTimeoutSecondsNUD.ForeColor = SystemColors.Control;
+            SpawnSelectTimeoutSecondsNUD.BackColor = Color.FromArgb(56, 56, 56);
+            SpawnSelectTimeoutSecondsNUD.ForeColor = Color.FromArgb(230, 230, 230);
             SpawnSelectTimeoutSecondsNUD.Location = new Point(190, 54);
             SpawnSelectTimeoutSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             SpawnSelectTimeoutSecondsNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             SpawnSelectTimeoutSecondsNUD.Minimum = new decimal(new int[] { 10, 0, 0, 0 });
+            SpawnSelectTimeoutSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
             SpawnSelectTimeoutSecondsNUD.Name = "SpawnSelectTimeoutSecondsNUD";
             SpawnSelectTimeoutSecondsNUD.Size = new Size(230, 23);
             SpawnSelectTimeoutSecondsNUD.TabIndex = 19;
@@ -369,7 +366,7 @@
             // BedRespawnCooldownSecondsNUDL
             //
             BedRespawnCooldownSecondsNUDL.AutoSize = true;
-            BedRespawnCooldownSecondsNUDL.ForeColor = Color.FromArgb(220, 220, 220);
+            BedRespawnCooldownSecondsNUDL.ForeColor = Color.FromArgb(230, 230, 230);
             BedRespawnCooldownSecondsNUDL.Location = new Point(11, 86);
             BedRespawnCooldownSecondsNUDL.Margin = new Padding(4, 0, 4, 0);
             BedRespawnCooldownSecondsNUDL.Name = "BedRespawnCooldownSecondsNUDL";
@@ -378,11 +375,12 @@
             //
             // BedRespawnCooldownSecondsNUD
             //
-            BedRespawnCooldownSecondsNUD.BackColor = Color.FromArgb(60, 63, 65);
-            BedRespawnCooldownSecondsNUD.ForeColor = SystemColors.Control;
+            BedRespawnCooldownSecondsNUD.BackColor = Color.FromArgb(56, 56, 56);
+            BedRespawnCooldownSecondsNUD.ForeColor = Color.FromArgb(230, 230, 230);
             BedRespawnCooldownSecondsNUD.Location = new Point(190, 83);
             BedRespawnCooldownSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             BedRespawnCooldownSecondsNUD.Maximum = new decimal(new int[] { 100000000, 0, 0, 0 });
+            BedRespawnCooldownSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
             BedRespawnCooldownSecondsNUD.Name = "BedRespawnCooldownSecondsNUD";
             BedRespawnCooldownSecondsNUD.Size = new Size(230, 23);
             BedRespawnCooldownSecondsNUD.TabIndex = 21;
@@ -392,7 +390,7 @@
             // HideCharacterWhileSelectingCBL
             //
             HideCharacterWhileSelectingCBL.AutoSize = true;
-            HideCharacterWhileSelectingCBL.ForeColor = Color.FromArgb(220, 220, 220);
+            HideCharacterWhileSelectingCBL.ForeColor = Color.FromArgb(230, 230, 230);
             HideCharacterWhileSelectingCBL.Location = new Point(11, 112);
             HideCharacterWhileSelectingCBL.Margin = new Padding(4, 0, 4, 0);
             HideCharacterWhileSelectingCBL.Name = "HideCharacterWhileSelectingCBL";
@@ -407,13 +405,12 @@
             HideCharacterWhileSelectingCB.Name = "HideCharacterWhileSelectingCB";
             HideCharacterWhileSelectingCB.Size = new Size(15, 14);
             HideCharacterWhileSelectingCB.TabIndex = 23;
-            HideCharacterWhileSelectingCB.UseVisualStyleBackColor = true;
             HideCharacterWhileSelectingCB.CheckedChanged += HideCharacterWhileSelectingCB_CheckedChanged;
             //
             // HoldXNUDL
             //
             HoldXNUDL.AutoSize = true;
-            HoldXNUDL.ForeColor = Color.FromArgb(220, 220, 220);
+            HoldXNUDL.ForeColor = Color.FromArgb(230, 230, 230);
             HoldXNUDL.Location = new Point(11, 144);
             HoldXNUDL.Margin = new Padding(4, 0, 4, 0);
             HoldXNUDL.Name = "HoldXNUDL";
@@ -422,13 +419,14 @@
             //
             // HoldXNUD
             //
-            HoldXNUD.BackColor = Color.FromArgb(60, 63, 65);
+            HoldXNUD.BackColor = Color.FromArgb(56, 56, 56);
             HoldXNUD.DecimalPlaces = 3;
-            HoldXNUD.ForeColor = SystemColors.Control;
+            HoldXNUD.ForeColor = Color.FromArgb(230, 230, 230);
             HoldXNUD.Location = new Point(190, 141);
             HoldXNUD.Margin = new Padding(4, 3, 4, 3);
             HoldXNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             HoldXNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
+            HoldXNUD.BorderStyle = BorderStyle.FixedSingle;
             HoldXNUD.Name = "HoldXNUD";
             HoldXNUD.Size = new Size(230, 23);
             HoldXNUD.TabIndex = 25;
@@ -438,7 +436,7 @@
             // HoldYNUDL
             //
             HoldYNUDL.AutoSize = true;
-            HoldYNUDL.ForeColor = Color.FromArgb(220, 220, 220);
+            HoldYNUDL.ForeColor = Color.FromArgb(230, 230, 230);
             HoldYNUDL.Location = new Point(11, 173);
             HoldYNUDL.Margin = new Padding(4, 0, 4, 0);
             HoldYNUDL.Name = "HoldYNUDL";
@@ -447,13 +445,14 @@
             //
             // HoldYNUD
             //
-            HoldYNUD.BackColor = Color.FromArgb(60, 63, 65);
+            HoldYNUD.BackColor = Color.FromArgb(56, 56, 56);
             HoldYNUD.DecimalPlaces = 3;
-            HoldYNUD.ForeColor = SystemColors.Control;
+            HoldYNUD.ForeColor = Color.FromArgb(230, 230, 230);
             HoldYNUD.Location = new Point(190, 170);
             HoldYNUD.Margin = new Padding(4, 3, 4, 3);
             HoldYNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             HoldYNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
+            HoldYNUD.BorderStyle = BorderStyle.FixedSingle;
             HoldYNUD.Name = "HoldYNUD";
             HoldYNUD.Size = new Size(230, 23);
             HoldYNUD.TabIndex = 27;
@@ -463,7 +462,7 @@
             // HoldZNUDL
             //
             HoldZNUDL.AutoSize = true;
-            HoldZNUDL.ForeColor = Color.FromArgb(220, 220, 220);
+            HoldZNUDL.ForeColor = Color.FromArgb(230, 230, 230);
             HoldZNUDL.Location = new Point(11, 202);
             HoldZNUDL.Margin = new Padding(4, 0, 4, 0);
             HoldZNUDL.Name = "HoldZNUDL";
@@ -472,13 +471,14 @@
             //
             // HoldZNUD
             //
-            HoldZNUD.BackColor = Color.FromArgb(60, 63, 65);
+            HoldZNUD.BackColor = Color.FromArgb(56, 56, 56);
             HoldZNUD.DecimalPlaces = 3;
-            HoldZNUD.ForeColor = SystemColors.Control;
+            HoldZNUD.ForeColor = Color.FromArgb(230, 230, 230);
             HoldZNUD.Location = new Point(190, 199);
             HoldZNUD.Margin = new Padding(4, 3, 4, 3);
             HoldZNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             HoldZNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
+            HoldZNUD.BorderStyle = BorderStyle.FixedSingle;
             HoldZNUD.Name = "HoldZNUD";
             HoldZNUD.Size = new Size(230, 23);
             HoldZNUD.TabIndex = 29;
@@ -489,11 +489,11 @@
             //
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
             Controls.Add(groupBox2);
             Controls.Add(groupBox3);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "CapareBedSpawnGeneralControl";
             Size = new Size(435, 534);
             groupBox1.ResumeLayout(false);
@@ -516,38 +516,38 @@
 
         #endregion
 
-        private GroupBox groupBox1;
+        private Day2eEditor.DarkGroupBox groupBox1;
         private Label NumberOfBedspawnAllowedNUDL;
-        private NumericUpDown NumberOfBedspawnAllowedNUD;
+        private Day2eEditor.DarkNumericUpDown NumberOfBedspawnAllowedNUD;
         private Label UseRandomBedWhenMultipleCBL;
-        private CheckBox UseRandomBedWhenMultipleCB;
+        private Day2eEditor.DarkCheckBox UseRandomBedWhenMultipleCB;
         private Label SpawnHeightOffsetNUDL;
-        private NumericUpDown SpawnHeightOffsetNUD;
+        private Day2eEditor.DarkNumericUpDown SpawnHeightOffsetNUD;
         private Label BedLifetimeSecondsNUDL;
-        private NumericUpDown BedLifetimeSecondsNUD;
+        private Day2eEditor.DarkNumericUpDown BedLifetimeSecondsNUD;
         private Label RefreshLifetimeOnUseCBL;
-        private CheckBox RefreshLifetimeOnUseCB;
+        private Day2eEditor.DarkCheckBox RefreshLifetimeOnUseCB;
         private Label UseExpansionFlagRespawnCBL;
-        private CheckBox UseExpansionFlagRespawnCB;
-        private GroupBox groupBox2;
+        private Day2eEditor.DarkCheckBox UseExpansionFlagRespawnCB;
+        private Day2eEditor.DarkGroupBox groupBox2;
         private Label CanDestroyOtherBedsCBL;
-        private CheckBox CanDestroyOtherBedsCB;
+        private Day2eEditor.DarkCheckBox CanDestroyOtherBedsCB;
         private Label DestroyTimeSecondsNUDL;
-        private NumericUpDown DestroyTimeSecondsNUD;
-        private GroupBox groupBox3;
+        private Day2eEditor.DarkNumericUpDown DestroyTimeSecondsNUD;
+        private Day2eEditor.DarkGroupBox groupBox3;
         private Label EnableSpawnSelectMenuCBL;
-        private CheckBox EnableSpawnSelectMenuCB;
+        private Day2eEditor.DarkCheckBox EnableSpawnSelectMenuCB;
         private Label SpawnSelectTimeoutSecondsNUDL;
-        private NumericUpDown SpawnSelectTimeoutSecondsNUD;
+        private Day2eEditor.DarkNumericUpDown SpawnSelectTimeoutSecondsNUD;
         private Label BedRespawnCooldownSecondsNUDL;
-        private NumericUpDown BedRespawnCooldownSecondsNUD;
+        private Day2eEditor.DarkNumericUpDown BedRespawnCooldownSecondsNUD;
         private Label HideCharacterWhileSelectingCBL;
-        private CheckBox HideCharacterWhileSelectingCB;
+        private Day2eEditor.DarkCheckBox HideCharacterWhileSelectingCB;
         private Label HoldXNUDL;
-        private NumericUpDown HoldXNUD;
+        private Day2eEditor.DarkNumericUpDown HoldXNUD;
         private Label HoldYNUDL;
-        private NumericUpDown HoldYNUD;
+        private Day2eEditor.DarkNumericUpDown HoldYNUD;
         private Label HoldZNUDL;
-        private NumericUpDown HoldZNUD;
+        private Day2eEditor.DarkNumericUpDown HoldZNUD;
     }
 }

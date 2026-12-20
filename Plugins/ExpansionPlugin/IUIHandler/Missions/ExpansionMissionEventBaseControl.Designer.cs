@@ -28,10 +28,10 @@
         /// </summary>
         private void InitializeComponent()
         {
-            ContaminatedAreaGB = new GroupBox();
+            ContaminatedAreaGB = new Day2eEditor.DarkGroupBox();
             RewardTB = new TextBox();
-            ObjectiveNUD = new NumericUpDown();
-            DifficultyNUD = new NumericUpDown();
+            ObjectiveNUD = new Day2eEditor.DarkNumericUpDown();
+            DifficultyNUD = new Day2eEditor.DarkNumericUpDown();
             label4 = new Label();
             label3 = new Label();
             label2 = new Label();
@@ -40,9 +40,9 @@
             darkLabel182 = new Label();
             darkLabel178 = new Label();
             MissionNameTB = new TextBox();
-            EnabledCB = new CheckBox();
-            WeightNUD = new NumericUpDown();
-            MissionMaxTimeNUD = new NumericUpDown();
+            EnabledCB = new Day2eEditor.DarkCheckBox();
+            WeightNUD = new Day2eEditor.DarkNumericUpDown();
+            MissionMaxTimeNUD = new Day2eEditor.DarkNumericUpDown();
             ContaminatedAreaGB.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)ObjectiveNUD).BeginInit();
             ((System.ComponentModel.ISupportInitialize)DifficultyNUD).BeginInit();
@@ -66,7 +66,6 @@
             ContaminatedAreaGB.Controls.Add(EnabledCB);
             ContaminatedAreaGB.Controls.Add(WeightNUD);
             ContaminatedAreaGB.Controls.Add(MissionMaxTimeNUD);
-            ContaminatedAreaGB.ForeColor = SystemColors.Control;
             ContaminatedAreaGB.Location = new Point(0, 0);
             ContaminatedAreaGB.Margin = new Padding(4, 3, 4, 3);
             ContaminatedAreaGB.Name = "ContaminatedAreaGB";
@@ -78,11 +77,12 @@
             // 
             // RewardTB
             // 
-            RewardTB.BackColor = Color.FromArgb(60, 63, 65);
+            RewardTB.BackColor = Color.FromArgb(56, 56, 56);
             RewardTB.Enabled = false;
-            RewardTB.ForeColor = SystemColors.Control;
+            RewardTB.ForeColor = Color.FromArgb(230, 230, 230);
             RewardTB.Location = new Point(184, 202);
             RewardTB.Margin = new Padding(4, 3, 4, 3);
+            RewardTB.BorderStyle = BorderStyle.FixedSingle;
             RewardTB.Name = "RewardTB";
             RewardTB.Size = new Size(257, 23);
             RewardTB.TabIndex = 15;
@@ -90,12 +90,13 @@
             // 
             // ObjectiveNUD
             // 
-            ObjectiveNUD.BackColor = Color.FromArgb(60, 63, 65);
+            ObjectiveNUD.BackColor = Color.FromArgb(56, 56, 56);
             ObjectiveNUD.Enabled = false;
-            ObjectiveNUD.ForeColor = SystemColors.Control;
+            ObjectiveNUD.ForeColor = Color.FromArgb(230, 230, 230);
             ObjectiveNUD.Location = new Point(184, 172);
             ObjectiveNUD.Margin = new Padding(4, 3, 4, 3);
             ObjectiveNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            ObjectiveNUD.BorderStyle = BorderStyle.FixedSingle;
             ObjectiveNUD.Name = "ObjectiveNUD";
             ObjectiveNUD.Size = new Size(151, 23);
             ObjectiveNUD.TabIndex = 14;
@@ -105,12 +106,13 @@
             // 
             // DifficultyNUD
             // 
-            DifficultyNUD.BackColor = Color.FromArgb(60, 63, 65);
+            DifficultyNUD.BackColor = Color.FromArgb(56, 56, 56);
             DifficultyNUD.Enabled = false;
-            DifficultyNUD.ForeColor = SystemColors.Control;
+            DifficultyNUD.ForeColor = Color.FromArgb(230, 230, 230);
             DifficultyNUD.Location = new Point(184, 143);
             DifficultyNUD.Margin = new Padding(4, 3, 4, 3);
             DifficultyNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            DifficultyNUD.BorderStyle = BorderStyle.FixedSingle;
             DifficultyNUD.Name = "DifficultyNUD";
             DifficultyNUD.Size = new Size(151, 23);
             DifficultyNUD.TabIndex = 13;
@@ -121,7 +123,7 @@
             // label4
             // 
             label4.AutoSize = true;
-            label4.ForeColor = Color.FromArgb(220, 220, 220);
+            label4.ForeColor = Color.FromArgb(230, 230, 230);
             label4.Location = new Point(15, 145);
             label4.Margin = new Padding(4, 0, 4, 0);
             label4.Name = "label4";
@@ -132,7 +134,7 @@
             // label3
             // 
             label3.AutoSize = true;
-            label3.ForeColor = Color.FromArgb(220, 220, 220);
+            label3.ForeColor = Color.FromArgb(230, 230, 230);
             label3.Location = new Point(15, 175);
             label3.Margin = new Padding(4, 0, 4, 0);
             label3.Name = "label3";
@@ -143,7 +145,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.ForeColor = Color.FromArgb(220, 220, 220);
+            label2.ForeColor = Color.FromArgb(230, 230, 230);
             label2.Location = new Point(15, 205);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
@@ -154,7 +156,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.ForeColor = Color.FromArgb(220, 220, 220);
+            label1.ForeColor = Color.FromArgb(230, 230, 230);
             label1.Location = new Point(15, 115);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
@@ -165,7 +167,7 @@
             // darkLabel181
             // 
             darkLabel181.AutoSize = true;
-            darkLabel181.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel181.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel181.Location = new Point(15, 55);
             darkLabel181.Margin = new Padding(4, 0, 4, 0);
             darkLabel181.Name = "darkLabel181";
@@ -177,7 +179,7 @@
             // darkLabel182
             // 
             darkLabel182.AutoSize = true;
-            darkLabel182.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel182.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel182.Location = new Point(15, 85);
             darkLabel182.Margin = new Padding(4, 0, 4, 0);
             darkLabel182.Name = "darkLabel182";
@@ -188,7 +190,7 @@
             // darkLabel178
             // 
             darkLabel178.AutoSize = true;
-            darkLabel178.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel178.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel178.Location = new Point(15, 25);
             darkLabel178.Margin = new Padding(4, 0, 4, 0);
             darkLabel178.Name = "darkLabel178";
@@ -198,10 +200,11 @@
             // 
             // MissionNameTB
             // 
-            MissionNameTB.BackColor = Color.FromArgb(60, 63, 65);
-            MissionNameTB.ForeColor = SystemColors.Control;
+            MissionNameTB.BackColor = Color.FromArgb(56, 56, 56);
+            MissionNameTB.ForeColor = Color.FromArgb(230, 230, 230);
             MissionNameTB.Location = new Point(184, 112);
             MissionNameTB.Margin = new Padding(4, 3, 4, 3);
+            MissionNameTB.BorderStyle = BorderStyle.FixedSingle;
             MissionNameTB.Name = "MissionNameTB";
             MissionNameTB.Size = new Size(416, 23);
             MissionNameTB.TabIndex = 3;
@@ -210,7 +213,7 @@
             // EnabledCB
             // 
             EnabledCB.AutoSize = true;
-            EnabledCB.ForeColor = SystemColors.Control;
+            EnabledCB.ForeColor = Color.FromArgb(230, 230, 230);
             EnabledCB.Location = new Point(185, 24);
             EnabledCB.Margin = new Padding(4, 3, 4, 3);
             EnabledCB.Name = "EnabledCB";
@@ -218,17 +221,17 @@
             EnabledCB.TabIndex = 4;
             EnabledCB.Tag = "Enabled";
             EnabledCB.TextAlign = ContentAlignment.MiddleRight;
-            EnabledCB.UseVisualStyleBackColor = true;
             EnabledCB.CheckedChanged += EnabledCB_CheckedChanged;
             // 
             // WeightNUD
             // 
-            WeightNUD.BackColor = Color.FromArgb(60, 63, 65);
+            WeightNUD.BackColor = Color.FromArgb(56, 56, 56);
             WeightNUD.DecimalPlaces = 1;
-            WeightNUD.ForeColor = SystemColors.Control;
+            WeightNUD.ForeColor = Color.FromArgb(230, 230, 230);
             WeightNUD.Location = new Point(184, 47);
             WeightNUD.Margin = new Padding(4, 3, 4, 3);
             WeightNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            WeightNUD.BorderStyle = BorderStyle.FixedSingle;
             WeightNUD.Name = "WeightNUD";
             WeightNUD.Size = new Size(118, 23);
             WeightNUD.TabIndex = 7;
@@ -238,11 +241,12 @@
             // 
             // MissionMaxTimeNUD
             // 
-            MissionMaxTimeNUD.BackColor = Color.FromArgb(60, 63, 65);
-            MissionMaxTimeNUD.ForeColor = SystemColors.Control;
+            MissionMaxTimeNUD.BackColor = Color.FromArgb(56, 56, 56);
+            MissionMaxTimeNUD.ForeColor = Color.FromArgb(230, 230, 230);
             MissionMaxTimeNUD.Location = new Point(184, 83);
             MissionMaxTimeNUD.Margin = new Padding(4, 3, 4, 3);
             MissionMaxTimeNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            MissionMaxTimeNUD.BorderStyle = BorderStyle.FixedSingle;
             MissionMaxTimeNUD.Name = "MissionMaxTimeNUD";
             MissionMaxTimeNUD.Size = new Size(118, 23);
             MissionMaxTimeNUD.TabIndex = 9;
@@ -254,9 +258,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(ContaminatedAreaGB);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionMissionEventBaseControl";
             Size = new Size(612, 240);
             ContaminatedAreaGB.ResumeLayout(false);
@@ -270,10 +274,10 @@
 
         #endregion
 
-        private GroupBox ContaminatedAreaGB;
+        private Day2eEditor.DarkGroupBox ContaminatedAreaGB;
         private TextBox RewardTB;
-        private NumericUpDown ObjectiveNUD;
-        private NumericUpDown DifficultyNUD;
+        private Day2eEditor.DarkNumericUpDown ObjectiveNUD;
+        private Day2eEditor.DarkNumericUpDown DifficultyNUD;
         private Label label4;
         private Label label3;
         private Label label2;
@@ -282,8 +286,8 @@
         private Label darkLabel182;
         private Label darkLabel178;
         private TextBox MissionNameTB;
-        private CheckBox EnabledCB;
-        private NumericUpDown WeightNUD;
-        private NumericUpDown MissionMaxTimeNUD;
+        private Day2eEditor.DarkCheckBox EnabledCB;
+        private Day2eEditor.DarkNumericUpDown WeightNUD;
+        private Day2eEditor.DarkNumericUpDown MissionMaxTimeNUD;
     }
 }

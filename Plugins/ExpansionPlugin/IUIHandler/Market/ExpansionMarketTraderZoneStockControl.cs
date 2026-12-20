@@ -37,9 +37,9 @@ namespace ExpansionPlugin
 
             dataGridView1.RowHeadersVisible = false;
 
-            dataGridView1.BackgroundColor = Color.FromArgb(60, 63, 65);
+            dataGridView1.BackgroundColor = DarkTheme.Input;
 
-            dataGridView1.DefaultCellStyle.BackColor = Color.FromArgb(60, 63, 65);
+            dataGridView1.DefaultCellStyle.BackColor = DarkTheme.Input;
             dataGridView1.DefaultCellStyle.ForeColor = SystemColors.Control;
 
             dataGridView1.DefaultCellStyle.SelectionBackColor = Color.FromArgb(75, 110, 175); 

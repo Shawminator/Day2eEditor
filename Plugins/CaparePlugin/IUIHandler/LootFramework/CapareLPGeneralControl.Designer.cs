@@ -28,9 +28,9 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
             NumberOfExtraMagsForDefinedWeaponsL = new Label();
-            NumberOfExtraMagsForDefinedWeaponsNUD = new NumericUpDown();
+            NumberOfExtraMagsForDefinedWeaponsNUD = new Day2eEditor.DarkNumericUpDown();
             groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)NumberOfExtraMagsForDefinedWeaponsNUD).BeginInit();
             SuspendLayout();
@@ -39,7 +39,6 @@
             //
             groupBox1.Controls.Add(NumberOfExtraMagsForDefinedWeaponsL);
             groupBox1.Controls.Add(NumberOfExtraMagsForDefinedWeaponsNUD);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
@@ -52,7 +51,7 @@
             // NumberOfExtraMagsForDefinedWeaponsL
             //
             NumberOfExtraMagsForDefinedWeaponsL.AutoSize = true;
-            NumberOfExtraMagsForDefinedWeaponsL.ForeColor = Color.FromArgb(220, 220, 220);
+            NumberOfExtraMagsForDefinedWeaponsL.ForeColor = Color.FromArgb(230, 230, 230);
             NumberOfExtraMagsForDefinedWeaponsL.Location = new Point(11, 25);
             NumberOfExtraMagsForDefinedWeaponsL.Margin = new Padding(4, 0, 4, 0);
             NumberOfExtraMagsForDefinedWeaponsL.Name = "NumberOfExtraMagsForDefinedWeaponsL";
@@ -62,12 +61,13 @@
             //
             // NumberOfExtraMagsForDefinedWeaponsNUD
             //
-            NumberOfExtraMagsForDefinedWeaponsNUD.BackColor = Color.FromArgb(60, 63, 65);
-            NumberOfExtraMagsForDefinedWeaponsNUD.ForeColor = SystemColors.Control;
+            NumberOfExtraMagsForDefinedWeaponsNUD.BackColor = Color.FromArgb(56, 56, 56);
+            NumberOfExtraMagsForDefinedWeaponsNUD.ForeColor = Color.FromArgb(230, 230, 230);
             NumberOfExtraMagsForDefinedWeaponsNUD.Location = new Point(190, 22);
             NumberOfExtraMagsForDefinedWeaponsNUD.Margin = new Padding(4, 3, 4, 3);
             NumberOfExtraMagsForDefinedWeaponsNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             NumberOfExtraMagsForDefinedWeaponsNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
+            NumberOfExtraMagsForDefinedWeaponsNUD.BorderStyle = BorderStyle.FixedSingle;
             NumberOfExtraMagsForDefinedWeaponsNUD.Name = "NumberOfExtraMagsForDefinedWeaponsNUD";
             NumberOfExtraMagsForDefinedWeaponsNUD.Size = new Size(230, 23);
             NumberOfExtraMagsForDefinedWeaponsNUD.TabIndex = 1;
@@ -78,9 +78,9 @@
             //
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "CapareLPGeneralControl";
             Size = new Size(435, 63);
             groupBox1.ResumeLayout(false);
@@ -91,8 +91,8 @@
 
         #endregion
 
-        private GroupBox groupBox1;
+        private Day2eEditor.DarkGroupBox groupBox1;
         private Label NumberOfExtraMagsForDefinedWeaponsL;
-        private NumericUpDown NumberOfExtraMagsForDefinedWeaponsNUD;
+        private Day2eEditor.DarkNumericUpDown NumberOfExtraMagsForDefinedWeaponsNUD;
     }
 }

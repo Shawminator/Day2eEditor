@@ -30,10 +30,10 @@
         {
             components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ExpansionMarketTraderCategoryControl));
-            groupBox1 = new GroupBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
             TradercheckPanel = new Panel();
             label1 = new Label();
-            ExpansionMarketTraderBuySellCB = new ComboBox();
+            ExpansionMarketTraderBuySellCB = new Day2eEditor.DarkComboBox();
             darkLabel141 = new Label();
             darkLabel57 = new Label();
             textBox2 = new TextBox();
@@ -52,7 +52,6 @@
             groupBox1.Controls.Add(darkLabel141);
             groupBox1.Controls.Add(darkLabel57);
             groupBox1.Controls.Add(textBox2);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
             groupBox1.Size = new Size(561, 115);
@@ -72,7 +71,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.ForeColor = Color.FromArgb(220, 220, 220);
+            label1.ForeColor = Color.FromArgb(230, 230, 230);
             label1.Location = new Point(14, 25);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
@@ -82,8 +81,8 @@
             // 
             // ExpansionMarketTraderBuySellCB
             // 
-            ExpansionMarketTraderBuySellCB.BackColor = Color.FromArgb(60, 63, 65);
-            ExpansionMarketTraderBuySellCB.ForeColor = SystemColors.Control;
+            ExpansionMarketTraderBuySellCB.BackColor = Color.FromArgb(56, 56, 56);
+            ExpansionMarketTraderBuySellCB.ForeColor = Color.FromArgb(230, 230, 230);
             ExpansionMarketTraderBuySellCB.FormattingEnabled = true;
             ExpansionMarketTraderBuySellCB.Location = new Point(164, 82);
             ExpansionMarketTraderBuySellCB.Margin = new Padding(4, 3, 4, 3);
@@ -95,7 +94,7 @@
             // darkLabel141
             // 
             darkLabel141.AutoSize = true;
-            darkLabel141.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel141.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel141.Location = new Point(14, 85);
             darkLabel141.Margin = new Padding(4, 0, 4, 0);
             darkLabel141.Name = "darkLabel141";
@@ -106,7 +105,7 @@
             // darkLabel57
             // 
             darkLabel57.AutoSize = true;
-            darkLabel57.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel57.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel57.Location = new Point(14, 55);
             darkLabel57.Margin = new Padding(4, 0, 4, 0);
             darkLabel57.Name = "darkLabel57";
@@ -116,10 +115,11 @@
             // 
             // textBox2
             // 
-            textBox2.BackColor = Color.FromArgb(60, 63, 65);
-            textBox2.ForeColor = SystemColors.Control;
+            textBox2.BackColor = Color.FromArgb(56, 56, 56);
+            textBox2.ForeColor = Color.FromArgb(230, 230, 230);
             textBox2.Location = new Point(164, 52);
             textBox2.Margin = new Padding(4, 3, 4, 3);
+            textBox2.BorderStyle = BorderStyle.FixedSingle;
             textBox2.Name = "textBox2";
             textBox2.ReadOnly = true;
             textBox2.Size = new Size(390, 23);
@@ -138,6 +138,11 @@
             darkButton26.FlatStyle = FlatStyle.Flat;
             darkButton26.Location = new Point(435, 21);
             darkButton26.Margin = new Padding(4, 3, 4, 3);
+            darkButton26.BackColor = Color.FromArgb(56, 56, 56);
+            darkButton26.FlatAppearance.BorderSize = 0;
+            darkButton26.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            darkButton26.ForeColor = Color.FromArgb(230, 230, 230);
+            darkButton26.UseVisualStyleBackColor = false;
             darkButton26.Name = "darkButton26";
             darkButton26.Size = new Size(119, 23);
             darkButton26.TabIndex = 198;
@@ -148,9 +153,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionMarketTraderCategoryControl";
             Size = new Size(561, 115);
             groupBox1.ResumeLayout(false);
@@ -160,8 +165,8 @@
 
         #endregion
 
-        private GroupBox groupBox1;
-        private ComboBox ExpansionMarketTraderBuySellCB;
+        private Day2eEditor.DarkGroupBox groupBox1;
+        private Day2eEditor.DarkComboBox ExpansionMarketTraderBuySellCB;
         private Label darkLabel141;
         private Label darkLabel57;
         private TextBox textBox2;

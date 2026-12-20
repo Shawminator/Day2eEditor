@@ -50,9 +50,10 @@
             // pendingListView
             // 
             pendingListView.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            pendingListView.BackColor = Color.FromArgb(60, 63, 65);
-            pendingListView.ForeColor = SystemColors.Control;
+            pendingListView.BackColor = Color.FromArgb(56, 56, 56);
+            pendingListView.ForeColor = Color.FromArgb(230, 230, 230);
             pendingListView.Location = new Point(0, 27);
+            pendingListView.BorderStyle = BorderStyle.None;
             pendingListView.Name = "pendingListView";
             pendingListView.Size = new Size(1038, 606);
             pendingListView.TabIndex = 2;
@@ -62,7 +63,6 @@
             // 
             // menuStrip1
             // 
-            menuStrip1.BackColor = Color.FromArgb(40, 40, 40);
             menuStrip1.Items.AddRange(new ToolStripItem[] { connectionToolStripMenuItem, donwloadToolStripMenuItem, uploadToolStripMenuItem, syncToolStripMenuItem, filesToolStripMenuItem });
             menuStrip1.Location = new Point(0, 0);
             menuStrip1.Name = "menuStrip1";
@@ -73,7 +73,7 @@
             // connectionToolStripMenuItem
             // 
             connectionToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { testConnectionToolStripMenuItem, setUpRemoteRootToolStripMenuItem });
-            connectionToolStripMenuItem.ForeColor = SystemColors.Control;
+            connectionToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             connectionToolStripMenuItem.Name = "connectionToolStripMenuItem";
             connectionToolStripMenuItem.Size = new Size(81, 20);
             connectionToolStripMenuItem.Text = "Connection";
@@ -81,9 +81,8 @@
             // 
             // testConnectionToolStripMenuItem
             // 
-            testConnectionToolStripMenuItem.BackColor = Color.FromArgb(40, 40, 40);
             testConnectionToolStripMenuItem.DisplayStyle = ToolStripItemDisplayStyle.Text;
-            testConnectionToolStripMenuItem.ForeColor = SystemColors.Control;
+            testConnectionToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             testConnectionToolStripMenuItem.Name = "testConnectionToolStripMenuItem";
             testConnectionToolStripMenuItem.Size = new Size(180, 22);
             testConnectionToolStripMenuItem.Text = "Test Connection";
@@ -91,9 +90,8 @@
             // 
             // setUpRemoteRootToolStripMenuItem
             // 
-            setUpRemoteRootToolStripMenuItem.BackColor = Color.FromArgb(40, 40, 40);
             setUpRemoteRootToolStripMenuItem.DisplayStyle = ToolStripItemDisplayStyle.Text;
-            setUpRemoteRootToolStripMenuItem.ForeColor = SystemColors.Control;
+            setUpRemoteRootToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             setUpRemoteRootToolStripMenuItem.Name = "setUpRemoteRootToolStripMenuItem";
             setUpRemoteRootToolStripMenuItem.Size = new Size(180, 22);
             setUpRemoteRootToolStripMenuItem.Text = "Set up Remote Root";
@@ -101,18 +99,16 @@
             // 
             // donwloadToolStripMenuItem
             // 
-            donwloadToolStripMenuItem.BackColor = Color.FromArgb(40, 40, 40);
             donwloadToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { downloadAllToolStripMenuItem, downloadMapOutputToolStripMenuItem, downloadAttachmentDumpToolStripMenuItem });
-            donwloadToolStripMenuItem.ForeColor = SystemColors.Control;
+            donwloadToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             donwloadToolStripMenuItem.Name = "donwloadToolStripMenuItem";
             donwloadToolStripMenuItem.Size = new Size(73, 20);
             donwloadToolStripMenuItem.Text = "Download";
             // 
             // downloadAllToolStripMenuItem
             // 
-            downloadAllToolStripMenuItem.BackColor = Color.FromArgb(40, 40, 40);
             downloadAllToolStripMenuItem.DisplayStyle = ToolStripItemDisplayStyle.Text;
-            downloadAllToolStripMenuItem.ForeColor = SystemColors.Control;
+            downloadAllToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             downloadAllToolStripMenuItem.Name = "downloadAllToolStripMenuItem";
             downloadAllToolStripMenuItem.Size = new Size(230, 22);
             downloadAllToolStripMenuItem.Text = "Download All";
@@ -120,9 +116,8 @@
             // 
             // downloadMapOutputToolStripMenuItem
             // 
-            downloadMapOutputToolStripMenuItem.BackColor = Color.FromArgb(40, 40, 40);
             downloadMapOutputToolStripMenuItem.DisplayStyle = ToolStripItemDisplayStyle.Text;
-            downloadMapOutputToolStripMenuItem.ForeColor = SystemColors.Control;
+            downloadMapOutputToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             downloadMapOutputToolStripMenuItem.Name = "downloadMapOutputToolStripMenuItem";
             downloadMapOutputToolStripMenuItem.Size = new Size(230, 22);
             downloadMapOutputToolStripMenuItem.Text = "Download Map Output";
@@ -130,9 +125,8 @@
             // 
             // downloadAttachmentDumpToolStripMenuItem
             // 
-            downloadAttachmentDumpToolStripMenuItem.BackColor = Color.FromArgb(40, 40, 40);
             downloadAttachmentDumpToolStripMenuItem.DisplayStyle = ToolStripItemDisplayStyle.Text;
-            downloadAttachmentDumpToolStripMenuItem.ForeColor = SystemColors.Control;
+            downloadAttachmentDumpToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             downloadAttachmentDumpToolStripMenuItem.Name = "downloadAttachmentDumpToolStripMenuItem";
             downloadAttachmentDumpToolStripMenuItem.Size = new Size(230, 22);
             downloadAttachmentDumpToolStripMenuItem.Text = "Download Attachment Dump";
@@ -140,9 +134,8 @@
             // 
             // uploadToolStripMenuItem
             // 
-            uploadToolStripMenuItem.BackColor = Color.FromArgb(40, 40, 40);
             uploadToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { uploadAllToolStripMenuItem, uploadCheckedToolStripMenuItem });
-            uploadToolStripMenuItem.ForeColor = SystemColors.Control;
+            uploadToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             uploadToolStripMenuItem.Name = "uploadToolStripMenuItem";
             uploadToolStripMenuItem.Size = new Size(95, 20);
             uploadToolStripMenuItem.Text = "Sync To Server";
@@ -150,8 +143,7 @@
             // 
             // uploadAllToolStripMenuItem
             // 
-            uploadAllToolStripMenuItem.BackColor = Color.FromArgb(40, 40, 40);
-            uploadAllToolStripMenuItem.ForeColor = SystemColors.Control;
+            uploadAllToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             uploadAllToolStripMenuItem.Name = "uploadAllToolStripMenuItem";
             uploadAllToolStripMenuItem.Size = new Size(180, 22);
             uploadAllToolStripMenuItem.Text = "Upload All";
@@ -159,8 +151,7 @@
             // 
             // uploadCheckedToolStripMenuItem
             // 
-            uploadCheckedToolStripMenuItem.BackColor = Color.FromArgb(40, 40, 40);
-            uploadCheckedToolStripMenuItem.ForeColor = SystemColors.Control;
+            uploadCheckedToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             uploadCheckedToolStripMenuItem.Name = "uploadCheckedToolStripMenuItem";
             uploadCheckedToolStripMenuItem.Size = new Size(180, 22);
             uploadCheckedToolStripMenuItem.Text = "Upload Checked";
@@ -169,16 +160,15 @@
             // syncToolStripMenuItem
             // 
             syncToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { checkForChangesOnServerToolStripMenuItem });
-            syncToolStripMenuItem.ForeColor = SystemColors.Control;
+            syncToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             syncToolStripMenuItem.Name = "syncToolStripMenuItem";
             syncToolStripMenuItem.Size = new Size(108, 20);
             syncToolStripMenuItem.Text = "Sync from Server";
             // 
             // checkForChangesOnServerToolStripMenuItem
             // 
-            checkForChangesOnServerToolStripMenuItem.BackColor = Color.FromArgb(40, 40, 40);
             checkForChangesOnServerToolStripMenuItem.DisplayStyle = ToolStripItemDisplayStyle.Text;
-            checkForChangesOnServerToolStripMenuItem.ForeColor = SystemColors.Control;
+            checkForChangesOnServerToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             checkForChangesOnServerToolStripMenuItem.Name = "checkForChangesOnServerToolStripMenuItem";
             checkForChangesOnServerToolStripMenuItem.Size = new Size(226, 22);
             checkForChangesOnServerToolStripMenuItem.Text = "Check for Changes on Server";
@@ -187,16 +177,15 @@
             // filesToolStripMenuItem
             // 
             filesToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { clearFilesFromTrackerToolStripMenuItem });
-            filesToolStripMenuItem.ForeColor = SystemColors.Control;
+            filesToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             filesToolStripMenuItem.Name = "filesToolStripMenuItem";
             filesToolStripMenuItem.Size = new Size(83, 20);
             filesToolStripMenuItem.Text = "Tracker Files";
             // 
             // clearFilesFromTrackerToolStripMenuItem
             // 
-            clearFilesFromTrackerToolStripMenuItem.BackColor = Color.FromArgb(40, 40, 40);
             clearFilesFromTrackerToolStripMenuItem.DisplayStyle = ToolStripItemDisplayStyle.Text;
-            clearFilesFromTrackerToolStripMenuItem.ForeColor = SystemColors.Control;
+            clearFilesFromTrackerToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             clearFilesFromTrackerToolStripMenuItem.Name = "clearFilesFromTrackerToolStripMenuItem";
             clearFilesFromTrackerToolStripMenuItem.Size = new Size(199, 22);
             clearFilesFromTrackerToolStripMenuItem.Text = "Clear Files From Tracker";
@@ -206,11 +195,11 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             ClientSize = new Size(1038, 633);
             Controls.Add(pendingListView);
             Controls.Add(menuStrip1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             FormBorderStyle = FormBorderStyle.None;
             MainMenuStrip = menuStrip1;
             Name = "DayZFileManagerForm";

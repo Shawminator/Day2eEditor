@@ -28,33 +28,33 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox7 = new GroupBox();
-            MarketSytemeEnabedcheckBox = new CheckBox();
-            ATMSytemeEnabledcheckBox = new CheckBox();
+            groupBox7 = new Day2eEditor.DarkGroupBox();
+            MarketSytemeEnabedcheckBox = new Day2eEditor.DarkCheckBox();
+            ATMSytemeEnabledcheckBox = new Day2eEditor.DarkCheckBox();
             label1 = new Label();
-            MaxdepositUpDown = new NumericUpDown();
+            MaxdepositUpDown = new Day2eEditor.DarkNumericUpDown();
             label2 = new Label();
-            DefaultDepositUpDown = new NumericUpDown();
-            ATMPlayerTransferEnabledcheckbox = new CheckBox();
-            ATMPartyLockerEnabledCheckBox = new CheckBox();
+            DefaultDepositUpDown = new Day2eEditor.DarkNumericUpDown();
+            ATMPlayerTransferEnabledcheckbox = new Day2eEditor.DarkCheckBox();
+            ATMPartyLockerEnabledCheckBox = new Day2eEditor.DarkCheckBox();
             label3 = new Label();
-            MaxPartyDepositMoneyUpDown = new NumericUpDown();
-            UseWholeMapForATMPlayerListCheckBox = new CheckBox();
+            MaxPartyDepositMoneyUpDown = new Day2eEditor.DarkNumericUpDown();
+            UseWholeMapForATMPlayerListCheckBox = new Day2eEditor.DarkCheckBox();
             darkLabel48 = new Label();
-            SellPricePercentNUD = new NumericUpDown();
+            SellPricePercentNUD = new Day2eEditor.DarkNumericUpDown();
             label8 = new Label();
-            NetworkBatchSizeNUD = new NumericUpDown();
+            NetworkBatchSizeNUD = new Day2eEditor.DarkNumericUpDown();
             label7 = new Label();
-            MaxVehicleDistanceToTraderNUD = new NumericUpDown();
+            MaxVehicleDistanceToTraderNUD = new Day2eEditor.DarkNumericUpDown();
             label9 = new Label();
-            MaxLargeVehicleDistanceToTraderNUD = new NumericUpDown();
+            MaxLargeVehicleDistanceToTraderNUD = new Day2eEditor.DarkNumericUpDown();
             label13 = new Label();
-            MaxSZVehicleParkingTimeNUD = new NumericUpDown();
+            MaxSZVehicleParkingTimeNUD = new Day2eEditor.DarkNumericUpDown();
             label14 = new Label();
-            SZVehicleParkingTicketFineNUD = new NumericUpDown();
-            SZVehicleParkingFineUseKeyCB = new CheckBox();
-            DisallowUnpersistedCB = new CheckBox();
-            DisableClientSellTransactionDetailsCB = new CheckBox();
+            SZVehicleParkingTicketFineNUD = new Day2eEditor.DarkNumericUpDown();
+            SZVehicleParkingFineUseKeyCB = new Day2eEditor.DarkCheckBox();
+            DisallowUnpersistedCB = new Day2eEditor.DarkCheckBox();
+            DisableClientSellTransactionDetailsCB = new Day2eEditor.DarkCheckBox();
             darkLabel4 = new Label();
             label4 = new Label();
             label5 = new Label();
@@ -111,7 +111,6 @@
             groupBox7.Controls.Add(ATMSytemeEnabledcheckBox);
             groupBox7.Controls.Add(darkLabel4);
             groupBox7.Controls.Add(MarketSytemeEnabedcheckBox);
-            groupBox7.ForeColor = SystemColors.Control;
             groupBox7.Location = new Point(0, 0);
             groupBox7.Margin = new Padding(4, 3, 4, 3);
             groupBox7.Name = "groupBox7";
@@ -124,25 +123,23 @@
             // MarketSytemeEnabedcheckBox
             // 
             MarketSytemeEnabedcheckBox.AutoSize = true;
-            MarketSytemeEnabedcheckBox.ForeColor = SystemColors.Control;
+            MarketSytemeEnabedcheckBox.ForeColor = Color.FromArgb(230, 230, 230);
             MarketSytemeEnabedcheckBox.Location = new Point(239, 26);
             MarketSytemeEnabedcheckBox.Margin = new Padding(4, 3, 4, 3);
             MarketSytemeEnabedcheckBox.Name = "MarketSytemeEnabedcheckBox";
             MarketSytemeEnabedcheckBox.Size = new Size(15, 14);
             MarketSytemeEnabedcheckBox.TabIndex = 0;
-            MarketSytemeEnabedcheckBox.UseVisualStyleBackColor = true;
             MarketSytemeEnabedcheckBox.CheckedChanged += MarketSytemeEnabedcheckBox_CheckedChanged;
             // 
             // ATMSytemeEnabledcheckBox
             // 
             ATMSytemeEnabledcheckBox.AutoSize = true;
-            ATMSytemeEnabledcheckBox.ForeColor = SystemColors.Control;
+            ATMSytemeEnabledcheckBox.ForeColor = Color.FromArgb(230, 230, 230);
             ATMSytemeEnabledcheckBox.Location = new Point(239, 54);
             ATMSytemeEnabledcheckBox.Margin = new Padding(4, 3, 4, 3);
             ATMSytemeEnabledcheckBox.Name = "ATMSytemeEnabledcheckBox";
             ATMSytemeEnabledcheckBox.Size = new Size(15, 14);
             ATMSytemeEnabledcheckBox.TabIndex = 1;
-            ATMSytemeEnabledcheckBox.UseVisualStyleBackColor = true;
             ATMSytemeEnabledcheckBox.CheckedChanged += ATMSytemeEnabledcheckBox_CheckedChanged;
             // 
             // label1
@@ -157,11 +154,12 @@
             // 
             // MaxdepositUpDown
             // 
-            MaxdepositUpDown.BackColor = Color.FromArgb(60, 63, 65);
-            MaxdepositUpDown.ForeColor = SystemColors.Control;
+            MaxdepositUpDown.BackColor = Color.FromArgb(56, 56, 56);
+            MaxdepositUpDown.ForeColor = Color.FromArgb(230, 230, 230);
             MaxdepositUpDown.Location = new Point(239, 83);
             MaxdepositUpDown.Margin = new Padding(4, 3, 4, 3);
             MaxdepositUpDown.Maximum = new decimal(new int[] { -727379969, 232, 0, 0 });
+            MaxdepositUpDown.BorderStyle = BorderStyle.FixedSingle;
             MaxdepositUpDown.Name = "MaxdepositUpDown";
             MaxdepositUpDown.Size = new Size(191, 23);
             MaxdepositUpDown.TabIndex = 2;
@@ -180,11 +178,12 @@
             // 
             // DefaultDepositUpDown
             // 
-            DefaultDepositUpDown.BackColor = Color.FromArgb(60, 63, 65);
-            DefaultDepositUpDown.ForeColor = SystemColors.Control;
+            DefaultDepositUpDown.BackColor = Color.FromArgb(56, 56, 56);
+            DefaultDepositUpDown.ForeColor = Color.FromArgb(230, 230, 230);
             DefaultDepositUpDown.Location = new Point(239, 113);
             DefaultDepositUpDown.Margin = new Padding(4, 3, 4, 3);
             DefaultDepositUpDown.Maximum = new decimal(new int[] { -727379969, 232, 0, 0 });
+            DefaultDepositUpDown.BorderStyle = BorderStyle.FixedSingle;
             DefaultDepositUpDown.Name = "DefaultDepositUpDown";
             DefaultDepositUpDown.Size = new Size(191, 23);
             DefaultDepositUpDown.TabIndex = 3;
@@ -194,25 +193,23 @@
             // ATMPlayerTransferEnabledcheckbox
             // 
             ATMPlayerTransferEnabledcheckbox.AutoSize = true;
-            ATMPlayerTransferEnabledcheckbox.ForeColor = SystemColors.Control;
+            ATMPlayerTransferEnabledcheckbox.ForeColor = Color.FromArgb(230, 230, 230);
             ATMPlayerTransferEnabledcheckbox.Location = new Point(239, 144);
             ATMPlayerTransferEnabledcheckbox.Margin = new Padding(4, 3, 4, 3);
             ATMPlayerTransferEnabledcheckbox.Name = "ATMPlayerTransferEnabledcheckbox";
             ATMPlayerTransferEnabledcheckbox.Size = new Size(15, 14);
             ATMPlayerTransferEnabledcheckbox.TabIndex = 4;
-            ATMPlayerTransferEnabledcheckbox.UseVisualStyleBackColor = true;
             ATMPlayerTransferEnabledcheckbox.CheckedChanged += ATMPlayerTransferEnabledcheckbox_CheckedChanged;
             // 
             // ATMPartyLockerEnabledCheckBox
             // 
             ATMPartyLockerEnabledCheckBox.AutoSize = true;
-            ATMPartyLockerEnabledCheckBox.ForeColor = SystemColors.Control;
+            ATMPartyLockerEnabledCheckBox.ForeColor = Color.FromArgb(230, 230, 230);
             ATMPartyLockerEnabledCheckBox.Location = new Point(239, 174);
             ATMPartyLockerEnabledCheckBox.Margin = new Padding(4, 3, 4, 3);
             ATMPartyLockerEnabledCheckBox.Name = "ATMPartyLockerEnabledCheckBox";
             ATMPartyLockerEnabledCheckBox.Size = new Size(15, 14);
             ATMPartyLockerEnabledCheckBox.TabIndex = 5;
-            ATMPartyLockerEnabledCheckBox.UseVisualStyleBackColor = true;
             ATMPartyLockerEnabledCheckBox.CheckedChanged += ATMPartyLockerEnabledCheckBox_CheckedChanged;
             // 
             // label3
@@ -227,11 +224,12 @@
             // 
             // MaxPartyDepositMoneyUpDown
             // 
-            MaxPartyDepositMoneyUpDown.BackColor = Color.FromArgb(60, 63, 65);
-            MaxPartyDepositMoneyUpDown.ForeColor = SystemColors.Control;
+            MaxPartyDepositMoneyUpDown.BackColor = Color.FromArgb(56, 56, 56);
+            MaxPartyDepositMoneyUpDown.ForeColor = Color.FromArgb(230, 230, 230);
             MaxPartyDepositMoneyUpDown.Location = new Point(239, 203);
             MaxPartyDepositMoneyUpDown.Margin = new Padding(4, 3, 4, 3);
             MaxPartyDepositMoneyUpDown.Maximum = new decimal(new int[] { -727379969, 232, 0, 0 });
+            MaxPartyDepositMoneyUpDown.BorderStyle = BorderStyle.FixedSingle;
             MaxPartyDepositMoneyUpDown.Name = "MaxPartyDepositMoneyUpDown";
             MaxPartyDepositMoneyUpDown.Size = new Size(191, 23);
             MaxPartyDepositMoneyUpDown.TabIndex = 6;
@@ -241,19 +239,18 @@
             // UseWholeMapForATMPlayerListCheckBox
             // 
             UseWholeMapForATMPlayerListCheckBox.AutoSize = true;
-            UseWholeMapForATMPlayerListCheckBox.ForeColor = SystemColors.Control;
+            UseWholeMapForATMPlayerListCheckBox.ForeColor = Color.FromArgb(230, 230, 230);
             UseWholeMapForATMPlayerListCheckBox.Location = new Point(239, 234);
             UseWholeMapForATMPlayerListCheckBox.Margin = new Padding(4, 3, 4, 3);
             UseWholeMapForATMPlayerListCheckBox.Name = "UseWholeMapForATMPlayerListCheckBox";
             UseWholeMapForATMPlayerListCheckBox.Size = new Size(15, 14);
             UseWholeMapForATMPlayerListCheckBox.TabIndex = 8;
-            UseWholeMapForATMPlayerListCheckBox.UseVisualStyleBackColor = true;
             UseWholeMapForATMPlayerListCheckBox.CheckedChanged += UseWholeMapForATMPlayerListCheckBox_CheckedChanged;
             // 
             // darkLabel48
             // 
             darkLabel48.AutoSize = true;
-            darkLabel48.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel48.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel48.Location = new Point(15, 265);
             darkLabel48.Margin = new Padding(4, 0, 4, 0);
             darkLabel48.Name = "darkLabel48";
@@ -263,13 +260,14 @@
             // 
             // SellPricePercentNUD
             // 
-            SellPricePercentNUD.BackColor = Color.FromArgb(60, 63, 65);
+            SellPricePercentNUD.BackColor = Color.FromArgb(56, 56, 56);
             SellPricePercentNUD.DecimalPlaces = 2;
-            SellPricePercentNUD.ForeColor = SystemColors.Control;
+            SellPricePercentNUD.ForeColor = Color.FromArgb(230, 230, 230);
             SellPricePercentNUD.Location = new Point(239, 263);
             SellPricePercentNUD.Margin = new Padding(4, 3, 4, 3);
             SellPricePercentNUD.Maximum = new decimal(new int[] { 200, 0, 0, 0 });
             SellPricePercentNUD.Minimum = new decimal(new int[] { 200, 0, 0, int.MinValue });
+            SellPricePercentNUD.BorderStyle = BorderStyle.FixedSingle;
             SellPricePercentNUD.Name = "SellPricePercentNUD";
             SellPricePercentNUD.Size = new Size(191, 23);
             SellPricePercentNUD.TabIndex = 7;
@@ -288,11 +286,12 @@
             // 
             // NetworkBatchSizeNUD
             // 
-            NetworkBatchSizeNUD.BackColor = Color.FromArgb(60, 63, 65);
-            NetworkBatchSizeNUD.ForeColor = SystemColors.Control;
+            NetworkBatchSizeNUD.BackColor = Color.FromArgb(56, 56, 56);
+            NetworkBatchSizeNUD.ForeColor = Color.FromArgb(230, 230, 230);
             NetworkBatchSizeNUD.Location = new Point(239, 293);
             NetworkBatchSizeNUD.Margin = new Padding(4, 3, 4, 3);
             NetworkBatchSizeNUD.Maximum = new decimal(new int[] { -727379969, 232, 0, 0 });
+            NetworkBatchSizeNUD.BorderStyle = BorderStyle.FixedSingle;
             NetworkBatchSizeNUD.Name = "NetworkBatchSizeNUD";
             NetworkBatchSizeNUD.Size = new Size(191, 23);
             NetworkBatchSizeNUD.TabIndex = 9;
@@ -311,12 +310,13 @@
             // 
             // MaxVehicleDistanceToTraderNUD
             // 
-            MaxVehicleDistanceToTraderNUD.BackColor = Color.FromArgb(60, 63, 65);
+            MaxVehicleDistanceToTraderNUD.BackColor = Color.FromArgb(56, 56, 56);
             MaxVehicleDistanceToTraderNUD.DecimalPlaces = 1;
-            MaxVehicleDistanceToTraderNUD.ForeColor = SystemColors.Control;
+            MaxVehicleDistanceToTraderNUD.ForeColor = Color.FromArgb(230, 230, 230);
             MaxVehicleDistanceToTraderNUD.Location = new Point(239, 323);
             MaxVehicleDistanceToTraderNUD.Margin = new Padding(4, 3, 4, 3);
             MaxVehicleDistanceToTraderNUD.Maximum = new decimal(new int[] { -727379969, 232, 0, 0 });
+            MaxVehicleDistanceToTraderNUD.BorderStyle = BorderStyle.FixedSingle;
             MaxVehicleDistanceToTraderNUD.Name = "MaxVehicleDistanceToTraderNUD";
             MaxVehicleDistanceToTraderNUD.Size = new Size(191, 23);
             MaxVehicleDistanceToTraderNUD.TabIndex = 10;
@@ -335,12 +335,13 @@
             // 
             // MaxLargeVehicleDistanceToTraderNUD
             // 
-            MaxLargeVehicleDistanceToTraderNUD.BackColor = Color.FromArgb(60, 63, 65);
+            MaxLargeVehicleDistanceToTraderNUD.BackColor = Color.FromArgb(56, 56, 56);
             MaxLargeVehicleDistanceToTraderNUD.DecimalPlaces = 1;
-            MaxLargeVehicleDistanceToTraderNUD.ForeColor = SystemColors.Control;
+            MaxLargeVehicleDistanceToTraderNUD.ForeColor = Color.FromArgb(230, 230, 230);
             MaxLargeVehicleDistanceToTraderNUD.Location = new Point(239, 353);
             MaxLargeVehicleDistanceToTraderNUD.Margin = new Padding(4, 3, 4, 3);
             MaxLargeVehicleDistanceToTraderNUD.Maximum = new decimal(new int[] { -727379969, 232, 0, 0 });
+            MaxLargeVehicleDistanceToTraderNUD.BorderStyle = BorderStyle.FixedSingle;
             MaxLargeVehicleDistanceToTraderNUD.Name = "MaxLargeVehicleDistanceToTraderNUD";
             MaxLargeVehicleDistanceToTraderNUD.Size = new Size(191, 23);
             MaxLargeVehicleDistanceToTraderNUD.TabIndex = 11;
@@ -359,12 +360,13 @@
             // 
             // MaxSZVehicleParkingTimeNUD
             // 
-            MaxSZVehicleParkingTimeNUD.BackColor = Color.FromArgb(60, 63, 65);
+            MaxSZVehicleParkingTimeNUD.BackColor = Color.FromArgb(56, 56, 56);
             MaxSZVehicleParkingTimeNUD.DecimalPlaces = 1;
-            MaxSZVehicleParkingTimeNUD.ForeColor = SystemColors.Control;
+            MaxSZVehicleParkingTimeNUD.ForeColor = Color.FromArgb(230, 230, 230);
             MaxSZVehicleParkingTimeNUD.Location = new Point(239, 383);
             MaxSZVehicleParkingTimeNUD.Margin = new Padding(4, 3, 4, 3);
             MaxSZVehicleParkingTimeNUD.Maximum = new decimal(new int[] { -727379969, 232, 0, 0 });
+            MaxSZVehicleParkingTimeNUD.BorderStyle = BorderStyle.FixedSingle;
             MaxSZVehicleParkingTimeNUD.Name = "MaxSZVehicleParkingTimeNUD";
             MaxSZVehicleParkingTimeNUD.Size = new Size(191, 23);
             MaxSZVehicleParkingTimeNUD.TabIndex = 12;
@@ -383,11 +385,12 @@
             // 
             // SZVehicleParkingTicketFineNUD
             // 
-            SZVehicleParkingTicketFineNUD.BackColor = Color.FromArgb(60, 63, 65);
-            SZVehicleParkingTicketFineNUD.ForeColor = SystemColors.Control;
+            SZVehicleParkingTicketFineNUD.BackColor = Color.FromArgb(56, 56, 56);
+            SZVehicleParkingTicketFineNUD.ForeColor = Color.FromArgb(230, 230, 230);
             SZVehicleParkingTicketFineNUD.Location = new Point(239, 413);
             SZVehicleParkingTicketFineNUD.Margin = new Padding(4, 3, 4, 3);
             SZVehicleParkingTicketFineNUD.Maximum = new decimal(new int[] { -727379969, 232, 0, 0 });
+            SZVehicleParkingTicketFineNUD.BorderStyle = BorderStyle.FixedSingle;
             SZVehicleParkingTicketFineNUD.Name = "SZVehicleParkingTicketFineNUD";
             SZVehicleParkingTicketFineNUD.Size = new Size(191, 23);
             SZVehicleParkingTicketFineNUD.TabIndex = 13;
@@ -397,43 +400,40 @@
             // SZVehicleParkingFineUseKeyCB
             // 
             SZVehicleParkingFineUseKeyCB.AutoSize = true;
-            SZVehicleParkingFineUseKeyCB.ForeColor = SystemColors.Control;
+            SZVehicleParkingFineUseKeyCB.ForeColor = Color.FromArgb(230, 230, 230);
             SZVehicleParkingFineUseKeyCB.Location = new Point(239, 444);
             SZVehicleParkingFineUseKeyCB.Margin = new Padding(4, 3, 4, 3);
             SZVehicleParkingFineUseKeyCB.Name = "SZVehicleParkingFineUseKeyCB";
             SZVehicleParkingFineUseKeyCB.Size = new Size(15, 14);
             SZVehicleParkingFineUseKeyCB.TabIndex = 14;
-            SZVehicleParkingFineUseKeyCB.UseVisualStyleBackColor = true;
             SZVehicleParkingFineUseKeyCB.CheckedChanged += SZVehicleParkingFineUseKeyCB_CheckedChanged;
             // 
             // DisallowUnpersistedCB
             // 
             DisallowUnpersistedCB.AutoSize = true;
-            DisallowUnpersistedCB.ForeColor = SystemColors.Control;
+            DisallowUnpersistedCB.ForeColor = Color.FromArgb(230, 230, 230);
             DisallowUnpersistedCB.Location = new Point(239, 474);
             DisallowUnpersistedCB.Margin = new Padding(4, 3, 4, 3);
             DisallowUnpersistedCB.Name = "DisallowUnpersistedCB";
             DisallowUnpersistedCB.Size = new Size(15, 14);
             DisallowUnpersistedCB.TabIndex = 15;
-            DisallowUnpersistedCB.UseVisualStyleBackColor = true;
             DisallowUnpersistedCB.CheckedChanged += DisallowUnpersistedCB_CheckedChanged;
             // 
             // DisableClientSellTransactionDetailsCB
             // 
             DisableClientSellTransactionDetailsCB.AutoSize = true;
-            DisableClientSellTransactionDetailsCB.ForeColor = SystemColors.Control;
+            DisableClientSellTransactionDetailsCB.ForeColor = Color.FromArgb(230, 230, 230);
             DisableClientSellTransactionDetailsCB.Location = new Point(239, 504);
             DisableClientSellTransactionDetailsCB.Margin = new Padding(4, 3, 4, 3);
             DisableClientSellTransactionDetailsCB.Name = "DisableClientSellTransactionDetailsCB";
             DisableClientSellTransactionDetailsCB.Size = new Size(15, 14);
             DisableClientSellTransactionDetailsCB.TabIndex = 103;
-            DisableClientSellTransactionDetailsCB.UseVisualStyleBackColor = true;
             DisableClientSellTransactionDetailsCB.CheckedChanged += DisableClientSellTransactionDetailsCB_CheckedChanged;
             // 
             // darkLabel4
             // 
             darkLabel4.AutoSize = true;
-            darkLabel4.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel4.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel4.Location = new Point(15, 25);
             darkLabel4.Margin = new Padding(4, 0, 4, 0);
             darkLabel4.Name = "darkLabel4";
@@ -444,7 +444,7 @@
             // label4
             // 
             label4.AutoSize = true;
-            label4.ForeColor = Color.FromArgb(220, 220, 220);
+            label4.ForeColor = Color.FromArgb(230, 230, 230);
             label4.Location = new Point(15, 55);
             label4.Margin = new Padding(4, 0, 4, 0);
             label4.Name = "label4";
@@ -516,9 +516,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox7);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionMarketSettingsGeneralControl";
             Size = new Size(441, 534);
             groupBox7.ResumeLayout(false);
@@ -537,33 +537,33 @@
 
         #endregion
 
-        private GroupBox groupBox7;
-        private CheckBox MarketSytemeEnabedcheckBox;
-        private CheckBox ATMSytemeEnabledcheckBox;
-        private CheckBox ATMPlayerTransferEnabledcheckbox;
-        private CheckBox ATMPartyLockerEnabledCheckBox;
-        private CheckBox UseWholeMapForATMPlayerListCheckBox;
-        private NumericUpDown NetworkBatchSizeNUD;
+        private Day2eEditor.DarkGroupBox groupBox7;
+        private Day2eEditor.DarkCheckBox MarketSytemeEnabedcheckBox;
+        private Day2eEditor.DarkCheckBox ATMSytemeEnabledcheckBox;
+        private Day2eEditor.DarkCheckBox ATMPlayerTransferEnabledcheckbox;
+        private Day2eEditor.DarkCheckBox ATMPartyLockerEnabledCheckBox;
+        private Day2eEditor.DarkCheckBox UseWholeMapForATMPlayerListCheckBox;
+        private Day2eEditor.DarkNumericUpDown NetworkBatchSizeNUD;
         private Label label8;
-        private NumericUpDown MaxVehicleDistanceToTraderNUD;
+        private Day2eEditor.DarkNumericUpDown MaxVehicleDistanceToTraderNUD;
         private Label label7;
-        private NumericUpDown MaxLargeVehicleDistanceToTraderNUD;
+        private Day2eEditor.DarkNumericUpDown MaxLargeVehicleDistanceToTraderNUD;
         private Label label9;
-        private NumericUpDown MaxSZVehicleParkingTimeNUD;
+        private Day2eEditor.DarkNumericUpDown MaxSZVehicleParkingTimeNUD;
         private Label label13;
-        private NumericUpDown SZVehicleParkingTicketFineNUD;
+        private Day2eEditor.DarkNumericUpDown SZVehicleParkingTicketFineNUD;
         private Label label14;
-        private CheckBox DisableClientSellTransactionDetailsCB;
-        private CheckBox DisallowUnpersistedCB;
-        private CheckBox SZVehicleParkingFineUseKeyCB;
-        private NumericUpDown SellPricePercentNUD;
+        private Day2eEditor.DarkCheckBox DisableClientSellTransactionDetailsCB;
+        private Day2eEditor.DarkCheckBox DisallowUnpersistedCB;
+        private Day2eEditor.DarkCheckBox SZVehicleParkingFineUseKeyCB;
+        private Day2eEditor.DarkNumericUpDown SellPricePercentNUD;
         private Label darkLabel48;
         private Label label3;
-        private NumericUpDown MaxPartyDepositMoneyUpDown;
+        private Day2eEditor.DarkNumericUpDown MaxPartyDepositMoneyUpDown;
         private Label label2;
-        private NumericUpDown DefaultDepositUpDown;
+        private Day2eEditor.DarkNumericUpDown DefaultDepositUpDown;
         private Label label1;
-        private NumericUpDown MaxdepositUpDown;
+        private Day2eEditor.DarkNumericUpDown MaxdepositUpDown;
         private Label label10;
         private Label label6;
         private Label label5;

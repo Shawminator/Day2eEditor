@@ -28,11 +28,11 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
             AreaNameL = new Label();
             AreaNameTB = new TextBox();
             MaxInitialLootSpawnsL = new Label();
-            MaxInitialLootSpawnsNUD = new NumericUpDown();
+            MaxInitialLootSpawnsNUD = new Day2eEditor.DarkNumericUpDown();
             groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)MaxInitialLootSpawnsNUD).BeginInit();
             SuspendLayout();
@@ -43,7 +43,6 @@
             groupBox1.Controls.Add(AreaNameTB);
             groupBox1.Controls.Add(MaxInitialLootSpawnsL);
             groupBox1.Controls.Add(MaxInitialLootSpawnsNUD);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
@@ -56,7 +55,7 @@
             // AreaNameL
             //
             AreaNameL.AutoSize = true;
-            AreaNameL.ForeColor = Color.FromArgb(220, 220, 220);
+            AreaNameL.ForeColor = Color.FromArgb(230, 230, 230);
             AreaNameL.Location = new Point(11, 25);
             AreaNameL.Margin = new Padding(4, 0, 4, 0);
             AreaNameL.Name = "AreaNameL";
@@ -66,10 +65,11 @@
             //
             // AreaNameTB
             //
-            AreaNameTB.BackColor = Color.FromArgb(60, 63, 65);
-            AreaNameTB.ForeColor = SystemColors.Control;
+            AreaNameTB.BackColor = Color.FromArgb(56, 56, 56);
+            AreaNameTB.ForeColor = Color.FromArgb(230, 230, 230);
             AreaNameTB.Location = new Point(190, 22);
             AreaNameTB.Margin = new Padding(4, 3, 4, 3);
+            AreaNameTB.BorderStyle = BorderStyle.FixedSingle;
             AreaNameTB.Name = "AreaNameTB";
             AreaNameTB.Size = new Size(230, 23);
             AreaNameTB.TabIndex = 1;
@@ -78,7 +78,7 @@
             // MaxInitialLootSpawnsL
             //
             MaxInitialLootSpawnsL.AutoSize = true;
-            MaxInitialLootSpawnsL.ForeColor = Color.FromArgb(220, 220, 220);
+            MaxInitialLootSpawnsL.ForeColor = Color.FromArgb(230, 230, 230);
             MaxInitialLootSpawnsL.Location = new Point(11, 54);
             MaxInitialLootSpawnsL.Margin = new Padding(4, 0, 4, 0);
             MaxInitialLootSpawnsL.Name = "MaxInitialLootSpawnsL";
@@ -88,12 +88,13 @@
             //
             // MaxInitialLootSpawnsNUD
             //
-            MaxInitialLootSpawnsNUD.BackColor = Color.FromArgb(60, 63, 65);
-            MaxInitialLootSpawnsNUD.ForeColor = SystemColors.Control;
+            MaxInitialLootSpawnsNUD.BackColor = Color.FromArgb(56, 56, 56);
+            MaxInitialLootSpawnsNUD.ForeColor = Color.FromArgb(230, 230, 230);
             MaxInitialLootSpawnsNUD.Location = new Point(190, 51);
             MaxInitialLootSpawnsNUD.Margin = new Padding(4, 3, 4, 3);
             MaxInitialLootSpawnsNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             MaxInitialLootSpawnsNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
+            MaxInitialLootSpawnsNUD.BorderStyle = BorderStyle.FixedSingle;
             MaxInitialLootSpawnsNUD.Name = "MaxInitialLootSpawnsNUD";
             MaxInitialLootSpawnsNUD.Size = new Size(230, 23);
             MaxInitialLootSpawnsNUD.TabIndex = 3;
@@ -104,9 +105,9 @@
             //
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "CapareKeyCardAreaControl";
             Size = new Size(435, 92);
             groupBox1.ResumeLayout(false);
@@ -117,10 +118,10 @@
 
         #endregion
 
-        private GroupBox groupBox1;
+        private Day2eEditor.DarkGroupBox groupBox1;
         private Label AreaNameL;
         private TextBox AreaNameTB;
         private Label MaxInitialLootSpawnsL;
-        private NumericUpDown MaxInitialLootSpawnsNUD;
+        private Day2eEditor.DarkNumericUpDown MaxInitialLootSpawnsNUD;
     }
 }

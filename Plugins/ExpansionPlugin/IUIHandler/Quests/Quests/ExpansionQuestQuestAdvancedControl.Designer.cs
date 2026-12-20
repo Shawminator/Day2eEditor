@@ -28,18 +28,18 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
-            QuestSuppressQuestLogOnCompetionCB = new CheckBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
+            QuestSuppressQuestLogOnCompetionCB = new Day2eEditor.DarkCheckBox();
             darkLabel172 = new Label();
             QuestColourPB = new PictureBox();
             darkLabel40 = new Label();
-            QuestIsAchievementCB = new CheckBox();
+            QuestIsAchievementCB = new Day2eEditor.DarkCheckBox();
             darkLabel23 = new Label();
             QuestObjectSetFileNameTB = new TextBox();
             darkLabel32 = new Label();
-            QuestIsGroupQuestCB = new CheckBox();
+            QuestIsGroupQuestCB = new Day2eEditor.DarkCheckBox();
             darkLabel29 = new Label();
-            QuestCancelQuestOnPlayerDeathCB = new CheckBox();
+            QuestCancelQuestOnPlayerDeathCB = new Day2eEditor.DarkCheckBox();
             darkLabel27 = new Label();
             groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)QuestColourPB).BeginInit();
@@ -59,7 +59,6 @@
             groupBox1.Controls.Add(darkLabel29);
             groupBox1.Controls.Add(QuestCancelQuestOnPlayerDeathCB);
             groupBox1.Controls.Add(darkLabel27);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
             groupBox1.Size = new Size(516, 207);
@@ -70,19 +69,18 @@
             // QuestSuppressQuestLogOnCompetionCB
             // 
             QuestSuppressQuestLogOnCompetionCB.AutoSize = true;
-            QuestSuppressQuestLogOnCompetionCB.ForeColor = SystemColors.Control;
+            QuestSuppressQuestLogOnCompetionCB.ForeColor = Color.FromArgb(230, 230, 230);
             QuestSuppressQuestLogOnCompetionCB.Location = new Point(248, 175);
             QuestSuppressQuestLogOnCompetionCB.Margin = new Padding(4, 3, 4, 3);
             QuestSuppressQuestLogOnCompetionCB.Name = "QuestSuppressQuestLogOnCompetionCB";
             QuestSuppressQuestLogOnCompetionCB.Size = new Size(15, 14);
             QuestSuppressQuestLogOnCompetionCB.TabIndex = 172;
-            QuestSuppressQuestLogOnCompetionCB.UseVisualStyleBackColor = true;
             QuestSuppressQuestLogOnCompetionCB.CheckedChanged += QuestSuppressQuestLogOnCompetionCB_CheckedChanged;
             // 
             // darkLabel172
             // 
             darkLabel172.AutoSize = true;
-            darkLabel172.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel172.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel172.Location = new Point(15, 175);
             darkLabel172.Margin = new Padding(4, 0, 4, 0);
             darkLabel172.Name = "darkLabel172";
@@ -106,7 +104,7 @@
             // darkLabel40
             // 
             darkLabel40.AutoSize = true;
-            darkLabel40.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel40.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel40.Location = new Point(15, 145);
             darkLabel40.Margin = new Padding(4, 0, 4, 0);
             darkLabel40.Name = "darkLabel40";
@@ -117,19 +115,18 @@
             // QuestIsAchievementCB
             // 
             QuestIsAchievementCB.AutoSize = true;
-            QuestIsAchievementCB.ForeColor = SystemColors.Control;
+            QuestIsAchievementCB.ForeColor = Color.FromArgb(230, 230, 230);
             QuestIsAchievementCB.Location = new Point(248, 116);
             QuestIsAchievementCB.Margin = new Padding(4, 3, 4, 3);
             QuestIsAchievementCB.Name = "QuestIsAchievementCB";
             QuestIsAchievementCB.Size = new Size(15, 14);
             QuestIsAchievementCB.TabIndex = 170;
-            QuestIsAchievementCB.UseVisualStyleBackColor = true;
             QuestIsAchievementCB.CheckedChanged += QuestIsAchievementCB_CheckedChanged;
             // 
             // darkLabel23
             // 
             darkLabel23.AutoSize = true;
-            darkLabel23.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel23.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel23.Location = new Point(15, 115);
             darkLabel23.Margin = new Padding(4, 0, 4, 0);
             darkLabel23.Name = "darkLabel23";
@@ -139,10 +136,11 @@
             // 
             // QuestObjectSetFileNameTB
             // 
-            QuestObjectSetFileNameTB.BackColor = Color.FromArgb(60, 63, 65);
-            QuestObjectSetFileNameTB.ForeColor = SystemColors.Control;
+            QuestObjectSetFileNameTB.BackColor = Color.FromArgb(56, 56, 56);
+            QuestObjectSetFileNameTB.ForeColor = Color.FromArgb(230, 230, 230);
             QuestObjectSetFileNameTB.Location = new Point(248, 82);
             QuestObjectSetFileNameTB.Margin = new Padding(4, 3, 4, 3);
+            QuestObjectSetFileNameTB.BorderStyle = BorderStyle.FixedSingle;
             QuestObjectSetFileNameTB.Name = "QuestObjectSetFileNameTB";
             QuestObjectSetFileNameTB.Size = new Size(256, 23);
             QuestObjectSetFileNameTB.TabIndex = 106;
@@ -151,7 +149,7 @@
             // darkLabel32
             // 
             darkLabel32.AutoSize = true;
-            darkLabel32.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel32.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel32.Location = new Point(15, 85);
             darkLabel32.Margin = new Padding(4, 0, 4, 0);
             darkLabel32.Name = "darkLabel32";
@@ -162,19 +160,18 @@
             // QuestIsGroupQuestCB
             // 
             QuestIsGroupQuestCB.AutoSize = true;
-            QuestIsGroupQuestCB.ForeColor = SystemColors.Control;
+            QuestIsGroupQuestCB.ForeColor = Color.FromArgb(230, 230, 230);
             QuestIsGroupQuestCB.Location = new Point(248, 56);
             QuestIsGroupQuestCB.Margin = new Padding(4, 3, 4, 3);
             QuestIsGroupQuestCB.Name = "QuestIsGroupQuestCB";
             QuestIsGroupQuestCB.Size = new Size(15, 14);
             QuestIsGroupQuestCB.TabIndex = 170;
-            QuestIsGroupQuestCB.UseVisualStyleBackColor = true;
             QuestIsGroupQuestCB.CheckedChanged += QuestIsGroupQuestCB_CheckedChanged;
             // 
             // darkLabel29
             // 
             darkLabel29.AutoSize = true;
-            darkLabel29.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel29.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel29.Location = new Point(15, 55);
             darkLabel29.Margin = new Padding(4, 0, 4, 0);
             darkLabel29.Name = "darkLabel29";
@@ -185,19 +182,18 @@
             // QuestCancelQuestOnPlayerDeathCB
             // 
             QuestCancelQuestOnPlayerDeathCB.AutoSize = true;
-            QuestCancelQuestOnPlayerDeathCB.ForeColor = SystemColors.Control;
+            QuestCancelQuestOnPlayerDeathCB.ForeColor = Color.FromArgb(230, 230, 230);
             QuestCancelQuestOnPlayerDeathCB.Location = new Point(248, 26);
             QuestCancelQuestOnPlayerDeathCB.Margin = new Padding(4, 3, 4, 3);
             QuestCancelQuestOnPlayerDeathCB.Name = "QuestCancelQuestOnPlayerDeathCB";
             QuestCancelQuestOnPlayerDeathCB.Size = new Size(15, 14);
             QuestCancelQuestOnPlayerDeathCB.TabIndex = 170;
-            QuestCancelQuestOnPlayerDeathCB.UseVisualStyleBackColor = true;
             QuestCancelQuestOnPlayerDeathCB.CheckedChanged += QuestCancelQuestOnPlayerDeathCB_CheckedChanged;
             // 
             // darkLabel27
             // 
             darkLabel27.AutoSize = true;
-            darkLabel27.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel27.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel27.Location = new Point(15, 25);
             darkLabel27.Margin = new Padding(4, 0, 4, 0);
             darkLabel27.Name = "darkLabel27";
@@ -209,9 +205,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionQuestQuestAdvancedControl";
             Size = new Size(516, 207);
             groupBox1.ResumeLayout(false);
@@ -222,18 +218,18 @@
 
         #endregion
 
-        private GroupBox groupBox1;
-        private CheckBox QuestCancelQuestOnPlayerDeathCB;
+        private Day2eEditor.DarkGroupBox groupBox1;
+        private Day2eEditor.DarkCheckBox QuestCancelQuestOnPlayerDeathCB;
         private Label darkLabel27;
         private TextBox QuestObjectSetFileNameTB;
         private Label darkLabel32;
-        private CheckBox QuestIsGroupQuestCB;
+        private Day2eEditor.DarkCheckBox QuestIsGroupQuestCB;
         private Label darkLabel29;
-        private CheckBox QuestIsAchievementCB;
+        private Day2eEditor.DarkCheckBox QuestIsAchievementCB;
         private Label darkLabel23;
         private PictureBox QuestColourPB;
         private Label darkLabel40;
-        private CheckBox QuestSuppressQuestLogOnCompetionCB;
+        private Day2eEditor.DarkCheckBox QuestSuppressQuestLogOnCompetionCB;
         private Label darkLabel172;
     }
 }

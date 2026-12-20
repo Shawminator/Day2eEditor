@@ -28,15 +28,15 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox4 = new GroupBox();
+            groupBox4 = new Day2eEditor.DarkGroupBox();
             darkLabel157 = new Label();
-            DismantleFlagModeComboBox = new ComboBox();
-            CanCraftVanillaBasebuildingCB = new CheckBox();
-            CanCraftExpansionBasebuildingCB = new CheckBox();
-            CanCraftTerritoryFlagKitCB = new CheckBox();
-            DestroyFlagOnDismantleCB = new CheckBox();
-            GetTerritoryFlagKitAfterBuildCB = new CheckBox();
-            DismantleAnywhereCB = new CheckBox();
+            DismantleFlagModeComboBox = new Day2eEditor.DarkComboBox();
+            CanCraftVanillaBasebuildingCB = new Day2eEditor.DarkCheckBox();
+            CanCraftExpansionBasebuildingCB = new Day2eEditor.DarkCheckBox();
+            CanCraftTerritoryFlagKitCB = new Day2eEditor.DarkCheckBox();
+            DestroyFlagOnDismantleCB = new Day2eEditor.DarkCheckBox();
+            GetTerritoryFlagKitAfterBuildCB = new Day2eEditor.DarkCheckBox();
+            DismantleAnywhereCB = new Day2eEditor.DarkCheckBox();
             groupBox4.SuspendLayout();
             SuspendLayout();
             // 
@@ -50,7 +50,6 @@
             groupBox4.Controls.Add(DestroyFlagOnDismantleCB);
             groupBox4.Controls.Add(GetTerritoryFlagKitAfterBuildCB);
             groupBox4.Controls.Add(DismantleAnywhereCB);
-            groupBox4.ForeColor = SystemColors.Control;
             groupBox4.Location = new Point(0, 0);
             groupBox4.Margin = new Padding(4, 3, 4, 3);
             groupBox4.Name = "groupBox4";
@@ -63,7 +62,7 @@
             // darkLabel157
             // 
             darkLabel157.AutoSize = true;
-            darkLabel157.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel157.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel157.Location = new Point(16, 129);
             darkLabel157.Margin = new Padding(4, 0, 4, 0);
             darkLabel157.Name = "darkLabel157";
@@ -73,8 +72,8 @@
             // 
             // DismantleFlagModeComboBox
             // 
-            DismantleFlagModeComboBox.BackColor = Color.FromArgb(60, 63, 65);
-            DismantleFlagModeComboBox.ForeColor = SystemColors.Control;
+            DismantleFlagModeComboBox.BackColor = Color.FromArgb(56, 56, 56);
+            DismantleFlagModeComboBox.ForeColor = Color.FromArgb(230, 230, 230);
             DismantleFlagModeComboBox.FormattingEnabled = true;
             DismantleFlagModeComboBox.Location = new Point(18, 148);
             DismantleFlagModeComboBox.Margin = new Padding(4, 3, 4, 3);
@@ -86,7 +85,7 @@
             // CanCraftVanillaBasebuildingCB
             // 
             CanCraftVanillaBasebuildingCB.AutoSize = true;
-            CanCraftVanillaBasebuildingCB.ForeColor = SystemColors.Control;
+            CanCraftVanillaBasebuildingCB.ForeColor = Color.FromArgb(230, 230, 230);
             CanCraftVanillaBasebuildingCB.Location = new Point(20, 27);
             CanCraftVanillaBasebuildingCB.Margin = new Padding(4, 3, 4, 3);
             CanCraftVanillaBasebuildingCB.Name = "CanCraftVanillaBasebuildingCB";
@@ -94,13 +93,12 @@
             CanCraftVanillaBasebuildingCB.TabIndex = 0;
             CanCraftVanillaBasebuildingCB.Text = "Can Craft Vanilla Basebuilding";
             CanCraftVanillaBasebuildingCB.TextAlign = ContentAlignment.MiddleRight;
-            CanCraftVanillaBasebuildingCB.UseVisualStyleBackColor = true;
             CanCraftVanillaBasebuildingCB.CheckedChanged += CanCraftVanillaBasebuildingCB_CheckedChanged;
             // 
             // CanCraftExpansionBasebuildingCB
             // 
             CanCraftExpansionBasebuildingCB.AutoSize = true;
-            CanCraftExpansionBasebuildingCB.ForeColor = SystemColors.Control;
+            CanCraftExpansionBasebuildingCB.ForeColor = Color.FromArgb(230, 230, 230);
             CanCraftExpansionBasebuildingCB.Location = new Point(20, 53);
             CanCraftExpansionBasebuildingCB.Margin = new Padding(4, 3, 4, 3);
             CanCraftExpansionBasebuildingCB.Name = "CanCraftExpansionBasebuildingCB";
@@ -108,13 +106,12 @@
             CanCraftExpansionBasebuildingCB.TabIndex = 1;
             CanCraftExpansionBasebuildingCB.Text = "Can Craft Expansion Basebuilding";
             CanCraftExpansionBasebuildingCB.TextAlign = ContentAlignment.MiddleRight;
-            CanCraftExpansionBasebuildingCB.UseVisualStyleBackColor = true;
             CanCraftExpansionBasebuildingCB.CheckedChanged += CanCraftExpansionBasebuildingCB_CheckedChanged;
             // 
             // CanCraftTerritoryFlagKitCB
             // 
             CanCraftTerritoryFlagKitCB.AutoSize = true;
-            CanCraftTerritoryFlagKitCB.ForeColor = SystemColors.Control;
+            CanCraftTerritoryFlagKitCB.ForeColor = Color.FromArgb(230, 230, 230);
             CanCraftTerritoryFlagKitCB.Location = new Point(20, 80);
             CanCraftTerritoryFlagKitCB.Margin = new Padding(4, 3, 4, 3);
             CanCraftTerritoryFlagKitCB.Name = "CanCraftTerritoryFlagKitCB";
@@ -122,13 +119,12 @@
             CanCraftTerritoryFlagKitCB.TabIndex = 2;
             CanCraftTerritoryFlagKitCB.Text = "Can Craft Territory Flag Kit";
             CanCraftTerritoryFlagKitCB.TextAlign = ContentAlignment.MiddleRight;
-            CanCraftTerritoryFlagKitCB.UseVisualStyleBackColor = true;
             CanCraftTerritoryFlagKitCB.CheckedChanged += CanCraftTerritoryFlagKitCB_CheckedChanged;
             // 
             // DestroyFlagOnDismantleCB
             // 
             DestroyFlagOnDismantleCB.AutoSize = true;
-            DestroyFlagOnDismantleCB.ForeColor = SystemColors.Control;
+            DestroyFlagOnDismantleCB.ForeColor = Color.FromArgb(230, 230, 230);
             DestroyFlagOnDismantleCB.Location = new Point(20, 106);
             DestroyFlagOnDismantleCB.Margin = new Padding(4, 3, 4, 3);
             DestroyFlagOnDismantleCB.Name = "DestroyFlagOnDismantleCB";
@@ -136,13 +132,12 @@
             DestroyFlagOnDismantleCB.TabIndex = 3;
             DestroyFlagOnDismantleCB.Text = "Destroy Flag On Dismantle";
             DestroyFlagOnDismantleCB.TextAlign = ContentAlignment.MiddleRight;
-            DestroyFlagOnDismantleCB.UseVisualStyleBackColor = true;
             DestroyFlagOnDismantleCB.CheckedChanged += DestroyFlagOnDismantleCB_CheckedChanged;
             // 
             // GetTerritoryFlagKitAfterBuildCB
             // 
             GetTerritoryFlagKitAfterBuildCB.AutoSize = true;
-            GetTerritoryFlagKitAfterBuildCB.ForeColor = SystemColors.Control;
+            GetTerritoryFlagKitAfterBuildCB.ForeColor = Color.FromArgb(230, 230, 230);
             GetTerritoryFlagKitAfterBuildCB.Location = new Point(20, 217);
             GetTerritoryFlagKitAfterBuildCB.Margin = new Padding(4, 3, 4, 3);
             GetTerritoryFlagKitAfterBuildCB.Name = "GetTerritoryFlagKitAfterBuildCB";
@@ -150,13 +145,12 @@
             GetTerritoryFlagKitAfterBuildCB.TabIndex = 6;
             GetTerritoryFlagKitAfterBuildCB.Text = "Get Territory Flag Kit After Build";
             GetTerritoryFlagKitAfterBuildCB.TextAlign = ContentAlignment.MiddleRight;
-            GetTerritoryFlagKitAfterBuildCB.UseVisualStyleBackColor = true;
             GetTerritoryFlagKitAfterBuildCB.CheckedChanged += GetTerritoryFlagKitAfterBuildCB_CheckedChanged;
             // 
             // DismantleAnywhereCB
             // 
             DismantleAnywhereCB.AutoSize = true;
-            DismantleAnywhereCB.ForeColor = SystemColors.Control;
+            DismantleAnywhereCB.ForeColor = Color.FromArgb(230, 230, 230);
             DismantleAnywhereCB.Location = new Point(20, 190);
             DismantleAnywhereCB.Margin = new Padding(4, 3, 4, 3);
             DismantleAnywhereCB.Name = "DismantleAnywhereCB";
@@ -164,16 +158,15 @@
             DismantleAnywhereCB.TabIndex = 5;
             DismantleAnywhereCB.Text = "Dismantle Anywhere";
             DismantleAnywhereCB.TextAlign = ContentAlignment.MiddleRight;
-            DismantleAnywhereCB.UseVisualStyleBackColor = true;
             DismantleAnywhereCB.CheckedChanged += DismantleAnywhereCB_CheckedChanged;
             // 
             // BaseBuildingCraftDismantleControl
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox4);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "BaseBuildingCraftDismantleControl";
             Size = new Size(329, 250);
             groupBox4.ResumeLayout(false);
@@ -183,14 +176,14 @@
 
         #endregion
 
-        private GroupBox groupBox4;
+        private Day2eEditor.DarkGroupBox groupBox4;
         private Label darkLabel157;
-        private ComboBox DismantleFlagModeComboBox;
-        private CheckBox CanCraftVanillaBasebuildingCB;
-        private CheckBox CanCraftExpansionBasebuildingCB;
-        private CheckBox CanCraftTerritoryFlagKitCB;
-        private CheckBox DestroyFlagOnDismantleCB;
-        private CheckBox GetTerritoryFlagKitAfterBuildCB;
-        private CheckBox DismantleAnywhereCB;
+        private Day2eEditor.DarkComboBox DismantleFlagModeComboBox;
+        private Day2eEditor.DarkCheckBox CanCraftVanillaBasebuildingCB;
+        private Day2eEditor.DarkCheckBox CanCraftExpansionBasebuildingCB;
+        private Day2eEditor.DarkCheckBox CanCraftTerritoryFlagKitCB;
+        private Day2eEditor.DarkCheckBox DestroyFlagOnDismantleCB;
+        private Day2eEditor.DarkCheckBox GetTerritoryFlagKitAfterBuildCB;
+        private Day2eEditor.DarkCheckBox DismantleAnywhereCB;
     }
 }

@@ -28,19 +28,19 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox72 = new GroupBox();
+            groupBox72 = new Day2eEditor.DarkGroupBox();
             flowLayoutPanel1 = new FlowLayoutPanel();
-            ShowHardlineHUDCB = new CheckBox();
-            UseReputationCB = new CheckBox();
-            EnableItemRarityCB = new CheckBox();
-            UseItemRarityForMarketSellCB = new CheckBox();
-            UseItemRarityForMarketPurchaseNCB = new CheckBox();
-            UseFactionReputationCB = new CheckBox();
-            EnableFactionPersistenceCB = new CheckBox();
-            UseItemRarityOnInventoryIconsCB = new CheckBox();
-            ItemRarityParentSearchCB = new CheckBox();
+            ShowHardlineHUDCB = new Day2eEditor.DarkCheckBox();
+            UseReputationCB = new Day2eEditor.DarkCheckBox();
+            EnableItemRarityCB = new Day2eEditor.DarkCheckBox();
+            UseItemRarityForMarketSellCB = new Day2eEditor.DarkCheckBox();
+            UseItemRarityForMarketPurchaseNCB = new Day2eEditor.DarkCheckBox();
+            UseFactionReputationCB = new Day2eEditor.DarkCheckBox();
+            EnableFactionPersistenceCB = new Day2eEditor.DarkCheckBox();
+            UseItemRarityOnInventoryIconsCB = new Day2eEditor.DarkCheckBox();
+            ItemRarityParentSearchCB = new Day2eEditor.DarkCheckBox();
             darkLabel230 = new Label();
-            DefaultItemRarityCB = new ComboBox();
+            DefaultItemRarityCB = new Day2eEditor.DarkComboBox();
             groupBox72.SuspendLayout();
             flowLayoutPanel1.SuspendLayout();
             SuspendLayout();
@@ -48,7 +48,6 @@
             // groupBox72
             // 
             groupBox72.Controls.Add(flowLayoutPanel1);
-            groupBox72.ForeColor = SystemColors.Control;
             groupBox72.Location = new Point(0, 0);
             groupBox72.Margin = new Padding(4, 3, 4, 3);
             groupBox72.Name = "groupBox72";
@@ -87,7 +86,6 @@
             ShowHardlineHUDCB.Size = new Size(131, 19);
             ShowHardlineHUDCB.TabIndex = 1;
             ShowHardlineHUDCB.Text = "Show Hardline HUD";
-            ShowHardlineHUDCB.UseVisualStyleBackColor = true;
             ShowHardlineHUDCB.CheckedChanged += ShowHardlineHUDCB_CheckedChanged;
             // 
             // UseReputationCB
@@ -99,7 +97,6 @@
             UseReputationCB.Size = new Size(106, 19);
             UseReputationCB.TabIndex = 0;
             UseReputationCB.Text = "Use Reputation";
-            UseReputationCB.UseVisualStyleBackColor = true;
             UseReputationCB.CheckedChanged += UseReputationCB_CheckedChanged;
             // 
             // EnableItemRarityCB
@@ -111,7 +108,6 @@
             EnableItemRarityCB.Size = new Size(121, 19);
             EnableItemRarityCB.TabIndex = 2;
             EnableItemRarityCB.Text = "Enable Item Rarity";
-            EnableItemRarityCB.UseVisualStyleBackColor = true;
             EnableItemRarityCB.CheckedChanged += EnableItemRarityCB_CheckedChanged;
             // 
             // UseItemRarityForMarketSellCB
@@ -123,7 +119,6 @@
             UseItemRarityForMarketSellCB.Size = new Size(186, 19);
             UseItemRarityForMarketSellCB.TabIndex = 5;
             UseItemRarityForMarketSellCB.Text = "Use Item Rarity For Market Sell";
-            UseItemRarityForMarketSellCB.UseVisualStyleBackColor = true;
             UseItemRarityForMarketSellCB.CheckedChanged += UseItemRarityForMarketSellCB_CheckedChanged;
             // 
             // UseItemRarityForMarketPurchaseNCB
@@ -135,7 +130,6 @@
             UseItemRarityForMarketPurchaseNCB.Size = new Size(216, 19);
             UseItemRarityForMarketPurchaseNCB.TabIndex = 4;
             UseItemRarityForMarketPurchaseNCB.Text = "Use Item Rarity For Market Purchase";
-            UseItemRarityForMarketPurchaseNCB.UseVisualStyleBackColor = true;
             UseItemRarityForMarketPurchaseNCB.CheckedChanged += UseItemRarityForMarketPurchaseNCB_CheckedChanged;
             // 
             // UseFactionReputationCB
@@ -147,7 +141,6 @@
             UseFactionReputationCB.Size = new Size(148, 19);
             UseFactionReputationCB.TabIndex = 6;
             UseFactionReputationCB.Text = "Use Faction Reputation";
-            UseFactionReputationCB.UseVisualStyleBackColor = true;
             UseFactionReputationCB.CheckedChanged += UseFactionReputationCB_CheckedChanged;
             // 
             // EnableFactionPersistenceCB
@@ -159,7 +152,6 @@
             EnableFactionPersistenceCB.Size = new Size(165, 19);
             EnableFactionPersistenceCB.TabIndex = 7;
             EnableFactionPersistenceCB.Text = "Enable Faction Persistence";
-            EnableFactionPersistenceCB.UseVisualStyleBackColor = true;
             EnableFactionPersistenceCB.CheckedChanged += EnableFactionPersistenceCB_CheckedChanged;
             // 
             // UseItemRarityOnInventoryIconsCB
@@ -171,7 +163,6 @@
             UseItemRarityOnInventoryIconsCB.Size = new Size(208, 19);
             UseItemRarityOnInventoryIconsCB.TabIndex = 3;
             UseItemRarityOnInventoryIconsCB.Text = "Use Item Rarity On Inventory Icons";
-            UseItemRarityOnInventoryIconsCB.UseVisualStyleBackColor = true;
             UseItemRarityOnInventoryIconsCB.CheckedChanged += UseItemRarityOnInventoryIconsCB_CheckedChanged;
             // 
             // ItemRarityParentSearchCB
@@ -183,13 +174,12 @@
             ItemRarityParentSearchCB.Size = new Size(158, 19);
             ItemRarityParentSearchCB.TabIndex = 10;
             ItemRarityParentSearchCB.Text = "Item Rarity Parent Search";
-            ItemRarityParentSearchCB.UseVisualStyleBackColor = true;
             ItemRarityParentSearchCB.CheckedChanged += ItemRarityParentSearchCB_CheckedChanged;
             // 
             // darkLabel230
             // 
             darkLabel230.AutoSize = true;
-            darkLabel230.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel230.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel230.Location = new Point(4, 225);
             darkLabel230.Margin = new Padding(4, 0, 4, 0);
             darkLabel230.Name = "darkLabel230";
@@ -203,6 +193,8 @@
             DefaultItemRarityCB.FormattingEnabled = true;
             DefaultItemRarityCB.Location = new Point(4, 243);
             DefaultItemRarityCB.Margin = new Padding(4, 3, 4, 3);
+            DefaultItemRarityCB.BackColor = Color.FromArgb(56, 56, 56);
+            DefaultItemRarityCB.ForeColor = Color.FromArgb(230, 230, 230);
             DefaultItemRarityCB.Name = "DefaultItemRarityCB";
             DefaultItemRarityCB.Size = new Size(239, 23);
             DefaultItemRarityCB.TabIndex = 9;
@@ -212,9 +204,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox72);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionHardlineGneralControl";
             Size = new Size(266, 297);
             groupBox72.ResumeLayout(false);
@@ -225,18 +217,18 @@
 
         #endregion
 
-        private GroupBox groupBox72;
-        private CheckBox ItemRarityParentSearchCB;
-        private ComboBox DefaultItemRarityCB;
+        private Day2eEditor.DarkGroupBox groupBox72;
+        private Day2eEditor.DarkCheckBox ItemRarityParentSearchCB;
+        private Day2eEditor.DarkComboBox DefaultItemRarityCB;
         private Label darkLabel230;
-        private CheckBox UseItemRarityOnInventoryIconsCB;
-        private CheckBox EnableFactionPersistenceCB;
-        private CheckBox UseFactionReputationCB;
-        private CheckBox UseItemRarityForMarketPurchaseNCB;
-        private CheckBox UseItemRarityForMarketSellCB;
-        private CheckBox EnableItemRarityCB;
-        private CheckBox UseReputationCB;
-        private CheckBox ShowHardlineHUDCB;
+        private Day2eEditor.DarkCheckBox UseItemRarityOnInventoryIconsCB;
+        private Day2eEditor.DarkCheckBox EnableFactionPersistenceCB;
+        private Day2eEditor.DarkCheckBox UseFactionReputationCB;
+        private Day2eEditor.DarkCheckBox UseItemRarityForMarketPurchaseNCB;
+        private Day2eEditor.DarkCheckBox UseItemRarityForMarketSellCB;
+        private Day2eEditor.DarkCheckBox EnableItemRarityCB;
+        private Day2eEditor.DarkCheckBox UseReputationCB;
+        private Day2eEditor.DarkCheckBox ShowHardlineHUDCB;
         private FlowLayoutPanel flowLayoutPanel1;
     }
 }

@@ -28,13 +28,13 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
             trackBar2 = new TrackBar();
             trackBar1 = new TrackBar();
             Label4 = new Label();
-            SellPricePercentNUD = new NumericUpDown();
+            SellPricePercentNUD = new Day2eEditor.DarkNumericUpDown();
             Label3 = new Label();
-            BuyPricePercentNUD = new NumericUpDown();
+            BuyPricePercentNUD = new Day2eEditor.DarkNumericUpDown();
             Label1 = new Label();
             FilenameTB = new TextBox();
             Label2 = new Label();
@@ -58,7 +58,6 @@
             groupBox1.Controls.Add(FilenameTB);
             groupBox1.Controls.Add(Label2);
             groupBox1.Controls.Add(m_DisplayNameTB);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
@@ -97,7 +96,7 @@
             // Label4
             // 
             Label4.AutoSize = true;
-            Label4.ForeColor = Color.FromArgb(220, 220, 220);
+            Label4.ForeColor = Color.FromArgb(230, 230, 230);
             Label4.Location = new Point(15, 115);
             Label4.Margin = new Padding(4, 0, 4, 0);
             Label4.Name = "Label4";
@@ -107,14 +106,15 @@
             // 
             // SellPricePercentNUD
             // 
-            SellPricePercentNUD.BackColor = Color.FromArgb(60, 63, 65);
+            SellPricePercentNUD.BackColor = Color.FromArgb(56, 56, 56);
             SellPricePercentNUD.DecimalPlaces = 2;
-            SellPricePercentNUD.ForeColor = SystemColors.Control;
+            SellPricePercentNUD.ForeColor = Color.FromArgb(230, 230, 230);
             SellPricePercentNUD.Increment = new decimal(new int[] { 5, 0, 0, 131072 });
             SellPricePercentNUD.Location = new Point(554, 113);
             SellPricePercentNUD.Margin = new Padding(4, 3, 4, 3);
             SellPricePercentNUD.Maximum = new decimal(new int[] { 200, 0, 0, 0 });
             SellPricePercentNUD.Minimum = new decimal(new int[] { 200, 0, 0, int.MinValue });
+            SellPricePercentNUD.BorderStyle = BorderStyle.FixedSingle;
             SellPricePercentNUD.Name = "SellPricePercentNUD";
             SellPricePercentNUD.Size = new Size(73, 23);
             SellPricePercentNUD.TabIndex = 179;
@@ -124,7 +124,7 @@
             // Label3
             // 
             Label3.AutoSize = true;
-            Label3.ForeColor = Color.FromArgb(220, 220, 220);
+            Label3.ForeColor = Color.FromArgb(230, 230, 230);
             Label3.Location = new Point(15, 85);
             Label3.Margin = new Padding(4, 0, 4, 0);
             Label3.Name = "Label3";
@@ -134,14 +134,15 @@
             // 
             // BuyPricePercentNUD
             // 
-            BuyPricePercentNUD.BackColor = Color.FromArgb(60, 63, 65);
+            BuyPricePercentNUD.BackColor = Color.FromArgb(56, 56, 56);
             BuyPricePercentNUD.DecimalPlaces = 2;
-            BuyPricePercentNUD.ForeColor = SystemColors.Control;
+            BuyPricePercentNUD.ForeColor = Color.FromArgb(230, 230, 230);
             BuyPricePercentNUD.Increment = new decimal(new int[] { 5, 0, 0, 131072 });
             BuyPricePercentNUD.Location = new Point(554, 83);
             BuyPricePercentNUD.Margin = new Padding(4, 3, 4, 3);
             BuyPricePercentNUD.Maximum = new decimal(new int[] { 200, 0, 0, 0 });
             BuyPricePercentNUD.Minimum = new decimal(new int[] { 200, 0, 0, int.MinValue });
+            BuyPricePercentNUD.BorderStyle = BorderStyle.FixedSingle;
             BuyPricePercentNUD.Name = "BuyPricePercentNUD";
             BuyPricePercentNUD.Size = new Size(73, 23);
             BuyPricePercentNUD.TabIndex = 178;
@@ -151,7 +152,7 @@
             // Label1
             // 
             Label1.AutoSize = true;
-            Label1.ForeColor = Color.FromArgb(220, 220, 220);
+            Label1.ForeColor = Color.FromArgb(230, 230, 230);
             Label1.Location = new Point(15, 25);
             Label1.Margin = new Padding(4, 0, 4, 0);
             Label1.Name = "Label1";
@@ -161,10 +162,11 @@
             // 
             // FilenameTB
             // 
-            FilenameTB.BackColor = Color.FromArgb(60, 63, 65);
-            FilenameTB.ForeColor = SystemColors.Control;
+            FilenameTB.BackColor = Color.FromArgb(56, 56, 56);
+            FilenameTB.ForeColor = Color.FromArgb(230, 230, 230);
             FilenameTB.Location = new Point(197, 22);
             FilenameTB.Margin = new Padding(4, 3, 4, 3);
+            FilenameTB.BorderStyle = BorderStyle.FixedSingle;
             FilenameTB.Name = "FilenameTB";
             FilenameTB.Size = new Size(430, 23);
             FilenameTB.TabIndex = 176;
@@ -173,7 +175,7 @@
             // Label2
             // 
             Label2.AutoSize = true;
-            Label2.ForeColor = Color.FromArgb(220, 220, 220);
+            Label2.ForeColor = Color.FromArgb(230, 230, 230);
             Label2.Location = new Point(15, 55);
             Label2.Margin = new Padding(4, 0, 4, 0);
             Label2.Name = "Label2";
@@ -183,10 +185,11 @@
             // 
             // m_DisplayNameTB
             // 
-            m_DisplayNameTB.BackColor = Color.FromArgb(60, 63, 65);
-            m_DisplayNameTB.ForeColor = SystemColors.Control;
+            m_DisplayNameTB.BackColor = Color.FromArgb(56, 56, 56);
+            m_DisplayNameTB.ForeColor = Color.FromArgb(230, 230, 230);
             m_DisplayNameTB.Location = new Point(197, 52);
             m_DisplayNameTB.Margin = new Padding(4, 3, 4, 3);
+            m_DisplayNameTB.BorderStyle = BorderStyle.FixedSingle;
             m_DisplayNameTB.Name = "m_DisplayNameTB";
             m_DisplayNameTB.Size = new Size(430, 23);
             m_DisplayNameTB.TabIndex = 177;
@@ -196,9 +199,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionMarketTraderZoneControl";
             Size = new Size(639, 173);
             groupBox1.ResumeLayout(false);
@@ -212,15 +215,15 @@
 
         #endregion
 
-        private GroupBox groupBox1;
+        private Day2eEditor.DarkGroupBox groupBox1;
         private Label Label1;
         private TextBox FilenameTB;
         private Label Label2;
         private TextBox m_DisplayNameTB;
         private Label Label3;
-        private NumericUpDown BuyPricePercentNUD;
+        private Day2eEditor.DarkNumericUpDown BuyPricePercentNUD;
         private Label Label4;
-        private NumericUpDown SellPricePercentNUD;
+        private Day2eEditor.DarkNumericUpDown SellPricePercentNUD;
         private TrackBar trackBar1;
         private TrackBar trackBar2;
     }

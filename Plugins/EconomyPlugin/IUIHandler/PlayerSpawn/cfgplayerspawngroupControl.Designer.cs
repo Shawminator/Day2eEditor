@@ -28,13 +28,13 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
             label43 = new Label();
-            generatorposbubblescounterNUD = new NumericUpDown();
-            generatorposbubblesusecounterCB = new CheckBox();
+            generatorposbubblescounterNUD = new Day2eEditor.DarkNumericUpDown();
+            generatorposbubblesusecounterCB = new Day2eEditor.DarkCheckBox();
             label42 = new Label();
-            generatorposbubbleslifetiemNUD = new NumericUpDown();
-            generatorposbubblesUseLifetimeCB = new CheckBox();
+            generatorposbubbleslifetiemNUD = new Day2eEditor.DarkNumericUpDown();
+            generatorposbubblesUseLifetimeCB = new Day2eEditor.DarkCheckBox();
             label41 = new Label();
             generatorposbubblesGroupnameTB = new TextBox();
             groupBox1.SuspendLayout();
@@ -52,7 +52,6 @@
             groupBox1.Controls.Add(generatorposbubblesUseLifetimeCB);
             groupBox1.Controls.Add(label41);
             groupBox1.Controls.Add(generatorposbubblesGroupnameTB);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
             groupBox1.Size = new Size(355, 125);
@@ -63,7 +62,7 @@
             // label43
             // 
             label43.AutoSize = true;
-            label43.ForeColor = SystemColors.Control;
+            label43.ForeColor = Color.FromArgb(230, 230, 230);
             label43.Location = new Point(175, 86);
             label43.Margin = new Padding(4, 0, 4, 0);
             label43.Name = "label43";
@@ -74,12 +73,13 @@
             // 
             // generatorposbubblescounterNUD
             // 
-            generatorposbubblescounterNUD.BackColor = Color.FromArgb(60, 63, 65);
-            generatorposbubblescounterNUD.ForeColor = SystemColors.Control;
+            generatorposbubblescounterNUD.BackColor = Color.FromArgb(56, 56, 56);
+            generatorposbubblescounterNUD.ForeColor = Color.FromArgb(230, 230, 230);
             generatorposbubblescounterNUD.Location = new Point(233, 85);
             generatorposbubblescounterNUD.Margin = new Padding(4, 3, 4, 3);
             generatorposbubblescounterNUD.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
             generatorposbubblescounterNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
+            generatorposbubblescounterNUD.BorderStyle = BorderStyle.FixedSingle;
             generatorposbubblescounterNUD.Name = "generatorposbubblescounterNUD";
             generatorposbubblescounterNUD.Size = new Size(108, 23);
             generatorposbubblescounterNUD.TabIndex = 114;
@@ -91,20 +91,19 @@
             // 
             generatorposbubblesusecounterCB.AutoSize = true;
             generatorposbubblesusecounterCB.CheckAlign = ContentAlignment.MiddleRight;
-            generatorposbubblesusecounterCB.ForeColor = SystemColors.Control;
+            generatorposbubblesusecounterCB.ForeColor = Color.FromArgb(230, 230, 230);
             generatorposbubblesusecounterCB.Location = new Point(15, 81);
             generatorposbubblesusecounterCB.Margin = new Padding(4, 3, 4, 3);
             generatorposbubblesusecounterCB.Name = "generatorposbubblesusecounterCB";
             generatorposbubblesusecounterCB.Size = new Size(97, 19);
             generatorposbubblesusecounterCB.TabIndex = 113;
             generatorposbubblesusecounterCB.Text = "Use Counter  ";
-            generatorposbubblesusecounterCB.UseVisualStyleBackColor = true;
             generatorposbubblesusecounterCB.CheckedChanged += generatorposbubblesusecounterCB_CheckedChanged;
             // 
             // label42
             // 
             label42.AutoSize = true;
-            label42.ForeColor = SystemColors.Control;
+            label42.ForeColor = Color.FromArgb(230, 230, 230);
             label42.Location = new Point(175, 54);
             label42.Margin = new Padding(4, 0, 4, 0);
             label42.Name = "label42";
@@ -115,12 +114,13 @@
             // 
             // generatorposbubbleslifetiemNUD
             // 
-            generatorposbubbleslifetiemNUD.BackColor = Color.FromArgb(60, 63, 65);
-            generatorposbubbleslifetiemNUD.ForeColor = SystemColors.Control;
+            generatorposbubbleslifetiemNUD.BackColor = Color.FromArgb(56, 56, 56);
+            generatorposbubbleslifetiemNUD.ForeColor = Color.FromArgb(230, 230, 230);
             generatorposbubbleslifetiemNUD.Location = new Point(233, 52);
             generatorposbubbleslifetiemNUD.Margin = new Padding(4, 3, 4, 3);
             generatorposbubbleslifetiemNUD.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
             generatorposbubbleslifetiemNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
+            generatorposbubbleslifetiemNUD.BorderStyle = BorderStyle.FixedSingle;
             generatorposbubbleslifetiemNUD.Name = "generatorposbubbleslifetiemNUD";
             generatorposbubbleslifetiemNUD.Size = new Size(108, 23);
             generatorposbubbleslifetiemNUD.TabIndex = 111;
@@ -132,20 +132,19 @@
             // 
             generatorposbubblesUseLifetimeCB.AutoSize = true;
             generatorposbubblesUseLifetimeCB.CheckAlign = ContentAlignment.MiddleRight;
-            generatorposbubblesUseLifetimeCB.ForeColor = SystemColors.Control;
+            generatorposbubblesUseLifetimeCB.ForeColor = Color.FromArgb(230, 230, 230);
             generatorposbubblesUseLifetimeCB.Location = new Point(16, 52);
             generatorposbubblesUseLifetimeCB.Margin = new Padding(4, 3, 4, 3);
             generatorposbubblesUseLifetimeCB.Name = "generatorposbubblesUseLifetimeCB";
             generatorposbubblesUseLifetimeCB.Size = new Size(97, 19);
             generatorposbubblesUseLifetimeCB.TabIndex = 110;
             generatorposbubblesUseLifetimeCB.Text = "Use Lifetime  ";
-            generatorposbubblesUseLifetimeCB.UseVisualStyleBackColor = true;
             generatorposbubblesUseLifetimeCB.CheckedChanged += generatorposbubblesUseLifetimeCB_CheckedChanged;
             // 
             // label41
             // 
             label41.AutoSize = true;
-            label41.ForeColor = SystemColors.Control;
+            label41.ForeColor = Color.FromArgb(230, 230, 230);
             label41.Location = new Point(18, 26);
             label41.Margin = new Padding(4, 0, 4, 0);
             label41.Name = "label41";
@@ -155,10 +154,11 @@
             // 
             // generatorposbubblesGroupnameTB
             // 
-            generatorposbubblesGroupnameTB.BackColor = Color.FromArgb(60, 63, 65);
-            generatorposbubblesGroupnameTB.ForeColor = SystemColors.Control;
+            generatorposbubblesGroupnameTB.BackColor = Color.FromArgb(56, 56, 56);
+            generatorposbubblesGroupnameTB.ForeColor = Color.FromArgb(230, 230, 230);
             generatorposbubblesGroupnameTB.Location = new Point(103, 22);
             generatorposbubblesGroupnameTB.Margin = new Padding(4, 3, 4, 3);
+            generatorposbubblesGroupnameTB.BorderStyle = BorderStyle.FixedSingle;
             generatorposbubblesGroupnameTB.Name = "generatorposbubblesGroupnameTB";
             generatorposbubblesGroupnameTB.Size = new Size(237, 23);
             generatorposbubblesGroupnameTB.TabIndex = 108;
@@ -168,9 +168,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "cfgplayerspawngroupControl";
             Size = new Size(365, 131);
             groupBox1.ResumeLayout(false);
@@ -182,13 +182,13 @@
 
         #endregion
 
-        private GroupBox groupBox1;
+        private Day2eEditor.DarkGroupBox groupBox1;
         private Label label43;
-        private NumericUpDown generatorposbubblescounterNUD;
-        private CheckBox generatorposbubblesusecounterCB;
+        private Day2eEditor.DarkNumericUpDown generatorposbubblescounterNUD;
+        private Day2eEditor.DarkCheckBox generatorposbubblesusecounterCB;
         private Label label42;
-        private NumericUpDown generatorposbubbleslifetiemNUD;
-        private CheckBox generatorposbubblesUseLifetimeCB;
+        private Day2eEditor.DarkNumericUpDown generatorposbubbleslifetiemNUD;
+        private Day2eEditor.DarkCheckBox generatorposbubblesUseLifetimeCB;
         private Label label41;
         private TextBox generatorposbubblesGroupnameTB;
     }

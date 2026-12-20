@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
             darkLabel141 = new Label();
             FilenameTB = new TextBox();
             groupBox1.SuspendLayout();
@@ -38,7 +38,6 @@
             // 
             groupBox1.Controls.Add(FilenameTB);
             groupBox1.Controls.Add(darkLabel141);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
             groupBox1.Size = new Size(556, 55);
@@ -49,7 +48,7 @@
             // darkLabel141
             // 
             darkLabel141.AutoSize = true;
-            darkLabel141.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel141.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel141.Location = new Point(14, 25);
             darkLabel141.Margin = new Padding(4, 0, 4, 0);
             darkLabel141.Name = "darkLabel141";
@@ -59,10 +58,11 @@
             // 
             // FilenameTB
             // 
-            FilenameTB.BackColor = Color.FromArgb(60, 63, 65);
-            FilenameTB.ForeColor = SystemColors.Control;
+            FilenameTB.BackColor = Color.FromArgb(56, 56, 56);
+            FilenameTB.ForeColor = Color.FromArgb(230, 230, 230);
             FilenameTB.Location = new Point(113, 22);
             FilenameTB.Margin = new Padding(4, 3, 4, 3);
+            FilenameTB.BorderStyle = BorderStyle.FixedSingle;
             FilenameTB.Name = "FilenameTB";
             FilenameTB.Size = new Size(430, 23);
             FilenameTB.TabIndex = 177;
@@ -72,9 +72,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionTraderMapsSpecialNameControl";
             Size = new Size(566, 61);
             groupBox1.ResumeLayout(false);
@@ -84,7 +84,7 @@
 
         #endregion
 
-        private GroupBox groupBox1;
+        private Day2eEditor.DarkGroupBox groupBox1;
         private Label darkLabel141;
         private TextBox FilenameTB;
     }

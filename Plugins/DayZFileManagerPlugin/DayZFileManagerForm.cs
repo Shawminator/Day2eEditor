@@ -40,11 +40,10 @@ namespace DayZFileManagerPlugin
             _plugin = plugin;
             _projectManager = AppServices.GetRequired<ProjectManager>();
             _uploadTrackerService = AppServices.GetRequired<UploadTrackerService>();
-            menuStrip1.RenderMode = ToolStripRenderMode.Professional;
-            menuStrip1.Renderer =
-                new ToolStripProfessionalRenderer(new DarkColorTable());
+            menuStrip1.Renderer = DarkTheme.MenuRenderer;
+            menuStrip1.BackColor = DarkTheme.Background;
 
-            menuStrip1.ForeColor = SystemColors.Control;
+            menuStrip1.ForeColor = DarkTheme.Text;
             ConfigurePendingListView();
         }
         private void ConfigurePendingListView()
@@ -808,18 +807,6 @@ namespace DayZFileManagerPlugin
 
         }
     }
-    public class DarkColorTable : ProfessionalColorTable
-    {
-        public override Color MenuStripGradientBegin => Color.FromArgb(30, 30, 30);
-        public override Color MenuStripGradientEnd => Color.FromArgb(30, 30, 30);
-        public override Color MenuItemPressedGradientBegin => Color.RoyalBlue;
-        public override Color MenuItemPressedGradientEnd => Color.RoyalBlue;
-        public override Color MenuItemSelected => Color.FromArgb(60, 63, 65);
-        public override Color MenuItemBorder => Color.FromArgb(60, 63, 65);
-
-        public override Color ToolStripDropDownBackground => Color.FromArgb(40, 40, 40);
-    }
-
     [PluginInfo("DayZ File Manager", "DayZFileManagerPlugin", "DayZFileManagerPlugin.DayZFileManager.png")]
     public class PluginDayZFileManager : IPluginForm, IDisposable
     {

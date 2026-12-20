@@ -28,10 +28,10 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox63 = new GroupBox();
-            UseMissionTimeCB = new CheckBox();
-            UTCTimeCB = new CheckBox();
-            SchedulerEnabledCB = new CheckBox();
+            groupBox63 = new Day2eEditor.DarkGroupBox();
+            UseMissionTimeCB = new Day2eEditor.DarkCheckBox();
+            UTCTimeCB = new Day2eEditor.DarkCheckBox();
+            SchedulerEnabledCB = new Day2eEditor.DarkCheckBox();
             groupBox63.SuspendLayout();
             SuspendLayout();
             // 
@@ -40,7 +40,6 @@
             groupBox63.Controls.Add(UseMissionTimeCB);
             groupBox63.Controls.Add(UTCTimeCB);
             groupBox63.Controls.Add(SchedulerEnabledCB);
-            groupBox63.ForeColor = SystemColors.Control;
             groupBox63.Location = new Point(0, 0);
             groupBox63.Margin = new Padding(4, 3, 4, 3);
             groupBox63.Name = "groupBox63";
@@ -60,7 +59,6 @@
             UseMissionTimeCB.TabIndex = 2;
             UseMissionTimeCB.Tag = "";
             UseMissionTimeCB.Text = "Use Mission Time";
-            UseMissionTimeCB.UseVisualStyleBackColor = true;
             UseMissionTimeCB.CheckedChanged += UseMissionTimeCB_CheckedChanged;
             // 
             // UTCTimeCB
@@ -73,7 +71,6 @@
             UTCTimeCB.TabIndex = 1;
             UTCTimeCB.Tag = "";
             UTCTimeCB.Text = "UTC Time";
-            UTCTimeCB.UseVisualStyleBackColor = true;
             UTCTimeCB.CheckedChanged += UTCTimeCB_CheckedChanged;
             // 
             // SchedulerEnabledCB
@@ -86,16 +83,15 @@
             SchedulerEnabledCB.TabIndex = 0;
             SchedulerEnabledCB.Tag = "";
             SchedulerEnabledCB.Text = "Scheduler Enabled";
-            SchedulerEnabledCB.UseVisualStyleBackColor = true;
             SchedulerEnabledCB.CheckedChanged += SchedulerEnabledCB_CheckedChanged;
             // 
             // ExpansionNotificationSchedulerSettingsControl
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox63);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionNotificationSchedulerSettingsControl";
             Size = new Size(179, 106);
             groupBox63.ResumeLayout(false);
@@ -105,9 +101,9 @@
 
         #endregion
 
-        private GroupBox groupBox63;
-        private CheckBox UseMissionTimeCB;
-        private CheckBox UTCTimeCB;
-        private CheckBox SchedulerEnabledCB;
+        private Day2eEditor.DarkGroupBox groupBox63;
+        private Day2eEditor.DarkCheckBox UseMissionTimeCB;
+        private Day2eEditor.DarkCheckBox UTCTimeCB;
+        private Day2eEditor.DarkCheckBox SchedulerEnabledCB;
     }
 }

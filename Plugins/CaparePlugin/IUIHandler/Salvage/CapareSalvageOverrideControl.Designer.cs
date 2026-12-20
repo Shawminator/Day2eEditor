@@ -28,11 +28,11 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
             ClassNameL = new Label();
             ClassNameTB = new TextBox();
             BasketL = new Label();
-            BasketComboBox = new ComboBox();
+            BasketComboBox = new Day2eEditor.DarkComboBox();
             groupBox1.SuspendLayout();
 
             SuspendLayout();
@@ -43,7 +43,6 @@
             groupBox1.Controls.Add(ClassNameTB);
             groupBox1.Controls.Add(BasketL);
             groupBox1.Controls.Add(BasketComboBox);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
@@ -56,7 +55,7 @@
             // ClassNameL
             //
             ClassNameL.AutoSize = true;
-            ClassNameL.ForeColor = Color.FromArgb(220, 220, 220);
+            ClassNameL.ForeColor = Color.FromArgb(230, 230, 230);
             ClassNameL.Location = new Point(11, 25);
             ClassNameL.Margin = new Padding(4, 0, 4, 0);
             ClassNameL.Name = "ClassNameL";
@@ -66,10 +65,11 @@
             //
             // ClassNameTB
             //
-            ClassNameTB.BackColor = Color.FromArgb(60, 63, 65);
-            ClassNameTB.ForeColor = SystemColors.Control;
+            ClassNameTB.BackColor = Color.FromArgb(56, 56, 56);
+            ClassNameTB.ForeColor = Color.FromArgb(230, 230, 230);
             ClassNameTB.Location = new Point(190, 22);
             ClassNameTB.Margin = new Padding(4, 3, 4, 3);
+            ClassNameTB.BorderStyle = BorderStyle.FixedSingle;
             ClassNameTB.Name = "ClassNameTB";
             ClassNameTB.Size = new Size(230, 23);
             ClassNameTB.TabIndex = 1;
@@ -78,7 +78,7 @@
             // BasketL
             //
             BasketL.AutoSize = true;
-            BasketL.ForeColor = Color.FromArgb(220, 220, 220);
+            BasketL.ForeColor = Color.FromArgb(230, 230, 230);
             BasketL.Location = new Point(11, 54);
             BasketL.Margin = new Padding(4, 0, 4, 0);
             BasketL.Name = "BasketL";
@@ -88,10 +88,9 @@
             //
             // BasketComboBox
             //
-            BasketComboBox.BackColor = Color.FromArgb(60, 63, 65);
+            BasketComboBox.BackColor = Color.FromArgb(56, 56, 56);
             BasketComboBox.DropDownStyle = ComboBoxStyle.DropDown;
-            BasketComboBox.FlatStyle = FlatStyle.Flat;
-            BasketComboBox.ForeColor = SystemColors.Control;
+            BasketComboBox.ForeColor = Color.FromArgb(230, 230, 230);
             BasketComboBox.FormattingEnabled = true;
             BasketComboBox.Location = new Point(190, 51);
             BasketComboBox.Margin = new Padding(4, 3, 4, 3);
@@ -104,9 +103,9 @@
             //
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "CapareSalvageOverrideControl";
             Size = new Size(435, 92);
             groupBox1.ResumeLayout(false);
@@ -117,10 +116,10 @@
 
         #endregion
 
-        private GroupBox groupBox1;
+        private Day2eEditor.DarkGroupBox groupBox1;
         private Label ClassNameL;
         private TextBox ClassNameTB;
         private Label BasketL;
-        private ComboBox BasketComboBox;
+        private Day2eEditor.DarkComboBox BasketComboBox;
     }
 }

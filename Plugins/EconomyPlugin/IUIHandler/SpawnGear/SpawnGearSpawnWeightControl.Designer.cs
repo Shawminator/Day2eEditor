@@ -28,8 +28,8 @@
         /// </summary>
         private void InitializeComponent()
         {
-            spawnWeightGB = new GroupBox();
-            spawnWeightNUD = new NumericUpDown();
+            spawnWeightGB = new Day2eEditor.DarkGroupBox();
+            spawnWeightNUD = new Day2eEditor.DarkNumericUpDown();
             spawnWeightGB.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)spawnWeightNUD).BeginInit();
             SuspendLayout();
@@ -37,7 +37,6 @@
             // spawnWeightGB
             // 
             spawnWeightGB.Controls.Add(spawnWeightNUD);
-            spawnWeightGB.ForeColor = SystemColors.Control;
             spawnWeightGB.Location = new Point(0, 0);
             spawnWeightGB.Margin = new Padding(4, 3, 4, 3);
             spawnWeightGB.Name = "spawnWeightGB";
@@ -49,11 +48,12 @@
             // 
             // spawnWeightNUD
             // 
-            spawnWeightNUD.BackColor = Color.FromArgb(60, 63, 65);
-            spawnWeightNUD.ForeColor = SystemColors.Control;
+            spawnWeightNUD.BackColor = Color.FromArgb(56, 56, 56);
+            spawnWeightNUD.ForeColor = Color.FromArgb(230, 230, 230);
             spawnWeightNUD.Location = new Point(7, 22);
             spawnWeightNUD.Margin = new Padding(4, 3, 4, 3);
             spawnWeightNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
+            spawnWeightNUD.BorderStyle = BorderStyle.FixedSingle;
             spawnWeightNUD.Name = "spawnWeightNUD";
             spawnWeightNUD.Size = new Size(122, 23);
             spawnWeightNUD.TabIndex = 186;
@@ -64,9 +64,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(spawnWeightGB);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "SpawnGearSpawnWeightControl";
             Size = new Size(150, 66);
             spawnWeightGB.ResumeLayout(false);
@@ -76,7 +76,7 @@
 
         #endregion
 
-        private GroupBox spawnWeightGB;
-        private NumericUpDown spawnWeightNUD;
+        private Day2eEditor.DarkGroupBox spawnWeightGB;
+        private Day2eEditor.DarkNumericUpDown spawnWeightNUD;
     }
 }

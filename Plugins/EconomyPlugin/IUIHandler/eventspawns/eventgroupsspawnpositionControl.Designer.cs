@@ -28,17 +28,17 @@
         /// </summary>
         private void InitializeComponent()
         {
-            EventspawnPositionGB = new GroupBox();
-            GroupCB = new ComboBox();
-            checkBox1 = new CheckBox();
-            checkBox51 = new CheckBox();
-            checkBox50 = new CheckBox();
-            EventSpawnPosXNUD = new NumericUpDown();
+            EventspawnPositionGB = new Day2eEditor.DarkGroupBox();
+            GroupCB = new Day2eEditor.DarkComboBox();
+            checkBox1 = new Day2eEditor.DarkCheckBox();
+            checkBox51 = new Day2eEditor.DarkCheckBox();
+            checkBox50 = new Day2eEditor.DarkCheckBox();
+            EventSpawnPosXNUD = new Day2eEditor.DarkNumericUpDown();
             label116 = new Label();
-            EventSpawnPosYNUD = new NumericUpDown();
-            EventSpawnPosZNUD = new NumericUpDown();
+            EventSpawnPosYNUD = new Day2eEditor.DarkNumericUpDown();
+            EventSpawnPosZNUD = new Day2eEditor.DarkNumericUpDown();
             label118 = new Label();
-            EventSpawnPosANUD = new NumericUpDown();
+            EventSpawnPosANUD = new Day2eEditor.DarkNumericUpDown();
             EventspawnPositionGB.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)EventSpawnPosXNUD).BeginInit();
             ((System.ComponentModel.ISupportInitialize)EventSpawnPosYNUD).BeginInit();
@@ -58,7 +58,6 @@
             EventspawnPositionGB.Controls.Add(EventSpawnPosZNUD);
             EventspawnPositionGB.Controls.Add(label118);
             EventspawnPositionGB.Controls.Add(EventSpawnPosANUD);
-            EventspawnPositionGB.ForeColor = SystemColors.Control;
             EventspawnPositionGB.Location = new Point(0, 0);
             EventspawnPositionGB.Margin = new Padding(4, 3, 4, 3);
             EventspawnPositionGB.Name = "EventspawnPositionGB";
@@ -70,8 +69,8 @@
             // 
             // GroupCB
             // 
-            GroupCB.BackColor = Color.FromArgb(60, 63, 65);
-            GroupCB.ForeColor = SystemColors.Control;
+            GroupCB.BackColor = Color.FromArgb(56, 56, 56);
+            GroupCB.ForeColor = Color.FromArgb(230, 230, 230);
             GroupCB.FormattingEnabled = true;
             GroupCB.Location = new Point(98, 111);
             GroupCB.Name = "GroupCB";
@@ -89,7 +88,6 @@
             checkBox1.Size = new Size(81, 19);
             checkBox1.TabIndex = 8;
             checkBox1.Text = "Use Group";
-            checkBox1.UseVisualStyleBackColor = true;
             checkBox1.CheckedChanged += checkBox1_CheckedChanged;
             // 
             // checkBox51
@@ -102,7 +100,6 @@
             checkBox51.Size = new Size(59, 19);
             checkBox51.TabIndex = 6;
             checkBox51.Text = "Use A ";
-            checkBox51.UseVisualStyleBackColor = true;
             checkBox51.CheckedChanged += checkBox51_CheckedChanged;
             // 
             // checkBox50
@@ -115,18 +112,18 @@
             checkBox50.Size = new Size(55, 19);
             checkBox50.TabIndex = 4;
             checkBox50.Text = "Use Y";
-            checkBox50.UseVisualStyleBackColor = true;
             checkBox50.CheckedChanged += checkBox50_CheckedChanged;
             // 
             // EventSpawnPosXNUD
             // 
-            EventSpawnPosXNUD.BackColor = Color.FromArgb(60, 63, 65);
+            EventSpawnPosXNUD.BackColor = Color.FromArgb(56, 56, 56);
             EventSpawnPosXNUD.DecimalPlaces = 4;
-            EventSpawnPosXNUD.ForeColor = SystemColors.Control;
+            EventSpawnPosXNUD.ForeColor = Color.FromArgb(230, 230, 230);
             EventSpawnPosXNUD.Location = new Point(35, 22);
             EventSpawnPosXNUD.Margin = new Padding(4, 3, 4, 3);
             EventSpawnPosXNUD.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
             EventSpawnPosXNUD.Minimum = new decimal(new int[] { 30000, 0, 0, int.MinValue });
+            EventSpawnPosXNUD.BorderStyle = BorderStyle.FixedSingle;
             EventSpawnPosXNUD.Name = "EventSpawnPosXNUD";
             EventSpawnPosXNUD.Size = new Size(115, 23);
             EventSpawnPosXNUD.TabIndex = 1;
@@ -136,7 +133,7 @@
             // label116
             // 
             label116.AutoSize = true;
-            label116.ForeColor = SystemColors.Control;
+            label116.ForeColor = Color.FromArgb(230, 230, 230);
             label116.Location = new Point(13, 24);
             label116.Margin = new Padding(4, 0, 4, 0);
             label116.Name = "label116";
@@ -146,13 +143,14 @@
             // 
             // EventSpawnPosYNUD
             // 
-            EventSpawnPosYNUD.BackColor = Color.FromArgb(60, 63, 65);
+            EventSpawnPosYNUD.BackColor = Color.FromArgb(56, 56, 56);
             EventSpawnPosYNUD.DecimalPlaces = 4;
-            EventSpawnPosYNUD.ForeColor = SystemColors.Control;
+            EventSpawnPosYNUD.ForeColor = Color.FromArgb(230, 230, 230);
             EventSpawnPosYNUD.Location = new Point(182, 52);
             EventSpawnPosYNUD.Margin = new Padding(4, 3, 4, 3);
             EventSpawnPosYNUD.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
             EventSpawnPosYNUD.Minimum = new decimal(new int[] { 30000, 0, 0, int.MinValue });
+            EventSpawnPosYNUD.BorderStyle = BorderStyle.FixedSingle;
             EventSpawnPosYNUD.Name = "EventSpawnPosYNUD";
             EventSpawnPosYNUD.Size = new Size(115, 23);
             EventSpawnPosYNUD.TabIndex = 5;
@@ -161,13 +159,14 @@
             // 
             // EventSpawnPosZNUD
             // 
-            EventSpawnPosZNUD.BackColor = Color.FromArgb(60, 63, 65);
+            EventSpawnPosZNUD.BackColor = Color.FromArgb(56, 56, 56);
             EventSpawnPosZNUD.DecimalPlaces = 4;
-            EventSpawnPosZNUD.ForeColor = SystemColors.Control;
+            EventSpawnPosZNUD.ForeColor = Color.FromArgb(230, 230, 230);
             EventSpawnPosZNUD.Location = new Point(182, 22);
             EventSpawnPosZNUD.Margin = new Padding(4, 3, 4, 3);
             EventSpawnPosZNUD.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
             EventSpawnPosZNUD.Minimum = new decimal(new int[] { 30000, 0, 0, int.MinValue });
+            EventSpawnPosZNUD.BorderStyle = BorderStyle.FixedSingle;
             EventSpawnPosZNUD.Name = "EventSpawnPosZNUD";
             EventSpawnPosZNUD.Size = new Size(115, 23);
             EventSpawnPosZNUD.TabIndex = 3;
@@ -177,7 +176,7 @@
             // label118
             // 
             label118.AutoSize = true;
-            label118.ForeColor = SystemColors.Control;
+            label118.ForeColor = Color.FromArgb(230, 230, 230);
             label118.Location = new Point(160, 24);
             label118.Margin = new Padding(4, 0, 4, 0);
             label118.Name = "label118";
@@ -187,13 +186,14 @@
             // 
             // EventSpawnPosANUD
             // 
-            EventSpawnPosANUD.BackColor = Color.FromArgb(60, 63, 65);
+            EventSpawnPosANUD.BackColor = Color.FromArgb(56, 56, 56);
             EventSpawnPosANUD.DecimalPlaces = 4;
-            EventSpawnPosANUD.ForeColor = SystemColors.Control;
+            EventSpawnPosANUD.ForeColor = Color.FromArgb(230, 230, 230);
             EventSpawnPosANUD.Location = new Point(182, 82);
             EventSpawnPosANUD.Margin = new Padding(4, 3, 4, 3);
             EventSpawnPosANUD.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
             EventSpawnPosANUD.Minimum = new decimal(new int[] { 30000, 0, 0, int.MinValue });
+            EventSpawnPosANUD.BorderStyle = BorderStyle.FixedSingle;
             EventSpawnPosANUD.Name = "EventSpawnPosANUD";
             EventSpawnPosANUD.Size = new Size(115, 23);
             EventSpawnPosANUD.TabIndex = 7;
@@ -204,9 +204,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(EventspawnPositionGB);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "eventgroupsspawnpositionControl";
             Size = new Size(421, 147);
             EventspawnPositionGB.ResumeLayout(false);
@@ -220,16 +220,16 @@
 
         #endregion
 
-        private GroupBox EventspawnPositionGB;
-        private CheckBox checkBox51;
-        private CheckBox checkBox50;
-        private NumericUpDown EventSpawnPosXNUD;
+        private Day2eEditor.DarkGroupBox EventspawnPositionGB;
+        private Day2eEditor.DarkCheckBox checkBox51;
+        private Day2eEditor.DarkCheckBox checkBox50;
+        private Day2eEditor.DarkNumericUpDown EventSpawnPosXNUD;
         private Label label116;
-        private NumericUpDown EventSpawnPosYNUD;
-        private NumericUpDown EventSpawnPosZNUD;
+        private Day2eEditor.DarkNumericUpDown EventSpawnPosYNUD;
+        private Day2eEditor.DarkNumericUpDown EventSpawnPosZNUD;
         private Label label118;
-        private NumericUpDown EventSpawnPosANUD;
-        private CheckBox checkBox1;
-        private ComboBox GroupCB;
+        private Day2eEditor.DarkNumericUpDown EventSpawnPosANUD;
+        private Day2eEditor.DarkCheckBox checkBox1;
+        private Day2eEditor.DarkComboBox GroupCB;
     }
 }

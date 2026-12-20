@@ -28,12 +28,12 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
-            HardlineFactionIDNUD = new NumericUpDown();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
+            HardlineFactionIDNUD = new Day2eEditor.DarkNumericUpDown();
             label3 = new Label();
-            hardLinePersonalStorageLevelNUD = new NumericUpDown();
+            hardLinePersonalStorageLevelNUD = new Day2eEditor.DarkNumericUpDown();
             label2 = new Label();
-            HardlineReputationNUD = new NumericUpDown();
+            HardlineReputationNUD = new Day2eEditor.DarkNumericUpDown();
             label1 = new Label();
             groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)HardlineFactionIDNUD).BeginInit();
@@ -49,7 +49,6 @@
             groupBox1.Controls.Add(label2);
             groupBox1.Controls.Add(HardlineReputationNUD);
             groupBox1.Controls.Add(label1);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
             groupBox1.Size = new Size(281, 116);
@@ -59,12 +58,13 @@
             // 
             // HardlineFactionIDNUD
             // 
-            HardlineFactionIDNUD.BackColor = Color.FromArgb(60, 63, 65);
-            HardlineFactionIDNUD.ForeColor = SystemColors.Control;
+            HardlineFactionIDNUD.BackColor = Color.FromArgb(56, 56, 56);
+            HardlineFactionIDNUD.ForeColor = Color.FromArgb(230, 230, 230);
             HardlineFactionIDNUD.Location = new Point(152, 53);
             HardlineFactionIDNUD.Margin = new Padding(4, 3, 4, 3);
             HardlineFactionIDNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             HardlineFactionIDNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
+            HardlineFactionIDNUD.BorderStyle = BorderStyle.FixedSingle;
             HardlineFactionIDNUD.Name = "HardlineFactionIDNUD";
             HardlineFactionIDNUD.Size = new Size(118, 23);
             HardlineFactionIDNUD.TabIndex = 23;
@@ -83,11 +83,12 @@
             // 
             // hardLinePersonalStorageLevelNUD
             // 
-            hardLinePersonalStorageLevelNUD.BackColor = Color.FromArgb(60, 63, 65);
-            hardLinePersonalStorageLevelNUD.ForeColor = SystemColors.Control;
+            hardLinePersonalStorageLevelNUD.BackColor = Color.FromArgb(56, 56, 56);
+            hardLinePersonalStorageLevelNUD.ForeColor = Color.FromArgb(230, 230, 230);
             hardLinePersonalStorageLevelNUD.Location = new Point(152, 83);
             hardLinePersonalStorageLevelNUD.Margin = new Padding(4, 3, 4, 3);
             hardLinePersonalStorageLevelNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            hardLinePersonalStorageLevelNUD.BorderStyle = BorderStyle.FixedSingle;
             hardLinePersonalStorageLevelNUD.Name = "hardLinePersonalStorageLevelNUD";
             hardLinePersonalStorageLevelNUD.Size = new Size(118, 23);
             hardLinePersonalStorageLevelNUD.TabIndex = 21;
@@ -106,11 +107,12 @@
             // 
             // HardlineReputationNUD
             // 
-            HardlineReputationNUD.BackColor = Color.FromArgb(60, 63, 65);
-            HardlineReputationNUD.ForeColor = SystemColors.Control;
+            HardlineReputationNUD.BackColor = Color.FromArgb(56, 56, 56);
+            HardlineReputationNUD.ForeColor = Color.FromArgb(230, 230, 230);
             HardlineReputationNUD.Location = new Point(152, 23);
             HardlineReputationNUD.Margin = new Padding(4, 3, 4, 3);
             HardlineReputationNUD.Maximum = new decimal(new int[] { 1569325055, 23283064, 0, 0 });
+            HardlineReputationNUD.BorderStyle = BorderStyle.FixedSingle;
             HardlineReputationNUD.Name = "HardlineReputationNUD";
             HardlineReputationNUD.Size = new Size(118, 23);
             HardlineReputationNUD.TabIndex = 19;
@@ -131,9 +133,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionHardlinePlayerDataControl";
             Size = new Size(281, 116);
             groupBox1.ResumeLayout(false);
@@ -146,12 +148,12 @@
 
         #endregion
 
-        private GroupBox groupBox1;
+        private Day2eEditor.DarkGroupBox groupBox1;
         private Label label1;
-        private NumericUpDown HardlineFactionIDNUD;
+        private Day2eEditor.DarkNumericUpDown HardlineFactionIDNUD;
         private Label label3;
-        private NumericUpDown hardLinePersonalStorageLevelNUD;
+        private Day2eEditor.DarkNumericUpDown hardLinePersonalStorageLevelNUD;
         private Label label2;
-        private NumericUpDown HardlineReputationNUD;
+        private Day2eEditor.DarkNumericUpDown HardlineReputationNUD;
     }
 }

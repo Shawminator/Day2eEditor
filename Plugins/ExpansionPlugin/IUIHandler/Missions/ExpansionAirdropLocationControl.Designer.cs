@@ -28,14 +28,14 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox81 = new GroupBox();
+            groupBox81 = new Day2eEditor.DarkGroupBox();
             darkLabel109 = new Label();
             MissionDropNameTB = new TextBox();
-            MissionDropXNUD = new NumericUpDown();
+            MissionDropXNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel106 = new Label();
             darkLabel110 = new Label();
-            MissionDropRadiusNUD = new NumericUpDown();
-            MissionDropYNUD = new NumericUpDown();
+            MissionDropRadiusNUD = new Day2eEditor.DarkNumericUpDown();
+            MissionDropYNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel108 = new Label();
             groupBox81.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)MissionDropXNUD).BeginInit();
@@ -53,7 +53,6 @@
             groupBox81.Controls.Add(MissionDropRadiusNUD);
             groupBox81.Controls.Add(MissionDropYNUD);
             groupBox81.Controls.Add(darkLabel108);
-            groupBox81.ForeColor = SystemColors.Control;
             groupBox81.Location = new Point(0, 0);
             groupBox81.Margin = new Padding(4, 3, 4, 3);
             groupBox81.Name = "groupBox81";
@@ -66,7 +65,7 @@
             // darkLabel109
             // 
             darkLabel109.AutoSize = true;
-            darkLabel109.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel109.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel109.Location = new Point(15, 25);
             darkLabel109.Margin = new Padding(4, 0, 4, 0);
             darkLabel109.Name = "darkLabel109";
@@ -76,10 +75,11 @@
             // 
             // MissionDropNameTB
             // 
-            MissionDropNameTB.BackColor = Color.FromArgb(60, 63, 65);
-            MissionDropNameTB.ForeColor = SystemColors.Control;
+            MissionDropNameTB.BackColor = Color.FromArgb(56, 56, 56);
+            MissionDropNameTB.ForeColor = Color.FromArgb(230, 230, 230);
             MissionDropNameTB.Location = new Point(93, 22);
             MissionDropNameTB.Margin = new Padding(4, 3, 4, 3);
+            MissionDropNameTB.BorderStyle = BorderStyle.FixedSingle;
             MissionDropNameTB.Name = "MissionDropNameTB";
             MissionDropNameTB.Size = new Size(377, 23);
             MissionDropNameTB.TabIndex = 1;
@@ -88,13 +88,14 @@
             // 
             // MissionDropXNUD
             // 
-            MissionDropXNUD.BackColor = Color.FromArgb(60, 63, 65);
+            MissionDropXNUD.BackColor = Color.FromArgb(56, 56, 56);
             MissionDropXNUD.DecimalPlaces = 1;
-            MissionDropXNUD.ForeColor = SystemColors.Control;
+            MissionDropXNUD.ForeColor = Color.FromArgb(230, 230, 230);
             MissionDropXNUD.Location = new Point(93, 53);
             MissionDropXNUD.Margin = new Padding(4, 3, 4, 3);
             MissionDropXNUD.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
             MissionDropXNUD.Minimum = new decimal(new int[] { 50000, 0, 0, int.MinValue });
+            MissionDropXNUD.BorderStyle = BorderStyle.FixedSingle;
             MissionDropXNUD.Name = "MissionDropXNUD";
             MissionDropXNUD.Size = new Size(172, 23);
             MissionDropXNUD.TabIndex = 3;
@@ -105,7 +106,7 @@
             // darkLabel106
             // 
             darkLabel106.AutoSize = true;
-            darkLabel106.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel106.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel106.Location = new Point(15, 55);
             darkLabel106.Margin = new Padding(4, 0, 4, 0);
             darkLabel106.Name = "darkLabel106";
@@ -116,7 +117,7 @@
             // darkLabel110
             // 
             darkLabel110.AutoSize = true;
-            darkLabel110.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel110.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel110.Location = new Point(15, 115);
             darkLabel110.Margin = new Padding(4, 0, 4, 0);
             darkLabel110.Name = "darkLabel110";
@@ -126,12 +127,13 @@
             // 
             // MissionDropRadiusNUD
             // 
-            MissionDropRadiusNUD.BackColor = Color.FromArgb(60, 63, 65);
+            MissionDropRadiusNUD.BackColor = Color.FromArgb(56, 56, 56);
             MissionDropRadiusNUD.DecimalPlaces = 1;
-            MissionDropRadiusNUD.ForeColor = SystemColors.Control;
+            MissionDropRadiusNUD.ForeColor = Color.FromArgb(230, 230, 230);
             MissionDropRadiusNUD.Location = new Point(93, 113);
             MissionDropRadiusNUD.Margin = new Padding(4, 3, 4, 3);
             MissionDropRadiusNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            MissionDropRadiusNUD.BorderStyle = BorderStyle.FixedSingle;
             MissionDropRadiusNUD.Name = "MissionDropRadiusNUD";
             MissionDropRadiusNUD.Size = new Size(172, 23);
             MissionDropRadiusNUD.TabIndex = 7;
@@ -141,13 +143,14 @@
             // 
             // MissionDropYNUD
             // 
-            MissionDropYNUD.BackColor = Color.FromArgb(60, 63, 65);
+            MissionDropYNUD.BackColor = Color.FromArgb(56, 56, 56);
             MissionDropYNUD.DecimalPlaces = 1;
-            MissionDropYNUD.ForeColor = SystemColors.Control;
+            MissionDropYNUD.ForeColor = Color.FromArgb(230, 230, 230);
             MissionDropYNUD.Location = new Point(93, 83);
             MissionDropYNUD.Margin = new Padding(4, 3, 4, 3);
             MissionDropYNUD.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
             MissionDropYNUD.Minimum = new decimal(new int[] { 50000, 0, 0, int.MinValue });
+            MissionDropYNUD.BorderStyle = BorderStyle.FixedSingle;
             MissionDropYNUD.Name = "MissionDropYNUD";
             MissionDropYNUD.Size = new Size(172, 23);
             MissionDropYNUD.TabIndex = 5;
@@ -158,7 +161,7 @@
             // darkLabel108
             // 
             darkLabel108.AutoSize = true;
-            darkLabel108.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel108.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel108.Location = new Point(15, 85);
             darkLabel108.Margin = new Padding(4, 0, 4, 0);
             darkLabel108.Name = "darkLabel108";
@@ -170,9 +173,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox81);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionAirdropLocationControl";
             Size = new Size(481, 145);
             groupBox81.ResumeLayout(false);
@@ -185,14 +188,14 @@
 
         #endregion
 
-        private GroupBox groupBox81;
+        private Day2eEditor.DarkGroupBox groupBox81;
         private Label darkLabel109;
         private TextBox MissionDropNameTB;
-        private NumericUpDown MissionDropXNUD;
+        private Day2eEditor.DarkNumericUpDown MissionDropXNUD;
         private Label darkLabel106;
         private Label darkLabel110;
-        private NumericUpDown MissionDropRadiusNUD;
-        private NumericUpDown MissionDropYNUD;
+        private Day2eEditor.DarkNumericUpDown MissionDropRadiusNUD;
+        private Day2eEditor.DarkNumericUpDown MissionDropYNUD;
         private Label darkLabel108;
     }
 }

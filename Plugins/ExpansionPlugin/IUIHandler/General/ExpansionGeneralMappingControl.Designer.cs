@@ -28,12 +28,12 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox37 = new GroupBox();
+            groupBox37 = new Day2eEditor.DarkGroupBox();
             darkLabel233 = new Label();
-            BuildingIvysComboBox = new ComboBox();
+            BuildingIvysComboBox = new Day2eEditor.DarkComboBox();
             darkLabel94 = new Label();
-            BuildingInteriorsCB = new CheckBox();
-            UseCustomMappingModuleCB = new CheckBox();
+            BuildingInteriorsCB = new Day2eEditor.DarkCheckBox();
+            UseCustomMappingModuleCB = new Day2eEditor.DarkCheckBox();
             groupBox37.SuspendLayout();
             SuspendLayout();
             // 
@@ -44,7 +44,6 @@
             groupBox37.Controls.Add(darkLabel94);
             groupBox37.Controls.Add(BuildingInteriorsCB);
             groupBox37.Controls.Add(UseCustomMappingModuleCB);
-            groupBox37.ForeColor = SystemColors.Control;
             groupBox37.Location = new Point(0, 0);
             groupBox37.Margin = new Padding(4, 3, 4, 3);
             groupBox37.Name = "groupBox37";
@@ -57,7 +56,7 @@
             // darkLabel233
             // 
             darkLabel233.AutoSize = true;
-            darkLabel233.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel233.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel233.Location = new Point(9, 123);
             darkLabel233.Margin = new Padding(4, 0, 4, 0);
             darkLabel233.Name = "darkLabel233";
@@ -67,8 +66,8 @@
             // 
             // BuildingIvysComboBox
             // 
-            BuildingIvysComboBox.BackColor = Color.FromArgb(60, 63, 65);
-            BuildingIvysComboBox.ForeColor = SystemColors.Control;
+            BuildingIvysComboBox.BackColor = Color.FromArgb(56, 56, 56);
+            BuildingIvysComboBox.ForeColor = Color.FromArgb(230, 230, 230);
             BuildingIvysComboBox.FormattingEnabled = true;
             BuildingIvysComboBox.Location = new Point(12, 145);
             BuildingIvysComboBox.Margin = new Padding(4, 3, 4, 3);
@@ -80,7 +79,7 @@
             // darkLabel94
             // 
             darkLabel94.AutoSize = true;
-            darkLabel94.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel94.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel94.Location = new Point(8, 18);
             darkLabel94.Margin = new Padding(4, 0, 4, 0);
             darkLabel94.Name = "darkLabel94";
@@ -97,7 +96,6 @@
             BuildingInteriorsCB.Size = new Size(116, 19);
             BuildingInteriorsCB.TabIndex = 2;
             BuildingInteriorsCB.Text = "Building Interiors";
-            BuildingInteriorsCB.UseVisualStyleBackColor = true;
             BuildingInteriorsCB.CheckedChanged += BuildingInteriorsCB_CheckedChanged;
             // 
             // UseCustomMappingModuleCB
@@ -109,16 +107,15 @@
             UseCustomMappingModuleCB.Size = new Size(185, 19);
             UseCustomMappingModuleCB.TabIndex = 1;
             UseCustomMappingModuleCB.Text = "Use Custom Mapping Module";
-            UseCustomMappingModuleCB.UseVisualStyleBackColor = true;
             UseCustomMappingModuleCB.CheckedChanged += UseCustomMappingModuleCB_CheckedChanged;
             // 
             // ExpansionGeneralMappingControl
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox37);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionGeneralMappingControl";
             Size = new Size(306, 187);
             groupBox37.ResumeLayout(false);
@@ -128,11 +125,11 @@
 
         #endregion
 
-        private GroupBox groupBox37;
+        private Day2eEditor.DarkGroupBox groupBox37;
         private Label darkLabel233;
-        private ComboBox BuildingIvysComboBox;
+        private Day2eEditor.DarkComboBox BuildingIvysComboBox;
         private Label darkLabel94;
-        private CheckBox BuildingInteriorsCB;
-        private CheckBox UseCustomMappingModuleCB;
+        private Day2eEditor.DarkCheckBox BuildingInteriorsCB;
+        private Day2eEditor.DarkCheckBox UseCustomMappingModuleCB;
     }
 }

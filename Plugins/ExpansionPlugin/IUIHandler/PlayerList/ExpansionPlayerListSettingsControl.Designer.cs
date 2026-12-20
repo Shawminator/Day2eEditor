@@ -28,9 +28,9 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox10 = new GroupBox();
-            EnablePlayerListCB = new CheckBox();
-            EnableTooltipCB = new CheckBox();
+            groupBox10 = new Day2eEditor.DarkGroupBox();
+            EnablePlayerListCB = new Day2eEditor.DarkCheckBox();
+            EnableTooltipCB = new Day2eEditor.DarkCheckBox();
             groupBox10.SuspendLayout();
             SuspendLayout();
             // 
@@ -38,7 +38,6 @@
             // 
             groupBox10.Controls.Add(EnablePlayerListCB);
             groupBox10.Controls.Add(EnableTooltipCB);
-            groupBox10.ForeColor = SystemColors.Control;
             groupBox10.Location = new Point(0, 0);
             groupBox10.Margin = new Padding(4, 3, 4, 3);
             groupBox10.Name = "groupBox10";
@@ -51,7 +50,7 @@
             // EnablePlayerListCB
             // 
             EnablePlayerListCB.AutoSize = true;
-            EnablePlayerListCB.ForeColor = SystemColors.Control;
+            EnablePlayerListCB.ForeColor = Color.FromArgb(230, 230, 230);
             EnablePlayerListCB.Location = new Point(28, 22);
             EnablePlayerListCB.Margin = new Padding(4, 3, 4, 3);
             EnablePlayerListCB.Name = "EnablePlayerListCB";
@@ -59,13 +58,12 @@
             EnablePlayerListCB.TabIndex = 0;
             EnablePlayerListCB.Text = "Enable Player List";
             EnablePlayerListCB.TextAlign = ContentAlignment.MiddleRight;
-            EnablePlayerListCB.UseVisualStyleBackColor = true;
             EnablePlayerListCB.CheckedChanged += EnablePlayerListCB_CheckedChanged;
             // 
             // EnableTooltipCB
             // 
             EnableTooltipCB.AutoSize = true;
-            EnableTooltipCB.ForeColor = SystemColors.Control;
+            EnableTooltipCB.ForeColor = Color.FromArgb(230, 230, 230);
             EnableTooltipCB.Location = new Point(28, 49);
             EnableTooltipCB.Margin = new Padding(4, 3, 4, 3);
             EnableTooltipCB.Name = "EnableTooltipCB";
@@ -73,16 +71,15 @@
             EnableTooltipCB.TabIndex = 1;
             EnableTooltipCB.Text = "Enable Tooltip";
             EnableTooltipCB.TextAlign = ContentAlignment.MiddleRight;
-            EnableTooltipCB.UseVisualStyleBackColor = true;
             EnableTooltipCB.CheckedChanged += EnableTooltipCB_CheckedChanged;
             // 
             // ExpansionPlayerListSettingsControl
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox10);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionPlayerListSettingsControl";
             Size = new Size(172, 77);
             groupBox10.ResumeLayout(false);
@@ -92,8 +89,8 @@
 
         #endregion
 
-        private GroupBox groupBox10;
-        private CheckBox EnablePlayerListCB;
-        private CheckBox EnableTooltipCB;
+        private Day2eEditor.DarkGroupBox groupBox10;
+        private Day2eEditor.DarkCheckBox EnablePlayerListCB;
+        private Day2eEditor.DarkCheckBox EnableTooltipCB;
     }
 }

@@ -28,8 +28,8 @@
         /// </summary>
         private void InitializeComponent()
         {
-            InventoryattchemntGB = new GroupBox();
-            ItemAttachmentSlotNameCB = new ComboBox();
+            InventoryattchemntGB = new Day2eEditor.DarkGroupBox();
+            ItemAttachmentSlotNameCB = new Day2eEditor.DarkComboBox();
             darkLabel9 = new Label();
             InventoryattchemntGB.SuspendLayout();
             SuspendLayout();
@@ -38,7 +38,6 @@
             // 
             InventoryattchemntGB.Controls.Add(ItemAttachmentSlotNameCB);
             InventoryattchemntGB.Controls.Add(darkLabel9);
-            InventoryattchemntGB.ForeColor = SystemColors.Control;
             InventoryattchemntGB.Location = new Point(0, 0);
             InventoryattchemntGB.Margin = new Padding(4, 3, 4, 3);
             InventoryattchemntGB.Name = "InventoryattchemntGB";
@@ -50,8 +49,8 @@
             // 
             // ItemAttachmentSlotNameCB
             // 
-            ItemAttachmentSlotNameCB.BackColor = Color.FromArgb(60, 63, 65);
-            ItemAttachmentSlotNameCB.ForeColor = SystemColors.Control;
+            ItemAttachmentSlotNameCB.BackColor = Color.FromArgb(56, 56, 56);
+            ItemAttachmentSlotNameCB.ForeColor = Color.FromArgb(230, 230, 230);
             ItemAttachmentSlotNameCB.FormattingEnabled = true;
             ItemAttachmentSlotNameCB.Items.AddRange(new object[] { "Default Slot", "Back", "Body", "Dogtag", "Eyes", "Feet", "Gloves", "Hands", "Headgear", "Hips", "Legs", "Mask", "Melee", "Shoulder", "Vest" });
             ItemAttachmentSlotNameCB.Location = new Point(22, 42);
@@ -64,7 +63,7 @@
             // darkLabel9
             // 
             darkLabel9.AutoSize = true;
-            darkLabel9.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel9.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel9.Location = new Point(20, 23);
             darkLabel9.Margin = new Padding(4, 0, 4, 0);
             darkLabel9.Name = "darkLabel9";
@@ -76,9 +75,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(InventoryattchemntGB);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionInventoryattachmentControl";
             Size = new Size(324, 81);
             InventoryattchemntGB.ResumeLayout(false);
@@ -88,8 +87,8 @@
 
         #endregion
 
-        private GroupBox InventoryattchemntGB;
-        private ComboBox ItemAttachmentSlotNameCB;
+        private Day2eEditor.DarkGroupBox InventoryattchemntGB;
+        private Day2eEditor.DarkComboBox ItemAttachmentSlotNameCB;
         private Label darkLabel9;
     }
 }

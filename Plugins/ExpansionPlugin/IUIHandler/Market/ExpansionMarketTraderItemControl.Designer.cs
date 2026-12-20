@@ -30,8 +30,8 @@
         {
             components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ExpansionMarketTraderItemControl));
-            groupBox1 = new GroupBox();
-            ExpansionMarketTraderBuySellCB = new ComboBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
+            ExpansionMarketTraderBuySellCB = new Day2eEditor.DarkComboBox();
             darkLabel141 = new Label();
             imageList1 = new ImageList(components);
             ttpShow = new ToolTip(components);
@@ -42,7 +42,6 @@
             // 
             groupBox1.Controls.Add(ExpansionMarketTraderBuySellCB);
             groupBox1.Controls.Add(darkLabel141);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
             groupBox1.Size = new Size(561, 58);
@@ -52,8 +51,8 @@
             // 
             // ExpansionMarketTraderBuySellCB
             // 
-            ExpansionMarketTraderBuySellCB.BackColor = Color.FromArgb(60, 63, 65);
-            ExpansionMarketTraderBuySellCB.ForeColor = SystemColors.Control;
+            ExpansionMarketTraderBuySellCB.BackColor = Color.FromArgb(56, 56, 56);
+            ExpansionMarketTraderBuySellCB.ForeColor = Color.FromArgb(230, 230, 230);
             ExpansionMarketTraderBuySellCB.FormattingEnabled = true;
             ExpansionMarketTraderBuySellCB.Location = new Point(164, 22);
             ExpansionMarketTraderBuySellCB.Margin = new Padding(4, 3, 4, 3);
@@ -65,7 +64,7 @@
             // darkLabel141
             // 
             darkLabel141.AutoSize = true;
-            darkLabel141.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel141.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel141.Location = new Point(14, 25);
             darkLabel141.Margin = new Padding(4, 0, 4, 0);
             darkLabel141.Name = "darkLabel141";
@@ -85,9 +84,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionMarketTraderItemControl";
             Size = new Size(561, 58);
             groupBox1.ResumeLayout(false);
@@ -97,8 +96,8 @@
 
         #endregion
 
-        private GroupBox groupBox1;
-        private ComboBox ExpansionMarketTraderBuySellCB;
+        private Day2eEditor.DarkGroupBox groupBox1;
+        private Day2eEditor.DarkComboBox ExpansionMarketTraderBuySellCB;
         private Label darkLabel141;
         private ImageList imageList1;
         private ToolTip ttpShow;

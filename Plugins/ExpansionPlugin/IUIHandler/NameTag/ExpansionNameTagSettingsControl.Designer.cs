@@ -28,29 +28,29 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox59 = new GroupBox();
+            groupBox59 = new Day2eEditor.DarkGroupBox();
             label7 = new Label();
-            UseRarityColorForItemInHandsCB = new CheckBox();
+            UseRarityColorForItemInHandsCB = new Day2eEditor.DarkCheckBox();
             label2 = new Label();
             label6 = new Label();
             label4 = new Label();
             label5 = new Label();
-            ShowPlayerFactionCB = new CheckBox();
+            ShowPlayerFactionCB = new Day2eEditor.DarkCheckBox();
             label1 = new Label();
             label3 = new Label();
             PlayerNameColorPB = new PictureBox();
-            ShowNPCTagsCB = new CheckBox();
+            ShowNPCTagsCB = new Day2eEditor.DarkCheckBox();
             darkLabel184 = new Label();
             PlayerTagsColorPB = new PictureBox();
-            ShowPlayerItemInHandsCB = new CheckBox();
+            ShowPlayerItemInHandsCB = new Day2eEditor.DarkCheckBox();
             darkLabel183 = new Label();
             label12 = new Label();
             PlayerTagsIconTB = new TextBox();
-            OnlyInSafeZonesCB = new CheckBox();
+            OnlyInSafeZonesCB = new Day2eEditor.DarkCheckBox();
             darkLabel91 = new Label();
-            OnlyInTerritoriesCB = new CheckBox();
-            PlayerTagViewRangeNUD = new NumericUpDown();
-            EnablePlayerTagsCB = new CheckBox();
+            OnlyInTerritoriesCB = new Day2eEditor.DarkCheckBox();
+            PlayerTagViewRangeNUD = new Day2eEditor.DarkNumericUpDown();
+            EnablePlayerTagsCB = new Day2eEditor.DarkCheckBox();
             groupBox59.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)PlayerNameColorPB).BeginInit();
             ((System.ComponentModel.ISupportInitialize)PlayerTagsColorPB).BeginInit();
@@ -81,7 +81,6 @@
             groupBox59.Controls.Add(OnlyInTerritoriesCB);
             groupBox59.Controls.Add(PlayerTagViewRangeNUD);
             groupBox59.Controls.Add(EnablePlayerTagsCB);
-            groupBox59.ForeColor = SystemColors.Control;
             groupBox59.Location = new Point(0, 0);
             groupBox59.Margin = new Padding(4, 3, 4, 3);
             groupBox59.Name = "groupBox59";
@@ -94,7 +93,7 @@
             // label7
             // 
             label7.AutoSize = true;
-            label7.ForeColor = Color.FromArgb(220, 220, 220);
+            label7.ForeColor = Color.FromArgb(230, 230, 230);
             label7.Location = new Point(23, 292);
             label7.Margin = new Padding(4, 0, 4, 0);
             label7.Name = "label7";
@@ -110,13 +109,12 @@
             UseRarityColorForItemInHandsCB.Name = "UseRarityColorForItemInHandsCB";
             UseRarityColorForItemInHandsCB.Size = new Size(15, 14);
             UseRarityColorForItemInHandsCB.TabIndex = 133;
-            UseRarityColorForItemInHandsCB.UseVisualStyleBackColor = true;
             UseRarityColorForItemInHandsCB.CheckedChanged += UseRarityColorForItemInHandsCB_CheckedChanged;
             // 
             // label2
             // 
             label2.AutoSize = true;
-            label2.ForeColor = Color.FromArgb(220, 220, 220);
+            label2.ForeColor = Color.FromArgb(230, 230, 230);
             label2.Location = new Point(23, 172);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
@@ -127,7 +125,7 @@
             // label6
             // 
             label6.AutoSize = true;
-            label6.ForeColor = Color.FromArgb(220, 220, 220);
+            label6.ForeColor = Color.FromArgb(230, 230, 230);
             label6.Location = new Point(23, 268);
             label6.Margin = new Padding(4, 0, 4, 0);
             label6.Name = "label6";
@@ -138,7 +136,7 @@
             // label4
             // 
             label4.AutoSize = true;
-            label4.ForeColor = Color.FromArgb(220, 220, 220);
+            label4.ForeColor = Color.FromArgb(230, 230, 230);
             label4.Location = new Point(23, 220);
             label4.Margin = new Padding(4, 0, 4, 0);
             label4.Name = "label4";
@@ -149,7 +147,7 @@
             // label5
             // 
             label5.AutoSize = true;
-            label5.ForeColor = Color.FromArgb(220, 220, 220);
+            label5.ForeColor = Color.FromArgb(230, 230, 230);
             label5.Location = new Point(23, 244);
             label5.Margin = new Padding(4, 0, 4, 0);
             label5.Name = "label5";
@@ -165,13 +163,12 @@
             ShowPlayerFactionCB.Name = "ShowPlayerFactionCB";
             ShowPlayerFactionCB.Size = new Size(15, 14);
             ShowPlayerFactionCB.TabIndex = 131;
-            ShowPlayerFactionCB.UseVisualStyleBackColor = true;
             ShowPlayerFactionCB.CheckedChanged += ShowPlayerFactionCB_CheckedChanged;
             // 
             // label1
             // 
             label1.AutoSize = true;
-            label1.ForeColor = Color.FromArgb(220, 220, 220);
+            label1.ForeColor = Color.FromArgb(230, 230, 230);
             label1.Location = new Point(23, 22);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
@@ -182,7 +179,7 @@
             // label3
             // 
             label3.AutoSize = true;
-            label3.ForeColor = Color.FromArgb(220, 220, 220);
+            label3.ForeColor = Color.FromArgb(230, 230, 230);
             label3.Location = new Point(23, 196);
             label3.Margin = new Padding(4, 0, 4, 0);
             label3.Name = "label3";
@@ -208,13 +205,12 @@
             ShowNPCTagsCB.Name = "ShowNPCTagsCB";
             ShowNPCTagsCB.Size = new Size(15, 14);
             ShowNPCTagsCB.TabIndex = 129;
-            ShowNPCTagsCB.UseVisualStyleBackColor = true;
             ShowNPCTagsCB.CheckedChanged += ShowNPCTagsCB_CheckedChanged;
             // 
             // darkLabel184
             // 
             darkLabel184.AutoSize = true;
-            darkLabel184.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel184.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel184.Location = new Point(23, 111);
             darkLabel184.Margin = new Padding(4, 0, 4, 0);
             darkLabel184.Name = "darkLabel184";
@@ -240,13 +236,12 @@
             ShowPlayerItemInHandsCB.Name = "ShowPlayerItemInHandsCB";
             ShowPlayerItemInHandsCB.Size = new Size(15, 14);
             ShowPlayerItemInHandsCB.TabIndex = 127;
-            ShowPlayerItemInHandsCB.UseVisualStyleBackColor = true;
             ShowPlayerItemInHandsCB.CheckedChanged += ShowPlayerItemInHandsCB_CheckedChanged;
             // 
             // darkLabel183
             // 
             darkLabel183.AutoSize = true;
-            darkLabel183.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel183.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel183.Location = new Point(23, 140);
             darkLabel183.Margin = new Padding(4, 0, 4, 0);
             darkLabel183.Name = "darkLabel183";
@@ -266,10 +261,11 @@
             // 
             // PlayerTagsIconTB
             // 
-            PlayerTagsIconTB.BackColor = Color.FromArgb(60, 63, 65);
-            PlayerTagsIconTB.ForeColor = SystemColors.Control;
+            PlayerTagsIconTB.BackColor = Color.FromArgb(56, 56, 56);
+            PlayerTagsIconTB.ForeColor = Color.FromArgb(230, 230, 230);
             PlayerTagsIconTB.Location = new Point(226, 82);
             PlayerTagsIconTB.Margin = new Padding(4, 3, 4, 3);
+            PlayerTagsIconTB.BorderStyle = BorderStyle.FixedSingle;
             PlayerTagsIconTB.Name = "PlayerTagsIconTB";
             PlayerTagsIconTB.Size = new Size(408, 23);
             PlayerTagsIconTB.TabIndex = 4;
@@ -283,13 +279,12 @@
             OnlyInSafeZonesCB.Name = "OnlyInSafeZonesCB";
             OnlyInSafeZonesCB.Size = new Size(15, 14);
             OnlyInSafeZonesCB.TabIndex = 1;
-            OnlyInSafeZonesCB.UseVisualStyleBackColor = true;
             OnlyInSafeZonesCB.CheckedChanged += OnlyInSafeZonesCB_CheckedChanged;
             // 
             // darkLabel91
             // 
             darkLabel91.AutoSize = true;
-            darkLabel91.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel91.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel91.Location = new Point(23, 49);
             darkLabel91.Margin = new Padding(4, 0, 4, 0);
             darkLabel91.Name = "darkLabel91";
@@ -305,17 +300,17 @@
             OnlyInTerritoriesCB.Name = "OnlyInTerritoriesCB";
             OnlyInTerritoriesCB.Size = new Size(15, 14);
             OnlyInTerritoriesCB.TabIndex = 2;
-            OnlyInTerritoriesCB.UseVisualStyleBackColor = true;
             OnlyInTerritoriesCB.CheckedChanged += OnlyInTerritoriesCB_CheckedChanged;
             // 
             // PlayerTagViewRangeNUD
             // 
-            PlayerTagViewRangeNUD.BackColor = Color.FromArgb(60, 63, 65);
+            PlayerTagViewRangeNUD.BackColor = Color.FromArgb(56, 56, 56);
             PlayerTagViewRangeNUD.DecimalPlaces = 1;
-            PlayerTagViewRangeNUD.ForeColor = SystemColors.Control;
+            PlayerTagViewRangeNUD.ForeColor = Color.FromArgb(230, 230, 230);
             PlayerTagViewRangeNUD.Location = new Point(226, 55);
             PlayerTagViewRangeNUD.Margin = new Padding(4, 3, 4, 3);
             PlayerTagViewRangeNUD.Maximum = new decimal(new int[] { 40000, 0, 0, 0 });
+            PlayerTagViewRangeNUD.BorderStyle = BorderStyle.FixedSingle;
             PlayerTagViewRangeNUD.Name = "PlayerTagViewRangeNUD";
             PlayerTagViewRangeNUD.Size = new Size(130, 23);
             PlayerTagViewRangeNUD.TabIndex = 3;
@@ -330,16 +325,15 @@
             EnablePlayerTagsCB.Name = "EnablePlayerTagsCB";
             EnablePlayerTagsCB.Size = new Size(15, 14);
             EnablePlayerTagsCB.TabIndex = 0;
-            EnablePlayerTagsCB.UseVisualStyleBackColor = true;
             EnablePlayerTagsCB.CheckedChanged += EnablePlayerTagsCB_CheckedChanged;
             // 
             // ExpansionNameTagSettingsControl
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox59);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionNameTagSettingsControl";
             Size = new Size(654, 323);
             groupBox59.ResumeLayout(false);
@@ -352,27 +346,27 @@
 
         #endregion
 
-        private GroupBox groupBox59;
+        private Day2eEditor.DarkGroupBox groupBox59;
         private PictureBox PlayerNameColorPB;
         private Label darkLabel184;
         private PictureBox PlayerTagsColorPB;
         private Label darkLabel183;
         private Label label12;
         private TextBox PlayerTagsIconTB;
-        private CheckBox OnlyInTerritoriesCB;
-        private CheckBox OnlyInSafeZonesCB;
+        private Day2eEditor.DarkCheckBox OnlyInTerritoriesCB;
+        private Day2eEditor.DarkCheckBox OnlyInSafeZonesCB;
         private Label darkLabel91;
-        private NumericUpDown PlayerTagViewRangeNUD;
-        private CheckBox EnablePlayerTagsCB;
+        private Day2eEditor.DarkNumericUpDown PlayerTagViewRangeNUD;
+        private Day2eEditor.DarkCheckBox EnablePlayerTagsCB;
         private Label label1;
         private Label label7;
-        private CheckBox UseRarityColorForItemInHandsCB;
+        private Day2eEditor.DarkCheckBox UseRarityColorForItemInHandsCB;
         private Label label6;
-        private CheckBox ShowPlayerFactionCB;
+        private Day2eEditor.DarkCheckBox ShowPlayerFactionCB;
         private Label label5;
-        private CheckBox ShowNPCTagsCB;
+        private Day2eEditor.DarkCheckBox ShowNPCTagsCB;
         private Label label4;
-        private CheckBox ShowPlayerItemInHandsCB;
+        private Day2eEditor.DarkCheckBox ShowPlayerItemInHandsCB;
         private Label label3;
         private Label label2;
     }

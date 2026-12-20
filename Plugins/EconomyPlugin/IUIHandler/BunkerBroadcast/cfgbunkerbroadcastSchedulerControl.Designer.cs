@@ -28,11 +28,11 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
             label1 = new Label();
-            batchLifetimeLengthNUD = new NumericUpDown();
+            batchLifetimeLengthNUD = new Day2eEditor.DarkNumericUpDown();
             label2 = new Label();
-            reportIntervalNUD = new NumericUpDown();
+            reportIntervalNUD = new Day2eEditor.DarkNumericUpDown();
             periodsLabel = new Label();
             periodsLB = new ListBox();
             addPeriodButton = new Button();
@@ -60,7 +60,6 @@
             groupBox1.Controls.Add(startTimeDTP);
             groupBox1.Controls.Add(endTimeDTPLabel);
             groupBox1.Controls.Add(endTimeDTP);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
@@ -73,7 +72,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.ForeColor = SystemColors.Control;
+            label1.ForeColor = Color.FromArgb(230, 230, 230);
             label1.Location = new Point(14, 25);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
@@ -82,12 +81,13 @@
             // 
             // batchLifetimeLengthNUD
             // 
-            batchLifetimeLengthNUD.BackColor = Color.FromArgb(60, 63, 65);
-            batchLifetimeLengthNUD.ForeColor = SystemColors.Control;
+            batchLifetimeLengthNUD.BackColor = Color.FromArgb(56, 56, 56);
+            batchLifetimeLengthNUD.ForeColor = Color.FromArgb(230, 230, 230);
             batchLifetimeLengthNUD.Location = new Point(271, 23);
             batchLifetimeLengthNUD.Margin = new Padding(4, 3, 4, 3);
             batchLifetimeLengthNUD.Maximum = new decimal(new int[] { 1000, 0, 0, 0 });
             batchLifetimeLengthNUD.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
+            batchLifetimeLengthNUD.BorderStyle = BorderStyle.FixedSingle;
             batchLifetimeLengthNUD.Name = "batchLifetimeLengthNUD";
             batchLifetimeLengthNUD.Size = new Size(113, 23);
             batchLifetimeLengthNUD.TabIndex = 2;
@@ -97,7 +97,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.ForeColor = SystemColors.Control;
+            label2.ForeColor = Color.FromArgb(230, 230, 230);
             label2.Location = new Point(14, 55);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
@@ -106,12 +106,13 @@
             // 
             // reportIntervalNUD
             // 
-            reportIntervalNUD.BackColor = Color.FromArgb(60, 63, 65);
-            reportIntervalNUD.ForeColor = SystemColors.Control;
+            reportIntervalNUD.BackColor = Color.FromArgb(56, 56, 56);
+            reportIntervalNUD.ForeColor = Color.FromArgb(230, 230, 230);
             reportIntervalNUD.Location = new Point(271, 53);
             reportIntervalNUD.Margin = new Padding(4, 3, 4, 3);
             reportIntervalNUD.Maximum = new decimal(new int[] { 120, 0, 0, 0 });
             reportIntervalNUD.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
+            reportIntervalNUD.BorderStyle = BorderStyle.FixedSingle;
             reportIntervalNUD.Name = "reportIntervalNUD";
             reportIntervalNUD.Size = new Size(113, 23);
             reportIntervalNUD.TabIndex = 4;
@@ -121,18 +122,19 @@
             // periodsLabel
             // 
             periodsLabel.AutoSize = true;
-            periodsLabel.ForeColor = SystemColors.Control;
+            periodsLabel.ForeColor = Color.FromArgb(230, 230, 230);
             periodsLabel.Location = new Point(14, 85);
             periodsLabel.Name = "periodsLabel";
             periodsLabel.Text = "Broadcast Periods (24h, may cross midnight)";
             // 
             // periodsLB
             // 
-            periodsLB.BackColor = Color.FromArgb(60, 63, 65);
-            periodsLB.ForeColor = SystemColors.Control;
+            periodsLB.BackColor = Color.FromArgb(56, 56, 56);
+            periodsLB.ForeColor = Color.FromArgb(230, 230, 230);
             periodsLB.FormattingEnabled = true;
             periodsLB.ItemHeight = 15;
             periodsLB.Location = new Point(14, 105);
+            periodsLB.BorderStyle = BorderStyle.None;
             periodsLB.Name = "periodsLB";
             periodsLB.Size = new Size(240, 94);
             periodsLB.SelectedIndexChanged += periodsLB_SelectedIndexChanged;
@@ -141,26 +143,34 @@
             // 
             addPeriodButton.FlatStyle = FlatStyle.Flat;
             addPeriodButton.Location = new Point(271, 105);
+            addPeriodButton.BackColor = Color.FromArgb(76, 194, 255);
+            addPeriodButton.FlatAppearance.BorderSize = 0;
+            addPeriodButton.FlatAppearance.MouseOverBackColor = Color.FromArgb(110, 207, 255);
+            addPeriodButton.ForeColor = Color.Black;
             addPeriodButton.Name = "addPeriodButton";
             addPeriodButton.Size = new Size(113, 25);
             addPeriodButton.Text = "Add Period";
-            addPeriodButton.UseVisualStyleBackColor = true;
+            addPeriodButton.UseVisualStyleBackColor = false;
             addPeriodButton.Click += addPeriodButton_Click;
             // 
             // removePeriodButton
             // 
             removePeriodButton.FlatStyle = FlatStyle.Flat;
             removePeriodButton.Location = new Point(271, 135);
+            removePeriodButton.BackColor = Color.FromArgb(56, 56, 56);
+            removePeriodButton.FlatAppearance.BorderSize = 0;
+            removePeriodButton.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            removePeriodButton.ForeColor = Color.FromArgb(230, 230, 230);
             removePeriodButton.Name = "removePeriodButton";
             removePeriodButton.Size = new Size(113, 25);
             removePeriodButton.Text = "Remove Period";
-            removePeriodButton.UseVisualStyleBackColor = true;
+            removePeriodButton.UseVisualStyleBackColor = false;
             removePeriodButton.Click += removePeriodButton_Click;
             // 
             // startTimeDTPLabel
             // 
             startTimeDTPLabel.AutoSize = true;
-            startTimeDTPLabel.ForeColor = SystemColors.Control;
+            startTimeDTPLabel.ForeColor = Color.FromArgb(230, 230, 230);
             startTimeDTPLabel.Location = new Point(14, 209);
             startTimeDTPLabel.Name = "startTimeDTPLabel";
             startTimeDTPLabel.Text = "Start Time";
@@ -178,7 +188,7 @@
             // endTimeDTPLabel
             // 
             endTimeDTPLabel.AutoSize = true;
-            endTimeDTPLabel.ForeColor = SystemColors.Control;
+            endTimeDTPLabel.ForeColor = Color.FromArgb(230, 230, 230);
             endTimeDTPLabel.Location = new Point(14, 239);
             endTimeDTPLabel.Name = "endTimeDTPLabel";
             endTimeDTPLabel.Text = "End Time";
@@ -197,9 +207,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "cfgbunkerbroadcastSchedulerControl";
             Size = new Size(414, 275);
             groupBox1.ResumeLayout(false);
@@ -211,11 +221,11 @@
 
         #endregion
 
-        private GroupBox groupBox1;
+        private Day2eEditor.DarkGroupBox groupBox1;
         private Label label1;
-        private NumericUpDown batchLifetimeLengthNUD;
+        private Day2eEditor.DarkNumericUpDown batchLifetimeLengthNUD;
         private Label label2;
-        private NumericUpDown reportIntervalNUD;
+        private Day2eEditor.DarkNumericUpDown reportIntervalNUD;
         private Label periodsLabel;
         private ListBox periodsLB;
         private Button addPeriodButton;

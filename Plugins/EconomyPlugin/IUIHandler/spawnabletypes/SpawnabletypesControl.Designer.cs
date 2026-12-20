@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            SpawnableTypeGB = new GroupBox();
+            SpawnableTypeGB = new Day2eEditor.DarkGroupBox();
             flowLayoutPanel6 = new FlowLayoutPanel();
             SpawnableTypeTB = new TextBox();
             darkButton30 = new Button();
@@ -39,7 +39,6 @@
             // SpawnableTypeGB
             // 
             SpawnableTypeGB.Controls.Add(flowLayoutPanel6);
-            SpawnableTypeGB.ForeColor = SystemColors.ButtonHighlight;
             SpawnableTypeGB.Location = new Point(0, 0);
             SpawnableTypeGB.Margin = new Padding(4, 3, 4, 3);
             SpawnableTypeGB.Name = "SpawnableTypeGB";
@@ -63,10 +62,11 @@
             // 
             // SpawnableTypeTB
             // 
-            SpawnableTypeTB.BackColor = Color.FromArgb(60, 63, 65);
-            SpawnableTypeTB.ForeColor = SystemColors.Control;
+            SpawnableTypeTB.BackColor = Color.FromArgb(56, 56, 56);
+            SpawnableTypeTB.ForeColor = Color.FromArgb(230, 230, 230);
             SpawnableTypeTB.Location = new Point(4, 3);
             SpawnableTypeTB.Margin = new Padding(4, 3, 4, 3);
+            SpawnableTypeTB.BorderStyle = BorderStyle.FixedSingle;
             SpawnableTypeTB.Name = "SpawnableTypeTB";
             SpawnableTypeTB.ReadOnly = true;
             SpawnableTypeTB.Size = new Size(254, 23);
@@ -77,6 +77,11 @@
             darkButton30.FlatStyle = FlatStyle.Flat;
             darkButton30.Location = new Point(4, 32);
             darkButton30.Margin = new Padding(4, 3, 4, 3);
+            darkButton30.BackColor = Color.FromArgb(56, 56, 56);
+            darkButton30.FlatAppearance.BorderSize = 0;
+            darkButton30.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            darkButton30.ForeColor = Color.FromArgb(230, 230, 230);
+            darkButton30.UseVisualStyleBackColor = false;
             darkButton30.Name = "darkButton30";
             darkButton30.Size = new Size(254, 31);
             darkButton30.TabIndex = 5;
@@ -87,9 +92,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(SpawnableTypeGB);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "SpawnabletypesControl";
             Size = new Size(293, 116);
             SpawnableTypeGB.ResumeLayout(false);
@@ -100,7 +105,7 @@
 
         #endregion
 
-        private GroupBox SpawnableTypeGB;
+        private Day2eEditor.DarkGroupBox SpawnableTypeGB;
         private FlowLayoutPanel flowLayoutPanel6;
         private TextBox SpawnableTypeTB;
         private Button darkButton30;

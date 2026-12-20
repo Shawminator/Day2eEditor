@@ -28,14 +28,14 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
-            QuestSequentialObjectivesCB = new CheckBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
+            QuestSequentialObjectivesCB = new Day2eEditor.DarkCheckBox();
             darkLabel156 = new Label();
-            questAutocompleteCB = new CheckBox();
-            QuestRepeatableCB = new CheckBox();
-            QuestIsDailyQuestCB = new CheckBox();
+            questAutocompleteCB = new Day2eEditor.DarkCheckBox();
+            QuestRepeatableCB = new Day2eEditor.DarkCheckBox();
+            QuestIsDailyQuestCB = new Day2eEditor.DarkCheckBox();
             darkLabel25 = new Label();
-            QuestIsWeeklyQuestCB = new CheckBox();
+            QuestIsWeeklyQuestCB = new Day2eEditor.DarkCheckBox();
             darkLabel26 = new Label();
             darkLabel28 = new Label();
             darkLabel24 = new Label();
@@ -54,7 +54,6 @@
             groupBox1.Controls.Add(darkLabel26);
             groupBox1.Controls.Add(darkLabel28);
             groupBox1.Controls.Add(darkLabel24);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
             groupBox1.Size = new Size(212, 182);
@@ -65,19 +64,18 @@
             // QuestSequentialObjectivesCB
             // 
             QuestSequentialObjectivesCB.AutoSize = true;
-            QuestSequentialObjectivesCB.ForeColor = SystemColors.Control;
+            QuestSequentialObjectivesCB.ForeColor = Color.FromArgb(230, 230, 230);
             QuestSequentialObjectivesCB.Location = new Point(179, 116);
             QuestSequentialObjectivesCB.Margin = new Padding(4, 3, 4, 3);
             QuestSequentialObjectivesCB.Name = "QuestSequentialObjectivesCB";
             QuestSequentialObjectivesCB.Size = new Size(15, 14);
             QuestSequentialObjectivesCB.TabIndex = 180;
-            QuestSequentialObjectivesCB.UseVisualStyleBackColor = true;
             QuestSequentialObjectivesCB.CheckedChanged += QuestSequentialObjectivesCB_CheckedChanged;
             // 
             // darkLabel156
             // 
             darkLabel156.AutoSize = true;
-            darkLabel156.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel156.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel156.Location = new Point(15, 115);
             darkLabel156.Margin = new Padding(4, 0, 4, 0);
             darkLabel156.Name = "darkLabel156";
@@ -88,43 +86,40 @@
             // questAutocompleteCB
             // 
             questAutocompleteCB.AutoSize = true;
-            questAutocompleteCB.ForeColor = SystemColors.Control;
+            questAutocompleteCB.ForeColor = Color.FromArgb(230, 230, 230);
             questAutocompleteCB.Location = new Point(179, 146);
             questAutocompleteCB.Margin = new Padding(4, 3, 4, 3);
             questAutocompleteCB.Name = "questAutocompleteCB";
             questAutocompleteCB.Size = new Size(15, 14);
             questAutocompleteCB.TabIndex = 172;
-            questAutocompleteCB.UseVisualStyleBackColor = true;
             questAutocompleteCB.CheckedChanged += questAutocompleteCB_CheckedChanged;
             // 
             // QuestRepeatableCB
             // 
             QuestRepeatableCB.AutoSize = true;
-            QuestRepeatableCB.ForeColor = SystemColors.Control;
+            QuestRepeatableCB.ForeColor = Color.FromArgb(230, 230, 230);
             QuestRepeatableCB.Location = new Point(179, 26);
             QuestRepeatableCB.Margin = new Padding(4, 3, 4, 3);
             QuestRepeatableCB.Name = "QuestRepeatableCB";
             QuestRepeatableCB.Size = new Size(15, 14);
             QuestRepeatableCB.TabIndex = 173;
-            QuestRepeatableCB.UseVisualStyleBackColor = true;
             QuestRepeatableCB.CheckedChanged += QuestRepeatableCB_CheckedChanged;
             // 
             // QuestIsDailyQuestCB
             // 
             QuestIsDailyQuestCB.AutoSize = true;
-            QuestIsDailyQuestCB.ForeColor = SystemColors.Control;
+            QuestIsDailyQuestCB.ForeColor = Color.FromArgb(230, 230, 230);
             QuestIsDailyQuestCB.Location = new Point(179, 56);
             QuestIsDailyQuestCB.Margin = new Padding(4, 3, 4, 3);
             QuestIsDailyQuestCB.Name = "QuestIsDailyQuestCB";
             QuestIsDailyQuestCB.Size = new Size(15, 14);
             QuestIsDailyQuestCB.TabIndex = 174;
-            QuestIsDailyQuestCB.UseVisualStyleBackColor = true;
             QuestIsDailyQuestCB.CheckedChanged += QuestIsDailyQuestCB_CheckedChanged;
             // 
             // darkLabel25
             // 
             darkLabel25.AutoSize = true;
-            darkLabel25.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel25.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel25.Location = new Point(15, 55);
             darkLabel25.Margin = new Padding(4, 0, 4, 0);
             darkLabel25.Name = "darkLabel25";
@@ -135,19 +130,18 @@
             // QuestIsWeeklyQuestCB
             // 
             QuestIsWeeklyQuestCB.AutoSize = true;
-            QuestIsWeeklyQuestCB.ForeColor = SystemColors.Control;
+            QuestIsWeeklyQuestCB.ForeColor = Color.FromArgb(230, 230, 230);
             QuestIsWeeklyQuestCB.Location = new Point(179, 86);
             QuestIsWeeklyQuestCB.Margin = new Padding(4, 3, 4, 3);
             QuestIsWeeklyQuestCB.Name = "QuestIsWeeklyQuestCB";
             QuestIsWeeklyQuestCB.Size = new Size(15, 14);
             QuestIsWeeklyQuestCB.TabIndex = 175;
-            QuestIsWeeklyQuestCB.UseVisualStyleBackColor = true;
             QuestIsWeeklyQuestCB.CheckedChanged += QuestIsWeeklyQuestCB_CheckedChanged;
             // 
             // darkLabel26
             // 
             darkLabel26.AutoSize = true;
-            darkLabel26.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel26.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel26.Location = new Point(15, 85);
             darkLabel26.Margin = new Padding(4, 0, 4, 0);
             darkLabel26.Name = "darkLabel26";
@@ -158,7 +152,7 @@
             // darkLabel28
             // 
             darkLabel28.AutoSize = true;
-            darkLabel28.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel28.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel28.Location = new Point(15, 145);
             darkLabel28.Margin = new Padding(4, 0, 4, 0);
             darkLabel28.Name = "darkLabel28";
@@ -169,7 +163,7 @@
             // darkLabel24
             // 
             darkLabel24.AutoSize = true;
-            darkLabel24.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel24.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel24.Location = new Point(15, 25);
             darkLabel24.Margin = new Padding(4, 0, 4, 0);
             darkLabel24.Name = "darkLabel24";
@@ -181,9 +175,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionQuestQuestFlowControl";
             Size = new Size(212, 182);
             groupBox1.ResumeLayout(false);
@@ -193,16 +187,16 @@
 
         #endregion
 
-        private GroupBox groupBox1;
-        private CheckBox questAutocompleteCB;
-        private CheckBox QuestRepeatableCB;
-        private CheckBox QuestIsDailyQuestCB;
+        private Day2eEditor.DarkGroupBox groupBox1;
+        private Day2eEditor.DarkCheckBox questAutocompleteCB;
+        private Day2eEditor.DarkCheckBox QuestRepeatableCB;
+        private Day2eEditor.DarkCheckBox QuestIsDailyQuestCB;
         private Label darkLabel25;
-        private CheckBox QuestIsWeeklyQuestCB;
+        private Day2eEditor.DarkCheckBox QuestIsWeeklyQuestCB;
         private Label darkLabel26;
         private Label darkLabel28;
         private Label darkLabel24;
-        private CheckBox QuestSequentialObjectivesCB;
+        private Day2eEditor.DarkCheckBox QuestSequentialObjectivesCB;
         private Label darkLabel156;
     }
 }

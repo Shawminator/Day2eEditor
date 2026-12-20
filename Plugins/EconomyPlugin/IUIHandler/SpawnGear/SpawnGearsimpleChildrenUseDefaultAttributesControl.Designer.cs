@@ -28,15 +28,14 @@
         /// </summary>
         private void InitializeComponent()
         {
-            simpleChildrenUseDefaultAttributesGB = new GroupBox();
-            simpleChildrenUseDefaultAttributesCB = new CheckBox();
+            simpleChildrenUseDefaultAttributesGB = new Day2eEditor.DarkGroupBox();
+            simpleChildrenUseDefaultAttributesCB = new Day2eEditor.DarkCheckBox();
             simpleChildrenUseDefaultAttributesGB.SuspendLayout();
             SuspendLayout();
             // 
             // simpleChildrenUseDefaultAttributesGB
             // 
             simpleChildrenUseDefaultAttributesGB.Controls.Add(simpleChildrenUseDefaultAttributesCB);
-            simpleChildrenUseDefaultAttributesGB.ForeColor = SystemColors.Control;
             simpleChildrenUseDefaultAttributesGB.Location = new Point(4, 3);
             simpleChildrenUseDefaultAttributesGB.Margin = new Padding(4, 3, 4, 3);
             simpleChildrenUseDefaultAttributesGB.Name = "simpleChildrenUseDefaultAttributesGB";
@@ -54,16 +53,15 @@
             simpleChildrenUseDefaultAttributesCB.Name = "simpleChildrenUseDefaultAttributesCB";
             simpleChildrenUseDefaultAttributesCB.Size = new Size(15, 14);
             simpleChildrenUseDefaultAttributesCB.TabIndex = 0;
-            simpleChildrenUseDefaultAttributesCB.UseVisualStyleBackColor = true;
             simpleChildrenUseDefaultAttributesCB.CheckedChanged += simpleChildrenUseDefaultAttributesCB_CheckedChanged;
             // 
             // SpawnGearsimpleChildrenUseDefaultAttributesControl
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(simpleChildrenUseDefaultAttributesGB);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "SpawnGearsimpleChildrenUseDefaultAttributesControl";
             Size = new Size(243, 76);
             simpleChildrenUseDefaultAttributesGB.ResumeLayout(false);
@@ -73,7 +71,7 @@
 
         #endregion
 
-        private GroupBox simpleChildrenUseDefaultAttributesGB;
-        private CheckBox simpleChildrenUseDefaultAttributesCB;
+        private Day2eEditor.DarkGroupBox simpleChildrenUseDefaultAttributesGB;
+        private Day2eEditor.DarkCheckBox simpleChildrenUseDefaultAttributesCB;
     }
 }

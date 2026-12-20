@@ -28,10 +28,10 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
-            ObjIdCB = new ComboBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
+            ObjIdCB = new Day2eEditor.DarkComboBox();
             label1 = new Label();
-            ObjTypeCB = new ComboBox();
+            ObjTypeCB = new Day2eEditor.DarkComboBox();
             darkLabel38 = new Label();
             groupBox1.SuspendLayout();
             SuspendLayout();
@@ -42,7 +42,6 @@
             groupBox1.Controls.Add(label1);
             groupBox1.Controls.Add(ObjTypeCB);
             groupBox1.Controls.Add(darkLabel38);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
             groupBox1.Size = new Size(625, 87);
@@ -52,8 +51,8 @@
             // 
             // ObjIdCB
             // 
-            ObjIdCB.BackColor = Color.FromArgb(60, 63, 65);
-            ObjIdCB.ForeColor = SystemColors.Control;
+            ObjIdCB.BackColor = Color.FromArgb(56, 56, 56);
+            ObjIdCB.ForeColor = Color.FromArgb(230, 230, 230);
             ObjIdCB.FormattingEnabled = true;
             ObjIdCB.Location = new Point(95, 52);
             ObjIdCB.Margin = new Padding(4, 3, 4, 3);
@@ -65,7 +64,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.ForeColor = Color.FromArgb(220, 220, 220);
+            label1.ForeColor = Color.FromArgb(230, 230, 230);
             label1.Location = new Point(15, 55);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
@@ -75,8 +74,8 @@
             // 
             // ObjTypeCB
             // 
-            ObjTypeCB.BackColor = Color.FromArgb(60, 63, 65);
-            ObjTypeCB.ForeColor = SystemColors.Control;
+            ObjTypeCB.BackColor = Color.FromArgb(56, 56, 56);
+            ObjTypeCB.ForeColor = Color.FromArgb(230, 230, 230);
             ObjTypeCB.FormattingEnabled = true;
             ObjTypeCB.Location = new Point(95, 22);
             ObjTypeCB.Margin = new Padding(4, 3, 4, 3);
@@ -88,7 +87,7 @@
             // darkLabel38
             // 
             darkLabel38.AutoSize = true;
-            darkLabel38.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel38.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel38.Location = new Point(15, 25);
             darkLabel38.Margin = new Padding(4, 0, 4, 0);
             darkLabel38.Name = "darkLabel38";
@@ -100,9 +99,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionQuestQuestObjectivesControl";
             Size = new Size(640, 97);
             groupBox1.ResumeLayout(false);
@@ -112,10 +111,10 @@
 
         #endregion
 
-        private GroupBox groupBox1;
-        private ComboBox ObjIdCB;
+        private Day2eEditor.DarkGroupBox groupBox1;
+        private Day2eEditor.DarkComboBox ObjIdCB;
         private Label label1;
-        private ComboBox ObjTypeCB;
+        private Day2eEditor.DarkComboBox ObjTypeCB;
         private Label darkLabel38;
     }
 }

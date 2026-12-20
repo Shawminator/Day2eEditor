@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox12 = new GroupBox();
+            groupBox12 = new Day2eEditor.DarkGroupBox();
             darkLabel33 = new Label();
             textBox5 = new TextBox();
             groupBox12.SuspendLayout();
@@ -38,7 +38,6 @@
             // 
             groupBox12.Controls.Add(darkLabel33);
             groupBox12.Controls.Add(textBox5);
-            groupBox12.ForeColor = SystemColors.Control;
             groupBox12.Location = new Point(0, 0);
             groupBox12.Margin = new Padding(4, 3, 4, 3);
             groupBox12.Name = "groupBox12";
@@ -51,7 +50,7 @@
             // darkLabel33
             // 
             darkLabel33.AutoSize = true;
-            darkLabel33.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel33.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel33.Location = new Point(16, 34);
             darkLabel33.Margin = new Padding(4, 0, 4, 0);
             darkLabel33.Name = "darkLabel33";
@@ -61,10 +60,11 @@
             // 
             // textBox5
             // 
-            textBox5.BackColor = Color.FromArgb(60, 63, 65);
-            textBox5.ForeColor = SystemColors.Control;
+            textBox5.BackColor = Color.FromArgb(56, 56, 56);
+            textBox5.ForeColor = Color.FromArgb(230, 230, 230);
             textBox5.Location = new Point(114, 31);
             textBox5.Margin = new Padding(4, 3, 4, 3);
+            textBox5.BorderStyle = BorderStyle.FixedSingle;
             textBox5.Name = "textBox5";
             textBox5.Size = new Size(445, 23);
             textBox5.TabIndex = 3;
@@ -74,9 +74,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox12);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionBookSettingCategoryControl";
             Size = new Size(567, 68);
             groupBox12.ResumeLayout(false);
@@ -86,7 +86,7 @@
 
         #endregion
 
-        private GroupBox groupBox12;
+        private Day2eEditor.DarkGroupBox groupBox12;
         private Label darkLabel33;
         private TextBox textBox5;
     }

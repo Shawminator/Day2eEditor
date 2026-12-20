@@ -28,13 +28,13 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
             LockedDoorsEnabledL = new Label();
-            LockedDoorsEnabledCB = new CheckBox();
+            LockedDoorsEnabledCB = new Day2eEditor.DarkCheckBox();
             AdminToolsEnabledL = new Label();
-            AdminToolsEnabledCB = new CheckBox();
+            AdminToolsEnabledCB = new Day2eEditor.DarkCheckBox();
             LogDoorOpensL = new Label();
-            LogDoorOpensCB = new CheckBox();
+            LogDoorOpensCB = new Day2eEditor.DarkCheckBox();
             groupBox1.SuspendLayout();
 
             SuspendLayout();
@@ -47,7 +47,6 @@
             groupBox1.Controls.Add(AdminToolsEnabledCB);
             groupBox1.Controls.Add(LogDoorOpensL);
             groupBox1.Controls.Add(LogDoorOpensCB);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
@@ -60,7 +59,7 @@
             // LockedDoorsEnabledL
             //
             LockedDoorsEnabledL.AutoSize = true;
-            LockedDoorsEnabledL.ForeColor = Color.FromArgb(220, 220, 220);
+            LockedDoorsEnabledL.ForeColor = Color.FromArgb(230, 230, 230);
             LockedDoorsEnabledL.Location = new Point(11, 25);
             LockedDoorsEnabledL.Margin = new Padding(4, 0, 4, 0);
             LockedDoorsEnabledL.Name = "LockedDoorsEnabledL";
@@ -76,13 +75,12 @@
             LockedDoorsEnabledCB.Name = "LockedDoorsEnabledCB";
             LockedDoorsEnabledCB.Size = new Size(15, 14);
             LockedDoorsEnabledCB.TabIndex = 1;
-            LockedDoorsEnabledCB.UseVisualStyleBackColor = true;
             LockedDoorsEnabledCB.CheckedChanged += LockedDoorsEnabledCB_CheckedChanged;
             //
             // AdminToolsEnabledL
             //
             AdminToolsEnabledL.AutoSize = true;
-            AdminToolsEnabledL.ForeColor = Color.FromArgb(220, 220, 220);
+            AdminToolsEnabledL.ForeColor = Color.FromArgb(230, 230, 230);
             AdminToolsEnabledL.Location = new Point(11, 54);
             AdminToolsEnabledL.Margin = new Padding(4, 0, 4, 0);
             AdminToolsEnabledL.Name = "AdminToolsEnabledL";
@@ -98,13 +96,12 @@
             AdminToolsEnabledCB.Name = "AdminToolsEnabledCB";
             AdminToolsEnabledCB.Size = new Size(15, 14);
             AdminToolsEnabledCB.TabIndex = 3;
-            AdminToolsEnabledCB.UseVisualStyleBackColor = true;
             AdminToolsEnabledCB.CheckedChanged += AdminToolsEnabledCB_CheckedChanged;
             //
             // LogDoorOpensL
             //
             LogDoorOpensL.AutoSize = true;
-            LogDoorOpensL.ForeColor = Color.FromArgb(220, 220, 220);
+            LogDoorOpensL.ForeColor = Color.FromArgb(230, 230, 230);
             LogDoorOpensL.Location = new Point(11, 83);
             LogDoorOpensL.Margin = new Padding(4, 0, 4, 0);
             LogDoorOpensL.Name = "LogDoorOpensL";
@@ -120,16 +117,15 @@
             LogDoorOpensCB.Name = "LogDoorOpensCB";
             LogDoorOpensCB.Size = new Size(15, 14);
             LogDoorOpensCB.TabIndex = 5;
-            LogDoorOpensCB.UseVisualStyleBackColor = true;
             LogDoorOpensCB.CheckedChanged += LogDoorOpensCB_CheckedChanged;
             //
             // CapareKeyCardGeneralControl
             //
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "CapareKeyCardGeneralControl";
             Size = new Size(435, 121);
             groupBox1.ResumeLayout(false);
@@ -140,12 +136,12 @@
 
         #endregion
 
-        private GroupBox groupBox1;
+        private Day2eEditor.DarkGroupBox groupBox1;
         private Label LockedDoorsEnabledL;
-        private CheckBox LockedDoorsEnabledCB;
+        private Day2eEditor.DarkCheckBox LockedDoorsEnabledCB;
         private Label AdminToolsEnabledL;
-        private CheckBox AdminToolsEnabledCB;
+        private Day2eEditor.DarkCheckBox AdminToolsEnabledCB;
         private Label LogDoorOpensL;
-        private CheckBox LogDoorOpensCB;
+        private Day2eEditor.DarkCheckBox LogDoorOpensCB;
     }
 }

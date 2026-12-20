@@ -28,10 +28,10 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox20 = new GroupBox();
-            EnableServerMarkersCB = new CheckBox();
-            ShowDistanceOnServerMarkersCB = new CheckBox();
-            ShowNameOnServerMarkersCB = new CheckBox();
+            groupBox20 = new Day2eEditor.DarkGroupBox();
+            EnableServerMarkersCB = new Day2eEditor.DarkCheckBox();
+            ShowDistanceOnServerMarkersCB = new Day2eEditor.DarkCheckBox();
+            ShowNameOnServerMarkersCB = new Day2eEditor.DarkCheckBox();
             flowLayoutPanel1 = new FlowLayoutPanel();
             groupBox20.SuspendLayout();
             flowLayoutPanel1.SuspendLayout();
@@ -41,7 +41,6 @@
             // 
             groupBox20.Controls.Add(flowLayoutPanel1);
             groupBox20.Dock = DockStyle.Fill;
-            groupBox20.ForeColor = SystemColors.Control;
             groupBox20.Location = new Point(0, 0);
             groupBox20.Margin = new Padding(4, 3, 4, 3);
             groupBox20.Name = "groupBox20";
@@ -54,7 +53,7 @@
             // EnableServerMarkersCB
             // 
             EnableServerMarkersCB.AutoSize = true;
-            EnableServerMarkersCB.ForeColor = SystemColors.Control;
+            EnableServerMarkersCB.ForeColor = Color.FromArgb(230, 230, 230);
             EnableServerMarkersCB.Location = new Point(4, 3);
             EnableServerMarkersCB.Margin = new Padding(4, 3, 4, 3);
             EnableServerMarkersCB.Name = "EnableServerMarkersCB";
@@ -62,13 +61,12 @@
             EnableServerMarkersCB.TabIndex = 0;
             EnableServerMarkersCB.Text = "Enable Server Markers";
             EnableServerMarkersCB.TextAlign = ContentAlignment.MiddleCenter;
-            EnableServerMarkersCB.UseVisualStyleBackColor = true;
             EnableServerMarkersCB.CheckedChanged += EnableServerMarkersCB_CheckedChanged;
             // 
             // ShowDistanceOnServerMarkersCB
             // 
             ShowDistanceOnServerMarkersCB.AutoSize = true;
-            ShowDistanceOnServerMarkersCB.ForeColor = SystemColors.Control;
+            ShowDistanceOnServerMarkersCB.ForeColor = Color.FromArgb(230, 230, 230);
             ShowDistanceOnServerMarkersCB.Location = new Point(4, 53);
             ShowDistanceOnServerMarkersCB.Margin = new Padding(4, 3, 4, 3);
             ShowDistanceOnServerMarkersCB.Name = "ShowDistanceOnServerMarkersCB";
@@ -76,13 +74,12 @@
             ShowDistanceOnServerMarkersCB.TabIndex = 2;
             ShowDistanceOnServerMarkersCB.Text = "Show Distance On Server Markers";
             ShowDistanceOnServerMarkersCB.TextAlign = ContentAlignment.MiddleRight;
-            ShowDistanceOnServerMarkersCB.UseVisualStyleBackColor = true;
             ShowDistanceOnServerMarkersCB.CheckedChanged += ShowDistanceOnServerMarkersCB_CheckedChanged;
             // 
             // ShowNameOnServerMarkersCB
             // 
             ShowNameOnServerMarkersCB.AutoSize = true;
-            ShowNameOnServerMarkersCB.ForeColor = SystemColors.Control;
+            ShowNameOnServerMarkersCB.ForeColor = Color.FromArgb(230, 230, 230);
             ShowNameOnServerMarkersCB.Location = new Point(4, 28);
             ShowNameOnServerMarkersCB.Margin = new Padding(4, 3, 4, 3);
             ShowNameOnServerMarkersCB.Name = "ShowNameOnServerMarkersCB";
@@ -90,7 +87,6 @@
             ShowNameOnServerMarkersCB.TabIndex = 1;
             ShowNameOnServerMarkersCB.Text = "Show Name On Server Markers";
             ShowNameOnServerMarkersCB.TextAlign = ContentAlignment.MiddleRight;
-            ShowNameOnServerMarkersCB.UseVisualStyleBackColor = true;
             ShowNameOnServerMarkersCB.CheckedChanged += ShowNameOnServerMarkersCB_CheckedChanged;
             // 
             // flowLayoutPanel1
@@ -109,9 +105,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox20);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionMapServerMarkerControl";
             Size = new Size(224, 106);
             groupBox20.ResumeLayout(false);
@@ -122,10 +118,10 @@
 
         #endregion
 
-        private GroupBox groupBox20;
+        private Day2eEditor.DarkGroupBox groupBox20;
         private FlowLayoutPanel flowLayoutPanel1;
-        private CheckBox EnableServerMarkersCB;
-        private CheckBox ShowNameOnServerMarkersCB;
-        private CheckBox ShowDistanceOnServerMarkersCB;
+        private Day2eEditor.DarkCheckBox EnableServerMarkersCB;
+        private Day2eEditor.DarkCheckBox ShowNameOnServerMarkersCB;
+        private Day2eEditor.DarkCheckBox ShowDistanceOnServerMarkersCB;
     }
 }

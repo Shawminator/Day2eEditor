@@ -28,40 +28,40 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox8 = new GroupBox();
+            groupBox8 = new Day2eEditor.DarkGroupBox();
             flowLayoutPanel1 = new FlowLayoutPanel();
-            AIGeneralCB = new CheckBox();
-            AIObjectPatrolCB = new CheckBox();
-            AIPatrolCB = new CheckBox();
-            ATMCB = new CheckBox();
-            AdminToolsCB = new CheckBox();
-            BaseBuildingRaidingCB = new CheckBox();
-            ChatCB = new CheckBox();
-            CodeLockRaidingCB = new CheckBox();
-            EntityStorageCB = new CheckBox();
-            ExplosionDamageSystemCB = new CheckBox();
-            GarageCB = new CheckBox();
-            HardlineCB = new CheckBox();
-            KillfeedCB = new CheckBox();
-            LogToADMCB = new CheckBox();
-            LogToScriptsCB = new CheckBox();
-            MarketCB = new CheckBox();
-            MissionAirdropCB = new CheckBox();
-            PartyCB = new CheckBox();
-            QuestsCB = new CheckBox();
-            SafezoneCB = new CheckBox();
-            SpawnSelectionCB = new CheckBox();
-            TerritoryCB = new CheckBox();
-            VehicleAttachmentsCB = new CheckBox();
-            VehicleCarKeyCB = new CheckBox();
-            VehicleCoverCB = new CheckBox();
-            VehicleDeletedCB = new CheckBox();
-            VehicleDestroyedCB = new CheckBox();
-            VehicleEngineCB = new CheckBox();
-            VehicleEnterCB = new CheckBox();
-            VehicleLeaveCB = new CheckBox();
-            VehicleLockPickingCB = new CheckBox();
-            VehicleTowingCB = new CheckBox();
+            AIGeneralCB = new Day2eEditor.DarkCheckBox();
+            AIObjectPatrolCB = new Day2eEditor.DarkCheckBox();
+            AIPatrolCB = new Day2eEditor.DarkCheckBox();
+            ATMCB = new Day2eEditor.DarkCheckBox();
+            AdminToolsCB = new Day2eEditor.DarkCheckBox();
+            BaseBuildingRaidingCB = new Day2eEditor.DarkCheckBox();
+            ChatCB = new Day2eEditor.DarkCheckBox();
+            CodeLockRaidingCB = new Day2eEditor.DarkCheckBox();
+            EntityStorageCB = new Day2eEditor.DarkCheckBox();
+            ExplosionDamageSystemCB = new Day2eEditor.DarkCheckBox();
+            GarageCB = new Day2eEditor.DarkCheckBox();
+            HardlineCB = new Day2eEditor.DarkCheckBox();
+            KillfeedCB = new Day2eEditor.DarkCheckBox();
+            LogToADMCB = new Day2eEditor.DarkCheckBox();
+            LogToScriptsCB = new Day2eEditor.DarkCheckBox();
+            MarketCB = new Day2eEditor.DarkCheckBox();
+            MissionAirdropCB = new Day2eEditor.DarkCheckBox();
+            PartyCB = new Day2eEditor.DarkCheckBox();
+            QuestsCB = new Day2eEditor.DarkCheckBox();
+            SafezoneCB = new Day2eEditor.DarkCheckBox();
+            SpawnSelectionCB = new Day2eEditor.DarkCheckBox();
+            TerritoryCB = new Day2eEditor.DarkCheckBox();
+            VehicleAttachmentsCB = new Day2eEditor.DarkCheckBox();
+            VehicleCarKeyCB = new Day2eEditor.DarkCheckBox();
+            VehicleCoverCB = new Day2eEditor.DarkCheckBox();
+            VehicleDeletedCB = new Day2eEditor.DarkCheckBox();
+            VehicleDestroyedCB = new Day2eEditor.DarkCheckBox();
+            VehicleEngineCB = new Day2eEditor.DarkCheckBox();
+            VehicleEnterCB = new Day2eEditor.DarkCheckBox();
+            VehicleLeaveCB = new Day2eEditor.DarkCheckBox();
+            VehicleLockPickingCB = new Day2eEditor.DarkCheckBox();
+            VehicleTowingCB = new Day2eEditor.DarkCheckBox();
             groupBox8.SuspendLayout();
             flowLayoutPanel1.SuspendLayout();
             SuspendLayout();
@@ -69,7 +69,6 @@
             // groupBox8
             // 
             groupBox8.Controls.Add(flowLayoutPanel1);
-            groupBox8.ForeColor = SystemColors.Control;
             groupBox8.Location = new Point(0, 0);
             groupBox8.Margin = new Padding(4, 3, 4, 3);
             groupBox8.Name = "groupBox8";
@@ -129,7 +128,6 @@
             AIGeneralCB.Size = new Size(80, 19);
             AIGeneralCB.TabIndex = 1;
             AIGeneralCB.Text = "AI General";
-            AIGeneralCB.UseVisualStyleBackColor = true;
             AIGeneralCB.CheckedChanged += LogSettingsCB_CheckedChanged;
             // 
             // AIObjectPatrolCB
@@ -141,7 +139,6 @@
             AIObjectPatrolCB.Size = new Size(109, 19);
             AIObjectPatrolCB.TabIndex = 2;
             AIObjectPatrolCB.Text = "AI Object Patrol";
-            AIObjectPatrolCB.UseVisualStyleBackColor = true;
             AIObjectPatrolCB.CheckedChanged += LogSettingsCB_CheckedChanged;
             // 
             // AIPatrolCB
@@ -153,13 +150,12 @@
             AIPatrolCB.Size = new Size(71, 19);
             AIPatrolCB.TabIndex = 3;
             AIPatrolCB.Text = "AI Patrol";
-            AIPatrolCB.UseVisualStyleBackColor = true;
             AIPatrolCB.CheckedChanged += LogSettingsCB_CheckedChanged;
             // 
             // ATMCB
             // 
             ATMCB.AutoSize = true;
-            ATMCB.ForeColor = SystemColors.Control;
+            ATMCB.ForeColor = Color.FromArgb(230, 230, 230);
             ATMCB.Location = new Point(4, 78);
             ATMCB.Margin = new Padding(4, 3, 4, 3);
             ATMCB.Name = "ATMCB";
@@ -167,13 +163,12 @@
             ATMCB.TabIndex = 4;
             ATMCB.Text = "ATM";
             ATMCB.TextAlign = ContentAlignment.MiddleRight;
-            ATMCB.UseVisualStyleBackColor = true;
             ATMCB.CheckedChanged += LogSettingsCB_CheckedChanged;
             // 
             // AdminToolsCB
             // 
             AdminToolsCB.AutoSize = true;
-            AdminToolsCB.ForeColor = SystemColors.Control;
+            AdminToolsCB.ForeColor = Color.FromArgb(230, 230, 230);
             AdminToolsCB.Location = new Point(4, 103);
             AdminToolsCB.Margin = new Padding(4, 3, 4, 3);
             AdminToolsCB.Name = "AdminToolsCB";
@@ -181,13 +176,12 @@
             AdminToolsCB.TabIndex = 0;
             AdminToolsCB.Text = "AdminTools";
             AdminToolsCB.TextAlign = ContentAlignment.MiddleRight;
-            AdminToolsCB.UseVisualStyleBackColor = true;
             AdminToolsCB.CheckedChanged += LogSettingsCB_CheckedChanged;
             // 
             // BaseBuildingRaidingCB
             // 
             BaseBuildingRaidingCB.AutoSize = true;
-            BaseBuildingRaidingCB.ForeColor = SystemColors.Control;
+            BaseBuildingRaidingCB.ForeColor = Color.FromArgb(230, 230, 230);
             BaseBuildingRaidingCB.Location = new Point(4, 128);
             BaseBuildingRaidingCB.Margin = new Padding(4, 3, 4, 3);
             BaseBuildingRaidingCB.Name = "BaseBuildingRaidingCB";
@@ -195,13 +189,12 @@
             BaseBuildingRaidingCB.TabIndex = 5;
             BaseBuildingRaidingCB.Text = "Base Building Raiding";
             BaseBuildingRaidingCB.TextAlign = ContentAlignment.MiddleRight;
-            BaseBuildingRaidingCB.UseVisualStyleBackColor = true;
             BaseBuildingRaidingCB.CheckedChanged += LogSettingsCB_CheckedChanged;
             // 
             // ChatCB
             // 
             ChatCB.AutoSize = true;
-            ChatCB.ForeColor = SystemColors.Control;
+            ChatCB.ForeColor = Color.FromArgb(230, 230, 230);
             ChatCB.Location = new Point(4, 153);
             ChatCB.Margin = new Padding(4, 3, 4, 3);
             ChatCB.Name = "ChatCB";
@@ -209,13 +202,12 @@
             ChatCB.TabIndex = 6;
             ChatCB.Text = "Chat";
             ChatCB.TextAlign = ContentAlignment.MiddleRight;
-            ChatCB.UseVisualStyleBackColor = true;
             ChatCB.CheckedChanged += LogSettingsCB_CheckedChanged;
             // 
             // CodeLockRaidingCB
             // 
             CodeLockRaidingCB.AutoSize = true;
-            CodeLockRaidingCB.ForeColor = SystemColors.Control;
+            CodeLockRaidingCB.ForeColor = Color.FromArgb(230, 230, 230);
             CodeLockRaidingCB.Location = new Point(4, 178);
             CodeLockRaidingCB.Margin = new Padding(4, 3, 4, 3);
             CodeLockRaidingCB.Name = "CodeLockRaidingCB";
@@ -223,13 +215,12 @@
             CodeLockRaidingCB.TabIndex = 7;
             CodeLockRaidingCB.Text = "CodeLock Raiding";
             CodeLockRaidingCB.TextAlign = ContentAlignment.MiddleRight;
-            CodeLockRaidingCB.UseVisualStyleBackColor = true;
             CodeLockRaidingCB.CheckedChanged += LogSettingsCB_CheckedChanged;
             // 
             // EntityStorageCB
             // 
             EntityStorageCB.AutoSize = true;
-            EntityStorageCB.ForeColor = SystemColors.Control;
+            EntityStorageCB.ForeColor = Color.FromArgb(230, 230, 230);
             EntityStorageCB.Location = new Point(152, 3);
             EntityStorageCB.Margin = new Padding(4, 3, 4, 3);
             EntityStorageCB.Name = "EntityStorageCB";
@@ -237,13 +228,12 @@
             EntityStorageCB.TabIndex = 8;
             EntityStorageCB.Text = "Entity Storage";
             EntityStorageCB.TextAlign = ContentAlignment.MiddleRight;
-            EntityStorageCB.UseVisualStyleBackColor = true;
             EntityStorageCB.CheckedChanged += LogSettingsCB_CheckedChanged;
             // 
             // ExplosionDamageSystemCB
             // 
             ExplosionDamageSystemCB.AutoSize = true;
-            ExplosionDamageSystemCB.ForeColor = SystemColors.Control;
+            ExplosionDamageSystemCB.ForeColor = Color.FromArgb(230, 230, 230);
             ExplosionDamageSystemCB.Location = new Point(152, 28);
             ExplosionDamageSystemCB.Margin = new Padding(4, 3, 4, 3);
             ExplosionDamageSystemCB.Name = "ExplosionDamageSystemCB";
@@ -251,7 +241,6 @@
             ExplosionDamageSystemCB.TabIndex = 9;
             ExplosionDamageSystemCB.Text = "Explosion Damage System";
             ExplosionDamageSystemCB.TextAlign = ContentAlignment.MiddleRight;
-            ExplosionDamageSystemCB.UseVisualStyleBackColor = true;
             ExplosionDamageSystemCB.CheckedChanged += LogSettingsCB_CheckedChanged;
             // 
             // GarageCB
@@ -263,7 +252,6 @@
             GarageCB.Size = new Size(63, 19);
             GarageCB.TabIndex = 10;
             GarageCB.Text = "Garage";
-            GarageCB.UseVisualStyleBackColor = true;
             GarageCB.CheckedChanged += LogSettingsCB_CheckedChanged;
             // 
             // HardlineCB
@@ -275,13 +263,12 @@
             HardlineCB.Size = new Size(71, 19);
             HardlineCB.TabIndex = 11;
             HardlineCB.Text = "Hardline";
-            HardlineCB.UseVisualStyleBackColor = true;
             HardlineCB.CheckedChanged += LogSettingsCB_CheckedChanged;
             // 
             // KillfeedCB
             // 
             KillfeedCB.AutoSize = true;
-            KillfeedCB.ForeColor = SystemColors.Control;
+            KillfeedCB.ForeColor = Color.FromArgb(230, 230, 230);
             KillfeedCB.Location = new Point(152, 103);
             KillfeedCB.Margin = new Padding(4, 3, 4, 3);
             KillfeedCB.Name = "KillfeedCB";
@@ -289,7 +276,6 @@
             KillfeedCB.TabIndex = 12;
             KillfeedCB.Text = "Killfeed";
             KillfeedCB.TextAlign = ContentAlignment.MiddleRight;
-            KillfeedCB.UseVisualStyleBackColor = true;
             KillfeedCB.CheckedChanged += LogSettingsCB_CheckedChanged;
             // 
             // LogToADMCB
@@ -301,7 +287,6 @@
             LogToADMCB.Size = new Size(91, 19);
             LogToADMCB.TabIndex = 13;
             LogToADMCB.Text = "Log To ADM";
-            LogToADMCB.UseVisualStyleBackColor = true;
             LogToADMCB.CheckedChanged += LogSettingsCB_CheckedChanged;
             // 
             // LogToScriptsCB
@@ -313,13 +298,12 @@
             LogToScriptsCB.Size = new Size(99, 19);
             LogToScriptsCB.TabIndex = 14;
             LogToScriptsCB.Text = "Log To Scripts";
-            LogToScriptsCB.UseVisualStyleBackColor = true;
             LogToScriptsCB.CheckedChanged += LogSettingsCB_CheckedChanged;
             // 
             // MarketCB
             // 
             MarketCB.AutoSize = true;
-            MarketCB.ForeColor = SystemColors.Control;
+            MarketCB.ForeColor = Color.FromArgb(230, 230, 230);
             MarketCB.Location = new Point(152, 178);
             MarketCB.Margin = new Padding(4, 3, 4, 3);
             MarketCB.Name = "MarketCB";
@@ -327,13 +311,12 @@
             MarketCB.TabIndex = 15;
             MarketCB.Text = "Market";
             MarketCB.TextAlign = ContentAlignment.MiddleRight;
-            MarketCB.UseVisualStyleBackColor = true;
             MarketCB.CheckedChanged += LogSettingsCB_CheckedChanged;
             // 
             // MissionAirdropCB
             // 
             MissionAirdropCB.AutoSize = true;
-            MissionAirdropCB.ForeColor = SystemColors.Control;
+            MissionAirdropCB.ForeColor = Color.FromArgb(230, 230, 230);
             MissionAirdropCB.Location = new Point(325, 3);
             MissionAirdropCB.Margin = new Padding(4, 3, 4, 3);
             MissionAirdropCB.Name = "MissionAirdropCB";
@@ -341,13 +324,12 @@
             MissionAirdropCB.TabIndex = 16;
             MissionAirdropCB.Text = "Mission Airdrop";
             MissionAirdropCB.TextAlign = ContentAlignment.MiddleRight;
-            MissionAirdropCB.UseVisualStyleBackColor = true;
             MissionAirdropCB.CheckedChanged += LogSettingsCB_CheckedChanged;
             // 
             // PartyCB
             // 
             PartyCB.AutoSize = true;
-            PartyCB.ForeColor = SystemColors.Control;
+            PartyCB.ForeColor = Color.FromArgb(230, 230, 230);
             PartyCB.Location = new Point(325, 28);
             PartyCB.Margin = new Padding(4, 3, 4, 3);
             PartyCB.Name = "PartyCB";
@@ -355,13 +337,12 @@
             PartyCB.TabIndex = 17;
             PartyCB.Text = "Party";
             PartyCB.TextAlign = ContentAlignment.MiddleRight;
-            PartyCB.UseVisualStyleBackColor = true;
             PartyCB.CheckedChanged += LogSettingsCB_CheckedChanged;
             // 
             // QuestsCB
             // 
             QuestsCB.AutoSize = true;
-            QuestsCB.ForeColor = SystemColors.Control;
+            QuestsCB.ForeColor = Color.FromArgb(230, 230, 230);
             QuestsCB.Location = new Point(325, 53);
             QuestsCB.Margin = new Padding(4, 3, 4, 3);
             QuestsCB.Name = "QuestsCB";
@@ -369,13 +350,12 @@
             QuestsCB.TabIndex = 18;
             QuestsCB.Text = "Quests";
             QuestsCB.TextAlign = ContentAlignment.MiddleRight;
-            QuestsCB.UseVisualStyleBackColor = true;
             QuestsCB.CheckedChanged += LogSettingsCB_CheckedChanged;
             // 
             // SafezoneCB
             // 
             SafezoneCB.AutoSize = true;
-            SafezoneCB.ForeColor = SystemColors.Control;
+            SafezoneCB.ForeColor = Color.FromArgb(230, 230, 230);
             SafezoneCB.Location = new Point(325, 78);
             SafezoneCB.Margin = new Padding(4, 3, 4, 3);
             SafezoneCB.Name = "SafezoneCB";
@@ -383,13 +363,12 @@
             SafezoneCB.TabIndex = 19;
             SafezoneCB.Text = "Safezone";
             SafezoneCB.TextAlign = ContentAlignment.MiddleRight;
-            SafezoneCB.UseVisualStyleBackColor = true;
             SafezoneCB.CheckedChanged += LogSettingsCB_CheckedChanged;
             // 
             // SpawnSelectionCB
             // 
             SpawnSelectionCB.AutoSize = true;
-            SpawnSelectionCB.ForeColor = SystemColors.Control;
+            SpawnSelectionCB.ForeColor = Color.FromArgb(230, 230, 230);
             SpawnSelectionCB.Location = new Point(325, 103);
             SpawnSelectionCB.Margin = new Padding(4, 3, 4, 3);
             SpawnSelectionCB.Name = "SpawnSelectionCB";
@@ -397,13 +376,12 @@
             SpawnSelectionCB.TabIndex = 20;
             SpawnSelectionCB.Text = "Spawn Selection";
             SpawnSelectionCB.TextAlign = ContentAlignment.MiddleRight;
-            SpawnSelectionCB.UseVisualStyleBackColor = true;
             SpawnSelectionCB.CheckedChanged += LogSettingsCB_CheckedChanged;
             // 
             // TerritoryCB
             // 
             TerritoryCB.AutoSize = true;
-            TerritoryCB.ForeColor = SystemColors.Control;
+            TerritoryCB.ForeColor = Color.FromArgb(230, 230, 230);
             TerritoryCB.Location = new Point(325, 128);
             TerritoryCB.Margin = new Padding(4, 3, 4, 3);
             TerritoryCB.Name = "TerritoryCB";
@@ -411,13 +389,12 @@
             TerritoryCB.TabIndex = 21;
             TerritoryCB.Text = "Territory";
             TerritoryCB.TextAlign = ContentAlignment.MiddleRight;
-            TerritoryCB.UseVisualStyleBackColor = true;
             TerritoryCB.CheckedChanged += LogSettingsCB_CheckedChanged;
             // 
             // VehicleAttachmentsCB
             // 
             VehicleAttachmentsCB.AutoSize = true;
-            VehicleAttachmentsCB.ForeColor = SystemColors.Control;
+            VehicleAttachmentsCB.ForeColor = Color.FromArgb(230, 230, 230);
             VehicleAttachmentsCB.Location = new Point(325, 153);
             VehicleAttachmentsCB.Margin = new Padding(4, 3, 4, 3);
             VehicleAttachmentsCB.Name = "VehicleAttachmentsCB";
@@ -425,13 +402,12 @@
             VehicleAttachmentsCB.TabIndex = 22;
             VehicleAttachmentsCB.Text = "Vehicle Attachments";
             VehicleAttachmentsCB.TextAlign = ContentAlignment.MiddleRight;
-            VehicleAttachmentsCB.UseVisualStyleBackColor = true;
             VehicleAttachmentsCB.CheckedChanged += LogSettingsCB_CheckedChanged;
             // 
             // VehicleCarKeyCB
             // 
             VehicleCarKeyCB.AutoSize = true;
-            VehicleCarKeyCB.ForeColor = SystemColors.Control;
+            VehicleCarKeyCB.ForeColor = Color.FromArgb(230, 230, 230);
             VehicleCarKeyCB.Location = new Point(325, 178);
             VehicleCarKeyCB.Margin = new Padding(4, 3, 4, 3);
             VehicleCarKeyCB.Name = "VehicleCarKeyCB";
@@ -439,13 +415,12 @@
             VehicleCarKeyCB.TabIndex = 23;
             VehicleCarKeyCB.Text = "Vehicle Car Key";
             VehicleCarKeyCB.TextAlign = ContentAlignment.MiddleRight;
-            VehicleCarKeyCB.UseVisualStyleBackColor = true;
             VehicleCarKeyCB.CheckedChanged += LogSettingsCB_CheckedChanged;
             // 
             // VehicleCoverCB
             // 
             VehicleCoverCB.AutoSize = true;
-            VehicleCoverCB.ForeColor = SystemColors.Control;
+            VehicleCoverCB.ForeColor = Color.FromArgb(230, 230, 230);
             VehicleCoverCB.Location = new Point(467, 3);
             VehicleCoverCB.Margin = new Padding(4, 3, 4, 3);
             VehicleCoverCB.Name = "VehicleCoverCB";
@@ -453,13 +428,12 @@
             VehicleCoverCB.TabIndex = 24;
             VehicleCoverCB.Text = "Vehicle Cover";
             VehicleCoverCB.TextAlign = ContentAlignment.MiddleRight;
-            VehicleCoverCB.UseVisualStyleBackColor = true;
             VehicleCoverCB.CheckedChanged += LogSettingsCB_CheckedChanged;
             // 
             // VehicleDeletedCB
             // 
             VehicleDeletedCB.AutoSize = true;
-            VehicleDeletedCB.ForeColor = SystemColors.Control;
+            VehicleDeletedCB.ForeColor = Color.FromArgb(230, 230, 230);
             VehicleDeletedCB.Location = new Point(467, 28);
             VehicleDeletedCB.Margin = new Padding(4, 3, 4, 3);
             VehicleDeletedCB.Name = "VehicleDeletedCB";
@@ -467,13 +441,12 @@
             VehicleDeletedCB.TabIndex = 25;
             VehicleDeletedCB.Text = "Vehicle Deleted";
             VehicleDeletedCB.TextAlign = ContentAlignment.MiddleRight;
-            VehicleDeletedCB.UseVisualStyleBackColor = true;
             VehicleDeletedCB.CheckedChanged += LogSettingsCB_CheckedChanged;
             // 
             // VehicleDestroyedCB
             // 
             VehicleDestroyedCB.AutoSize = true;
-            VehicleDestroyedCB.ForeColor = SystemColors.Control;
+            VehicleDestroyedCB.ForeColor = Color.FromArgb(230, 230, 230);
             VehicleDestroyedCB.Location = new Point(467, 53);
             VehicleDestroyedCB.Margin = new Padding(4, 3, 4, 3);
             VehicleDestroyedCB.Name = "VehicleDestroyedCB";
@@ -481,13 +454,12 @@
             VehicleDestroyedCB.TabIndex = 29;
             VehicleDestroyedCB.Text = "Vehicle Destroyed";
             VehicleDestroyedCB.TextAlign = ContentAlignment.MiddleRight;
-            VehicleDestroyedCB.UseVisualStyleBackColor = true;
             VehicleDestroyedCB.CheckedChanged += LogSettingsCB_CheckedChanged;
             // 
             // VehicleEngineCB
             // 
             VehicleEngineCB.AutoSize = true;
-            VehicleEngineCB.ForeColor = SystemColors.Control;
+            VehicleEngineCB.ForeColor = Color.FromArgb(230, 230, 230);
             VehicleEngineCB.Location = new Point(467, 78);
             VehicleEngineCB.Margin = new Padding(4, 3, 4, 3);
             VehicleEngineCB.Name = "VehicleEngineCB";
@@ -495,13 +467,12 @@
             VehicleEngineCB.TabIndex = 27;
             VehicleEngineCB.Text = "Vehicle Engine";
             VehicleEngineCB.TextAlign = ContentAlignment.MiddleRight;
-            VehicleEngineCB.UseVisualStyleBackColor = true;
             VehicleEngineCB.CheckedChanged += LogSettingsCB_CheckedChanged;
             // 
             // VehicleEnterCB
             // 
             VehicleEnterCB.AutoSize = true;
-            VehicleEnterCB.ForeColor = SystemColors.Control;
+            VehicleEnterCB.ForeColor = Color.FromArgb(230, 230, 230);
             VehicleEnterCB.Location = new Point(467, 103);
             VehicleEnterCB.Margin = new Padding(4, 3, 4, 3);
             VehicleEnterCB.Name = "VehicleEnterCB";
@@ -509,13 +480,12 @@
             VehicleEnterCB.TabIndex = 28;
             VehicleEnterCB.Text = "Vehicle Enter";
             VehicleEnterCB.TextAlign = ContentAlignment.MiddleRight;
-            VehicleEnterCB.UseVisualStyleBackColor = true;
             VehicleEnterCB.CheckedChanged += LogSettingsCB_CheckedChanged;
             // 
             // VehicleLeaveCB
             // 
             VehicleLeaveCB.AutoSize = true;
-            VehicleLeaveCB.ForeColor = SystemColors.Control;
+            VehicleLeaveCB.ForeColor = Color.FromArgb(230, 230, 230);
             VehicleLeaveCB.Location = new Point(467, 128);
             VehicleLeaveCB.Margin = new Padding(4, 3, 4, 3);
             VehicleLeaveCB.Name = "VehicleLeaveCB";
@@ -523,13 +493,12 @@
             VehicleLeaveCB.TabIndex = 26;
             VehicleLeaveCB.Text = "Vehicle Leave";
             VehicleLeaveCB.TextAlign = ContentAlignment.MiddleRight;
-            VehicleLeaveCB.UseVisualStyleBackColor = true;
             VehicleLeaveCB.CheckedChanged += LogSettingsCB_CheckedChanged;
             // 
             // VehicleLockPickingCB
             // 
             VehicleLockPickingCB.AutoSize = true;
-            VehicleLockPickingCB.ForeColor = SystemColors.Control;
+            VehicleLockPickingCB.ForeColor = Color.FromArgb(230, 230, 230);
             VehicleLockPickingCB.Location = new Point(467, 153);
             VehicleLockPickingCB.Margin = new Padding(4, 3, 4, 3);
             VehicleLockPickingCB.Name = "VehicleLockPickingCB";
@@ -537,13 +506,12 @@
             VehicleLockPickingCB.TabIndex = 30;
             VehicleLockPickingCB.Text = "Vehicle Lock Picking";
             VehicleLockPickingCB.TextAlign = ContentAlignment.MiddleRight;
-            VehicleLockPickingCB.UseVisualStyleBackColor = true;
             VehicleLockPickingCB.CheckedChanged += LogSettingsCB_CheckedChanged;
             // 
             // VehicleTowingCB
             // 
             VehicleTowingCB.AutoSize = true;
-            VehicleTowingCB.ForeColor = SystemColors.Control;
+            VehicleTowingCB.ForeColor = Color.FromArgb(230, 230, 230);
             VehicleTowingCB.Location = new Point(467, 178);
             VehicleTowingCB.Margin = new Padding(4, 3, 4, 3);
             VehicleTowingCB.Name = "VehicleTowingCB";
@@ -551,16 +519,15 @@
             VehicleTowingCB.TabIndex = 31;
             VehicleTowingCB.Text = "Vehicle Towing";
             VehicleTowingCB.TextAlign = ContentAlignment.MiddleRight;
-            VehicleTowingCB.UseVisualStyleBackColor = true;
             VehicleTowingCB.CheckedChanged += LogSettingsCB_CheckedChanged;
             // 
             // ExpansionHardlineLogsControl
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox8);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionHardlineLogsControl";
             Size = new Size(631, 227);
             groupBox8.ResumeLayout(false);
@@ -571,39 +538,39 @@
 
         #endregion
 
-        private GroupBox groupBox8;
-        private CheckBox QuestsCB;
-        private CheckBox VehicleCoverCB;
-        private CheckBox GarageCB;
-        private CheckBox EntityStorageCB;
-        private CheckBox VehicleLeaveCB;
-        private CheckBox VehicleEnterCB;
-        private CheckBox VehicleEngineCB;
-        private CheckBox VehicleDeletedCB;
-        private CheckBox VehicleAttachmentsCB;
-        private CheckBox VehicleDestroyedCB;
-        private CheckBox HardlineCB;
-        private CheckBox ExplosionDamageSystemCB;
-        private CheckBox AIPatrolCB;
-        private CheckBox AIGeneralCB;
-        private CheckBox VehicleTowingCB;
-        private CheckBox VehicleLockPickingCB;
-        private CheckBox AIObjectPatrolCB;
-        private CheckBox ATMCB;
-        private CheckBox MarketCB;
-        private CheckBox LogToADMCB;
-        private CheckBox MissionAirdropCB;
-        private CheckBox SpawnSelectionCB;
-        private CheckBox LogToScriptsCB;
-        private CheckBox AdminToolsCB;
-        private CheckBox ChatCB;
-        private CheckBox PartyCB;
-        private CheckBox BaseBuildingRaidingCB;
-        private CheckBox CodeLockRaidingCB;
-        private CheckBox KillfeedCB;
-        private CheckBox TerritoryCB;
-        private CheckBox SafezoneCB;
-        private CheckBox VehicleCarKeyCB;
+        private Day2eEditor.DarkGroupBox groupBox8;
+        private Day2eEditor.DarkCheckBox QuestsCB;
+        private Day2eEditor.DarkCheckBox VehicleCoverCB;
+        private Day2eEditor.DarkCheckBox GarageCB;
+        private Day2eEditor.DarkCheckBox EntityStorageCB;
+        private Day2eEditor.DarkCheckBox VehicleLeaveCB;
+        private Day2eEditor.DarkCheckBox VehicleEnterCB;
+        private Day2eEditor.DarkCheckBox VehicleEngineCB;
+        private Day2eEditor.DarkCheckBox VehicleDeletedCB;
+        private Day2eEditor.DarkCheckBox VehicleAttachmentsCB;
+        private Day2eEditor.DarkCheckBox VehicleDestroyedCB;
+        private Day2eEditor.DarkCheckBox HardlineCB;
+        private Day2eEditor.DarkCheckBox ExplosionDamageSystemCB;
+        private Day2eEditor.DarkCheckBox AIPatrolCB;
+        private Day2eEditor.DarkCheckBox AIGeneralCB;
+        private Day2eEditor.DarkCheckBox VehicleTowingCB;
+        private Day2eEditor.DarkCheckBox VehicleLockPickingCB;
+        private Day2eEditor.DarkCheckBox AIObjectPatrolCB;
+        private Day2eEditor.DarkCheckBox ATMCB;
+        private Day2eEditor.DarkCheckBox MarketCB;
+        private Day2eEditor.DarkCheckBox LogToADMCB;
+        private Day2eEditor.DarkCheckBox MissionAirdropCB;
+        private Day2eEditor.DarkCheckBox SpawnSelectionCB;
+        private Day2eEditor.DarkCheckBox LogToScriptsCB;
+        private Day2eEditor.DarkCheckBox AdminToolsCB;
+        private Day2eEditor.DarkCheckBox ChatCB;
+        private Day2eEditor.DarkCheckBox PartyCB;
+        private Day2eEditor.DarkCheckBox BaseBuildingRaidingCB;
+        private Day2eEditor.DarkCheckBox CodeLockRaidingCB;
+        private Day2eEditor.DarkCheckBox KillfeedCB;
+        private Day2eEditor.DarkCheckBox TerritoryCB;
+        private Day2eEditor.DarkCheckBox SafezoneCB;
+        private Day2eEditor.DarkCheckBox VehicleCarKeyCB;
         private FlowLayoutPanel flowLayoutPanel1;
     }
 }

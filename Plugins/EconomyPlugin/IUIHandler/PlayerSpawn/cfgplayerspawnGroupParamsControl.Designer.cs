@@ -28,15 +28,15 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox77 = new GroupBox();
+            groupBox77 = new Day2eEditor.DarkGroupBox();
             label160 = new Label();
-            GroupParamgroups_as_regularCB = new CheckBox();
-            GroupParamsenablegroupsCB = new CheckBox();
+            GroupParamgroups_as_regularCB = new Day2eEditor.DarkCheckBox();
+            GroupParamsenablegroupsCB = new Day2eEditor.DarkCheckBox();
             label165 = new Label();
-            GroupParamscounterNUD = new NumericUpDown();
+            GroupParamscounterNUD = new Day2eEditor.DarkNumericUpDown();
             label164 = new Label();
             label163 = new Label();
-            GroupParamslifetimeNUD = new NumericUpDown();
+            GroupParamslifetimeNUD = new Day2eEditor.DarkNumericUpDown();
             groupBox77.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)GroupParamscounterNUD).BeginInit();
             ((System.ComponentModel.ISupportInitialize)GroupParamslifetimeNUD).BeginInit();
@@ -52,7 +52,6 @@
             groupBox77.Controls.Add(label164);
             groupBox77.Controls.Add(label163);
             groupBox77.Controls.Add(GroupParamslifetimeNUD);
-            groupBox77.ForeColor = SystemColors.Control;
             groupBox77.Location = new Point(0, 0);
             groupBox77.Margin = new Padding(4, 3, 4, 3);
             groupBox77.Name = "groupBox77";
@@ -65,7 +64,7 @@
             // label160
             // 
             label160.AutoSize = true;
-            label160.ForeColor = SystemColors.Control;
+            label160.ForeColor = Color.FromArgb(230, 230, 230);
             label160.Location = new Point(9, 42);
             label160.Margin = new Padding(4, 0, 4, 0);
             label160.Name = "label160";
@@ -81,7 +80,6 @@
             GroupParamgroups_as_regularCB.Name = "GroupParamgroups_as_regularCB";
             GroupParamgroups_as_regularCB.Size = new Size(15, 14);
             GroupParamgroups_as_regularCB.TabIndex = 12;
-            GroupParamgroups_as_regularCB.UseVisualStyleBackColor = true;
             GroupParamgroups_as_regularCB.CheckedChanged += GroupParamgroups_as_regularCB_CheckedChanged;
             // 
             // GroupParamsenablegroupsCB
@@ -92,13 +90,12 @@
             GroupParamsenablegroupsCB.Name = "GroupParamsenablegroupsCB";
             GroupParamsenablegroupsCB.Size = new Size(15, 14);
             GroupParamsenablegroupsCB.TabIndex = 11;
-            GroupParamsenablegroupsCB.UseVisualStyleBackColor = true;
             GroupParamsenablegroupsCB.CheckedChanged += GroupParamsenablegroupsCB_CheckedChanged;
             // 
             // label165
             // 
             label165.AutoSize = true;
-            label165.ForeColor = SystemColors.Control;
+            label165.ForeColor = Color.FromArgb(230, 230, 230);
             label165.Location = new Point(8, 18);
             label165.Margin = new Padding(4, 0, 4, 0);
             label165.Name = "label165";
@@ -108,12 +105,13 @@
             // 
             // GroupParamscounterNUD
             // 
-            GroupParamscounterNUD.BackColor = Color.FromArgb(60, 63, 65);
-            GroupParamscounterNUD.ForeColor = SystemColors.Control;
+            GroupParamscounterNUD.BackColor = Color.FromArgb(56, 56, 56);
+            GroupParamscounterNUD.ForeColor = Color.FromArgb(230, 230, 230);
             GroupParamscounterNUD.Location = new Point(124, 92);
             GroupParamscounterNUD.Margin = new Padding(4, 3, 4, 3);
             GroupParamscounterNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             GroupParamscounterNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
+            GroupParamscounterNUD.BorderStyle = BorderStyle.FixedSingle;
             GroupParamscounterNUD.Name = "GroupParamscounterNUD";
             GroupParamscounterNUD.Size = new Size(79, 23);
             GroupParamscounterNUD.TabIndex = 10;
@@ -123,7 +121,7 @@
             // label164
             // 
             label164.AutoSize = true;
-            label164.ForeColor = SystemColors.Control;
+            label164.ForeColor = Color.FromArgb(230, 230, 230);
             label164.Location = new Point(8, 65);
             label164.Margin = new Padding(4, 0, 4, 0);
             label164.Name = "label164";
@@ -134,7 +132,7 @@
             // label163
             // 
             label163.AutoSize = true;
-            label163.ForeColor = SystemColors.Control;
+            label163.ForeColor = Color.FromArgb(230, 230, 230);
             label163.Location = new Point(8, 95);
             label163.Margin = new Padding(4, 0, 4, 0);
             label163.Name = "label163";
@@ -144,12 +142,13 @@
             // 
             // GroupParamslifetimeNUD
             // 
-            GroupParamslifetimeNUD.BackColor = Color.FromArgb(60, 63, 65);
-            GroupParamslifetimeNUD.ForeColor = SystemColors.Control;
+            GroupParamslifetimeNUD.BackColor = Color.FromArgb(56, 56, 56);
+            GroupParamslifetimeNUD.ForeColor = Color.FromArgb(230, 230, 230);
             GroupParamslifetimeNUD.Location = new Point(124, 62);
             GroupParamslifetimeNUD.Margin = new Padding(4, 3, 4, 3);
             GroupParamslifetimeNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             GroupParamslifetimeNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
+            GroupParamslifetimeNUD.BorderStyle = BorderStyle.FixedSingle;
             GroupParamslifetimeNUD.Name = "GroupParamslifetimeNUD";
             GroupParamslifetimeNUD.Size = new Size(79, 23);
             GroupParamslifetimeNUD.TabIndex = 8;
@@ -160,9 +159,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox77);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "cfgplayerspawnGroupParamsControl";
             Size = new Size(238, 129);
             groupBox77.ResumeLayout(false);
@@ -174,14 +173,14 @@
 
         #endregion
 
-        private GroupBox groupBox77;
+        private Day2eEditor.DarkGroupBox groupBox77;
         private Label label160;
-        private CheckBox GroupParamgroups_as_regularCB;
-        private CheckBox GroupParamsenablegroupsCB;
+        private Day2eEditor.DarkCheckBox GroupParamgroups_as_regularCB;
+        private Day2eEditor.DarkCheckBox GroupParamsenablegroupsCB;
         private Label label165;
-        private NumericUpDown GroupParamscounterNUD;
+        private Day2eEditor.DarkNumericUpDown GroupParamscounterNUD;
         private Label label164;
         private Label label163;
-        private NumericUpDown GroupParamslifetimeNUD;
+        private Day2eEditor.DarkNumericUpDown GroupParamslifetimeNUD;
     }
 }

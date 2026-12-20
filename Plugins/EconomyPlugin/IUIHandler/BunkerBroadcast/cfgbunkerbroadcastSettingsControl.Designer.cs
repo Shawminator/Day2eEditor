@@ -28,13 +28,13 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
             label1 = new Label();
-            numberOfActiveNUD = new NumericUpDown();
+            numberOfActiveNUD = new Day2eEditor.DarkNumericUpDown();
             label2 = new Label();
-            lockCodeLengthNUD = new NumericUpDown();
+            lockCodeLengthNUD = new Day2eEditor.DarkNumericUpDown();
             label3 = new Label();
-            lockCodeModeCB = new ComboBox();
+            lockCodeModeCB = new Day2eEditor.DarkComboBox();
             groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)numberOfActiveNUD).BeginInit();
             ((System.ComponentModel.ISupportInitialize)lockCodeLengthNUD).BeginInit();
@@ -48,7 +48,6 @@
             groupBox1.Controls.Add(lockCodeLengthNUD);
             groupBox1.Controls.Add(label3);
             groupBox1.Controls.Add(lockCodeModeCB);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
@@ -61,7 +60,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.ForeColor = SystemColors.Control;
+            label1.ForeColor = Color.FromArgb(230, 230, 230);
             label1.Location = new Point(14, 25);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
@@ -70,12 +69,13 @@
             // 
             // numberOfActiveNUD
             // 
-            numberOfActiveNUD.BackColor = Color.FromArgb(60, 63, 65);
-            numberOfActiveNUD.ForeColor = SystemColors.Control;
+            numberOfActiveNUD.BackColor = Color.FromArgb(56, 56, 56);
+            numberOfActiveNUD.ForeColor = Color.FromArgb(230, 230, 230);
             numberOfActiveNUD.Location = new Point(271, 23);
             numberOfActiveNUD.Margin = new Padding(4, 3, 4, 3);
             numberOfActiveNUD.Maximum = new decimal(new int[] { 30, 0, 0, 0 });
             numberOfActiveNUD.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
+            numberOfActiveNUD.BorderStyle = BorderStyle.FixedSingle;
             numberOfActiveNUD.Name = "numberOfActiveNUD";
             numberOfActiveNUD.Size = new Size(113, 23);
             numberOfActiveNUD.TabIndex = 2;
@@ -85,7 +85,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.ForeColor = SystemColors.Control;
+            label2.ForeColor = Color.FromArgb(230, 230, 230);
             label2.Location = new Point(14, 55);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
@@ -94,12 +94,13 @@
             // 
             // lockCodeLengthNUD
             // 
-            lockCodeLengthNUD.BackColor = Color.FromArgb(60, 63, 65);
-            lockCodeLengthNUD.ForeColor = SystemColors.Control;
+            lockCodeLengthNUD.BackColor = Color.FromArgb(56, 56, 56);
+            lockCodeLengthNUD.ForeColor = Color.FromArgb(230, 230, 230);
             lockCodeLengthNUD.Location = new Point(271, 53);
             lockCodeLengthNUD.Margin = new Padding(4, 3, 4, 3);
             lockCodeLengthNUD.Maximum = new decimal(new int[] { 6, 0, 0, 0 });
             lockCodeLengthNUD.Minimum = new decimal(new int[] { 3, 0, 0, 0 });
+            lockCodeLengthNUD.BorderStyle = BorderStyle.FixedSingle;
             lockCodeLengthNUD.Name = "lockCodeLengthNUD";
             lockCodeLengthNUD.Size = new Size(113, 23);
             lockCodeLengthNUD.TabIndex = 4;
@@ -109,7 +110,7 @@
             // label3
             // 
             label3.AutoSize = true;
-            label3.ForeColor = SystemColors.Control;
+            label3.ForeColor = Color.FromArgb(230, 230, 230);
             label3.Location = new Point(14, 85);
             label3.Margin = new Padding(4, 0, 4, 0);
             label3.Name = "label3";
@@ -118,10 +119,8 @@
             // 
             // lockCodeModeCB
             // 
-            lockCodeModeCB.BackColor = Color.FromArgb(60, 63, 65);
-            lockCodeModeCB.DropDownStyle = ComboBoxStyle.DropDownList;
-            lockCodeModeCB.FlatStyle = FlatStyle.Flat;
-            lockCodeModeCB.ForeColor = SystemColors.Control;
+            lockCodeModeCB.BackColor = Color.FromArgb(56, 56, 56);
+            lockCodeModeCB.ForeColor = Color.FromArgb(230, 230, 230);
             lockCodeModeCB.Location = new Point(200, 83);
             lockCodeModeCB.Name = "lockCodeModeCB";
             lockCodeModeCB.Size = new Size(184, 23);
@@ -132,9 +131,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "cfgbunkerbroadcastSettingsControl";
             Size = new Size(414, 121);
             groupBox1.ResumeLayout(false);
@@ -146,12 +145,12 @@
 
         #endregion
 
-        private GroupBox groupBox1;
+        private Day2eEditor.DarkGroupBox groupBox1;
         private Label label1;
-        private NumericUpDown numberOfActiveNUD;
+        private Day2eEditor.DarkNumericUpDown numberOfActiveNUD;
         private Label label2;
-        private NumericUpDown lockCodeLengthNUD;
+        private Day2eEditor.DarkNumericUpDown lockCodeLengthNUD;
         private Label label3;
-        private ComboBox lockCodeModeCB;
+        private Day2eEditor.DarkComboBox lockCodeModeCB;
     }
 }

@@ -28,23 +28,23 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox34 = new GroupBox();
+            groupBox34 = new Day2eEditor.DarkGroupBox();
             flowLayoutPanel5 = new FlowLayoutPanel();
             ItemNameTB = new TextBox();
             CargoChangeItemButton = new Button();
             ItemChanceGB = new Panel();
-            UseItemchanceCB = new CheckBox();
-            ItemChanceNUD = new NumericUpDown();
-            checkBox49 = new CheckBox();
+            UseItemchanceCB = new Day2eEditor.DarkCheckBox();
+            ItemChanceNUD = new Day2eEditor.DarkNumericUpDown();
+            checkBox49 = new Day2eEditor.DarkCheckBox();
             itemQuantGB = new Panel();
-            numericUpDown4 = new NumericUpDown();
+            numericUpDown4 = new Day2eEditor.DarkNumericUpDown();
             label203 = new Label();
-            numericUpDown3 = new NumericUpDown();
+            numericUpDown3 = new Day2eEditor.DarkNumericUpDown();
             label202 = new Label();
-            isItemEquipCB = new CheckBox();
+            isItemEquipCB = new Day2eEditor.DarkCheckBox();
             ItemPresetGB = new Panel();
-            ItemEquipGB = new GroupBox();
-            ItemPresetCB = new ComboBox();
+            ItemEquipGB = new Day2eEditor.DarkGroupBox();
+            ItemPresetCB = new Day2eEditor.DarkComboBox();
             darkButton26 = new Button();
             groupBox34.SuspendLayout();
             flowLayoutPanel5.SuspendLayout();
@@ -60,7 +60,6 @@
             // groupBox34
             // 
             groupBox34.Controls.Add(flowLayoutPanel5);
-            groupBox34.ForeColor = SystemColors.ButtonHighlight;
             groupBox34.Location = new Point(0, 0);
             groupBox34.Margin = new Padding(4, 3, 4, 3);
             groupBox34.Name = "groupBox34";
@@ -89,10 +88,11 @@
             // 
             // ItemNameTB
             // 
-            ItemNameTB.BackColor = Color.FromArgb(60, 63, 65);
-            ItemNameTB.ForeColor = SystemColors.Control;
+            ItemNameTB.BackColor = Color.FromArgb(56, 56, 56);
+            ItemNameTB.ForeColor = Color.FromArgb(230, 230, 230);
             ItemNameTB.Location = new Point(4, 3);
             ItemNameTB.Margin = new Padding(4, 3, 4, 3);
+            ItemNameTB.BorderStyle = BorderStyle.FixedSingle;
             ItemNameTB.Name = "ItemNameTB";
             ItemNameTB.ReadOnly = true;
             ItemNameTB.Size = new Size(254, 23);
@@ -103,6 +103,11 @@
             CargoChangeItemButton.FlatStyle = FlatStyle.Flat;
             CargoChangeItemButton.Location = new Point(4, 32);
             CargoChangeItemButton.Margin = new Padding(4, 3, 4, 3);
+            CargoChangeItemButton.BackColor = Color.FromArgb(56, 56, 56);
+            CargoChangeItemButton.FlatAppearance.BorderSize = 0;
+            CargoChangeItemButton.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            CargoChangeItemButton.ForeColor = Color.FromArgb(230, 230, 230);
+            CargoChangeItemButton.UseVisualStyleBackColor = false;
             CargoChangeItemButton.Name = "CargoChangeItemButton";
             CargoChangeItemButton.Size = new Size(254, 31);
             CargoChangeItemButton.TabIndex = 5;
@@ -122,25 +127,25 @@
             // UseItemchanceCB
             // 
             UseItemchanceCB.AutoSize = true;
-            UseItemchanceCB.ForeColor = SystemColors.Control;
+            UseItemchanceCB.ForeColor = Color.FromArgb(230, 230, 230);
             UseItemchanceCB.Location = new Point(1, 2);
             UseItemchanceCB.Margin = new Padding(4, 3, 4, 3);
             UseItemchanceCB.Name = "UseItemchanceCB";
             UseItemchanceCB.Size = new Size(86, 19);
             UseItemchanceCB.TabIndex = 74;
             UseItemchanceCB.Text = "Use chance";
-            UseItemchanceCB.UseVisualStyleBackColor = true;
             UseItemchanceCB.CheckedChanged += UseItemchanceCB_CheckedChanged;
             // 
             // ItemChanceNUD
             // 
-            ItemChanceNUD.BackColor = Color.FromArgb(60, 63, 65);
+            ItemChanceNUD.BackColor = Color.FromArgb(56, 56, 56);
             ItemChanceNUD.DecimalPlaces = 2;
-            ItemChanceNUD.ForeColor = SystemColors.Control;
+            ItemChanceNUD.ForeColor = Color.FromArgb(230, 230, 230);
             ItemChanceNUD.Increment = new decimal(new int[] { 1, 0, 0, 131072 });
             ItemChanceNUD.Location = new Point(144, 0);
             ItemChanceNUD.Margin = new Padding(4, 3, 4, 3);
             ItemChanceNUD.Maximum = new decimal(new int[] { 1, 0, 0, 0 });
+            ItemChanceNUD.BorderStyle = BorderStyle.FixedSingle;
             ItemChanceNUD.Name = "ItemChanceNUD";
             ItemChanceNUD.Size = new Size(111, 23);
             ItemChanceNUD.TabIndex = 64;
@@ -150,14 +155,13 @@
             // checkBox49
             // 
             checkBox49.AutoSize = true;
-            checkBox49.ForeColor = SystemColors.Control;
+            checkBox49.ForeColor = Color.FromArgb(230, 230, 230);
             checkBox49.Location = new Point(4, 98);
             checkBox49.Margin = new Padding(4, 3, 4, 3);
             checkBox49.Name = "checkBox49";
             checkBox49.Size = new Size(130, 19);
             checkBox49.TabIndex = 79;
             checkBox49.Text = "Use quant Min/Max";
-            checkBox49.UseVisualStyleBackColor = true;
             checkBox49.CheckedChanged += checkBox49_CheckedChanged;
             // 
             // itemQuantGB
@@ -174,10 +178,11 @@
             // 
             // numericUpDown4
             // 
-            numericUpDown4.BackColor = Color.FromArgb(60, 63, 65);
-            numericUpDown4.ForeColor = SystemColors.Control;
+            numericUpDown4.BackColor = Color.FromArgb(56, 56, 56);
+            numericUpDown4.ForeColor = Color.FromArgb(230, 230, 230);
             numericUpDown4.Location = new Point(28, 0);
             numericUpDown4.Margin = new Padding(4, 3, 4, 3);
+            numericUpDown4.BorderStyle = BorderStyle.FixedSingle;
             numericUpDown4.Name = "numericUpDown4";
             numericUpDown4.Size = new Size(96, 23);
             numericUpDown4.TabIndex = 76;
@@ -187,7 +192,7 @@
             // label203
             // 
             label203.AutoSize = true;
-            label203.ForeColor = SystemColors.Control;
+            label203.ForeColor = Color.FromArgb(230, 230, 230);
             label203.Location = new Point(130, 2);
             label203.Margin = new Padding(4, 0, 4, 0);
             label203.Name = "label203";
@@ -197,10 +202,11 @@
             // 
             // numericUpDown3
             // 
-            numericUpDown3.BackColor = Color.FromArgb(60, 63, 65);
-            numericUpDown3.ForeColor = SystemColors.Control;
+            numericUpDown3.BackColor = Color.FromArgb(56, 56, 56);
+            numericUpDown3.ForeColor = Color.FromArgb(230, 230, 230);
             numericUpDown3.Location = new Point(161, 0);
             numericUpDown3.Margin = new Padding(4, 3, 4, 3);
+            numericUpDown3.BorderStyle = BorderStyle.FixedSingle;
             numericUpDown3.Name = "numericUpDown3";
             numericUpDown3.Size = new Size(94, 23);
             numericUpDown3.TabIndex = 78;
@@ -210,7 +216,7 @@
             // label202
             // 
             label202.AutoSize = true;
-            label202.ForeColor = SystemColors.Control;
+            label202.ForeColor = Color.FromArgb(230, 230, 230);
             label202.Location = new Point(0, 2);
             label202.Margin = new Padding(4, 0, 4, 0);
             label202.Name = "label202";
@@ -221,14 +227,13 @@
             // isItemEquipCB
             // 
             isItemEquipCB.AutoSize = true;
-            isItemEquipCB.ForeColor = SystemColors.Control;
+            isItemEquipCB.ForeColor = Color.FromArgb(230, 230, 230);
             isItemEquipCB.Location = new Point(4, 152);
             isItemEquipCB.Margin = new Padding(4, 3, 4, 3);
             isItemEquipCB.Name = "isItemEquipCB";
             isItemEquipCB.Size = new Size(117, 19);
             isItemEquipCB.TabIndex = 62;
             isItemEquipCB.Text = "Is Random Preset";
-            isItemEquipCB.UseVisualStyleBackColor = true;
             isItemEquipCB.CheckedChanged += isItemEquipCB_CheckedChanged;
             // 
             // ItemPresetGB
@@ -244,7 +249,6 @@
             // 
             ItemEquipGB.Controls.Add(ItemPresetCB);
             ItemEquipGB.Controls.Add(darkButton26);
-            ItemEquipGB.ForeColor = SystemColors.ButtonHighlight;
             ItemEquipGB.Location = new Point(2, 3);
             ItemEquipGB.Margin = new Padding(4, 3, 4, 3);
             ItemEquipGB.Name = "ItemEquipGB";
@@ -256,8 +260,8 @@
             // 
             // ItemPresetCB
             // 
-            ItemPresetCB.BackColor = Color.FromArgb(60, 63, 65);
-            ItemPresetCB.ForeColor = SystemColors.Control;
+            ItemPresetCB.BackColor = Color.FromArgb(56, 56, 56);
+            ItemPresetCB.ForeColor = Color.FromArgb(230, 230, 230);
             ItemPresetCB.FormattingEnabled = true;
             ItemPresetCB.Location = new Point(12, 29);
             ItemPresetCB.Margin = new Padding(4, 3, 4, 3);
@@ -270,6 +274,11 @@
             darkButton26.FlatStyle = FlatStyle.Flat;
             darkButton26.Location = new Point(9, 60);
             darkButton26.Margin = new Padding(4, 3, 4, 3);
+            darkButton26.BackColor = Color.FromArgb(56, 56, 56);
+            darkButton26.FlatAppearance.BorderSize = 0;
+            darkButton26.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            darkButton26.ForeColor = Color.FromArgb(230, 230, 230);
+            darkButton26.UseVisualStyleBackColor = false;
             darkButton26.Name = "darkButton26";
             darkButton26.Size = new Size(238, 31);
             darkButton26.TabIndex = 5;
@@ -280,9 +289,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox34);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "SpawnableTypesItemControl";
             Size = new Size(289, 342);
             groupBox34.ResumeLayout(false);
@@ -302,23 +311,23 @@
 
         #endregion
 
-        private GroupBox groupBox34;
+        private Day2eEditor.DarkGroupBox groupBox34;
         private FlowLayoutPanel flowLayoutPanel5;
         private TextBox ItemNameTB;
         private Button CargoChangeItemButton;
         private Panel ItemChanceGB;
-        private CheckBox UseItemchanceCB;
-        private NumericUpDown ItemChanceNUD;
-        private CheckBox checkBox49;
+        private Day2eEditor.DarkCheckBox UseItemchanceCB;
+        private Day2eEditor.DarkNumericUpDown ItemChanceNUD;
+        private Day2eEditor.DarkCheckBox checkBox49;
         private Panel itemQuantGB;
-        private NumericUpDown numericUpDown4;
+        private Day2eEditor.DarkNumericUpDown numericUpDown4;
         private Label label203;
-        private NumericUpDown numericUpDown3;
+        private Day2eEditor.DarkNumericUpDown numericUpDown3;
         private Label label202;
-        private CheckBox isItemEquipCB;
+        private Day2eEditor.DarkCheckBox isItemEquipCB;
         private Panel ItemPresetGB;
-        private GroupBox ItemEquipGB;
-        private ComboBox ItemPresetCB;
+        private Day2eEditor.DarkGroupBox ItemEquipGB;
+        private Day2eEditor.DarkComboBox ItemPresetCB;
         private Button darkButton26;
     }
 }

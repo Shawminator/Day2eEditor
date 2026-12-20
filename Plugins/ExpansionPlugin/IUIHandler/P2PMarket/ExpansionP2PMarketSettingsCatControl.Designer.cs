@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox2 = new GroupBox();
+            groupBox2 = new Day2eEditor.DarkGroupBox();
             IconPathTB = new TextBox();
             label2 = new Label();
             label1 = new Label();
@@ -42,7 +42,6 @@
             groupBox2.Controls.Add(label2);
             groupBox2.Controls.Add(label1);
             groupBox2.Controls.Add(DisplayNameTB);
-            groupBox2.ForeColor = SystemColors.Control;
             groupBox2.Location = new Point(0, 0);
             groupBox2.Margin = new Padding(4, 3, 4, 3);
             groupBox2.Name = "groupBox2";
@@ -53,10 +52,11 @@
             // 
             // IconPathTB
             // 
-            IconPathTB.BackColor = Color.FromArgb(60, 63, 65);
-            IconPathTB.ForeColor = SystemColors.Control;
+            IconPathTB.BackColor = Color.FromArgb(56, 56, 56);
+            IconPathTB.ForeColor = Color.FromArgb(230, 230, 230);
             IconPathTB.Location = new Point(143, 52);
             IconPathTB.Margin = new Padding(4, 3, 4, 3);
+            IconPathTB.BorderStyle = BorderStyle.FixedSingle;
             IconPathTB.Name = "IconPathTB";
             IconPathTB.Size = new Size(363, 23);
             IconPathTB.TabIndex = 307;
@@ -82,10 +82,11 @@
             // 
             // DisplayNameTB
             // 
-            DisplayNameTB.BackColor = Color.FromArgb(60, 63, 65);
-            DisplayNameTB.ForeColor = SystemColors.Control;
+            DisplayNameTB.BackColor = Color.FromArgb(56, 56, 56);
+            DisplayNameTB.ForeColor = Color.FromArgb(230, 230, 230);
             DisplayNameTB.Location = new Point(143, 22);
             DisplayNameTB.Margin = new Padding(4, 3, 4, 3);
+            DisplayNameTB.BorderStyle = BorderStyle.FixedSingle;
             DisplayNameTB.Name = "DisplayNameTB";
             DisplayNameTB.Size = new Size(363, 23);
             DisplayNameTB.TabIndex = 304;
@@ -95,9 +96,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox2);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionP2PMarketSettingsCatControl";
             Size = new Size(519, 90);
             groupBox2.ResumeLayout(false);
@@ -107,7 +108,7 @@
 
         #endregion
 
-        private GroupBox groupBox2;
+        private Day2eEditor.DarkGroupBox groupBox2;
         private TextBox IconPathTB;
         private Label label2;
         private Label label1;

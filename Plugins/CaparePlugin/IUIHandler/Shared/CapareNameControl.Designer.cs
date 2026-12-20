@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
             NameL = new Label();
             NameTB = new TextBox();
             groupBox1.SuspendLayout();
@@ -39,7 +39,6 @@
             //
             groupBox1.Controls.Add(NameL);
             groupBox1.Controls.Add(NameTB);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
@@ -52,20 +51,21 @@
             // NameL
             //
             NameL.AutoSize = true;
-            NameL.ForeColor = Color.FromArgb(220, 220, 220);
+            NameL.ForeColor = Color.FromArgb(230, 230, 230);
             NameL.Location = new Point(11, 25);
             NameL.Margin = new Padding(4, 0, 4, 0);
             NameL.Name = "NameL";
             NameL.Size = new Size(35, 15);
             NameL.TabIndex = 0;
-            NameL.Text = "Name:";
+            NameL.Text = "Name";
             //
             // NameTB
             //
-            NameTB.BackColor = Color.FromArgb(60, 63, 65);
-            NameTB.ForeColor = SystemColors.Control;
+            NameTB.BackColor = Color.FromArgb(56, 56, 56);
+            NameTB.ForeColor = Color.FromArgb(230, 230, 230);
             NameTB.Location = new Point(190, 22);
             NameTB.Margin = new Padding(4, 3, 4, 3);
+            NameTB.BorderStyle = BorderStyle.FixedSingle;
             NameTB.Name = "NameTB";
             NameTB.Size = new Size(230, 23);
             NameTB.TabIndex = 1;
@@ -75,9 +75,9 @@
             //
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "CapareNameControl";
             Size = new Size(435, 63);
             groupBox1.ResumeLayout(false);
@@ -88,7 +88,7 @@
 
         #endregion
 
-        private GroupBox groupBox1;
+        private Day2eEditor.DarkGroupBox groupBox1;
         private Label NameL;
         private TextBox NameTB;
     }

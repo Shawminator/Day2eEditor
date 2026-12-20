@@ -28,13 +28,13 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
             UseAlarmCBL = new Label();
-            UseAlarmCB = new CheckBox();
+            UseAlarmCB = new Day2eEditor.DarkCheckBox();
             AlarmSoundTBL = new Label();
             AlarmSoundTB = new TextBox();
             AlarmMapwideCBL = new Label();
-            AlarmMapwideCB = new CheckBox();
+            AlarmMapwideCB = new Day2eEditor.DarkCheckBox();
             groupBox1.SuspendLayout();
             SuspendLayout();
             //
@@ -46,7 +46,6 @@
             groupBox1.Controls.Add(AlarmSoundTB);
             groupBox1.Controls.Add(AlarmMapwideCBL);
             groupBox1.Controls.Add(AlarmMapwideCB);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
@@ -59,7 +58,7 @@
             // UseAlarmCBL
             //
             UseAlarmCBL.AutoSize = true;
-            UseAlarmCBL.ForeColor = Color.FromArgb(220, 220, 220);
+            UseAlarmCBL.ForeColor = Color.FromArgb(230, 230, 230);
             UseAlarmCBL.Location = new Point(11, 25);
             UseAlarmCBL.Margin = new Padding(4, 0, 4, 0);
             UseAlarmCBL.Name = "UseAlarmCBL";
@@ -74,13 +73,12 @@
             UseAlarmCB.Name = "UseAlarmCB";
             UseAlarmCB.Size = new Size(15, 14);
             UseAlarmCB.TabIndex = 1;
-            UseAlarmCB.UseVisualStyleBackColor = true;
             UseAlarmCB.CheckedChanged += UseAlarmCB_CheckedChanged;
             //
             // AlarmSoundTBL
             //
             AlarmSoundTBL.AutoSize = true;
-            AlarmSoundTBL.ForeColor = Color.FromArgb(220, 220, 220);
+            AlarmSoundTBL.ForeColor = Color.FromArgb(230, 230, 230);
             AlarmSoundTBL.Location = new Point(11, 57);
             AlarmSoundTBL.Margin = new Padding(4, 0, 4, 0);
             AlarmSoundTBL.Name = "AlarmSoundTBL";
@@ -89,9 +87,9 @@
             //
             // AlarmSoundTB
             //
-            AlarmSoundTB.BackColor = Color.FromArgb(60, 63, 65);
+            AlarmSoundTB.BackColor = Color.FromArgb(56, 56, 56);
             AlarmSoundTB.BorderStyle = BorderStyle.FixedSingle;
-            AlarmSoundTB.ForeColor = SystemColors.Control;
+            AlarmSoundTB.ForeColor = Color.FromArgb(230, 230, 230);
             AlarmSoundTB.Location = new Point(190, 54);
             AlarmSoundTB.Margin = new Padding(4, 3, 4, 3);
             AlarmSoundTB.Name = "AlarmSoundTB";
@@ -102,7 +100,7 @@
             // AlarmMapwideCBL
             //
             AlarmMapwideCBL.AutoSize = true;
-            AlarmMapwideCBL.ForeColor = Color.FromArgb(220, 220, 220);
+            AlarmMapwideCBL.ForeColor = Color.FromArgb(230, 230, 230);
             AlarmMapwideCBL.Location = new Point(11, 83);
             AlarmMapwideCBL.Margin = new Padding(4, 0, 4, 0);
             AlarmMapwideCBL.Name = "AlarmMapwideCBL";
@@ -117,16 +115,15 @@
             AlarmMapwideCB.Name = "AlarmMapwideCB";
             AlarmMapwideCB.Size = new Size(15, 14);
             AlarmMapwideCB.TabIndex = 5;
-            AlarmMapwideCB.UseVisualStyleBackColor = true;
             AlarmMapwideCB.CheckedChanged += AlarmMapwideCB_CheckedChanged;
             //
             // CapareKeyCardAlarmControl
             //
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "CapareKeyCardAlarmControl";
             Size = new Size(435, 116);
             groupBox1.ResumeLayout(false);
@@ -136,12 +133,12 @@
 
         #endregion
 
-        private GroupBox groupBox1;
+        private Day2eEditor.DarkGroupBox groupBox1;
         private Label UseAlarmCBL;
-        private CheckBox UseAlarmCB;
+        private Day2eEditor.DarkCheckBox UseAlarmCB;
         private Label AlarmSoundTBL;
         private TextBox AlarmSoundTB;
         private Label AlarmMapwideCBL;
-        private CheckBox AlarmMapwideCB;
+        private Day2eEditor.DarkCheckBox AlarmMapwideCB;
     }
 }

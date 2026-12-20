@@ -29,7 +29,9 @@
         private void InitializeComponent()
         {
             components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ExpansionForm));
+            searchBox = new Panel();
+            searchIcon = new Label();
+            toolTip1 = new ToolTip(components);
             panel1 = new Panel();
             button3 = new Button();
             button2 = new Button();
@@ -39,7 +41,7 @@
             splitContainer1 = new SplitContainer();
             ExpansionTV = new Day2eEditor.MultiSelectTreeView();
             _mapOverlayPanel = new Panel();
-            ShowAllCB = new CheckBox();
+            ShowAllCB = new Day2eEditor.DarkCheckBox();
             button6 = new Button();
             button5 = new Button();
             _mapControl = new Day2eEditor.MapViewerControl();
@@ -359,108 +361,152 @@
             MarketCM.SuspendLayout();
             QuestsCM.SuspendLayout();
             ObjectivesCM.SuspendLayout();
+            searchBox.SuspendLayout();
             SuspendLayout();
             // 
             // panel1
             // 
-            panel1.BackColor = Color.FromArgb(60, 63, 65);
             panel1.Controls.Add(button3);
             panel1.Controls.Add(button2);
-            panel1.Controls.Add(txtSearch);
+            panel1.Controls.Add(searchBox);
             panel1.Controls.Add(OpenFolderButton);
             panel1.Controls.Add(SaveButton);
             panel1.Dock = DockStyle.Top;
             panel1.Location = new Point(0, 0);
             panel1.Name = "panel1";
-            panel1.Size = new Size(1192, 31);
+            panel1.BackColor = Color.FromArgb(32, 32, 32);
+            panel1.Size = new Size(1192, 42);
             panel1.TabIndex = 6;
             // 
             // button3
             // 
             button3.FlatStyle = FlatStyle.Flat;
-            button3.Location = new Point(332, 4);
+            button3.Location = new Point(348, 7);
+            button3.BackColor = Color.FromArgb(56, 56, 56);
+            button3.FlatAppearance.BorderSize = 0;
+            button3.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            button3.ForeColor = Color.FromArgb(230, 230, 230);
             button3.Name = "button3";
-            button3.Size = new Size(56, 23);
+            button3.Size = new Size(56, 28);
             button3.TabIndex = 9;
             button3.Text = "Next";
-            button3.UseVisualStyleBackColor = true;
+            button3.UseVisualStyleBackColor = false;
             button3.Click += button3_Click;
             // 
             // button2
             // 
             button2.FlatStyle = FlatStyle.Flat;
-            button2.Location = new Point(284, 4);
+            button2.Location = new Point(288, 7);
+            button2.BackColor = Color.FromArgb(56, 56, 56);
+            button2.FlatAppearance.BorderSize = 0;
+            button2.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            button2.ForeColor = Color.FromArgb(230, 230, 230);
             button2.Name = "button2";
-            button2.Size = new Size(42, 23);
+            button2.Size = new Size(56, 28);
             button2.TabIndex = 8;
             button2.Text = "Find";
-            button2.UseVisualStyleBackColor = true;
+            button2.UseVisualStyleBackColor = false;
             button2.Click += button2_Click;
+            // 
+            // searchBox
+            // 
+            searchBox.BackColor = Color.FromArgb(56, 56, 56);
+            searchBox.Controls.Add(searchIcon);
+            searchBox.Controls.Add(txtSearch);
+            searchBox.Location = new Point(84, 7);
+            searchBox.Name = "searchBox";
+            searchBox.Size = new Size(198, 28);
+            searchBox.TabIndex = 4;
+            // 
+            // searchIcon
+            // 
+            searchIcon.AutoSize = true;
+            searchIcon.Font = new Font("Segoe MDL2 Assets", 9F);
+            searchIcon.ForeColor = Color.FromArgb(160, 160, 160);
+            searchIcon.Location = new Point(6, 7);
+            searchIcon.Name = "searchIcon";
+            searchIcon.Size = new Size(16, 16);
+            searchIcon.TabIndex = 0;
+            searchIcon.Text = "";
             // 
             // txtSearch
             // 
-            txtSearch.BackColor = Color.FromArgb(60, 63, 65);
-            txtSearch.ForeColor = SystemColors.Control;
-            txtSearch.Location = new Point(105, 4);
+            txtSearch.BackColor = Color.FromArgb(56, 56, 56);
+            txtSearch.ForeColor = Color.FromArgb(230, 230, 230);
+            txtSearch.Location = new Point(28, 6);
+            txtSearch.BorderStyle = BorderStyle.None;
             txtSearch.Name = "txtSearch";
             txtSearch.KeyDown += txtSearch_KeyDown;
-            txtSearch.Size = new Size(173, 23);
+            txtSearch.Size = new Size(164, 16);
             txtSearch.TabIndex = 7;
             // 
             // OpenFolderButton
             // 
-            OpenFolderButton.BackgroundImage = (Image)resources.GetObject("OpenFolderButton.BackgroundImage");
-            OpenFolderButton.BackgroundImageLayout = ImageLayout.Stretch;
             OpenFolderButton.FlatStyle = FlatStyle.Flat;
-            OpenFolderButton.Location = new Point(58, 3);
+            OpenFolderButton.Location = new Point(46, 7);
+            OpenFolderButton.BackColor = Color.FromArgb(56, 56, 56);
+            OpenFolderButton.FlatAppearance.BorderSize = 0;
+            OpenFolderButton.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            OpenFolderButton.ForeColor = Color.FromArgb(230, 230, 230);
             OpenFolderButton.Name = "OpenFolderButton";
-            OpenFolderButton.Size = new Size(40, 25);
+            OpenFolderButton.Text = "";
+            toolTip1.SetToolTip(OpenFolderButton, "Open the folder");
+            OpenFolderButton.Font = new Font("Segoe MDL2 Assets", 11F);
+            OpenFolderButton.Size = new Size(32, 28);
             OpenFolderButton.TabIndex = 1;
-            OpenFolderButton.TextImageRelation = TextImageRelation.ImageAboveText;
-            OpenFolderButton.UseVisualStyleBackColor = true;
+            OpenFolderButton.UseVisualStyleBackColor = false;
             OpenFolderButton.Click += OpenFolderButton_Click;
             // 
             // SaveButton
             // 
-            SaveButton.BackgroundImage = (Image)resources.GetObject("SaveButton.BackgroundImage");
-            SaveButton.BackgroundImageLayout = ImageLayout.Stretch;
             SaveButton.FlatStyle = FlatStyle.Flat;
-            SaveButton.Location = new Point(12, 3);
+            SaveButton.Location = new Point(8, 7);
+            SaveButton.BackColor = Color.FromArgb(56, 56, 56);
+            SaveButton.FlatAppearance.BorderSize = 0;
+            SaveButton.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            SaveButton.ForeColor = Color.FromArgb(230, 230, 230);
             SaveButton.Name = "SaveButton";
-            SaveButton.Size = new Size(40, 25);
+            SaveButton.Text = "";
+            toolTip1.SetToolTip(SaveButton, "Save");
+            SaveButton.Font = new Font("Segoe MDL2 Assets", 11F);
+            SaveButton.Size = new Size(32, 28);
             SaveButton.TabIndex = 0;
-            SaveButton.TextImageRelation = TextImageRelation.ImageAboveText;
-            SaveButton.UseVisualStyleBackColor = true;
+            SaveButton.UseVisualStyleBackColor = false;
             SaveButton.Click += SaveButton_Click;
             // 
             // splitContainer1
             // 
             splitContainer1.Dock = DockStyle.Fill;
-            splitContainer1.Location = new Point(0, 31);
+            splitContainer1.Location = new Point(0, 42);
             splitContainer1.Name = "splitContainer1";
+            splitContainer1.BackColor = Color.FromArgb(32, 32, 32);
             // 
             // splitContainer1.Panel1
             // 
             splitContainer1.Panel1.Controls.Add(ExpansionTV);
+            splitContainer1.Panel1.Padding = new Padding(6, 6, 0, 6);
+            splitContainer1.Panel1.BackColor = Color.FromArgb(43, 43, 43);
             // 
             // splitContainer1.Panel2
             // 
             splitContainer1.Panel2.Controls.Add(_mapOverlayPanel);
             splitContainer1.Panel2.Controls.Add(_mapControl);
+            splitContainer1.Panel2.BackColor = Color.FromArgb(32, 32, 32);
             splitContainer1.Size = new Size(1192, 657);
             splitContainer1.SplitterDistance = 394;
-            splitContainer1.SplitterWidth = 10;
+            splitContainer1.SplitterWidth = 6;
             splitContainer1.TabIndex = 5;
             // 
             // ExpansionTV
             // 
-            ExpansionTV.BackColor = Color.FromArgb(60, 63, 65);
+            ExpansionTV.BackColor = Color.FromArgb(43, 43, 43);
             ExpansionTV.CollapseSelectedNodeOnly = true;
             ExpansionTV.Dock = DockStyle.Fill;
-            ExpansionTV.ForeColor = SystemColors.Control;
+            ExpansionTV.ForeColor = Color.FromArgb(230, 230, 230);
             ExpansionTV.HideSelection = false;
-            ExpansionTV.LineColor = Color.FromArgb(240, 240, 240);
+            ExpansionTV.LineColor = Color.FromArgb(110, 110, 110);
             ExpansionTV.Location = new Point(0, 0);
+            ExpansionTV.BorderStyle = BorderStyle.None;
             ExpansionTV.Name = "ExpansionTV";
             ExpansionTV.Size = new Size(394, 657);
             ExpansionTV.TabIndex = 0;
@@ -488,7 +534,6 @@
             ShowAllCB.Size = new Size(72, 19);
             ShowAllCB.TabIndex = 10;
             ShowAllCB.Text = "Show All";
-            ShowAllCB.UseVisualStyleBackColor = true;
             ShowAllCB.Visible = false;
             ShowAllCB.CheckedChanged += ShowAllCB_CheckedChanged;
             // 
@@ -496,22 +541,30 @@
             // 
             button6.FlatStyle = FlatStyle.Flat;
             button6.Location = new Point(134, 27);
+            button6.BackColor = Color.FromArgb(56, 56, 56);
+            button6.FlatAppearance.BorderSize = 0;
+            button6.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            button6.ForeColor = Color.FromArgb(230, 230, 230);
             button6.Name = "button6";
             button6.Size = new Size(125, 23);
             button6.TabIndex = 9;
             button6.Text = "Remove";
-            button6.UseVisualStyleBackColor = true;
+            button6.UseVisualStyleBackColor = false;
             button6.Click += button6_Click;
             // 
             // button5
             // 
             button5.FlatStyle = FlatStyle.Flat;
             button5.Location = new Point(3, 27);
+            button5.BackColor = Color.FromArgb(76, 194, 255);
+            button5.FlatAppearance.BorderSize = 0;
+            button5.FlatAppearance.MouseOverBackColor = Color.FromArgb(110, 207, 255);
+            button5.ForeColor = Color.Black;
             button5.Name = "button5";
             button5.Size = new Size(125, 23);
             button5.TabIndex = 8;
             button5.Text = "New Vec3";
-            button5.UseVisualStyleBackColor = true;
+            button5.UseVisualStyleBackColor = false;
             button5.Click += button5_Click;
             // 
             // _mapControl
@@ -533,7 +586,7 @@
             // 
             // addNewAirdropContainerToolStripMenuItem
             // 
-            addNewAirdropContainerToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewAirdropContainerToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewAirdropContainerToolStripMenuItem.Name = "addNewAirdropContainerToolStripMenuItem";
             addNewAirdropContainerToolStripMenuItem.Size = new Size(281, 22);
             addNewAirdropContainerToolStripMenuItem.Text = "Add New Airdrop Container";
@@ -541,7 +594,7 @@
             // 
             // removeAirdropContainerToolStripMenuItem
             // 
-            removeAirdropContainerToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeAirdropContainerToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeAirdropContainerToolStripMenuItem.Name = "removeAirdropContainerToolStripMenuItem";
             removeAirdropContainerToolStripMenuItem.Size = new Size(281, 22);
             removeAirdropContainerToolStripMenuItem.Text = "Remove Airdrop Container";
@@ -549,7 +602,7 @@
             // 
             // addAIAdminToolStripMenuItem
             // 
-            addAIAdminToolStripMenuItem.ForeColor = SystemColors.Control;
+            addAIAdminToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addAIAdminToolStripMenuItem.Name = "addAIAdminToolStripMenuItem";
             addAIAdminToolStripMenuItem.Size = new Size(281, 22);
             addAIAdminToolStripMenuItem.Text = "Add AI Admin";
@@ -557,7 +610,7 @@
             // 
             // addAIPreventClimbToolStripMenuItem
             // 
-            addAIPreventClimbToolStripMenuItem.ForeColor = SystemColors.Control;
+            addAIPreventClimbToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addAIPreventClimbToolStripMenuItem.Name = "addAIPreventClimbToolStripMenuItem";
             addAIPreventClimbToolStripMenuItem.Size = new Size(281, 22);
             addAIPreventClimbToolStripMenuItem.Text = "Add AI Prevent Climb";
@@ -565,7 +618,7 @@
             // 
             // addAIPlayerFactionToolStripMenuItem
             // 
-            addAIPlayerFactionToolStripMenuItem.ForeColor = SystemColors.Control;
+            addAIPlayerFactionToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addAIPlayerFactionToolStripMenuItem.Name = "addAIPlayerFactionToolStripMenuItem";
             addAIPlayerFactionToolStripMenuItem.Size = new Size(281, 22);
             addAIPlayerFactionToolStripMenuItem.Text = "Add AI Player Faction";
@@ -573,7 +626,7 @@
             // 
             // removeAIAdminToolStripMenuItem
             // 
-            removeAIAdminToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeAIAdminToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeAIAdminToolStripMenuItem.Name = "removeAIAdminToolStripMenuItem";
             removeAIAdminToolStripMenuItem.Size = new Size(281, 22);
             removeAIAdminToolStripMenuItem.Text = "Remove AI Admin";
@@ -581,7 +634,7 @@
             // 
             // removeAIPreventClimbToolStripMenuItem
             // 
-            removeAIPreventClimbToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeAIPreventClimbToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeAIPreventClimbToolStripMenuItem.Name = "removeAIPreventClimbToolStripMenuItem";
             removeAIPreventClimbToolStripMenuItem.Size = new Size(281, 22);
             removeAIPreventClimbToolStripMenuItem.Text = "Remove AI Prevent Climb";
@@ -589,7 +642,7 @@
             // 
             // removeAIPlayerFactionToolStripMenuItem
             // 
-            removeAIPlayerFactionToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeAIPlayerFactionToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeAIPlayerFactionToolStripMenuItem.Name = "removeAIPlayerFactionToolStripMenuItem";
             removeAIPlayerFactionToolStripMenuItem.Size = new Size(281, 22);
             removeAIPlayerFactionToolStripMenuItem.Text = "Remove AI Player Faction";
@@ -597,7 +650,7 @@
             // 
             // addNewDeployableOutsideTerritoryToolStripMenuItem
             // 
-            addNewDeployableOutsideTerritoryToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewDeployableOutsideTerritoryToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewDeployableOutsideTerritoryToolStripMenuItem.Name = "addNewDeployableOutsideTerritoryToolStripMenuItem";
             addNewDeployableOutsideTerritoryToolStripMenuItem.Size = new Size(281, 22);
             addNewDeployableOutsideTerritoryToolStripMenuItem.Text = "Add New Deployable Outside Territory";
@@ -605,7 +658,7 @@
             // 
             // removeDeployableOutsideTerritoryToolStripMenuItem
             // 
-            removeDeployableOutsideTerritoryToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeDeployableOutsideTerritoryToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeDeployableOutsideTerritoryToolStripMenuItem.Name = "removeDeployableOutsideTerritoryToolStripMenuItem";
             removeDeployableOutsideTerritoryToolStripMenuItem.Size = new Size(281, 22);
             removeDeployableOutsideTerritoryToolStripMenuItem.Text = "Remove Deployable Outside Territory";
@@ -613,7 +666,7 @@
             // 
             // addNewDeployableInsideEnemyTerritoryToolStripMenuItem
             // 
-            addNewDeployableInsideEnemyTerritoryToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewDeployableInsideEnemyTerritoryToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewDeployableInsideEnemyTerritoryToolStripMenuItem.Name = "addNewDeployableInsideEnemyTerritoryToolStripMenuItem";
             addNewDeployableInsideEnemyTerritoryToolStripMenuItem.Size = new Size(281, 22);
             addNewDeployableInsideEnemyTerritoryToolStripMenuItem.Text = "Add New Deployable Inside Enemy Territory";
@@ -621,7 +674,7 @@
             // 
             // removeDeployableInsideEnemyTerritoryToolStripMenuItem
             // 
-            removeDeployableInsideEnemyTerritoryToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeDeployableInsideEnemyTerritoryToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeDeployableInsideEnemyTerritoryToolStripMenuItem.Name = "removeDeployableInsideEnemyTerritoryToolStripMenuItem";
             removeDeployableInsideEnemyTerritoryToolStripMenuItem.Size = new Size(281, 22);
             removeDeployableInsideEnemyTerritoryToolStripMenuItem.Text = "Remove Deployable Inside Enemy Territory";
@@ -629,7 +682,7 @@
             // 
             // addNewVirtualStorageExcludedContainerToolStripMenuItem
             // 
-            addNewVirtualStorageExcludedContainerToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewVirtualStorageExcludedContainerToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewVirtualStorageExcludedContainerToolStripMenuItem.Name = "addNewVirtualStorageExcludedContainerToolStripMenuItem";
             addNewVirtualStorageExcludedContainerToolStripMenuItem.Size = new Size(281, 22);
             addNewVirtualStorageExcludedContainerToolStripMenuItem.Text = "Add new Virtual Storage Excluded Container";
@@ -637,7 +690,7 @@
             // 
             // removeVirtualStorageExcludedContainerToolStripMenuItem
             // 
-            removeVirtualStorageExcludedContainerToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeVirtualStorageExcludedContainerToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeVirtualStorageExcludedContainerToolStripMenuItem.Name = "removeVirtualStorageExcludedContainerToolStripMenuItem";
             removeVirtualStorageExcludedContainerToolStripMenuItem.Size = new Size(281, 22);
             removeVirtualStorageExcludedContainerToolStripMenuItem.Text = "Remove Virtual Storage Excluded Container";
@@ -645,7 +698,7 @@
             // 
             // addNewNoBuildZoneToolStripMenuItem
             // 
-            addNewNoBuildZoneToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewNoBuildZoneToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewNoBuildZoneToolStripMenuItem.Name = "addNewNoBuildZoneToolStripMenuItem";
             addNewNoBuildZoneToolStripMenuItem.Size = new Size(281, 22);
             addNewNoBuildZoneToolStripMenuItem.Text = "Add New Build Zone";
@@ -653,7 +706,7 @@
             // 
             // RemoveNoBuildZoneToolStripMenuItem
             // 
-            RemoveNoBuildZoneToolStripMenuItem.ForeColor = SystemColors.Control;
+            RemoveNoBuildZoneToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             RemoveNoBuildZoneToolStripMenuItem.Name = "RemoveNoBuildZoneToolStripMenuItem";
             RemoveNoBuildZoneToolStripMenuItem.Size = new Size(281, 22);
             RemoveNoBuildZoneToolStripMenuItem.Text = "Remove Build Zone";
@@ -661,7 +714,7 @@
             // 
             // addBuildZoneItemToolStripMenuItem
             // 
-            addBuildZoneItemToolStripMenuItem.ForeColor = SystemColors.Control;
+            addBuildZoneItemToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addBuildZoneItemToolStripMenuItem.Name = "addBuildZoneItemToolStripMenuItem";
             addBuildZoneItemToolStripMenuItem.Size = new Size(281, 22);
             addBuildZoneItemToolStripMenuItem.Text = "Add Build Zone Item";
@@ -669,7 +722,7 @@
             // 
             // removeBuildZoneItemToolStripMenuItem
             // 
-            removeBuildZoneItemToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeBuildZoneItemToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeBuildZoneItemToolStripMenuItem.Name = "removeBuildZoneItemToolStripMenuItem";
             removeBuildZoneItemToolStripMenuItem.Size = new Size(281, 22);
             removeBuildZoneItemToolStripMenuItem.Text = "Remove Build Zone Item";
@@ -677,7 +730,7 @@
             // 
             // addNewDescriptionCategoryToolStripMenuItem
             // 
-            addNewDescriptionCategoryToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewDescriptionCategoryToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewDescriptionCategoryToolStripMenuItem.Name = "addNewDescriptionCategoryToolStripMenuItem";
             addNewDescriptionCategoryToolStripMenuItem.Size = new Size(281, 22);
             addNewDescriptionCategoryToolStripMenuItem.Text = "Add New Description Category";
@@ -685,7 +738,7 @@
             // 
             // removeDescriptionCategoryToolStripMenuItem
             // 
-            removeDescriptionCategoryToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeDescriptionCategoryToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeDescriptionCategoryToolStripMenuItem.Name = "removeDescriptionCategoryToolStripMenuItem";
             removeDescriptionCategoryToolStripMenuItem.Size = new Size(281, 22);
             removeDescriptionCategoryToolStripMenuItem.Text = "Remove DescriptionCategory";
@@ -693,7 +746,7 @@
             // 
             // addNewLinkToolStripMenuItem
             // 
-            addNewLinkToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewLinkToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewLinkToolStripMenuItem.Name = "addNewLinkToolStripMenuItem";
             addNewLinkToolStripMenuItem.Size = new Size(281, 22);
             addNewLinkToolStripMenuItem.Text = "Add New Link";
@@ -701,7 +754,7 @@
             // 
             // removeLinkToolStripMenuItem
             // 
-            removeLinkToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeLinkToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeLinkToolStripMenuItem.Name = "removeLinkToolStripMenuItem";
             removeLinkToolStripMenuItem.Size = new Size(281, 22);
             removeLinkToolStripMenuItem.Text = "Remove Link";
@@ -709,7 +762,7 @@
             // 
             // addNewCraftingCategoryToolStripMenuItem
             // 
-            addNewCraftingCategoryToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewCraftingCategoryToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewCraftingCategoryToolStripMenuItem.Name = "addNewCraftingCategoryToolStripMenuItem";
             addNewCraftingCategoryToolStripMenuItem.Size = new Size(281, 22);
             addNewCraftingCategoryToolStripMenuItem.Text = "Add New Crafting Category";
@@ -717,7 +770,7 @@
             // 
             // removeCraftingCategoryToolStripMenuItem
             // 
-            removeCraftingCategoryToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeCraftingCategoryToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeCraftingCategoryToolStripMenuItem.Name = "removeCraftingCategoryToolStripMenuItem";
             removeCraftingCategoryToolStripMenuItem.Size = new Size(281, 22);
             removeCraftingCategoryToolStripMenuItem.Text = "Remove Crafting Category";
@@ -725,7 +778,7 @@
             // 
             // addNewRuleCategoryToolStripMenuItem
             // 
-            addNewRuleCategoryToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewRuleCategoryToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewRuleCategoryToolStripMenuItem.Name = "addNewRuleCategoryToolStripMenuItem";
             addNewRuleCategoryToolStripMenuItem.Size = new Size(281, 22);
             addNewRuleCategoryToolStripMenuItem.Text = "Add New Rule Category";
@@ -733,7 +786,7 @@
             // 
             // addNewSettingCategoryToolStripMenuItem
             // 
-            addNewSettingCategoryToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewSettingCategoryToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewSettingCategoryToolStripMenuItem.Name = "addNewSettingCategoryToolStripMenuItem";
             addNewSettingCategoryToolStripMenuItem.Size = new Size(281, 22);
             addNewSettingCategoryToolStripMenuItem.Text = "Add New Setting Category";
@@ -741,7 +794,7 @@
             // 
             // removeRuleCategoryToolStripMenuItem
             // 
-            removeRuleCategoryToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeRuleCategoryToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeRuleCategoryToolStripMenuItem.Name = "removeRuleCategoryToolStripMenuItem";
             removeRuleCategoryToolStripMenuItem.Size = new Size(281, 22);
             removeRuleCategoryToolStripMenuItem.Text = "Remove Rule Category";
@@ -749,7 +802,7 @@
             // 
             // removeSettingCategoryToolStripMenuItem
             // 
-            removeSettingCategoryToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeSettingCategoryToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeSettingCategoryToolStripMenuItem.Name = "removeSettingCategoryToolStripMenuItem";
             removeSettingCategoryToolStripMenuItem.Size = new Size(281, 22);
             removeSettingCategoryToolStripMenuItem.Text = "Remove Setting Category";
@@ -757,7 +810,7 @@
             // 
             // addNewRuleParagraphToolStripMenuItem
             // 
-            addNewRuleParagraphToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewRuleParagraphToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewRuleParagraphToolStripMenuItem.Name = "addNewRuleParagraphToolStripMenuItem";
             addNewRuleParagraphToolStripMenuItem.Size = new Size(281, 22);
             addNewRuleParagraphToolStripMenuItem.Text = "Add New Rule Paragraph";
@@ -765,7 +818,7 @@
             // 
             // addNewBookSettingToolStripMenuItem
             // 
-            addNewBookSettingToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewBookSettingToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewBookSettingToolStripMenuItem.Name = "addNewBookSettingToolStripMenuItem";
             addNewBookSettingToolStripMenuItem.Size = new Size(281, 22);
             addNewBookSettingToolStripMenuItem.Text = "Add New Setting";
@@ -773,7 +826,7 @@
             // 
             // removeRuleParagrapghToolStripMenuItem
             // 
-            removeRuleParagrapghToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeRuleParagrapghToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeRuleParagrapghToolStripMenuItem.Name = "removeRuleParagrapghToolStripMenuItem";
             removeRuleParagrapghToolStripMenuItem.Size = new Size(281, 22);
             removeRuleParagrapghToolStripMenuItem.Text = "Remove Rule Paragrapgh";
@@ -781,7 +834,7 @@
             // 
             // removeBookSettingToolStripMenuItem
             // 
-            removeBookSettingToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeBookSettingToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeBookSettingToolStripMenuItem.Name = "removeBookSettingToolStripMenuItem";
             removeBookSettingToolStripMenuItem.Size = new Size(281, 22);
             removeBookSettingToolStripMenuItem.Text = "Remove Setting";
@@ -797,7 +850,7 @@
             // 
             // AddNewAttachmentItemToolStripMenuItem
             // 
-            AddNewAttachmentItemToolStripMenuItem.ForeColor = SystemColors.Control;
+            AddNewAttachmentItemToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             AddNewAttachmentItemToolStripMenuItem.Name = "AddNewAttachmentItemToolStripMenuItem";
             AddNewAttachmentItemToolStripMenuItem.Size = new Size(191, 22);
             AddNewAttachmentItemToolStripMenuItem.Text = "Add New Attachment Item";
@@ -805,7 +858,7 @@
             // 
             // RemoveAttachemtItemToolStripMenuItem
             // 
-            RemoveAttachemtItemToolStripMenuItem.ForeColor = SystemColors.Control;
+            RemoveAttachemtItemToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             RemoveAttachemtItemToolStripMenuItem.Name = "RemoveAttachemtItemToolStripMenuItem";
             RemoveAttachemtItemToolStripMenuItem.Size = new Size(191, 22);
             RemoveAttachemtItemToolStripMenuItem.Text = "Remove Attachemt Item";
@@ -813,7 +866,7 @@
             // 
             // addNewItemToolStripMenuItem
             // 
-            addNewItemToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewItemToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewItemToolStripMenuItem.Name = "addNewItemToolStripMenuItem";
             addNewItemToolStripMenuItem.Size = new Size(191, 22);
             addNewItemToolStripMenuItem.Text = "Add New Item";
@@ -821,7 +874,7 @@
             // 
             // AddNewCargoItemToolStripMenuItem
             // 
-            AddNewCargoItemToolStripMenuItem.ForeColor = SystemColors.Control;
+            AddNewCargoItemToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             AddNewCargoItemToolStripMenuItem.Name = "AddNewCargoItemToolStripMenuItem";
             AddNewCargoItemToolStripMenuItem.Size = new Size(191, 22);
             AddNewCargoItemToolStripMenuItem.Text = "Add New Cargo Item";
@@ -829,7 +882,7 @@
             // 
             // addNewSetToolStripMenuItem
             // 
-            addNewSetToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewSetToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewSetToolStripMenuItem.Name = "addNewSetToolStripMenuItem";
             addNewSetToolStripMenuItem.Size = new Size(191, 22);
             addNewSetToolStripMenuItem.Text = "Add New Set";
@@ -837,7 +890,7 @@
             // 
             // addNewLoadoutFileToolStripMenuItem
             // 
-            addNewLoadoutFileToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewLoadoutFileToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewLoadoutFileToolStripMenuItem.Name = "addNewLoadoutFileToolStripMenuItem";
             addNewLoadoutFileToolStripMenuItem.Size = new Size(191, 22);
             addNewLoadoutFileToolStripMenuItem.Text = "Add New Loadout File";
@@ -845,7 +898,7 @@
             // 
             // addNewLootDropFileToolStripMenuItem
             // 
-            addNewLootDropFileToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewLootDropFileToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewLootDropFileToolStripMenuItem.Name = "addNewLootDropFileToolStripMenuItem";
             addNewLootDropFileToolStripMenuItem.Size = new Size(191, 22);
             addNewLootDropFileToolStripMenuItem.Text = "Add New LootDrop file";
@@ -853,7 +906,7 @@
             // 
             // RemoveItemToolStripMenuItem
             // 
-            RemoveItemToolStripMenuItem.ForeColor = SystemColors.Control;
+            RemoveItemToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             RemoveItemToolStripMenuItem.Name = "RemoveItemToolStripMenuItem";
             RemoveItemToolStripMenuItem.Size = new Size(191, 22);
             RemoveItemToolStripMenuItem.Text = "Remove";
@@ -862,7 +915,7 @@
             // createFromTemplateToolStripMenuItem
             // 
             createFromTemplateToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { civilianToolStripMenuItem, publicservicesToolStripMenuItem, militaryToolStripMenuItem, specialToolStripMenuItem });
-            createFromTemplateToolStripMenuItem.ForeColor = SystemColors.Control;
+            createFromTemplateToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             createFromTemplateToolStripMenuItem.Name = "createFromTemplateToolStripMenuItem";
             createFromTemplateToolStripMenuItem.Size = new Size(191, 22);
             createFromTemplateToolStripMenuItem.Text = "Create From Template";
@@ -870,17 +923,15 @@
             // 
             // civilianToolStripMenuItem
             // 
-            civilianToolStripMenuItem.BackColor = Color.FromArgb(60, 63, 65);
             civilianToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { bikerToolStripMenuItem, civilianToolStripMenuItem1, farmerToolStripMenuItem, fisherManToolStripMenuItem, freshieToolStripMenuItem, hunterToolStripMenuItem, lumberjackToolStripMenuItem });
-            civilianToolStripMenuItem.ForeColor = SystemColors.Control;
+            civilianToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             civilianToolStripMenuItem.Name = "civilianToolStripMenuItem";
             civilianToolStripMenuItem.Size = new Size(154, 22);
             civilianToolStripMenuItem.Text = "Civilian";
             // 
             // bikerToolStripMenuItem
             // 
-            bikerToolStripMenuItem.BackColor = Color.FromArgb(60, 63, 65);
-            bikerToolStripMenuItem.ForeColor = SystemColors.Control;
+            bikerToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             bikerToolStripMenuItem.Name = "bikerToolStripMenuItem";
             bikerToolStripMenuItem.Size = new Size(136, 22);
             bikerToolStripMenuItem.Text = "Biker";
@@ -888,8 +939,7 @@
             // 
             // civilianToolStripMenuItem1
             // 
-            civilianToolStripMenuItem1.BackColor = Color.FromArgb(60, 63, 65);
-            civilianToolStripMenuItem1.ForeColor = SystemColors.Control;
+            civilianToolStripMenuItem1.ForeColor = Color.FromArgb(230, 230, 230);
             civilianToolStripMenuItem1.Name = "civilianToolStripMenuItem1";
             civilianToolStripMenuItem1.Size = new Size(136, 22);
             civilianToolStripMenuItem1.Text = "Civilian";
@@ -897,8 +947,7 @@
             // 
             // farmerToolStripMenuItem
             // 
-            farmerToolStripMenuItem.BackColor = Color.FromArgb(60, 63, 65);
-            farmerToolStripMenuItem.ForeColor = SystemColors.Control;
+            farmerToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             farmerToolStripMenuItem.Name = "farmerToolStripMenuItem";
             farmerToolStripMenuItem.Size = new Size(136, 22);
             farmerToolStripMenuItem.Text = "Farmer";
@@ -906,8 +955,7 @@
             // 
             // fisherManToolStripMenuItem
             // 
-            fisherManToolStripMenuItem.BackColor = Color.FromArgb(60, 63, 65);
-            fisherManToolStripMenuItem.ForeColor = SystemColors.Control;
+            fisherManToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             fisherManToolStripMenuItem.Name = "fisherManToolStripMenuItem";
             fisherManToolStripMenuItem.Size = new Size(136, 22);
             fisherManToolStripMenuItem.Text = "Fisherman";
@@ -915,8 +963,7 @@
             // 
             // freshieToolStripMenuItem
             // 
-            freshieToolStripMenuItem.BackColor = Color.FromArgb(60, 63, 65);
-            freshieToolStripMenuItem.ForeColor = SystemColors.Control;
+            freshieToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             freshieToolStripMenuItem.Name = "freshieToolStripMenuItem";
             freshieToolStripMenuItem.Size = new Size(136, 22);
             freshieToolStripMenuItem.Text = "Freshie";
@@ -924,8 +971,7 @@
             // 
             // hunterToolStripMenuItem
             // 
-            hunterToolStripMenuItem.BackColor = Color.FromArgb(60, 63, 65);
-            hunterToolStripMenuItem.ForeColor = SystemColors.Control;
+            hunterToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             hunterToolStripMenuItem.Name = "hunterToolStripMenuItem";
             hunterToolStripMenuItem.Size = new Size(136, 22);
             hunterToolStripMenuItem.Text = "Hunter";
@@ -933,8 +979,7 @@
             // 
             // lumberjackToolStripMenuItem
             // 
-            lumberjackToolStripMenuItem.BackColor = Color.FromArgb(60, 63, 65);
-            lumberjackToolStripMenuItem.ForeColor = SystemColors.Control;
+            lumberjackToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             lumberjackToolStripMenuItem.Name = "lumberjackToolStripMenuItem";
             lumberjackToolStripMenuItem.Size = new Size(136, 22);
             lumberjackToolStripMenuItem.Text = "Lumberjack";
@@ -942,17 +987,15 @@
             // 
             // publicservicesToolStripMenuItem
             // 
-            publicservicesToolStripMenuItem.BackColor = Color.FromArgb(60, 63, 65);
             publicservicesToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { constructionworkerToolStripMenuItem, firefighterToolStripMenuItem, mechanicToolStripMenuItem, medicToolStripMenuItem, nbcToolStripMenuItem, nurseToolStripMenuItem, paramedicToolStripMenuItem, policeToolStripMenuItem });
-            publicservicesToolStripMenuItem.ForeColor = SystemColors.Control;
+            publicservicesToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             publicservicesToolStripMenuItem.Name = "publicservicesToolStripMenuItem";
             publicservicesToolStripMenuItem.Size = new Size(154, 22);
             publicservicesToolStripMenuItem.Text = "Public_Services";
             // 
             // constructionworkerToolStripMenuItem
             // 
-            constructionworkerToolStripMenuItem.BackColor = Color.FromArgb(60, 63, 65);
-            constructionworkerToolStripMenuItem.ForeColor = SystemColors.Control;
+            constructionworkerToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             constructionworkerToolStripMenuItem.Name = "constructionworkerToolStripMenuItem";
             constructionworkerToolStripMenuItem.Size = new Size(186, 22);
             constructionworkerToolStripMenuItem.Text = "Construction-Worker";
@@ -960,8 +1003,7 @@
             // 
             // firefighterToolStripMenuItem
             // 
-            firefighterToolStripMenuItem.BackColor = Color.FromArgb(60, 63, 65);
-            firefighterToolStripMenuItem.ForeColor = SystemColors.Control;
+            firefighterToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             firefighterToolStripMenuItem.Name = "firefighterToolStripMenuItem";
             firefighterToolStripMenuItem.Size = new Size(186, 22);
             firefighterToolStripMenuItem.Text = "Firefighter";
@@ -969,8 +1011,7 @@
             // 
             // mechanicToolStripMenuItem
             // 
-            mechanicToolStripMenuItem.BackColor = Color.FromArgb(60, 63, 65);
-            mechanicToolStripMenuItem.ForeColor = SystemColors.Control;
+            mechanicToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             mechanicToolStripMenuItem.Name = "mechanicToolStripMenuItem";
             mechanicToolStripMenuItem.Size = new Size(186, 22);
             mechanicToolStripMenuItem.Text = "Mechanic";
@@ -978,8 +1019,7 @@
             // 
             // medicToolStripMenuItem
             // 
-            medicToolStripMenuItem.BackColor = Color.FromArgb(60, 63, 65);
-            medicToolStripMenuItem.ForeColor = SystemColors.Control;
+            medicToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             medicToolStripMenuItem.Name = "medicToolStripMenuItem";
             medicToolStripMenuItem.Size = new Size(186, 22);
             medicToolStripMenuItem.Text = "Medic";
@@ -987,8 +1027,7 @@
             // 
             // nbcToolStripMenuItem
             // 
-            nbcToolStripMenuItem.BackColor = Color.FromArgb(60, 63, 65);
-            nbcToolStripMenuItem.ForeColor = SystemColors.Control;
+            nbcToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             nbcToolStripMenuItem.Name = "nbcToolStripMenuItem";
             nbcToolStripMenuItem.Size = new Size(186, 22);
             nbcToolStripMenuItem.Text = "NBC";
@@ -996,8 +1035,7 @@
             // 
             // nurseToolStripMenuItem
             // 
-            nurseToolStripMenuItem.BackColor = Color.FromArgb(60, 63, 65);
-            nurseToolStripMenuItem.ForeColor = SystemColors.Control;
+            nurseToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             nurseToolStripMenuItem.Name = "nurseToolStripMenuItem";
             nurseToolStripMenuItem.Size = new Size(186, 22);
             nurseToolStripMenuItem.Text = "Nurse";
@@ -1005,8 +1043,7 @@
             // 
             // paramedicToolStripMenuItem
             // 
-            paramedicToolStripMenuItem.BackColor = Color.FromArgb(60, 63, 65);
-            paramedicToolStripMenuItem.ForeColor = SystemColors.Control;
+            paramedicToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             paramedicToolStripMenuItem.Name = "paramedicToolStripMenuItem";
             paramedicToolStripMenuItem.Size = new Size(186, 22);
             paramedicToolStripMenuItem.Text = "Paramedic";
@@ -1014,8 +1051,7 @@
             // 
             // policeToolStripMenuItem
             // 
-            policeToolStripMenuItem.BackColor = Color.FromArgb(60, 63, 65);
-            policeToolStripMenuItem.ForeColor = SystemColors.Control;
+            policeToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             policeToolStripMenuItem.Name = "policeToolStripMenuItem";
             policeToolStripMenuItem.Size = new Size(186, 22);
             policeToolStripMenuItem.Text = "Police";
@@ -1023,17 +1059,15 @@
             // 
             // militaryToolStripMenuItem
             // 
-            militaryToolStripMenuItem.BackColor = Color.FromArgb(60, 63, 65);
             militaryToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { ghillieToolStripMenuItem, gorkaToolStripMenuItem, natoToolStripMenuItem, omkToolStripMenuItem, pilotToolStripMenuItem, sniperToolStripMenuItem, ttskoToolStripMenuItem, usmcToolStripMenuItem });
-            militaryToolStripMenuItem.ForeColor = SystemColors.Control;
+            militaryToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             militaryToolStripMenuItem.Name = "militaryToolStripMenuItem";
             militaryToolStripMenuItem.Size = new Size(154, 22);
             militaryToolStripMenuItem.Text = "Military";
             // 
             // ghillieToolStripMenuItem
             // 
-            ghillieToolStripMenuItem.BackColor = Color.FromArgb(60, 63, 65);
-            ghillieToolStripMenuItem.ForeColor = SystemColors.Control;
+            ghillieToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             ghillieToolStripMenuItem.Name = "ghillieToolStripMenuItem";
             ghillieToolStripMenuItem.Size = new Size(109, 22);
             ghillieToolStripMenuItem.Text = "Ghillie";
@@ -1041,8 +1075,7 @@
             // 
             // gorkaToolStripMenuItem
             // 
-            gorkaToolStripMenuItem.BackColor = Color.FromArgb(60, 63, 65);
-            gorkaToolStripMenuItem.ForeColor = SystemColors.Control;
+            gorkaToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             gorkaToolStripMenuItem.Name = "gorkaToolStripMenuItem";
             gorkaToolStripMenuItem.Size = new Size(109, 22);
             gorkaToolStripMenuItem.Text = "Gorka";
@@ -1050,8 +1083,7 @@
             // 
             // natoToolStripMenuItem
             // 
-            natoToolStripMenuItem.BackColor = Color.FromArgb(60, 63, 65);
-            natoToolStripMenuItem.ForeColor = SystemColors.Control;
+            natoToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             natoToolStripMenuItem.Name = "natoToolStripMenuItem";
             natoToolStripMenuItem.Size = new Size(109, 22);
             natoToolStripMenuItem.Text = "Nato";
@@ -1059,8 +1091,7 @@
             // 
             // omkToolStripMenuItem
             // 
-            omkToolStripMenuItem.BackColor = Color.FromArgb(60, 63, 65);
-            omkToolStripMenuItem.ForeColor = SystemColors.Control;
+            omkToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             omkToolStripMenuItem.Name = "omkToolStripMenuItem";
             omkToolStripMenuItem.Size = new Size(109, 22);
             omkToolStripMenuItem.Text = "OMK";
@@ -1068,8 +1099,7 @@
             // 
             // pilotToolStripMenuItem
             // 
-            pilotToolStripMenuItem.BackColor = Color.FromArgb(60, 63, 65);
-            pilotToolStripMenuItem.ForeColor = SystemColors.Control;
+            pilotToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             pilotToolStripMenuItem.Name = "pilotToolStripMenuItem";
             pilotToolStripMenuItem.Size = new Size(109, 22);
             pilotToolStripMenuItem.Text = "Pilot";
@@ -1077,8 +1107,7 @@
             // 
             // sniperToolStripMenuItem
             // 
-            sniperToolStripMenuItem.BackColor = Color.FromArgb(60, 63, 65);
-            sniperToolStripMenuItem.ForeColor = SystemColors.Control;
+            sniperToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             sniperToolStripMenuItem.Name = "sniperToolStripMenuItem";
             sniperToolStripMenuItem.Size = new Size(109, 22);
             sniperToolStripMenuItem.Text = "Sniper";
@@ -1086,8 +1115,7 @@
             // 
             // ttskoToolStripMenuItem
             // 
-            ttskoToolStripMenuItem.BackColor = Color.FromArgb(60, 63, 65);
-            ttskoToolStripMenuItem.ForeColor = SystemColors.Control;
+            ttskoToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             ttskoToolStripMenuItem.Name = "ttskoToolStripMenuItem";
             ttskoToolStripMenuItem.Size = new Size(109, 22);
             ttskoToolStripMenuItem.Text = "TTSKO";
@@ -1095,8 +1123,7 @@
             // 
             // usmcToolStripMenuItem
             // 
-            usmcToolStripMenuItem.BackColor = Color.FromArgb(60, 63, 65);
-            usmcToolStripMenuItem.ForeColor = SystemColors.Control;
+            usmcToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             usmcToolStripMenuItem.Name = "usmcToolStripMenuItem";
             usmcToolStripMenuItem.Size = new Size(109, 22);
             usmcToolStripMenuItem.Text = "USMC";
@@ -1104,17 +1131,15 @@
             // 
             // specialToolStripMenuItem
             // 
-            specialToolStripMenuItem.BackColor = Color.FromArgb(60, 63, 65);
             specialToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { banditToolStripMenuItem, cowboyToolStripMenuItem, medievalToolStripMenuItem, prisonerToolStripMenuItem, specOpsToolStripMenuItem, survivalistToolStripMenuItem, witchToolStripMenuItem });
-            specialToolStripMenuItem.ForeColor = SystemColors.Control;
+            specialToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             specialToolStripMenuItem.Name = "specialToolStripMenuItem";
             specialToolStripMenuItem.Size = new Size(154, 22);
             specialToolStripMenuItem.Text = "Special";
             // 
             // banditToolStripMenuItem
             // 
-            banditToolStripMenuItem.BackColor = Color.FromArgb(60, 63, 65);
-            banditToolStripMenuItem.ForeColor = SystemColors.Control;
+            banditToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             banditToolStripMenuItem.Name = "banditToolStripMenuItem";
             banditToolStripMenuItem.Size = new Size(127, 22);
             banditToolStripMenuItem.Text = "Bandit";
@@ -1122,8 +1147,7 @@
             // 
             // cowboyToolStripMenuItem
             // 
-            cowboyToolStripMenuItem.BackColor = Color.FromArgb(60, 63, 65);
-            cowboyToolStripMenuItem.ForeColor = SystemColors.Control;
+            cowboyToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             cowboyToolStripMenuItem.Name = "cowboyToolStripMenuItem";
             cowboyToolStripMenuItem.Size = new Size(127, 22);
             cowboyToolStripMenuItem.Text = "Cowboy";
@@ -1131,8 +1155,7 @@
             // 
             // medievalToolStripMenuItem
             // 
-            medievalToolStripMenuItem.BackColor = Color.FromArgb(60, 63, 65);
-            medievalToolStripMenuItem.ForeColor = SystemColors.Control;
+            medievalToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             medievalToolStripMenuItem.Name = "medievalToolStripMenuItem";
             medievalToolStripMenuItem.Size = new Size(127, 22);
             medievalToolStripMenuItem.Text = "Medieval";
@@ -1140,8 +1163,7 @@
             // 
             // prisonerToolStripMenuItem
             // 
-            prisonerToolStripMenuItem.BackColor = Color.FromArgb(60, 63, 65);
-            prisonerToolStripMenuItem.ForeColor = SystemColors.Control;
+            prisonerToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             prisonerToolStripMenuItem.Name = "prisonerToolStripMenuItem";
             prisonerToolStripMenuItem.Size = new Size(127, 22);
             prisonerToolStripMenuItem.Text = "Prisoner";
@@ -1149,8 +1171,7 @@
             // 
             // specOpsToolStripMenuItem
             // 
-            specOpsToolStripMenuItem.BackColor = Color.FromArgb(60, 63, 65);
-            specOpsToolStripMenuItem.ForeColor = SystemColors.Control;
+            specOpsToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             specOpsToolStripMenuItem.Name = "specOpsToolStripMenuItem";
             specOpsToolStripMenuItem.Size = new Size(127, 22);
             specOpsToolStripMenuItem.Text = "Spec-Ops";
@@ -1158,8 +1179,7 @@
             // 
             // survivalistToolStripMenuItem
             // 
-            survivalistToolStripMenuItem.BackColor = Color.FromArgb(60, 63, 65);
-            survivalistToolStripMenuItem.ForeColor = SystemColors.Control;
+            survivalistToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             survivalistToolStripMenuItem.Name = "survivalistToolStripMenuItem";
             survivalistToolStripMenuItem.Size = new Size(127, 22);
             survivalistToolStripMenuItem.Text = "Survivalist";
@@ -1167,8 +1187,7 @@
             // 
             // witchToolStripMenuItem
             // 
-            witchToolStripMenuItem.BackColor = Color.FromArgb(60, 63, 65);
-            witchToolStripMenuItem.ForeColor = SystemColors.Control;
+            witchToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             witchToolStripMenuItem.Name = "witchToolStripMenuItem";
             witchToolStripMenuItem.Size = new Size(127, 22);
             witchToolStripMenuItem.Text = "Witch";
@@ -1189,7 +1208,7 @@
             // 
             // addNewPatrolToolStripMenuItem
             // 
-            addNewPatrolToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewPatrolToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewPatrolToolStripMenuItem.Name = "addNewPatrolToolStripMenuItem";
             addNewPatrolToolStripMenuItem.Size = new Size(223, 22);
             addNewPatrolToolStripMenuItem.Text = "Add New Patrol";
@@ -1197,7 +1216,7 @@
             // 
             // removePatrolToolStripMenuItem
             // 
-            removePatrolToolStripMenuItem.ForeColor = SystemColors.Control;
+            removePatrolToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removePatrolToolStripMenuItem.Name = "removePatrolToolStripMenuItem";
             removePatrolToolStripMenuItem.Size = new Size(223, 22);
             removePatrolToolStripMenuItem.Text = "Remove Patrol";
@@ -1205,7 +1224,7 @@
             // 
             // addWaypointToolStripMenuItem
             // 
-            addWaypointToolStripMenuItem.ForeColor = SystemColors.Control;
+            addWaypointToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addWaypointToolStripMenuItem.Name = "addWaypointToolStripMenuItem";
             addWaypointToolStripMenuItem.Size = new Size(223, 22);
             addWaypointToolStripMenuItem.Text = "Add Waypoint";
@@ -1213,7 +1232,7 @@
             // 
             // removeWaypointToolStripMenuItem
             // 
-            removeWaypointToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeWaypointToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeWaypointToolStripMenuItem.Name = "removeWaypointToolStripMenuItem";
             removeWaypointToolStripMenuItem.Size = new Size(223, 22);
             removeWaypointToolStripMenuItem.Text = "Remove Waypoint";
@@ -1221,7 +1240,7 @@
             // 
             // importWaypointsToolStripMenuItem
             // 
-            importWaypointsToolStripMenuItem.ForeColor = SystemColors.Control;
+            importWaypointsToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             importWaypointsToolStripMenuItem.Name = "importWaypointsToolStripMenuItem";
             importWaypointsToolStripMenuItem.Size = new Size(223, 22);
             importWaypointsToolStripMenuItem.Text = "Import Waypoints";
@@ -1229,7 +1248,7 @@
             // 
             // exportWaypointsToolStripMenuItem
             // 
-            exportWaypointsToolStripMenuItem.ForeColor = SystemColors.Control;
+            exportWaypointsToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             exportWaypointsToolStripMenuItem.Name = "exportWaypointsToolStripMenuItem";
             exportWaypointsToolStripMenuItem.Size = new Size(223, 22);
             exportWaypointsToolStripMenuItem.Text = "Export Waypoints";
@@ -1237,7 +1256,7 @@
             // 
             // moveWaypointUpToolStripMenuItem
             // 
-            moveWaypointUpToolStripMenuItem.ForeColor = SystemColors.Control;
+            moveWaypointUpToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             moveWaypointUpToolStripMenuItem.Name = "moveWaypointUpToolStripMenuItem";
             moveWaypointUpToolStripMenuItem.Size = new Size(223, 22);
             moveWaypointUpToolStripMenuItem.Text = "Move Waypoint Up";
@@ -1245,7 +1264,7 @@
             // 
             // moveWaypointDownToolStripMenuItem
             // 
-            moveWaypointDownToolStripMenuItem.ForeColor = SystemColors.Control;
+            moveWaypointDownToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             moveWaypointDownToolStripMenuItem.Name = "moveWaypointDownToolStripMenuItem";
             moveWaypointDownToolStripMenuItem.Size = new Size(223, 22);
             moveWaypointDownToolStripMenuItem.Text = "Move Waypoint Down";
@@ -1253,7 +1272,7 @@
             // 
             // addUnitToolStripMenuItem
             // 
-            addUnitToolStripMenuItem.ForeColor = SystemColors.Control;
+            addUnitToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addUnitToolStripMenuItem.Name = "addUnitToolStripMenuItem";
             addUnitToolStripMenuItem.Size = new Size(223, 22);
             addUnitToolStripMenuItem.Text = "Add Unit";
@@ -1261,7 +1280,7 @@
             // 
             // removeUnitToolStripMenuItem
             // 
-            removeUnitToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeUnitToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeUnitToolStripMenuItem.Name = "removeUnitToolStripMenuItem";
             removeUnitToolStripMenuItem.Size = new Size(223, 22);
             removeUnitToolStripMenuItem.Text = "Remove Unit";
@@ -1269,7 +1288,7 @@
             // 
             // addNewLoadBalancingCategoryToolStripMenuItem
             // 
-            addNewLoadBalancingCategoryToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewLoadBalancingCategoryToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewLoadBalancingCategoryToolStripMenuItem.Name = "addNewLoadBalancingCategoryToolStripMenuItem";
             addNewLoadBalancingCategoryToolStripMenuItem.Size = new Size(223, 22);
             addNewLoadBalancingCategoryToolStripMenuItem.Text = "Add new Load Balancing Group";
@@ -1277,7 +1296,7 @@
             // 
             // removeCategoryToolStripMenuItem
             // 
-            removeCategoryToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeCategoryToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeCategoryToolStripMenuItem.Name = "removeCategoryToolStripMenuItem";
             removeCategoryToolStripMenuItem.Size = new Size(223, 22);
             removeCategoryToolStripMenuItem.Text = "Remove Group";
@@ -1285,7 +1304,7 @@
             // 
             // addNewLoadBalancingCountsToolStripMenuItem
             // 
-            addNewLoadBalancingCountsToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewLoadBalancingCountsToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewLoadBalancingCountsToolStripMenuItem.Name = "addNewLoadBalancingCountsToolStripMenuItem";
             addNewLoadBalancingCountsToolStripMenuItem.Size = new Size(223, 22);
             addNewLoadBalancingCountsToolStripMenuItem.Text = "Add New Load Balancing Counts";
@@ -1293,7 +1312,7 @@
             // 
             // removeCountsToolStripMenuItem
             // 
-            removeCountsToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeCountsToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeCountsToolStripMenuItem.Name = "removeCountsToolStripMenuItem";
             removeCountsToolStripMenuItem.Size = new Size(223, 22);
             removeCountsToolStripMenuItem.Text = "Remove Counts";
@@ -1301,7 +1320,7 @@
             // 
             // addAiNoGoAreaToolStripMenuItem
             // 
-            addAiNoGoAreaToolStripMenuItem.ForeColor = SystemColors.Control;
+            addAiNoGoAreaToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addAiNoGoAreaToolStripMenuItem.Name = "addAiNoGoAreaToolStripMenuItem";
             addAiNoGoAreaToolStripMenuItem.Size = new Size(223, 22);
             addAiNoGoAreaToolStripMenuItem.Text = "Add AI No Go Area";
@@ -1309,7 +1328,7 @@
             // 
             // removeAINoGoAreaToolStripMenuItem
             // 
-            removeAINoGoAreaToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeAINoGoAreaToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeAINoGoAreaToolStripMenuItem.Name = "removeAINoGoAreaToolStripMenuItem";
             removeAINoGoAreaToolStripMenuItem.Size = new Size(223, 22);
             removeAINoGoAreaToolStripMenuItem.Text = "Remove AI No Go Area";
@@ -1317,7 +1336,7 @@
             // 
             // addAIExcludedBuildingsToolStripMenuItem
             // 
-            addAIExcludedBuildingsToolStripMenuItem.ForeColor = SystemColors.Control;
+            addAIExcludedBuildingsToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addAIExcludedBuildingsToolStripMenuItem.Name = "addAIExcludedBuildingsToolStripMenuItem";
             addAIExcludedBuildingsToolStripMenuItem.Size = new Size(223, 22);
             addAIExcludedBuildingsToolStripMenuItem.Text = "Add AI Excluded Buildings";
@@ -1325,7 +1344,7 @@
             // 
             // removeAIExludedBuildingsToolStripMenuItem
             // 
-            removeAIExludedBuildingsToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeAIExludedBuildingsToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeAIExludedBuildingsToolStripMenuItem.Name = "removeAIExludedBuildingsToolStripMenuItem";
             removeAIExludedBuildingsToolStripMenuItem.Size = new Size(223, 22);
             removeAIExludedBuildingsToolStripMenuItem.Text = "Remove AI Exluded Buildings";
@@ -1341,7 +1360,7 @@
             // 
             // addNewBlacklistedWordToolStripMenuItem
             // 
-            addNewBlacklistedWordToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewBlacklistedWordToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewBlacklistedWordToolStripMenuItem.Name = "addNewBlacklistedWordToolStripMenuItem";
             addNewBlacklistedWordToolStripMenuItem.Size = new Size(221, 22);
             addNewBlacklistedWordToolStripMenuItem.Text = "Add New Blacklisted Word";
@@ -1349,7 +1368,7 @@
             // 
             // removeBlacklistedWordToolStripMenuItem
             // 
-            removeBlacklistedWordToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeBlacklistedWordToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeBlacklistedWordToolStripMenuItem.Name = "removeBlacklistedWordToolStripMenuItem";
             removeBlacklistedWordToolStripMenuItem.Size = new Size(221, 22);
             removeBlacklistedWordToolStripMenuItem.Text = "Remove Blacklisted Word";
@@ -1357,7 +1376,7 @@
             // 
             // addNewNotificationToolStripMenuItem
             // 
-            addNewNotificationToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewNotificationToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewNotificationToolStripMenuItem.Name = "addNewNotificationToolStripMenuItem";
             addNewNotificationToolStripMenuItem.Size = new Size(221, 22);
             addNewNotificationToolStripMenuItem.Text = "Add New Notification";
@@ -1365,7 +1384,7 @@
             // 
             // removeNotificationToolStripMenuItem
             // 
-            removeNotificationToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeNotificationToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeNotificationToolStripMenuItem.Name = "removeNotificationToolStripMenuItem";
             removeNotificationToolStripMenuItem.Size = new Size(221, 22);
             removeNotificationToolStripMenuItem.Text = "Remove Notification";
@@ -1373,7 +1392,7 @@
             // 
             // addNewAirdropMissionToolStripMenuItem
             // 
-            addNewAirdropMissionToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewAirdropMissionToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewAirdropMissionToolStripMenuItem.Name = "addNewAirdropMissionToolStripMenuItem";
             addNewAirdropMissionToolStripMenuItem.Size = new Size(221, 22);
             addNewAirdropMissionToolStripMenuItem.Text = "Add New Airdrop Mission";
@@ -1381,7 +1400,7 @@
             // 
             // addNewContaminatedMissionToolStripMenuItem
             // 
-            addNewContaminatedMissionToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewContaminatedMissionToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewContaminatedMissionToolStripMenuItem.Name = "addNewContaminatedMissionToolStripMenuItem";
             addNewContaminatedMissionToolStripMenuItem.Size = new Size(221, 22);
             addNewContaminatedMissionToolStripMenuItem.Text = "Add New Contaminated Mission";
@@ -1389,7 +1408,7 @@
             // 
             // removeMissionToolStripMenuItem
             // 
-            removeMissionToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeMissionToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeMissionToolStripMenuItem.Name = "removeMissionToolStripMenuItem";
             removeMissionToolStripMenuItem.Size = new Size(221, 22);
             removeMissionToolStripMenuItem.Text = "Remove Mission";
@@ -1397,7 +1416,7 @@
             // 
             // addNewHordeMissionToolStripMenuItem
             // 
-            addNewHordeMissionToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewHordeMissionToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewHordeMissionToolStripMenuItem.Name = "addNewHordeMissionToolStripMenuItem";
             addNewHordeMissionToolStripMenuItem.Size = new Size(221, 22);
             addNewHordeMissionToolStripMenuItem.Text = "Add New Horde Mission";
@@ -1405,7 +1424,7 @@
             // 
             // addHordeWaypointToolStripMenuItem
             // 
-            addHordeWaypointToolStripMenuItem.ForeColor = SystemColors.Control;
+            addHordeWaypointToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addHordeWaypointToolStripMenuItem.Name = "addHordeWaypointToolStripMenuItem";
             addHordeWaypointToolStripMenuItem.Size = new Size(221, 22);
             addHordeWaypointToolStripMenuItem.Text = "Add Horde Waypoint";
@@ -1413,7 +1432,7 @@
             // 
             // removeHordeWaypointToolStripMenuItem
             // 
-            removeHordeWaypointToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeHordeWaypointToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeHordeWaypointToolStripMenuItem.Name = "removeHordeWaypointToolStripMenuItem";
             removeHordeWaypointToolStripMenuItem.Size = new Size(221, 22);
             removeHordeWaypointToolStripMenuItem.Text = "Remove Horde Waypoint";
@@ -1421,7 +1440,7 @@
             // 
             // removeP2PWaypointToolStripMenuItem
             // 
-            removeP2PWaypointToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeP2PWaypointToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeP2PWaypointToolStripMenuItem.Name = "removeP2PWaypointToolStripMenuItem";
             removeP2PWaypointToolStripMenuItem.Size = new Size(221, 22);
             removeP2PWaypointToolStripMenuItem.Text = "Remove P2P Waypoint";
@@ -1429,7 +1448,7 @@
             // 
             // moveP2PWaypointUpToolStripMenuItem
             // 
-            moveP2PWaypointUpToolStripMenuItem.ForeColor = SystemColors.Control;
+            moveP2PWaypointUpToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             moveP2PWaypointUpToolStripMenuItem.Name = "moveP2PWaypointUpToolStripMenuItem";
             moveP2PWaypointUpToolStripMenuItem.Size = new Size(221, 22);
             moveP2PWaypointUpToolStripMenuItem.Text = "Move P2P Waypoint Up";
@@ -1437,7 +1456,7 @@
             // 
             // moveP2PWaypointDownToolStripMenuItem
             // 
-            moveP2PWaypointDownToolStripMenuItem.ForeColor = SystemColors.Control;
+            moveP2PWaypointDownToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             moveP2PWaypointDownToolStripMenuItem.Name = "moveP2PWaypointDownToolStripMenuItem";
             moveP2PWaypointDownToolStripMenuItem.Size = new Size(221, 22);
             moveP2PWaypointDownToolStripMenuItem.Text = "Move P2P Waypoint Down";
@@ -1445,7 +1464,7 @@
             // 
             // removeHardlinePlayerFactionRepToolStripMenuItem
             // 
-            removeHardlinePlayerFactionRepToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeHardlinePlayerFactionRepToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeHardlinePlayerFactionRepToolStripMenuItem.Name = "removeHardlinePlayerFactionRepToolStripMenuItem";
             removeHardlinePlayerFactionRepToolStripMenuItem.Size = new Size(221, 22);
             removeHardlinePlayerFactionRepToolStripMenuItem.Text = "Remove Faction Rep";
@@ -1461,7 +1480,7 @@
             // 
             // addNewEntityWhitelistToolStripMenuItem
             // 
-            addNewEntityWhitelistToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewEntityWhitelistToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewEntityWhitelistToolStripMenuItem.Name = "addNewEntityWhitelistToolStripMenuItem";
             addNewEntityWhitelistToolStripMenuItem.Size = new Size(180, 22);
             addNewEntityWhitelistToolStripMenuItem.Text = "Add New Entity Whitelist";
@@ -1469,7 +1488,7 @@
             // 
             // removeEntityWhitelistToolStripMenuItem
             // 
-            removeEntityWhitelistToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeEntityWhitelistToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeEntityWhitelistToolStripMenuItem.Name = "removeEntityWhitelistToolStripMenuItem";
             removeEntityWhitelistToolStripMenuItem.Size = new Size(180, 22);
             removeEntityWhitelistToolStripMenuItem.Text = "Remove Entity Whitelist";
@@ -1477,7 +1496,7 @@
             // 
             // addNewServerMarkerToolStripMenuItem
             // 
-            addNewServerMarkerToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewServerMarkerToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewServerMarkerToolStripMenuItem.Name = "addNewServerMarkerToolStripMenuItem";
             addNewServerMarkerToolStripMenuItem.Size = new Size(180, 22);
             addNewServerMarkerToolStripMenuItem.Text = "Add New Server Marker";
@@ -1485,7 +1504,7 @@
             // 
             // removeServerMarkerToolStripMenuItem
             // 
-            removeServerMarkerToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeServerMarkerToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeServerMarkerToolStripMenuItem.Name = "removeServerMarkerToolStripMenuItem";
             removeServerMarkerToolStripMenuItem.Size = new Size(180, 22);
             removeServerMarkerToolStripMenuItem.Text = "Remove Server Marker";
@@ -1493,7 +1512,7 @@
             // 
             // addNewToolToolStripMenuItem
             // 
-            addNewToolToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewToolToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewToolToolStripMenuItem.Name = "addNewToolToolStripMenuItem";
             addNewToolToolStripMenuItem.Size = new Size(180, 22);
             addNewToolToolStripMenuItem.Text = "Add New Tool";
@@ -1501,7 +1520,7 @@
             // 
             // removeToolToolStripMenuItem
             // 
-            removeToolToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeToolToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeToolToolStripMenuItem.Name = "removeToolToolStripMenuItem";
             removeToolToolStripMenuItem.Size = new Size(180, 22);
             removeToolToolStripMenuItem.Text = "Remove Tool";
@@ -1509,7 +1528,7 @@
             // 
             // addNewVehicleConfigToolStripMenuItem
             // 
-            addNewVehicleConfigToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewVehicleConfigToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewVehicleConfigToolStripMenuItem.Name = "addNewVehicleConfigToolStripMenuItem";
             addNewVehicleConfigToolStripMenuItem.Size = new Size(180, 22);
             addNewVehicleConfigToolStripMenuItem.Text = "Add New Vehicle Config";
@@ -1517,7 +1536,7 @@
             // 
             // removeVehicleConfigToolStripMenuItem
             // 
-            removeVehicleConfigToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeVehicleConfigToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeVehicleConfigToolStripMenuItem.Name = "removeVehicleConfigToolStripMenuItem";
             removeVehicleConfigToolStripMenuItem.Size = new Size(180, 22);
             removeVehicleConfigToolStripMenuItem.Text = "Remove Vehicle Config";
@@ -1533,7 +1552,7 @@
             // 
             // addNewExplosionTargetToolStripMenuItem
             // 
-            addNewExplosionTargetToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewExplosionTargetToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewExplosionTargetToolStripMenuItem.Name = "addNewExplosionTargetToolStripMenuItem";
             addNewExplosionTargetToolStripMenuItem.Size = new Size(201, 22);
             addNewExplosionTargetToolStripMenuItem.Text = "Add New Explosion Target";
@@ -1541,7 +1560,7 @@
             // 
             // removeExplosionTargetToolStripMenuItem
             // 
-            removeExplosionTargetToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeExplosionTargetToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeExplosionTargetToolStripMenuItem.Name = "removeExplosionTargetToolStripMenuItem";
             removeExplosionTargetToolStripMenuItem.Size = new Size(201, 22);
             removeExplosionTargetToolStripMenuItem.Text = "Remove Explosion Target";
@@ -1549,7 +1568,7 @@
             // 
             // addNewExplosiveProjectileToolStripMenuItem
             // 
-            addNewExplosiveProjectileToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewExplosiveProjectileToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewExplosiveProjectileToolStripMenuItem.Name = "addNewExplosiveProjectileToolStripMenuItem";
             addNewExplosiveProjectileToolStripMenuItem.Size = new Size(201, 22);
             addNewExplosiveProjectileToolStripMenuItem.Text = "Add New Explosive Projectile";
@@ -1557,7 +1576,7 @@
             // 
             // removeExplosiveProjectileToolStripMenuItem
             // 
-            removeExplosiveProjectileToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeExplosiveProjectileToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeExplosiveProjectileToolStripMenuItem.Name = "removeExplosiveProjectileToolStripMenuItem";
             removeExplosiveProjectileToolStripMenuItem.Size = new Size(201, 22);
             removeExplosiveProjectileToolStripMenuItem.Text = "Remove Explosive Projectile";
@@ -1565,7 +1584,7 @@
             // 
             // addNewsFeedTextToolStripMenuItem
             // 
-            addNewsFeedTextToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewsFeedTextToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewsFeedTextToolStripMenuItem.Name = "addNewsFeedTextToolStripMenuItem";
             addNewsFeedTextToolStripMenuItem.Size = new Size(201, 22);
             addNewsFeedTextToolStripMenuItem.Text = "Add News Feed Text";
@@ -1573,7 +1592,7 @@
             // 
             // addNewsFeedLinkToolStripMenuItem
             // 
-            addNewsFeedLinkToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewsFeedLinkToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewsFeedLinkToolStripMenuItem.Name = "addNewsFeedLinkToolStripMenuItem";
             addNewsFeedLinkToolStripMenuItem.Size = new Size(201, 22);
             addNewsFeedLinkToolStripMenuItem.Text = "Add News Feed Link";
@@ -1581,7 +1600,7 @@
             // 
             // removeNewsFeedTextToolStripMenuItem
             // 
-            removeNewsFeedTextToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeNewsFeedTextToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeNewsFeedTextToolStripMenuItem.Name = "removeNewsFeedTextToolStripMenuItem";
             removeNewsFeedTextToolStripMenuItem.Size = new Size(201, 22);
             removeNewsFeedTextToolStripMenuItem.Text = "Remove News Feed Text";
@@ -1589,7 +1608,7 @@
             // 
             // removeNewsFeedLinkToolStripMenuItem
             // 
-            removeNewsFeedLinkToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeNewsFeedLinkToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeNewsFeedLinkToolStripMenuItem.Name = "removeNewsFeedLinkToolStripMenuItem";
             removeNewsFeedLinkToolStripMenuItem.Size = new Size(201, 22);
             removeNewsFeedLinkToolStripMenuItem.Text = "Remove News Feed Link";
@@ -1605,7 +1624,7 @@
             // 
             // addNewLargeVehicleToolStripMenuItem
             // 
-            addNewLargeVehicleToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewLargeVehicleToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewLargeVehicleToolStripMenuItem.Name = "addNewLargeVehicleToolStripMenuItem";
             addNewLargeVehicleToolStripMenuItem.Size = new Size(170, 22);
             addNewLargeVehicleToolStripMenuItem.Text = "Add New Large Vehicle";
@@ -1613,7 +1632,7 @@
             // 
             // removeLargeVehicleToolStripMenuItem
             // 
-            removeLargeVehicleToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeLargeVehicleToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeLargeVehicleToolStripMenuItem.Name = "removeLargeVehicleToolStripMenuItem";
             removeLargeVehicleToolStripMenuItem.Size = new Size(170, 22);
             removeLargeVehicleToolStripMenuItem.Text = "Remove Large Vehicle";
@@ -1621,7 +1640,7 @@
             // 
             // addNewCurrencyToolStripMenuItem
             // 
-            addNewCurrencyToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewCurrencyToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewCurrencyToolStripMenuItem.Name = "addNewCurrencyToolStripMenuItem";
             addNewCurrencyToolStripMenuItem.Size = new Size(170, 22);
             addNewCurrencyToolStripMenuItem.Text = "Add New Currency";
@@ -1629,7 +1648,7 @@
             // 
             // removeCurrencyToolStripMenuItem
             // 
-            removeCurrencyToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeCurrencyToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeCurrencyToolStripMenuItem.Name = "removeCurrencyToolStripMenuItem";
             removeCurrencyToolStripMenuItem.Size = new Size(170, 22);
             removeCurrencyToolStripMenuItem.Text = "Remove Currency";
@@ -1637,7 +1656,7 @@
             // 
             // addNewVehicleKeyToolStripMenuItem
             // 
-            addNewVehicleKeyToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewVehicleKeyToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewVehicleKeyToolStripMenuItem.Name = "addNewVehicleKeyToolStripMenuItem";
             addNewVehicleKeyToolStripMenuItem.Size = new Size(170, 22);
             addNewVehicleKeyToolStripMenuItem.Text = "Add New Vehicle Key";
@@ -1645,7 +1664,7 @@
             // 
             // removeVehicleKeyToolStripMenuItem
             // 
-            removeVehicleKeyToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeVehicleKeyToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeVehicleKeyToolStripMenuItem.Name = "removeVehicleKeyToolStripMenuItem";
             removeVehicleKeyToolStripMenuItem.Size = new Size(170, 22);
             removeVehicleKeyToolStripMenuItem.Text = "Remove Vehicle Key";
@@ -1653,7 +1672,7 @@
             // 
             // addNewLandSpawnToolStripMenuItem
             // 
-            addNewLandSpawnToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewLandSpawnToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewLandSpawnToolStripMenuItem.Name = "addNewLandSpawnToolStripMenuItem";
             addNewLandSpawnToolStripMenuItem.Size = new Size(170, 22);
             addNewLandSpawnToolStripMenuItem.Text = "Add New Land Spawn";
@@ -1661,7 +1680,7 @@
             // 
             // addNewAirSpawnToolStripMenuItem
             // 
-            addNewAirSpawnToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewAirSpawnToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewAirSpawnToolStripMenuItem.Name = "addNewAirSpawnToolStripMenuItem";
             addNewAirSpawnToolStripMenuItem.Size = new Size(170, 22);
             addNewAirSpawnToolStripMenuItem.Text = "Add New Air Spawn";
@@ -1669,7 +1688,7 @@
             // 
             // addNewWaterSpawnToolStripMenuItem
             // 
-            addNewWaterSpawnToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewWaterSpawnToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewWaterSpawnToolStripMenuItem.Name = "addNewWaterSpawnToolStripMenuItem";
             addNewWaterSpawnToolStripMenuItem.Size = new Size(170, 22);
             addNewWaterSpawnToolStripMenuItem.Text = "Add New Water Spawn";
@@ -1677,7 +1696,7 @@
             // 
             // addNewTrainSpawnToolStripMenuItem
             // 
-            addNewTrainSpawnToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewTrainSpawnToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewTrainSpawnToolStripMenuItem.Name = "addNewTrainSpawnToolStripMenuItem";
             addNewTrainSpawnToolStripMenuItem.Size = new Size(170, 22);
             addNewTrainSpawnToolStripMenuItem.Text = "Add New Train Spawn";
@@ -1685,7 +1704,7 @@
             // 
             // removeVehicleSpawnToolStripMenuItem
             // 
-            removeVehicleSpawnToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeVehicleSpawnToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeVehicleSpawnToolStripMenuItem.Name = "removeVehicleSpawnToolStripMenuItem";
             removeVehicleSpawnToolStripMenuItem.Size = new Size(170, 22);
             removeVehicleSpawnToolStripMenuItem.Text = "Remove Vehicle Spawn";
@@ -1701,7 +1720,7 @@
             // 
             // AddNewExplosiveWhitelistItemToolStripMenuItem
             // 
-            AddNewExplosiveWhitelistItemToolStripMenuItem.ForeColor = SystemColors.Control;
+            AddNewExplosiveWhitelistItemToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             AddNewExplosiveWhitelistItemToolStripMenuItem.Name = "AddNewExplosiveWhitelistItemToolStripMenuItem";
             AddNewExplosiveWhitelistItemToolStripMenuItem.Size = new Size(252, 22);
             AddNewExplosiveWhitelistItemToolStripMenuItem.Text = "Add New Explosive Whitelist Item";
@@ -1709,7 +1728,7 @@
             // 
             // RemoveExplosiveWhitelistItemToolStripMenuItem
             // 
-            RemoveExplosiveWhitelistItemToolStripMenuItem.ForeColor = SystemColors.Control;
+            RemoveExplosiveWhitelistItemToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             RemoveExplosiveWhitelistItemToolStripMenuItem.Name = "RemoveExplosiveWhitelistItemToolStripMenuItem";
             RemoveExplosiveWhitelistItemToolStripMenuItem.Size = new Size(252, 22);
             RemoveExplosiveWhitelistItemToolStripMenuItem.Text = "Remove Explosive Whitelist Item";
@@ -1717,7 +1736,7 @@
             // 
             // AddNewSafeRaidToolToolStripMenuItem
             // 
-            AddNewSafeRaidToolToolStripMenuItem.ForeColor = SystemColors.Control;
+            AddNewSafeRaidToolToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             AddNewSafeRaidToolToolStripMenuItem.Name = "AddNewSafeRaidToolToolStripMenuItem";
             AddNewSafeRaidToolToolStripMenuItem.Size = new Size(252, 22);
             AddNewSafeRaidToolToolStripMenuItem.Text = "Add New Safe Raid Tool";
@@ -1725,7 +1744,7 @@
             // 
             // RemoveSafeRaidToolToolStripMenuItem
             // 
-            RemoveSafeRaidToolToolStripMenuItem.ForeColor = SystemColors.Control;
+            RemoveSafeRaidToolToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             RemoveSafeRaidToolToolStripMenuItem.Name = "RemoveSafeRaidToolToolStripMenuItem";
             RemoveSafeRaidToolToolStripMenuItem.Size = new Size(252, 22);
             RemoveSafeRaidToolToolStripMenuItem.Text = "Remove Safe Raid Tool";
@@ -1733,7 +1752,7 @@
             // 
             // AddNewBarbedWireRaidToolToolStripMenuItem
             // 
-            AddNewBarbedWireRaidToolToolStripMenuItem.ForeColor = SystemColors.Control;
+            AddNewBarbedWireRaidToolToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             AddNewBarbedWireRaidToolToolStripMenuItem.Name = "AddNewBarbedWireRaidToolToolStripMenuItem";
             AddNewBarbedWireRaidToolToolStripMenuItem.Size = new Size(252, 22);
             AddNewBarbedWireRaidToolToolStripMenuItem.Text = "Add New BarbedWire Raid Tool";
@@ -1741,7 +1760,7 @@
             // 
             // RemoveBarbedWireRaidToolToolStripMenuItem
             // 
-            RemoveBarbedWireRaidToolToolStripMenuItem.ForeColor = SystemColors.Control;
+            RemoveBarbedWireRaidToolToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             RemoveBarbedWireRaidToolToolStripMenuItem.Name = "RemoveBarbedWireRaidToolToolStripMenuItem";
             RemoveBarbedWireRaidToolToolStripMenuItem.Size = new Size(252, 22);
             RemoveBarbedWireRaidToolToolStripMenuItem.Text = "Remove BarbedWire Raid Tool";
@@ -1749,7 +1768,7 @@
             // 
             // AddNewLockOnContainerRaidToolToolStripMenuItem
             // 
-            AddNewLockOnContainerRaidToolToolStripMenuItem.ForeColor = SystemColors.Control;
+            AddNewLockOnContainerRaidToolToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             AddNewLockOnContainerRaidToolToolStripMenuItem.Name = "AddNewLockOnContainerRaidToolToolStripMenuItem";
             AddNewLockOnContainerRaidToolToolStripMenuItem.Size = new Size(252, 22);
             AddNewLockOnContainerRaidToolToolStripMenuItem.Text = "Add New Lock On Container Raid Tool";
@@ -1757,7 +1776,7 @@
             // 
             // RemoveLockOnContainerRaidToolToolStripMenuItem
             // 
-            RemoveLockOnContainerRaidToolToolStripMenuItem.ForeColor = SystemColors.Control;
+            RemoveLockOnContainerRaidToolToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             RemoveLockOnContainerRaidToolToolStripMenuItem.Name = "RemoveLockOnContainerRaidToolToolStripMenuItem";
             RemoveLockOnContainerRaidToolToolStripMenuItem.Size = new Size(252, 22);
             RemoveLockOnContainerRaidToolToolStripMenuItem.Text = "Remove Lock On Container Raid Tool";
@@ -1765,7 +1784,7 @@
             // 
             // AddNewLockRaidToolToolStripMenuItem
             // 
-            AddNewLockRaidToolToolStripMenuItem.ForeColor = SystemColors.Control;
+            AddNewLockRaidToolToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             AddNewLockRaidToolToolStripMenuItem.Name = "AddNewLockRaidToolToolStripMenuItem";
             AddNewLockRaidToolToolStripMenuItem.Size = new Size(252, 22);
             AddNewLockRaidToolToolStripMenuItem.Text = "Add New Lock Raid Tool";
@@ -1773,7 +1792,7 @@
             // 
             // RemoveLockRaidToolToolStripMenuItem
             // 
-            RemoveLockRaidToolToolStripMenuItem.ForeColor = SystemColors.Control;
+            RemoveLockRaidToolToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             RemoveLockRaidToolToolStripMenuItem.Name = "RemoveLockRaidToolToolStripMenuItem";
             RemoveLockRaidToolToolStripMenuItem.Size = new Size(252, 22);
             RemoveLockRaidToolToolStripMenuItem.Text = "Remove Lock Raid Tool";
@@ -1781,7 +1800,7 @@
             // 
             // addNewRaidScheduleToolStripMenuItem
             // 
-            addNewRaidScheduleToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewRaidScheduleToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewRaidScheduleToolStripMenuItem.Name = "addNewRaidScheduleToolStripMenuItem";
             addNewRaidScheduleToolStripMenuItem.Size = new Size(252, 22);
             addNewRaidScheduleToolStripMenuItem.Text = "Add New Raid Schedule";
@@ -1789,7 +1808,7 @@
             // 
             // RemoveRaidScheduleToolStripMenuItem
             // 
-            RemoveRaidScheduleToolStripMenuItem.ForeColor = SystemColors.Control;
+            RemoveRaidScheduleToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             RemoveRaidScheduleToolStripMenuItem.Name = "RemoveRaidScheduleToolStripMenuItem";
             RemoveRaidScheduleToolStripMenuItem.Size = new Size(252, 22);
             RemoveRaidScheduleToolStripMenuItem.Text = "Remove Raid Schedule";
@@ -1805,7 +1824,7 @@
             // 
             // AddNewSafeZoneCircleZoneToolStripMenuItem
             // 
-            AddNewSafeZoneCircleZoneToolStripMenuItem.ForeColor = SystemColors.Control;
+            AddNewSafeZoneCircleZoneToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             AddNewSafeZoneCircleZoneToolStripMenuItem.Name = "AddNewSafeZoneCircleZoneToolStripMenuItem";
             AddNewSafeZoneCircleZoneToolStripMenuItem.Size = new Size(243, 22);
             AddNewSafeZoneCircleZoneToolStripMenuItem.Text = "Add New Circle Zone";
@@ -1813,7 +1832,7 @@
             // 
             // RemovesafeZoneCircleZoneToolStripmenuItem
             // 
-            RemovesafeZoneCircleZoneToolStripmenuItem.ForeColor = SystemColors.Control;
+            RemovesafeZoneCircleZoneToolStripmenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             RemovesafeZoneCircleZoneToolStripmenuItem.Name = "RemovesafeZoneCircleZoneToolStripmenuItem";
             RemovesafeZoneCircleZoneToolStripmenuItem.Size = new Size(243, 22);
             RemovesafeZoneCircleZoneToolStripmenuItem.Text = "Remove circle Zone";
@@ -1821,7 +1840,7 @@
             // 
             // AddNewsafeZonePolygonZoneToolStripMenuItem
             // 
-            AddNewsafeZonePolygonZoneToolStripMenuItem.ForeColor = SystemColors.Control;
+            AddNewsafeZonePolygonZoneToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             AddNewsafeZonePolygonZoneToolStripMenuItem.Name = "AddNewsafeZonePolygonZoneToolStripMenuItem";
             AddNewsafeZonePolygonZoneToolStripMenuItem.Size = new Size(243, 22);
             AddNewsafeZonePolygonZoneToolStripMenuItem.Text = "Add new Polygon Zone";
@@ -1829,7 +1848,7 @@
             // 
             // RemoveSafeZonePolygonZoneToolStripMenuItem
             // 
-            RemoveSafeZonePolygonZoneToolStripMenuItem.ForeColor = SystemColors.Control;
+            RemoveSafeZonePolygonZoneToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             RemoveSafeZonePolygonZoneToolStripMenuItem.Name = "RemoveSafeZonePolygonZoneToolStripMenuItem";
             RemoveSafeZonePolygonZoneToolStripMenuItem.Size = new Size(243, 22);
             RemoveSafeZonePolygonZoneToolStripMenuItem.Text = "Remove polygon Zone";
@@ -1837,7 +1856,7 @@
             // 
             // AddNewSafeZonePolygonPointtoolStripMenuItem
             // 
-            AddNewSafeZonePolygonPointtoolStripMenuItem.ForeColor = SystemColors.Control;
+            AddNewSafeZonePolygonPointtoolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             AddNewSafeZonePolygonPointtoolStripMenuItem.Name = "AddNewSafeZonePolygonPointtoolStripMenuItem";
             AddNewSafeZonePolygonPointtoolStripMenuItem.Size = new Size(243, 22);
             AddNewSafeZonePolygonPointtoolStripMenuItem.Text = "Add New Polygon Point";
@@ -1845,7 +1864,7 @@
             // 
             // removeSafeZonePolygonPointToolStripMenuItem
             // 
-            removeSafeZonePolygonPointToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeSafeZonePolygonPointToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeSafeZonePolygonPointToolStripMenuItem.Name = "removeSafeZonePolygonPointToolStripMenuItem";
             removeSafeZonePolygonPointToolStripMenuItem.Size = new Size(243, 22);
             removeSafeZonePolygonPointToolStripMenuItem.Text = "Remove SafeZone Polygon Point";
@@ -1853,7 +1872,7 @@
             // 
             // moveSafeZonePolygonPointUpToolStripMenuItem
             // 
-            moveSafeZonePolygonPointUpToolStripMenuItem.ForeColor = SystemColors.Control;
+            moveSafeZonePolygonPointUpToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             moveSafeZonePolygonPointUpToolStripMenuItem.Name = "moveSafeZonePolygonPointUpToolStripMenuItem";
             moveSafeZonePolygonPointUpToolStripMenuItem.Size = new Size(243, 22);
             moveSafeZonePolygonPointUpToolStripMenuItem.Text = "Move SafeZone Polygon Point Up";
@@ -1861,7 +1880,7 @@
             // 
             // moveSafeZonePolygonPointDownToolStripMenuItem
             // 
-            moveSafeZonePolygonPointDownToolStripMenuItem.ForeColor = SystemColors.Control;
+            moveSafeZonePolygonPointDownToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             moveSafeZonePolygonPointDownToolStripMenuItem.Name = "moveSafeZonePolygonPointDownToolStripMenuItem";
             moveSafeZonePolygonPointDownToolStripMenuItem.Size = new Size(243, 22);
             moveSafeZonePolygonPointDownToolStripMenuItem.Text = "Move SafeZone Polygon Point Down";
@@ -1869,7 +1888,7 @@
             // 
             // AddNewSafeZoneCylinderZoneToolStripmenuItem
             // 
-            AddNewSafeZoneCylinderZoneToolStripmenuItem.ForeColor = SystemColors.Control;
+            AddNewSafeZoneCylinderZoneToolStripmenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             AddNewSafeZoneCylinderZoneToolStripmenuItem.Name = "AddNewSafeZoneCylinderZoneToolStripmenuItem";
             AddNewSafeZoneCylinderZoneToolStripmenuItem.Size = new Size(243, 22);
             AddNewSafeZoneCylinderZoneToolStripmenuItem.Text = "Add New Cylinder Zone";
@@ -1877,7 +1896,7 @@
             // 
             // RemoveSafeZOneCylinderZoneToolStripMenuItem
             // 
-            RemoveSafeZOneCylinderZoneToolStripMenuItem.ForeColor = SystemColors.Control;
+            RemoveSafeZOneCylinderZoneToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             RemoveSafeZOneCylinderZoneToolStripMenuItem.Name = "RemoveSafeZOneCylinderZoneToolStripMenuItem";
             RemoveSafeZOneCylinderZoneToolStripMenuItem.Size = new Size(243, 22);
             RemoveSafeZOneCylinderZoneToolStripMenuItem.Text = "Remove Cylinder Zone";
@@ -1885,7 +1904,7 @@
             // 
             // AddSafeZoneForceCleanUpItemsToolStripMenuItem
             // 
-            AddSafeZoneForceCleanUpItemsToolStripMenuItem.ForeColor = SystemColors.Control;
+            AddSafeZoneForceCleanUpItemsToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             AddSafeZoneForceCleanUpItemsToolStripMenuItem.Name = "AddSafeZoneForceCleanUpItemsToolStripMenuItem";
             AddSafeZoneForceCleanUpItemsToolStripMenuItem.Size = new Size(243, 22);
             AddSafeZoneForceCleanUpItemsToolStripMenuItem.Text = "Add new Item";
@@ -1893,7 +1912,7 @@
             // 
             // RemoveSafeZoneForcecleanUpItemToolStripMenuItem
             // 
-            RemoveSafeZoneForcecleanUpItemToolStripMenuItem.ForeColor = SystemColors.Control;
+            RemoveSafeZoneForcecleanUpItemToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             RemoveSafeZoneForcecleanUpItemToolStripMenuItem.Name = "RemoveSafeZoneForcecleanUpItemToolStripMenuItem";
             RemoveSafeZoneForcecleanUpItemToolStripMenuItem.Size = new Size(243, 22);
             RemoveSafeZoneForcecleanUpItemToolStripMenuItem.Text = "Remove Item";
@@ -1901,7 +1920,7 @@
             // 
             // removeLoadoutfromSpawnLoadoutToolStripMenuItem
             // 
-            removeLoadoutfromSpawnLoadoutToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeLoadoutfromSpawnLoadoutToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeLoadoutfromSpawnLoadoutToolStripMenuItem.Name = "removeLoadoutfromSpawnLoadoutToolStripMenuItem";
             removeLoadoutfromSpawnLoadoutToolStripMenuItem.Size = new Size(243, 22);
             removeLoadoutfromSpawnLoadoutToolStripMenuItem.Text = "Remove Loadout";
@@ -1909,7 +1928,7 @@
             // 
             // addNewSpawnLocationToolStripMenuItem
             // 
-            addNewSpawnLocationToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewSpawnLocationToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewSpawnLocationToolStripMenuItem.Name = "addNewSpawnLocationToolStripMenuItem";
             addNewSpawnLocationToolStripMenuItem.Size = new Size(243, 22);
             addNewSpawnLocationToolStripMenuItem.Text = "Add New Spawn Location";
@@ -1917,7 +1936,7 @@
             // 
             // removeSpawnLocationToolStripMenuItem
             // 
-            removeSpawnLocationToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeSpawnLocationToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeSpawnLocationToolStripMenuItem.Name = "removeSpawnLocationToolStripMenuItem";
             removeSpawnLocationToolStripMenuItem.Size = new Size(243, 22);
             removeSpawnLocationToolStripMenuItem.Text = "Remove Spawn Location";
@@ -1925,7 +1944,7 @@
             // 
             // addNewSpawnPointToolStripMenuItem
             // 
-            addNewSpawnPointToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewSpawnPointToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewSpawnPointToolStripMenuItem.Name = "addNewSpawnPointToolStripMenuItem";
             addNewSpawnPointToolStripMenuItem.Size = new Size(243, 22);
             addNewSpawnPointToolStripMenuItem.Text = "Add New Spawn Point";
@@ -1933,7 +1952,7 @@
             // 
             // removeSpawnPointToolStripMenuItem
             // 
-            removeSpawnPointToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeSpawnPointToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeSpawnPointToolStripMenuItem.Name = "removeSpawnPointToolStripMenuItem";
             removeSpawnPointToolStripMenuItem.Size = new Size(243, 22);
             removeSpawnPointToolStripMenuItem.Text = "Remove Spawn Point";
@@ -1941,7 +1960,7 @@
             // 
             // moveSpawnPointUpToolStripMenuItem
             // 
-            moveSpawnPointUpToolStripMenuItem.ForeColor = SystemColors.Control;
+            moveSpawnPointUpToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             moveSpawnPointUpToolStripMenuItem.Name = "moveSpawnPointUpToolStripMenuItem";
             moveSpawnPointUpToolStripMenuItem.Size = new Size(243, 22);
             moveSpawnPointUpToolStripMenuItem.Text = "Move Spawn Point Up";
@@ -1949,7 +1968,7 @@
             // 
             // moveSpawnPointDownToolStripMenuItem
             // 
-            moveSpawnPointDownToolStripMenuItem.ForeColor = SystemColors.Control;
+            moveSpawnPointDownToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             moveSpawnPointDownToolStripMenuItem.Name = "moveSpawnPointDownToolStripMenuItem";
             moveSpawnPointDownToolStripMenuItem.Size = new Size(243, 22);
             moveSpawnPointDownToolStripMenuItem.Text = "Move Spawn Point Down";
@@ -1957,7 +1976,7 @@
             // 
             // addStartingClothingItemToolStripMenuItem
             // 
-            addStartingClothingItemToolStripMenuItem.ForeColor = SystemColors.Control;
+            addStartingClothingItemToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addStartingClothingItemToolStripMenuItem.Name = "addStartingClothingItemToolStripMenuItem";
             addStartingClothingItemToolStripMenuItem.Size = new Size(243, 22);
             addStartingClothingItemToolStripMenuItem.Text = "Add Starting Clothing Item";
@@ -1965,7 +1984,7 @@
             // 
             // removeStartingClothingItemToolStripMenuItem
             // 
-            removeStartingClothingItemToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeStartingClothingItemToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeStartingClothingItemToolStripMenuItem.Name = "removeStartingClothingItemToolStripMenuItem";
             removeStartingClothingItemToolStripMenuItem.Size = new Size(243, 22);
             removeStartingClothingItemToolStripMenuItem.Text = "Remove Starting Clothing Item";
@@ -1973,7 +1992,7 @@
             // 
             // addStartingGearItemToolStripMenuItem
             // 
-            addStartingGearItemToolStripMenuItem.ForeColor = SystemColors.Control;
+            addStartingGearItemToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addStartingGearItemToolStripMenuItem.Name = "addStartingGearItemToolStripMenuItem";
             addStartingGearItemToolStripMenuItem.Size = new Size(243, 22);
             addStartingGearItemToolStripMenuItem.Text = "Add starting Gear Item";
@@ -1981,7 +2000,7 @@
             // 
             // removeStartingGearItemToolStripMenuItem
             // 
-            removeStartingGearItemToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeStartingGearItemToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeStartingGearItemToolStripMenuItem.Name = "removeStartingGearItemToolStripMenuItem";
             removeStartingGearItemToolStripMenuItem.Size = new Size(243, 22);
             removeStartingGearItemToolStripMenuItem.Text = "Remove Starting Gear Item";
@@ -1989,7 +2008,7 @@
             // 
             // addStartingGearAttachmentToolStripMenuItem
             // 
-            addStartingGearAttachmentToolStripMenuItem.ForeColor = SystemColors.Control;
+            addStartingGearAttachmentToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addStartingGearAttachmentToolStripMenuItem.Name = "addStartingGearAttachmentToolStripMenuItem";
             addStartingGearAttachmentToolStripMenuItem.Size = new Size(243, 22);
             addStartingGearAttachmentToolStripMenuItem.Text = "Add Starting Gear Attachment";
@@ -1997,7 +2016,7 @@
             // 
             // removeStartingGearAttachmentToolStripMenuItem
             // 
-            removeStartingGearAttachmentToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeStartingGearAttachmentToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeStartingGearAttachmentToolStripMenuItem.Name = "removeStartingGearAttachmentToolStripMenuItem";
             removeStartingGearAttachmentToolStripMenuItem.Size = new Size(243, 22);
             removeStartingGearAttachmentToolStripMenuItem.Text = "Remove Starting Gear Attachment";
@@ -2005,7 +2024,7 @@
             // 
             // addStartingWeaponToolStripMenuItem
             // 
-            addStartingWeaponToolStripMenuItem.ForeColor = SystemColors.Control;
+            addStartingWeaponToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addStartingWeaponToolStripMenuItem.Name = "addStartingWeaponToolStripMenuItem";
             addStartingWeaponToolStripMenuItem.Size = new Size(243, 22);
             addStartingWeaponToolStripMenuItem.Text = "Add Starting Weapon";
@@ -2013,7 +2032,7 @@
             // 
             // removeStartingWeaponToolStripMenuItem
             // 
-            removeStartingWeaponToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeStartingWeaponToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeStartingWeaponToolStripMenuItem.Name = "removeStartingWeaponToolStripMenuItem";
             removeStartingWeaponToolStripMenuItem.Size = new Size(243, 22);
             removeStartingWeaponToolStripMenuItem.Text = "Remove Starting Weapon";
@@ -2029,7 +2048,7 @@
             // 
             // AddNewP2PMarketCategoryToolStripMenuItem
             // 
-            AddNewP2PMarketCategoryToolStripMenuItem.ForeColor = SystemColors.Control;
+            AddNewP2PMarketCategoryToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             AddNewP2PMarketCategoryToolStripMenuItem.Name = "AddNewP2PMarketCategoryToolStripMenuItem";
             AddNewP2PMarketCategoryToolStripMenuItem.Size = new Size(228, 22);
             AddNewP2PMarketCategoryToolStripMenuItem.Text = "Add New Category";
@@ -2037,7 +2056,7 @@
             // 
             // RemoveP2PMarketCategoryToolStripMenuItem
             // 
-            RemoveP2PMarketCategoryToolStripMenuItem.ForeColor = SystemColors.Control;
+            RemoveP2PMarketCategoryToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             RemoveP2PMarketCategoryToolStripMenuItem.Name = "RemoveP2PMarketCategoryToolStripMenuItem";
             RemoveP2PMarketCategoryToolStripMenuItem.Size = new Size(228, 22);
             RemoveP2PMarketCategoryToolStripMenuItem.Text = "Remove Category";
@@ -2045,7 +2064,7 @@
             // 
             // AddNewP2PMarketSubCategoryToolStripMenuItem
             // 
-            AddNewP2PMarketSubCategoryToolStripMenuItem.ForeColor = SystemColors.Control;
+            AddNewP2PMarketSubCategoryToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             AddNewP2PMarketSubCategoryToolStripMenuItem.Name = "AddNewP2PMarketSubCategoryToolStripMenuItem";
             AddNewP2PMarketSubCategoryToolStripMenuItem.Size = new Size(228, 22);
             AddNewP2PMarketSubCategoryToolStripMenuItem.Text = "Add New Sub Category";
@@ -2053,7 +2072,7 @@
             // 
             // RemoveP2PMarketSubCategoryToolStripMenuItem
             // 
-            RemoveP2PMarketSubCategoryToolStripMenuItem.ForeColor = SystemColors.Control;
+            RemoveP2PMarketSubCategoryToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             RemoveP2PMarketSubCategoryToolStripMenuItem.Name = "RemoveP2PMarketSubCategoryToolStripMenuItem";
             RemoveP2PMarketSubCategoryToolStripMenuItem.Size = new Size(228, 22);
             RemoveP2PMarketSubCategoryToolStripMenuItem.Text = "Remove Sub Category";
@@ -2061,7 +2080,7 @@
             // 
             // AddNewP2PMarketIncludedToolStripMenuItem
             // 
-            AddNewP2PMarketIncludedToolStripMenuItem.ForeColor = SystemColors.Control;
+            AddNewP2PMarketIncludedToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             AddNewP2PMarketIncludedToolStripMenuItem.Name = "AddNewP2PMarketIncludedToolStripMenuItem";
             AddNewP2PMarketIncludedToolStripMenuItem.Size = new Size(228, 22);
             AddNewP2PMarketIncludedToolStripMenuItem.Text = "Add New Included";
@@ -2069,7 +2088,7 @@
             // 
             // RemoveP2PMarketIncludedToolStripMenuItem
             // 
-            RemoveP2PMarketIncludedToolStripMenuItem.ForeColor = SystemColors.Control;
+            RemoveP2PMarketIncludedToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             RemoveP2PMarketIncludedToolStripMenuItem.Name = "RemoveP2PMarketIncludedToolStripMenuItem";
             RemoveP2PMarketIncludedToolStripMenuItem.Size = new Size(228, 22);
             RemoveP2PMarketIncludedToolStripMenuItem.Text = "Remove Included";
@@ -2077,7 +2096,7 @@
             // 
             // AddNewP2PMarketExcludedToolStripMenuItem
             // 
-            AddNewP2PMarketExcludedToolStripMenuItem.ForeColor = SystemColors.Control;
+            AddNewP2PMarketExcludedToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             AddNewP2PMarketExcludedToolStripMenuItem.Name = "AddNewP2PMarketExcludedToolStripMenuItem";
             AddNewP2PMarketExcludedToolStripMenuItem.Size = new Size(228, 22);
             AddNewP2PMarketExcludedToolStripMenuItem.Text = "Add New Excluded";
@@ -2085,7 +2104,7 @@
             // 
             // removeP2PMarketExcludedToolStripMenuItem
             // 
-            removeP2PMarketExcludedToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeP2PMarketExcludedToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeP2PMarketExcludedToolStripMenuItem.Name = "removeP2PMarketExcludedToolStripMenuItem";
             removeP2PMarketExcludedToolStripMenuItem.Size = new Size(228, 22);
             removeP2PMarketExcludedToolStripMenuItem.Text = "Remove Excluded";
@@ -2093,7 +2112,7 @@
             // 
             // addNewP2PTraderToolStripMenuItem
             // 
-            addNewP2PTraderToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewP2PTraderToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewP2PTraderToolStripMenuItem.Name = "addNewP2PTraderToolStripMenuItem";
             addNewP2PTraderToolStripMenuItem.Size = new Size(228, 22);
             addNewP2PTraderToolStripMenuItem.Text = "Add New P2P Trader";
@@ -2101,7 +2120,7 @@
             // 
             // removeP2PTraderToolStripMenuItem
             // 
-            removeP2PTraderToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeP2PTraderToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeP2PTraderToolStripMenuItem.Name = "removeP2PTraderToolStripMenuItem";
             removeP2PTraderToolStripMenuItem.Size = new Size(228, 22);
             removeP2PTraderToolStripMenuItem.Text = "Remove P2P Trader";
@@ -2109,7 +2128,7 @@
             // 
             // addNewExcludedStorageSlotToolStripMenuItem
             // 
-            addNewExcludedStorageSlotToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewExcludedStorageSlotToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewExcludedStorageSlotToolStripMenuItem.Name = "addNewExcludedStorageSlotToolStripMenuItem";
             addNewExcludedStorageSlotToolStripMenuItem.Size = new Size(228, 22);
             addNewExcludedStorageSlotToolStripMenuItem.Text = "Add New Excluded Storage Slot";
@@ -2117,7 +2136,7 @@
             // 
             // removeExcludedStorageSlotToolStripMenuItem
             // 
-            removeExcludedStorageSlotToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeExcludedStorageSlotToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeExcludedStorageSlotToolStripMenuItem.Name = "removeExcludedStorageSlotToolStripMenuItem";
             removeExcludedStorageSlotToolStripMenuItem.Size = new Size(228, 22);
             removeExcludedStorageSlotToolStripMenuItem.Text = "Remove Excluded Storage Slot";
@@ -2125,7 +2144,7 @@
             // 
             // addNewPersonalStorageConfigToolStripMenuItem
             // 
-            addNewPersonalStorageConfigToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewPersonalStorageConfigToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewPersonalStorageConfigToolStripMenuItem.Name = "addNewPersonalStorageConfigToolStripMenuItem";
             addNewPersonalStorageConfigToolStripMenuItem.Size = new Size(228, 22);
             addNewPersonalStorageConfigToolStripMenuItem.Text = "Add New Personal Storage Config";
@@ -2133,7 +2152,7 @@
             // 
             // removePersonalStorageConfigToolStripMenuItem
             // 
-            removePersonalStorageConfigToolStripMenuItem.ForeColor = SystemColors.Control;
+            removePersonalStorageConfigToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removePersonalStorageConfigToolStripMenuItem.Name = "removePersonalStorageConfigToolStripMenuItem";
             removePersonalStorageConfigToolStripMenuItem.Size = new Size(228, 22);
             removePersonalStorageConfigToolStripMenuItem.Text = "Remove Personal Storage Config";
@@ -2141,7 +2160,7 @@
             // 
             // addNewTraderMapFIleToolStripMenuItem
             // 
-            addNewTraderMapFIleToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewTraderMapFIleToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewTraderMapFIleToolStripMenuItem.Name = "addNewTraderMapFIleToolStripMenuItem";
             addNewTraderMapFIleToolStripMenuItem.Size = new Size(228, 22);
             addNewTraderMapFIleToolStripMenuItem.Text = "Add New Trader Map FIle";
@@ -2149,7 +2168,7 @@
             // 
             // removeTraderMapFileToolStripMenuItem
             // 
-            removeTraderMapFileToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeTraderMapFileToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeTraderMapFileToolStripMenuItem.Name = "removeTraderMapFileToolStripMenuItem";
             removeTraderMapFileToolStripMenuItem.Size = new Size(228, 22);
             removeTraderMapFileToolStripMenuItem.Text = "Remove Trader Map File";
@@ -2157,7 +2176,7 @@
             // 
             // addNewTraderNPCToolStripMenuItem
             // 
-            addNewTraderNPCToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewTraderNPCToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewTraderNPCToolStripMenuItem.Name = "addNewTraderNPCToolStripMenuItem";
             addNewTraderNPCToolStripMenuItem.Size = new Size(228, 22);
             addNewTraderNPCToolStripMenuItem.Text = "Add New Trader NPC";
@@ -2165,7 +2184,7 @@
             // 
             // removeTraderNPCToolStripMenuItem
             // 
-            removeTraderNPCToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeTraderNPCToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeTraderNPCToolStripMenuItem.Name = "removeTraderNPCToolStripMenuItem";
             removeTraderNPCToolStripMenuItem.Size = new Size(228, 22);
             removeTraderNPCToolStripMenuItem.Text = "Remove Trader NPC";
@@ -2173,7 +2192,7 @@
             // 
             // addTraderNPCWaypointToolStripMenuItem
             // 
-            addTraderNPCWaypointToolStripMenuItem.ForeColor = SystemColors.Control;
+            addTraderNPCWaypointToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addTraderNPCWaypointToolStripMenuItem.Name = "addTraderNPCWaypointToolStripMenuItem";
             addTraderNPCWaypointToolStripMenuItem.Size = new Size(228, 22);
             addTraderNPCWaypointToolStripMenuItem.Text = "Add Trader NPC Waypoint";
@@ -2181,7 +2200,7 @@
             // 
             // removeTraderNPCWaypointToolStripMenuItem
             // 
-            removeTraderNPCWaypointToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeTraderNPCWaypointToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeTraderNPCWaypointToolStripMenuItem.Name = "removeTraderNPCWaypointToolStripMenuItem";
             removeTraderNPCWaypointToolStripMenuItem.Size = new Size(228, 22);
             removeTraderNPCWaypointToolStripMenuItem.Text = "Remove Trader NPC Waypoint";
@@ -2189,7 +2208,7 @@
             // 
             // addTraderNPCItemToolStripMenuItem
             // 
-            addTraderNPCItemToolStripMenuItem.ForeColor = SystemColors.Control;
+            addTraderNPCItemToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addTraderNPCItemToolStripMenuItem.Name = "addTraderNPCItemToolStripMenuItem";
             addTraderNPCItemToolStripMenuItem.Size = new Size(228, 22);
             addTraderNPCItemToolStripMenuItem.Text = "Add Trader NPC Item";
@@ -2197,7 +2216,7 @@
             // 
             // removeTraderNPCItemToolStripMenuItem
             // 
-            removeTraderNPCItemToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeTraderNPCItemToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeTraderNPCItemToolStripMenuItem.Name = "removeTraderNPCItemToolStripMenuItem";
             removeTraderNPCItemToolStripMenuItem.Size = new Size(228, 22);
             removeTraderNPCItemToolStripMenuItem.Text = "Remove Trader NPC Item";
@@ -2205,7 +2224,7 @@
             // 
             // addNPCTraderNPCAttachmentToolStripMenuItem
             // 
-            addNPCTraderNPCAttachmentToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNPCTraderNPCAttachmentToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNPCTraderNPCAttachmentToolStripMenuItem.Name = "addNPCTraderNPCAttachmentToolStripMenuItem";
             addNPCTraderNPCAttachmentToolStripMenuItem.Size = new Size(228, 22);
             addNPCTraderNPCAttachmentToolStripMenuItem.Text = "Add Item Attachment";
@@ -2213,7 +2232,7 @@
             // 
             // removeTraderNPCAttachmentToolStripMenuItem
             // 
-            removeTraderNPCAttachmentToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeTraderNPCAttachmentToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeTraderNPCAttachmentToolStripMenuItem.Name = "removeTraderNPCAttachmentToolStripMenuItem";
             removeTraderNPCAttachmentToolStripMenuItem.Size = new Size(228, 22);
             removeTraderNPCAttachmentToolStripMenuItem.Text = "Remove Item Attachment";
@@ -2221,7 +2240,7 @@
             // 
             // addTraderNPCPropertyToolStripMenuItem
             // 
-            addTraderNPCPropertyToolStripMenuItem.ForeColor = SystemColors.Control;
+            addTraderNPCPropertyToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addTraderNPCPropertyToolStripMenuItem.Name = "addTraderNPCPropertyToolStripMenuItem";
             addTraderNPCPropertyToolStripMenuItem.Size = new Size(228, 22);
             addTraderNPCPropertyToolStripMenuItem.Text = "Add Trader NPC Property";
@@ -2229,7 +2248,7 @@
             // 
             // removeTraderNPCPropertyToolStripMenuItem
             // 
-            removeTraderNPCPropertyToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeTraderNPCPropertyToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeTraderNPCPropertyToolStripMenuItem.Name = "removeTraderNPCPropertyToolStripMenuItem";
             removeTraderNPCPropertyToolStripMenuItem.Size = new Size(228, 22);
             removeTraderNPCPropertyToolStripMenuItem.Text = "Remove Trader NPC Property";
@@ -2237,7 +2256,7 @@
             // 
             // checkNPCIsInAZoneToolStripMenuItem
             // 
-            checkNPCIsInAZoneToolStripMenuItem.ForeColor = SystemColors.Control;
+            checkNPCIsInAZoneToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             checkNPCIsInAZoneToolStripMenuItem.Name = "checkNPCIsInAZoneToolStripMenuItem";
             checkNPCIsInAZoneToolStripMenuItem.Size = new Size(228, 22);
             checkNPCIsInAZoneToolStripMenuItem.Text = "Check NPC is in a Zone";
@@ -2245,7 +2264,7 @@
             // 
             // moveTraderNPCWaypointUpToolStripMenuItem
             // 
-            moveTraderNPCWaypointUpToolStripMenuItem.ForeColor = SystemColors.Control;
+            moveTraderNPCWaypointUpToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             moveTraderNPCWaypointUpToolStripMenuItem.Name = "moveTraderNPCWaypointUpToolStripMenuItem";
             moveTraderNPCWaypointUpToolStripMenuItem.Size = new Size(228, 22);
             moveTraderNPCWaypointUpToolStripMenuItem.Text = "Move Trader NPC Waypoint Up";
@@ -2253,7 +2272,7 @@
             // 
             // moveTraderNPCWaypointDownToolStripMenuItem
             // 
-            moveTraderNPCWaypointDownToolStripMenuItem.ForeColor = SystemColors.Control;
+            moveTraderNPCWaypointDownToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             moveTraderNPCWaypointDownToolStripMenuItem.Name = "moveTraderNPCWaypointDownToolStripMenuItem";
             moveTraderNPCWaypointDownToolStripMenuItem.Size = new Size(228, 22);
             moveTraderNPCWaypointDownToolStripMenuItem.Text = "Move trader NPC Waypoint Down";
@@ -2269,7 +2288,7 @@
             // 
             // addNewMarketCategoryFileToolStripMenuItem
             // 
-            addNewMarketCategoryFileToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewMarketCategoryFileToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewMarketCategoryFileToolStripMenuItem.Name = "addNewMarketCategoryFileToolStripMenuItem";
             addNewMarketCategoryFileToolStripMenuItem.Size = new Size(214, 22);
             addNewMarketCategoryFileToolStripMenuItem.Text = "Add New Market Category File";
@@ -2277,7 +2296,7 @@
             // 
             // removeMarketCategoryFileToolStripMenuItem
             // 
-            removeMarketCategoryFileToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeMarketCategoryFileToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeMarketCategoryFileToolStripMenuItem.Name = "removeMarketCategoryFileToolStripMenuItem";
             removeMarketCategoryFileToolStripMenuItem.Size = new Size(214, 22);
             removeMarketCategoryFileToolStripMenuItem.Text = "Remove Market Category File";
@@ -2285,7 +2304,7 @@
             // 
             // addNewFolderToolStripMenuItem
             // 
-            addNewFolderToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewFolderToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewFolderToolStripMenuItem.Name = "addNewFolderToolStripMenuItem";
             addNewFolderToolStripMenuItem.Size = new Size(214, 22);
             addNewFolderToolStripMenuItem.Text = "Add New Folder";
@@ -2293,7 +2312,7 @@
             // 
             // deleteFolderToolStripMenuItem
             // 
-            deleteFolderToolStripMenuItem.ForeColor = SystemColors.Control;
+            deleteFolderToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             deleteFolderToolStripMenuItem.Name = "deleteFolderToolStripMenuItem";
             deleteFolderToolStripMenuItem.Size = new Size(214, 22);
             deleteFolderToolStripMenuItem.Text = "Delete Folder";
@@ -2301,7 +2320,7 @@
             // 
             // moveCategoryToolStripMenuItem
             // 
-            moveCategoryToolStripMenuItem.ForeColor = SystemColors.Control;
+            moveCategoryToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             moveCategoryToolStripMenuItem.Name = "moveCategoryToolStripMenuItem";
             moveCategoryToolStripMenuItem.Size = new Size(214, 22);
             moveCategoryToolStripMenuItem.Text = "Move Category";
@@ -2309,7 +2328,7 @@
             // 
             // addNewMarketItemToolStripMenuItem
             // 
-            addNewMarketItemToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewMarketItemToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewMarketItemToolStripMenuItem.Name = "addNewMarketItemToolStripMenuItem";
             addNewMarketItemToolStripMenuItem.Size = new Size(214, 22);
             addNewMarketItemToolStripMenuItem.Text = "Add New Market Item";
@@ -2317,7 +2336,7 @@
             // 
             // removeMarketItemToolStripMenuItem
             // 
-            removeMarketItemToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeMarketItemToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeMarketItemToolStripMenuItem.Name = "removeMarketItemToolStripMenuItem";
             removeMarketItemToolStripMenuItem.Size = new Size(214, 22);
             removeMarketItemToolStripMenuItem.Text = "Remove Market Item";
@@ -2325,7 +2344,7 @@
             // 
             // moveMarketItemToolStripMenuItem
             // 
-            moveMarketItemToolStripMenuItem.ForeColor = SystemColors.Control;
+            moveMarketItemToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             moveMarketItemToolStripMenuItem.Name = "moveMarketItemToolStripMenuItem";
             moveMarketItemToolStripMenuItem.Size = new Size(214, 22);
             moveMarketItemToolStripMenuItem.Text = "Move Market Item";
@@ -2333,7 +2352,7 @@
             // 
             // addItemAttachmentToolStripMenuItem
             // 
-            addItemAttachmentToolStripMenuItem.ForeColor = SystemColors.Control;
+            addItemAttachmentToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addItemAttachmentToolStripMenuItem.Name = "addItemAttachmentToolStripMenuItem";
             addItemAttachmentToolStripMenuItem.Size = new Size(214, 22);
             addItemAttachmentToolStripMenuItem.Text = "Add Item Attachment";
@@ -2341,7 +2360,7 @@
             // 
             // removeItemAttachmentToolStripMenuItem
             // 
-            removeItemAttachmentToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeItemAttachmentToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeItemAttachmentToolStripMenuItem.Name = "removeItemAttachmentToolStripMenuItem";
             removeItemAttachmentToolStripMenuItem.Size = new Size(214, 22);
             removeItemAttachmentToolStripMenuItem.Text = "Remove Item Attachment";
@@ -2349,7 +2368,7 @@
             // 
             // addItemVariantToolStripMenuItem
             // 
-            addItemVariantToolStripMenuItem.ForeColor = SystemColors.Control;
+            addItemVariantToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addItemVariantToolStripMenuItem.Name = "addItemVariantToolStripMenuItem";
             addItemVariantToolStripMenuItem.Size = new Size(214, 22);
             addItemVariantToolStripMenuItem.Text = "Add Item Variant";
@@ -2357,7 +2376,7 @@
             // 
             // removeItemVariantToolStripMenuItem
             // 
-            removeItemVariantToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeItemVariantToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeItemVariantToolStripMenuItem.Name = "removeItemVariantToolStripMenuItem";
             removeItemVariantToolStripMenuItem.Size = new Size(214, 22);
             removeItemVariantToolStripMenuItem.Text = "Remove Item Variant";
@@ -2365,7 +2384,7 @@
             // 
             // addItemVariantAutoSearchToolStripMenuItem
             // 
-            addItemVariantAutoSearchToolStripMenuItem.ForeColor = SystemColors.Control;
+            addItemVariantAutoSearchToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addItemVariantAutoSearchToolStripMenuItem.Name = "addItemVariantAutoSearchToolStripMenuItem";
             addItemVariantAutoSearchToolStripMenuItem.Size = new Size(214, 22);
             addItemVariantAutoSearchToolStripMenuItem.Text = "Add Item Variant Auto Search";
@@ -2373,7 +2392,7 @@
             // 
             // createItemFromItemVariantToolStripMenuItem
             // 
-            createItemFromItemVariantToolStripMenuItem.ForeColor = SystemColors.Control;
+            createItemFromItemVariantToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             createItemFromItemVariantToolStripMenuItem.Name = "createItemFromItemVariantToolStripMenuItem";
             createItemFromItemVariantToolStripMenuItem.Size = new Size(214, 22);
             createItemFromItemVariantToolStripMenuItem.Text = "Create Item From Item Variant";
@@ -2381,7 +2400,7 @@
             // 
             // addCategoryToTraderToolStripMenuItem
             // 
-            addCategoryToTraderToolStripMenuItem.ForeColor = SystemColors.Control;
+            addCategoryToTraderToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addCategoryToTraderToolStripMenuItem.Name = "addCategoryToTraderToolStripMenuItem";
             addCategoryToTraderToolStripMenuItem.Size = new Size(214, 22);
             addCategoryToTraderToolStripMenuItem.Text = "Add Category To Trader";
@@ -2389,7 +2408,7 @@
             // 
             // removeCategoryFromTraderToolStripMenuItem
             // 
-            removeCategoryFromTraderToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeCategoryFromTraderToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeCategoryFromTraderToolStripMenuItem.Name = "removeCategoryFromTraderToolStripMenuItem";
             removeCategoryFromTraderToolStripMenuItem.Size = new Size(214, 22);
             removeCategoryFromTraderToolStripMenuItem.Text = "Remove Category From Trader";
@@ -2397,7 +2416,7 @@
             // 
             // addItemToTraderToolStripMenuItem
             // 
-            addItemToTraderToolStripMenuItem.ForeColor = SystemColors.Control;
+            addItemToTraderToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addItemToTraderToolStripMenuItem.Name = "addItemToTraderToolStripMenuItem";
             addItemToTraderToolStripMenuItem.Size = new Size(214, 22);
             addItemToTraderToolStripMenuItem.Text = "Add Item To Trader";
@@ -2405,7 +2424,7 @@
             // 
             // removeItemFromTraderToolStripMenuItem
             // 
-            removeItemFromTraderToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeItemFromTraderToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeItemFromTraderToolStripMenuItem.Name = "removeItemFromTraderToolStripMenuItem";
             removeItemFromTraderToolStripMenuItem.Size = new Size(214, 22);
             removeItemFromTraderToolStripMenuItem.Text = "Remove Item From Trader";
@@ -2413,7 +2432,7 @@
             // 
             // checkForMissingTraderItemsToolStripMenuItem
             // 
-            checkForMissingTraderItemsToolStripMenuItem.ForeColor = SystemColors.Control;
+            checkForMissingTraderItemsToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             checkForMissingTraderItemsToolStripMenuItem.Name = "checkForMissingTraderItemsToolStripMenuItem";
             checkForMissingTraderItemsToolStripMenuItem.Size = new Size(214, 22);
             checkForMissingTraderItemsToolStripMenuItem.Text = "Check For Missing Trader Items";
@@ -2421,7 +2440,7 @@
             // 
             // previewTraderToolStripMenuItem
             // 
-            previewTraderToolStripMenuItem.ForeColor = SystemColors.Control;
+            previewTraderToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             previewTraderToolStripMenuItem.Name = "previewTraderToolStripMenuItem";
             previewTraderToolStripMenuItem.Size = new Size(214, 22);
             previewTraderToolStripMenuItem.Text = "Preview Trader";
@@ -2429,7 +2448,7 @@
             // 
             // addNewTraderZoneToolStripMenuItem
             // 
-            addNewTraderZoneToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewTraderZoneToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewTraderZoneToolStripMenuItem.Name = "addNewTraderZoneToolStripMenuItem";
             addNewTraderZoneToolStripMenuItem.Size = new Size(214, 22);
             addNewTraderZoneToolStripMenuItem.Text = "Add New Trader Zone";
@@ -2437,7 +2456,7 @@
             // 
             // removeTraderZoneToolStripMenuItem
             // 
-            removeTraderZoneToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeTraderZoneToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeTraderZoneToolStripMenuItem.Name = "removeTraderZoneToolStripMenuItem";
             removeTraderZoneToolStripMenuItem.Size = new Size(214, 22);
             removeTraderZoneToolStripMenuItem.Text = "Remove Trader Zone";
@@ -2445,7 +2464,7 @@
             // 
             // addNewTraderFileToolStripMenuItem
             // 
-            addNewTraderFileToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewTraderFileToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewTraderFileToolStripMenuItem.Name = "addNewTraderFileToolStripMenuItem";
             addNewTraderFileToolStripMenuItem.Size = new Size(214, 22);
             addNewTraderFileToolStripMenuItem.Text = "Add New Trader File";
@@ -2453,7 +2472,7 @@
             // 
             // removeTraderFileToolStripMenuItem
             // 
-            removeTraderFileToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeTraderFileToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeTraderFileToolStripMenuItem.Name = "removeTraderFileToolStripMenuItem";
             removeTraderFileToolStripMenuItem.Size = new Size(214, 22);
             removeTraderFileToolStripMenuItem.Text = "Remove Trader file";
@@ -2461,7 +2480,7 @@
             // 
             // clearStockToolStripMenuItem
             // 
-            clearStockToolStripMenuItem.ForeColor = SystemColors.Control;
+            clearStockToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             clearStockToolStripMenuItem.Name = "clearStockToolStripMenuItem";
             clearStockToolStripMenuItem.Size = new Size(214, 22);
             clearStockToolStripMenuItem.Text = "Clear Stock";
@@ -2469,7 +2488,7 @@
             // 
             // importTraderNPCWaypointsToolStripMenuItem
             // 
-            importTraderNPCWaypointsToolStripMenuItem.ForeColor = SystemColors.Control;
+            importTraderNPCWaypointsToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             importTraderNPCWaypointsToolStripMenuItem.Name = "importTraderNPCWaypointsToolStripMenuItem";
             importTraderNPCWaypointsToolStripMenuItem.Size = new Size(214, 22);
             importTraderNPCWaypointsToolStripMenuItem.Text = "Import Trader NPC Waypoints";
@@ -2477,7 +2496,7 @@
             // 
             // exportTraderNPCWaypointsToolStripMenuItem
             // 
-            exportTraderNPCWaypointsToolStripMenuItem.ForeColor = SystemColors.Control;
+            exportTraderNPCWaypointsToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             exportTraderNPCWaypointsToolStripMenuItem.Name = "exportTraderNPCWaypointsToolStripMenuItem";
             exportTraderNPCWaypointsToolStripMenuItem.Size = new Size(214, 22);
             exportTraderNPCWaypointsToolStripMenuItem.Text = "Export Trader NPC Waypoints";
@@ -2493,35 +2512,35 @@
             // 
             // toolStripMenuItem1
             // 
-            toolStripMenuItem1.ForeColor = SystemColors.Control;
+            toolStripMenuItem1.ForeColor = Color.FromArgb(230, 230, 230);
             toolStripMenuItem1.Name = "toolStripMenuItem1";
             toolStripMenuItem1.Size = new Size(201, 22);
             toolStripMenuItem1.Text = "Add New Explosion Target";
             // 
             // toolStripMenuItem2
             // 
-            toolStripMenuItem2.ForeColor = SystemColors.Control;
+            toolStripMenuItem2.ForeColor = Color.FromArgb(230, 230, 230);
             toolStripMenuItem2.Name = "toolStripMenuItem2";
             toolStripMenuItem2.Size = new Size(201, 22);
             toolStripMenuItem2.Text = "Remove Explosion Target";
             // 
             // toolStripMenuItem3
             // 
-            toolStripMenuItem3.ForeColor = SystemColors.Control;
+            toolStripMenuItem3.ForeColor = Color.FromArgb(230, 230, 230);
             toolStripMenuItem3.Name = "toolStripMenuItem3";
             toolStripMenuItem3.Size = new Size(201, 22);
             toolStripMenuItem3.Text = "Add New Explosive Projectile";
             // 
             // toolStripMenuItem4
             // 
-            toolStripMenuItem4.ForeColor = SystemColors.Control;
+            toolStripMenuItem4.ForeColor = Color.FromArgb(230, 230, 230);
             toolStripMenuItem4.Name = "toolStripMenuItem4";
             toolStripMenuItem4.Size = new Size(201, 22);
             toolStripMenuItem4.Text = "Remove Explosive Projectile";
             // 
             // questFlowPreviewToolStripMenuItem
             // 
-            questFlowPreviewToolStripMenuItem.ForeColor = SystemColors.Control;
+            questFlowPreviewToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             questFlowPreviewToolStripMenuItem.Name = "questFlowPreviewToolStripMenuItem";
             questFlowPreviewToolStripMenuItem.Size = new Size(201, 22);
             questFlowPreviewToolStripMenuItem.Text = "Quest Flow Preview";
@@ -2529,7 +2548,7 @@
             // 
             // addNPCWaypointsToolStripMenuItem
             // 
-            addNPCWaypointsToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNPCWaypointsToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNPCWaypointsToolStripMenuItem.Name = "addNPCWaypointsToolStripMenuItem";
             addNPCWaypointsToolStripMenuItem.Size = new Size(201, 22);
             addNPCWaypointsToolStripMenuItem.Text = "Add NPC Waypoints";
@@ -2537,7 +2556,7 @@
             // 
             // removeNPCWaypointsToolStripMenuItem
             // 
-            removeNPCWaypointsToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeNPCWaypointsToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeNPCWaypointsToolStripMenuItem.Name = "removeNPCWaypointsToolStripMenuItem";
             removeNPCWaypointsToolStripMenuItem.Size = new Size(201, 22);
             removeNPCWaypointsToolStripMenuItem.Text = "Remove NPC Waypoints";
@@ -2545,7 +2564,7 @@
             // 
             // moveNPCWaypointUpToolStripMenuItem
             // 
-            moveNPCWaypointUpToolStripMenuItem.ForeColor = SystemColors.Control;
+            moveNPCWaypointUpToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             moveNPCWaypointUpToolStripMenuItem.Name = "moveNPCWaypointUpToolStripMenuItem";
             moveNPCWaypointUpToolStripMenuItem.Size = new Size(201, 22);
             moveNPCWaypointUpToolStripMenuItem.Text = "Move NPC Waypoint Up";
@@ -2553,7 +2572,7 @@
             // 
             // moveNPCWaypointDownToolStripMenuItem
             // 
-            moveNPCWaypointDownToolStripMenuItem.ForeColor = SystemColors.Control;
+            moveNPCWaypointDownToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             moveNPCWaypointDownToolStripMenuItem.Name = "moveNPCWaypointDownToolStripMenuItem";
             moveNPCWaypointDownToolStripMenuItem.Size = new Size(201, 22);
             moveNPCWaypointDownToolStripMenuItem.Text = "Move NPC Waypoint Down";
@@ -2561,7 +2580,7 @@
             // 
             // addPreQuestToolStripMenuItem
             // 
-            addPreQuestToolStripMenuItem.ForeColor = SystemColors.Control;
+            addPreQuestToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addPreQuestToolStripMenuItem.Name = "addPreQuestToolStripMenuItem";
             addPreQuestToolStripMenuItem.Size = new Size(201, 22);
             addPreQuestToolStripMenuItem.Text = "Add Pre Quest";
@@ -2569,7 +2588,7 @@
             // 
             // removePreQuestToolStripMenuItem
             // 
-            removePreQuestToolStripMenuItem.ForeColor = SystemColors.Control;
+            removePreQuestToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removePreQuestToolStripMenuItem.Name = "removePreQuestToolStripMenuItem";
             removePreQuestToolStripMenuItem.Size = new Size(201, 22);
             removePreQuestToolStripMenuItem.Text = "Remove Pre Quest";
@@ -2577,7 +2596,7 @@
             // 
             // addFollowUpToolStripMenuItem
             // 
-            addFollowUpToolStripMenuItem.ForeColor = SystemColors.Control;
+            addFollowUpToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addFollowUpToolStripMenuItem.Name = "addFollowUpToolStripMenuItem";
             addFollowUpToolStripMenuItem.Size = new Size(201, 22);
             addFollowUpToolStripMenuItem.Text = "Add Follow Up";
@@ -2585,7 +2604,7 @@
             // 
             // removeFollowUpToolStripMenuItem
             // 
-            removeFollowUpToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeFollowUpToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeFollowUpToolStripMenuItem.Name = "removeFollowUpToolStripMenuItem";
             removeFollowUpToolStripMenuItem.Size = new Size(201, 22);
             removeFollowUpToolStripMenuItem.Text = "Remove Follow Up";
@@ -2593,7 +2612,7 @@
             // 
             // jumpToQuestToolStripMenuItem
             // 
-            jumpToQuestToolStripMenuItem.ForeColor = SystemColors.Control;
+            jumpToQuestToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             jumpToQuestToolStripMenuItem.Name = "jumpToQuestToolStripMenuItem";
             jumpToQuestToolStripMenuItem.Size = new Size(201, 22);
             jumpToQuestToolStripMenuItem.Text = "Jump to Quest";
@@ -2601,7 +2620,7 @@
             // 
             // addQuestGiverToolStripMenuItem
             // 
-            addQuestGiverToolStripMenuItem.ForeColor = SystemColors.Control;
+            addQuestGiverToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addQuestGiverToolStripMenuItem.Name = "addQuestGiverToolStripMenuItem";
             addQuestGiverToolStripMenuItem.Size = new Size(201, 22);
             addQuestGiverToolStripMenuItem.Text = "Add Quest Giver";
@@ -2609,7 +2628,7 @@
             // 
             // removeQuestGiverToolStripMenuItem
             // 
-            removeQuestGiverToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeQuestGiverToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeQuestGiverToolStripMenuItem.Name = "removeQuestGiverToolStripMenuItem";
             removeQuestGiverToolStripMenuItem.Size = new Size(201, 22);
             removeQuestGiverToolStripMenuItem.Text = "Remove Quest Giver";
@@ -2617,7 +2636,7 @@
             // 
             // addQuestTurnInToolStripMenuItem
             // 
-            addQuestTurnInToolStripMenuItem.ForeColor = SystemColors.Control;
+            addQuestTurnInToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addQuestTurnInToolStripMenuItem.Name = "addQuestTurnInToolStripMenuItem";
             addQuestTurnInToolStripMenuItem.Size = new Size(201, 22);
             addQuestTurnInToolStripMenuItem.Text = "Add Quest Turn In";
@@ -2625,7 +2644,7 @@
             // 
             // removeQuestTurnInToolStripMenuItem
             // 
-            removeQuestTurnInToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeQuestTurnInToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeQuestTurnInToolStripMenuItem.Name = "removeQuestTurnInToolStripMenuItem";
             removeQuestTurnInToolStripMenuItem.Size = new Size(201, 22);
             removeQuestTurnInToolStripMenuItem.Text = "Remove Quest Turn In";
@@ -2633,7 +2652,7 @@
             // 
             // jumpToNPCToolStripMenuItem
             // 
-            jumpToNPCToolStripMenuItem.ForeColor = SystemColors.Control;
+            jumpToNPCToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             jumpToNPCToolStripMenuItem.Name = "jumpToNPCToolStripMenuItem";
             jumpToNPCToolStripMenuItem.Size = new Size(201, 22);
             jumpToNPCToolStripMenuItem.Text = "Jump To NPC";
@@ -2641,7 +2660,7 @@
             // 
             // addObjectiveToolStripMenuItem
             // 
-            addObjectiveToolStripMenuItem.ForeColor = SystemColors.Control;
+            addObjectiveToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addObjectiveToolStripMenuItem.Name = "addObjectiveToolStripMenuItem";
             addObjectiveToolStripMenuItem.Size = new Size(201, 22);
             addObjectiveToolStripMenuItem.Text = "Add Objective";
@@ -2649,7 +2668,7 @@
             // 
             // removeObjectiveToolStripMenuItem
             // 
-            removeObjectiveToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeObjectiveToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeObjectiveToolStripMenuItem.Name = "removeObjectiveToolStripMenuItem";
             removeObjectiveToolStripMenuItem.Size = new Size(201, 22);
             removeObjectiveToolStripMenuItem.Text = "Remove Objective";
@@ -2657,7 +2676,7 @@
             // 
             // jumpToObjectiveToolStripMenuItem
             // 
-            jumpToObjectiveToolStripMenuItem.ForeColor = SystemColors.Control;
+            jumpToObjectiveToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             jumpToObjectiveToolStripMenuItem.Name = "jumpToObjectiveToolStripMenuItem";
             jumpToObjectiveToolStripMenuItem.Size = new Size(201, 22);
             jumpToObjectiveToolStripMenuItem.Text = "Jump to Objective";
@@ -2665,7 +2684,7 @@
             // 
             // moveObjectiveUpToolStripMenuItem
             // 
-            moveObjectiveUpToolStripMenuItem.ForeColor = SystemColors.Control;
+            moveObjectiveUpToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             moveObjectiveUpToolStripMenuItem.Name = "moveObjectiveUpToolStripMenuItem";
             moveObjectiveUpToolStripMenuItem.Size = new Size(201, 22);
             moveObjectiveUpToolStripMenuItem.Text = "Move Objective Up";
@@ -2673,7 +2692,7 @@
             // 
             // moveObjectiveDownToolStripMenuItem
             // 
-            moveObjectiveDownToolStripMenuItem.ForeColor = SystemColors.Control;
+            moveObjectiveDownToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             moveObjectiveDownToolStripMenuItem.Name = "moveObjectiveDownToolStripMenuItem";
             moveObjectiveDownToolStripMenuItem.Size = new Size(201, 22);
             moveObjectiveDownToolStripMenuItem.Text = "Move Objective Down";
@@ -2681,7 +2700,7 @@
             // 
             // addQuestItemToolStripMenuItem
             // 
-            addQuestItemToolStripMenuItem.ForeColor = SystemColors.Control;
+            addQuestItemToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addQuestItemToolStripMenuItem.Name = "addQuestItemToolStripMenuItem";
             addQuestItemToolStripMenuItem.Size = new Size(201, 22);
             addQuestItemToolStripMenuItem.Text = "Add Quest Item";
@@ -2689,7 +2708,7 @@
             // 
             // removeQuestItemToolStripMenuItem
             // 
-            removeQuestItemToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeQuestItemToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeQuestItemToolStripMenuItem.Name = "removeQuestItemToolStripMenuItem";
             removeQuestItemToolStripMenuItem.Size = new Size(201, 22);
             removeQuestItemToolStripMenuItem.Text = "Remove Quest Item";
@@ -2697,7 +2716,7 @@
             // 
             // addQuestRewardItemToolStripMenuItem
             // 
-            addQuestRewardItemToolStripMenuItem.ForeColor = SystemColors.Control;
+            addQuestRewardItemToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addQuestRewardItemToolStripMenuItem.Name = "addQuestRewardItemToolStripMenuItem";
             addQuestRewardItemToolStripMenuItem.Size = new Size(201, 22);
             addQuestRewardItemToolStripMenuItem.Text = "Add Quest Reward Item";
@@ -2705,7 +2724,7 @@
             // 
             // removeQuestRewardItemToolStripMenuItem
             // 
-            removeQuestRewardItemToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeQuestRewardItemToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeQuestRewardItemToolStripMenuItem.Name = "removeQuestRewardItemToolStripMenuItem";
             removeQuestRewardItemToolStripMenuItem.Size = new Size(201, 22);
             removeQuestRewardItemToolStripMenuItem.Text = "Remove Quest Reward Item";
@@ -2713,7 +2732,7 @@
             // 
             // removeAttachmentToolStripMenuItem
             // 
-            removeAttachmentToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeAttachmentToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeAttachmentToolStripMenuItem.Name = "removeAttachmentToolStripMenuItem";
             removeAttachmentToolStripMenuItem.Size = new Size(201, 22);
             removeAttachmentToolStripMenuItem.Text = "Remove Attachment";
@@ -2721,7 +2740,7 @@
             // 
             // addAttachmentToolStripMenuItem
             // 
-            addAttachmentToolStripMenuItem.ForeColor = SystemColors.Control;
+            addAttachmentToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addAttachmentToolStripMenuItem.Name = "addAttachmentToolStripMenuItem";
             addAttachmentToolStripMenuItem.Size = new Size(201, 22);
             addAttachmentToolStripMenuItem.Text = "Add Attachment";
@@ -2729,7 +2748,7 @@
             // 
             // addFactionRepToolStripMenuItem
             // 
-            addFactionRepToolStripMenuItem.ForeColor = SystemColors.Control;
+            addFactionRepToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addFactionRepToolStripMenuItem.Name = "addFactionRepToolStripMenuItem";
             addFactionRepToolStripMenuItem.Size = new Size(201, 22);
             addFactionRepToolStripMenuItem.Text = "Add Faction Rep";
@@ -2737,7 +2756,7 @@
             // 
             // removeFactionRepToolStripMenuItem
             // 
-            removeFactionRepToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeFactionRepToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeFactionRepToolStripMenuItem.Name = "removeFactionRepToolStripMenuItem";
             removeFactionRepToolStripMenuItem.Size = new Size(201, 22);
             removeFactionRepToolStripMenuItem.Text = "Remove Faction rep";
@@ -2753,7 +2772,7 @@
             // 
             // addNewObjectiveToolStripMenuItem
             // 
-            addNewObjectiveToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewObjectiveToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewObjectiveToolStripMenuItem.Name = "addNewObjectiveToolStripMenuItem";
             addNewObjectiveToolStripMenuItem.Size = new Size(215, 22);
             addNewObjectiveToolStripMenuItem.Text = "Add Objective";
@@ -2761,7 +2780,7 @@
             // 
             // removeObjectiveToolStripMenuItem1
             // 
-            removeObjectiveToolStripMenuItem1.ForeColor = SystemColors.Control;
+            removeObjectiveToolStripMenuItem1.ForeColor = Color.FromArgb(230, 230, 230);
             removeObjectiveToolStripMenuItem1.Name = "removeObjectiveToolStripMenuItem1";
             removeObjectiveToolStripMenuItem1.Size = new Size(215, 22);
             removeObjectiveToolStripMenuItem1.Text = "Remove Objective";
@@ -2769,7 +2788,7 @@
             // 
             // addActionNameToolStripMenuItem
             // 
-            addActionNameToolStripMenuItem.ForeColor = SystemColors.Control;
+            addActionNameToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addActionNameToolStripMenuItem.Name = "addActionNameToolStripMenuItem";
             addActionNameToolStripMenuItem.Size = new Size(215, 22);
             addActionNameToolStripMenuItem.Text = "Add Action Name";
@@ -2777,7 +2796,7 @@
             // 
             // removeActionNameToolStripMenuItem
             // 
-            removeActionNameToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeActionNameToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeActionNameToolStripMenuItem.Name = "removeActionNameToolStripMenuItem";
             removeActionNameToolStripMenuItem.Size = new Size(215, 22);
             removeActionNameToolStripMenuItem.Text = "Remove Action Name";
@@ -2785,7 +2804,7 @@
             // 
             // addAllowedClassNamesToolStripMenuItem
             // 
-            addAllowedClassNamesToolStripMenuItem.ForeColor = SystemColors.Control;
+            addAllowedClassNamesToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addAllowedClassNamesToolStripMenuItem.Name = "addAllowedClassNamesToolStripMenuItem";
             addAllowedClassNamesToolStripMenuItem.Size = new Size(215, 22);
             addAllowedClassNamesToolStripMenuItem.Text = "Add Allowed ClassNames";
@@ -2793,7 +2812,7 @@
             // 
             // removeAllowedClassNameToolStripMenuItem
             // 
-            removeAllowedClassNameToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeAllowedClassNameToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeAllowedClassNameToolStripMenuItem.Name = "removeAllowedClassNameToolStripMenuItem";
             removeAllowedClassNameToolStripMenuItem.Size = new Size(215, 22);
             removeAllowedClassNameToolStripMenuItem.Text = "Remove Allowed ClassName";
@@ -2801,7 +2820,7 @@
             // 
             // addExcludedClassNameToolStripMenuItem
             // 
-            addExcludedClassNameToolStripMenuItem.ForeColor = SystemColors.Control;
+            addExcludedClassNameToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addExcludedClassNameToolStripMenuItem.Name = "addExcludedClassNameToolStripMenuItem";
             addExcludedClassNameToolStripMenuItem.Size = new Size(215, 22);
             addExcludedClassNameToolStripMenuItem.Text = "Add Excluded ClassName";
@@ -2809,7 +2828,7 @@
             // 
             // removeExcludedClassNameToolStripMenuItem
             // 
-            removeExcludedClassNameToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeExcludedClassNameToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeExcludedClassNameToolStripMenuItem.Name = "removeExcludedClassNameToolStripMenuItem";
             removeExcludedClassNameToolStripMenuItem.Size = new Size(215, 22);
             removeExcludedClassNameToolStripMenuItem.Text = "Remove Excluded ClassName";
@@ -2817,7 +2836,7 @@
             // 
             // addAllowedWeaponsToolStripMenuItem
             // 
-            addAllowedWeaponsToolStripMenuItem.ForeColor = SystemColors.Control;
+            addAllowedWeaponsToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addAllowedWeaponsToolStripMenuItem.Name = "addAllowedWeaponsToolStripMenuItem";
             addAllowedWeaponsToolStripMenuItem.Size = new Size(215, 22);
             addAllowedWeaponsToolStripMenuItem.Text = "Add Allowed Weapons";
@@ -2825,7 +2844,7 @@
             // 
             // removeAllowedWeaponToolStripMenuItem
             // 
-            removeAllowedWeaponToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeAllowedWeaponToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeAllowedWeaponToolStripMenuItem.Name = "removeAllowedWeaponToolStripMenuItem";
             removeAllowedWeaponToolStripMenuItem.Size = new Size(215, 22);
             removeAllowedWeaponToolStripMenuItem.Text = "Remove Allowed Weapon";
@@ -2833,7 +2852,7 @@
             // 
             // addAllowedDamageZoneToolStripMenuItem
             // 
-            addAllowedDamageZoneToolStripMenuItem.ForeColor = SystemColors.Control;
+            addAllowedDamageZoneToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addAllowedDamageZoneToolStripMenuItem.Name = "addAllowedDamageZoneToolStripMenuItem";
             addAllowedDamageZoneToolStripMenuItem.Size = new Size(215, 22);
             addAllowedDamageZoneToolStripMenuItem.Text = "Add Allowed Damage Zone";
@@ -2841,7 +2860,7 @@
             // 
             // removeAllowedDamageZoneToolStripMenuItem
             // 
-            removeAllowedDamageZoneToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeAllowedDamageZoneToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeAllowedDamageZoneToolStripMenuItem.Name = "removeAllowedDamageZoneToolStripMenuItem";
             removeAllowedDamageZoneToolStripMenuItem.Size = new Size(215, 22);
             removeAllowedDamageZoneToolStripMenuItem.Text = "Remove Allowed Damage Zone";
@@ -2849,7 +2868,7 @@
             // 
             // addCollectionItemToolStripMenuItem
             // 
-            addCollectionItemToolStripMenuItem.ForeColor = SystemColors.Control;
+            addCollectionItemToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addCollectionItemToolStripMenuItem.Name = "addCollectionItemToolStripMenuItem";
             addCollectionItemToolStripMenuItem.Size = new Size(215, 22);
             addCollectionItemToolStripMenuItem.Text = "Add Collection Item";
@@ -2857,7 +2876,7 @@
             // 
             // removeCollectionItemToolStripMenuItem
             // 
-            removeCollectionItemToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeCollectionItemToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeCollectionItemToolStripMenuItem.Name = "removeCollectionItemToolStripMenuItem";
             removeCollectionItemToolStripMenuItem.Size = new Size(215, 22);
             removeCollectionItemToolStripMenuItem.Text = "Remove Collection Item";
@@ -2865,7 +2884,7 @@
             // 
             // addObjectiveItemToolStripMenuItem
             // 
-            addObjectiveItemToolStripMenuItem.ForeColor = SystemColors.Control;
+            addObjectiveItemToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addObjectiveItemToolStripMenuItem.Name = "addObjectiveItemToolStripMenuItem";
             addObjectiveItemToolStripMenuItem.Size = new Size(215, 22);
             addObjectiveItemToolStripMenuItem.Text = "Add Objective Item";
@@ -2873,7 +2892,7 @@
             // 
             // removeItemToolStripMenuItem1
             // 
-            removeItemToolStripMenuItem1.ForeColor = SystemColors.Control;
+            removeItemToolStripMenuItem1.ForeColor = Color.FromArgb(230, 230, 230);
             removeItemToolStripMenuItem1.Name = "removeItemToolStripMenuItem1";
             removeItemToolStripMenuItem1.Size = new Size(215, 22);
             removeItemToolStripMenuItem1.Text = "Remove Item";
@@ -2881,7 +2900,7 @@
             // 
             // addTreasureHuntPositionToolStripMenuItem
             // 
-            addTreasureHuntPositionToolStripMenuItem.ForeColor = SystemColors.Control;
+            addTreasureHuntPositionToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addTreasureHuntPositionToolStripMenuItem.Name = "addTreasureHuntPositionToolStripMenuItem";
             addTreasureHuntPositionToolStripMenuItem.Size = new Size(215, 22);
             addTreasureHuntPositionToolStripMenuItem.Text = "Add Treasure Hunt Position";
@@ -2889,7 +2908,7 @@
             // 
             // removeTreasureHuntPositionToolStripMenuItem
             // 
-            removeTreasureHuntPositionToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeTreasureHuntPositionToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeTreasureHuntPositionToolStripMenuItem.Name = "removeTreasureHuntPositionToolStripMenuItem";
             removeTreasureHuntPositionToolStripMenuItem.Size = new Size(215, 22);
             removeTreasureHuntPositionToolStripMenuItem.Text = "Remove Treasure Hunt Position";
@@ -2897,7 +2916,7 @@
             // 
             // addNewQuestToolStripMenuItem
             // 
-            addNewQuestToolStripMenuItem.ForeColor = SystemColors.Control;
+            addNewQuestToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addNewQuestToolStripMenuItem.Name = "addNewQuestToolStripMenuItem";
             addNewQuestToolStripMenuItem.Size = new Size(215, 22);
             addNewQuestToolStripMenuItem.Text = "Add New Quest";
@@ -2905,7 +2924,7 @@
             // 
             // removeQuestToolStripMenuItem
             // 
-            removeQuestToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeQuestToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeQuestToolStripMenuItem.Name = "removeQuestToolStripMenuItem";
             removeQuestToolStripMenuItem.Size = new Size(215, 22);
             removeQuestToolStripMenuItem.Text = "Remove Quest";
@@ -2913,7 +2932,7 @@
             // 
             // addQuestNPCToolStripMenuItem
             // 
-            addQuestNPCToolStripMenuItem.ForeColor = SystemColors.Control;
+            addQuestNPCToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addQuestNPCToolStripMenuItem.Name = "addQuestNPCToolStripMenuItem";
             addQuestNPCToolStripMenuItem.Size = new Size(215, 22);
             addQuestNPCToolStripMenuItem.Text = "Add Quest NPC";
@@ -2921,7 +2940,7 @@
             // 
             // removeQuestNPCToolStripMenuItem
             // 
-            removeQuestNPCToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeQuestNPCToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeQuestNPCToolStripMenuItem.Name = "removeQuestNPCToolStripMenuItem";
             removeQuestNPCToolStripMenuItem.Size = new Size(215, 22);
             removeQuestNPCToolStripMenuItem.Text = "Remove Quest NPC";
@@ -2931,17 +2950,19 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             ClientSize = new Size(1192, 688);
             Controls.Add(splitContainer1);
             Controls.Add(panel1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             FormBorderStyle = FormBorderStyle.None;
             Name = "ExpansionForm";
             Text = "Form1";
             FormClosing += ExpansionForm_FormClosing;
             FormClosed += ExpansionForm_FormClosed;
             Load += ExpansionForm_Load;
+            searchBox.ResumeLayout(false);
+            searchBox.PerformLayout();
             panel1.ResumeLayout(false);
             panel1.PerformLayout();
             splitContainer1.Panel1.ResumeLayout(false);
@@ -2969,7 +2990,7 @@
         #endregion
 
         private Panel panel1;
-        private CheckBox ShowAllCB;
+        private Day2eEditor.DarkCheckBox ShowAllCB;
         private Button SaveButton;
         private SplitContainer splitContainer1;
         private Day2eEditor.MultiSelectTreeView ExpansionTV;
@@ -3050,6 +3071,9 @@
         private Button button3;
         private Button button2;
         private TextBox txtSearch;
+        private Panel searchBox;
+        private Label searchIcon;
+        private ToolTip toolTip1;
         private ToolStripMenuItem addNewServerMarkerToolStripMenuItem;
         private ToolStripMenuItem removeServerMarkerToolStripMenuItem;
         private ContextMenuStrip MarketSettingsCM;

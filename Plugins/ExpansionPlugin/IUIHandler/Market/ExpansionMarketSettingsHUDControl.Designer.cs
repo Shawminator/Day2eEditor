@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox2 = new GroupBox();
+            groupBox2 = new Day2eEditor.DarkGroupBox();
             darkLabel84 = new Label();
             CurrencyIconTB = new TextBox();
             ColorRequirementsNotMetColour = new PictureBox();
@@ -228,7 +228,6 @@
             groupBox2.Controls.Add(darkLabel18);
             groupBox2.Controls.Add(BaseColorVignetteColour);
             groupBox2.Controls.Add(darkLabel17);
-            groupBox2.ForeColor = SystemColors.Control;
             groupBox2.Location = new Point(0, 0);
             groupBox2.Margin = new Padding(4, 3, 4, 3);
             groupBox2.Name = "groupBox2";
@@ -241,7 +240,7 @@
             // darkLabel84
             // 
             darkLabel84.AutoSize = true;
-            darkLabel84.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel84.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel84.Location = new Point(24, 453);
             darkLabel84.Margin = new Padding(4, 0, 4, 0);
             darkLabel84.Name = "darkLabel84";
@@ -251,10 +250,11 @@
             // 
             // CurrencyIconTB
             // 
-            CurrencyIconTB.BackColor = Color.FromArgb(60, 63, 65);
-            CurrencyIconTB.ForeColor = SystemColors.Control;
+            CurrencyIconTB.BackColor = Color.FromArgb(56, 56, 56);
+            CurrencyIconTB.ForeColor = Color.FromArgb(230, 230, 230);
             CurrencyIconTB.Location = new Point(123, 450);
             CurrencyIconTB.Margin = new Padding(4, 3, 4, 3);
+            CurrencyIconTB.BorderStyle = BorderStyle.FixedSingle;
             CurrencyIconTB.Name = "CurrencyIconTB";
             CurrencyIconTB.Size = new Size(591, 23);
             CurrencyIconTB.TabIndex = 106;
@@ -273,7 +273,7 @@
             // darkLabel92
             // 
             darkLabel92.AutoSize = true;
-            darkLabel92.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel92.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel92.Location = new Point(386, 428);
             darkLabel92.Margin = new Padding(4, 0, 4, 0);
             darkLabel92.Name = "darkLabel92";
@@ -294,7 +294,7 @@
             // darkLabel93
             // 
             darkLabel93.AutoSize = true;
-            darkLabel93.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel93.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel93.Location = new Point(386, 406);
             darkLabel93.Margin = new Padding(4, 0, 4, 0);
             darkLabel93.Name = "darkLabel93";
@@ -315,7 +315,7 @@
             // darkLabel64
             // 
             darkLabel64.AutoSize = true;
-            darkLabel64.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel64.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel64.Location = new Point(386, 187);
             darkLabel64.Margin = new Padding(4, 0, 4, 0);
             darkLabel64.Name = "darkLabel64";
@@ -336,7 +336,7 @@
             // darkLabel63
             // 
             darkLabel63.AutoSize = true;
-            darkLabel63.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel63.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel63.Location = new Point(386, 121);
             darkLabel63.Margin = new Padding(4, 0, 4, 0);
             darkLabel63.Name = "darkLabel63";
@@ -357,7 +357,7 @@
             // darkLabel62
             // 
             darkLabel62.AutoSize = true;
-            darkLabel62.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel62.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel62.Location = new Point(24, 297);
             darkLabel62.Margin = new Padding(4, 0, 4, 0);
             darkLabel62.Name = "darkLabel62";
@@ -368,7 +368,7 @@
             // darkLabel61
             // 
             darkLabel61.AutoSize = true;
-            darkLabel61.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel61.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel61.Location = new Point(24, 231);
             darkLabel61.Margin = new Padding(4, 0, 4, 0);
             darkLabel61.Name = "darkLabel61";
@@ -399,7 +399,7 @@
             // darkLabel60
             // 
             darkLabel60.AutoSize = true;
-            darkLabel60.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel60.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel60.Location = new Point(23, 121);
             darkLabel60.Margin = new Padding(4, 0, 4, 0);
             darkLabel60.Name = "darkLabel60";
@@ -420,7 +420,7 @@
             // darkLabel47
             // 
             darkLabel47.AutoSize = true;
-            darkLabel47.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel47.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel47.Location = new Point(386, 384);
             darkLabel47.Margin = new Padding(4, 0, 4, 0);
             darkLabel47.Name = "darkLabel47";
@@ -441,7 +441,7 @@
             // darkLabel46
             // 
             darkLabel46.AutoSize = true;
-            darkLabel46.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel46.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel46.Location = new Point(386, 362);
             darkLabel46.Margin = new Padding(4, 0, 4, 0);
             darkLabel46.Name = "darkLabel46";
@@ -462,7 +462,7 @@
             // darkLabel31
             // 
             darkLabel31.AutoSize = true;
-            darkLabel31.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel31.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel31.Location = new Point(386, 340);
             darkLabel31.Margin = new Padding(4, 0, 4, 0);
             darkLabel31.Name = "darkLabel31";
@@ -483,7 +483,7 @@
             // darkLabel32
             // 
             darkLabel32.AutoSize = true;
-            darkLabel32.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel32.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel32.Location = new Point(385, 318);
             darkLabel32.Margin = new Padding(4, 0, 4, 0);
             darkLabel32.Name = "darkLabel32";
@@ -504,7 +504,7 @@
             // darkLabel33
             // 
             darkLabel33.AutoSize = true;
-            darkLabel33.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel33.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel33.Location = new Point(385, 297);
             darkLabel33.Margin = new Padding(4, 0, 4, 0);
             darkLabel33.Name = "darkLabel33";
@@ -525,7 +525,7 @@
             // darkLabel34
             // 
             darkLabel34.AutoSize = true;
-            darkLabel34.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel34.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel34.Location = new Point(385, 275);
             darkLabel34.Margin = new Padding(4, 0, 4, 0);
             darkLabel34.Name = "darkLabel34";
@@ -606,7 +606,7 @@
             // darkLabel35
             // 
             darkLabel35.AutoSize = true;
-            darkLabel35.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel35.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel35.Location = new Point(385, 253);
             darkLabel35.Margin = new Padding(4, 0, 4, 0);
             darkLabel35.Name = "darkLabel35";
@@ -617,7 +617,7 @@
             // darkLabel36
             // 
             darkLabel36.AutoSize = true;
-            darkLabel36.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel36.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel36.Location = new Point(385, 231);
             darkLabel36.Margin = new Padding(4, 0, 4, 0);
             darkLabel36.Name = "darkLabel36";
@@ -628,7 +628,7 @@
             // darkLabel37
             // 
             darkLabel37.AutoSize = true;
-            darkLabel37.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel37.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel37.Location = new Point(385, 209);
             darkLabel37.Margin = new Padding(4, 0, 4, 0);
             darkLabel37.Name = "darkLabel37";
@@ -639,7 +639,7 @@
             // darkLabel38
             // 
             darkLabel38.AutoSize = true;
-            darkLabel38.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel38.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel38.Location = new Point(385, 165);
             darkLabel38.Margin = new Padding(4, 0, 4, 0);
             darkLabel38.Name = "darkLabel38";
@@ -650,7 +650,7 @@
             // darkLabel39
             // 
             darkLabel39.AutoSize = true;
-            darkLabel39.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel39.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel39.Location = new Point(385, 143);
             darkLabel39.Margin = new Padding(4, 0, 4, 0);
             darkLabel39.Name = "darkLabel39";
@@ -661,7 +661,7 @@
             // darkLabel40
             // 
             darkLabel40.AutoSize = true;
-            darkLabel40.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel40.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel40.Location = new Point(385, 99);
             darkLabel40.Margin = new Padding(4, 0, 4, 0);
             darkLabel40.Name = "darkLabel40";
@@ -672,7 +672,7 @@
             // darkLabel41
             // 
             darkLabel41.AutoSize = true;
-            darkLabel41.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel41.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel41.Location = new Point(385, 77);
             darkLabel41.Margin = new Padding(4, 0, 4, 0);
             darkLabel41.Name = "darkLabel41";
@@ -693,7 +693,7 @@
             // darkLabel42
             // 
             darkLabel42.AutoSize = true;
-            darkLabel42.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel42.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel42.Location = new Point(385, 55);
             darkLabel42.Margin = new Padding(4, 0, 4, 0);
             darkLabel42.Name = "darkLabel42";
@@ -714,7 +714,7 @@
             // darkLabel43
             // 
             darkLabel43.AutoSize = true;
-            darkLabel43.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel43.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel43.Location = new Point(385, 33);
             darkLabel43.Margin = new Padding(4, 0, 4, 0);
             darkLabel43.Name = "darkLabel43";
@@ -735,7 +735,7 @@
             // darkLabel44
             // 
             darkLabel44.AutoSize = true;
-            darkLabel44.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel44.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel44.Location = new Point(22, 428);
             darkLabel44.Margin = new Padding(4, 0, 4, 0);
             darkLabel44.Name = "darkLabel44";
@@ -756,7 +756,7 @@
             // darkLabel45
             // 
             darkLabel45.AutoSize = true;
-            darkLabel45.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel45.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel45.Location = new Point(23, 406);
             darkLabel45.Margin = new Padding(4, 0, 4, 0);
             darkLabel45.Name = "darkLabel45";
@@ -777,7 +777,7 @@
             // ColorBuyButtonlabel
             // 
             ColorBuyButtonlabel.AutoSize = true;
-            ColorBuyButtonlabel.ForeColor = Color.FromArgb(220, 220, 220);
+            ColorBuyButtonlabel.ForeColor = Color.FromArgb(230, 230, 230);
             ColorBuyButtonlabel.Location = new Point(23, 384);
             ColorBuyButtonlabel.Margin = new Padding(4, 0, 4, 0);
             ColorBuyButtonlabel.Name = "ColorBuyButtonlabel";
@@ -798,7 +798,7 @@
             // darkLabel30
             // 
             darkLabel30.AutoSize = true;
-            darkLabel30.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel30.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel30.Location = new Point(23, 362);
             darkLabel30.Margin = new Padding(4, 0, 4, 0);
             darkLabel30.Name = "darkLabel30";
@@ -819,7 +819,7 @@
             // darkLabel29
             // 
             darkLabel29.AutoSize = true;
-            darkLabel29.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel29.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel29.Location = new Point(23, 340);
             darkLabel29.Margin = new Padding(4, 0, 4, 0);
             darkLabel29.Name = "darkLabel29";
@@ -840,7 +840,7 @@
             // darkLabel28
             // 
             darkLabel28.AutoSize = true;
-            darkLabel28.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel28.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel28.Location = new Point(23, 318);
             darkLabel28.Margin = new Padding(4, 0, 4, 0);
             darkLabel28.Name = "darkLabel28";
@@ -911,7 +911,7 @@
             // darkLabel27
             // 
             darkLabel27.AutoSize = true;
-            darkLabel27.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel27.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel27.Location = new Point(23, 275);
             darkLabel27.Margin = new Padding(4, 0, 4, 0);
             darkLabel27.Name = "darkLabel27";
@@ -922,7 +922,7 @@
             // darkLabel26
             // 
             darkLabel26.AutoSize = true;
-            darkLabel26.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel26.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel26.Location = new Point(23, 253);
             darkLabel26.Margin = new Padding(4, 0, 4, 0);
             darkLabel26.Name = "darkLabel26";
@@ -933,7 +933,7 @@
             // darkLabel25
             // 
             darkLabel25.AutoSize = true;
-            darkLabel25.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel25.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel25.Location = new Point(23, 209);
             darkLabel25.Margin = new Padding(4, 0, 4, 0);
             darkLabel25.Name = "darkLabel25";
@@ -944,7 +944,7 @@
             // darkLabel24
             // 
             darkLabel24.AutoSize = true;
-            darkLabel24.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel24.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel24.Location = new Point(23, 187);
             darkLabel24.Margin = new Padding(4, 0, 4, 0);
             darkLabel24.Name = "darkLabel24";
@@ -955,7 +955,7 @@
             // darkLabel23
             // 
             darkLabel23.AutoSize = true;
-            darkLabel23.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel23.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel23.Location = new Point(23, 165);
             darkLabel23.Margin = new Padding(4, 0, 4, 0);
             darkLabel23.Name = "darkLabel23";
@@ -966,7 +966,7 @@
             // darkLabel21
             // 
             darkLabel21.AutoSize = true;
-            darkLabel21.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel21.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel21.Location = new Point(22, 143);
             darkLabel21.Margin = new Padding(4, 0, 4, 0);
             darkLabel21.Name = "darkLabel21";
@@ -987,7 +987,7 @@
             // darkLabel20
             // 
             darkLabel20.AutoSize = true;
-            darkLabel20.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel20.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel20.Location = new Point(22, 99);
             darkLabel20.Margin = new Padding(4, 0, 4, 0);
             darkLabel20.Name = "darkLabel20";
@@ -1008,7 +1008,7 @@
             // darkLabel19
             // 
             darkLabel19.AutoSize = true;
-            darkLabel19.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel19.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel19.Location = new Point(22, 77);
             darkLabel19.Margin = new Padding(4, 0, 4, 0);
             darkLabel19.Name = "darkLabel19";
@@ -1029,7 +1029,7 @@
             // darkLabel18
             // 
             darkLabel18.AutoSize = true;
-            darkLabel18.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel18.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel18.Location = new Point(22, 55);
             darkLabel18.Margin = new Padding(4, 0, 4, 0);
             darkLabel18.Name = "darkLabel18";
@@ -1050,7 +1050,7 @@
             // darkLabel17
             // 
             darkLabel17.AutoSize = true;
-            darkLabel17.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel17.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel17.Location = new Point(23, 33);
             darkLabel17.Margin = new Padding(4, 0, 4, 0);
             darkLabel17.Name = "darkLabel17";
@@ -1062,9 +1062,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox2);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionMarketSettingsHUDControl";
             Size = new Size(738, 483);
             groupBox2.ResumeLayout(false);
@@ -1112,7 +1112,7 @@
 
         #endregion
 
-        private GroupBox groupBox2;
+        private Day2eEditor.DarkGroupBox groupBox2;
         private PictureBox ColorRequirementsNotMetColour;
         private Label darkLabel92;
         private PictureBox ColorPlayerStockColour;

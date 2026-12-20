@@ -24,15 +24,15 @@ namespace EconomyPlugin
             ListBox lb = sender as ListBox;
             e.DrawBackground();
             if (lb.Items.Count == 0) return;
-            Brush myBrush = Brushes.Black;
+            Brush myBrush = Brushes.White;
             if ((e.State & DrawItemState.Selected) == DrawItemState.Selected)
             {
-                e.Graphics.FillRectangle(Brushes.White, e.Bounds);
+                e.Graphics.FillRectangle(DarkTheme.SelectionBrush, e.Bounds);
             }
             else
             {
                 myBrush = Brushes.White;
-                e.Graphics.FillRectangle(new SolidBrush(Color.FromArgb(60, 63, 65)), e.Bounds);
+                e.Graphics.FillRectangle(new SolidBrush(((Control)sender).BackColor), e.Bounds);
             }
             e.Graphics.DrawString(lb.Items[e.Index].ToString(), e.Font, myBrush, e.Bounds);
             e.DrawFocusRectangle();
@@ -120,7 +120,7 @@ namespace EconomyPlugin
                 {
                     if (_data.value[i].user != null && _data.value[i].user.Count() > 0 && _data.value[i].name == null)
                     {
-                        tabControl24.SelectedIndex = 1;
+                        ShowTierPage(1);
                         // Undefined flags are removed when the files load (see RemoveUndefinedFlags), so a flag
                         // without a checkbox here was only removed from the definitions during this session.
                         var box = flowLayoutPanel2.Controls.OfType<CheckBox>().FirstOrDefault(x => x.Tag.ToString() == _data.value[i].user);
@@ -131,7 +131,7 @@ namespace EconomyPlugin
                     }
                     else
                     {
-                        tabControl24.SelectedIndex = 0;
+                        ShowTierPage(0);
 
                         // Undefined flags are removed when the files load (see RemoveUndefinedFlags), so a flag
                         // without a checkbox here was only removed from the definitions during this session.
@@ -201,6 +201,26 @@ namespace EconomyPlugin
         {
             prototypeGroupUsage u = MapGroupProtoGroupUsageLB.SelectedItem as prototypeGroupUsage;
             _data.removeusage(u);
+        }
+        // The two buttons above the tiers pick the page; the tab strip itself is hidden
+        private void TierModeRB_CheckedChanged(object sender, EventArgs e)
+        {
+            if (sender is RadioButton rb && rb.Checked)
+                tabControl24.SelectedIndex = rb == userDefsRB ? 1 : 0;
+        }
+
+        private void tabControl24_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            setDefsRB.Checked = tabControl24.SelectedIndex == 0;
+            userDefsRB.Checked = tabControl24.SelectedIndex == 1;
+        }
+
+        // SelectedIndexChanged doesn't fire before the screen is shown, so set the buttons here too
+        private void ShowTierPage(int page)
+        {
+            tabControl24.SelectedIndex = page;
+            setDefsRB.Checked = page == 0;
+            userDefsRB.Checked = page == 1;
         }
     }
 }

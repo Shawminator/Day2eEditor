@@ -28,9 +28,9 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
             label1 = new Label();
-            UseCategoryMenuCB = new CheckBox();
+            UseCategoryMenuCB = new Day2eEditor.DarkCheckBox();
             groupBox1.SuspendLayout();
             SuspendLayout();
             // 
@@ -38,7 +38,6 @@
             // 
             groupBox1.Controls.Add(label1);
             groupBox1.Controls.Add(UseCategoryMenuCB);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
             groupBox1.Size = new Size(227, 55);
@@ -49,7 +48,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.ForeColor = SystemColors.Control;
+            label1.ForeColor = Color.FromArgb(230, 230, 230);
             label1.Location = new Point(14, 25);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
@@ -60,23 +59,22 @@
             // UseCategoryMenuCB
             // 
             UseCategoryMenuCB.AutoSize = true;
-            UseCategoryMenuCB.ForeColor = SystemColors.Control;
+            UseCategoryMenuCB.ForeColor = Color.FromArgb(230, 230, 230);
             UseCategoryMenuCB.Location = new Point(198, 26);
             UseCategoryMenuCB.Margin = new Padding(4, 3, 4, 3);
             UseCategoryMenuCB.Name = "UseCategoryMenuCB";
             UseCategoryMenuCB.Size = new Size(15, 14);
             UseCategoryMenuCB.TabIndex = 48;
             UseCategoryMenuCB.TextAlign = ContentAlignment.MiddleRight;
-            UseCategoryMenuCB.UseVisualStyleBackColor = true;
             UseCategoryMenuCB.CheckedChanged += UseCategoryMenuCB_CheckedChanged;
             // 
             // ExpansionPersonalStorageNewSettingsGeneralControl
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionPersonalStorageNewSettingsGeneralControl";
             Size = new Size(227, 55);
             groupBox1.ResumeLayout(false);
@@ -86,8 +84,8 @@
 
         #endregion
 
-        private GroupBox groupBox1;
+        private Day2eEditor.DarkGroupBox groupBox1;
         private Label label1;
-        private CheckBox UseCategoryMenuCB;
+        private Day2eEditor.DarkCheckBox UseCategoryMenuCB;
     }
 }

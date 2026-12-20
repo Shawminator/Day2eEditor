@@ -28,9 +28,9 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox68 = new GroupBox();
-            CheckForBlockingObjectsCB = new CheckBox();
-            DSEnabledCB = new CheckBox();
+            groupBox68 = new Day2eEditor.DarkGroupBox();
+            CheckForBlockingObjectsCB = new Day2eEditor.DarkCheckBox();
+            DSEnabledCB = new Day2eEditor.DarkCheckBox();
             groupBox68.SuspendLayout();
             SuspendLayout();
             // 
@@ -38,7 +38,6 @@
             // 
             groupBox68.Controls.Add(CheckForBlockingObjectsCB);
             groupBox68.Controls.Add(DSEnabledCB);
-            groupBox68.ForeColor = SystemColors.Control;
             groupBox68.Location = new Point(0, 0);
             groupBox68.Margin = new Padding(4, 3, 4, 3);
             groupBox68.Name = "groupBox68";
@@ -51,7 +50,7 @@
             // CheckForBlockingObjectsCB
             // 
             CheckForBlockingObjectsCB.AutoSize = true;
-            CheckForBlockingObjectsCB.ForeColor = SystemColors.Control;
+            CheckForBlockingObjectsCB.ForeColor = Color.FromArgb(230, 230, 230);
             CheckForBlockingObjectsCB.Location = new Point(115, 35);
             CheckForBlockingObjectsCB.Margin = new Padding(4, 3, 4, 3);
             CheckForBlockingObjectsCB.Name = "CheckForBlockingObjectsCB";
@@ -59,13 +58,12 @@
             CheckForBlockingObjectsCB.TabIndex = 21;
             CheckForBlockingObjectsCB.Text = "Check For Blocking Objects";
             CheckForBlockingObjectsCB.TextAlign = ContentAlignment.MiddleRight;
-            CheckForBlockingObjectsCB.UseVisualStyleBackColor = true;
             CheckForBlockingObjectsCB.CheckedChanged += CheckForBlockingObjectsCB_CheckedChanged;
             // 
             // DSEnabledCB
             // 
             DSEnabledCB.AutoSize = true;
-            DSEnabledCB.ForeColor = SystemColors.Control;
+            DSEnabledCB.ForeColor = Color.FromArgb(230, 230, 230);
             DSEnabledCB.Location = new Point(25, 35);
             DSEnabledCB.Margin = new Padding(4, 3, 4, 3);
             DSEnabledCB.Name = "DSEnabledCB";
@@ -73,16 +71,15 @@
             DSEnabledCB.TabIndex = 0;
             DSEnabledCB.Text = "Enabled";
             DSEnabledCB.TextAlign = ContentAlignment.MiddleRight;
-            DSEnabledCB.UseVisualStyleBackColor = true;
             DSEnabledCB.CheckedChanged += DSEnabledCB_CheckedChanged;
             // 
             // ExpansionDamageControl
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox68);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionDamageControl";
             Size = new Size(308, 80);
             groupBox68.ResumeLayout(false);
@@ -92,8 +89,8 @@
 
         #endregion
 
-        private GroupBox groupBox68;
-        private CheckBox CheckForBlockingObjectsCB;
-        private CheckBox DSEnabledCB;
+        private Day2eEditor.DarkGroupBox groupBox68;
+        private Day2eEditor.DarkCheckBox CheckForBlockingObjectsCB;
+        private Day2eEditor.DarkCheckBox DSEnabledCB;
     }
 }

@@ -28,8 +28,8 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox61 = new GroupBox();
-            sandstormFrequencyNUD = new NumericUpDown();
+            groupBox61 = new Day2eEditor.DarkGroupBox();
+            sandstormFrequencyNUD = new Day2eEditor.DarkNumericUpDown();
             label138 = new Label();
             groupBox61.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)sandstormFrequencyNUD).BeginInit();
@@ -39,7 +39,6 @@
             // 
             groupBox61.Controls.Add(sandstormFrequencyNUD);
             groupBox61.Controls.Add(label138);
-            groupBox61.ForeColor = SystemColors.Control;
             groupBox61.Location = new Point(0, 0);
             groupBox61.Margin = new Padding(4, 3, 4, 3);
             groupBox61.Name = "groupBox61";
@@ -51,12 +50,13 @@
             // 
             // sandstormFrequencyNUD
             // 
-            sandstormFrequencyNUD.BackColor = Color.FromArgb(60, 63, 65);
+            sandstormFrequencyNUD.BackColor = Color.FromArgb(56, 56, 56);
             sandstormFrequencyNUD.DecimalPlaces = 2;
-            sandstormFrequencyNUD.ForeColor = SystemColors.Control;
+            sandstormFrequencyNUD.ForeColor = Color.FromArgb(230, 230, 230);
             sandstormFrequencyNUD.Location = new Point(250, 22);
             sandstormFrequencyNUD.Margin = new Padding(4, 3, 4, 3);
             sandstormFrequencyNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
+            sandstormFrequencyNUD.BorderStyle = BorderStyle.FixedSingle;
             sandstormFrequencyNUD.Name = "sandstormFrequencyNUD";
             sandstormFrequencyNUD.Size = new Size(79, 23);
             sandstormFrequencyNUD.TabIndex = 68;
@@ -66,7 +66,7 @@
             // label138
             // 
             label138.AutoSize = true;
-            label138.ForeColor = SystemColors.Control;
+            label138.ForeColor = Color.FromArgb(230, 230, 230);
             label138.Location = new Point(9, 27);
             label138.Margin = new Padding(4, 0, 4, 0);
             label138.Name = "label138";
@@ -78,9 +78,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox61);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "cfggameplaySandstorm";
             Size = new Size(344, 64);
             groupBox61.ResumeLayout(false);
@@ -91,8 +91,8 @@
 
         #endregion
 
-        private GroupBox groupBox61;
-        private NumericUpDown sandstormFrequencyNUD;
+        private Day2eEditor.DarkGroupBox groupBox61;
+        private Day2eEditor.DarkNumericUpDown sandstormFrequencyNUD;
         private Label label138;
     }
 }

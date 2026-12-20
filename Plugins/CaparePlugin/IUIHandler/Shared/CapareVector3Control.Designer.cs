@@ -28,13 +28,13 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
             XL = new Label();
-            XNUD = new NumericUpDown();
+            XNUD = new Day2eEditor.DarkNumericUpDown();
             YL = new Label();
-            YNUD = new NumericUpDown();
+            YNUD = new Day2eEditor.DarkNumericUpDown();
             ZL = new Label();
-            ZNUD = new NumericUpDown();
+            ZNUD = new Day2eEditor.DarkNumericUpDown();
             groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)XNUD).BeginInit();
             ((System.ComponentModel.ISupportInitialize)YNUD).BeginInit();
@@ -49,7 +49,6 @@
             groupBox1.Controls.Add(YNUD);
             groupBox1.Controls.Add(ZL);
             groupBox1.Controls.Add(ZNUD);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
@@ -62,23 +61,24 @@
             // XL
             //
             XL.AutoSize = true;
-            XL.ForeColor = Color.FromArgb(220, 220, 220);
+            XL.ForeColor = Color.FromArgb(230, 230, 230);
             XL.Location = new Point(11, 25);
             XL.Margin = new Padding(4, 0, 4, 0);
             XL.Name = "XL";
             XL.Size = new Size(30, 15);
             XL.TabIndex = 0;
-            XL.Text = "X:";
+            XL.Text = "X";
             //
             // XNUD
             //
-            XNUD.BackColor = Color.FromArgb(60, 63, 65);
+            XNUD.BackColor = Color.FromArgb(56, 56, 56);
             XNUD.DecimalPlaces = 6;
-            XNUD.ForeColor = SystemColors.Control;
+            XNUD.ForeColor = Color.FromArgb(230, 230, 230);
             XNUD.Location = new Point(190, 22);
             XNUD.Margin = new Padding(4, 3, 4, 3);
             XNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             XNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
+            XNUD.BorderStyle = BorderStyle.FixedSingle;
             XNUD.Name = "XNUD";
             XNUD.Size = new Size(230, 23);
             XNUD.TabIndex = 1;
@@ -88,23 +88,24 @@
             // YL
             //
             YL.AutoSize = true;
-            YL.ForeColor = Color.FromArgb(220, 220, 220);
+            YL.ForeColor = Color.FromArgb(230, 230, 230);
             YL.Location = new Point(11, 54);
             YL.Margin = new Padding(4, 0, 4, 0);
             YL.Name = "YL";
             YL.Size = new Size(30, 15);
             YL.TabIndex = 2;
-            YL.Text = "Y:";
+            YL.Text = "Y";
             //
             // YNUD
             //
-            YNUD.BackColor = Color.FromArgb(60, 63, 65);
+            YNUD.BackColor = Color.FromArgb(56, 56, 56);
             YNUD.DecimalPlaces = 6;
-            YNUD.ForeColor = SystemColors.Control;
+            YNUD.ForeColor = Color.FromArgb(230, 230, 230);
             YNUD.Location = new Point(190, 51);
             YNUD.Margin = new Padding(4, 3, 4, 3);
             YNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             YNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
+            YNUD.BorderStyle = BorderStyle.FixedSingle;
             YNUD.Name = "YNUD";
             YNUD.Size = new Size(230, 23);
             YNUD.TabIndex = 3;
@@ -114,23 +115,24 @@
             // ZL
             //
             ZL.AutoSize = true;
-            ZL.ForeColor = Color.FromArgb(220, 220, 220);
+            ZL.ForeColor = Color.FromArgb(230, 230, 230);
             ZL.Location = new Point(11, 83);
             ZL.Margin = new Padding(4, 0, 4, 0);
             ZL.Name = "ZL";
             ZL.Size = new Size(30, 15);
             ZL.TabIndex = 4;
-            ZL.Text = "Z:";
+            ZL.Text = "Z";
             //
             // ZNUD
             //
-            ZNUD.BackColor = Color.FromArgb(60, 63, 65);
+            ZNUD.BackColor = Color.FromArgb(56, 56, 56);
             ZNUD.DecimalPlaces = 6;
-            ZNUD.ForeColor = SystemColors.Control;
+            ZNUD.ForeColor = Color.FromArgb(230, 230, 230);
             ZNUD.Location = new Point(190, 80);
             ZNUD.Margin = new Padding(4, 3, 4, 3);
             ZNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             ZNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
+            ZNUD.BorderStyle = BorderStyle.FixedSingle;
             ZNUD.Name = "ZNUD";
             ZNUD.Size = new Size(230, 23);
             ZNUD.TabIndex = 5;
@@ -141,9 +143,9 @@
             //
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "CapareVector3Control";
             Size = new Size(435, 121);
             groupBox1.ResumeLayout(false);
@@ -156,12 +158,12 @@
 
         #endregion
 
-        private GroupBox groupBox1;
+        private Day2eEditor.DarkGroupBox groupBox1;
         private Label XL;
-        private NumericUpDown XNUD;
+        private Day2eEditor.DarkNumericUpDown XNUD;
         private Label YL;
-        private NumericUpDown YNUD;
+        private Day2eEditor.DarkNumericUpDown YNUD;
         private Label ZL;
-        private NumericUpDown ZNUD;
+        private Day2eEditor.DarkNumericUpDown ZNUD;
     }
 }

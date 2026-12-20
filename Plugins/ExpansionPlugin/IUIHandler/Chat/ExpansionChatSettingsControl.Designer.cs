@@ -28,11 +28,11 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox34 = new GroupBox();
-            EnableExpansionChatCB = new CheckBox();
-            EnableTransportChatCB = new CheckBox();
-            EnablePartyChatCB = new CheckBox();
-            EnableGlobalChatCB = new CheckBox();
+            groupBox34 = new Day2eEditor.DarkGroupBox();
+            EnableExpansionChatCB = new Day2eEditor.DarkCheckBox();
+            EnableTransportChatCB = new Day2eEditor.DarkCheckBox();
+            EnablePartyChatCB = new Day2eEditor.DarkCheckBox();
+            EnableGlobalChatCB = new Day2eEditor.DarkCheckBox();
             groupBox34.SuspendLayout();
             SuspendLayout();
             // 
@@ -42,7 +42,6 @@
             groupBox34.Controls.Add(EnableTransportChatCB);
             groupBox34.Controls.Add(EnablePartyChatCB);
             groupBox34.Controls.Add(EnableGlobalChatCB);
-            groupBox34.ForeColor = SystemColors.Control;
             groupBox34.Location = new Point(0, 0);
             groupBox34.Margin = new Padding(4, 3, 4, 3);
             groupBox34.Name = "groupBox34";
@@ -61,7 +60,6 @@
             EnableExpansionChatCB.Size = new Size(146, 19);
             EnableExpansionChatCB.TabIndex = 3;
             EnableExpansionChatCB.Text = "Enable Expansion Chat";
-            EnableExpansionChatCB.UseVisualStyleBackColor = true;
             EnableExpansionChatCB.CheckedChanged += EnableExpansionChatCB_CheckedChanged;
             // 
             // EnableTransportChatCB
@@ -73,7 +71,6 @@
             EnableTransportChatCB.Size = new Size(141, 19);
             EnableTransportChatCB.TabIndex = 2;
             EnableTransportChatCB.Text = "Enable Transport Chat";
-            EnableTransportChatCB.UseVisualStyleBackColor = true;
             EnableTransportChatCB.CheckedChanged += EnableTransportChatCB_CheckedChanged;
             // 
             // EnablePartyChatCB
@@ -85,7 +82,6 @@
             EnablePartyChatCB.Size = new Size(119, 19);
             EnablePartyChatCB.TabIndex = 1;
             EnablePartyChatCB.Text = "Enable Party Chat";
-            EnablePartyChatCB.UseVisualStyleBackColor = true;
             EnablePartyChatCB.CheckedChanged += EnablePartyChatCB_CheckedChanged;
             // 
             // EnableGlobalChatCB
@@ -97,16 +93,15 @@
             EnableGlobalChatCB.Size = new Size(126, 19);
             EnableGlobalChatCB.TabIndex = 0;
             EnableGlobalChatCB.Text = "Enable Global Chat";
-            EnableGlobalChatCB.UseVisualStyleBackColor = true;
             EnableGlobalChatCB.CheckedChanged += EnableGlobalChatCB_CheckedChanged;
             // 
             // ExpansionChatSettingsControl
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox34);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionChatSettingsControl";
             Size = new Size(175, 124);
             groupBox34.ResumeLayout(false);
@@ -116,10 +111,10 @@
 
         #endregion
 
-        private GroupBox groupBox34;
-        private CheckBox EnableExpansionChatCB;
-        private CheckBox EnableTransportChatCB;
-        private CheckBox EnablePartyChatCB;
-        private CheckBox EnableGlobalChatCB;
+        private Day2eEditor.DarkGroupBox groupBox34;
+        private Day2eEditor.DarkCheckBox EnableExpansionChatCB;
+        private Day2eEditor.DarkCheckBox EnableTransportChatCB;
+        private Day2eEditor.DarkCheckBox EnablePartyChatCB;
+        private Day2eEditor.DarkCheckBox EnableGlobalChatCB;
     }
 }

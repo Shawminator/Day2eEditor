@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox80 = new GroupBox();
+            groupBox80 = new Day2eEditor.DarkGroupBox();
             darkLabel250 = new Label();
             VehicleCarCoverIconNameTB = new TextBox();
             darkLabel249 = new Label();
@@ -46,7 +46,6 @@
             groupBox80.Controls.Add(VehicleBoatCoverIconNameTB);
             groupBox80.Controls.Add(darkLabel248);
             groupBox80.Controls.Add(VehicleHeliCoverIconNameTB);
-            groupBox80.ForeColor = SystemColors.Control;
             groupBox80.Location = new Point(0, 0);
             groupBox80.Margin = new Padding(4, 3, 4, 3);
             groupBox80.Name = "groupBox80";
@@ -59,7 +58,7 @@
             // darkLabel250
             // 
             darkLabel250.AutoSize = true;
-            darkLabel250.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel250.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel250.Location = new Point(14, 85);
             darkLabel250.Margin = new Padding(4, 0, 4, 0);
             darkLabel250.Name = "darkLabel250";
@@ -69,10 +68,11 @@
             // 
             // VehicleCarCoverIconNameTB
             // 
-            VehicleCarCoverIconNameTB.BackColor = Color.FromArgb(60, 63, 65);
-            VehicleCarCoverIconNameTB.ForeColor = SystemColors.Control;
+            VehicleCarCoverIconNameTB.BackColor = Color.FromArgb(56, 56, 56);
+            VehicleCarCoverIconNameTB.ForeColor = Color.FromArgb(230, 230, 230);
             VehicleCarCoverIconNameTB.Location = new Point(175, 82);
             VehicleCarCoverIconNameTB.Margin = new Padding(4, 3, 4, 3);
+            VehicleCarCoverIconNameTB.BorderStyle = BorderStyle.FixedSingle;
             VehicleCarCoverIconNameTB.Name = "VehicleCarCoverIconNameTB";
             VehicleCarCoverIconNameTB.Size = new Size(493, 23);
             VehicleCarCoverIconNameTB.TabIndex = 5;
@@ -82,7 +82,7 @@
             // darkLabel249
             // 
             darkLabel249.AutoSize = true;
-            darkLabel249.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel249.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel249.Location = new Point(14, 55);
             darkLabel249.Margin = new Padding(4, 0, 4, 0);
             darkLabel249.Name = "darkLabel249";
@@ -92,10 +92,11 @@
             // 
             // VehicleBoatCoverIconNameTB
             // 
-            VehicleBoatCoverIconNameTB.BackColor = Color.FromArgb(60, 63, 65);
-            VehicleBoatCoverIconNameTB.ForeColor = SystemColors.Control;
+            VehicleBoatCoverIconNameTB.BackColor = Color.FromArgb(56, 56, 56);
+            VehicleBoatCoverIconNameTB.ForeColor = Color.FromArgb(230, 230, 230);
             VehicleBoatCoverIconNameTB.Location = new Point(175, 52);
             VehicleBoatCoverIconNameTB.Margin = new Padding(4, 3, 4, 3);
+            VehicleBoatCoverIconNameTB.BorderStyle = BorderStyle.FixedSingle;
             VehicleBoatCoverIconNameTB.Name = "VehicleBoatCoverIconNameTB";
             VehicleBoatCoverIconNameTB.Size = new Size(493, 23);
             VehicleBoatCoverIconNameTB.TabIndex = 3;
@@ -105,7 +106,7 @@
             // darkLabel248
             // 
             darkLabel248.AutoSize = true;
-            darkLabel248.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel248.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel248.Location = new Point(14, 25);
             darkLabel248.Margin = new Padding(4, 0, 4, 0);
             darkLabel248.Name = "darkLabel248";
@@ -115,10 +116,11 @@
             // 
             // VehicleHeliCoverIconNameTB
             // 
-            VehicleHeliCoverIconNameTB.BackColor = Color.FromArgb(60, 63, 65);
-            VehicleHeliCoverIconNameTB.ForeColor = SystemColors.Control;
+            VehicleHeliCoverIconNameTB.BackColor = Color.FromArgb(56, 56, 56);
+            VehicleHeliCoverIconNameTB.ForeColor = Color.FromArgb(230, 230, 230);
             VehicleHeliCoverIconNameTB.Location = new Point(175, 22);
             VehicleHeliCoverIconNameTB.Margin = new Padding(4, 3, 4, 3);
+            VehicleHeliCoverIconNameTB.BorderStyle = BorderStyle.FixedSingle;
             VehicleHeliCoverIconNameTB.Name = "VehicleHeliCoverIconNameTB";
             VehicleHeliCoverIconNameTB.Size = new Size(493, 23);
             VehicleHeliCoverIconNameTB.TabIndex = 1;
@@ -129,9 +131,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox80);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionVehicleSettingsCFCloudControl";
             Size = new Size(687, 119);
             groupBox80.ResumeLayout(false);
@@ -141,7 +143,7 @@
 
         #endregion
 
-        private GroupBox groupBox80;
+        private Day2eEditor.DarkGroupBox groupBox80;
         private Label darkLabel250;
         private TextBox VehicleCarCoverIconNameTB;
         private Label darkLabel249;

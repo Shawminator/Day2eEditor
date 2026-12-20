@@ -28,13 +28,13 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox49 = new GroupBox();
+            groupBox49 = new Day2eEditor.DarkGroupBox();
             label3 = new Label();
             label2 = new Label();
             label1 = new Label();
-            ApplyEnergySourcesCB = new CheckBox();
-            SetRandomHealthSGCB = new CheckBox();
-            EnableStartingGearCB = new CheckBox();
+            ApplyEnergySourcesCB = new Day2eEditor.DarkCheckBox();
+            SetRandomHealthSGCB = new Day2eEditor.DarkCheckBox();
+            EnableStartingGearCB = new Day2eEditor.DarkCheckBox();
             groupBox49.SuspendLayout();
             SuspendLayout();
             // 
@@ -46,7 +46,6 @@
             groupBox49.Controls.Add(ApplyEnergySourcesCB);
             groupBox49.Controls.Add(SetRandomHealthSGCB);
             groupBox49.Controls.Add(EnableStartingGearCB);
-            groupBox49.ForeColor = SystemColors.Control;
             groupBox49.Location = new Point(0, 0);
             groupBox49.Margin = new Padding(4, 3, 4, 3);
             groupBox49.Name = "groupBox49";
@@ -92,7 +91,6 @@
             ApplyEnergySourcesCB.Size = new Size(15, 14);
             ApplyEnergySourcesCB.TabIndex = 2;
             ApplyEnergySourcesCB.Tag = "ApplyEnergySources";
-            ApplyEnergySourcesCB.UseVisualStyleBackColor = true;
             ApplyEnergySourcesCB.CheckedChanged += ApplyEnergySourcesCB_CheckedChanged;
             // 
             // SetRandomHealthSGCB
@@ -104,7 +102,6 @@
             SetRandomHealthSGCB.Size = new Size(15, 14);
             SetRandomHealthSGCB.TabIndex = 1;
             SetRandomHealthSGCB.Tag = "SetRandomHealthSG";
-            SetRandomHealthSGCB.UseVisualStyleBackColor = true;
             SetRandomHealthSGCB.CheckedChanged += SetRandomHealthSGCB_CheckedChanged;
             // 
             // EnableStartingGearCB
@@ -116,16 +113,15 @@
             EnableStartingGearCB.Size = new Size(15, 14);
             EnableStartingGearCB.TabIndex = 0;
             EnableStartingGearCB.Tag = "EnableStartingGear";
-            EnableStartingGearCB.UseVisualStyleBackColor = true;
             EnableStartingGearCB.CheckedChanged += EnableStartingGearCB_CheckedChanged;
             // 
             // ExpansionStartingGearGeneralControl
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox49);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionStartingGearGeneralControl";
             Size = new Size(195, 118);
             groupBox49.ResumeLayout(false);
@@ -135,12 +131,12 @@
 
         #endregion
 
-        private GroupBox groupBox49;
+        private Day2eEditor.DarkGroupBox groupBox49;
         private Label label3;
         private Label label2;
         private Label label1;
-        private CheckBox ApplyEnergySourcesCB;
-        private CheckBox SetRandomHealthSGCB;
-        private CheckBox EnableStartingGearCB;
+        private Day2eEditor.DarkCheckBox ApplyEnergySourcesCB;
+        private Day2eEditor.DarkCheckBox SetRandomHealthSGCB;
+        private Day2eEditor.DarkCheckBox EnableStartingGearCB;
     }
 }

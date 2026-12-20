@@ -29,23 +29,23 @@
         private void InitializeComponent()
         {
             components = new System.ComponentModel.Container();
-            groupBox1 = new GroupBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
             ExpansionLootTV = new Day2eEditor.MultiSelectTreeView();
-            expansionLootVariantGB = new GroupBox();
+            expansionLootVariantGB = new Day2eEditor.DarkGroupBox();
             ExpansionLootitemSetAllRandomChanceButton = new Button();
             ExpansionLootitemSetAllChanceButton = new Button();
             darkLabel1 = new Label();
             darkLabel2 = new Label();
             trackBar2 = new TrackBar();
-            expansionLootItemGB = new GroupBox();
-            numericUpDown31 = new NumericUpDown();
+            expansionLootItemGB = new Day2eEditor.DarkGroupBox();
+            numericUpDown31 = new Day2eEditor.DarkNumericUpDown();
             darkLabel23 = new Label();
             darkLabel22 = new Label();
-            numericUpDown33 = new NumericUpDown();
+            numericUpDown33 = new Day2eEditor.DarkNumericUpDown();
             trackBar1 = new TrackBar();
             darkLabel220 = new Label();
             darkLabel12 = new Label();
-            numericUpDown12 = new NumericUpDown();
+            numericUpDown12 = new Day2eEditor.DarkNumericUpDown();
             darkLabel251 = new Label();
             ExpansionLootCM = new ContextMenuStrip(components);
             addLootItemsToolStripMenuItem = new ToolStripMenuItem();
@@ -69,7 +69,6 @@
             groupBox1.Controls.Add(ExpansionLootTV);
             groupBox1.Controls.Add(expansionLootVariantGB);
             groupBox1.Controls.Add(expansionLootItemGB);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
@@ -82,13 +81,14 @@
             // ExpansionLootTV
             // 
             ExpansionLootTV.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left;
-            ExpansionLootTV.BackColor = Color.FromArgb(60, 63, 65);
+            ExpansionLootTV.BackColor = Color.FromArgb(43, 43, 43);
             ExpansionLootTV.CollapseSelectedNodeOnly = true;
-            ExpansionLootTV.ForeColor = SystemColors.Control;
+            ExpansionLootTV.ForeColor = Color.FromArgb(230, 230, 230);
             ExpansionLootTV.HideSelection = false;
             ExpansionLootTV.LineColor = Color.FromArgb(240, 240, 240);
             ExpansionLootTV.Location = new Point(8, 22);
             ExpansionLootTV.Margin = new Padding(4, 3, 4, 3);
+            ExpansionLootTV.BorderStyle = BorderStyle.None;
             ExpansionLootTV.Name = "ExpansionLootTV";
             ExpansionLootTV.Size = new Size(308, 772);
             ExpansionLootTV.TabIndex = 214;
@@ -102,7 +102,6 @@
             expansionLootVariantGB.Controls.Add(darkLabel1);
             expansionLootVariantGB.Controls.Add(darkLabel2);
             expansionLootVariantGB.Controls.Add(trackBar2);
-            expansionLootVariantGB.ForeColor = SystemColors.Control;
             expansionLootVariantGB.Location = new Point(323, 22);
             expansionLootVariantGB.Margin = new Padding(4, 3, 4, 3);
             expansionLootVariantGB.Name = "expansionLootVariantGB";
@@ -118,6 +117,11 @@
             ExpansionLootitemSetAllRandomChanceButton.FlatStyle = FlatStyle.Flat;
             ExpansionLootitemSetAllRandomChanceButton.Location = new Point(9, 110);
             ExpansionLootitemSetAllRandomChanceButton.Margin = new Padding(4, 3, 4, 3);
+            ExpansionLootitemSetAllRandomChanceButton.BackColor = Color.FromArgb(56, 56, 56);
+            ExpansionLootitemSetAllRandomChanceButton.FlatAppearance.BorderSize = 0;
+            ExpansionLootitemSetAllRandomChanceButton.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            ExpansionLootitemSetAllRandomChanceButton.ForeColor = Color.FromArgb(230, 230, 230);
+            ExpansionLootitemSetAllRandomChanceButton.UseVisualStyleBackColor = false;
             ExpansionLootitemSetAllRandomChanceButton.Name = "ExpansionLootitemSetAllRandomChanceButton";
             ExpansionLootitemSetAllRandomChanceButton.Size = new Size(304, 27);
             ExpansionLootitemSetAllRandomChanceButton.TabIndex = 225;
@@ -129,6 +133,11 @@
             ExpansionLootitemSetAllChanceButton.FlatStyle = FlatStyle.Flat;
             ExpansionLootitemSetAllChanceButton.Location = new Point(9, 76);
             ExpansionLootitemSetAllChanceButton.Margin = new Padding(4, 3, 4, 3);
+            ExpansionLootitemSetAllChanceButton.BackColor = Color.FromArgb(56, 56, 56);
+            ExpansionLootitemSetAllChanceButton.FlatAppearance.BorderSize = 0;
+            ExpansionLootitemSetAllChanceButton.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            ExpansionLootitemSetAllChanceButton.ForeColor = Color.FromArgb(230, 230, 230);
+            ExpansionLootitemSetAllChanceButton.UseVisualStyleBackColor = false;
             ExpansionLootitemSetAllChanceButton.Name = "ExpansionLootitemSetAllChanceButton";
             ExpansionLootitemSetAllChanceButton.Size = new Size(304, 27);
             ExpansionLootitemSetAllChanceButton.TabIndex = 224;
@@ -138,7 +147,7 @@
             // darkLabel1
             // 
             darkLabel1.AutoSize = true;
-            darkLabel1.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel1.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel1.Location = new Point(202, 50);
             darkLabel1.Margin = new Padding(4, 0, 4, 0);
             darkLabel1.Name = "darkLabel1";
@@ -149,13 +158,13 @@
             // darkLabel2
             // 
             darkLabel2.AutoSize = true;
-            darkLabel2.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel2.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel2.Location = new Point(6, 25);
             darkLabel2.Margin = new Padding(4, 0, 4, 0);
             darkLabel2.Name = "darkLabel2";
             darkLabel2.Size = new Size(53, 15);
             darkLabel2.TabIndex = 215;
-            darkLabel2.Text = "Chance :";
+            darkLabel2.Text = "Chance";
             // 
             // trackBar2
             // 
@@ -181,7 +190,6 @@
             expansionLootItemGB.Controls.Add(darkLabel12);
             expansionLootItemGB.Controls.Add(numericUpDown12);
             expansionLootItemGB.Controls.Add(darkLabel251);
-            expansionLootItemGB.ForeColor = SystemColors.Control;
             expansionLootItemGB.Location = new Point(323, 22);
             expansionLootItemGB.Margin = new Padding(4, 3, 4, 3);
             expansionLootItemGB.Name = "expansionLootItemGB";
@@ -194,12 +202,13 @@
             // 
             // numericUpDown31
             // 
-            numericUpDown31.BackColor = Color.FromArgb(60, 63, 65);
+            numericUpDown31.BackColor = Color.FromArgb(56, 56, 56);
             numericUpDown31.DecimalPlaces = 2;
-            numericUpDown31.ForeColor = SystemColors.Control;
+            numericUpDown31.ForeColor = Color.FromArgb(230, 230, 230);
             numericUpDown31.Location = new Point(133, 72);
             numericUpDown31.Margin = new Padding(4, 3, 4, 3);
             numericUpDown31.Minimum = new decimal(new int[] { 2, 0, 0, int.MinValue });
+            numericUpDown31.BorderStyle = BorderStyle.FixedSingle;
             numericUpDown31.Name = "numericUpDown31";
             numericUpDown31.Size = new Size(173, 23);
             numericUpDown31.TabIndex = 220;
@@ -209,7 +218,7 @@
             // darkLabel23
             // 
             darkLabel23.AutoSize = true;
-            darkLabel23.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel23.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel23.Location = new Point(202, 50);
             darkLabel23.Margin = new Padding(4, 0, 4, 0);
             darkLabel23.Name = "darkLabel23";
@@ -220,21 +229,22 @@
             // darkLabel22
             // 
             darkLabel22.AutoSize = true;
-            darkLabel22.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel22.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel22.Location = new Point(6, 25);
             darkLabel22.Margin = new Padding(4, 0, 4, 0);
             darkLabel22.Name = "darkLabel22";
             darkLabel22.Size = new Size(53, 15);
             darkLabel22.TabIndex = 215;
-            darkLabel22.Text = "Chance :";
+            darkLabel22.Text = "Chance";
             // 
             // numericUpDown33
             // 
-            numericUpDown33.BackColor = Color.FromArgb(60, 63, 65);
-            numericUpDown33.ForeColor = SystemColors.Control;
+            numericUpDown33.BackColor = Color.FromArgb(56, 56, 56);
+            numericUpDown33.ForeColor = Color.FromArgb(230, 230, 230);
             numericUpDown33.Location = new Point(133, 129);
             numericUpDown33.Margin = new Padding(4, 3, 4, 3);
             numericUpDown33.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
+            numericUpDown33.BorderStyle = BorderStyle.FixedSingle;
             numericUpDown33.Name = "numericUpDown33";
             numericUpDown33.Size = new Size(172, 23);
             numericUpDown33.TabIndex = 222;
@@ -257,7 +267,7 @@
             // darkLabel220
             // 
             darkLabel220.AutoSize = true;
-            darkLabel220.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel220.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel220.Location = new Point(6, 132);
             darkLabel220.Margin = new Padding(4, 0, 4, 0);
             darkLabel220.Name = "darkLabel220";
@@ -268,7 +278,7 @@
             // darkLabel12
             // 
             darkLabel12.AutoSize = true;
-            darkLabel12.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel12.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel12.Location = new Point(6, 102);
             darkLabel12.Margin = new Padding(4, 0, 4, 0);
             darkLabel12.Name = "darkLabel12";
@@ -278,11 +288,12 @@
             // 
             // numericUpDown12
             // 
-            numericUpDown12.BackColor = Color.FromArgb(60, 63, 65);
-            numericUpDown12.ForeColor = SystemColors.Control;
+            numericUpDown12.BackColor = Color.FromArgb(56, 56, 56);
+            numericUpDown12.ForeColor = Color.FromArgb(230, 230, 230);
             numericUpDown12.Location = new Point(133, 99);
             numericUpDown12.Margin = new Padding(4, 3, 4, 3);
             numericUpDown12.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
+            numericUpDown12.BorderStyle = BorderStyle.FixedSingle;
             numericUpDown12.Name = "numericUpDown12";
             numericUpDown12.Size = new Size(173, 23);
             numericUpDown12.TabIndex = 218;
@@ -292,7 +303,7 @@
             // darkLabel251
             // 
             darkLabel251.AutoSize = true;
-            darkLabel251.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel251.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel251.Location = new Point(6, 74);
             darkLabel251.Margin = new Padding(4, 0, 4, 0);
             darkLabel251.Name = "darkLabel251";
@@ -310,7 +321,7 @@
             // 
             // addLootItemsToolStripMenuItem
             // 
-            addLootItemsToolStripMenuItem.ForeColor = SystemColors.Control;
+            addLootItemsToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addLootItemsToolStripMenuItem.Name = "addLootItemsToolStripMenuItem";
             addLootItemsToolStripMenuItem.Size = new Size(282, 22);
             addLootItemsToolStripMenuItem.Text = "Add Items";
@@ -318,7 +329,7 @@
             // 
             // addLootVariantsToolStripMenuItem
             // 
-            addLootVariantsToolStripMenuItem.ForeColor = SystemColors.Control;
+            addLootVariantsToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addLootVariantsToolStripMenuItem.Name = "addLootVariantsToolStripMenuItem";
             addLootVariantsToolStripMenuItem.Size = new Size(282, 22);
             addLootVariantsToolStripMenuItem.Text = "Add Variants";
@@ -326,7 +337,7 @@
             // 
             // addAttachmentToolStripMenuItem
             // 
-            addAttachmentToolStripMenuItem.ForeColor = SystemColors.Control;
+            addAttachmentToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addAttachmentToolStripMenuItem.Name = "addAttachmentToolStripMenuItem";
             addAttachmentToolStripMenuItem.Size = new Size(282, 22);
             addAttachmentToolStripMenuItem.Text = "Add Attachment";
@@ -334,7 +345,7 @@
             // 
             // removeToolStripMenuItem
             // 
-            removeToolStripMenuItem.ForeColor = SystemColors.Control;
+            removeToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             removeToolStripMenuItem.Name = "removeToolStripMenuItem";
             removeToolStripMenuItem.Size = new Size(282, 22);
             removeToolStripMenuItem.Text = "Remove";
@@ -342,7 +353,7 @@
             // 
             // addAttchemntsFromUniversalAttachmentToolStripMenuItem
             // 
-            addAttchemntsFromUniversalAttachmentToolStripMenuItem.ForeColor = SystemColors.Control;
+            addAttchemntsFromUniversalAttachmentToolStripMenuItem.ForeColor = Color.FromArgb(230, 230, 230);
             addAttchemntsFromUniversalAttachmentToolStripMenuItem.Name = "addAttchemntsFromUniversalAttachmentToolStripMenuItem";
             addAttchemntsFromUniversalAttachmentToolStripMenuItem.Size = new Size(288, 22);
             addAttchemntsFromUniversalAttachmentToolStripMenuItem.Text = "Add Attachments from Universal Attachment";
@@ -352,9 +363,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionLootControl";
             Size = new Size(654, 800);
             groupBox1.ResumeLayout(false);
@@ -373,19 +384,19 @@
 
         #endregion
 
-        private GroupBox groupBox1;
+        private Day2eEditor.DarkGroupBox groupBox1;
         private Day2eEditor.MultiSelectTreeView ExpansionLootTV;
-        private GroupBox expansionLootItemGB;
-        private NumericUpDown numericUpDown31;
+        private Day2eEditor.DarkGroupBox expansionLootItemGB;
+        private Day2eEditor.DarkNumericUpDown numericUpDown31;
         private Label darkLabel23;
         private Label darkLabel22;
-        private NumericUpDown numericUpDown33;
+        private Day2eEditor.DarkNumericUpDown numericUpDown33;
         private TrackBar trackBar1;
         private Label darkLabel220;
         private Label darkLabel12;
-        private NumericUpDown numericUpDown12;
+        private Day2eEditor.DarkNumericUpDown numericUpDown12;
         private Label darkLabel251;
-        private GroupBox expansionLootVariantGB;
+        private Day2eEditor.DarkGroupBox expansionLootVariantGB;
         private Button ExpansionLootitemSetAllRandomChanceButton;
         private Button ExpansionLootitemSetAllChanceButton;
         private Label darkLabel1;

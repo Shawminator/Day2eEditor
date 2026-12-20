@@ -28,11 +28,11 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox65 = new GroupBox();
+            groupBox65 = new Day2eEditor.DarkGroupBox();
             label2 = new Label();
             label1 = new Label();
-            UseQuestNPCIndicatorsCB = new CheckBox();
-            CreateQuestNPCMarkersCB = new CheckBox();
+            UseQuestNPCIndicatorsCB = new Day2eEditor.DarkCheckBox();
+            CreateQuestNPCMarkersCB = new Day2eEditor.DarkCheckBox();
             groupBox65.SuspendLayout();
             SuspendLayout();
             // 
@@ -42,7 +42,6 @@
             groupBox65.Controls.Add(label1);
             groupBox65.Controls.Add(UseQuestNPCIndicatorsCB);
             groupBox65.Controls.Add(CreateQuestNPCMarkersCB);
-            groupBox65.ForeColor = SystemColors.Control;
             groupBox65.Location = new Point(0, 0);
             groupBox65.Margin = new Padding(4, 3, 4, 3);
             groupBox65.Name = "groupBox65";
@@ -55,7 +54,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.ForeColor = Color.FromArgb(220, 220, 220);
+            label2.ForeColor = Color.FromArgb(230, 230, 230);
             label2.Location = new Point(16, 25);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
@@ -66,7 +65,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.ForeColor = Color.FromArgb(220, 220, 220);
+            label1.ForeColor = Color.FromArgb(230, 230, 230);
             label1.Location = new Point(16, 55);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
@@ -77,36 +76,34 @@
             // UseQuestNPCIndicatorsCB
             // 
             UseQuestNPCIndicatorsCB.AutoSize = true;
-            UseQuestNPCIndicatorsCB.ForeColor = SystemColors.Control;
+            UseQuestNPCIndicatorsCB.ForeColor = Color.FromArgb(230, 230, 230);
             UseQuestNPCIndicatorsCB.Location = new Point(184, 56);
             UseQuestNPCIndicatorsCB.Margin = new Padding(4, 3, 4, 3);
             UseQuestNPCIndicatorsCB.Name = "UseQuestNPCIndicatorsCB";
             UseQuestNPCIndicatorsCB.Size = new Size(15, 14);
             UseQuestNPCIndicatorsCB.TabIndex = 1;
             UseQuestNPCIndicatorsCB.TextAlign = ContentAlignment.MiddleRight;
-            UseQuestNPCIndicatorsCB.UseVisualStyleBackColor = true;
             UseQuestNPCIndicatorsCB.CheckedChanged += UseQuestNPCIndicatorsCB_CheckedChanged;
             // 
             // CreateQuestNPCMarkersCB
             // 
             CreateQuestNPCMarkersCB.AutoSize = true;
-            CreateQuestNPCMarkersCB.ForeColor = SystemColors.Control;
+            CreateQuestNPCMarkersCB.ForeColor = Color.FromArgb(230, 230, 230);
             CreateQuestNPCMarkersCB.Location = new Point(184, 26);
             CreateQuestNPCMarkersCB.Margin = new Padding(4, 3, 4, 3);
             CreateQuestNPCMarkersCB.Name = "CreateQuestNPCMarkersCB";
             CreateQuestNPCMarkersCB.Size = new Size(15, 14);
             CreateQuestNPCMarkersCB.TabIndex = 0;
             CreateQuestNPCMarkersCB.TextAlign = ContentAlignment.MiddleRight;
-            CreateQuestNPCMarkersCB.UseVisualStyleBackColor = true;
             CreateQuestNPCMarkersCB.CheckedChanged += CreateQuestNPCMarkersCB_CheckedChanged;
             // 
             // ExpansionQuestSettingsIndicatorsControl
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox65);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionQuestSettingsIndicatorsControl";
             Size = new Size(213, 86);
             groupBox65.ResumeLayout(false);
@@ -116,10 +113,10 @@
 
         #endregion
 
-        private GroupBox groupBox65;
+        private Day2eEditor.DarkGroupBox groupBox65;
         private Label label2;
         private Label label1;
-        private CheckBox UseQuestNPCIndicatorsCB;
-        private CheckBox CreateQuestNPCMarkersCB;
+        private Day2eEditor.DarkCheckBox UseQuestNPCIndicatorsCB;
+        private Day2eEditor.DarkCheckBox CreateQuestNPCMarkersCB;
     }
 }

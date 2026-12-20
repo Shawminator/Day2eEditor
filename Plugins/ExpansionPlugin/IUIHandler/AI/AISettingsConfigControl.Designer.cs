@@ -28,47 +28,47 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
-            ShoryukenDamageMultiplierNUD = new NumericUpDown();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
+            ShoryukenDamageMultiplierNUD = new Day2eEditor.DarkNumericUpDown();
             label6 = new Label();
-            ShoryukenChanceNUD = new NumericUpDown();
+            ShoryukenChanceNUD = new Day2eEditor.DarkNumericUpDown();
             label7 = new Label();
-            EnableFlankingOutsideCombatCB = new CheckBox();
-            MaxFlankingDistanceNUD = new NumericUpDown();
+            EnableFlankingOutsideCombatCB = new Day2eEditor.DarkCheckBox();
+            MaxFlankingDistanceNUD = new Day2eEditor.DarkNumericUpDown();
             label5 = new Label();
-            GuardAggressionTimeoutNUD = new NumericUpDown();
+            GuardAggressionTimeoutNUD = new Day2eEditor.DarkNumericUpDown();
             label4 = new Label();
-            AggressionTimeoutNUD = new NumericUpDown();
+            AggressionTimeoutNUD = new Day2eEditor.DarkNumericUpDown();
             label3 = new Label();
-            RecreateWeaponNetworkRepresentationCB = new CheckBox();
-            OverrideClientWeaponFiringCB = new CheckBox();
-            MaxRecruitableAINUD = new NumericUpDown();
+            RecreateWeaponNetworkRepresentationCB = new Day2eEditor.DarkCheckBox();
+            OverrideClientWeaponFiringCB = new Day2eEditor.DarkCheckBox();
+            MaxRecruitableAINUD = new Day2eEditor.DarkNumericUpDown();
             label2 = new Label();
-            MemeLevelNUD = new NumericUpDown();
+            MemeLevelNUD = new Day2eEditor.DarkNumericUpDown();
             label1 = new Label();
-            EnableZombieVehicleAttackHandlerCB = new CheckBox();
-            EnableZombieVehicleAttackPhysicsCB = new CheckBox();
-            LogAIHitByCB = new CheckBox();
-            LogAIKilledCB = new CheckBox();
-            DamageReceivedMultiplierNUD = new NumericUpDown();
+            EnableZombieVehicleAttackHandlerCB = new Day2eEditor.DarkCheckBox();
+            EnableZombieVehicleAttackPhysicsCB = new Day2eEditor.DarkCheckBox();
+            LogAIHitByCB = new Day2eEditor.DarkCheckBox();
+            LogAIKilledCB = new Day2eEditor.DarkCheckBox();
+            DamageReceivedMultiplierNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel73 = new Label();
-            NoiseInvestigationDistanceLimitNUD = new NumericUpDown();
+            NoiseInvestigationDistanceLimitNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel72 = new Label();
-            CanRecruitFriendlyCB = new CheckBox();
-            SniperProneDistanceThresholdNUD = new NumericUpDown();
+            CanRecruitFriendlyCB = new Day2eEditor.DarkCheckBox();
+            SniperProneDistanceThresholdNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel66 = new Label();
-            CanRecruitGuardsCB = new CheckBox();
-            DamageMultiplierNUD = new NumericUpDown();
+            CanRecruitGuardsCB = new Day2eEditor.DarkCheckBox();
+            DamageMultiplierNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel9 = new Label();
-            ThreatDistanceLimitNUD = new NumericUpDown();
+            ThreatDistanceLimitNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel5 = new Label();
             darkLabel16 = new Label();
-            MannersCB = new CheckBox();
-            VaultingCB = new CheckBox();
-            AccuracyMaxNUD = new NumericUpDown();
-            AccuracyMinNUD = new NumericUpDown();
+            MannersCB = new Day2eEditor.DarkCheckBox();
+            VaultingCB = new Day2eEditor.DarkCheckBox();
+            AccuracyMaxNUD = new Day2eEditor.DarkNumericUpDown();
+            AccuracyMinNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel2 = new Label();
-            FormationScaleNUD = new NumericUpDown();
+            FormationScaleNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel17 = new Label();
             groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)ShoryukenDamageMultiplierNUD).BeginInit();
@@ -132,7 +132,6 @@
             groupBox1.Controls.Add(FormationScaleNUD);
             groupBox1.Controls.Add(darkLabel17);
             groupBox1.Dock = DockStyle.Fill;
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
@@ -144,13 +143,14 @@
             // 
             // ShoryukenDamageMultiplierNUD
             // 
-            ShoryukenDamageMultiplierNUD.BackColor = Color.FromArgb(60, 63, 65);
+            ShoryukenDamageMultiplierNUD.BackColor = Color.FromArgb(56, 56, 56);
             ShoryukenDamageMultiplierNUD.DecimalPlaces = 2;
-            ShoryukenDamageMultiplierNUD.ForeColor = SystemColors.Control;
+            ShoryukenDamageMultiplierNUD.ForeColor = Color.FromArgb(230, 230, 230);
             ShoryukenDamageMultiplierNUD.Increment = new decimal(new int[] { 5, 0, 0, 131072 });
             ShoryukenDamageMultiplierNUD.Location = new Point(567, 113);
             ShoryukenDamageMultiplierNUD.Margin = new Padding(4, 3, 4, 3);
             ShoryukenDamageMultiplierNUD.Maximum = new decimal(new int[] { 200000, 0, 0, 0 });
+            ShoryukenDamageMultiplierNUD.BorderStyle = BorderStyle.FixedSingle;
             ShoryukenDamageMultiplierNUD.Name = "ShoryukenDamageMultiplierNUD";
             ShoryukenDamageMultiplierNUD.Size = new Size(124, 23);
             ShoryukenDamageMultiplierNUD.TabIndex = 221;
@@ -160,7 +160,7 @@
             // label6
             // 
             label6.AutoSize = true;
-            label6.ForeColor = Color.FromArgb(220, 220, 220);
+            label6.ForeColor = Color.FromArgb(230, 230, 230);
             label6.Location = new Point(367, 115);
             label6.Margin = new Padding(4, 0, 4, 0);
             label6.Name = "label6";
@@ -170,13 +170,14 @@
             // 
             // ShoryukenChanceNUD
             // 
-            ShoryukenChanceNUD.BackColor = Color.FromArgb(60, 63, 65);
+            ShoryukenChanceNUD.BackColor = Color.FromArgb(56, 56, 56);
             ShoryukenChanceNUD.DecimalPlaces = 2;
-            ShoryukenChanceNUD.ForeColor = SystemColors.Control;
+            ShoryukenChanceNUD.ForeColor = Color.FromArgb(230, 230, 230);
             ShoryukenChanceNUD.Increment = new decimal(new int[] { 5, 0, 0, 131072 });
             ShoryukenChanceNUD.Location = new Point(224, 111);
             ShoryukenChanceNUD.Margin = new Padding(4, 3, 4, 3);
             ShoryukenChanceNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
+            ShoryukenChanceNUD.BorderStyle = BorderStyle.FixedSingle;
             ShoryukenChanceNUD.Name = "ShoryukenChanceNUD";
             ShoryukenChanceNUD.Size = new Size(124, 23);
             ShoryukenChanceNUD.TabIndex = 219;
@@ -186,7 +187,7 @@
             // label7
             // 
             label7.AutoSize = true;
-            label7.ForeColor = Color.FromArgb(220, 220, 220);
+            label7.ForeColor = Color.FromArgb(230, 230, 230);
             label7.Location = new Point(21, 113);
             label7.Margin = new Padding(4, 0, 4, 0);
             label7.Name = "label7";
@@ -198,24 +199,24 @@
             // 
             EnableFlankingOutsideCombatCB.AutoSize = true;
             EnableFlankingOutsideCombatCB.CheckAlign = ContentAlignment.MiddleRight;
-            EnableFlankingOutsideCombatCB.ForeColor = SystemColors.Control;
+            EnableFlankingOutsideCombatCB.ForeColor = Color.FromArgb(230, 230, 230);
             EnableFlankingOutsideCombatCB.Location = new Point(286, 313);
             EnableFlankingOutsideCombatCB.Margin = new Padding(4, 3, 4, 3);
             EnableFlankingOutsideCombatCB.Name = "EnableFlankingOutsideCombatCB";
             EnableFlankingOutsideCombatCB.Size = new Size(199, 19);
             EnableFlankingOutsideCombatCB.TabIndex = 218;
             EnableFlankingOutsideCombatCB.Text = "Enable Flanking Outside Combat";
-            EnableFlankingOutsideCombatCB.UseVisualStyleBackColor = true;
             EnableFlankingOutsideCombatCB.CheckedChanged += EnableFlankingOutsideCombatCB_CheckedChanged;
             // 
             // MaxFlankingDistanceNUD
             // 
-            MaxFlankingDistanceNUD.BackColor = Color.FromArgb(60, 63, 65);
+            MaxFlankingDistanceNUD.BackColor = Color.FromArgb(56, 56, 56);
             MaxFlankingDistanceNUD.DecimalPlaces = 2;
-            MaxFlankingDistanceNUD.ForeColor = SystemColors.Control;
+            MaxFlankingDistanceNUD.ForeColor = Color.FromArgb(230, 230, 230);
             MaxFlankingDistanceNUD.Location = new Point(224, 227);
             MaxFlankingDistanceNUD.Margin = new Padding(4, 3, 4, 3);
             MaxFlankingDistanceNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            MaxFlankingDistanceNUD.BorderStyle = BorderStyle.FixedSingle;
             MaxFlankingDistanceNUD.Name = "MaxFlankingDistanceNUD";
             MaxFlankingDistanceNUD.Size = new Size(124, 23);
             MaxFlankingDistanceNUD.TabIndex = 216;
@@ -225,7 +226,7 @@
             // label5
             // 
             label5.AutoSize = true;
-            label5.ForeColor = Color.FromArgb(220, 220, 220);
+            label5.ForeColor = Color.FromArgb(230, 230, 230);
             label5.Location = new Point(21, 231);
             label5.Margin = new Padding(4, 0, 4, 0);
             label5.Name = "label5";
@@ -235,12 +236,13 @@
             // 
             // GuardAggressionTimeoutNUD
             // 
-            GuardAggressionTimeoutNUD.BackColor = Color.FromArgb(60, 63, 65);
+            GuardAggressionTimeoutNUD.BackColor = Color.FromArgb(56, 56, 56);
             GuardAggressionTimeoutNUD.DecimalPlaces = 2;
-            GuardAggressionTimeoutNUD.ForeColor = SystemColors.Control;
+            GuardAggressionTimeoutNUD.ForeColor = Color.FromArgb(230, 230, 230);
             GuardAggressionTimeoutNUD.Location = new Point(567, 200);
             GuardAggressionTimeoutNUD.Margin = new Padding(4, 3, 4, 3);
             GuardAggressionTimeoutNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            GuardAggressionTimeoutNUD.BorderStyle = BorderStyle.FixedSingle;
             GuardAggressionTimeoutNUD.Name = "GuardAggressionTimeoutNUD";
             GuardAggressionTimeoutNUD.Size = new Size(124, 23);
             GuardAggressionTimeoutNUD.TabIndex = 214;
@@ -250,7 +252,7 @@
             // label4
             // 
             label4.AutoSize = true;
-            label4.ForeColor = Color.FromArgb(220, 220, 220);
+            label4.ForeColor = Color.FromArgb(230, 230, 230);
             label4.Location = new Point(367, 202);
             label4.Margin = new Padding(4, 0, 4, 0);
             label4.Name = "label4";
@@ -260,12 +262,13 @@
             // 
             // AggressionTimeoutNUD
             // 
-            AggressionTimeoutNUD.BackColor = Color.FromArgb(60, 63, 65);
+            AggressionTimeoutNUD.BackColor = Color.FromArgb(56, 56, 56);
             AggressionTimeoutNUD.DecimalPlaces = 2;
-            AggressionTimeoutNUD.ForeColor = SystemColors.Control;
+            AggressionTimeoutNUD.ForeColor = Color.FromArgb(230, 230, 230);
             AggressionTimeoutNUD.Location = new Point(224, 198);
             AggressionTimeoutNUD.Margin = new Padding(4, 3, 4, 3);
             AggressionTimeoutNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            AggressionTimeoutNUD.BorderStyle = BorderStyle.FixedSingle;
             AggressionTimeoutNUD.Name = "AggressionTimeoutNUD";
             AggressionTimeoutNUD.Size = new Size(124, 23);
             AggressionTimeoutNUD.TabIndex = 212;
@@ -275,7 +278,7 @@
             // label3
             // 
             label3.AutoSize = true;
-            label3.ForeColor = Color.FromArgb(220, 220, 220);
+            label3.ForeColor = Color.FromArgb(230, 230, 230);
             label3.Location = new Point(21, 202);
             label3.Margin = new Padding(4, 0, 4, 0);
             label3.Name = "label3";
@@ -287,38 +290,37 @@
             // 
             RecreateWeaponNetworkRepresentationCB.AutoSize = true;
             RecreateWeaponNetworkRepresentationCB.CheckAlign = ContentAlignment.MiddleRight;
-            RecreateWeaponNetworkRepresentationCB.ForeColor = SystemColors.Control;
+            RecreateWeaponNetworkRepresentationCB.ForeColor = Color.FromArgb(230, 230, 230);
             RecreateWeaponNetworkRepresentationCB.Location = new Point(17, 313);
             RecreateWeaponNetworkRepresentationCB.Margin = new Padding(4, 3, 4, 3);
             RecreateWeaponNetworkRepresentationCB.Name = "RecreateWeaponNetworkRepresentationCB";
             RecreateWeaponNetworkRepresentationCB.Size = new Size(248, 19);
             RecreateWeaponNetworkRepresentationCB.TabIndex = 211;
             RecreateWeaponNetworkRepresentationCB.Text = "Recreate Weapon Network Representation";
-            RecreateWeaponNetworkRepresentationCB.UseVisualStyleBackColor = true;
             RecreateWeaponNetworkRepresentationCB.CheckedChanged += RecreateWeaponNetworkRepresentationCB_CheckedChanged;
             // 
             // OverrideClientWeaponFiringCB
             // 
             OverrideClientWeaponFiringCB.AutoSize = true;
             OverrideClientWeaponFiringCB.CheckAlign = ContentAlignment.MiddleRight;
-            OverrideClientWeaponFiringCB.ForeColor = SystemColors.Control;
+            OverrideClientWeaponFiringCB.ForeColor = Color.FromArgb(230, 230, 230);
             OverrideClientWeaponFiringCB.Location = new Point(524, 287);
             OverrideClientWeaponFiringCB.Margin = new Padding(4, 3, 4, 3);
             OverrideClientWeaponFiringCB.Name = "OverrideClientWeaponFiringCB";
             OverrideClientWeaponFiringCB.Size = new Size(185, 19);
             OverrideClientWeaponFiringCB.TabIndex = 210;
             OverrideClientWeaponFiringCB.Text = "Override Client Weapon Firing";
-            OverrideClientWeaponFiringCB.UseVisualStyleBackColor = true;
             OverrideClientWeaponFiringCB.CheckedChanged += OverrideClientWeaponFiringCB_CheckedChanged;
             // 
             // MaxRecruitableAINUD
             // 
-            MaxRecruitableAINUD.BackColor = Color.FromArgb(60, 63, 65);
+            MaxRecruitableAINUD.BackColor = Color.FromArgb(56, 56, 56);
             MaxRecruitableAINUD.DecimalPlaces = 2;
-            MaxRecruitableAINUD.ForeColor = SystemColors.Control;
+            MaxRecruitableAINUD.ForeColor = Color.FromArgb(230, 230, 230);
             MaxRecruitableAINUD.Location = new Point(567, 169);
             MaxRecruitableAINUD.Margin = new Padding(4, 3, 4, 3);
             MaxRecruitableAINUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            MaxRecruitableAINUD.BorderStyle = BorderStyle.FixedSingle;
             MaxRecruitableAINUD.Name = "MaxRecruitableAINUD";
             MaxRecruitableAINUD.Size = new Size(124, 23);
             MaxRecruitableAINUD.TabIndex = 208;
@@ -328,7 +330,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.ForeColor = Color.FromArgb(220, 220, 220);
+            label2.ForeColor = Color.FromArgb(230, 230, 230);
             label2.Location = new Point(367, 171);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
@@ -338,11 +340,12 @@
             // 
             // MemeLevelNUD
             // 
-            MemeLevelNUD.BackColor = Color.FromArgb(60, 63, 65);
-            MemeLevelNUD.ForeColor = SystemColors.Control;
+            MemeLevelNUD.BackColor = Color.FromArgb(56, 56, 56);
+            MemeLevelNUD.ForeColor = Color.FromArgb(230, 230, 230);
             MemeLevelNUD.Location = new Point(224, 169);
             MemeLevelNUD.Margin = new Padding(4, 3, 4, 3);
             MemeLevelNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            MemeLevelNUD.BorderStyle = BorderStyle.FixedSingle;
             MemeLevelNUD.Name = "MemeLevelNUD";
             MemeLevelNUD.Size = new Size(124, 23);
             MemeLevelNUD.TabIndex = 206;
@@ -352,7 +355,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.ForeColor = Color.FromArgb(220, 220, 220);
+            label1.ForeColor = Color.FromArgb(230, 230, 230);
             label1.Location = new Point(21, 171);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
@@ -364,67 +367,64 @@
             // 
             EnableZombieVehicleAttackHandlerCB.AutoSize = true;
             EnableZombieVehicleAttackHandlerCB.CheckAlign = ContentAlignment.MiddleRight;
-            EnableZombieVehicleAttackHandlerCB.ForeColor = SystemColors.Control;
+            EnableZombieVehicleAttackHandlerCB.ForeColor = Color.FromArgb(230, 230, 230);
             EnableZombieVehicleAttackHandlerCB.Location = new Point(17, 288);
             EnableZombieVehicleAttackHandlerCB.Margin = new Padding(4, 3, 4, 3);
             EnableZombieVehicleAttackHandlerCB.Name = "EnableZombieVehicleAttackHandlerCB";
             EnableZombieVehicleAttackHandlerCB.Size = new Size(227, 19);
             EnableZombieVehicleAttackHandlerCB.TabIndex = 205;
             EnableZombieVehicleAttackHandlerCB.Text = "Enable Zombie Vehicle Attack Handler";
-            EnableZombieVehicleAttackHandlerCB.UseVisualStyleBackColor = true;
             EnableZombieVehicleAttackHandlerCB.CheckedChanged += EnableZombieVehicleAttackHandlerCB_CheckedChanged;
             // 
             // EnableZombieVehicleAttackPhysicsCB
             // 
             EnableZombieVehicleAttackPhysicsCB.AutoSize = true;
             EnableZombieVehicleAttackPhysicsCB.CheckAlign = ContentAlignment.MiddleRight;
-            EnableZombieVehicleAttackPhysicsCB.ForeColor = SystemColors.Control;
+            EnableZombieVehicleAttackPhysicsCB.ForeColor = Color.FromArgb(230, 230, 230);
             EnableZombieVehicleAttackPhysicsCB.Location = new Point(286, 288);
             EnableZombieVehicleAttackPhysicsCB.Margin = new Padding(4, 3, 4, 3);
             EnableZombieVehicleAttackPhysicsCB.Name = "EnableZombieVehicleAttackPhysicsCB";
             EnableZombieVehicleAttackPhysicsCB.Size = new Size(186, 19);
             EnableZombieVehicleAttackPhysicsCB.TabIndex = 204;
             EnableZombieVehicleAttackPhysicsCB.Text = "Zombie Vehicle Attack Physics";
-            EnableZombieVehicleAttackPhysicsCB.UseVisualStyleBackColor = true;
             EnableZombieVehicleAttackPhysicsCB.CheckedChanged += EnableZombieVehicleAttackPhysicsCB_CheckedChanged;
             // 
             // LogAIHitByCB
             // 
             LogAIHitByCB.AutoSize = true;
             LogAIHitByCB.CheckAlign = ContentAlignment.MiddleRight;
-            LogAIHitByCB.ForeColor = SystemColors.Control;
+            LogAIHitByCB.ForeColor = Color.FromArgb(230, 230, 230);
             LogAIHitByCB.Location = new Point(501, 262);
             LogAIHitByCB.Margin = new Padding(4, 3, 4, 3);
             LogAIHitByCB.Name = "LogAIHitByCB";
             LogAIHitByCB.Size = new Size(95, 19);
             LogAIHitByCB.TabIndex = 203;
             LogAIHitByCB.Text = "Log AI Hit By";
-            LogAIHitByCB.UseVisualStyleBackColor = true;
             LogAIHitByCB.CheckedChanged += LogAIHitByCB_CheckedChanged;
             // 
             // LogAIKilledCB
             // 
             LogAIKilledCB.AutoSize = true;
             LogAIKilledCB.CheckAlign = ContentAlignment.MiddleRight;
-            LogAIKilledCB.ForeColor = SystemColors.Control;
+            LogAIKilledCB.ForeColor = Color.FromArgb(230, 230, 230);
             LogAIKilledCB.Location = new Point(618, 262);
             LogAIKilledCB.Margin = new Padding(4, 3, 4, 3);
             LogAIKilledCB.Name = "LogAIKilledCB";
             LogAIKilledCB.Size = new Size(92, 19);
             LogAIKilledCB.TabIndex = 202;
             LogAIKilledCB.Text = "Log AI Killed";
-            LogAIKilledCB.UseVisualStyleBackColor = true;
             LogAIKilledCB.CheckedChanged += LogAIKilledCB_CheckedChanged;
             // 
             // DamageReceivedMultiplierNUD
             // 
-            DamageReceivedMultiplierNUD.BackColor = Color.FromArgb(60, 63, 65);
+            DamageReceivedMultiplierNUD.BackColor = Color.FromArgb(56, 56, 56);
             DamageReceivedMultiplierNUD.DecimalPlaces = 2;
-            DamageReceivedMultiplierNUD.ForeColor = SystemColors.Control;
+            DamageReceivedMultiplierNUD.ForeColor = Color.FromArgb(230, 230, 230);
             DamageReceivedMultiplierNUD.Increment = new decimal(new int[] { 5, 0, 0, 131072 });
             DamageReceivedMultiplierNUD.Location = new Point(567, 84);
             DamageReceivedMultiplierNUD.Margin = new Padding(4, 3, 4, 3);
             DamageReceivedMultiplierNUD.Maximum = new decimal(new int[] { 200000, 0, 0, 0 });
+            DamageReceivedMultiplierNUD.BorderStyle = BorderStyle.FixedSingle;
             DamageReceivedMultiplierNUD.Name = "DamageReceivedMultiplierNUD";
             DamageReceivedMultiplierNUD.Size = new Size(124, 23);
             DamageReceivedMultiplierNUD.TabIndex = 200;
@@ -434,7 +434,7 @@
             // darkLabel73
             // 
             darkLabel73.AutoSize = true;
-            darkLabel73.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel73.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel73.Location = new Point(367, 86);
             darkLabel73.Margin = new Padding(4, 0, 4, 0);
             darkLabel73.Name = "darkLabel73";
@@ -444,14 +444,15 @@
             // 
             // NoiseInvestigationDistanceLimitNUD
             // 
-            NoiseInvestigationDistanceLimitNUD.BackColor = Color.FromArgb(60, 63, 65);
+            NoiseInvestigationDistanceLimitNUD.BackColor = Color.FromArgb(56, 56, 56);
             NoiseInvestigationDistanceLimitNUD.DecimalPlaces = 2;
-            NoiseInvestigationDistanceLimitNUD.ForeColor = SystemColors.Control;
+            NoiseInvestigationDistanceLimitNUD.ForeColor = Color.FromArgb(230, 230, 230);
             NoiseInvestigationDistanceLimitNUD.Increment = new decimal(new int[] { 5, 0, 0, 131072 });
             NoiseInvestigationDistanceLimitNUD.Location = new Point(567, 52);
             NoiseInvestigationDistanceLimitNUD.Margin = new Padding(4, 3, 4, 3);
             NoiseInvestigationDistanceLimitNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             NoiseInvestigationDistanceLimitNUD.Minimum = new decimal(new int[] { 2, 0, 0, int.MinValue });
+            NoiseInvestigationDistanceLimitNUD.BorderStyle = BorderStyle.FixedSingle;
             NoiseInvestigationDistanceLimitNUD.Name = "NoiseInvestigationDistanceLimitNUD";
             NoiseInvestigationDistanceLimitNUD.Size = new Size(124, 23);
             NoiseInvestigationDistanceLimitNUD.TabIndex = 199;
@@ -461,7 +462,7 @@
             // darkLabel72
             // 
             darkLabel72.AutoSize = true;
-            darkLabel72.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel72.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel72.Location = new Point(367, 54);
             darkLabel72.Margin = new Padding(4, 0, 4, 0);
             darkLabel72.Name = "darkLabel72";
@@ -473,25 +474,25 @@
             // 
             CanRecruitFriendlyCB.AutoSize = true;
             CanRecruitFriendlyCB.CheckAlign = ContentAlignment.MiddleRight;
-            CanRecruitFriendlyCB.ForeColor = SystemColors.Control;
+            CanRecruitFriendlyCB.ForeColor = Color.FromArgb(230, 230, 230);
             CanRecruitFriendlyCB.Location = new Point(193, 262);
             CanRecruitFriendlyCB.Margin = new Padding(4, 3, 4, 3);
             CanRecruitFriendlyCB.Name = "CanRecruitFriendlyCB";
             CanRecruitFriendlyCB.Size = new Size(132, 19);
             CanRecruitFriendlyCB.TabIndex = 142;
             CanRecruitFriendlyCB.Text = "Can Recruit Friendly";
-            CanRecruitFriendlyCB.UseVisualStyleBackColor = true;
             CanRecruitFriendlyCB.CheckedChanged += CanRecruitFriendlyCB_CheckedChanged;
             // 
             // SniperProneDistanceThresholdNUD
             // 
-            SniperProneDistanceThresholdNUD.BackColor = Color.FromArgb(60, 63, 65);
+            SniperProneDistanceThresholdNUD.BackColor = Color.FromArgb(56, 56, 56);
             SniperProneDistanceThresholdNUD.DecimalPlaces = 2;
-            SniperProneDistanceThresholdNUD.ForeColor = SystemColors.Control;
+            SniperProneDistanceThresholdNUD.ForeColor = Color.FromArgb(230, 230, 230);
             SniperProneDistanceThresholdNUD.Increment = new decimal(new int[] { 5, 0, 0, 131072 });
             SniperProneDistanceThresholdNUD.Location = new Point(224, 140);
             SniperProneDistanceThresholdNUD.Margin = new Padding(4, 3, 4, 3);
             SniperProneDistanceThresholdNUD.Maximum = new decimal(new int[] { 200000, 0, 0, 0 });
+            SniperProneDistanceThresholdNUD.BorderStyle = BorderStyle.FixedSingle;
             SniperProneDistanceThresholdNUD.Name = "SniperProneDistanceThresholdNUD";
             SniperProneDistanceThresholdNUD.Size = new Size(124, 23);
             SniperProneDistanceThresholdNUD.TabIndex = 140;
@@ -501,7 +502,7 @@
             // darkLabel66
             // 
             darkLabel66.AutoSize = true;
-            darkLabel66.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel66.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel66.Location = new Point(21, 142);
             darkLabel66.Margin = new Padding(4, 0, 4, 0);
             darkLabel66.Name = "darkLabel66";
@@ -513,25 +514,25 @@
             // 
             CanRecruitGuardsCB.AutoSize = true;
             CanRecruitGuardsCB.CheckAlign = ContentAlignment.MiddleRight;
-            CanRecruitGuardsCB.ForeColor = SystemColors.Control;
+            CanRecruitGuardsCB.ForeColor = Color.FromArgb(230, 230, 230);
             CanRecruitGuardsCB.Location = new Point(348, 262);
             CanRecruitGuardsCB.Margin = new Padding(4, 3, 4, 3);
             CanRecruitGuardsCB.Name = "CanRecruitGuardsCB";
             CanRecruitGuardsCB.Size = new Size(127, 19);
             CanRecruitGuardsCB.TabIndex = 139;
             CanRecruitGuardsCB.Text = "Can Recruit Guards";
-            CanRecruitGuardsCB.UseVisualStyleBackColor = true;
             CanRecruitGuardsCB.CheckedChanged += CanRecruitGuardsCB_CheckedChanged;
             // 
             // DamageMultiplierNUD
             // 
-            DamageMultiplierNUD.BackColor = Color.FromArgb(60, 63, 65);
+            DamageMultiplierNUD.BackColor = Color.FromArgb(56, 56, 56);
             DamageMultiplierNUD.DecimalPlaces = 2;
-            DamageMultiplierNUD.ForeColor = SystemColors.Control;
+            DamageMultiplierNUD.ForeColor = Color.FromArgb(230, 230, 230);
             DamageMultiplierNUD.Increment = new decimal(new int[] { 5, 0, 0, 131072 });
             DamageMultiplierNUD.Location = new Point(224, 82);
             DamageMultiplierNUD.Margin = new Padding(4, 3, 4, 3);
             DamageMultiplierNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
+            DamageMultiplierNUD.BorderStyle = BorderStyle.FixedSingle;
             DamageMultiplierNUD.Name = "DamageMultiplierNUD";
             DamageMultiplierNUD.Size = new Size(124, 23);
             DamageMultiplierNUD.TabIndex = 137;
@@ -541,7 +542,7 @@
             // darkLabel9
             // 
             darkLabel9.AutoSize = true;
-            darkLabel9.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel9.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel9.Location = new Point(21, 84);
             darkLabel9.Margin = new Padding(4, 0, 4, 0);
             darkLabel9.Name = "darkLabel9";
@@ -551,13 +552,14 @@
             // 
             // ThreatDistanceLimitNUD
             // 
-            ThreatDistanceLimitNUD.BackColor = Color.FromArgb(60, 63, 65);
+            ThreatDistanceLimitNUD.BackColor = Color.FromArgb(56, 56, 56);
             ThreatDistanceLimitNUD.DecimalPlaces = 2;
-            ThreatDistanceLimitNUD.ForeColor = SystemColors.Control;
+            ThreatDistanceLimitNUD.ForeColor = Color.FromArgb(230, 230, 230);
             ThreatDistanceLimitNUD.Increment = new decimal(new int[] { 5, 0, 0, 131072 });
             ThreatDistanceLimitNUD.Location = new Point(224, 52);
             ThreatDistanceLimitNUD.Margin = new Padding(4, 3, 4, 3);
             ThreatDistanceLimitNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
+            ThreatDistanceLimitNUD.BorderStyle = BorderStyle.FixedSingle;
             ThreatDistanceLimitNUD.Name = "ThreatDistanceLimitNUD";
             ThreatDistanceLimitNUD.Size = new Size(124, 23);
             ThreatDistanceLimitNUD.TabIndex = 135;
@@ -567,7 +569,7 @@
             // darkLabel5
             // 
             darkLabel5.AutoSize = true;
-            darkLabel5.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel5.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel5.Location = new Point(20, 54);
             darkLabel5.Margin = new Padding(4, 0, 4, 0);
             darkLabel5.Name = "darkLabel5";
@@ -578,7 +580,7 @@
             // darkLabel16
             // 
             darkLabel16.AutoSize = true;
-            darkLabel16.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel16.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel16.Location = new Point(20, 24);
             darkLabel16.Margin = new Padding(4, 0, 4, 0);
             darkLabel16.Name = "darkLabel16";
@@ -590,39 +592,38 @@
             // 
             MannersCB.AutoSize = true;
             MannersCB.CheckAlign = ContentAlignment.MiddleRight;
-            MannersCB.ForeColor = SystemColors.Control;
+            MannersCB.ForeColor = Color.FromArgb(230, 230, 230);
             MannersCB.Location = new Point(104, 262);
             MannersCB.Margin = new Padding(4, 3, 4, 3);
             MannersCB.Name = "MannersCB";
             MannersCB.Size = new Size(72, 19);
             MannersCB.TabIndex = 128;
             MannersCB.Text = "Manners";
-            MannersCB.UseVisualStyleBackColor = true;
             MannersCB.CheckedChanged += MannersCB_CheckedChanged;
             // 
             // VaultingCB
             // 
             VaultingCB.AutoSize = true;
             VaultingCB.CheckAlign = ContentAlignment.MiddleRight;
-            VaultingCB.ForeColor = SystemColors.Control;
+            VaultingCB.ForeColor = Color.FromArgb(230, 230, 230);
             VaultingCB.Location = new Point(20, 262);
             VaultingCB.Margin = new Padding(4, 3, 4, 3);
             VaultingCB.Name = "VaultingCB";
             VaultingCB.Size = new Size(69, 19);
             VaultingCB.TabIndex = 120;
             VaultingCB.Text = "Vaulting";
-            VaultingCB.UseVisualStyleBackColor = true;
             VaultingCB.CheckedChanged += VaultingCB_CheckedChanged;
             // 
             // AccuracyMaxNUD
             // 
-            AccuracyMaxNUD.BackColor = Color.FromArgb(60, 63, 65);
+            AccuracyMaxNUD.BackColor = Color.FromArgb(56, 56, 56);
             AccuracyMaxNUD.DecimalPlaces = 2;
-            AccuracyMaxNUD.ForeColor = SystemColors.Control;
+            AccuracyMaxNUD.ForeColor = Color.FromArgb(230, 230, 230);
             AccuracyMaxNUD.Increment = new decimal(new int[] { 5, 0, 0, 131072 });
             AccuracyMaxNUD.Location = new Point(567, 22);
             AccuracyMaxNUD.Margin = new Padding(4, 3, 4, 3);
             AccuracyMaxNUD.Maximum = new decimal(new int[] { 1, 0, 0, 0 });
+            AccuracyMaxNUD.BorderStyle = BorderStyle.FixedSingle;
             AccuracyMaxNUD.Name = "AccuracyMaxNUD";
             AccuracyMaxNUD.Size = new Size(124, 23);
             AccuracyMaxNUD.TabIndex = 126;
@@ -631,13 +632,14 @@
             // 
             // AccuracyMinNUD
             // 
-            AccuracyMinNUD.BackColor = Color.FromArgb(60, 63, 65);
+            AccuracyMinNUD.BackColor = Color.FromArgb(56, 56, 56);
             AccuracyMinNUD.DecimalPlaces = 2;
-            AccuracyMinNUD.ForeColor = SystemColors.Control;
+            AccuracyMinNUD.ForeColor = Color.FromArgb(230, 230, 230);
             AccuracyMinNUD.Increment = new decimal(new int[] { 5, 0, 0, 131072 });
             AccuracyMinNUD.Location = new Point(224, 22);
             AccuracyMinNUD.Margin = new Padding(4, 3, 4, 3);
             AccuracyMinNUD.Maximum = new decimal(new int[] { 1, 0, 0, 0 });
+            AccuracyMinNUD.BorderStyle = BorderStyle.FixedSingle;
             AccuracyMinNUD.Name = "AccuracyMinNUD";
             AccuracyMinNUD.Size = new Size(124, 23);
             AccuracyMinNUD.TabIndex = 121;
@@ -647,7 +649,7 @@
             // darkLabel2
             // 
             darkLabel2.AutoSize = true;
-            darkLabel2.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel2.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel2.Location = new Point(367, 24);
             darkLabel2.Margin = new Padding(4, 0, 4, 0);
             darkLabel2.Name = "darkLabel2";
@@ -657,12 +659,13 @@
             // 
             // FormationScaleNUD
             // 
-            FormationScaleNUD.BackColor = Color.FromArgb(60, 63, 65);
+            FormationScaleNUD.BackColor = Color.FromArgb(56, 56, 56);
             FormationScaleNUD.DecimalPlaces = 2;
-            FormationScaleNUD.ForeColor = SystemColors.Control;
+            FormationScaleNUD.ForeColor = Color.FromArgb(230, 230, 230);
             FormationScaleNUD.Location = new Point(567, 140);
             FormationScaleNUD.Margin = new Padding(4, 3, 4, 3);
             FormationScaleNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            FormationScaleNUD.BorderStyle = BorderStyle.FixedSingle;
             FormationScaleNUD.Name = "FormationScaleNUD";
             FormationScaleNUD.Size = new Size(124, 23);
             FormationScaleNUD.TabIndex = 123;
@@ -672,7 +675,7 @@
             // darkLabel17
             // 
             darkLabel17.AutoSize = true;
-            darkLabel17.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel17.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel17.Location = new Point(367, 142);
             darkLabel17.Margin = new Padding(4, 0, 4, 0);
             darkLabel17.Name = "darkLabel17";
@@ -684,9 +687,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "AISettingsConfigControl";
             Size = new Size(743, 347);
             groupBox1.ResumeLayout(false);
@@ -711,47 +714,47 @@
 
         #endregion
 
-        private GroupBox groupBox1;
-        private CheckBox EnableZombieVehicleAttackHandlerCB;
-        private CheckBox EnableZombieVehicleAttackPhysicsCB;
-        private CheckBox LogAIHitByCB;
-        private CheckBox LogAIKilledCB;
-        private NumericUpDown DamageReceivedMultiplierNUD;
+        private Day2eEditor.DarkGroupBox groupBox1;
+        private Day2eEditor.DarkCheckBox EnableZombieVehicleAttackHandlerCB;
+        private Day2eEditor.DarkCheckBox EnableZombieVehicleAttackPhysicsCB;
+        private Day2eEditor.DarkCheckBox LogAIHitByCB;
+        private Day2eEditor.DarkCheckBox LogAIKilledCB;
+        private Day2eEditor.DarkNumericUpDown DamageReceivedMultiplierNUD;
         private Label darkLabel73;
-        private NumericUpDown NoiseInvestigationDistanceLimitNUD;
+        private Day2eEditor.DarkNumericUpDown NoiseInvestigationDistanceLimitNUD;
         private Label darkLabel72;
-        private CheckBox CanRecruitFriendlyCB;
-        private NumericUpDown SniperProneDistanceThresholdNUD;
+        private Day2eEditor.DarkCheckBox CanRecruitFriendlyCB;
+        private Day2eEditor.DarkNumericUpDown SniperProneDistanceThresholdNUD;
         private Label darkLabel66;
-        private CheckBox CanRecruitGuardsCB;
-        private NumericUpDown DamageMultiplierNUD;
+        private Day2eEditor.DarkCheckBox CanRecruitGuardsCB;
+        private Day2eEditor.DarkNumericUpDown DamageMultiplierNUD;
         private Label darkLabel9;
-        private NumericUpDown ThreatDistanceLimitNUD;
+        private Day2eEditor.DarkNumericUpDown ThreatDistanceLimitNUD;
         private Label darkLabel5;
         private Label darkLabel16;
-        private CheckBox MannersCB;
-        private CheckBox VaultingCB;
-        private NumericUpDown AccuracyMaxNUD;
-        private NumericUpDown AccuracyMinNUD;
+        private Day2eEditor.DarkCheckBox MannersCB;
+        private Day2eEditor.DarkCheckBox VaultingCB;
+        private Day2eEditor.DarkNumericUpDown AccuracyMaxNUD;
+        private Day2eEditor.DarkNumericUpDown AccuracyMinNUD;
         private Label darkLabel2;
-        private NumericUpDown FormationScaleNUD;
+        private Day2eEditor.DarkNumericUpDown FormationScaleNUD;
         private Label darkLabel17;
-        private NumericUpDown MemeLevelNUD;
+        private Day2eEditor.DarkNumericUpDown MemeLevelNUD;
         private Label label1;
-        private NumericUpDown MaxRecruitableAINUD;
+        private Day2eEditor.DarkNumericUpDown MaxRecruitableAINUD;
         private Label label2;
-        private NumericUpDown GuardAggressionTimeoutNUD;
+        private Day2eEditor.DarkNumericUpDown GuardAggressionTimeoutNUD;
         private Label label4;
-        private NumericUpDown AggressionTimeoutNUD;
+        private Day2eEditor.DarkNumericUpDown AggressionTimeoutNUD;
         private Label label3;
-        private CheckBox RecreateWeaponNetworkRepresentationCB;
-        private CheckBox OverrideClientWeaponFiringCB;
-        private CheckBox EnableFlankingOutsideCombatCB;
-        private NumericUpDown MaxFlankingDistanceNUD;
+        private Day2eEditor.DarkCheckBox RecreateWeaponNetworkRepresentationCB;
+        private Day2eEditor.DarkCheckBox OverrideClientWeaponFiringCB;
+        private Day2eEditor.DarkCheckBox EnableFlankingOutsideCombatCB;
+        private Day2eEditor.DarkNumericUpDown MaxFlankingDistanceNUD;
         private Label label5;
-        private NumericUpDown ShoryukenDamageMultiplierNUD;
+        private Day2eEditor.DarkNumericUpDown ShoryukenDamageMultiplierNUD;
         private Label label6;
-        private NumericUpDown ShoryukenChanceNUD;
+        private Day2eEditor.DarkNumericUpDown ShoryukenChanceNUD;
         private Label label7;
     }
 }

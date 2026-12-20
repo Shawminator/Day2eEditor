@@ -28,9 +28,9 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
             darkLabel28 = new Label();
-            ZonesAreNoBuildZonesCB = new CheckBox();
+            ZonesAreNoBuildZonesCB = new Day2eEditor.DarkCheckBox();
             textBox2 = new TextBox();
             groupBox1.SuspendLayout();
             SuspendLayout();
@@ -40,7 +40,6 @@
             groupBox1.Controls.Add(darkLabel28);
             groupBox1.Controls.Add(ZonesAreNoBuildZonesCB);
             groupBox1.Controls.Add(textBox2);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
             groupBox1.Size = new Size(498, 101);
@@ -51,7 +50,7 @@
             // darkLabel28
             // 
             darkLabel28.AutoSize = true;
-            darkLabel28.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel28.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel28.Location = new Point(17, 18);
             darkLabel28.Margin = new Padding(4, 0, 4, 0);
             darkLabel28.Name = "darkLabel28";
@@ -62,7 +61,7 @@
             // ZonesAreNoBuildZonesCB
             // 
             ZonesAreNoBuildZonesCB.AutoSize = true;
-            ZonesAreNoBuildZonesCB.ForeColor = SystemColors.Control;
+            ZonesAreNoBuildZonesCB.ForeColor = Color.FromArgb(230, 230, 230);
             ZonesAreNoBuildZonesCB.Location = new Point(17, 65);
             ZonesAreNoBuildZonesCB.Margin = new Padding(4, 3, 4, 3);
             ZonesAreNoBuildZonesCB.Name = "ZonesAreNoBuildZonesCB";
@@ -70,15 +69,15 @@
             ZonesAreNoBuildZonesCB.TabIndex = 111;
             ZonesAreNoBuildZonesCB.Text = "Zones Are No Build Zones";
             ZonesAreNoBuildZonesCB.TextAlign = ContentAlignment.MiddleRight;
-            ZonesAreNoBuildZonesCB.UseVisualStyleBackColor = true;
             ZonesAreNoBuildZonesCB.CheckedChanged += ZonesAreNoBuildZonesCB_CheckedChanged;
             // 
             // textBox2
             // 
-            textBox2.BackColor = Color.FromArgb(60, 63, 65);
-            textBox2.ForeColor = SystemColors.Control;
+            textBox2.BackColor = Color.FromArgb(56, 56, 56);
+            textBox2.ForeColor = Color.FromArgb(230, 230, 230);
             textBox2.Location = new Point(16, 36);
             textBox2.Margin = new Padding(4, 3, 4, 3);
+            textBox2.BorderStyle = BorderStyle.FixedSingle;
             textBox2.Name = "textBox2";
             textBox2.Size = new Size(475, 23);
             textBox2.TabIndex = 110;
@@ -88,9 +87,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionBuildNoBuildZonesControl";
             Size = new Size(498, 101);
             groupBox1.ResumeLayout(false);
@@ -100,9 +99,9 @@
 
         #endregion
 
-        private GroupBox groupBox1;
+        private Day2eEditor.DarkGroupBox groupBox1;
         private Label darkLabel28;
-        private CheckBox ZonesAreNoBuildZonesCB;
+        private Day2eEditor.DarkCheckBox ZonesAreNoBuildZonesCB;
         private TextBox textBox2;
     }
 }

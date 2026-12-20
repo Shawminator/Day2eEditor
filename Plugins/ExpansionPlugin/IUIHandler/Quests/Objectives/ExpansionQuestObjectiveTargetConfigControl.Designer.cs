@@ -28,19 +28,19 @@
         /// </summary>
         private void InitializeComponent()
         {
-            ObjectivesTargetGB = new GroupBox();
+            ObjectivesTargetGB = new Day2eEditor.DarkGroupBox();
             label2 = new Label();
             label3 = new Label();
             AllowedTargetFactionsCLB = new CheckedListBox();
             label1 = new Label();
             darkLabel189 = new Label();
-            ObjectivesTargetMinDistanceNUD = new NumericUpDown();
-            checkBox7 = new CheckBox();
-            ObjectivesTargetCountSelfKillCB = new CheckBox();
+            ObjectivesTargetMinDistanceNUD = new Day2eEditor.DarkNumericUpDown();
+            checkBox7 = new Day2eEditor.DarkCheckBox();
+            ObjectivesTargetCountSelfKillCB = new Day2eEditor.DarkCheckBox();
             darkLabel123 = new Label();
-            ObjectivesTargetAmountNUD = new NumericUpDown();
+            ObjectivesTargetAmountNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel122 = new Label();
-            ObjectivesTargetMaxDistanceNUD = new NumericUpDown();
+            ObjectivesTargetMaxDistanceNUD = new Day2eEditor.DarkNumericUpDown();
             ObjectivesTargetGB.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)ObjectivesTargetMinDistanceNUD).BeginInit();
             ((System.ComponentModel.ISupportInitialize)ObjectivesTargetAmountNUD).BeginInit();
@@ -61,7 +61,6 @@
             ObjectivesTargetGB.Controls.Add(ObjectivesTargetAmountNUD);
             ObjectivesTargetGB.Controls.Add(darkLabel122);
             ObjectivesTargetGB.Controls.Add(ObjectivesTargetMaxDistanceNUD);
-            ObjectivesTargetGB.ForeColor = SystemColors.Control;
             ObjectivesTargetGB.Location = new Point(0, 0);
             ObjectivesTargetGB.Margin = new Padding(4, 3, 4, 3);
             ObjectivesTargetGB.Name = "ObjectivesTargetGB";
@@ -74,7 +73,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.ForeColor = Color.FromArgb(220, 220, 220);
+            label2.ForeColor = Color.FromArgb(230, 230, 230);
             label2.Location = new Point(15, 115);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
@@ -85,7 +84,7 @@
             // label3
             // 
             label3.AutoSize = true;
-            label3.ForeColor = Color.FromArgb(220, 220, 220);
+            label3.ForeColor = Color.FromArgb(230, 230, 230);
             label3.Location = new Point(15, 175);
             label3.Margin = new Padding(4, 0, 4, 0);
             label3.Name = "label3";
@@ -95,12 +94,13 @@
             // 
             // AllowedTargetFactionsCLB
             // 
-            AllowedTargetFactionsCLB.BackColor = Color.FromArgb(60, 63, 65);
+            AllowedTargetFactionsCLB.BackColor = Color.FromArgb(56, 56, 56);
             AllowedTargetFactionsCLB.CheckOnClick = true;
-            AllowedTargetFactionsCLB.ForeColor = SystemColors.Control;
+            AllowedTargetFactionsCLB.ForeColor = Color.FromArgb(230, 230, 230);
             AllowedTargetFactionsCLB.FormattingEnabled = true;
             AllowedTargetFactionsCLB.Location = new Point(15, 195);
             AllowedTargetFactionsCLB.Margin = new Padding(4, 3, 4, 3);
+            AllowedTargetFactionsCLB.BorderStyle = BorderStyle.None;
             AllowedTargetFactionsCLB.Name = "AllowedTargetFactionsCLB";
             AllowedTargetFactionsCLB.Size = new Size(239, 112);
             AllowedTargetFactionsCLB.TabIndex = 366;
@@ -109,7 +109,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.ForeColor = Color.FromArgb(220, 220, 220);
+            label1.ForeColor = Color.FromArgb(230, 230, 230);
             label1.Location = new Point(15, 145);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
@@ -120,7 +120,7 @@
             // darkLabel189
             // 
             darkLabel189.AutoSize = true;
-            darkLabel189.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel189.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel189.Location = new Point(15, 85);
             darkLabel189.Margin = new Padding(4, 0, 4, 0);
             darkLabel189.Name = "darkLabel189";
@@ -130,14 +130,15 @@
             // 
             // ObjectivesTargetMinDistanceNUD
             // 
-            ObjectivesTargetMinDistanceNUD.BackColor = Color.FromArgb(60, 63, 65);
+            ObjectivesTargetMinDistanceNUD.BackColor = Color.FromArgb(56, 56, 56);
             ObjectivesTargetMinDistanceNUD.DecimalPlaces = 2;
-            ObjectivesTargetMinDistanceNUD.ForeColor = SystemColors.Control;
+            ObjectivesTargetMinDistanceNUD.ForeColor = Color.FromArgb(230, 230, 230);
             ObjectivesTargetMinDistanceNUD.Increment = new decimal(new int[] { 5, 0, 0, 131072 });
             ObjectivesTargetMinDistanceNUD.Location = new Point(130, 83);
             ObjectivesTargetMinDistanceNUD.Margin = new Padding(4, 3, 4, 3);
             ObjectivesTargetMinDistanceNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             ObjectivesTargetMinDistanceNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
+            ObjectivesTargetMinDistanceNUD.BorderStyle = BorderStyle.FixedSingle;
             ObjectivesTargetMinDistanceNUD.Name = "ObjectivesTargetMinDistanceNUD";
             ObjectivesTargetMinDistanceNUD.Size = new Size(124, 23);
             ObjectivesTargetMinDistanceNUD.TabIndex = 362;
@@ -147,31 +148,29 @@
             // checkBox7
             // 
             checkBox7.AutoSize = true;
-            checkBox7.ForeColor = SystemColors.Control;
+            checkBox7.ForeColor = Color.FromArgb(230, 230, 230);
             checkBox7.Location = new Point(130, 146);
             checkBox7.Margin = new Padding(4, 3, 4, 3);
             checkBox7.Name = "checkBox7";
             checkBox7.Size = new Size(15, 14);
             checkBox7.TabIndex = 356;
-            checkBox7.UseVisualStyleBackColor = true;
             checkBox7.CheckedChanged += checkBox7_CheckedChanged;
             // 
             // ObjectivesTargetCountSelfKillCB
             // 
             ObjectivesTargetCountSelfKillCB.AutoSize = true;
-            ObjectivesTargetCountSelfKillCB.ForeColor = SystemColors.Control;
+            ObjectivesTargetCountSelfKillCB.ForeColor = Color.FromArgb(230, 230, 230);
             ObjectivesTargetCountSelfKillCB.Location = new Point(130, 116);
             ObjectivesTargetCountSelfKillCB.Margin = new Padding(4, 3, 4, 3);
             ObjectivesTargetCountSelfKillCB.Name = "ObjectivesTargetCountSelfKillCB";
             ObjectivesTargetCountSelfKillCB.Size = new Size(15, 14);
             ObjectivesTargetCountSelfKillCB.TabIndex = 355;
-            ObjectivesTargetCountSelfKillCB.UseVisualStyleBackColor = true;
             ObjectivesTargetCountSelfKillCB.CheckedChanged += ObjectivesTargetCountSelfKillCB_CheckedChanged;
             // 
             // darkLabel123
             // 
             darkLabel123.AutoSize = true;
-            darkLabel123.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel123.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel123.Location = new Point(15, 25);
             darkLabel123.Margin = new Padding(4, 0, 4, 0);
             darkLabel123.Name = "darkLabel123";
@@ -181,11 +180,12 @@
             // 
             // ObjectivesTargetAmountNUD
             // 
-            ObjectivesTargetAmountNUD.BackColor = Color.FromArgb(60, 63, 65);
-            ObjectivesTargetAmountNUD.ForeColor = SystemColors.Control;
+            ObjectivesTargetAmountNUD.BackColor = Color.FromArgb(56, 56, 56);
+            ObjectivesTargetAmountNUD.ForeColor = Color.FromArgb(230, 230, 230);
             ObjectivesTargetAmountNUD.Location = new Point(130, 23);
             ObjectivesTargetAmountNUD.Margin = new Padding(4, 3, 4, 3);
             ObjectivesTargetAmountNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
+            ObjectivesTargetAmountNUD.BorderStyle = BorderStyle.FixedSingle;
             ObjectivesTargetAmountNUD.Name = "ObjectivesTargetAmountNUD";
             ObjectivesTargetAmountNUD.Size = new Size(124, 23);
             ObjectivesTargetAmountNUD.TabIndex = 341;
@@ -195,7 +195,7 @@
             // darkLabel122
             // 
             darkLabel122.AutoSize = true;
-            darkLabel122.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel122.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel122.Location = new Point(15, 55);
             darkLabel122.Margin = new Padding(4, 0, 4, 0);
             darkLabel122.Name = "darkLabel122";
@@ -205,14 +205,15 @@
             // 
             // ObjectivesTargetMaxDistanceNUD
             // 
-            ObjectivesTargetMaxDistanceNUD.BackColor = Color.FromArgb(60, 63, 65);
+            ObjectivesTargetMaxDistanceNUD.BackColor = Color.FromArgb(56, 56, 56);
             ObjectivesTargetMaxDistanceNUD.DecimalPlaces = 2;
-            ObjectivesTargetMaxDistanceNUD.ForeColor = SystemColors.Control;
+            ObjectivesTargetMaxDistanceNUD.ForeColor = Color.FromArgb(230, 230, 230);
             ObjectivesTargetMaxDistanceNUD.Increment = new decimal(new int[] { 5, 0, 0, 131072 });
             ObjectivesTargetMaxDistanceNUD.Location = new Point(130, 53);
             ObjectivesTargetMaxDistanceNUD.Margin = new Padding(4, 3, 4, 3);
             ObjectivesTargetMaxDistanceNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             ObjectivesTargetMaxDistanceNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
+            ObjectivesTargetMaxDistanceNUD.BorderStyle = BorderStyle.FixedSingle;
             ObjectivesTargetMaxDistanceNUD.Name = "ObjectivesTargetMaxDistanceNUD";
             ObjectivesTargetMaxDistanceNUD.Size = new Size(124, 23);
             ObjectivesTargetMaxDistanceNUD.TabIndex = 339;
@@ -223,9 +224,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(ObjectivesTargetGB);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionQuestObjectiveTargetConfigControl";
             Size = new Size(269, 314);
             ObjectivesTargetGB.ResumeLayout(false);
@@ -238,15 +239,15 @@
 
         #endregion
 
-        private GroupBox ObjectivesTargetGB;
+        private Day2eEditor.DarkGroupBox ObjectivesTargetGB;
         private Label darkLabel189;
-        private NumericUpDown ObjectivesTargetMinDistanceNUD;
-        private CheckBox checkBox7;
-        private CheckBox ObjectivesTargetCountSelfKillCB;
+        private Day2eEditor.DarkNumericUpDown ObjectivesTargetMinDistanceNUD;
+        private Day2eEditor.DarkCheckBox checkBox7;
+        private Day2eEditor.DarkCheckBox ObjectivesTargetCountSelfKillCB;
         private Label darkLabel123;
-        private NumericUpDown ObjectivesTargetAmountNUD;
+        private Day2eEditor.DarkNumericUpDown ObjectivesTargetAmountNUD;
         private Label darkLabel122;
-        private NumericUpDown ObjectivesTargetMaxDistanceNUD;
+        private Day2eEditor.DarkNumericUpDown ObjectivesTargetMaxDistanceNUD;
         private Label label2;
         private Label label1;
         private Label label3;

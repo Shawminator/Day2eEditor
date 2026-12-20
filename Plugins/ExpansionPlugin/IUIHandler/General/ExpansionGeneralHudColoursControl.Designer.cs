@@ -28,8 +28,8 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox69 = new GroupBox();
-            UseHUDColorsCB = new CheckBox();
+            groupBox69 = new Day2eEditor.DarkGroupBox();
+            UseHUDColorsCB = new Day2eEditor.DarkCheckBox();
             StaminaBarColorLowPB = new PictureBox();
             darkLabel251 = new Label();
             StaminaBarColorHalfPB = new PictureBox();
@@ -113,7 +113,6 @@
             groupBox69.Controls.Add(darkLabel191);
             groupBox69.Controls.Add(TemperatureHotColorPB);
             groupBox69.Controls.Add(darkLabel192);
-            groupBox69.ForeColor = SystemColors.Control;
             groupBox69.Location = new Point(0, 0);
             groupBox69.Margin = new Padding(4, 3, 4, 3);
             groupBox69.Name = "groupBox69";
@@ -132,7 +131,6 @@
             UseHUDColorsCB.Size = new Size(110, 19);
             UseHUDColorsCB.TabIndex = 149;
             UseHUDColorsCB.Text = "Use HUD Colors";
-            UseHUDColorsCB.UseVisualStyleBackColor = true;
             UseHUDColorsCB.CheckedChanged += UseHUDColorsCB_CheckedChanged;
             // 
             // StaminaBarColorLowPB
@@ -148,7 +146,7 @@
             // darkLabel251
             // 
             darkLabel251.AutoSize = true;
-            darkLabel251.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel251.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel251.Location = new Point(8, 91);
             darkLabel251.Margin = new Padding(4, 0, 4, 0);
             darkLabel251.Name = "darkLabel251";
@@ -169,7 +167,7 @@
             // darkLabel235
             // 
             darkLabel235.AutoSize = true;
-            darkLabel235.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel235.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel235.Location = new Point(232, 13);
             darkLabel235.Margin = new Padding(4, 0, 4, 0);
             darkLabel235.Name = "darkLabel235";
@@ -181,7 +179,7 @@
             // darkLabel220
             // 
             darkLabel220.AutoSize = true;
-            darkLabel220.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel220.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel220.Location = new Point(8, 69);
             darkLabel220.Margin = new Padding(4, 0, 4, 0);
             darkLabel220.Name = "darkLabel220";
@@ -213,7 +211,7 @@
             // darkLabel193
             // 
             darkLabel193.AutoSize = true;
-            darkLabel193.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel193.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel193.Location = new Point(8, 135);
             darkLabel193.Margin = new Padding(4, 0, 4, 0);
             darkLabel193.Name = "darkLabel193";
@@ -224,7 +222,7 @@
             // darkLabel284
             // 
             darkLabel284.AutoSize = true;
-            darkLabel284.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel284.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel284.Location = new Point(8, 359);
             darkLabel284.Margin = new Padding(4, 0, 4, 0);
             darkLabel284.Name = "darkLabel284";
@@ -245,7 +243,7 @@
             // darkLabel194
             // 
             darkLabel194.AutoSize = true;
-            darkLabel194.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel194.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel194.Location = new Point(8, 113);
             darkLabel194.Margin = new Padding(4, 0, 4, 0);
             darkLabel194.Name = "darkLabel194";
@@ -276,7 +274,7 @@
             // darkLabel195
             // 
             darkLabel195.AutoSize = true;
-            darkLabel195.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel195.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel195.Location = new Point(8, 47);
             darkLabel195.Margin = new Padding(4, 0, 4, 0);
             darkLabel195.Name = "darkLabel195";
@@ -287,7 +285,7 @@
             // darkLabel285
             // 
             darkLabel285.AutoSize = true;
-            darkLabel285.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel285.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel285.Location = new Point(8, 335);
             darkLabel285.Margin = new Padding(4, 0, 4, 0);
             darkLabel285.Name = "darkLabel285";
@@ -308,7 +306,7 @@
             // darkLabel185
             // 
             darkLabel185.AutoSize = true;
-            darkLabel185.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel185.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel185.Location = new Point(8, 291);
             darkLabel185.Margin = new Padding(4, 0, 4, 0);
             darkLabel185.Name = "darkLabel185";
@@ -329,7 +327,7 @@
             // darkLabel286
             // 
             darkLabel286.AutoSize = true;
-            darkLabel286.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel286.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel286.Location = new Point(8, 313);
             darkLabel286.Margin = new Padding(4, 0, 4, 0);
             darkLabel286.Name = "darkLabel286";
@@ -350,7 +348,7 @@
             // darkLabel187
             // 
             darkLabel187.AutoSize = true;
-            darkLabel187.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel187.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel187.Location = new Point(8, 267);
             darkLabel187.Margin = new Padding(4, 0, 4, 0);
             darkLabel187.Name = "darkLabel187";
@@ -371,7 +369,7 @@
             // darkLabel188
             // 
             darkLabel188.AutoSize = true;
-            darkLabel188.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel188.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel188.Location = new Point(8, 245);
             darkLabel188.Margin = new Padding(4, 0, 4, 0);
             darkLabel188.Name = "darkLabel188";
@@ -392,7 +390,7 @@
             // darkLabel189
             // 
             darkLabel189.AutoSize = true;
-            darkLabel189.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel189.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel189.Location = new Point(8, 223);
             darkLabel189.Margin = new Padding(4, 0, 4, 0);
             darkLabel189.Name = "darkLabel189";
@@ -413,7 +411,7 @@
             // darkLabel190
             // 
             darkLabel190.AutoSize = true;
-            darkLabel190.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel190.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel190.Location = new Point(8, 201);
             darkLabel190.Margin = new Padding(4, 0, 4, 0);
             darkLabel190.Name = "darkLabel190";
@@ -434,7 +432,7 @@
             // darkLabel191
             // 
             darkLabel191.AutoSize = true;
-            darkLabel191.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel191.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel191.Location = new Point(8, 179);
             darkLabel191.Margin = new Padding(4, 0, 4, 0);
             darkLabel191.Name = "darkLabel191";
@@ -455,7 +453,7 @@
             // darkLabel192
             // 
             darkLabel192.AutoSize = true;
-            darkLabel192.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel192.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel192.Location = new Point(8, 157);
             darkLabel192.Margin = new Padding(4, 0, 4, 0);
             darkLabel192.Name = "darkLabel192";
@@ -467,9 +465,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox69);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionGeneralHudColoursControl";
             Size = new Size(332, 397);
             groupBox69.ResumeLayout(false);
@@ -494,8 +492,8 @@
 
         #endregion
 
-        private GroupBox groupBox69;
-        private CheckBox UseHUDColorsCB;
+        private Day2eEditor.DarkGroupBox groupBox69;
+        private Day2eEditor.DarkCheckBox UseHUDColorsCB;
         private PictureBox StaminaBarColorLowPB;
         private Label darkLabel251;
         private PictureBox StaminaBarColorHalfPB;

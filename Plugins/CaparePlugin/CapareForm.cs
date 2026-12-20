@@ -36,6 +36,8 @@ namespace CaparePlugin
         public CapareForm(IPluginForm plugin)
         {
             InitializeComponent();
+            DarkTheme.UseDarkMenus(components);
+            DarkTheme.UseDarkScrollBars(CapareTV);
             _plugin = plugin;
             _capareManager = new CapareManager();
             AppServices.Register(_capareManager);
@@ -300,6 +302,7 @@ namespace CaparePlugin
             var ctrl = handler.GetControl();
             ctrl.Location = new Point(2, 2);
             splitContainer1.Panel2.Controls.Add(ctrl);
+            DarkTheme.UseDarkScrollBarsIn(ctrl);
             ctrl.BringToFront();
             ctrl.Visible = true;
         }

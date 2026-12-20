@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox33 = new GroupBox();
+            groupBox33 = new Day2eEditor.DarkGroupBox();
             darkLabel22 = new Label();
             TriggerTypeTB = new TextBox();
             darkLabel23 = new Label();
@@ -40,14 +40,12 @@
             // 
             // groupBox33
             // 
-            groupBox33.BackColor = Color.FromArgb(60, 63, 65);
             groupBox33.Controls.Add(darkLabel22);
             groupBox33.Controls.Add(TriggerTypeTB);
             groupBox33.Controls.Add(darkLabel23);
             groupBox33.Controls.Add(TypeTB);
             groupBox33.Controls.Add(darkLabel33);
             groupBox33.Controls.Add(AreaNameTB);
-            groupBox33.ForeColor = SystemColors.Control;
             groupBox33.Location = new Point(0, 0);
             groupBox33.Margin = new Padding(4, 3, 4, 3);
             groupBox33.Name = "groupBox33";
@@ -60,7 +58,7 @@
             // darkLabel22
             // 
             darkLabel22.AutoSize = true;
-            darkLabel22.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel22.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel22.Location = new Point(17, 85);
             darkLabel22.Margin = new Padding(4, 0, 4, 0);
             darkLabel22.Name = "darkLabel22";
@@ -70,10 +68,11 @@
             // 
             // TriggerTypeTB
             // 
-            TriggerTypeTB.BackColor = Color.FromArgb(60, 63, 65);
-            TriggerTypeTB.ForeColor = SystemColors.Control;
+            TriggerTypeTB.BackColor = Color.FromArgb(56, 56, 56);
+            TriggerTypeTB.ForeColor = Color.FromArgb(230, 230, 230);
             TriggerTypeTB.Location = new Point(114, 82);
             TriggerTypeTB.Margin = new Padding(4, 3, 4, 3);
+            TriggerTypeTB.BorderStyle = BorderStyle.FixedSingle;
             TriggerTypeTB.Name = "TriggerTypeTB";
             TriggerTypeTB.Size = new Size(648, 23);
             TriggerTypeTB.TabIndex = 124;
@@ -82,7 +81,7 @@
             // darkLabel23
             // 
             darkLabel23.AutoSize = true;
-            darkLabel23.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel23.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel23.Location = new Point(17, 55);
             darkLabel23.Margin = new Padding(4, 0, 4, 0);
             darkLabel23.Name = "darkLabel23";
@@ -92,10 +91,11 @@
             // 
             // TypeTB
             // 
-            TypeTB.BackColor = Color.FromArgb(60, 63, 65);
-            TypeTB.ForeColor = SystemColors.Control;
+            TypeTB.BackColor = Color.FromArgb(56, 56, 56);
+            TypeTB.ForeColor = Color.FromArgb(230, 230, 230);
             TypeTB.Location = new Point(114, 52);
             TypeTB.Margin = new Padding(4, 3, 4, 3);
+            TypeTB.BorderStyle = BorderStyle.FixedSingle;
             TypeTB.Name = "TypeTB";
             TypeTB.Size = new Size(648, 23);
             TypeTB.TabIndex = 122;
@@ -104,7 +104,7 @@
             // darkLabel33
             // 
             darkLabel33.AutoSize = true;
-            darkLabel33.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel33.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel33.Location = new Point(17, 25);
             darkLabel33.Margin = new Padding(4, 0, 4, 0);
             darkLabel33.Name = "darkLabel33";
@@ -114,10 +114,11 @@
             // 
             // AreaNameTB
             // 
-            AreaNameTB.BackColor = Color.FromArgb(60, 63, 65);
-            AreaNameTB.ForeColor = SystemColors.Control;
+            AreaNameTB.BackColor = Color.FromArgb(56, 56, 56);
+            AreaNameTB.ForeColor = Color.FromArgb(230, 230, 230);
             AreaNameTB.Location = new Point(114, 22);
             AreaNameTB.Margin = new Padding(4, 3, 4, 3);
+            AreaNameTB.BorderStyle = BorderStyle.FixedSingle;
             AreaNameTB.Name = "AreaNameTB";
             AreaNameTB.Size = new Size(648, 23);
             AreaNameTB.TabIndex = 118;
@@ -127,9 +128,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox33);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "cfgeffectAreaMainControl";
             Size = new Size(770, 114);
             groupBox33.ResumeLayout(false);
@@ -139,7 +140,7 @@
 
         #endregion
 
-        private GroupBox groupBox33;
+        private Day2eEditor.DarkGroupBox groupBox33;
         private Label darkLabel22;
         private TextBox TriggerTypeTB;
         private Label darkLabel23;

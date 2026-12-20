@@ -28,16 +28,16 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox9 = new GroupBox();
+            groupBox9 = new Day2eEditor.DarkGroupBox();
             ObjectivesDeliveryClassnameTB = new TextBox();
             darkButton56 = new Button();
             darkLabel165 = new Label();
             darkLabel117 = new Label();
-            ObjectivesDeliveryMinQuantityPerentNUD = new NumericUpDown();
-            ObjectivesDeliveryAmountNUD = new NumericUpDown();
+            ObjectivesDeliveryMinQuantityPerentNUD = new Day2eEditor.DarkNumericUpDown();
+            ObjectivesDeliveryAmountNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel162 = new Label();
             darkLabel116 = new Label();
-            ObjectivesDeliveryQuantityPercentNUD = new NumericUpDown();
+            ObjectivesDeliveryQuantityPercentNUD = new Day2eEditor.DarkNumericUpDown();
             groupBox9.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)ObjectivesDeliveryMinQuantityPerentNUD).BeginInit();
             ((System.ComponentModel.ISupportInitialize)ObjectivesDeliveryAmountNUD).BeginInit();
@@ -55,7 +55,6 @@
             groupBox9.Controls.Add(darkLabel162);
             groupBox9.Controls.Add(darkLabel116);
             groupBox9.Controls.Add(ObjectivesDeliveryQuantityPercentNUD);
-            groupBox9.ForeColor = SystemColors.Control;
             groupBox9.Location = new Point(0, 0);
             groupBox9.Margin = new Padding(4, 3, 4, 3);
             groupBox9.Name = "groupBox9";
@@ -67,10 +66,11 @@
             // 
             // ObjectivesDeliveryClassnameTB
             // 
-            ObjectivesDeliveryClassnameTB.BackColor = Color.FromArgb(60, 63, 65);
-            ObjectivesDeliveryClassnameTB.ForeColor = SystemColors.Control;
+            ObjectivesDeliveryClassnameTB.BackColor = Color.FromArgb(56, 56, 56);
+            ObjectivesDeliveryClassnameTB.ForeColor = Color.FromArgb(230, 230, 230);
             ObjectivesDeliveryClassnameTB.Location = new Point(156, 52);
             ObjectivesDeliveryClassnameTB.Margin = new Padding(4, 3, 4, 3);
+            ObjectivesDeliveryClassnameTB.BorderStyle = BorderStyle.FixedSingle;
             ObjectivesDeliveryClassnameTB.Name = "ObjectivesDeliveryClassnameTB";
             ObjectivesDeliveryClassnameTB.ReadOnly = true;
             ObjectivesDeliveryClassnameTB.Size = new Size(333, 23);
@@ -82,6 +82,11 @@
             darkButton56.FlatStyle = FlatStyle.Flat;
             darkButton56.Font = new Font("Microsoft Sans Serif", 10F, FontStyle.Regular, GraphicsUnit.Point, 0);
             darkButton56.Location = new Point(497, 52);
+            darkButton56.BackColor = Color.FromArgb(56, 56, 56);
+            darkButton56.FlatAppearance.BorderSize = 0;
+            darkButton56.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            darkButton56.ForeColor = Color.FromArgb(230, 230, 230);
+            darkButton56.UseVisualStyleBackColor = false;
             darkButton56.Name = "darkButton56";
             darkButton56.Size = new Size(23, 23);
             darkButton56.TabIndex = 330;
@@ -91,7 +96,7 @@
             // darkLabel165
             // 
             darkLabel165.AutoSize = true;
-            darkLabel165.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel165.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel165.Location = new Point(15, 115);
             darkLabel165.Margin = new Padding(4, 0, 4, 0);
             darkLabel165.Name = "darkLabel165";
@@ -102,7 +107,7 @@
             // darkLabel117
             // 
             darkLabel117.AutoSize = true;
-            darkLabel117.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel117.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel117.Location = new Point(15, 55);
             darkLabel117.Margin = new Padding(4, 0, 4, 0);
             darkLabel117.Name = "darkLabel117";
@@ -112,12 +117,13 @@
             // 
             // ObjectivesDeliveryMinQuantityPerentNUD
             // 
-            ObjectivesDeliveryMinQuantityPerentNUD.BackColor = Color.FromArgb(60, 63, 65);
-            ObjectivesDeliveryMinQuantityPerentNUD.ForeColor = SystemColors.Control;
+            ObjectivesDeliveryMinQuantityPerentNUD.BackColor = Color.FromArgb(56, 56, 56);
+            ObjectivesDeliveryMinQuantityPerentNUD.ForeColor = Color.FromArgb(230, 230, 230);
             ObjectivesDeliveryMinQuantityPerentNUD.Location = new Point(156, 113);
             ObjectivesDeliveryMinQuantityPerentNUD.Margin = new Padding(4, 3, 4, 3);
             ObjectivesDeliveryMinQuantityPerentNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             ObjectivesDeliveryMinQuantityPerentNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
+            ObjectivesDeliveryMinQuantityPerentNUD.BorderStyle = BorderStyle.FixedSingle;
             ObjectivesDeliveryMinQuantityPerentNUD.Name = "ObjectivesDeliveryMinQuantityPerentNUD";
             ObjectivesDeliveryMinQuantityPerentNUD.Size = new Size(124, 23);
             ObjectivesDeliveryMinQuantityPerentNUD.TabIndex = 342;
@@ -126,11 +132,12 @@
             // 
             // ObjectivesDeliveryAmountNUD
             // 
-            ObjectivesDeliveryAmountNUD.BackColor = Color.FromArgb(60, 63, 65);
-            ObjectivesDeliveryAmountNUD.ForeColor = SystemColors.Control;
+            ObjectivesDeliveryAmountNUD.BackColor = Color.FromArgb(56, 56, 56);
+            ObjectivesDeliveryAmountNUD.ForeColor = Color.FromArgb(230, 230, 230);
             ObjectivesDeliveryAmountNUD.Location = new Point(156, 23);
             ObjectivesDeliveryAmountNUD.Margin = new Padding(4, 3, 4, 3);
             ObjectivesDeliveryAmountNUD.Maximum = new decimal(new int[] { int.MaxValue, 0, 0, 0 });
+            ObjectivesDeliveryAmountNUD.BorderStyle = BorderStyle.FixedSingle;
             ObjectivesDeliveryAmountNUD.Name = "ObjectivesDeliveryAmountNUD";
             ObjectivesDeliveryAmountNUD.Size = new Size(124, 23);
             ObjectivesDeliveryAmountNUD.TabIndex = 328;
@@ -140,7 +147,7 @@
             // darkLabel162
             // 
             darkLabel162.AutoSize = true;
-            darkLabel162.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel162.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel162.Location = new Point(15, 85);
             darkLabel162.Margin = new Padding(4, 0, 4, 0);
             darkLabel162.Name = "darkLabel162";
@@ -151,7 +158,7 @@
             // darkLabel116
             // 
             darkLabel116.AutoSize = true;
-            darkLabel116.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel116.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel116.Location = new Point(15, 25);
             darkLabel116.Margin = new Padding(4, 0, 4, 0);
             darkLabel116.Name = "darkLabel116";
@@ -161,12 +168,13 @@
             // 
             // ObjectivesDeliveryQuantityPercentNUD
             // 
-            ObjectivesDeliveryQuantityPercentNUD.BackColor = Color.FromArgb(60, 63, 65);
-            ObjectivesDeliveryQuantityPercentNUD.ForeColor = SystemColors.Control;
+            ObjectivesDeliveryQuantityPercentNUD.BackColor = Color.FromArgb(56, 56, 56);
+            ObjectivesDeliveryQuantityPercentNUD.ForeColor = Color.FromArgb(230, 230, 230);
             ObjectivesDeliveryQuantityPercentNUD.Location = new Point(156, 83);
             ObjectivesDeliveryQuantityPercentNUD.Margin = new Padding(4, 3, 4, 3);
             ObjectivesDeliveryQuantityPercentNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             ObjectivesDeliveryQuantityPercentNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
+            ObjectivesDeliveryQuantityPercentNUD.BorderStyle = BorderStyle.FixedSingle;
             ObjectivesDeliveryQuantityPercentNUD.Name = "ObjectivesDeliveryQuantityPercentNUD";
             ObjectivesDeliveryQuantityPercentNUD.Size = new Size(124, 23);
             ObjectivesDeliveryQuantityPercentNUD.TabIndex = 340;
@@ -177,9 +185,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox9);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionQuestObjectiveDeliveryControl";
             Size = new Size(534, 149);
             groupBox9.ResumeLayout(false);
@@ -192,15 +200,15 @@
 
         #endregion
 
-        private GroupBox groupBox9;
+        private Day2eEditor.DarkGroupBox groupBox9;
         private TextBox ObjectivesDeliveryClassnameTB;
         private Button darkButton56;
         private Label darkLabel165;
         private Label darkLabel117;
-        private NumericUpDown ObjectivesDeliveryMinQuantityPerentNUD;
-        private NumericUpDown ObjectivesDeliveryAmountNUD;
+        private Day2eEditor.DarkNumericUpDown ObjectivesDeliveryMinQuantityPerentNUD;
+        private Day2eEditor.DarkNumericUpDown ObjectivesDeliveryAmountNUD;
         private Label darkLabel162;
         private Label darkLabel116;
-        private NumericUpDown ObjectivesDeliveryQuantityPercentNUD;
+        private Day2eEditor.DarkNumericUpDown ObjectivesDeliveryQuantityPercentNUD;
     }
 }

@@ -28,25 +28,25 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox14 = new GroupBox();
+            groupBox14 = new Day2eEditor.DarkGroupBox();
             label7 = new Label();
             label6 = new Label();
             label5 = new Label();
             label4 = new Label();
             label2 = new Label();
             label1 = new Label();
-            DisablePlayerCollisionCB = new CheckBox();
+            DisablePlayerCollisionCB = new Day2eEditor.DarkCheckBox();
             label11 = new Label();
-            VehicleLifetimeInSafeZoneNUD = new NumericUpDown();
-            EnableForceSZCleanupVehiclesCB = new CheckBox();
+            VehicleLifetimeInSafeZoneNUD = new Day2eEditor.DarkNumericUpDown();
+            EnableForceSZCleanupVehiclesCB = new Day2eEditor.DarkCheckBox();
             label13 = new Label();
-            ItemLifetimeInSafeZoneNUD = new NumericUpDown();
-            EnableForceSZCleanupCB = new CheckBox();
-            ActorsPerTickNUD = new NumericUpDown();
+            ItemLifetimeInSafeZoneNUD = new Day2eEditor.DarkNumericUpDown();
+            EnableForceSZCleanupCB = new Day2eEditor.DarkCheckBox();
+            ActorsPerTickNUD = new Day2eEditor.DarkNumericUpDown();
             label3 = new Label();
-            FrameRateCheckSafeZoneInMsNUD = new NumericUpDown();
-            DisableVehicleDamageInSafeZoneCB = new CheckBox();
-            EnabledCB = new CheckBox();
+            FrameRateCheckSafeZoneInMsNUD = new Day2eEditor.DarkNumericUpDown();
+            DisableVehicleDamageInSafeZoneCB = new Day2eEditor.DarkCheckBox();
+            EnabledCB = new Day2eEditor.DarkCheckBox();
             groupBox14.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)VehicleLifetimeInSafeZoneNUD).BeginInit();
             ((System.ComponentModel.ISupportInitialize)ItemLifetimeInSafeZoneNUD).BeginInit();
@@ -74,7 +74,6 @@
             groupBox14.Controls.Add(FrameRateCheckSafeZoneInMsNUD);
             groupBox14.Controls.Add(DisableVehicleDamageInSafeZoneCB);
             groupBox14.Controls.Add(EnabledCB);
-            groupBox14.ForeColor = SystemColors.Control;
             groupBox14.Location = new Point(0, 0);
             groupBox14.Margin = new Padding(4, 3, 4, 3);
             groupBox14.Name = "groupBox14";
@@ -147,14 +146,13 @@
             // DisablePlayerCollisionCB
             // 
             DisablePlayerCollisionCB.AutoSize = true;
-            DisablePlayerCollisionCB.ForeColor = SystemColors.Control;
+            DisablePlayerCollisionCB.ForeColor = Color.FromArgb(230, 230, 230);
             DisablePlayerCollisionCB.Location = new Point(232, 114);
             DisablePlayerCollisionCB.Margin = new Padding(4, 3, 4, 3);
             DisablePlayerCollisionCB.Name = "DisablePlayerCollisionCB";
             DisablePlayerCollisionCB.Size = new Size(15, 14);
             DisablePlayerCollisionCB.TabIndex = 4;
             DisablePlayerCollisionCB.TextAlign = ContentAlignment.BottomLeft;
-            DisablePlayerCollisionCB.UseVisualStyleBackColor = true;
             DisablePlayerCollisionCB.CheckedChanged += DisablePlayerCollisionCB_CheckedChanged;
             // 
             // label11
@@ -169,12 +167,13 @@
             // 
             // VehicleLifetimeInSafeZoneNUD
             // 
-            VehicleLifetimeInSafeZoneNUD.BackColor = Color.FromArgb(60, 63, 65);
+            VehicleLifetimeInSafeZoneNUD.BackColor = Color.FromArgb(56, 56, 56);
             VehicleLifetimeInSafeZoneNUD.DecimalPlaces = 1;
-            VehicleLifetimeInSafeZoneNUD.ForeColor = SystemColors.Control;
+            VehicleLifetimeInSafeZoneNUD.ForeColor = Color.FromArgb(230, 230, 230);
             VehicleLifetimeInSafeZoneNUD.Location = new Point(232, 263);
             VehicleLifetimeInSafeZoneNUD.Margin = new Padding(4, 3, 4, 3);
             VehicleLifetimeInSafeZoneNUD.Maximum = new decimal(new int[] { int.MaxValue, 0, 0, 0 });
+            VehicleLifetimeInSafeZoneNUD.BorderStyle = BorderStyle.FixedSingle;
             VehicleLifetimeInSafeZoneNUD.Name = "VehicleLifetimeInSafeZoneNUD";
             VehicleLifetimeInSafeZoneNUD.Size = new Size(122, 23);
             VehicleLifetimeInSafeZoneNUD.TabIndex = 9;
@@ -184,14 +183,13 @@
             // EnableForceSZCleanupVehiclesCB
             // 
             EnableForceSZCleanupVehiclesCB.AutoSize = true;
-            EnableForceSZCleanupVehiclesCB.ForeColor = SystemColors.Control;
+            EnableForceSZCleanupVehiclesCB.ForeColor = Color.FromArgb(230, 230, 230);
             EnableForceSZCleanupVehiclesCB.Location = new Point(232, 234);
             EnableForceSZCleanupVehiclesCB.Margin = new Padding(4, 3, 4, 3);
             EnableForceSZCleanupVehiclesCB.Name = "EnableForceSZCleanupVehiclesCB";
             EnableForceSZCleanupVehiclesCB.Size = new Size(15, 14);
             EnableForceSZCleanupVehiclesCB.TabIndex = 8;
             EnableForceSZCleanupVehiclesCB.TextAlign = ContentAlignment.MiddleRight;
-            EnableForceSZCleanupVehiclesCB.UseVisualStyleBackColor = true;
             EnableForceSZCleanupVehiclesCB.CheckedChanged += EnableForceSZCleanupVehiclesCB_CheckedChanged;
             // 
             // label13
@@ -206,12 +204,13 @@
             // 
             // ItemLifetimeInSafeZoneNUD
             // 
-            ItemLifetimeInSafeZoneNUD.BackColor = Color.FromArgb(60, 63, 65);
+            ItemLifetimeInSafeZoneNUD.BackColor = Color.FromArgb(56, 56, 56);
             ItemLifetimeInSafeZoneNUD.DecimalPlaces = 1;
-            ItemLifetimeInSafeZoneNUD.ForeColor = SystemColors.Control;
+            ItemLifetimeInSafeZoneNUD.ForeColor = Color.FromArgb(230, 230, 230);
             ItemLifetimeInSafeZoneNUD.Location = new Point(232, 203);
             ItemLifetimeInSafeZoneNUD.Margin = new Padding(4, 3, 4, 3);
             ItemLifetimeInSafeZoneNUD.Maximum = new decimal(new int[] { int.MaxValue, 0, 0, 0 });
+            ItemLifetimeInSafeZoneNUD.BorderStyle = BorderStyle.FixedSingle;
             ItemLifetimeInSafeZoneNUD.Name = "ItemLifetimeInSafeZoneNUD";
             ItemLifetimeInSafeZoneNUD.Size = new Size(122, 23);
             ItemLifetimeInSafeZoneNUD.TabIndex = 7;
@@ -221,23 +220,23 @@
             // EnableForceSZCleanupCB
             // 
             EnableForceSZCleanupCB.AutoSize = true;
-            EnableForceSZCleanupCB.ForeColor = SystemColors.Control;
+            EnableForceSZCleanupCB.ForeColor = Color.FromArgb(230, 230, 230);
             EnableForceSZCleanupCB.Location = new Point(232, 174);
             EnableForceSZCleanupCB.Margin = new Padding(4, 3, 4, 3);
             EnableForceSZCleanupCB.Name = "EnableForceSZCleanupCB";
             EnableForceSZCleanupCB.Size = new Size(15, 14);
             EnableForceSZCleanupCB.TabIndex = 5;
             EnableForceSZCleanupCB.TextAlign = ContentAlignment.MiddleRight;
-            EnableForceSZCleanupCB.UseVisualStyleBackColor = true;
             EnableForceSZCleanupCB.CheckedChanged += EnableForceSZCleanupCB_CheckedChanged;
             // 
             // ActorsPerTickNUD
             // 
-            ActorsPerTickNUD.BackColor = Color.FromArgb(60, 63, 65);
-            ActorsPerTickNUD.ForeColor = SystemColors.Control;
+            ActorsPerTickNUD.BackColor = Color.FromArgb(56, 56, 56);
+            ActorsPerTickNUD.ForeColor = Color.FromArgb(230, 230, 230);
             ActorsPerTickNUD.Location = new Point(232, 83);
             ActorsPerTickNUD.Margin = new Padding(4, 3, 4, 3);
             ActorsPerTickNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
+            ActorsPerTickNUD.BorderStyle = BorderStyle.FixedSingle;
             ActorsPerTickNUD.Name = "ActorsPerTickNUD";
             ActorsPerTickNUD.Size = new Size(122, 23);
             ActorsPerTickNUD.TabIndex = 10;
@@ -256,11 +255,12 @@
             // 
             // FrameRateCheckSafeZoneInMsNUD
             // 
-            FrameRateCheckSafeZoneInMsNUD.BackColor = Color.FromArgb(60, 63, 65);
-            FrameRateCheckSafeZoneInMsNUD.ForeColor = SystemColors.Control;
+            FrameRateCheckSafeZoneInMsNUD.BackColor = Color.FromArgb(56, 56, 56);
+            FrameRateCheckSafeZoneInMsNUD.ForeColor = Color.FromArgb(230, 230, 230);
             FrameRateCheckSafeZoneInMsNUD.Location = new Point(232, 53);
             FrameRateCheckSafeZoneInMsNUD.Margin = new Padding(4, 3, 4, 3);
             FrameRateCheckSafeZoneInMsNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
+            FrameRateCheckSafeZoneInMsNUD.BorderStyle = BorderStyle.FixedSingle;
             FrameRateCheckSafeZoneInMsNUD.Name = "FrameRateCheckSafeZoneInMsNUD";
             FrameRateCheckSafeZoneInMsNUD.Size = new Size(122, 23);
             FrameRateCheckSafeZoneInMsNUD.TabIndex = 2;
@@ -270,36 +270,34 @@
             // DisableVehicleDamageInSafeZoneCB
             // 
             DisableVehicleDamageInSafeZoneCB.AutoSize = true;
-            DisableVehicleDamageInSafeZoneCB.ForeColor = SystemColors.Control;
+            DisableVehicleDamageInSafeZoneCB.ForeColor = Color.FromArgb(230, 230, 230);
             DisableVehicleDamageInSafeZoneCB.Location = new Point(232, 144);
             DisableVehicleDamageInSafeZoneCB.Margin = new Padding(4, 3, 4, 3);
             DisableVehicleDamageInSafeZoneCB.Name = "DisableVehicleDamageInSafeZoneCB";
             DisableVehicleDamageInSafeZoneCB.Size = new Size(15, 14);
             DisableVehicleDamageInSafeZoneCB.TabIndex = 1;
             DisableVehicleDamageInSafeZoneCB.TextAlign = ContentAlignment.MiddleRight;
-            DisableVehicleDamageInSafeZoneCB.UseVisualStyleBackColor = true;
             DisableVehicleDamageInSafeZoneCB.CheckedChanged += DisableVehicleDamageInSafeZoneCB_CheckedChanged;
             // 
             // EnabledCB
             // 
             EnabledCB.AutoSize = true;
-            EnabledCB.ForeColor = SystemColors.Control;
+            EnabledCB.ForeColor = Color.FromArgb(230, 230, 230);
             EnabledCB.Location = new Point(232, 30);
             EnabledCB.Margin = new Padding(4, 3, 4, 3);
             EnabledCB.Name = "EnabledCB";
             EnabledCB.Size = new Size(15, 14);
             EnabledCB.TabIndex = 0;
             EnabledCB.TextAlign = ContentAlignment.MiddleRight;
-            EnabledCB.UseVisualStyleBackColor = true;
             EnabledCB.CheckedChanged += EnabledCB_CheckedChanged;
             // 
             // ExpansionSafeZoneSettingsControl
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox14);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionSafeZoneSettingsControl";
             Size = new Size(378, 302);
             groupBox14.ResumeLayout(false);
@@ -313,19 +311,19 @@
 
         #endregion
 
-        private GroupBox groupBox14;
-        private CheckBox DisablePlayerCollisionCB;
+        private Day2eEditor.DarkGroupBox groupBox14;
+        private Day2eEditor.DarkCheckBox DisablePlayerCollisionCB;
         private Label label11;
-        private NumericUpDown VehicleLifetimeInSafeZoneNUD;
-        private CheckBox EnableForceSZCleanupVehiclesCB;
+        private Day2eEditor.DarkNumericUpDown VehicleLifetimeInSafeZoneNUD;
+        private Day2eEditor.DarkCheckBox EnableForceSZCleanupVehiclesCB;
         private Label label13;
-        private NumericUpDown ItemLifetimeInSafeZoneNUD;
-        private CheckBox EnableForceSZCleanupCB;
-        private NumericUpDown ActorsPerTickNUD;
+        private Day2eEditor.DarkNumericUpDown ItemLifetimeInSafeZoneNUD;
+        private Day2eEditor.DarkCheckBox EnableForceSZCleanupCB;
+        private Day2eEditor.DarkNumericUpDown ActorsPerTickNUD;
         private Label label3;
-        private NumericUpDown FrameRateCheckSafeZoneInMsNUD;
-        private CheckBox DisableVehicleDamageInSafeZoneCB;
-        private CheckBox EnabledCB;
+        private Day2eEditor.DarkNumericUpDown FrameRateCheckSafeZoneInMsNUD;
+        private Day2eEditor.DarkCheckBox DisableVehicleDamageInSafeZoneCB;
+        private Day2eEditor.DarkCheckBox EnabledCB;
         private Label label1;
         private Label label5;
         private Label label4;

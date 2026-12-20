@@ -28,15 +28,15 @@
         /// </summary>
         private void InitializeComponent()
         {
-            ObejctiovesDeliveryGB = new GroupBox();
+            ObejctiovesDeliveryGB = new Day2eEditor.DarkGroupBox();
             label2 = new Label();
             label1 = new Label();
-            checkBox6 = new CheckBox();
+            checkBox6 = new Day2eEditor.DarkCheckBox();
             darkLabel114 = new Label();
-            ObjectivesDeliveryMaxDistanceNUD = new NumericUpDown();
+            ObjectivesDeliveryMaxDistanceNUD = new Day2eEditor.DarkNumericUpDown();
             ObjectivesDeliveryMarkerNameTB = new TextBox();
             darkLabel115 = new Label();
-            ObjectivesDeliveryShowDistanceCB = new CheckBox();
+            ObjectivesDeliveryShowDistanceCB = new Day2eEditor.DarkCheckBox();
             ObejctiovesDeliveryGB.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)ObjectivesDeliveryMaxDistanceNUD).BeginInit();
             SuspendLayout();
@@ -51,7 +51,6 @@
             ObejctiovesDeliveryGB.Controls.Add(ObjectivesDeliveryMarkerNameTB);
             ObejctiovesDeliveryGB.Controls.Add(darkLabel115);
             ObejctiovesDeliveryGB.Controls.Add(ObjectivesDeliveryShowDistanceCB);
-            ObejctiovesDeliveryGB.ForeColor = SystemColors.Control;
             ObejctiovesDeliveryGB.Location = new Point(0, 0);
             ObejctiovesDeliveryGB.Margin = new Padding(4, 3, 4, 3);
             ObejctiovesDeliveryGB.Name = "ObejctiovesDeliveryGB";
@@ -64,7 +63,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.ForeColor = Color.FromArgb(220, 220, 220);
+            label2.ForeColor = Color.FromArgb(230, 230, 230);
             label2.Location = new Point(15, 85);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
@@ -75,7 +74,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.ForeColor = Color.FromArgb(220, 220, 220);
+            label1.ForeColor = Color.FromArgb(230, 230, 230);
             label1.Location = new Point(15, 115);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
@@ -86,19 +85,18 @@
             // checkBox6
             // 
             checkBox6.AutoSize = true;
-            checkBox6.ForeColor = SystemColors.Control;
+            checkBox6.ForeColor = Color.FromArgb(230, 230, 230);
             checkBox6.Location = new Point(216, 116);
             checkBox6.Margin = new Padding(4, 3, 4, 3);
             checkBox6.Name = "checkBox6";
             checkBox6.Size = new Size(15, 14);
             checkBox6.TabIndex = 339;
-            checkBox6.UseVisualStyleBackColor = true;
             checkBox6.CheckedChanged += checkBox6_CheckedChanged;
             // 
             // darkLabel114
             // 
             darkLabel114.AutoSize = true;
-            darkLabel114.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel114.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel114.Location = new Point(15, 25);
             darkLabel114.Margin = new Padding(4, 0, 4, 0);
             darkLabel114.Name = "darkLabel114";
@@ -108,13 +106,14 @@
             // 
             // ObjectivesDeliveryMaxDistanceNUD
             // 
-            ObjectivesDeliveryMaxDistanceNUD.BackColor = Color.FromArgb(60, 63, 65);
+            ObjectivesDeliveryMaxDistanceNUD.BackColor = Color.FromArgb(56, 56, 56);
             ObjectivesDeliveryMaxDistanceNUD.DecimalPlaces = 2;
-            ObjectivesDeliveryMaxDistanceNUD.ForeColor = SystemColors.Control;
+            ObjectivesDeliveryMaxDistanceNUD.ForeColor = Color.FromArgb(230, 230, 230);
             ObjectivesDeliveryMaxDistanceNUD.Increment = new decimal(new int[] { 5, 0, 0, 131072 });
             ObjectivesDeliveryMaxDistanceNUD.Location = new Point(216, 23);
             ObjectivesDeliveryMaxDistanceNUD.Margin = new Padding(4, 3, 4, 3);
             ObjectivesDeliveryMaxDistanceNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
+            ObjectivesDeliveryMaxDistanceNUD.BorderStyle = BorderStyle.FixedSingle;
             ObjectivesDeliveryMaxDistanceNUD.Name = "ObjectivesDeliveryMaxDistanceNUD";
             ObjectivesDeliveryMaxDistanceNUD.Size = new Size(124, 23);
             ObjectivesDeliveryMaxDistanceNUD.TabIndex = 337;
@@ -123,10 +122,11 @@
             // 
             // ObjectivesDeliveryMarkerNameTB
             // 
-            ObjectivesDeliveryMarkerNameTB.BackColor = Color.FromArgb(60, 63, 65);
-            ObjectivesDeliveryMarkerNameTB.ForeColor = SystemColors.Control;
+            ObjectivesDeliveryMarkerNameTB.BackColor = Color.FromArgb(56, 56, 56);
+            ObjectivesDeliveryMarkerNameTB.ForeColor = Color.FromArgb(230, 230, 230);
             ObjectivesDeliveryMarkerNameTB.Location = new Point(216, 52);
             ObjectivesDeliveryMarkerNameTB.Margin = new Padding(4, 3, 4, 3);
+            ObjectivesDeliveryMarkerNameTB.BorderStyle = BorderStyle.FixedSingle;
             ObjectivesDeliveryMarkerNameTB.Name = "ObjectivesDeliveryMarkerNameTB";
             ObjectivesDeliveryMarkerNameTB.Size = new Size(257, 23);
             ObjectivesDeliveryMarkerNameTB.TabIndex = 336;
@@ -135,7 +135,7 @@
             // darkLabel115
             // 
             darkLabel115.AutoSize = true;
-            darkLabel115.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel115.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel115.Location = new Point(15, 55);
             darkLabel115.Margin = new Padding(4, 0, 4, 0);
             darkLabel115.Name = "darkLabel115";
@@ -146,22 +146,21 @@
             // ObjectivesDeliveryShowDistanceCB
             // 
             ObjectivesDeliveryShowDistanceCB.AutoSize = true;
-            ObjectivesDeliveryShowDistanceCB.ForeColor = SystemColors.Control;
+            ObjectivesDeliveryShowDistanceCB.ForeColor = Color.FromArgb(230, 230, 230);
             ObjectivesDeliveryShowDistanceCB.Location = new Point(216, 86);
             ObjectivesDeliveryShowDistanceCB.Margin = new Padding(4, 3, 4, 3);
             ObjectivesDeliveryShowDistanceCB.Name = "ObjectivesDeliveryShowDistanceCB";
             ObjectivesDeliveryShowDistanceCB.Size = new Size(15, 14);
             ObjectivesDeliveryShowDistanceCB.TabIndex = 334;
-            ObjectivesDeliveryShowDistanceCB.UseVisualStyleBackColor = true;
             ObjectivesDeliveryShowDistanceCB.CheckedChanged += ObjectivesDeliveryShowDistanceCB_CheckedChanged;
             // 
             // ExpansionQuestObjectiveDeliveryConfigControl
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(ObejctiovesDeliveryGB);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionQuestObjectiveDeliveryConfigControl";
             Size = new Size(478, 149);
             ObejctiovesDeliveryGB.ResumeLayout(false);
@@ -172,14 +171,14 @@
 
         #endregion
 
-        private GroupBox ObejctiovesDeliveryGB;
+        private Day2eEditor.DarkGroupBox ObejctiovesDeliveryGB;
         private Label label2;
         private Label label1;
-        private CheckBox checkBox6;
+        private Day2eEditor.DarkCheckBox checkBox6;
         private Label darkLabel114;
-        private NumericUpDown ObjectivesDeliveryMaxDistanceNUD;
+        private Day2eEditor.DarkNumericUpDown ObjectivesDeliveryMaxDistanceNUD;
         private TextBox ObjectivesDeliveryMarkerNameTB;
         private Label darkLabel115;
-        private CheckBox ObjectivesDeliveryShowDistanceCB;
+        private Day2eEditor.DarkCheckBox ObjectivesDeliveryShowDistanceCB;
     }
 }

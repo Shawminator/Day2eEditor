@@ -28,13 +28,13 @@
         /// </summary>
         private void InitializeComponent()
         {
-            EventspawnPositionGB = new GroupBox();
+            EventspawnPositionGB = new Day2eEditor.DarkGroupBox();
             label2 = new Label();
             label1 = new Label();
-            MAPXNUD = new NumericUpDown();
+            MAPXNUD = new Day2eEditor.DarkNumericUpDown();
             label116 = new Label();
-            RESOLUTIONNUD = new NumericUpDown();
-            MAPZNUD = new NumericUpDown();
+            RESOLUTIONNUD = new Day2eEditor.DarkNumericUpDown();
+            MAPZNUD = new Day2eEditor.DarkNumericUpDown();
             EventspawnPositionGB.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)MAPXNUD).BeginInit();
             ((System.ComponentModel.ISupportInitialize)RESOLUTIONNUD).BeginInit();
@@ -49,7 +49,6 @@
             EventspawnPositionGB.Controls.Add(label116);
             EventspawnPositionGB.Controls.Add(RESOLUTIONNUD);
             EventspawnPositionGB.Controls.Add(MAPZNUD);
-            EventspawnPositionGB.ForeColor = SystemColors.Control;
             EventspawnPositionGB.Location = new Point(0, 0);
             EventspawnPositionGB.Margin = new Padding(4, 3, 4, 3);
             EventspawnPositionGB.Name = "EventspawnPositionGB";
@@ -62,7 +61,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.ForeColor = SystemColors.Control;
+            label2.ForeColor = Color.FromArgb(230, 230, 230);
             label2.Location = new Point(14, 85);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
@@ -73,7 +72,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.ForeColor = SystemColors.Control;
+            label1.ForeColor = Color.FromArgb(230, 230, 230);
             label1.Location = new Point(14, 55);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
@@ -83,12 +82,13 @@
             // 
             // MAPXNUD
             // 
-            MAPXNUD.BackColor = Color.FromArgb(60, 63, 65);
-            MAPXNUD.ForeColor = SystemColors.Control;
+            MAPXNUD.BackColor = Color.FromArgb(56, 56, 56);
+            MAPXNUD.ForeColor = Color.FromArgb(230, 230, 230);
             MAPXNUD.Location = new Point(98, 23);
             MAPXNUD.Margin = new Padding(4, 3, 4, 3);
             MAPXNUD.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
             MAPXNUD.Minimum = new decimal(new int[] { 30000, 0, 0, int.MinValue });
+            MAPXNUD.BorderStyle = BorderStyle.FixedSingle;
             MAPXNUD.Name = "MAPXNUD";
             MAPXNUD.Size = new Size(217, 23);
             MAPXNUD.TabIndex = 1;
@@ -98,7 +98,7 @@
             // label116
             // 
             label116.AutoSize = true;
-            label116.ForeColor = SystemColors.Control;
+            label116.ForeColor = Color.FromArgb(230, 230, 230);
             label116.Location = new Point(14, 25);
             label116.Margin = new Padding(4, 0, 4, 0);
             label116.Name = "label116";
@@ -108,13 +108,14 @@
             // 
             // RESOLUTIONNUD
             // 
-            RESOLUTIONNUD.BackColor = Color.FromArgb(60, 63, 65);
+            RESOLUTIONNUD.BackColor = Color.FromArgb(56, 56, 56);
             RESOLUTIONNUD.DecimalPlaces = 1;
-            RESOLUTIONNUD.ForeColor = SystemColors.Control;
+            RESOLUTIONNUD.ForeColor = Color.FromArgb(230, 230, 230);
             RESOLUTIONNUD.Location = new Point(98, 83);
             RESOLUTIONNUD.Margin = new Padding(4, 3, 4, 3);
             RESOLUTIONNUD.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
             RESOLUTIONNUD.Minimum = new decimal(new int[] { 30000, 0, 0, int.MinValue });
+            RESOLUTIONNUD.BorderStyle = BorderStyle.FixedSingle;
             RESOLUTIONNUD.Name = "RESOLUTIONNUD";
             RESOLUTIONNUD.Size = new Size(217, 23);
             RESOLUTIONNUD.TabIndex = 5;
@@ -123,12 +124,13 @@
             // 
             // MAPZNUD
             // 
-            MAPZNUD.BackColor = Color.FromArgb(60, 63, 65);
-            MAPZNUD.ForeColor = SystemColors.Control;
+            MAPZNUD.BackColor = Color.FromArgb(56, 56, 56);
+            MAPZNUD.ForeColor = Color.FromArgb(230, 230, 230);
             MAPZNUD.Location = new Point(98, 53);
             MAPZNUD.Margin = new Padding(4, 3, 4, 3);
             MAPZNUD.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
             MAPZNUD.Minimum = new decimal(new int[] { 30000, 0, 0, int.MinValue });
+            MAPZNUD.BorderStyle = BorderStyle.FixedSingle;
             MAPZNUD.Name = "MAPZNUD";
             MAPZNUD.Size = new Size(217, 23);
             MAPZNUD.TabIndex = 3;
@@ -139,9 +141,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(EventspawnPositionGB);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "EnfusionScriptfileXYZMapper";
             Size = new Size(326, 120);
             EventspawnPositionGB.ResumeLayout(false);
@@ -154,12 +156,12 @@
 
         #endregion
 
-        private GroupBox EventspawnPositionGB;
+        private Day2eEditor.DarkGroupBox EventspawnPositionGB;
         private Label label2;
         private Label label1;
-        private NumericUpDown MAPXNUD;
+        private Day2eEditor.DarkNumericUpDown MAPXNUD;
         private Label label116;
-        private NumericUpDown RESOLUTIONNUD;
-        private NumericUpDown MAPZNUD;
+        private Day2eEditor.DarkNumericUpDown RESOLUTIONNUD;
+        private Day2eEditor.DarkNumericUpDown MAPZNUD;
     }
 }

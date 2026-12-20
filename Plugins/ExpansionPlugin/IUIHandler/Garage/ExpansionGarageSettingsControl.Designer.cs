@@ -28,45 +28,45 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox76 = new GroupBox();
-            GarageParkingMeterEnableFlavorCB = new CheckBox();
-            AllowStoringDEVehiclesCB = new CheckBox();
-            GarageMaxRangeTier3NUD = new NumericUpDown();
+            groupBox76 = new Day2eEditor.DarkGroupBox();
+            GarageParkingMeterEnableFlavorCB = new Day2eEditor.DarkCheckBox();
+            AllowStoringDEVehiclesCB = new Day2eEditor.DarkCheckBox();
+            GarageMaxRangeTier3NUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel244 = new Label();
-            GarageMaxRangeTier2NUD = new NumericUpDown();
+            GarageMaxRangeTier2NUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel243 = new Label();
-            GarageMaxRangeTier1NUD = new NumericUpDown();
+            GarageMaxRangeTier1NUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel242 = new Label();
-            GarageMaxStorableTier3NUD = new NumericUpDown();
+            GarageMaxStorableTier3NUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel241 = new Label();
-            GarageMaxStorableTier2NUD = new NumericUpDown();
+            GarageMaxStorableTier2NUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel240 = new Label();
-            GarageMaxStorableTier1NUD = new NumericUpDown();
+            GarageMaxStorableTier1NUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel239 = new Label();
-            GarageStaticStorePriceNUD = new NumericUpDown();
+            GarageStaticStorePriceNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel238 = new Label();
-            GarageEnableMarketFeaturesCB = new CheckBox();
-            GarageGroupStoreModeCB = new ComboBox();
+            GarageEnableMarketFeaturesCB = new Day2eEditor.DarkCheckBox();
+            GarageGroupStoreModeCB = new Day2eEditor.DarkComboBox();
             label18 = new Label();
-            GarageEnableGroupFeaturesCB = new CheckBox();
-            GarageNeedKeyToStoreCB = new CheckBox();
-            GarageUseVirtualStorageForCargoCB = new CheckBox();
-            GarageStorePricePercentNUD = new NumericUpDown();
+            GarageEnableGroupFeaturesCB = new Day2eEditor.DarkCheckBox();
+            GarageNeedKeyToStoreCB = new Day2eEditor.DarkCheckBox();
+            GarageUseVirtualStorageForCargoCB = new Day2eEditor.DarkCheckBox();
+            GarageStorePricePercentNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel236 = new Label();
-            GarageMaxDistanceFromStoredPositionNUD = new NumericUpDown();
+            GarageMaxDistanceFromStoredPositionNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel234 = new Label();
-            GarageVehicleSearchRadiusNUD = new NumericUpDown();
+            GarageVehicleSearchRadiusNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel226 = new Label();
-            MaxStorableVehiclesNUD = new NumericUpDown();
+            MaxStorableVehiclesNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel225 = new Label();
-            GarageCanStoreWithCargoCB = new CheckBox();
-            GarageRetrieveModeCB = new ComboBox();
+            GarageCanStoreWithCargoCB = new Day2eEditor.DarkCheckBox();
+            GarageRetrieveModeCB = new Day2eEditor.DarkComboBox();
             label16 = new Label();
-            GarageStoreModeCB = new ComboBox();
+            GarageStoreModeCB = new Day2eEditor.DarkComboBox();
             label15 = new Label();
-            GarageModeCB = new ComboBox();
+            GarageModeCB = new Day2eEditor.DarkComboBox();
             label14 = new Label();
-            GarageEnabledCB = new CheckBox();
+            GarageEnabledCB = new Day2eEditor.DarkCheckBox();
             groupBox76.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)GarageMaxRangeTier3NUD).BeginInit();
             ((System.ComponentModel.ISupportInitialize)GarageMaxRangeTier2NUD).BeginInit();
@@ -121,7 +121,6 @@
             groupBox76.Controls.Add(GarageModeCB);
             groupBox76.Controls.Add(label14);
             groupBox76.Controls.Add(GarageEnabledCB);
-            groupBox76.ForeColor = SystemColors.Control;
             groupBox76.Location = new Point(0, 0);
             groupBox76.Margin = new Padding(4, 3, 4, 3);
             groupBox76.Name = "groupBox76";
@@ -141,7 +140,6 @@
             GarageParkingMeterEnableFlavorCB.TabIndex = 25;
             GarageParkingMeterEnableFlavorCB.Tag = "";
             GarageParkingMeterEnableFlavorCB.Text = "Parking Meter Enable Flavor";
-            GarageParkingMeterEnableFlavorCB.UseVisualStyleBackColor = true;
             GarageParkingMeterEnableFlavorCB.CheckedChanged += GarageParkingMeterEnableFlavorCB_CheckedChanged;
             // 
             // AllowStoringDEVehiclesCB
@@ -154,17 +152,17 @@
             AllowStoringDEVehiclesCB.TabIndex = 1;
             AllowStoringDEVehiclesCB.Tag = "";
             AllowStoringDEVehiclesCB.Text = "Allow Storing DE Vehicles";
-            AllowStoringDEVehiclesCB.UseVisualStyleBackColor = true;
             AllowStoringDEVehiclesCB.CheckedChanged += AllowStoringDEVehiclesCB_CheckedChanged;
             // 
             // GarageMaxRangeTier3NUD
             // 
-            GarageMaxRangeTier3NUD.BackColor = Color.FromArgb(60, 63, 65);
+            GarageMaxRangeTier3NUD.BackColor = Color.FromArgb(56, 56, 56);
             GarageMaxRangeTier3NUD.DecimalPlaces = 1;
-            GarageMaxRangeTier3NUD.ForeColor = SystemColors.Control;
+            GarageMaxRangeTier3NUD.ForeColor = Color.FromArgb(230, 230, 230);
             GarageMaxRangeTier3NUD.Location = new Point(604, 324);
             GarageMaxRangeTier3NUD.Margin = new Padding(4, 3, 4, 3);
             GarageMaxRangeTier3NUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            GarageMaxRangeTier3NUD.BorderStyle = BorderStyle.FixedSingle;
             GarageMaxRangeTier3NUD.Name = "GarageMaxRangeTier3NUD";
             GarageMaxRangeTier3NUD.Size = new Size(118, 23);
             GarageMaxRangeTier3NUD.TabIndex = 24;
@@ -175,7 +173,7 @@
             // darkLabel244
             // 
             darkLabel244.AutoSize = true;
-            darkLabel244.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel244.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel244.Location = new Point(398, 327);
             darkLabel244.Margin = new Padding(4, 0, 4, 0);
             darkLabel244.Name = "darkLabel244";
@@ -186,12 +184,13 @@
             // 
             // GarageMaxRangeTier2NUD
             // 
-            GarageMaxRangeTier2NUD.BackColor = Color.FromArgb(60, 63, 65);
+            GarageMaxRangeTier2NUD.BackColor = Color.FromArgb(56, 56, 56);
             GarageMaxRangeTier2NUD.DecimalPlaces = 1;
-            GarageMaxRangeTier2NUD.ForeColor = SystemColors.Control;
+            GarageMaxRangeTier2NUD.ForeColor = Color.FromArgb(230, 230, 230);
             GarageMaxRangeTier2NUD.Location = new Point(604, 294);
             GarageMaxRangeTier2NUD.Margin = new Padding(4, 3, 4, 3);
             GarageMaxRangeTier2NUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            GarageMaxRangeTier2NUD.BorderStyle = BorderStyle.FixedSingle;
             GarageMaxRangeTier2NUD.Name = "GarageMaxRangeTier2NUD";
             GarageMaxRangeTier2NUD.Size = new Size(118, 23);
             GarageMaxRangeTier2NUD.TabIndex = 23;
@@ -202,7 +201,7 @@
             // darkLabel243
             // 
             darkLabel243.AutoSize = true;
-            darkLabel243.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel243.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel243.Location = new Point(398, 297);
             darkLabel243.Margin = new Padding(4, 0, 4, 0);
             darkLabel243.Name = "darkLabel243";
@@ -213,12 +212,13 @@
             // 
             // GarageMaxRangeTier1NUD
             // 
-            GarageMaxRangeTier1NUD.BackColor = Color.FromArgb(60, 63, 65);
+            GarageMaxRangeTier1NUD.BackColor = Color.FromArgb(56, 56, 56);
             GarageMaxRangeTier1NUD.DecimalPlaces = 1;
-            GarageMaxRangeTier1NUD.ForeColor = SystemColors.Control;
+            GarageMaxRangeTier1NUD.ForeColor = Color.FromArgb(230, 230, 230);
             GarageMaxRangeTier1NUD.Location = new Point(604, 264);
             GarageMaxRangeTier1NUD.Margin = new Padding(4, 3, 4, 3);
             GarageMaxRangeTier1NUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            GarageMaxRangeTier1NUD.BorderStyle = BorderStyle.FixedSingle;
             GarageMaxRangeTier1NUD.Name = "GarageMaxRangeTier1NUD";
             GarageMaxRangeTier1NUD.Size = new Size(118, 23);
             GarageMaxRangeTier1NUD.TabIndex = 22;
@@ -229,7 +229,7 @@
             // darkLabel242
             // 
             darkLabel242.AutoSize = true;
-            darkLabel242.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel242.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel242.Location = new Point(398, 267);
             darkLabel242.Margin = new Padding(4, 0, 4, 0);
             darkLabel242.Name = "darkLabel242";
@@ -240,11 +240,12 @@
             // 
             // GarageMaxStorableTier3NUD
             // 
-            GarageMaxStorableTier3NUD.BackColor = Color.FromArgb(60, 63, 65);
-            GarageMaxStorableTier3NUD.ForeColor = SystemColors.Control;
+            GarageMaxStorableTier3NUD.BackColor = Color.FromArgb(56, 56, 56);
+            GarageMaxStorableTier3NUD.ForeColor = Color.FromArgb(230, 230, 230);
             GarageMaxStorableTier3NUD.Location = new Point(604, 234);
             GarageMaxStorableTier3NUD.Margin = new Padding(4, 3, 4, 3);
             GarageMaxStorableTier3NUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            GarageMaxStorableTier3NUD.BorderStyle = BorderStyle.FixedSingle;
             GarageMaxStorableTier3NUD.Name = "GarageMaxStorableTier3NUD";
             GarageMaxStorableTier3NUD.Size = new Size(118, 23);
             GarageMaxStorableTier3NUD.TabIndex = 21;
@@ -255,7 +256,7 @@
             // darkLabel241
             // 
             darkLabel241.AutoSize = true;
-            darkLabel241.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel241.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel241.Location = new Point(398, 237);
             darkLabel241.Margin = new Padding(4, 0, 4, 0);
             darkLabel241.Name = "darkLabel241";
@@ -266,11 +267,12 @@
             // 
             // GarageMaxStorableTier2NUD
             // 
-            GarageMaxStorableTier2NUD.BackColor = Color.FromArgb(60, 63, 65);
-            GarageMaxStorableTier2NUD.ForeColor = SystemColors.Control;
+            GarageMaxStorableTier2NUD.BackColor = Color.FromArgb(56, 56, 56);
+            GarageMaxStorableTier2NUD.ForeColor = Color.FromArgb(230, 230, 230);
             GarageMaxStorableTier2NUD.Location = new Point(604, 204);
             GarageMaxStorableTier2NUD.Margin = new Padding(4, 3, 4, 3);
             GarageMaxStorableTier2NUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            GarageMaxStorableTier2NUD.BorderStyle = BorderStyle.FixedSingle;
             GarageMaxStorableTier2NUD.Name = "GarageMaxStorableTier2NUD";
             GarageMaxStorableTier2NUD.Size = new Size(118, 23);
             GarageMaxStorableTier2NUD.TabIndex = 20;
@@ -281,7 +283,7 @@
             // darkLabel240
             // 
             darkLabel240.AutoSize = true;
-            darkLabel240.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel240.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel240.Location = new Point(398, 207);
             darkLabel240.Margin = new Padding(4, 0, 4, 0);
             darkLabel240.Name = "darkLabel240";
@@ -292,11 +294,12 @@
             // 
             // GarageMaxStorableTier1NUD
             // 
-            GarageMaxStorableTier1NUD.BackColor = Color.FromArgb(60, 63, 65);
-            GarageMaxStorableTier1NUD.ForeColor = SystemColors.Control;
+            GarageMaxStorableTier1NUD.BackColor = Color.FromArgb(56, 56, 56);
+            GarageMaxStorableTier1NUD.ForeColor = Color.FromArgb(230, 230, 230);
             GarageMaxStorableTier1NUD.Location = new Point(604, 174);
             GarageMaxStorableTier1NUD.Margin = new Padding(4, 3, 4, 3);
             GarageMaxStorableTier1NUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            GarageMaxStorableTier1NUD.BorderStyle = BorderStyle.FixedSingle;
             GarageMaxStorableTier1NUD.Name = "GarageMaxStorableTier1NUD";
             GarageMaxStorableTier1NUD.Size = new Size(118, 23);
             GarageMaxStorableTier1NUD.TabIndex = 19;
@@ -307,7 +310,7 @@
             // darkLabel239
             // 
             darkLabel239.AutoSize = true;
-            darkLabel239.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel239.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel239.Location = new Point(398, 177);
             darkLabel239.Margin = new Padding(4, 0, 4, 0);
             darkLabel239.Name = "darkLabel239";
@@ -318,11 +321,12 @@
             // 
             // GarageStaticStorePriceNUD
             // 
-            GarageStaticStorePriceNUD.BackColor = Color.FromArgb(60, 63, 65);
-            GarageStaticStorePriceNUD.ForeColor = SystemColors.Control;
+            GarageStaticStorePriceNUD.BackColor = Color.FromArgb(56, 56, 56);
+            GarageStaticStorePriceNUD.ForeColor = Color.FromArgb(230, 230, 230);
             GarageStaticStorePriceNUD.Location = new Point(604, 144);
             GarageStaticStorePriceNUD.Margin = new Padding(4, 3, 4, 3);
             GarageStaticStorePriceNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            GarageStaticStorePriceNUD.BorderStyle = BorderStyle.FixedSingle;
             GarageStaticStorePriceNUD.Name = "GarageStaticStorePriceNUD";
             GarageStaticStorePriceNUD.Size = new Size(118, 23);
             GarageStaticStorePriceNUD.TabIndex = 18;
@@ -333,7 +337,7 @@
             // darkLabel238
             // 
             darkLabel238.AutoSize = true;
-            darkLabel238.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel238.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel238.Location = new Point(398, 147);
             darkLabel238.Margin = new Padding(4, 0, 4, 0);
             darkLabel238.Name = "darkLabel238";
@@ -352,13 +356,12 @@
             GarageEnableMarketFeaturesCB.TabIndex = 16;
             GarageEnableMarketFeaturesCB.Tag = "";
             GarageEnableMarketFeaturesCB.Text = "Enable Market Features";
-            GarageEnableMarketFeaturesCB.UseVisualStyleBackColor = true;
             GarageEnableMarketFeaturesCB.CheckedChanged += GarageEnableMarketFeaturesCB_CheckedChanged;
             // 
             // GarageGroupStoreModeCB
             // 
-            GarageGroupStoreModeCB.BackColor = Color.FromArgb(60, 63, 65);
-            GarageGroupStoreModeCB.ForeColor = SystemColors.Control;
+            GarageGroupStoreModeCB.BackColor = Color.FromArgb(56, 56, 56);
+            GarageGroupStoreModeCB.ForeColor = Color.FromArgb(230, 230, 230);
             GarageGroupStoreModeCB.FormattingEnabled = true;
             GarageGroupStoreModeCB.Location = new Point(400, 63);
             GarageGroupStoreModeCB.Margin = new Padding(4, 3, 4, 3);
@@ -387,7 +390,6 @@
             GarageEnableGroupFeaturesCB.TabIndex = 14;
             GarageEnableGroupFeaturesCB.Tag = "";
             GarageEnableGroupFeaturesCB.Text = "Enable Group Features";
-            GarageEnableGroupFeaturesCB.UseVisualStyleBackColor = true;
             GarageEnableGroupFeaturesCB.CheckedChanged += GarageEnableGroupFeaturesCB_CheckedChanged;
             // 
             // GarageNeedKeyToStoreCB
@@ -400,7 +402,6 @@
             GarageNeedKeyToStoreCB.TabIndex = 10;
             GarageNeedKeyToStoreCB.Tag = "";
             GarageNeedKeyToStoreCB.Text = "Need Key To Store";
-            GarageNeedKeyToStoreCB.UseVisualStyleBackColor = true;
             GarageNeedKeyToStoreCB.CheckedChanged += GarageNeedKeyToStoreCB_CheckedChanged;
             // 
             // GarageUseVirtualStorageForCargoCB
@@ -413,17 +414,17 @@
             GarageUseVirtualStorageForCargoCB.TabIndex = 9;
             GarageUseVirtualStorageForCargoCB.Tag = "";
             GarageUseVirtualStorageForCargoCB.Text = "Use Virtual Storage For Cargo";
-            GarageUseVirtualStorageForCargoCB.UseVisualStyleBackColor = true;
             GarageUseVirtualStorageForCargoCB.CheckedChanged += GarageUseVirtualStorageForCargoCB_CheckedChanged;
             // 
             // GarageStorePricePercentNUD
             // 
-            GarageStorePricePercentNUD.BackColor = Color.FromArgb(60, 63, 65);
+            GarageStorePricePercentNUD.BackColor = Color.FromArgb(56, 56, 56);
             GarageStorePricePercentNUD.DecimalPlaces = 1;
-            GarageStorePricePercentNUD.ForeColor = SystemColors.Control;
+            GarageStorePricePercentNUD.ForeColor = Color.FromArgb(230, 230, 230);
             GarageStorePricePercentNUD.Location = new Point(604, 114);
             GarageStorePricePercentNUD.Margin = new Padding(4, 3, 4, 3);
             GarageStorePricePercentNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            GarageStorePricePercentNUD.BorderStyle = BorderStyle.FixedSingle;
             GarageStorePricePercentNUD.Name = "GarageStorePricePercentNUD";
             GarageStorePricePercentNUD.Size = new Size(118, 23);
             GarageStorePricePercentNUD.TabIndex = 17;
@@ -434,7 +435,7 @@
             // darkLabel236
             // 
             darkLabel236.AutoSize = true;
-            darkLabel236.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel236.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel236.Location = new Point(398, 117);
             darkLabel236.Margin = new Padding(4, 0, 4, 0);
             darkLabel236.Name = "darkLabel236";
@@ -445,12 +446,13 @@
             // 
             // GarageMaxDistanceFromStoredPositionNUD
             // 
-            GarageMaxDistanceFromStoredPositionNUD.BackColor = Color.FromArgb(60, 63, 65);
+            GarageMaxDistanceFromStoredPositionNUD.BackColor = Color.FromArgb(56, 56, 56);
             GarageMaxDistanceFromStoredPositionNUD.DecimalPlaces = 1;
-            GarageMaxDistanceFromStoredPositionNUD.ForeColor = SystemColors.Control;
+            GarageMaxDistanceFromStoredPositionNUD.ForeColor = Color.FromArgb(230, 230, 230);
             GarageMaxDistanceFromStoredPositionNUD.Location = new Point(229, 256);
             GarageMaxDistanceFromStoredPositionNUD.Margin = new Padding(4, 3, 4, 3);
             GarageMaxDistanceFromStoredPositionNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            GarageMaxDistanceFromStoredPositionNUD.BorderStyle = BorderStyle.FixedSingle;
             GarageMaxDistanceFromStoredPositionNUD.Name = "GarageMaxDistanceFromStoredPositionNUD";
             GarageMaxDistanceFromStoredPositionNUD.Size = new Size(118, 23);
             GarageMaxDistanceFromStoredPositionNUD.TabIndex = 7;
@@ -461,7 +463,7 @@
             // darkLabel234
             // 
             darkLabel234.AutoSize = true;
-            darkLabel234.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel234.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel234.Location = new Point(22, 258);
             darkLabel234.Margin = new Padding(4, 0, 4, 0);
             darkLabel234.Name = "darkLabel234";
@@ -472,12 +474,13 @@
             // 
             // GarageVehicleSearchRadiusNUD
             // 
-            GarageVehicleSearchRadiusNUD.BackColor = Color.FromArgb(60, 63, 65);
+            GarageVehicleSearchRadiusNUD.BackColor = Color.FromArgb(56, 56, 56);
             GarageVehicleSearchRadiusNUD.DecimalPlaces = 1;
-            GarageVehicleSearchRadiusNUD.ForeColor = SystemColors.Control;
+            GarageVehicleSearchRadiusNUD.ForeColor = Color.FromArgb(230, 230, 230);
             GarageVehicleSearchRadiusNUD.Location = new Point(229, 226);
             GarageVehicleSearchRadiusNUD.Margin = new Padding(4, 3, 4, 3);
             GarageVehicleSearchRadiusNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            GarageVehicleSearchRadiusNUD.BorderStyle = BorderStyle.FixedSingle;
             GarageVehicleSearchRadiusNUD.Name = "GarageVehicleSearchRadiusNUD";
             GarageVehicleSearchRadiusNUD.Size = new Size(118, 23);
             GarageVehicleSearchRadiusNUD.TabIndex = 6;
@@ -488,7 +491,7 @@
             // darkLabel226
             // 
             darkLabel226.AutoSize = true;
-            darkLabel226.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel226.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel226.Location = new Point(22, 228);
             darkLabel226.Margin = new Padding(4, 0, 4, 0);
             darkLabel226.Name = "darkLabel226";
@@ -499,11 +502,12 @@
             // 
             // MaxStorableVehiclesNUD
             // 
-            MaxStorableVehiclesNUD.BackColor = Color.FromArgb(60, 63, 65);
-            MaxStorableVehiclesNUD.ForeColor = SystemColors.Control;
+            MaxStorableVehiclesNUD.BackColor = Color.FromArgb(56, 56, 56);
+            MaxStorableVehiclesNUD.ForeColor = Color.FromArgb(230, 230, 230);
             MaxStorableVehiclesNUD.Location = new Point(229, 196);
             MaxStorableVehiclesNUD.Margin = new Padding(4, 3, 4, 3);
             MaxStorableVehiclesNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            MaxStorableVehiclesNUD.BorderStyle = BorderStyle.FixedSingle;
             MaxStorableVehiclesNUD.Name = "MaxStorableVehiclesNUD";
             MaxStorableVehiclesNUD.Size = new Size(118, 23);
             MaxStorableVehiclesNUD.TabIndex = 5;
@@ -514,7 +518,7 @@
             // darkLabel225
             // 
             darkLabel225.AutoSize = true;
-            darkLabel225.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel225.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel225.Location = new Point(22, 198);
             darkLabel225.Margin = new Padding(4, 0, 4, 0);
             darkLabel225.Name = "darkLabel225";
@@ -533,13 +537,12 @@
             GarageCanStoreWithCargoCB.TabIndex = 8;
             GarageCanStoreWithCargoCB.Tag = "";
             GarageCanStoreWithCargoCB.Text = "CanStore With Cargo";
-            GarageCanStoreWithCargoCB.UseVisualStyleBackColor = true;
             GarageCanStoreWithCargoCB.CheckedChanged += GarageCanStoreWithCargoCB_CheckedChanged;
             // 
             // GarageRetrieveModeCB
             // 
-            GarageRetrieveModeCB.BackColor = Color.FromArgb(60, 63, 65);
-            GarageRetrieveModeCB.ForeColor = SystemColors.Control;
+            GarageRetrieveModeCB.BackColor = Color.FromArgb(56, 56, 56);
+            GarageRetrieveModeCB.ForeColor = Color.FromArgb(230, 230, 230);
             GarageRetrieveModeCB.FormattingEnabled = true;
             GarageRetrieveModeCB.Location = new Point(24, 165);
             GarageRetrieveModeCB.Margin = new Padding(4, 3, 4, 3);
@@ -560,8 +563,8 @@
             // 
             // GarageStoreModeCB
             // 
-            GarageStoreModeCB.BackColor = Color.FromArgb(60, 63, 65);
-            GarageStoreModeCB.ForeColor = SystemColors.Control;
+            GarageStoreModeCB.BackColor = Color.FromArgb(56, 56, 56);
+            GarageStoreModeCB.ForeColor = Color.FromArgb(230, 230, 230);
             GarageStoreModeCB.FormattingEnabled = true;
             GarageStoreModeCB.Location = new Point(24, 113);
             GarageStoreModeCB.Margin = new Padding(4, 3, 4, 3);
@@ -582,8 +585,8 @@
             // 
             // GarageModeCB
             // 
-            GarageModeCB.BackColor = Color.FromArgb(60, 63, 65);
-            GarageModeCB.ForeColor = SystemColors.Control;
+            GarageModeCB.BackColor = Color.FromArgb(56, 56, 56);
+            GarageModeCB.ForeColor = Color.FromArgb(230, 230, 230);
             GarageModeCB.FormattingEnabled = true;
             GarageModeCB.Location = new Point(24, 63);
             GarageModeCB.Margin = new Padding(4, 3, 4, 3);
@@ -612,16 +615,15 @@
             GarageEnabledCB.TabIndex = 0;
             GarageEnabledCB.Tag = "";
             GarageEnabledCB.Text = "Enable";
-            GarageEnabledCB.UseVisualStyleBackColor = true;
             GarageEnabledCB.CheckedChanged += GarageEnabledCB_CheckedChanged;
             // 
             // ExpansionGarageSettingsControl
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox76);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionGarageSettingsControl";
             Size = new Size(742, 388);
             groupBox76.ResumeLayout(false);
@@ -642,44 +644,44 @@
 
         #endregion
 
-        private GroupBox groupBox76;
-        private CheckBox GarageParkingMeterEnableFlavorCB;
-        private CheckBox AllowStoringDEVehiclesCB;
-        private NumericUpDown GarageMaxRangeTier3NUD;
+        private Day2eEditor.DarkGroupBox groupBox76;
+        private Day2eEditor.DarkCheckBox GarageParkingMeterEnableFlavorCB;
+        private Day2eEditor.DarkCheckBox AllowStoringDEVehiclesCB;
+        private Day2eEditor.DarkNumericUpDown GarageMaxRangeTier3NUD;
         private Label darkLabel244;
-        private NumericUpDown GarageMaxRangeTier2NUD;
+        private Day2eEditor.DarkNumericUpDown GarageMaxRangeTier2NUD;
         private Label darkLabel243;
-        private NumericUpDown GarageMaxRangeTier1NUD;
+        private Day2eEditor.DarkNumericUpDown GarageMaxRangeTier1NUD;
         private Label darkLabel242;
-        private NumericUpDown GarageMaxStorableTier3NUD;
+        private Day2eEditor.DarkNumericUpDown GarageMaxStorableTier3NUD;
         private Label darkLabel241;
-        private NumericUpDown GarageMaxStorableTier2NUD;
+        private Day2eEditor.DarkNumericUpDown GarageMaxStorableTier2NUD;
         private Label darkLabel240;
-        private NumericUpDown GarageMaxStorableTier1NUD;
+        private Day2eEditor.DarkNumericUpDown GarageMaxStorableTier1NUD;
         private Label darkLabel239;
-        private NumericUpDown GarageStaticStorePriceNUD;
+        private Day2eEditor.DarkNumericUpDown GarageStaticStorePriceNUD;
         private Label darkLabel238;
-        private CheckBox GarageEnableMarketFeaturesCB;
-        private ComboBox GarageGroupStoreModeCB;
+        private Day2eEditor.DarkCheckBox GarageEnableMarketFeaturesCB;
+        private Day2eEditor.DarkComboBox GarageGroupStoreModeCB;
         private Label label18;
-        private CheckBox GarageEnableGroupFeaturesCB;
-        private CheckBox GarageNeedKeyToStoreCB;
-        private CheckBox GarageUseVirtualStorageForCargoCB;
-        private NumericUpDown GarageStorePricePercentNUD;
+        private Day2eEditor.DarkCheckBox GarageEnableGroupFeaturesCB;
+        private Day2eEditor.DarkCheckBox GarageNeedKeyToStoreCB;
+        private Day2eEditor.DarkCheckBox GarageUseVirtualStorageForCargoCB;
+        private Day2eEditor.DarkNumericUpDown GarageStorePricePercentNUD;
         private Label darkLabel236;
-        private NumericUpDown GarageMaxDistanceFromStoredPositionNUD;
+        private Day2eEditor.DarkNumericUpDown GarageMaxDistanceFromStoredPositionNUD;
         private Label darkLabel234;
-        private NumericUpDown GarageVehicleSearchRadiusNUD;
+        private Day2eEditor.DarkNumericUpDown GarageVehicleSearchRadiusNUD;
         private Label darkLabel226;
-        private NumericUpDown MaxStorableVehiclesNUD;
+        private Day2eEditor.DarkNumericUpDown MaxStorableVehiclesNUD;
         private Label darkLabel225;
-        private CheckBox GarageCanStoreWithCargoCB;
-        private ComboBox GarageRetrieveModeCB;
+        private Day2eEditor.DarkCheckBox GarageCanStoreWithCargoCB;
+        private Day2eEditor.DarkComboBox GarageRetrieveModeCB;
         private Label label16;
-        private ComboBox GarageStoreModeCB;
+        private Day2eEditor.DarkComboBox GarageStoreModeCB;
         private Label label15;
-        private ComboBox GarageModeCB;
+        private Day2eEditor.DarkComboBox GarageModeCB;
         private Label label14;
-        private CheckBox GarageEnabledCB;
+        private Day2eEditor.DarkCheckBox GarageEnabledCB;
     }
 }

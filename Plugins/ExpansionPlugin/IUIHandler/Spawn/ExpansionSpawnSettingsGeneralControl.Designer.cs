@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox44 = new GroupBox();
+            groupBox44 = new Day2eEditor.DarkGroupBox();
             label6 = new Label();
             label5 = new Label();
             label4 = new Label();
@@ -37,26 +37,26 @@
             label1 = new Label();
             BackgroundImagePathTB = new TextBox();
             darkLabel161 = new Label();
-            TerritoryRespawnCooldownNUD = new NumericUpDown();
+            TerritoryRespawnCooldownNUD = new Day2eEditor.DarkNumericUpDown();
             label7 = new Label();
-            UseLoadoutsCB = new CheckBox();
-            SpawnCreateDeathMarkerCB = new CheckBox();
-            PunishMultispawnCB = new CheckBox();
+            UseLoadoutsCB = new Day2eEditor.DarkCheckBox();
+            SpawnCreateDeathMarkerCB = new Day2eEditor.DarkCheckBox();
+            PunishMultispawnCB = new Day2eEditor.DarkCheckBox();
             darkLabel133 = new Label();
-            PunishTimeframeNUD = new NumericUpDown();
+            PunishTimeframeNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel160 = new Label();
-            PunishCooldownNUD = new NumericUpDown();
+            PunishCooldownNUD = new Day2eEditor.DarkNumericUpDown();
             RespawnCooldownLbl = new Label();
-            RespawnCooldownNUD = new NumericUpDown();
-            EnableRespawnCooldownsCB = new CheckBox();
+            RespawnCooldownNUD = new Day2eEditor.DarkNumericUpDown();
+            EnableRespawnCooldownsCB = new Day2eEditor.DarkCheckBox();
             darkLabel136 = new Label();
-            SpawnWaterValueNUD = new NumericUpDown();
+            SpawnWaterValueNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel135 = new Label();
-            SpawnEnergyValueNUD = new NumericUpDown();
+            SpawnEnergyValueNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel134 = new Label();
-            SpawnHealthValueNUD = new NumericUpDown();
-            SpawnOnTerritoryCB = new CheckBox();
-            EnableSpawnSelectionCB = new CheckBox();
+            SpawnHealthValueNUD = new Day2eEditor.DarkNumericUpDown();
+            SpawnOnTerritoryCB = new Day2eEditor.DarkCheckBox();
+            EnableSpawnSelectionCB = new Day2eEditor.DarkCheckBox();
             groupBox44.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)TerritoryRespawnCooldownNUD).BeginInit();
             ((System.ComponentModel.ISupportInitialize)PunishTimeframeNUD).BeginInit();
@@ -97,7 +97,6 @@
             groupBox44.Controls.Add(SpawnHealthValueNUD);
             groupBox44.Controls.Add(SpawnOnTerritoryCB);
             groupBox44.Controls.Add(EnableSpawnSelectionCB);
-            groupBox44.ForeColor = SystemColors.Control;
             groupBox44.Location = new Point(0, 0);
             groupBox44.Margin = new Padding(4, 3, 4, 3);
             groupBox44.Name = "groupBox44";
@@ -110,7 +109,7 @@
             // label6
             // 
             label6.AutoSize = true;
-            label6.ForeColor = Color.FromArgb(220, 220, 220);
+            label6.ForeColor = Color.FromArgb(230, 230, 230);
             label6.Location = new Point(14, 415);
             label6.Margin = new Padding(4, 0, 4, 0);
             label6.Name = "label6";
@@ -121,7 +120,7 @@
             // label5
             // 
             label5.AutoSize = true;
-            label5.ForeColor = Color.FromArgb(220, 220, 220);
+            label5.ForeColor = Color.FromArgb(230, 230, 230);
             label5.Location = new Point(14, 385);
             label5.Margin = new Padding(4, 0, 4, 0);
             label5.Name = "label5";
@@ -132,7 +131,7 @@
             // label4
             // 
             label4.AutoSize = true;
-            label4.ForeColor = Color.FromArgb(220, 220, 220);
+            label4.ForeColor = Color.FromArgb(230, 230, 230);
             label4.Location = new Point(14, 295);
             label4.Margin = new Padding(4, 0, 4, 0);
             label4.Name = "label4";
@@ -143,7 +142,7 @@
             // label3
             // 
             label3.AutoSize = true;
-            label3.ForeColor = Color.FromArgb(220, 220, 220);
+            label3.ForeColor = Color.FromArgb(230, 230, 230);
             label3.Location = new Point(14, 205);
             label3.Margin = new Padding(4, 0, 4, 0);
             label3.Name = "label3";
@@ -154,7 +153,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.ForeColor = Color.FromArgb(220, 220, 220);
+            label2.ForeColor = Color.FromArgb(230, 230, 230);
             label2.Location = new Point(14, 55);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
@@ -165,7 +164,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.ForeColor = Color.FromArgb(220, 220, 220);
+            label1.ForeColor = Color.FromArgb(230, 230, 230);
             label1.Location = new Point(14, 25);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
@@ -175,10 +174,11 @@
             // 
             // BackgroundImagePathTB
             // 
-            BackgroundImagePathTB.BackColor = Color.FromArgb(60, 63, 65);
-            BackgroundImagePathTB.ForeColor = SystemColors.Control;
+            BackgroundImagePathTB.BackColor = Color.FromArgb(56, 56, 56);
+            BackgroundImagePathTB.ForeColor = Color.FromArgb(230, 230, 230);
             BackgroundImagePathTB.Location = new Point(14, 433);
             BackgroundImagePathTB.Margin = new Padding(4, 3, 4, 3);
+            BackgroundImagePathTB.BorderStyle = BorderStyle.FixedSingle;
             BackgroundImagePathTB.Name = "BackgroundImagePathTB";
             BackgroundImagePathTB.Size = new Size(307, 23);
             BackgroundImagePathTB.TabIndex = 19;
@@ -187,7 +187,7 @@
             // darkLabel161
             // 
             darkLabel161.AutoSize = true;
-            darkLabel161.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel161.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel161.Location = new Point(14, 265);
             darkLabel161.Margin = new Padding(4, 0, 4, 0);
             darkLabel161.Name = "darkLabel161";
@@ -197,11 +197,12 @@
             // 
             // TerritoryRespawnCooldownNUD
             // 
-            TerritoryRespawnCooldownNUD.BackColor = Color.FromArgb(60, 63, 65);
-            TerritoryRespawnCooldownNUD.ForeColor = SystemColors.Control;
+            TerritoryRespawnCooldownNUD.BackColor = Color.FromArgb(56, 56, 56);
+            TerritoryRespawnCooldownNUD.ForeColor = Color.FromArgb(230, 230, 230);
             TerritoryRespawnCooldownNUD.Location = new Point(190, 263);
             TerritoryRespawnCooldownNUD.Margin = new Padding(4, 3, 4, 3);
             TerritoryRespawnCooldownNUD.Maximum = new decimal(new int[] { 200000, 0, 0, 0 });
+            TerritoryRespawnCooldownNUD.BorderStyle = BorderStyle.FixedSingle;
             TerritoryRespawnCooldownNUD.Name = "TerritoryRespawnCooldownNUD";
             TerritoryRespawnCooldownNUD.Size = new Size(131, 23);
             TerritoryRespawnCooldownNUD.TabIndex = 18;
@@ -212,7 +213,7 @@
             // label7
             // 
             label7.AutoSize = true;
-            label7.ForeColor = Color.FromArgb(220, 220, 220);
+            label7.ForeColor = Color.FromArgb(230, 230, 230);
             label7.Location = new Point(14, 85);
             label7.Margin = new Padding(4, 0, 4, 0);
             label7.Name = "label7";
@@ -228,7 +229,6 @@
             UseLoadoutsCB.Name = "UseLoadoutsCB";
             UseLoadoutsCB.Size = new Size(15, 14);
             UseLoadoutsCB.TabIndex = 4;
-            UseLoadoutsCB.UseVisualStyleBackColor = true;
             UseLoadoutsCB.CheckedChanged += UseLoadoutsCB_CheckedChanged;
             // 
             // SpawnCreateDeathMarkerCB
@@ -240,7 +240,6 @@
             SpawnCreateDeathMarkerCB.Size = new Size(15, 14);
             SpawnCreateDeathMarkerCB.TabIndex = 4;
             SpawnCreateDeathMarkerCB.Tag = "CreateDeathMarker";
-            SpawnCreateDeathMarkerCB.UseVisualStyleBackColor = true;
             SpawnCreateDeathMarkerCB.CheckedChanged += SpawnCreateDeathMarkerCB_CheckedChanged;
             // 
             // PunishMultispawnCB
@@ -252,13 +251,12 @@
             PunishMultispawnCB.Size = new Size(15, 14);
             PunishMultispawnCB.TabIndex = 3;
             PunishMultispawnCB.Tag = "PunishMultispawn";
-            PunishMultispawnCB.UseVisualStyleBackColor = true;
             PunishMultispawnCB.CheckedChanged += PunishMultispawnCB_CheckedChanged;
             // 
             // darkLabel133
             // 
             darkLabel133.AutoSize = true;
-            darkLabel133.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel133.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel133.Location = new Point(14, 355);
             darkLabel133.Margin = new Padding(4, 0, 4, 0);
             darkLabel133.Name = "darkLabel133";
@@ -268,11 +266,12 @@
             // 
             // PunishTimeframeNUD
             // 
-            PunishTimeframeNUD.BackColor = Color.FromArgb(60, 63, 65);
-            PunishTimeframeNUD.ForeColor = SystemColors.Control;
+            PunishTimeframeNUD.BackColor = Color.FromArgb(56, 56, 56);
+            PunishTimeframeNUD.ForeColor = Color.FromArgb(230, 230, 230);
             PunishTimeframeNUD.Location = new Point(190, 353);
             PunishTimeframeNUD.Margin = new Padding(4, 3, 4, 3);
             PunishTimeframeNUD.Maximum = new decimal(new int[] { 200000, 0, 0, 0 });
+            PunishTimeframeNUD.BorderStyle = BorderStyle.FixedSingle;
             PunishTimeframeNUD.Name = "PunishTimeframeNUD";
             PunishTimeframeNUD.Size = new Size(131, 23);
             PunishTimeframeNUD.TabIndex = 16;
@@ -283,7 +282,7 @@
             // darkLabel160
             // 
             darkLabel160.AutoSize = true;
-            darkLabel160.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel160.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel160.Location = new Point(14, 325);
             darkLabel160.Margin = new Padding(4, 0, 4, 0);
             darkLabel160.Name = "darkLabel160";
@@ -293,11 +292,12 @@
             // 
             // PunishCooldownNUD
             // 
-            PunishCooldownNUD.BackColor = Color.FromArgb(60, 63, 65);
-            PunishCooldownNUD.ForeColor = SystemColors.Control;
+            PunishCooldownNUD.BackColor = Color.FromArgb(56, 56, 56);
+            PunishCooldownNUD.ForeColor = Color.FromArgb(230, 230, 230);
             PunishCooldownNUD.Location = new Point(190, 323);
             PunishCooldownNUD.Margin = new Padding(4, 3, 4, 3);
             PunishCooldownNUD.Maximum = new decimal(new int[] { 200000, 0, 0, 0 });
+            PunishCooldownNUD.BorderStyle = BorderStyle.FixedSingle;
             PunishCooldownNUD.Name = "PunishCooldownNUD";
             PunishCooldownNUD.Size = new Size(131, 23);
             PunishCooldownNUD.TabIndex = 12;
@@ -308,7 +308,7 @@
             // RespawnCooldownLbl
             // 
             RespawnCooldownLbl.AutoSize = true;
-            RespawnCooldownLbl.ForeColor = Color.FromArgb(220, 220, 220);
+            RespawnCooldownLbl.ForeColor = Color.FromArgb(230, 230, 230);
             RespawnCooldownLbl.Location = new Point(14, 235);
             RespawnCooldownLbl.Margin = new Padding(4, 0, 4, 0);
             RespawnCooldownLbl.Name = "RespawnCooldownLbl";
@@ -318,11 +318,12 @@
             // 
             // RespawnCooldownNUD
             // 
-            RespawnCooldownNUD.BackColor = Color.FromArgb(60, 63, 65);
-            RespawnCooldownNUD.ForeColor = SystemColors.Control;
+            RespawnCooldownNUD.BackColor = Color.FromArgb(56, 56, 56);
+            RespawnCooldownNUD.ForeColor = Color.FromArgb(230, 230, 230);
             RespawnCooldownNUD.Location = new Point(190, 233);
             RespawnCooldownNUD.Margin = new Padding(4, 3, 4, 3);
             RespawnCooldownNUD.Maximum = new decimal(new int[] { 200000, 0, 0, 0 });
+            RespawnCooldownNUD.BorderStyle = BorderStyle.FixedSingle;
             RespawnCooldownNUD.Name = "RespawnCooldownNUD";
             RespawnCooldownNUD.Size = new Size(131, 23);
             RespawnCooldownNUD.TabIndex = 8;
@@ -339,13 +340,12 @@
             EnableRespawnCooldownsCB.Size = new Size(15, 14);
             EnableRespawnCooldownsCB.TabIndex = 2;
             EnableRespawnCooldownsCB.Tag = "EnableRespawnCooldowns";
-            EnableRespawnCooldownsCB.UseVisualStyleBackColor = true;
             EnableRespawnCooldownsCB.CheckedChanged += EnableRespawnCooldownsCB_CheckedChanged;
             // 
             // darkLabel136
             // 
             darkLabel136.AutoSize = true;
-            darkLabel136.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel136.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel136.Location = new Point(14, 175);
             darkLabel136.Margin = new Padding(4, 0, 4, 0);
             darkLabel136.Name = "darkLabel136";
@@ -355,11 +355,12 @@
             // 
             // SpawnWaterValueNUD
             // 
-            SpawnWaterValueNUD.BackColor = Color.FromArgb(60, 63, 65);
-            SpawnWaterValueNUD.ForeColor = SystemColors.Control;
+            SpawnWaterValueNUD.BackColor = Color.FromArgb(56, 56, 56);
+            SpawnWaterValueNUD.ForeColor = Color.FromArgb(230, 230, 230);
             SpawnWaterValueNUD.Location = new Point(190, 173);
             SpawnWaterValueNUD.Margin = new Padding(4, 3, 4, 3);
             SpawnWaterValueNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            SpawnWaterValueNUD.BorderStyle = BorderStyle.FixedSingle;
             SpawnWaterValueNUD.Name = "SpawnWaterValueNUD";
             SpawnWaterValueNUD.Size = new Size(131, 23);
             SpawnWaterValueNUD.TabIndex = 15;
@@ -370,7 +371,7 @@
             // darkLabel135
             // 
             darkLabel135.AutoSize = true;
-            darkLabel135.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel135.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel135.Location = new Point(14, 145);
             darkLabel135.Margin = new Padding(4, 0, 4, 0);
             darkLabel135.Name = "darkLabel135";
@@ -380,11 +381,12 @@
             // 
             // SpawnEnergyValueNUD
             // 
-            SpawnEnergyValueNUD.BackColor = Color.FromArgb(60, 63, 65);
-            SpawnEnergyValueNUD.ForeColor = SystemColors.Control;
+            SpawnEnergyValueNUD.BackColor = Color.FromArgb(56, 56, 56);
+            SpawnEnergyValueNUD.ForeColor = Color.FromArgb(230, 230, 230);
             SpawnEnergyValueNUD.Location = new Point(190, 143);
             SpawnEnergyValueNUD.Margin = new Padding(4, 3, 4, 3);
             SpawnEnergyValueNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            SpawnEnergyValueNUD.BorderStyle = BorderStyle.FixedSingle;
             SpawnEnergyValueNUD.Name = "SpawnEnergyValueNUD";
             SpawnEnergyValueNUD.Size = new Size(131, 23);
             SpawnEnergyValueNUD.TabIndex = 11;
@@ -395,7 +397,7 @@
             // darkLabel134
             // 
             darkLabel134.AutoSize = true;
-            darkLabel134.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel134.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel134.Location = new Point(14, 115);
             darkLabel134.Margin = new Padding(4, 0, 4, 0);
             darkLabel134.Name = "darkLabel134";
@@ -405,11 +407,12 @@
             // 
             // SpawnHealthValueNUD
             // 
-            SpawnHealthValueNUD.BackColor = Color.FromArgb(60, 63, 65);
-            SpawnHealthValueNUD.ForeColor = SystemColors.Control;
+            SpawnHealthValueNUD.BackColor = Color.FromArgb(56, 56, 56);
+            SpawnHealthValueNUD.ForeColor = Color.FromArgb(230, 230, 230);
             SpawnHealthValueNUD.Location = new Point(190, 113);
             SpawnHealthValueNUD.Margin = new Padding(4, 3, 4, 3);
             SpawnHealthValueNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            SpawnHealthValueNUD.BorderStyle = BorderStyle.FixedSingle;
             SpawnHealthValueNUD.Name = "SpawnHealthValueNUD";
             SpawnHealthValueNUD.Size = new Size(131, 23);
             SpawnHealthValueNUD.TabIndex = 7;
@@ -426,7 +429,6 @@
             SpawnOnTerritoryCB.Size = new Size(15, 14);
             SpawnOnTerritoryCB.TabIndex = 1;
             SpawnOnTerritoryCB.Tag = "SpawnOnTerritory";
-            SpawnOnTerritoryCB.UseVisualStyleBackColor = true;
             SpawnOnTerritoryCB.CheckedChanged += SpawnOnTerritoryCB_CheckedChanged;
             // 
             // EnableSpawnSelectionCB
@@ -438,16 +440,15 @@
             EnableSpawnSelectionCB.Size = new Size(15, 14);
             EnableSpawnSelectionCB.TabIndex = 0;
             EnableSpawnSelectionCB.Tag = "EnableSpawnSelection";
-            EnableSpawnSelectionCB.UseVisualStyleBackColor = true;
             EnableSpawnSelectionCB.CheckedChanged += EnableSpawnSelectionCB_CheckedChanged;
             // 
             // ExpansionSpawnSettingsGeneralControl
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox44);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionSpawnSettingsGeneralControl";
             Size = new Size(340, 470);
             groupBox44.ResumeLayout(false);
@@ -464,30 +465,30 @@
 
         #endregion
 
-        private GroupBox groupBox44;
+        private Day2eEditor.DarkGroupBox groupBox44;
         private Label label1;
         private TextBox BackgroundImagePathTB;
         private Label darkLabel161;
-        private NumericUpDown TerritoryRespawnCooldownNUD;
+        private Day2eEditor.DarkNumericUpDown TerritoryRespawnCooldownNUD;
         private Label label7;
-        private CheckBox UseLoadoutsCB;
-        private CheckBox SpawnCreateDeathMarkerCB;
-        private CheckBox PunishMultispawnCB;
+        private Day2eEditor.DarkCheckBox UseLoadoutsCB;
+        private Day2eEditor.DarkCheckBox SpawnCreateDeathMarkerCB;
+        private Day2eEditor.DarkCheckBox PunishMultispawnCB;
         private Label darkLabel133;
-        private NumericUpDown PunishTimeframeNUD;
+        private Day2eEditor.DarkNumericUpDown PunishTimeframeNUD;
         private Label darkLabel160;
-        private NumericUpDown PunishCooldownNUD;
+        private Day2eEditor.DarkNumericUpDown PunishCooldownNUD;
         private Label RespawnCooldownLbl;
-        private NumericUpDown RespawnCooldownNUD;
-        private CheckBox EnableRespawnCooldownsCB;
+        private Day2eEditor.DarkNumericUpDown RespawnCooldownNUD;
+        private Day2eEditor.DarkCheckBox EnableRespawnCooldownsCB;
         private Label darkLabel136;
-        private NumericUpDown SpawnWaterValueNUD;
+        private Day2eEditor.DarkNumericUpDown SpawnWaterValueNUD;
         private Label darkLabel135;
-        private NumericUpDown SpawnEnergyValueNUD;
+        private Day2eEditor.DarkNumericUpDown SpawnEnergyValueNUD;
         private Label darkLabel134;
-        private NumericUpDown SpawnHealthValueNUD;
-        private CheckBox SpawnOnTerritoryCB;
-        private CheckBox EnableSpawnSelectionCB;
+        private Day2eEditor.DarkNumericUpDown SpawnHealthValueNUD;
+        private Day2eEditor.DarkCheckBox SpawnOnTerritoryCB;
+        private Day2eEditor.DarkCheckBox EnableSpawnSelectionCB;
         private Label label5;
         private Label label4;
         private Label label3;

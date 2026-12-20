@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            PlayerdataGB = new GroupBox();
+            PlayerdataGB = new Day2eEditor.DarkGroupBox();
             darkLabel16 = new Label();
             PPERequesterTypeTB = new TextBox();
             darkLabel15 = new Label();
@@ -46,7 +46,6 @@
             PlayerdataGB.Controls.Add(TinyPartNameTB);
             PlayerdataGB.Controls.Add(darkLabel14);
             PlayerdataGB.Controls.Add(AroundPartNameTB);
-            PlayerdataGB.ForeColor = SystemColors.Control;
             PlayerdataGB.Location = new Point(0, 0);
             PlayerdataGB.Margin = new Padding(4, 3, 4, 3);
             PlayerdataGB.Name = "PlayerdataGB";
@@ -58,7 +57,7 @@
             // darkLabel16
             // 
             darkLabel16.AutoSize = true;
-            darkLabel16.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel16.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel16.Location = new Point(21, 82);
             darkLabel16.Margin = new Padding(4, 0, 4, 0);
             darkLabel16.Name = "darkLabel16";
@@ -68,10 +67,11 @@
             // 
             // PPERequesterTypeTB
             // 
-            PPERequesterTypeTB.BackColor = Color.FromArgb(60, 63, 65);
-            PPERequesterTypeTB.ForeColor = SystemColors.Control;
+            PPERequesterTypeTB.BackColor = Color.FromArgb(56, 56, 56);
+            PPERequesterTypeTB.ForeColor = Color.FromArgb(230, 230, 230);
             PPERequesterTypeTB.Location = new Point(216, 78);
             PPERequesterTypeTB.Margin = new Padding(4, 3, 4, 3);
+            PPERequesterTypeTB.BorderStyle = BorderStyle.FixedSingle;
             PPERequesterTypeTB.Name = "PPERequesterTypeTB";
             PPERequesterTypeTB.TextChanged += PPERequesterTypeTB_TextChanged;
             PPERequesterTypeTB.Size = new Size(520, 23);
@@ -80,7 +80,7 @@
             // darkLabel15
             // 
             darkLabel15.AutoSize = true;
-            darkLabel15.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel15.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel15.Location = new Point(21, 52);
             darkLabel15.Margin = new Padding(4, 0, 4, 0);
             darkLabel15.Name = "darkLabel15";
@@ -90,10 +90,11 @@
             // 
             // TinyPartNameTB
             // 
-            TinyPartNameTB.BackColor = Color.FromArgb(60, 63, 65);
-            TinyPartNameTB.ForeColor = SystemColors.Control;
+            TinyPartNameTB.BackColor = Color.FromArgb(56, 56, 56);
+            TinyPartNameTB.ForeColor = Color.FromArgb(230, 230, 230);
             TinyPartNameTB.Location = new Point(216, 48);
             TinyPartNameTB.Margin = new Padding(4, 3, 4, 3);
+            TinyPartNameTB.BorderStyle = BorderStyle.FixedSingle;
             TinyPartNameTB.Name = "TinyPartNameTB";
             TinyPartNameTB.TextChanged += TinyPartNameTB_TextChanged;
             TinyPartNameTB.Size = new Size(520, 23);
@@ -102,7 +103,7 @@
             // darkLabel14
             // 
             darkLabel14.AutoSize = true;
-            darkLabel14.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel14.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel14.Location = new Point(21, 22);
             darkLabel14.Margin = new Padding(4, 0, 4, 0);
             darkLabel14.Name = "darkLabel14";
@@ -112,10 +113,11 @@
             // 
             // AroundPartNameTB
             // 
-            AroundPartNameTB.BackColor = Color.FromArgb(60, 63, 65);
-            AroundPartNameTB.ForeColor = SystemColors.Control;
+            AroundPartNameTB.BackColor = Color.FromArgb(56, 56, 56);
+            AroundPartNameTB.ForeColor = Color.FromArgb(230, 230, 230);
             AroundPartNameTB.Location = new Point(216, 18);
             AroundPartNameTB.Margin = new Padding(4, 3, 4, 3);
+            AroundPartNameTB.BorderStyle = BorderStyle.FixedSingle;
             AroundPartNameTB.Name = "AroundPartNameTB";
             AroundPartNameTB.TextChanged += AroundPartNameTB_TextChanged;
             AroundPartNameTB.Size = new Size(520, 23);
@@ -125,9 +127,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(PlayerdataGB);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "cfgeffectAreaPlayerDataControl";
             Size = new Size(752, 115);
             PlayerdataGB.ResumeLayout(false);
@@ -136,7 +138,7 @@
         }
 
         #endregion
-        private GroupBox PlayerdataGB;
+        private Day2eEditor.DarkGroupBox PlayerdataGB;
         private Label darkLabel16;
         private TextBox PPERequesterTypeTB;
         private Label darkLabel15;

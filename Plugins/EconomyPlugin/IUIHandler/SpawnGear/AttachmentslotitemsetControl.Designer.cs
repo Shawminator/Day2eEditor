@@ -28,8 +28,8 @@
         /// </summary>
         private void InitializeComponent()
         {
-            attachmentSlotItemSetsGB = new GroupBox();
-            ItemAttachmentSlotNameCB = new ComboBox();
+            attachmentSlotItemSetsGB = new Day2eEditor.DarkGroupBox();
+            ItemAttachmentSlotNameCB = new Day2eEditor.DarkComboBox();
             darkLabel29 = new Label();
             attachmentSlotItemSetsGB.SuspendLayout();
             SuspendLayout();
@@ -38,7 +38,6 @@
             // 
             attachmentSlotItemSetsGB.Controls.Add(ItemAttachmentSlotNameCB);
             attachmentSlotItemSetsGB.Controls.Add(darkLabel29);
-            attachmentSlotItemSetsGB.ForeColor = SystemColors.Control;
             attachmentSlotItemSetsGB.Location = new Point(0, 0);
             attachmentSlotItemSetsGB.Margin = new Padding(4, 3, 4, 3);
             attachmentSlotItemSetsGB.Name = "attachmentSlotItemSetsGB";
@@ -50,8 +49,8 @@
             // 
             // ItemAttachmentSlotNameCB
             // 
-            ItemAttachmentSlotNameCB.BackColor = Color.FromArgb(60, 63, 65);
-            ItemAttachmentSlotNameCB.ForeColor = SystemColors.Control;
+            ItemAttachmentSlotNameCB.BackColor = Color.FromArgb(56, 56, 56);
+            ItemAttachmentSlotNameCB.ForeColor = Color.FromArgb(230, 230, 230);
             ItemAttachmentSlotNameCB.FormattingEnabled = true;
             ItemAttachmentSlotNameCB.Location = new Point(7, 42);
             ItemAttachmentSlotNameCB.Margin = new Padding(4, 3, 4, 3);
@@ -63,7 +62,7 @@
             // darkLabel29
             // 
             darkLabel29.AutoSize = true;
-            darkLabel29.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel29.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel29.Location = new Point(20, 23);
             darkLabel29.Margin = new Padding(4, 0, 4, 0);
             darkLabel29.Name = "darkLabel29";
@@ -75,9 +74,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(attachmentSlotItemSetsGB);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "AttachmentslotitemsetControl";
             Size = new Size(336, 97);
             attachmentSlotItemSetsGB.ResumeLayout(false);
@@ -87,8 +86,8 @@
 
         #endregion
 
-        private GroupBox attachmentSlotItemSetsGB;
-        private ComboBox ItemAttachmentSlotNameCB;
+        private Day2eEditor.DarkGroupBox attachmentSlotItemSetsGB;
+        private Day2eEditor.DarkComboBox ItemAttachmentSlotNameCB;
         private Label darkLabel29;
     }
 }

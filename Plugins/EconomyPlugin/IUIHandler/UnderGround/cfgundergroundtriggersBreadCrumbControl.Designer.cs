@@ -28,23 +28,23 @@
         /// </summary>
         private void InitializeComponent()
         {
-            CFGUBreadCrumbGB = new GroupBox();
-            UseLightLerpCB = new CheckBox();
-            UseRadiusCB = new CheckBox();
-            UseRayCastCB = new CheckBox();
+            CFGUBreadCrumbGB = new Day2eEditor.DarkGroupBox();
+            UseLightLerpCB = new Day2eEditor.DarkCheckBox();
+            UseRadiusCB = new Day2eEditor.DarkCheckBox();
+            UseRayCastCB = new Day2eEditor.DarkCheckBox();
             label2 = new Label();
             label1 = new Label();
-            LightLerpCB = new CheckBox();
-            CFGUBreadCrumbRadiusNUD = new NumericUpDown();
+            LightLerpCB = new Day2eEditor.DarkCheckBox();
+            CFGUBreadCrumbRadiusNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel46 = new Label();
             darkLabel41 = new Label();
-            CFGUBreadCrumbUseRayCastCB = new CheckBox();
-            CFGUBreadCrumbEyeAccommodationNUD = new NumericUpDown();
-            CFGUBreadCrumbPositionZNUD = new NumericUpDown();
-            CFGUBreadCrumbPositionYNUD = new NumericUpDown();
+            CFGUBreadCrumbUseRayCastCB = new Day2eEditor.DarkCheckBox();
+            CFGUBreadCrumbEyeAccommodationNUD = new Day2eEditor.DarkNumericUpDown();
+            CFGUBreadCrumbPositionZNUD = new Day2eEditor.DarkNumericUpDown();
+            CFGUBreadCrumbPositionYNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel42 = new Label();
             darkLabel43 = new Label();
-            CFGUBreadCrumbPositionXNUD = new NumericUpDown();
+            CFGUBreadCrumbPositionXNUD = new Day2eEditor.DarkNumericUpDown();
             label3 = new Label();
             CommentTB = new TextBox();
             CFGUBreadCrumbGB.SuspendLayout();
@@ -75,7 +75,6 @@
             CFGUBreadCrumbGB.Controls.Add(darkLabel42);
             CFGUBreadCrumbGB.Controls.Add(darkLabel43);
             CFGUBreadCrumbGB.Controls.Add(CFGUBreadCrumbPositionXNUD);
-            CFGUBreadCrumbGB.ForeColor = SystemColors.Control;
             CFGUBreadCrumbGB.Location = new Point(0, 0);
             CFGUBreadCrumbGB.Margin = new Padding(4, 3, 4, 3);
             CFGUBreadCrumbGB.Name = "CFGUBreadCrumbGB";
@@ -94,7 +93,6 @@
             UseLightLerpCB.Name = "UseLightLerpCB";
             UseLightLerpCB.Size = new Size(15, 14);
             UseLightLerpCB.TabIndex = 214;
-            UseLightLerpCB.UseVisualStyleBackColor = true;
             UseLightLerpCB.CheckedChanged += UseLightLerpCB_CheckedChanged;
             // 
             // UseRadiusCB
@@ -106,7 +104,6 @@
             UseRadiusCB.Name = "UseRadiusCB";
             UseRadiusCB.Size = new Size(15, 14);
             UseRadiusCB.TabIndex = 213;
-            UseRadiusCB.UseVisualStyleBackColor = true;
             UseRadiusCB.CheckedChanged += UseRadiusCB_CheckedChanged;
             // 
             // UseRayCastCB
@@ -118,13 +115,12 @@
             UseRayCastCB.Name = "UseRayCastCB";
             UseRayCastCB.Size = new Size(15, 14);
             UseRayCastCB.TabIndex = 212;
-            UseRayCastCB.UseVisualStyleBackColor = true;
             UseRayCastCB.CheckedChanged += UseRayCastCB_CheckedChanged;
             // 
             // label2
             // 
             label2.AutoSize = true;
-            label2.ForeColor = Color.FromArgb(220, 220, 220);
+            label2.ForeColor = Color.FromArgb(230, 230, 230);
             label2.Location = new Point(231, 176);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
@@ -135,7 +131,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.ForeColor = Color.FromArgb(220, 220, 220);
+            label1.ForeColor = Color.FromArgb(230, 230, 230);
             label1.Location = new Point(50, 174);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
@@ -152,18 +148,18 @@
             LightLerpCB.Name = "LightLerpCB";
             LightLerpCB.Size = new Size(15, 14);
             LightLerpCB.TabIndex = 209;
-            LightLerpCB.UseVisualStyleBackColor = true;
             LightLerpCB.CheckedChanged += LightLerpCB_CheckedChanged;
             // 
             // CFGUBreadCrumbRadiusNUD
             // 
-            CFGUBreadCrumbRadiusNUD.BackColor = Color.FromArgb(60, 63, 65);
+            CFGUBreadCrumbRadiusNUD.BackColor = Color.FromArgb(56, 56, 56);
             CFGUBreadCrumbRadiusNUD.DecimalPlaces = 2;
-            CFGUBreadCrumbRadiusNUD.ForeColor = SystemColors.Control;
+            CFGUBreadCrumbRadiusNUD.ForeColor = Color.FromArgb(230, 230, 230);
             CFGUBreadCrumbRadiusNUD.Location = new Point(208, 143);
             CFGUBreadCrumbRadiusNUD.Margin = new Padding(4, 3, 4, 3);
             CFGUBreadCrumbRadiusNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             CFGUBreadCrumbRadiusNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
+            CFGUBreadCrumbRadiusNUD.BorderStyle = BorderStyle.FixedSingle;
             CFGUBreadCrumbRadiusNUD.Name = "CFGUBreadCrumbRadiusNUD";
             CFGUBreadCrumbRadiusNUD.Size = new Size(122, 23);
             CFGUBreadCrumbRadiusNUD.TabIndex = 208;
@@ -173,7 +169,7 @@
             // darkLabel46
             // 
             darkLabel46.AutoSize = true;
-            darkLabel46.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel46.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel46.Location = new Point(50, 144);
             darkLabel46.Margin = new Padding(4, 0, 4, 0);
             darkLabel46.Name = "darkLabel46";
@@ -184,7 +180,7 @@
             // darkLabel41
             // 
             darkLabel41.AutoSize = true;
-            darkLabel41.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel41.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel41.Location = new Point(50, 114);
             darkLabel41.Margin = new Padding(4, 0, 4, 0);
             darkLabel41.Name = "darkLabel41";
@@ -201,18 +197,18 @@
             CFGUBreadCrumbUseRayCastCB.Name = "CFGUBreadCrumbUseRayCastCB";
             CFGUBreadCrumbUseRayCastCB.Size = new Size(15, 14);
             CFGUBreadCrumbUseRayCastCB.TabIndex = 205;
-            CFGUBreadCrumbUseRayCastCB.UseVisualStyleBackColor = true;
             CFGUBreadCrumbUseRayCastCB.CheckedChanged += CFGUBreadCrumbUseRayCastCB_CheckedChanged;
             // 
             // CFGUBreadCrumbEyeAccommodationNUD
             // 
-            CFGUBreadCrumbEyeAccommodationNUD.BackColor = Color.FromArgb(60, 63, 65);
+            CFGUBreadCrumbEyeAccommodationNUD.BackColor = Color.FromArgb(56, 56, 56);
             CFGUBreadCrumbEyeAccommodationNUD.DecimalPlaces = 2;
-            CFGUBreadCrumbEyeAccommodationNUD.ForeColor = SystemColors.Control;
+            CFGUBreadCrumbEyeAccommodationNUD.ForeColor = Color.FromArgb(230, 230, 230);
             CFGUBreadCrumbEyeAccommodationNUD.Location = new Point(208, 81);
             CFGUBreadCrumbEyeAccommodationNUD.Margin = new Padding(4, 3, 4, 3);
             CFGUBreadCrumbEyeAccommodationNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             CFGUBreadCrumbEyeAccommodationNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
+            CFGUBreadCrumbEyeAccommodationNUD.BorderStyle = BorderStyle.FixedSingle;
             CFGUBreadCrumbEyeAccommodationNUD.Name = "CFGUBreadCrumbEyeAccommodationNUD";
             CFGUBreadCrumbEyeAccommodationNUD.Size = new Size(122, 23);
             CFGUBreadCrumbEyeAccommodationNUD.TabIndex = 204;
@@ -221,13 +217,14 @@
             // 
             // CFGUBreadCrumbPositionZNUD
             // 
-            CFGUBreadCrumbPositionZNUD.BackColor = Color.FromArgb(60, 63, 65);
+            CFGUBreadCrumbPositionZNUD.BackColor = Color.FromArgb(56, 56, 56);
             CFGUBreadCrumbPositionZNUD.DecimalPlaces = 4;
-            CFGUBreadCrumbPositionZNUD.ForeColor = SystemColors.Control;
+            CFGUBreadCrumbPositionZNUD.ForeColor = Color.FromArgb(230, 230, 230);
             CFGUBreadCrumbPositionZNUD.Location = new Point(466, 51);
             CFGUBreadCrumbPositionZNUD.Margin = new Padding(4, 3, 4, 3);
             CFGUBreadCrumbPositionZNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             CFGUBreadCrumbPositionZNUD.Minimum = new decimal(new int[] { 1000000, 0, 0, int.MinValue });
+            CFGUBreadCrumbPositionZNUD.BorderStyle = BorderStyle.FixedSingle;
             CFGUBreadCrumbPositionZNUD.Name = "CFGUBreadCrumbPositionZNUD";
             CFGUBreadCrumbPositionZNUD.Size = new Size(122, 23);
             CFGUBreadCrumbPositionZNUD.TabIndex = 200;
@@ -236,13 +233,14 @@
             // 
             // CFGUBreadCrumbPositionYNUD
             // 
-            CFGUBreadCrumbPositionYNUD.BackColor = Color.FromArgb(60, 63, 65);
+            CFGUBreadCrumbPositionYNUD.BackColor = Color.FromArgb(56, 56, 56);
             CFGUBreadCrumbPositionYNUD.DecimalPlaces = 4;
-            CFGUBreadCrumbPositionYNUD.ForeColor = SystemColors.Control;
+            CFGUBreadCrumbPositionYNUD.ForeColor = Color.FromArgb(230, 230, 230);
             CFGUBreadCrumbPositionYNUD.Location = new Point(337, 51);
             CFGUBreadCrumbPositionYNUD.Margin = new Padding(4, 3, 4, 3);
             CFGUBreadCrumbPositionYNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             CFGUBreadCrumbPositionYNUD.Minimum = new decimal(new int[] { 1000000, 0, 0, int.MinValue });
+            CFGUBreadCrumbPositionYNUD.BorderStyle = BorderStyle.FixedSingle;
             CFGUBreadCrumbPositionYNUD.Name = "CFGUBreadCrumbPositionYNUD";
             CFGUBreadCrumbPositionYNUD.Size = new Size(122, 23);
             CFGUBreadCrumbPositionYNUD.TabIndex = 199;
@@ -252,7 +250,7 @@
             // darkLabel42
             // 
             darkLabel42.AutoSize = true;
-            darkLabel42.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel42.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel42.Location = new Point(50, 84);
             darkLabel42.Margin = new Padding(4, 0, 4, 0);
             darkLabel42.Name = "darkLabel42";
@@ -263,7 +261,7 @@
             // darkLabel43
             // 
             darkLabel43.AutoSize = true;
-            darkLabel43.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel43.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel43.Location = new Point(50, 54);
             darkLabel43.Margin = new Padding(4, 0, 4, 0);
             darkLabel43.Name = "darkLabel43";
@@ -273,13 +271,14 @@
             // 
             // CFGUBreadCrumbPositionXNUD
             // 
-            CFGUBreadCrumbPositionXNUD.BackColor = Color.FromArgb(60, 63, 65);
+            CFGUBreadCrumbPositionXNUD.BackColor = Color.FromArgb(56, 56, 56);
             CFGUBreadCrumbPositionXNUD.DecimalPlaces = 4;
-            CFGUBreadCrumbPositionXNUD.ForeColor = SystemColors.Control;
+            CFGUBreadCrumbPositionXNUD.ForeColor = Color.FromArgb(230, 230, 230);
             CFGUBreadCrumbPositionXNUD.Location = new Point(208, 51);
             CFGUBreadCrumbPositionXNUD.Margin = new Padding(4, 3, 4, 3);
             CFGUBreadCrumbPositionXNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             CFGUBreadCrumbPositionXNUD.Minimum = new decimal(new int[] { 1000000, 0, 0, int.MinValue });
+            CFGUBreadCrumbPositionXNUD.BorderStyle = BorderStyle.FixedSingle;
             CFGUBreadCrumbPositionXNUD.Name = "CFGUBreadCrumbPositionXNUD";
             CFGUBreadCrumbPositionXNUD.Size = new Size(122, 23);
             CFGUBreadCrumbPositionXNUD.TabIndex = 193;
@@ -289,7 +288,7 @@
             // label3
             // 
             label3.AutoSize = true;
-            label3.ForeColor = Color.FromArgb(220, 220, 220);
+            label3.ForeColor = Color.FromArgb(230, 230, 230);
             label3.Location = new Point(50, 24);
             label3.Margin = new Padding(4, 0, 4, 0);
             label3.Name = "label3";
@@ -299,9 +298,10 @@
             // 
             // CommentTB
             // 
-            CommentTB.BackColor = Color.FromArgb(60, 63, 65);
-            CommentTB.ForeColor = SystemColors.Control;
+            CommentTB.BackColor = Color.FromArgb(56, 56, 56);
+            CommentTB.ForeColor = Color.FromArgb(230, 230, 230);
             CommentTB.Location = new Point(208, 21);
+            CommentTB.BorderStyle = BorderStyle.FixedSingle;
             CommentTB.Name = "CommentTB";
             CommentTB.Size = new Size(380, 23);
             CommentTB.TabIndex = 223;
@@ -311,9 +311,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(CFGUBreadCrumbGB);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "cfgundergroundtriggersBreadCrumbControl";
             Size = new Size(600, 214);
             CFGUBreadCrumbGB.ResumeLayout(false);
@@ -328,23 +328,23 @@
 
         #endregion
 
-        private GroupBox CFGUBreadCrumbGB;
-        private NumericUpDown CFGUBreadCrumbRadiusNUD;
+        private Day2eEditor.DarkGroupBox CFGUBreadCrumbGB;
+        private Day2eEditor.DarkNumericUpDown CFGUBreadCrumbRadiusNUD;
         private Label darkLabel46;
         private Label darkLabel41;
-        private CheckBox CFGUBreadCrumbUseRayCastCB;
-        private NumericUpDown CFGUBreadCrumbEyeAccommodationNUD;
-        private NumericUpDown CFGUBreadCrumbPositionZNUD;
-        private NumericUpDown CFGUBreadCrumbPositionYNUD;
+        private Day2eEditor.DarkCheckBox CFGUBreadCrumbUseRayCastCB;
+        private Day2eEditor.DarkNumericUpDown CFGUBreadCrumbEyeAccommodationNUD;
+        private Day2eEditor.DarkNumericUpDown CFGUBreadCrumbPositionZNUD;
+        private Day2eEditor.DarkNumericUpDown CFGUBreadCrumbPositionYNUD;
         private Label darkLabel42;
         private Label darkLabel43;
-        private NumericUpDown CFGUBreadCrumbPositionXNUD;
+        private Day2eEditor.DarkNumericUpDown CFGUBreadCrumbPositionXNUD;
         private Label label1;
-        private CheckBox LightLerpCB;
+        private Day2eEditor.DarkCheckBox LightLerpCB;
         private Label label2;
-        private CheckBox UseLightLerpCB;
-        private CheckBox UseRadiusCB;
-        private CheckBox UseRayCastCB;
+        private Day2eEditor.DarkCheckBox UseLightLerpCB;
+        private Day2eEditor.DarkCheckBox UseRadiusCB;
+        private Day2eEditor.DarkCheckBox UseRayCastCB;
         private Label label3;
         private TextBox CommentTB;
     }

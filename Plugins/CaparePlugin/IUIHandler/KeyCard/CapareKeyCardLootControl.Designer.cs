@@ -28,13 +28,13 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
             SpawnLootOnInitCBL = new Label();
-            SpawnLootOnInitCB = new CheckBox();
+            SpawnLootOnInitCB = new Day2eEditor.DarkCheckBox();
             NumberOfLootPointsNUDL = new Label();
-            NumberOfLootPointsNUD = new NumericUpDown();
+            NumberOfLootPointsNUD = new Day2eEditor.DarkNumericUpDown();
             SpawnSpecificLootCBL = new Label();
-            SpawnSpecificLootCB = new CheckBox();
+            SpawnSpecificLootCB = new Day2eEditor.DarkCheckBox();
             groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)NumberOfLootPointsNUD).BeginInit();
             SuspendLayout();
@@ -47,7 +47,6 @@
             groupBox1.Controls.Add(NumberOfLootPointsNUD);
             groupBox1.Controls.Add(SpawnSpecificLootCBL);
             groupBox1.Controls.Add(SpawnSpecificLootCB);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
@@ -60,7 +59,7 @@
             // SpawnLootOnInitCBL
             //
             SpawnLootOnInitCBL.AutoSize = true;
-            SpawnLootOnInitCBL.ForeColor = Color.FromArgb(220, 220, 220);
+            SpawnLootOnInitCBL.ForeColor = Color.FromArgb(230, 230, 230);
             SpawnLootOnInitCBL.Location = new Point(11, 25);
             SpawnLootOnInitCBL.Margin = new Padding(4, 0, 4, 0);
             SpawnLootOnInitCBL.Name = "SpawnLootOnInitCBL";
@@ -75,13 +74,12 @@
             SpawnLootOnInitCB.Name = "SpawnLootOnInitCB";
             SpawnLootOnInitCB.Size = new Size(15, 14);
             SpawnLootOnInitCB.TabIndex = 1;
-            SpawnLootOnInitCB.UseVisualStyleBackColor = true;
             SpawnLootOnInitCB.CheckedChanged += SpawnLootOnInitCB_CheckedChanged;
             //
             // NumberOfLootPointsNUDL
             //
             NumberOfLootPointsNUDL.AutoSize = true;
-            NumberOfLootPointsNUDL.ForeColor = Color.FromArgb(220, 220, 220);
+            NumberOfLootPointsNUDL.ForeColor = Color.FromArgb(230, 230, 230);
             NumberOfLootPointsNUDL.Location = new Point(11, 57);
             NumberOfLootPointsNUDL.Margin = new Padding(4, 0, 4, 0);
             NumberOfLootPointsNUDL.Name = "NumberOfLootPointsNUDL";
@@ -90,11 +88,12 @@
             //
             // NumberOfLootPointsNUD
             //
-            NumberOfLootPointsNUD.BackColor = Color.FromArgb(60, 63, 65);
-            NumberOfLootPointsNUD.ForeColor = SystemColors.Control;
+            NumberOfLootPointsNUD.BackColor = Color.FromArgb(56, 56, 56);
+            NumberOfLootPointsNUD.ForeColor = Color.FromArgb(230, 230, 230);
             NumberOfLootPointsNUD.Location = new Point(190, 54);
             NumberOfLootPointsNUD.Margin = new Padding(4, 3, 4, 3);
             NumberOfLootPointsNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
+            NumberOfLootPointsNUD.BorderStyle = BorderStyle.FixedSingle;
             NumberOfLootPointsNUD.Name = "NumberOfLootPointsNUD";
             NumberOfLootPointsNUD.Size = new Size(230, 23);
             NumberOfLootPointsNUD.TabIndex = 3;
@@ -104,7 +103,7 @@
             // SpawnSpecificLootCBL
             //
             SpawnSpecificLootCBL.AutoSize = true;
-            SpawnSpecificLootCBL.ForeColor = Color.FromArgb(220, 220, 220);
+            SpawnSpecificLootCBL.ForeColor = Color.FromArgb(230, 230, 230);
             SpawnSpecificLootCBL.Location = new Point(11, 83);
             SpawnSpecificLootCBL.Margin = new Padding(4, 0, 4, 0);
             SpawnSpecificLootCBL.Name = "SpawnSpecificLootCBL";
@@ -119,16 +118,15 @@
             SpawnSpecificLootCB.Name = "SpawnSpecificLootCB";
             SpawnSpecificLootCB.Size = new Size(15, 14);
             SpawnSpecificLootCB.TabIndex = 5;
-            SpawnSpecificLootCB.UseVisualStyleBackColor = true;
             SpawnSpecificLootCB.CheckedChanged += SpawnSpecificLootCB_CheckedChanged;
             //
             // CapareKeyCardLootControl
             //
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "CapareKeyCardLootControl";
             Size = new Size(435, 116);
             groupBox1.ResumeLayout(false);
@@ -139,12 +137,12 @@
 
         #endregion
 
-        private GroupBox groupBox1;
+        private Day2eEditor.DarkGroupBox groupBox1;
         private Label SpawnLootOnInitCBL;
-        private CheckBox SpawnLootOnInitCB;
+        private Day2eEditor.DarkCheckBox SpawnLootOnInitCB;
         private Label NumberOfLootPointsNUDL;
-        private NumericUpDown NumberOfLootPointsNUD;
+        private Day2eEditor.DarkNumericUpDown NumberOfLootPointsNUD;
         private Label SpawnSpecificLootCBL;
-        private CheckBox SpawnSpecificLootCB;
+        private Day2eEditor.DarkCheckBox SpawnSpecificLootCB;
     }
 }

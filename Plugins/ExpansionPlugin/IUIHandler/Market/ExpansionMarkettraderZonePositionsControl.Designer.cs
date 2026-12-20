@@ -28,12 +28,12 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
-            ZoneZNUD = new NumericUpDown();
-            ZoneYNUD = new NumericUpDown();
-            ZoneXNUD = new NumericUpDown();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
+            ZoneZNUD = new Day2eEditor.DarkNumericUpDown();
+            ZoneYNUD = new Day2eEditor.DarkNumericUpDown();
+            ZoneXNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel41 = new Label();
-            ZoneRadiusNUD = new NumericUpDown();
+            ZoneRadiusNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel40 = new Label();
             darkLabel42 = new Label();
             darkLabel43 = new Label();
@@ -54,7 +54,6 @@
             groupBox1.Controls.Add(darkLabel40);
             groupBox1.Controls.Add(darkLabel42);
             groupBox1.Controls.Add(darkLabel43);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
             groupBox1.Size = new Size(270, 149);
@@ -64,13 +63,14 @@
             // 
             // ZoneZNUD
             // 
-            ZoneZNUD.BackColor = Color.FromArgb(60, 63, 65);
+            ZoneZNUD.BackColor = Color.FromArgb(56, 56, 56);
             ZoneZNUD.DecimalPlaces = 3;
-            ZoneZNUD.ForeColor = SystemColors.Control;
+            ZoneZNUD.ForeColor = Color.FromArgb(230, 230, 230);
             ZoneZNUD.Location = new Point(101, 82);
             ZoneZNUD.Margin = new Padding(4, 3, 4, 3);
             ZoneZNUD.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
             ZoneZNUD.Minimum = new decimal(new int[] { 50000, 0, 0, int.MinValue });
+            ZoneZNUD.BorderStyle = BorderStyle.FixedSingle;
             ZoneZNUD.Name = "ZoneZNUD";
             ZoneZNUD.Size = new Size(148, 23);
             ZoneZNUD.TabIndex = 16;
@@ -79,13 +79,14 @@
             // 
             // ZoneYNUD
             // 
-            ZoneYNUD.BackColor = Color.FromArgb(60, 63, 65);
+            ZoneYNUD.BackColor = Color.FromArgb(56, 56, 56);
             ZoneYNUD.DecimalPlaces = 3;
-            ZoneYNUD.ForeColor = SystemColors.Control;
+            ZoneYNUD.ForeColor = Color.FromArgb(230, 230, 230);
             ZoneYNUD.Location = new Point(101, 52);
             ZoneYNUD.Margin = new Padding(4, 3, 4, 3);
             ZoneYNUD.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
             ZoneYNUD.Minimum = new decimal(new int[] { 50000, 0, 0, int.MinValue });
+            ZoneYNUD.BorderStyle = BorderStyle.FixedSingle;
             ZoneYNUD.Name = "ZoneYNUD";
             ZoneYNUD.Size = new Size(148, 23);
             ZoneYNUD.TabIndex = 14;
@@ -94,13 +95,14 @@
             // 
             // ZoneXNUD
             // 
-            ZoneXNUD.BackColor = Color.FromArgb(60, 63, 65);
+            ZoneXNUD.BackColor = Color.FromArgb(56, 56, 56);
             ZoneXNUD.DecimalPlaces = 3;
-            ZoneXNUD.ForeColor = SystemColors.Control;
+            ZoneXNUD.ForeColor = Color.FromArgb(230, 230, 230);
             ZoneXNUD.Location = new Point(101, 23);
             ZoneXNUD.Margin = new Padding(4, 3, 4, 3);
             ZoneXNUD.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
             ZoneXNUD.Minimum = new decimal(new int[] { 50000, 0, 0, int.MinValue });
+            ZoneXNUD.BorderStyle = BorderStyle.FixedSingle;
             ZoneXNUD.Name = "ZoneXNUD";
             ZoneXNUD.Size = new Size(148, 23);
             ZoneXNUD.TabIndex = 12;
@@ -110,7 +112,7 @@
             // darkLabel41
             // 
             darkLabel41.AutoSize = true;
-            darkLabel41.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel41.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel41.Location = new Point(14, 25);
             darkLabel41.Margin = new Padding(4, 0, 4, 0);
             darkLabel41.Name = "darkLabel41";
@@ -120,12 +122,13 @@
             // 
             // ZoneRadiusNUD
             // 
-            ZoneRadiusNUD.BackColor = Color.FromArgb(60, 63, 65);
+            ZoneRadiusNUD.BackColor = Color.FromArgb(56, 56, 56);
             ZoneRadiusNUD.DecimalPlaces = 3;
-            ZoneRadiusNUD.ForeColor = SystemColors.Control;
+            ZoneRadiusNUD.ForeColor = Color.FromArgb(230, 230, 230);
             ZoneRadiusNUD.Location = new Point(101, 112);
             ZoneRadiusNUD.Margin = new Padding(4, 3, 4, 3);
             ZoneRadiusNUD.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
+            ZoneRadiusNUD.BorderStyle = BorderStyle.FixedSingle;
             ZoneRadiusNUD.Name = "ZoneRadiusNUD";
             ZoneRadiusNUD.Size = new Size(148, 23);
             ZoneRadiusNUD.TabIndex = 18;
@@ -135,7 +138,7 @@
             // darkLabel40
             // 
             darkLabel40.AutoSize = true;
-            darkLabel40.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel40.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel40.Location = new Point(14, 115);
             darkLabel40.Margin = new Padding(4, 0, 4, 0);
             darkLabel40.Name = "darkLabel40";
@@ -146,7 +149,7 @@
             // darkLabel42
             // 
             darkLabel42.AutoSize = true;
-            darkLabel42.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel42.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel42.Location = new Point(14, 55);
             darkLabel42.Margin = new Padding(4, 0, 4, 0);
             darkLabel42.Name = "darkLabel42";
@@ -157,7 +160,7 @@
             // darkLabel43
             // 
             darkLabel43.AutoSize = true;
-            darkLabel43.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel43.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel43.Location = new Point(14, 85);
             darkLabel43.Margin = new Padding(4, 0, 4, 0);
             darkLabel43.Name = "darkLabel43";
@@ -169,9 +172,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionMarkettraderZonePositionsControl";
             Size = new Size(270, 149);
             groupBox1.ResumeLayout(false);
@@ -185,12 +188,12 @@
 
         #endregion
 
-        private GroupBox groupBox1;
-        private NumericUpDown ZoneZNUD;
-        private NumericUpDown ZoneYNUD;
-        private NumericUpDown ZoneXNUD;
+        private Day2eEditor.DarkGroupBox groupBox1;
+        private Day2eEditor.DarkNumericUpDown ZoneZNUD;
+        private Day2eEditor.DarkNumericUpDown ZoneYNUD;
+        private Day2eEditor.DarkNumericUpDown ZoneXNUD;
         private Label darkLabel41;
-        private NumericUpDown ZoneRadiusNUD;
+        private Day2eEditor.DarkNumericUpDown ZoneRadiusNUD;
         private Label darkLabel40;
         private Label darkLabel42;
         private Label darkLabel43;

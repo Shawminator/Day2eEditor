@@ -28,11 +28,11 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox23 = new GroupBox();
-            disableRespawnInUnconsciousnessCB = new CheckBox();
-            disableRespawnDialogCB = new CheckBox();
-            disableContainerDamageCB = new CheckBox();
-            disableBaseDamageCB = new CheckBox();
+            groupBox23 = new Day2eEditor.DarkGroupBox();
+            disableRespawnInUnconsciousnessCB = new Day2eEditor.DarkCheckBox();
+            disableRespawnDialogCB = new Day2eEditor.DarkCheckBox();
+            disableContainerDamageCB = new Day2eEditor.DarkCheckBox();
+            disableBaseDamageCB = new Day2eEditor.DarkCheckBox();
             groupBox23.SuspendLayout();
             SuspendLayout();
             // 
@@ -42,7 +42,6 @@
             groupBox23.Controls.Add(disableRespawnDialogCB);
             groupBox23.Controls.Add(disableContainerDamageCB);
             groupBox23.Controls.Add(disableBaseDamageCB);
-            groupBox23.ForeColor = SystemColors.Control;
             groupBox23.Location = new Point(0, 0);
             groupBox23.Margin = new Padding(4, 3, 4, 3);
             groupBox23.Name = "groupBox23";
@@ -61,7 +60,6 @@
             disableRespawnInUnconsciousnessCB.Size = new Size(217, 19);
             disableRespawnInUnconsciousnessCB.TabIndex = 3;
             disableRespawnInUnconsciousnessCB.Text = "disable RespawnIn Unconsciousness";
-            disableRespawnInUnconsciousnessCB.UseVisualStyleBackColor = true;
             disableRespawnInUnconsciousnessCB.CheckedChanged += disableRespawnInUnconsciousnessCB_CheckedChanged;
             // 
             // disableRespawnDialogCB
@@ -73,7 +71,6 @@
             disableRespawnDialogCB.Size = new Size(151, 19);
             disableRespawnDialogCB.TabIndex = 2;
             disableRespawnDialogCB.Text = "Disable Respawn Dialog";
-            disableRespawnDialogCB.UseVisualStyleBackColor = true;
             disableRespawnDialogCB.CheckedChanged += disableRespawnDialogCB_CheckedChanged;
             // 
             // disableContainerDamageCB
@@ -85,7 +82,6 @@
             disableContainerDamageCB.Size = new Size(166, 19);
             disableContainerDamageCB.TabIndex = 1;
             disableContainerDamageCB.Text = "Disable Container Damage";
-            disableContainerDamageCB.UseVisualStyleBackColor = true;
             disableContainerDamageCB.CheckedChanged += disableContainerDamageCB_CheckedChanged;
             // 
             // disableBaseDamageCB
@@ -97,16 +93,15 @@
             disableBaseDamageCB.Size = new Size(138, 19);
             disableBaseDamageCB.TabIndex = 0;
             disableBaseDamageCB.Text = "Disable Base Damage";
-            disableBaseDamageCB.UseVisualStyleBackColor = true;
             disableBaseDamageCB.CheckedChanged += disableBaseDamageCB_CheckedChanged;
             // 
             // cfggameplayGeneralDataControl
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox23);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "cfggameplayGeneralDataControl";
             Size = new Size(295, 137);
             groupBox23.ResumeLayout(false);
@@ -116,10 +111,10 @@
 
         #endregion
 
-        private GroupBox groupBox23;
-        private CheckBox disableRespawnInUnconsciousnessCB;
-        private CheckBox disableRespawnDialogCB;
-        private CheckBox disableContainerDamageCB;
-        private CheckBox disableBaseDamageCB;
+        private Day2eEditor.DarkGroupBox groupBox23;
+        private Day2eEditor.DarkCheckBox disableRespawnInUnconsciousnessCB;
+        private Day2eEditor.DarkCheckBox disableRespawnDialogCB;
+        private Day2eEditor.DarkCheckBox disableContainerDamageCB;
+        private Day2eEditor.DarkCheckBox disableBaseDamageCB;
     }
 }

@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
             label1 = new Label();
             QuestNotGroupOwnerTitleTB = new TextBox();
             label2 = new Label();
@@ -50,7 +50,6 @@
             groupBox1.Controls.Add(QuestNotInGroupTitleTB);
             groupBox1.Controls.Add(darkLabel1);
             groupBox1.Controls.Add(QuestNotInGroupTextTB);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
             groupBox1.Size = new Size(483, 249);
@@ -61,7 +60,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.ForeColor = Color.FromArgb(220, 220, 220);
+            label1.ForeColor = Color.FromArgb(230, 230, 230);
             label1.Location = new Point(15, 145);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
@@ -71,10 +70,11 @@
             // 
             // QuestNotGroupOwnerTitleTB
             // 
-            QuestNotGroupOwnerTitleTB.BackColor = Color.FromArgb(60, 63, 65);
-            QuestNotGroupOwnerTitleTB.ForeColor = SystemColors.Control;
+            QuestNotGroupOwnerTitleTB.BackColor = Color.FromArgb(56, 56, 56);
+            QuestNotGroupOwnerTitleTB.ForeColor = Color.FromArgb(230, 230, 230);
             QuestNotGroupOwnerTitleTB.Location = new Point(183, 142);
             QuestNotGroupOwnerTitleTB.Margin = new Padding(4, 3, 4, 3);
+            QuestNotGroupOwnerTitleTB.BorderStyle = BorderStyle.FixedSingle;
             QuestNotGroupOwnerTitleTB.Name = "QuestNotGroupOwnerTitleTB";
             QuestNotGroupOwnerTitleTB.Size = new Size(285, 23);
             QuestNotGroupOwnerTitleTB.TabIndex = 187;
@@ -83,7 +83,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.ForeColor = Color.FromArgb(220, 220, 220);
+            label2.ForeColor = Color.FromArgb(230, 230, 230);
             label2.Location = new Point(15, 175);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
@@ -93,11 +93,12 @@
             // 
             // QuestNotGroupOwnerTextTB
             // 
-            QuestNotGroupOwnerTextTB.BackColor = Color.FromArgb(60, 63, 65);
-            QuestNotGroupOwnerTextTB.ForeColor = SystemColors.Control;
+            QuestNotGroupOwnerTextTB.BackColor = Color.FromArgb(56, 56, 56);
+            QuestNotGroupOwnerTextTB.ForeColor = Color.FromArgb(230, 230, 230);
             QuestNotGroupOwnerTextTB.Location = new Point(183, 172);
             QuestNotGroupOwnerTextTB.Margin = new Padding(4, 3, 4, 3);
             QuestNotGroupOwnerTextTB.Multiline = true;
+            QuestNotGroupOwnerTextTB.BorderStyle = BorderStyle.FixedSingle;
             QuestNotGroupOwnerTextTB.Name = "QuestNotGroupOwnerTextTB";
             QuestNotGroupOwnerTextTB.ScrollBars = ScrollBars.Vertical;
             QuestNotGroupOwnerTextTB.Size = new Size(285, 65);
@@ -107,7 +108,7 @@
             // darkLabel2
             // 
             darkLabel2.AutoSize = true;
-            darkLabel2.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel2.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel2.Location = new Point(15, 25);
             darkLabel2.Margin = new Padding(4, 0, 4, 0);
             darkLabel2.Name = "darkLabel2";
@@ -117,10 +118,11 @@
             // 
             // QuestNotInGroupTitleTB
             // 
-            QuestNotInGroupTitleTB.BackColor = Color.FromArgb(60, 63, 65);
-            QuestNotInGroupTitleTB.ForeColor = SystemColors.Control;
+            QuestNotInGroupTitleTB.BackColor = Color.FromArgb(56, 56, 56);
+            QuestNotInGroupTitleTB.ForeColor = Color.FromArgb(230, 230, 230);
             QuestNotInGroupTitleTB.Location = new Point(183, 22);
             QuestNotInGroupTitleTB.Margin = new Padding(4, 3, 4, 3);
+            QuestNotInGroupTitleTB.BorderStyle = BorderStyle.FixedSingle;
             QuestNotInGroupTitleTB.Name = "QuestNotInGroupTitleTB";
             QuestNotInGroupTitleTB.Size = new Size(285, 23);
             QuestNotInGroupTitleTB.TabIndex = 183;
@@ -129,7 +131,7 @@
             // darkLabel1
             // 
             darkLabel1.AutoSize = true;
-            darkLabel1.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel1.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel1.Location = new Point(15, 55);
             darkLabel1.Margin = new Padding(4, 0, 4, 0);
             darkLabel1.Name = "darkLabel1";
@@ -139,11 +141,12 @@
             // 
             // QuestNotInGroupTextTB
             // 
-            QuestNotInGroupTextTB.BackColor = Color.FromArgb(60, 63, 65);
-            QuestNotInGroupTextTB.ForeColor = SystemColors.Control;
+            QuestNotInGroupTextTB.BackColor = Color.FromArgb(56, 56, 56);
+            QuestNotInGroupTextTB.ForeColor = Color.FromArgb(230, 230, 230);
             QuestNotInGroupTextTB.Location = new Point(183, 52);
             QuestNotInGroupTextTB.Margin = new Padding(4, 3, 4, 3);
             QuestNotInGroupTextTB.Multiline = true;
+            QuestNotInGroupTextTB.BorderStyle = BorderStyle.FixedSingle;
             QuestNotInGroupTextTB.Name = "QuestNotInGroupTextTB";
             QuestNotInGroupTextTB.ScrollBars = ScrollBars.Vertical;
             QuestNotInGroupTextTB.Size = new Size(285, 65);
@@ -154,9 +157,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionQuestSettingsGroupMessagesControl";
             Size = new Size(483, 249);
             groupBox1.ResumeLayout(false);
@@ -166,7 +169,7 @@
 
         #endregion
 
-        private GroupBox groupBox1;
+        private Day2eEditor.DarkGroupBox groupBox1;
         private Label label1;
         private TextBox QuestNotGroupOwnerTitleTB;
         private Label label2;

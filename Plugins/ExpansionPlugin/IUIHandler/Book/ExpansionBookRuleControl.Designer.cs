@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox12 = new GroupBox();
+            groupBox12 = new Day2eEditor.DarkGroupBox();
             darkLabel35 = new Label();
             textBox7 = new TextBox();
             darkLabel34 = new Label();
@@ -42,7 +42,6 @@
             groupBox12.Controls.Add(textBox7);
             groupBox12.Controls.Add(darkLabel34);
             groupBox12.Controls.Add(textBox6);
-            groupBox12.ForeColor = SystemColors.Control;
             groupBox12.Location = new Point(0, 0);
             groupBox12.Margin = new Padding(4, 3, 4, 3);
             groupBox12.Name = "groupBox12";
@@ -55,7 +54,7 @@
             // darkLabel35
             // 
             darkLabel35.AutoSize = true;
-            darkLabel35.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel35.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel35.Location = new Point(15, 56);
             darkLabel35.Margin = new Padding(4, 0, 4, 0);
             darkLabel35.Name = "darkLabel35";
@@ -65,11 +64,12 @@
             // 
             // textBox7
             // 
-            textBox7.BackColor = Color.FromArgb(60, 63, 65);
-            textBox7.ForeColor = SystemColors.Control;
+            textBox7.BackColor = Color.FromArgb(56, 56, 56);
+            textBox7.ForeColor = Color.FromArgb(230, 230, 230);
             textBox7.Location = new Point(114, 61);
             textBox7.Margin = new Padding(4, 3, 4, 3);
             textBox7.Multiline = true;
+            textBox7.BorderStyle = BorderStyle.FixedSingle;
             textBox7.Name = "textBox7";
             textBox7.Size = new Size(445, 87);
             textBox7.TabIndex = 8;
@@ -78,7 +78,7 @@
             // darkLabel34
             // 
             darkLabel34.AutoSize = true;
-            darkLabel34.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel34.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel34.Location = new Point(15, 34);
             darkLabel34.Margin = new Padding(4, 0, 4, 0);
             darkLabel34.Name = "darkLabel34";
@@ -88,10 +88,11 @@
             // 
             // textBox6
             // 
-            textBox6.BackColor = Color.FromArgb(60, 63, 65);
-            textBox6.ForeColor = SystemColors.Control;
+            textBox6.BackColor = Color.FromArgb(56, 56, 56);
+            textBox6.ForeColor = Color.FromArgb(230, 230, 230);
             textBox6.Location = new Point(114, 31);
             textBox6.Margin = new Padding(4, 3, 4, 3);
+            textBox6.BorderStyle = BorderStyle.FixedSingle;
             textBox6.Name = "textBox6";
             textBox6.Size = new Size(445, 23);
             textBox6.TabIndex = 7;
@@ -101,9 +102,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox12);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionBookRuleControl";
             Size = new Size(567, 159);
             groupBox12.ResumeLayout(false);
@@ -113,7 +114,7 @@
 
         #endregion
 
-        private GroupBox groupBox12;
+        private Day2eEditor.DarkGroupBox groupBox12;
         private Label darkLabel35;
         private TextBox textBox7;
         private Label darkLabel34;

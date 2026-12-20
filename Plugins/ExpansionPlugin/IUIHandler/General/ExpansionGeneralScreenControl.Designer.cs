@@ -28,13 +28,13 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox36 = new GroupBox();
-            UseExpansionMainMenuIntroSceneCB = new CheckBox();
-            UseExpansionMainMenuIconsCB = new CheckBox();
-            UseExpansionMainMenuLogoCB = new CheckBox();
-            UseNewsFeedInGameMenuCB = new CheckBox();
-            UseDeathScreenCB = new CheckBox();
-            UseDeathScreenStatisticsCB = new CheckBox();
+            groupBox36 = new Day2eEditor.DarkGroupBox();
+            UseExpansionMainMenuIntroSceneCB = new Day2eEditor.DarkCheckBox();
+            UseExpansionMainMenuIconsCB = new Day2eEditor.DarkCheckBox();
+            UseExpansionMainMenuLogoCB = new Day2eEditor.DarkCheckBox();
+            UseNewsFeedInGameMenuCB = new Day2eEditor.DarkCheckBox();
+            UseDeathScreenCB = new Day2eEditor.DarkCheckBox();
+            UseDeathScreenStatisticsCB = new Day2eEditor.DarkCheckBox();
             InGameMenuLogoPathTB = new TextBox();
             darkLabel245 = new Label();
             groupBox36.SuspendLayout();
@@ -50,7 +50,6 @@
             groupBox36.Controls.Add(UseNewsFeedInGameMenuCB);
             groupBox36.Controls.Add(UseDeathScreenCB);
             groupBox36.Controls.Add(UseDeathScreenStatisticsCB);
-            groupBox36.ForeColor = SystemColors.Control;
             groupBox36.Location = new Point(0, 0);
             groupBox36.Margin = new Padding(4, 3, 4, 3);
             groupBox36.Name = "groupBox36";
@@ -69,7 +68,6 @@
             UseExpansionMainMenuIntroSceneCB.Size = new Size(228, 19);
             UseExpansionMainMenuIntroSceneCB.TabIndex = 4;
             UseExpansionMainMenuIntroSceneCB.Text = "Use Expansion Main Menu Intro Scene";
-            UseExpansionMainMenuIntroSceneCB.UseVisualStyleBackColor = true;
             UseExpansionMainMenuIntroSceneCB.CheckedChanged += UseExpansionMainMenuIntroSceneCB_CheckedChanged;
             // 
             // UseExpansionMainMenuIconsCB
@@ -81,7 +79,6 @@
             UseExpansionMainMenuIconsCB.Size = new Size(197, 19);
             UseExpansionMainMenuIconsCB.TabIndex = 3;
             UseExpansionMainMenuIconsCB.Text = "Use Expansion Main Menu Icons";
-            UseExpansionMainMenuIconsCB.UseVisualStyleBackColor = true;
             UseExpansionMainMenuIconsCB.CheckedChanged += UseExpansionMainMenuIconsCB_CheckedChanged;
             // 
             // UseExpansionMainMenuLogoCB
@@ -93,7 +90,6 @@
             UseExpansionMainMenuLogoCB.Size = new Size(196, 19);
             UseExpansionMainMenuLogoCB.TabIndex = 2;
             UseExpansionMainMenuLogoCB.Text = "Use Expansion Main Menu Logo";
-            UseExpansionMainMenuLogoCB.UseVisualStyleBackColor = true;
             UseExpansionMainMenuLogoCB.CheckedChanged += UseExpansionMainMenuLogoCB_CheckedChanged;
             // 
             // UseNewsFeedInGameMenuCB
@@ -105,7 +101,6 @@
             UseNewsFeedInGameMenuCB.Size = new Size(186, 19);
             UseNewsFeedInGameMenuCB.TabIndex = 5;
             UseNewsFeedInGameMenuCB.Text = "Use News Feed In Game Menu";
-            UseNewsFeedInGameMenuCB.UseVisualStyleBackColor = true;
             UseNewsFeedInGameMenuCB.CheckedChanged += UseNewsFeedInGameMenuCB_CheckedChanged;
             // 
             // UseDeathScreenCB
@@ -117,7 +112,6 @@
             UseDeathScreenCB.Size = new Size(117, 19);
             UseDeathScreenCB.TabIndex = 0;
             UseDeathScreenCB.Text = "Use Death Screen";
-            UseDeathScreenCB.UseVisualStyleBackColor = true;
             UseDeathScreenCB.CheckedChanged += UseDeathScreenCB_CheckedChanged;
             // 
             // UseDeathScreenStatisticsCB
@@ -129,15 +123,15 @@
             UseDeathScreenStatisticsCB.Size = new Size(166, 19);
             UseDeathScreenStatisticsCB.TabIndex = 1;
             UseDeathScreenStatisticsCB.Text = "Use Death Screen Statistics";
-            UseDeathScreenStatisticsCB.UseVisualStyleBackColor = true;
             UseDeathScreenStatisticsCB.CheckedChanged += UseDeathScreenStatisticsCB_CheckedChanged;
             // 
             // InGameMenuLogoPathTB
             // 
-            InGameMenuLogoPathTB.BackColor = Color.FromArgb(60, 63, 65);
-            InGameMenuLogoPathTB.ForeColor = SystemColors.Control;
+            InGameMenuLogoPathTB.BackColor = Color.FromArgb(56, 56, 56);
+            InGameMenuLogoPathTB.ForeColor = Color.FromArgb(230, 230, 230);
             InGameMenuLogoPathTB.Location = new Point(25, 202);
             InGameMenuLogoPathTB.Margin = new Padding(4, 3, 4, 3);
+            InGameMenuLogoPathTB.BorderStyle = BorderStyle.FixedSingle;
             InGameMenuLogoPathTB.Name = "InGameMenuLogoPathTB";
             InGameMenuLogoPathTB.Size = new Size(464, 23);
             InGameMenuLogoPathTB.TabIndex = 7;
@@ -146,7 +140,7 @@
             // darkLabel245
             // 
             darkLabel245.AutoSize = true;
-            darkLabel245.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel245.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel245.Location = new Point(25, 184);
             darkLabel245.Margin = new Padding(4, 0, 4, 0);
             darkLabel245.Name = "darkLabel245";
@@ -158,9 +152,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox36);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionGeneralScreenControl";
             Size = new Size(513, 241);
             groupBox36.ResumeLayout(false);
@@ -170,13 +164,13 @@
 
         #endregion
 
-        private GroupBox groupBox36;
-        private CheckBox UseExpansionMainMenuIntroSceneCB;
-        private CheckBox UseExpansionMainMenuIconsCB;
-        private CheckBox UseExpansionMainMenuLogoCB;
-        private CheckBox UseNewsFeedInGameMenuCB;
-        private CheckBox UseDeathScreenCB;
-        private CheckBox UseDeathScreenStatisticsCB;
+        private Day2eEditor.DarkGroupBox groupBox36;
+        private Day2eEditor.DarkCheckBox UseExpansionMainMenuIntroSceneCB;
+        private Day2eEditor.DarkCheckBox UseExpansionMainMenuIconsCB;
+        private Day2eEditor.DarkCheckBox UseExpansionMainMenuLogoCB;
+        private Day2eEditor.DarkCheckBox UseNewsFeedInGameMenuCB;
+        private Day2eEditor.DarkCheckBox UseDeathScreenCB;
+        private Day2eEditor.DarkCheckBox UseDeathScreenStatisticsCB;
         private TextBox InGameMenuLogoPathTB;
         private Label darkLabel245;
     }

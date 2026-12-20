@@ -28,11 +28,11 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox30 = new GroupBox();
+            groupBox30 = new Day2eEditor.DarkGroupBox();
             pictureBox1 = new PictureBox();
             label1 = new Label();
             LinkIconColour = new PictureBox();
-            comboBox5 = new ComboBox();
+            comboBox5 = new Day2eEditor.DarkComboBox();
             darkLabel86 = new Label();
             darkLabel85 = new Label();
             darkLabel84 = new Label();
@@ -57,7 +57,6 @@
             groupBox30.Controls.Add(darkLabel83);
             groupBox30.Controls.Add(textBox12);
             groupBox30.Dock = DockStyle.Fill;
-            groupBox30.ForeColor = SystemColors.Control;
             groupBox30.Location = new Point(0, 0);
             groupBox30.Margin = new Padding(4, 3, 4, 3);
             groupBox30.Name = "groupBox30";
@@ -69,7 +68,6 @@
             // 
             // pictureBox1
             // 
-            pictureBox1.BackColor = Color.FromArgb(60, 63, 65);
             pictureBox1.Location = new Point(117, 146);
             pictureBox1.Name = "pictureBox1";
             pictureBox1.Size = new Size(128, 128);
@@ -79,7 +77,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.ForeColor = Color.FromArgb(220, 220, 220);
+            label1.ForeColor = Color.FromArgb(230, 230, 230);
             label1.Location = new Point(18, 146);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
@@ -99,8 +97,8 @@
             // 
             // comboBox5
             // 
-            comboBox5.BackColor = Color.FromArgb(60, 63, 65);
-            comboBox5.ForeColor = SystemColors.Control;
+            comboBox5.BackColor = Color.FromArgb(56, 56, 56);
+            comboBox5.ForeColor = Color.FromArgb(230, 230, 230);
             comboBox5.FormattingEnabled = true;
             comboBox5.Location = new Point(117, 82);
             comboBox5.Margin = new Padding(4, 3, 4, 3);
@@ -112,7 +110,7 @@
             // darkLabel86
             // 
             darkLabel86.AutoSize = true;
-            darkLabel86.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel86.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel86.Location = new Point(18, 115);
             darkLabel86.Margin = new Padding(4, 0, 4, 0);
             darkLabel86.Name = "darkLabel86";
@@ -123,7 +121,7 @@
             // darkLabel85
             // 
             darkLabel85.AutoSize = true;
-            darkLabel85.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel85.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel85.Location = new Point(18, 85);
             darkLabel85.Margin = new Padding(4, 0, 4, 0);
             darkLabel85.Name = "darkLabel85";
@@ -134,7 +132,7 @@
             // darkLabel84
             // 
             darkLabel84.AutoSize = true;
-            darkLabel84.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel84.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel84.Location = new Point(18, 55);
             darkLabel84.Margin = new Padding(4, 0, 4, 0);
             darkLabel84.Name = "darkLabel84";
@@ -144,10 +142,11 @@
             // 
             // textBox13
             // 
-            textBox13.BackColor = Color.FromArgb(60, 63, 65);
-            textBox13.ForeColor = SystemColors.Control;
+            textBox13.BackColor = Color.FromArgb(56, 56, 56);
+            textBox13.ForeColor = Color.FromArgb(230, 230, 230);
             textBox13.Location = new Point(117, 52);
             textBox13.Margin = new Padding(4, 3, 4, 3);
+            textBox13.BorderStyle = BorderStyle.FixedSingle;
             textBox13.Name = "textBox13";
             textBox13.Size = new Size(427, 23);
             textBox13.TabIndex = 4;
@@ -156,7 +155,7 @@
             // darkLabel83
             // 
             darkLabel83.AutoSize = true;
-            darkLabel83.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel83.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel83.Location = new Point(18, 25);
             darkLabel83.Margin = new Padding(4, 0, 4, 0);
             darkLabel83.Name = "darkLabel83";
@@ -166,10 +165,11 @@
             // 
             // textBox12
             // 
-            textBox12.BackColor = Color.FromArgb(60, 63, 65);
-            textBox12.ForeColor = SystemColors.Control;
+            textBox12.BackColor = Color.FromArgb(56, 56, 56);
+            textBox12.ForeColor = Color.FromArgb(230, 230, 230);
             textBox12.Location = new Point(117, 22);
             textBox12.Margin = new Padding(4, 3, 4, 3);
+            textBox12.BorderStyle = BorderStyle.FixedSingle;
             textBox12.Name = "textBox12";
             textBox12.Size = new Size(427, 23);
             textBox12.TabIndex = 3;
@@ -179,9 +179,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox30);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionBookLinksControl";
             Size = new Size(567, 297);
             groupBox30.ResumeLayout(false);
@@ -193,8 +193,8 @@
 
         #endregion
 
-        private GroupBox groupBox30;
-        private ComboBox comboBox5;
+        private Day2eEditor.DarkGroupBox groupBox30;
+        private Day2eEditor.DarkComboBox comboBox5;
         private Label darkLabel86;
         private Label darkLabel85;
         private Label darkLabel84;

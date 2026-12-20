@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
             label1 = new Label();
             textBox1 = new TextBox();
             button1 = new Button();
@@ -40,7 +40,6 @@
             groupBox1.Controls.Add(button1);
             groupBox1.Controls.Add(label1);
             groupBox1.Controls.Add(textBox1);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
@@ -62,10 +61,11 @@
             // 
             // textBox1
             // 
-            textBox1.BackColor = Color.FromArgb(60, 63, 65);
-            textBox1.ForeColor = SystemColors.Control;
+            textBox1.BackColor = Color.FromArgb(56, 56, 56);
+            textBox1.ForeColor = Color.FromArgb(230, 230, 230);
             textBox1.Location = new Point(9, 43);
             textBox1.Margin = new Padding(4, 3, 4, 3);
+            textBox1.BorderStyle = BorderStyle.FixedSingle;
             textBox1.Name = "textBox1";
             textBox1.Size = new Size(296, 23);
             textBox1.TabIndex = 1;
@@ -73,22 +73,25 @@
             // button1
             // 
             button1.FlatStyle = FlatStyle.Flat;
-            button1.ForeColor = SystemColors.Control;
+            button1.ForeColor = Color.FromArgb(230, 230, 230);
             button1.Location = new Point(9, 72);
+            button1.BackColor = Color.FromArgb(56, 56, 56);
+            button1.FlatAppearance.BorderSize = 0;
+            button1.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
             button1.Name = "button1";
             button1.Size = new Size(296, 23);
             button1.TabIndex = 2;
             button1.Text = "Set Name";
-            button1.UseVisualStyleBackColor = true;
+            button1.UseVisualStyleBackColor = false;
             button1.Click += button1_Click;
             // 
             // eventspawngroupnameControl
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "eventspawngroupnameControl";
             Size = new Size(322, 121);
             groupBox1.ResumeLayout(false);
@@ -98,7 +101,7 @@
 
         #endregion
 
-        private GroupBox groupBox1;
+        private Day2eEditor.DarkGroupBox groupBox1;
         private Label label1;
         private TextBox textBox1;
         private Button button1;

@@ -28,18 +28,18 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox11 = new GroupBox();
-            EnableCraftingRecipesTabCB = new CheckBox();
-            ShowPlayerFactionCB = new CheckBox();
-            ShowHaBStatsCB = new CheckBox();
-            DisplayServerSettingsInServerInfoTabCB = new CheckBox();
-            EnableBookMenuCB = new CheckBox();
-            CreateBookmarksCB = new CheckBox();
-            EnableTerritoryTabCB = new CheckBox();
-            EnableServerRulesTabCB = new CheckBox();
-            EnableServerInfoTabCB = new CheckBox();
-            EnablePartyTabCB = new CheckBox();
-            EnableStatusTabCB = new CheckBox();
+            groupBox11 = new Day2eEditor.DarkGroupBox();
+            EnableCraftingRecipesTabCB = new Day2eEditor.DarkCheckBox();
+            ShowPlayerFactionCB = new Day2eEditor.DarkCheckBox();
+            ShowHaBStatsCB = new Day2eEditor.DarkCheckBox();
+            DisplayServerSettingsInServerInfoTabCB = new Day2eEditor.DarkCheckBox();
+            EnableBookMenuCB = new Day2eEditor.DarkCheckBox();
+            CreateBookmarksCB = new Day2eEditor.DarkCheckBox();
+            EnableTerritoryTabCB = new Day2eEditor.DarkCheckBox();
+            EnableServerRulesTabCB = new Day2eEditor.DarkCheckBox();
+            EnableServerInfoTabCB = new Day2eEditor.DarkCheckBox();
+            EnablePartyTabCB = new Day2eEditor.DarkCheckBox();
+            EnableStatusTabCB = new Day2eEditor.DarkCheckBox();
             groupBox11.SuspendLayout();
             SuspendLayout();
             // 
@@ -56,7 +56,6 @@
             groupBox11.Controls.Add(EnableServerInfoTabCB);
             groupBox11.Controls.Add(EnablePartyTabCB);
             groupBox11.Controls.Add(EnableStatusTabCB);
-            groupBox11.ForeColor = SystemColors.Control;
             groupBox11.Location = new Point(0, 0);
             groupBox11.Margin = new Padding(4, 3, 4, 3);
             groupBox11.Name = "groupBox11";
@@ -69,7 +68,7 @@
             // EnableCraftingRecipesTabCB
             // 
             EnableCraftingRecipesTabCB.AutoSize = true;
-            EnableCraftingRecipesTabCB.ForeColor = SystemColors.Control;
+            EnableCraftingRecipesTabCB.ForeColor = Color.FromArgb(230, 230, 230);
             EnableCraftingRecipesTabCB.Location = new Point(374, 27);
             EnableCraftingRecipesTabCB.Margin = new Padding(4, 3, 4, 3);
             EnableCraftingRecipesTabCB.Name = "EnableCraftingRecipesTabCB";
@@ -77,13 +76,12 @@
             EnableCraftingRecipesTabCB.TabIndex = 10;
             EnableCraftingRecipesTabCB.Text = "Enable Crafting Recipes Tab";
             EnableCraftingRecipesTabCB.TextAlign = ContentAlignment.MiddleRight;
-            EnableCraftingRecipesTabCB.UseVisualStyleBackColor = true;
             EnableCraftingRecipesTabCB.CheckedChanged += EnableCraftingRecipesTabCB_CheckedChanged;
             // 
             // ShowPlayerFactionCB
             // 
             ShowPlayerFactionCB.AutoSize = true;
-            ShowPlayerFactionCB.ForeColor = SystemColors.Control;
+            ShowPlayerFactionCB.ForeColor = Color.FromArgb(230, 230, 230);
             ShowPlayerFactionCB.Location = new Point(225, 128);
             ShowPlayerFactionCB.Margin = new Padding(4, 3, 4, 3);
             ShowPlayerFactionCB.Name = "ShowPlayerFactionCB";
@@ -91,13 +89,12 @@
             ShowPlayerFactionCB.TabIndex = 9;
             ShowPlayerFactionCB.Text = "Show Player Faction";
             ShowPlayerFactionCB.TextAlign = ContentAlignment.MiddleCenter;
-            ShowPlayerFactionCB.UseVisualStyleBackColor = true;
             ShowPlayerFactionCB.CheckedChanged += ShowPlayerFactionCB_CheckedChanged;
             // 
             // ShowHaBStatsCB
             // 
             ShowHaBStatsCB.AutoSize = true;
-            ShowHaBStatsCB.ForeColor = SystemColors.Control;
+            ShowHaBStatsCB.ForeColor = Color.FromArgb(230, 230, 230);
             ShowHaBStatsCB.Location = new Point(21, 128);
             ShowHaBStatsCB.Margin = new Padding(4, 3, 4, 3);
             ShowHaBStatsCB.Name = "ShowHaBStatsCB";
@@ -105,13 +102,12 @@
             ShowHaBStatsCB.TabIndex = 4;
             ShowHaBStatsCB.Text = "Show Ha B Stats";
             ShowHaBStatsCB.TextAlign = ContentAlignment.MiddleRight;
-            ShowHaBStatsCB.UseVisualStyleBackColor = true;
             ShowHaBStatsCB.CheckedChanged += ShowHaBStatsCB_CheckedChanged;
             // 
             // DisplayServerSettingsInServerInfoTabCB
             // 
             DisplayServerSettingsInServerInfoTabCB.AutoSize = true;
-            DisplayServerSettingsInServerInfoTabCB.ForeColor = SystemColors.Control;
+            DisplayServerSettingsInServerInfoTabCB.ForeColor = Color.FromArgb(230, 230, 230);
             DisplayServerSettingsInServerInfoTabCB.Location = new Point(225, 104);
             DisplayServerSettingsInServerInfoTabCB.Margin = new Padding(4, 3, 4, 3);
             DisplayServerSettingsInServerInfoTabCB.Name = "DisplayServerSettingsInServerInfoTabCB";
@@ -119,13 +115,12 @@
             DisplayServerSettingsInServerInfoTabCB.TabIndex = 8;
             DisplayServerSettingsInServerInfoTabCB.Text = "Display Server Settings In Server Info Tab";
             DisplayServerSettingsInServerInfoTabCB.TextAlign = ContentAlignment.MiddleCenter;
-            DisplayServerSettingsInServerInfoTabCB.UseVisualStyleBackColor = true;
             DisplayServerSettingsInServerInfoTabCB.CheckedChanged += DisplayServerSettingsInServerInfoTabCB_CheckedChanged;
             // 
             // EnableBookMenuCB
             // 
             EnableBookMenuCB.AutoSize = true;
-            EnableBookMenuCB.ForeColor = SystemColors.Control;
+            EnableBookMenuCB.ForeColor = Color.FromArgb(230, 230, 230);
             EnableBookMenuCB.Location = new Point(225, 53);
             EnableBookMenuCB.Margin = new Padding(4, 3, 4, 3);
             EnableBookMenuCB.Name = "EnableBookMenuCB";
@@ -133,13 +128,12 @@
             EnableBookMenuCB.TabIndex = 6;
             EnableBookMenuCB.Text = "Enable Book Menu";
             EnableBookMenuCB.TextAlign = ContentAlignment.MiddleRight;
-            EnableBookMenuCB.UseVisualStyleBackColor = true;
             EnableBookMenuCB.CheckedChanged += EnableBookMenuCB_CheckedChanged;
             // 
             // CreateBookmarksCB
             // 
             CreateBookmarksCB.AutoSize = true;
-            CreateBookmarksCB.ForeColor = SystemColors.Control;
+            CreateBookmarksCB.ForeColor = Color.FromArgb(230, 230, 230);
             CreateBookmarksCB.Location = new Point(225, 80);
             CreateBookmarksCB.Margin = new Padding(4, 3, 4, 3);
             CreateBookmarksCB.Name = "CreateBookmarksCB";
@@ -147,13 +141,12 @@
             CreateBookmarksCB.TabIndex = 7;
             CreateBookmarksCB.Text = "Create Bookmarks";
             CreateBookmarksCB.TextAlign = ContentAlignment.MiddleRight;
-            CreateBookmarksCB.UseVisualStyleBackColor = true;
             CreateBookmarksCB.CheckedChanged += CreateBookmarksCB_CheckedChanged;
             // 
             // EnableTerritoryTabCB
             // 
             EnableTerritoryTabCB.AutoSize = true;
-            EnableTerritoryTabCB.ForeColor = SystemColors.Control;
+            EnableTerritoryTabCB.ForeColor = Color.FromArgb(230, 230, 230);
             EnableTerritoryTabCB.Location = new Point(225, 27);
             EnableTerritoryTabCB.Margin = new Padding(4, 3, 4, 3);
             EnableTerritoryTabCB.Name = "EnableTerritoryTabCB";
@@ -161,13 +154,12 @@
             EnableTerritoryTabCB.TabIndex = 5;
             EnableTerritoryTabCB.Text = "Enable Territory Tab";
             EnableTerritoryTabCB.TextAlign = ContentAlignment.MiddleRight;
-            EnableTerritoryTabCB.UseVisualStyleBackColor = true;
             EnableTerritoryTabCB.CheckedChanged += EnableTerritoryTabCB_CheckedChanged;
             // 
             // EnableServerRulesTabCB
             // 
             EnableServerRulesTabCB.AutoSize = true;
-            EnableServerRulesTabCB.ForeColor = SystemColors.Control;
+            EnableServerRulesTabCB.ForeColor = Color.FromArgb(230, 230, 230);
             EnableServerRulesTabCB.Location = new Point(21, 104);
             EnableServerRulesTabCB.Margin = new Padding(4, 3, 4, 3);
             EnableServerRulesTabCB.Name = "EnableServerRulesTabCB";
@@ -175,13 +167,12 @@
             EnableServerRulesTabCB.TabIndex = 3;
             EnableServerRulesTabCB.Text = "Enable Server Rules Tab";
             EnableServerRulesTabCB.TextAlign = ContentAlignment.MiddleRight;
-            EnableServerRulesTabCB.UseVisualStyleBackColor = true;
             EnableServerRulesTabCB.CheckedChanged += EnableServerRulesTabCB_CheckedChanged;
             // 
             // EnableServerInfoTabCB
             // 
             EnableServerInfoTabCB.AutoSize = true;
-            EnableServerInfoTabCB.ForeColor = SystemColors.Control;
+            EnableServerInfoTabCB.ForeColor = Color.FromArgb(230, 230, 230);
             EnableServerInfoTabCB.Location = new Point(21, 80);
             EnableServerInfoTabCB.Margin = new Padding(4, 3, 4, 3);
             EnableServerInfoTabCB.Name = "EnableServerInfoTabCB";
@@ -189,13 +180,12 @@
             EnableServerInfoTabCB.TabIndex = 2;
             EnableServerInfoTabCB.Text = "Enable Server Info Tab";
             EnableServerInfoTabCB.TextAlign = ContentAlignment.MiddleRight;
-            EnableServerInfoTabCB.UseVisualStyleBackColor = true;
             EnableServerInfoTabCB.CheckedChanged += EnableServerInfoTabCB_CheckedChanged;
             // 
             // EnablePartyTabCB
             // 
             EnablePartyTabCB.AutoSize = true;
-            EnablePartyTabCB.ForeColor = SystemColors.Control;
+            EnablePartyTabCB.ForeColor = Color.FromArgb(230, 230, 230);
             EnablePartyTabCB.Location = new Point(21, 53);
             EnablePartyTabCB.Margin = new Padding(4, 3, 4, 3);
             EnablePartyTabCB.Name = "EnablePartyTabCB";
@@ -203,13 +193,12 @@
             EnablePartyTabCB.TabIndex = 1;
             EnablePartyTabCB.Text = "Enable Party Tab";
             EnablePartyTabCB.TextAlign = ContentAlignment.MiddleRight;
-            EnablePartyTabCB.UseVisualStyleBackColor = true;
             EnablePartyTabCB.CheckedChanged += EnablePartyTabCB_CheckedChanged;
             // 
             // EnableStatusTabCB
             // 
             EnableStatusTabCB.AutoSize = true;
-            EnableStatusTabCB.ForeColor = SystemColors.Control;
+            EnableStatusTabCB.ForeColor = Color.FromArgb(230, 230, 230);
             EnableStatusTabCB.Location = new Point(21, 27);
             EnableStatusTabCB.Margin = new Padding(4, 3, 4, 3);
             EnableStatusTabCB.Name = "EnableStatusTabCB";
@@ -217,16 +206,15 @@
             EnableStatusTabCB.TabIndex = 0;
             EnableStatusTabCB.Text = "Enable Status Tab";
             EnableStatusTabCB.TextAlign = ContentAlignment.MiddleRight;
-            EnableStatusTabCB.UseVisualStyleBackColor = true;
             EnableStatusTabCB.CheckedChanged += EnableStatusTabCB_CheckedChanged;
             // 
             // ExpansionBookGeneralControl
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox11);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionBookGeneralControl";
             Size = new Size(567, 155);
             groupBox11.ResumeLayout(false);
@@ -236,17 +224,17 @@
 
         #endregion
 
-        private GroupBox groupBox11;
-        private CheckBox EnableCraftingRecipesTabCB;
-        private CheckBox ShowPlayerFactionCB;
-        private CheckBox ShowHaBStatsCB;
-        private CheckBox DisplayServerSettingsInServerInfoTabCB;
-        private CheckBox EnableBookMenuCB;
-        private CheckBox CreateBookmarksCB;
-        private CheckBox EnableTerritoryTabCB;
-        private CheckBox EnableServerRulesTabCB;
-        private CheckBox EnableServerInfoTabCB;
-        private CheckBox EnablePartyTabCB;
-        private CheckBox EnableStatusTabCB;
+        private Day2eEditor.DarkGroupBox groupBox11;
+        private Day2eEditor.DarkCheckBox EnableCraftingRecipesTabCB;
+        private Day2eEditor.DarkCheckBox ShowPlayerFactionCB;
+        private Day2eEditor.DarkCheckBox ShowHaBStatsCB;
+        private Day2eEditor.DarkCheckBox DisplayServerSettingsInServerInfoTabCB;
+        private Day2eEditor.DarkCheckBox EnableBookMenuCB;
+        private Day2eEditor.DarkCheckBox CreateBookmarksCB;
+        private Day2eEditor.DarkCheckBox EnableTerritoryTabCB;
+        private Day2eEditor.DarkCheckBox EnableServerRulesTabCB;
+        private Day2eEditor.DarkCheckBox EnableServerInfoTabCB;
+        private Day2eEditor.DarkCheckBox EnablePartyTabCB;
+        private Day2eEditor.DarkCheckBox EnableStatusTabCB;
     }
 }

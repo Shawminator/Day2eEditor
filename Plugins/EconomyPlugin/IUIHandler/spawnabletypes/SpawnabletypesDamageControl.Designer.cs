@@ -28,11 +28,11 @@
         /// </summary>
         private void InitializeComponent()
         {
-            DamageGB = new GroupBox();
-            DamageMaxNUD = new NumericUpDown();
+            DamageGB = new Day2eEditor.DarkGroupBox();
+            DamageMaxNUD = new Day2eEditor.DarkNumericUpDown();
             label24 = new Label();
             label25 = new Label();
-            DamageMinNUD = new NumericUpDown();
+            DamageMinNUD = new Day2eEditor.DarkNumericUpDown();
             DamageGB.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)DamageMaxNUD).BeginInit();
             ((System.ComponentModel.ISupportInitialize)DamageMinNUD).BeginInit();
@@ -44,7 +44,6 @@
             DamageGB.Controls.Add(label24);
             DamageGB.Controls.Add(label25);
             DamageGB.Controls.Add(DamageMinNUD);
-            DamageGB.ForeColor = SystemColors.ButtonHighlight;
             DamageGB.Location = new Point(4, 3);
             DamageGB.Margin = new Padding(4, 3, 4, 3);
             DamageGB.Name = "DamageGB";
@@ -56,13 +55,14 @@
             // 
             // DamageMaxNUD
             // 
-            DamageMaxNUD.BackColor = Color.FromArgb(60, 63, 65);
+            DamageMaxNUD.BackColor = Color.FromArgb(56, 56, 56);
             DamageMaxNUD.DecimalPlaces = 2;
-            DamageMaxNUD.ForeColor = SystemColors.Control;
+            DamageMaxNUD.ForeColor = Color.FromArgb(230, 230, 230);
             DamageMaxNUD.Increment = new decimal(new int[] { 1, 0, 0, 131072 });
             DamageMaxNUD.Location = new Point(186, 25);
             DamageMaxNUD.Margin = new Padding(4, 3, 4, 3);
             DamageMaxNUD.Maximum = new decimal(new int[] { 1, 0, 0, 0 });
+            DamageMaxNUD.BorderStyle = BorderStyle.FixedSingle;
             DamageMaxNUD.Name = "DamageMaxNUD";
             DamageMaxNUD.Size = new Size(79, 23);
             DamageMaxNUD.TabIndex = 8;
@@ -72,7 +72,7 @@
             // label24
             // 
             label24.AutoSize = true;
-            label24.ForeColor = SystemColors.Control;
+            label24.ForeColor = Color.FromArgb(230, 230, 230);
             label24.Location = new Point(25, 28);
             label24.Margin = new Padding(4, 0, 4, 0);
             label24.Name = "label24";
@@ -83,7 +83,7 @@
             // label25
             // 
             label25.AutoSize = true;
-            label25.ForeColor = SystemColors.Control;
+            label25.ForeColor = Color.FromArgb(230, 230, 230);
             label25.Location = new Point(151, 28);
             label25.Margin = new Padding(4, 0, 4, 0);
             label25.Name = "label25";
@@ -93,13 +93,14 @@
             // 
             // DamageMinNUD
             // 
-            DamageMinNUD.BackColor = Color.FromArgb(60, 63, 65);
+            DamageMinNUD.BackColor = Color.FromArgb(56, 56, 56);
             DamageMinNUD.DecimalPlaces = 2;
-            DamageMinNUD.ForeColor = SystemColors.Control;
+            DamageMinNUD.ForeColor = Color.FromArgb(230, 230, 230);
             DamageMinNUD.Increment = new decimal(new int[] { 1, 0, 0, 131072 });
             DamageMinNUD.Location = new Point(59, 25);
             DamageMinNUD.Margin = new Padding(4, 3, 4, 3);
             DamageMinNUD.Maximum = new decimal(new int[] { 1, 0, 0, 0 });
+            DamageMinNUD.BorderStyle = BorderStyle.FixedSingle;
             DamageMinNUD.Name = "DamageMinNUD";
             DamageMinNUD.Size = new Size(79, 23);
             DamageMinNUD.TabIndex = 6;
@@ -110,9 +111,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(DamageGB);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "SpawnabletypesDamageControl";
             Size = new Size(294, 77);
             DamageGB.ResumeLayout(false);
@@ -124,10 +125,10 @@
 
         #endregion
 
-        private GroupBox DamageGB;
-        private NumericUpDown DamageMaxNUD;
+        private Day2eEditor.DarkGroupBox DamageGB;
+        private Day2eEditor.DarkNumericUpDown DamageMaxNUD;
         private Label label24;
         private Label label25;
-        private NumericUpDown DamageMinNUD;
+        private Day2eEditor.DarkNumericUpDown DamageMinNUD;
     }
 }

@@ -28,14 +28,14 @@
         /// </summary>
         private void InitializeComponent()
         {
-            AttachmentGB = new GroupBox();
-            UseAttachmentchanceCB = new CheckBox();
+            AttachmentGB = new Day2eEditor.DarkGroupBox();
+            UseAttachmentchanceCB = new Day2eEditor.DarkCheckBox();
             AttachemntTB = new TextBox();
-            AttachmentchanceNUD = new NumericUpDown();
-            AttachmentPresetGB = new GroupBox();
-            AttachmentPresetComboBox = new ComboBox();
+            AttachmentchanceNUD = new Day2eEditor.DarkNumericUpDown();
+            AttachmentPresetGB = new Day2eEditor.DarkGroupBox();
+            AttachmentPresetComboBox = new Day2eEditor.DarkComboBox();
             darkButton37 = new Button();
-            isAttchmentIsPresetCB = new CheckBox();
+            isAttchmentIsPresetCB = new Day2eEditor.DarkCheckBox();
             AttachmentGB.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)AttachmentchanceNUD).BeginInit();
             AttachmentPresetGB.SuspendLayout();
@@ -48,7 +48,6 @@
             AttachmentGB.Controls.Add(AttachmentchanceNUD);
             AttachmentGB.Controls.Add(AttachmentPresetGB);
             AttachmentGB.Controls.Add(isAttchmentIsPresetCB);
-            AttachmentGB.ForeColor = SystemColors.ButtonHighlight;
             AttachmentGB.Location = new Point(0, 0);
             AttachmentGB.Margin = new Padding(4, 3, 4, 3);
             AttachmentGB.Name = "AttachmentGB";
@@ -61,22 +60,22 @@
             // UseAttachmentchanceCB
             // 
             UseAttachmentchanceCB.AutoSize = true;
-            UseAttachmentchanceCB.ForeColor = SystemColors.Control;
+            UseAttachmentchanceCB.ForeColor = Color.FromArgb(230, 230, 230);
             UseAttachmentchanceCB.Location = new Point(13, 28);
             UseAttachmentchanceCB.Margin = new Padding(4, 3, 4, 3);
             UseAttachmentchanceCB.Name = "UseAttachmentchanceCB";
             UseAttachmentchanceCB.Size = new Size(86, 19);
             UseAttachmentchanceCB.TabIndex = 74;
             UseAttachmentchanceCB.Text = "Use chance";
-            UseAttachmentchanceCB.UseVisualStyleBackColor = true;
             UseAttachmentchanceCB.CheckedChanged += UseAttachmentchanceCB_CheckedChanged;
             // 
             // AttachemntTB
             // 
-            AttachemntTB.BackColor = Color.FromArgb(60, 63, 65);
-            AttachemntTB.ForeColor = SystemColors.Control;
+            AttachemntTB.BackColor = Color.FromArgb(56, 56, 56);
+            AttachemntTB.ForeColor = Color.FromArgb(230, 230, 230);
             AttachemntTB.Location = new Point(10, 87);
             AttachemntTB.Margin = new Padding(4, 3, 4, 3);
+            AttachemntTB.BorderStyle = BorderStyle.FixedSingle;
             AttachemntTB.Name = "AttachemntTB";
             AttachemntTB.ReadOnly = true;
             AttachemntTB.Size = new Size(254, 23);
@@ -84,13 +83,14 @@
             // 
             // AttachmentchanceNUD
             // 
-            AttachmentchanceNUD.BackColor = Color.FromArgb(60, 63, 65);
+            AttachmentchanceNUD.BackColor = Color.FromArgb(56, 56, 56);
             AttachmentchanceNUD.DecimalPlaces = 2;
-            AttachmentchanceNUD.ForeColor = SystemColors.Control;
+            AttachmentchanceNUD.ForeColor = Color.FromArgb(230, 230, 230);
             AttachmentchanceNUD.Increment = new decimal(new int[] { 1, 0, 0, 131072 });
             AttachmentchanceNUD.Location = new Point(154, 25);
             AttachmentchanceNUD.Margin = new Padding(4, 3, 4, 3);
             AttachmentchanceNUD.Maximum = new decimal(new int[] { 1, 0, 0, 0 });
+            AttachmentchanceNUD.BorderStyle = BorderStyle.FixedSingle;
             AttachmentchanceNUD.Name = "AttachmentchanceNUD";
             AttachmentchanceNUD.Size = new Size(111, 23);
             AttachmentchanceNUD.TabIndex = 64;
@@ -101,7 +101,6 @@
             // 
             AttachmentPresetGB.Controls.Add(AttachmentPresetComboBox);
             AttachmentPresetGB.Controls.Add(darkButton37);
-            AttachmentPresetGB.ForeColor = SystemColors.ButtonHighlight;
             AttachmentPresetGB.Location = new Point(12, 118);
             AttachmentPresetGB.Margin = new Padding(4, 3, 4, 3);
             AttachmentPresetGB.Name = "AttachmentPresetGB";
@@ -113,8 +112,8 @@
             // 
             // AttachmentPresetComboBox
             // 
-            AttachmentPresetComboBox.BackColor = Color.FromArgb(60, 63, 65);
-            AttachmentPresetComboBox.ForeColor = SystemColors.Control;
+            AttachmentPresetComboBox.BackColor = Color.FromArgb(56, 56, 56);
+            AttachmentPresetComboBox.ForeColor = Color.FromArgb(230, 230, 230);
             AttachmentPresetComboBox.FormattingEnabled = true;
             AttachmentPresetComboBox.Location = new Point(12, 29);
             AttachmentPresetComboBox.Margin = new Padding(4, 3, 4, 3);
@@ -127,6 +126,11 @@
             darkButton37.FlatStyle = FlatStyle.Flat;
             darkButton37.Location = new Point(9, 60);
             darkButton37.Margin = new Padding(4, 3, 4, 3);
+            darkButton37.BackColor = Color.FromArgb(56, 56, 56);
+            darkButton37.FlatAppearance.BorderSize = 0;
+            darkButton37.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            darkButton37.ForeColor = Color.FromArgb(230, 230, 230);
+            darkButton37.UseVisualStyleBackColor = false;
             darkButton37.Name = "darkButton37";
             darkButton37.Size = new Size(238, 31);
             darkButton37.TabIndex = 5;
@@ -136,23 +140,22 @@
             // isAttchmentIsPresetCB
             // 
             isAttchmentIsPresetCB.AutoSize = true;
-            isAttchmentIsPresetCB.ForeColor = SystemColors.Control;
+            isAttchmentIsPresetCB.ForeColor = Color.FromArgb(230, 230, 230);
             isAttchmentIsPresetCB.Location = new Point(13, 62);
             isAttchmentIsPresetCB.Margin = new Padding(4, 3, 4, 3);
             isAttchmentIsPresetCB.Name = "isAttchmentIsPresetCB";
             isAttchmentIsPresetCB.Size = new Size(117, 19);
             isAttchmentIsPresetCB.TabIndex = 62;
             isAttchmentIsPresetCB.Text = "Is Random Preset";
-            isAttchmentIsPresetCB.UseVisualStyleBackColor = true;
             isAttchmentIsPresetCB.CheckedChanged += isAttchmentIsPresetCB_CheckedChanged;
             // 
             // SpawnableTypesAttachmentsControl
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(AttachmentGB);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "SpawnableTypesAttachmentsControl";
             Size = new Size(294, 254);
             AttachmentGB.ResumeLayout(false);
@@ -164,13 +167,13 @@
 
         #endregion
 
-        private GroupBox AttachmentGB;
-        private CheckBox UseAttachmentchanceCB;
+        private Day2eEditor.DarkGroupBox AttachmentGB;
+        private Day2eEditor.DarkCheckBox UseAttachmentchanceCB;
         private TextBox AttachemntTB;
-        private NumericUpDown AttachmentchanceNUD;
-        private GroupBox AttachmentPresetGB;
-        private ComboBox AttachmentPresetComboBox;
+        private Day2eEditor.DarkNumericUpDown AttachmentchanceNUD;
+        private Day2eEditor.DarkGroupBox AttachmentPresetGB;
+        private Day2eEditor.DarkComboBox AttachmentPresetComboBox;
         private Button darkButton37;
-        private CheckBox isAttchmentIsPresetCB;
+        private Day2eEditor.DarkCheckBox isAttchmentIsPresetCB;
     }
 }

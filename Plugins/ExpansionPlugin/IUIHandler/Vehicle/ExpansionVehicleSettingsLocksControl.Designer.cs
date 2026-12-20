@@ -28,21 +28,21 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox40 = new GroupBox();
+            groupBox40 = new Day2eEditor.DarkGroupBox();
             label2 = new Label();
             label1 = new Label();
-            CanPickLockCB = new CheckBox();
-            PickLockChancePercentNUD = new NumericUpDown();
+            CanPickLockCB = new Day2eEditor.DarkCheckBox();
+            PickLockChancePercentNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel119 = new Label();
-            PickLockTimeSecondsNUD = new NumericUpDown();
+            PickLockTimeSecondsNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel120 = new Label();
             darkLabel126 = new Label();
-            PickLockToolDamagePercentNUD = new NumericUpDown();
-            ChangeLockToolDamagePercentNUD = new NumericUpDown();
+            PickLockToolDamagePercentNUD = new Day2eEditor.DarkNumericUpDown();
+            ChangeLockToolDamagePercentNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel121 = new Label();
             darkLabel125 = new Label();
-            CanChangeLockCB = new CheckBox();
-            ChangeLockTimeSecondsNUD = new NumericUpDown();
+            CanChangeLockCB = new Day2eEditor.DarkCheckBox();
+            ChangeLockTimeSecondsNUD = new Day2eEditor.DarkNumericUpDown();
             groupBox40.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)PickLockChancePercentNUD).BeginInit();
             ((System.ComponentModel.ISupportInitialize)PickLockTimeSecondsNUD).BeginInit();
@@ -67,7 +67,6 @@
             groupBox40.Controls.Add(darkLabel125);
             groupBox40.Controls.Add(CanChangeLockCB);
             groupBox40.Controls.Add(ChangeLockTimeSecondsNUD);
-            groupBox40.ForeColor = SystemColors.Control;
             groupBox40.Location = new Point(0, 0);
             groupBox40.Margin = new Padding(4, 3, 4, 3);
             groupBox40.Name = "groupBox40";
@@ -80,7 +79,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.ForeColor = Color.FromArgb(220, 220, 220);
+            label2.ForeColor = Color.FromArgb(230, 230, 230);
             label2.Location = new Point(14, 145);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
@@ -91,7 +90,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.ForeColor = Color.FromArgb(220, 220, 220);
+            label1.ForeColor = Color.FromArgb(230, 230, 230);
             label1.Location = new Point(14, 25);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
@@ -102,24 +101,24 @@
             // CanPickLockCB
             // 
             CanPickLockCB.AutoSize = true;
-            CanPickLockCB.ForeColor = SystemColors.Control;
+            CanPickLockCB.ForeColor = Color.FromArgb(230, 230, 230);
             CanPickLockCB.Location = new Point(227, 26);
             CanPickLockCB.Margin = new Padding(4, 3, 4, 3);
             CanPickLockCB.Name = "CanPickLockCB";
             CanPickLockCB.Size = new Size(15, 14);
             CanPickLockCB.TabIndex = 0;
             CanPickLockCB.Tag = "CanPickLock";
-            CanPickLockCB.UseVisualStyleBackColor = true;
             CanPickLockCB.CheckedChanged += CanPickLockCB_CheckedChanged;
             // 
             // PickLockChancePercentNUD
             // 
-            PickLockChancePercentNUD.BackColor = Color.FromArgb(60, 63, 65);
+            PickLockChancePercentNUD.BackColor = Color.FromArgb(56, 56, 56);
             PickLockChancePercentNUD.DecimalPlaces = 1;
-            PickLockChancePercentNUD.ForeColor = SystemColors.Control;
+            PickLockChancePercentNUD.ForeColor = Color.FromArgb(230, 230, 230);
             PickLockChancePercentNUD.Location = new Point(227, 53);
             PickLockChancePercentNUD.Margin = new Padding(4, 3, 4, 3);
             PickLockChancePercentNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            PickLockChancePercentNUD.BorderStyle = BorderStyle.FixedSingle;
             PickLockChancePercentNUD.Name = "PickLockChancePercentNUD";
             PickLockChancePercentNUD.Size = new Size(149, 23);
             PickLockChancePercentNUD.TabIndex = 6;
@@ -130,7 +129,7 @@
             // darkLabel119
             // 
             darkLabel119.AutoSize = true;
-            darkLabel119.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel119.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel119.Location = new Point(14, 55);
             darkLabel119.Margin = new Padding(4, 0, 4, 0);
             darkLabel119.Name = "darkLabel119";
@@ -140,11 +139,12 @@
             // 
             // PickLockTimeSecondsNUD
             // 
-            PickLockTimeSecondsNUD.BackColor = Color.FromArgb(60, 63, 65);
-            PickLockTimeSecondsNUD.ForeColor = SystemColors.Control;
+            PickLockTimeSecondsNUD.BackColor = Color.FromArgb(56, 56, 56);
+            PickLockTimeSecondsNUD.ForeColor = Color.FromArgb(230, 230, 230);
             PickLockTimeSecondsNUD.Location = new Point(227, 83);
             PickLockTimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             PickLockTimeSecondsNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            PickLockTimeSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
             PickLockTimeSecondsNUD.Name = "PickLockTimeSecondsNUD";
             PickLockTimeSecondsNUD.Size = new Size(149, 23);
             PickLockTimeSecondsNUD.TabIndex = 8;
@@ -155,7 +155,7 @@
             // darkLabel120
             // 
             darkLabel120.AutoSize = true;
-            darkLabel120.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel120.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel120.Location = new Point(14, 85);
             darkLabel120.Margin = new Padding(4, 0, 4, 0);
             darkLabel120.Name = "darkLabel120";
@@ -166,7 +166,7 @@
             // darkLabel126
             // 
             darkLabel126.AutoSize = true;
-            darkLabel126.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel126.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel126.Location = new Point(14, 205);
             darkLabel126.Margin = new Padding(4, 0, 4, 0);
             darkLabel126.Name = "darkLabel126";
@@ -176,12 +176,13 @@
             // 
             // PickLockToolDamagePercentNUD
             // 
-            PickLockToolDamagePercentNUD.BackColor = Color.FromArgb(60, 63, 65);
+            PickLockToolDamagePercentNUD.BackColor = Color.FromArgb(56, 56, 56);
             PickLockToolDamagePercentNUD.DecimalPlaces = 1;
-            PickLockToolDamagePercentNUD.ForeColor = SystemColors.Control;
+            PickLockToolDamagePercentNUD.ForeColor = Color.FromArgb(230, 230, 230);
             PickLockToolDamagePercentNUD.Location = new Point(227, 113);
             PickLockToolDamagePercentNUD.Margin = new Padding(4, 3, 4, 3);
             PickLockToolDamagePercentNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            PickLockToolDamagePercentNUD.BorderStyle = BorderStyle.FixedSingle;
             PickLockToolDamagePercentNUD.Name = "PickLockToolDamagePercentNUD";
             PickLockToolDamagePercentNUD.Size = new Size(149, 23);
             PickLockToolDamagePercentNUD.TabIndex = 10;
@@ -191,12 +192,13 @@
             // 
             // ChangeLockToolDamagePercentNUD
             // 
-            ChangeLockToolDamagePercentNUD.BackColor = Color.FromArgb(60, 63, 65);
+            ChangeLockToolDamagePercentNUD.BackColor = Color.FromArgb(56, 56, 56);
             ChangeLockToolDamagePercentNUD.DecimalPlaces = 1;
-            ChangeLockToolDamagePercentNUD.ForeColor = SystemColors.Control;
+            ChangeLockToolDamagePercentNUD.ForeColor = Color.FromArgb(230, 230, 230);
             ChangeLockToolDamagePercentNUD.Location = new Point(227, 203);
             ChangeLockToolDamagePercentNUD.Margin = new Padding(4, 3, 4, 3);
             ChangeLockToolDamagePercentNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            ChangeLockToolDamagePercentNUD.BorderStyle = BorderStyle.FixedSingle;
             ChangeLockToolDamagePercentNUD.Name = "ChangeLockToolDamagePercentNUD";
             ChangeLockToolDamagePercentNUD.Size = new Size(149, 23);
             ChangeLockToolDamagePercentNUD.TabIndex = 19;
@@ -207,7 +209,7 @@
             // darkLabel121
             // 
             darkLabel121.AutoSize = true;
-            darkLabel121.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel121.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel121.Location = new Point(14, 115);
             darkLabel121.Margin = new Padding(4, 0, 4, 0);
             darkLabel121.Name = "darkLabel121";
@@ -218,7 +220,7 @@
             // darkLabel125
             // 
             darkLabel125.AutoSize = true;
-            darkLabel125.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel125.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel125.Location = new Point(14, 175);
             darkLabel125.Margin = new Padding(4, 0, 4, 0);
             darkLabel125.Name = "darkLabel125";
@@ -229,23 +231,23 @@
             // CanChangeLockCB
             // 
             CanChangeLockCB.AutoSize = true;
-            CanChangeLockCB.ForeColor = SystemColors.Control;
+            CanChangeLockCB.ForeColor = Color.FromArgb(230, 230, 230);
             CanChangeLockCB.Location = new Point(227, 146);
             CanChangeLockCB.Margin = new Padding(4, 3, 4, 3);
             CanChangeLockCB.Name = "CanChangeLockCB";
             CanChangeLockCB.Size = new Size(15, 14);
             CanChangeLockCB.TabIndex = 11;
             CanChangeLockCB.Tag = "CanChangeLock";
-            CanChangeLockCB.UseVisualStyleBackColor = true;
             CanChangeLockCB.CheckedChanged += CanChangeLockCB_CheckedChanged;
             // 
             // ChangeLockTimeSecondsNUD
             // 
-            ChangeLockTimeSecondsNUD.BackColor = Color.FromArgb(60, 63, 65);
-            ChangeLockTimeSecondsNUD.ForeColor = SystemColors.Control;
+            ChangeLockTimeSecondsNUD.BackColor = Color.FromArgb(56, 56, 56);
+            ChangeLockTimeSecondsNUD.ForeColor = Color.FromArgb(230, 230, 230);
             ChangeLockTimeSecondsNUD.Location = new Point(227, 173);
             ChangeLockTimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             ChangeLockTimeSecondsNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            ChangeLockTimeSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
             ChangeLockTimeSecondsNUD.Name = "ChangeLockTimeSecondsNUD";
             ChangeLockTimeSecondsNUD.Size = new Size(149, 23);
             ChangeLockTimeSecondsNUD.TabIndex = 17;
@@ -257,9 +259,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox40);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionVehicleSettingsLocksControl";
             Size = new Size(394, 246);
             groupBox40.ResumeLayout(false);
@@ -274,20 +276,20 @@
 
         #endregion
 
-        private GroupBox groupBox40;
+        private Day2eEditor.DarkGroupBox groupBox40;
         private Label label2;
         private Label label1;
-        private CheckBox CanPickLockCB;
-        private NumericUpDown PickLockChancePercentNUD;
+        private Day2eEditor.DarkCheckBox CanPickLockCB;
+        private Day2eEditor.DarkNumericUpDown PickLockChancePercentNUD;
         private Label darkLabel119;
-        private NumericUpDown PickLockTimeSecondsNUD;
+        private Day2eEditor.DarkNumericUpDown PickLockTimeSecondsNUD;
         private Label darkLabel120;
         private Label darkLabel126;
-        private NumericUpDown PickLockToolDamagePercentNUD;
-        private NumericUpDown ChangeLockToolDamagePercentNUD;
+        private Day2eEditor.DarkNumericUpDown PickLockToolDamagePercentNUD;
+        private Day2eEditor.DarkNumericUpDown ChangeLockToolDamagePercentNUD;
         private Label darkLabel121;
         private Label darkLabel125;
-        private CheckBox CanChangeLockCB;
-        private NumericUpDown ChangeLockTimeSecondsNUD;
+        private Day2eEditor.DarkCheckBox CanChangeLockCB;
+        private Day2eEditor.DarkNumericUpDown ChangeLockTimeSecondsNUD;
     }
 }

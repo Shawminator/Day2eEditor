@@ -28,31 +28,31 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox28 = new GroupBox();
+            groupBox28 = new Day2eEditor.DarkGroupBox();
             label4 = new Label();
             label3 = new Label();
             label2 = new Label();
             label1 = new Label();
             darkLabel299 = new Label();
-            MaxCodeLocksOnItemsPerTerritoryTNUD = new NumericUpDown();
+            MaxCodeLocksOnItemsPerTerritoryTNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel298 = new Label();
-            MaxCodeLocksOnBBPerTerritoryTNUD = new NumericUpDown();
-            OnlyInviteGroupMemberTCB = new CheckBox();
+            MaxCodeLocksOnBBPerTerritoryTNUD = new Day2eEditor.DarkNumericUpDown();
+            OnlyInviteGroupMemberTCB = new Day2eEditor.DarkCheckBox();
             darkLabel263 = new Label();
-            TerritoryInviteCooldownNUD = new NumericUpDown();
-            AuthenticateCodeLockIfTerritoryMemberTCB = new CheckBox();
+            TerritoryInviteCooldownNUD = new Day2eEditor.DarkNumericUpDown();
+            AuthenticateCodeLockIfTerritoryMemberTCB = new Day2eEditor.DarkCheckBox();
             darkLabel176 = new Label();
-            TerritoryInviteAcceptRadiusTNUD = new NumericUpDown();
+            TerritoryInviteAcceptRadiusTNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel82 = new Label();
-            TerritorySizeTNUD = new NumericUpDown();
+            TerritorySizeTNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel81 = new Label();
-            MaxTerritoryPerPlayerTNUD = new NumericUpDown();
+            MaxTerritoryPerPlayerTNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel80 = new Label();
-            MaxMembersInTerritoryTNUD = new NumericUpDown();
+            MaxMembersInTerritoryTNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel79 = new Label();
-            TerritoryPerimeterSizeTNUD = new NumericUpDown();
-            EnableTerritoriesTCB = new CheckBox();
-            UseWholeMapForInviteListTCB = new CheckBox();
+            TerritoryPerimeterSizeTNUD = new Day2eEditor.DarkNumericUpDown();
+            EnableTerritoriesTCB = new Day2eEditor.DarkCheckBox();
+            UseWholeMapForInviteListTCB = new Day2eEditor.DarkCheckBox();
             groupBox28.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)MaxCodeLocksOnItemsPerTerritoryTNUD).BeginInit();
             ((System.ComponentModel.ISupportInitialize)MaxCodeLocksOnBBPerTerritoryTNUD).BeginInit();
@@ -90,7 +90,6 @@
             groupBox28.Controls.Add(TerritoryPerimeterSizeTNUD);
             groupBox28.Controls.Add(EnableTerritoriesTCB);
             groupBox28.Controls.Add(UseWholeMapForInviteListTCB);
-            groupBox28.ForeColor = SystemColors.Control;
             groupBox28.Location = new Point(0, 0);
             groupBox28.Margin = new Padding(4, 3, 4, 3);
             groupBox28.Name = "groupBox28";
@@ -103,7 +102,7 @@
             // label4
             // 
             label4.AutoSize = true;
-            label4.ForeColor = SystemColors.Control;
+            label4.ForeColor = Color.FromArgb(230, 230, 230);
             label4.Location = new Point(14, 295);
             label4.Margin = new Padding(4, 0, 4, 0);
             label4.Name = "label4";
@@ -114,7 +113,7 @@
             // label3
             // 
             label3.AutoSize = true;
-            label3.ForeColor = SystemColors.Control;
+            label3.ForeColor = Color.FromArgb(230, 230, 230);
             label3.Location = new Point(14, 235);
             label3.Margin = new Padding(4, 0, 4, 0);
             label3.Name = "label3";
@@ -125,7 +124,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.ForeColor = SystemColors.Control;
+            label2.ForeColor = Color.FromArgb(230, 230, 230);
             label2.Location = new Point(14, 55);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
@@ -136,7 +135,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.ForeColor = SystemColors.Control;
+            label1.ForeColor = Color.FromArgb(230, 230, 230);
             label1.Location = new Point(14, 25);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
@@ -147,7 +146,7 @@
             // darkLabel299
             // 
             darkLabel299.AutoSize = true;
-            darkLabel299.ForeColor = SystemColors.Control;
+            darkLabel299.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel299.Location = new Point(14, 355);
             darkLabel299.Margin = new Padding(4, 0, 4, 0);
             darkLabel299.Name = "darkLabel299";
@@ -157,12 +156,13 @@
             // 
             // MaxCodeLocksOnItemsPerTerritoryTNUD
             // 
-            MaxCodeLocksOnItemsPerTerritoryTNUD.BackColor = Color.FromArgb(60, 63, 65);
-            MaxCodeLocksOnItemsPerTerritoryTNUD.ForeColor = SystemColors.Control;
+            MaxCodeLocksOnItemsPerTerritoryTNUD.BackColor = Color.FromArgb(56, 56, 56);
+            MaxCodeLocksOnItemsPerTerritoryTNUD.ForeColor = Color.FromArgb(230, 230, 230);
             MaxCodeLocksOnItemsPerTerritoryTNUD.Location = new Point(269, 353);
             MaxCodeLocksOnItemsPerTerritoryTNUD.Margin = new Padding(4, 3, 4, 3);
             MaxCodeLocksOnItemsPerTerritoryTNUD.Maximum = new decimal(new int[] { 99999999, 0, 0, 0 });
             MaxCodeLocksOnItemsPerTerritoryTNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
+            MaxCodeLocksOnItemsPerTerritoryTNUD.BorderStyle = BorderStyle.FixedSingle;
             MaxCodeLocksOnItemsPerTerritoryTNUD.Name = "MaxCodeLocksOnItemsPerTerritoryTNUD";
             MaxCodeLocksOnItemsPerTerritoryTNUD.Size = new Size(151, 23);
             MaxCodeLocksOnItemsPerTerritoryTNUD.TabIndex = 45;
@@ -172,7 +172,7 @@
             // darkLabel298
             // 
             darkLabel298.AutoSize = true;
-            darkLabel298.ForeColor = SystemColors.Control;
+            darkLabel298.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel298.Location = new Point(14, 325);
             darkLabel298.Margin = new Padding(4, 0, 4, 0);
             darkLabel298.Name = "darkLabel298";
@@ -182,12 +182,13 @@
             // 
             // MaxCodeLocksOnBBPerTerritoryTNUD
             // 
-            MaxCodeLocksOnBBPerTerritoryTNUD.BackColor = Color.FromArgb(60, 63, 65);
-            MaxCodeLocksOnBBPerTerritoryTNUD.ForeColor = SystemColors.Control;
+            MaxCodeLocksOnBBPerTerritoryTNUD.BackColor = Color.FromArgb(56, 56, 56);
+            MaxCodeLocksOnBBPerTerritoryTNUD.ForeColor = Color.FromArgb(230, 230, 230);
             MaxCodeLocksOnBBPerTerritoryTNUD.Location = new Point(269, 323);
             MaxCodeLocksOnBBPerTerritoryTNUD.Margin = new Padding(4, 3, 4, 3);
             MaxCodeLocksOnBBPerTerritoryTNUD.Maximum = new decimal(new int[] { 1410065407, 2, 0, 0 });
             MaxCodeLocksOnBBPerTerritoryTNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
+            MaxCodeLocksOnBBPerTerritoryTNUD.BorderStyle = BorderStyle.FixedSingle;
             MaxCodeLocksOnBBPerTerritoryTNUD.Name = "MaxCodeLocksOnBBPerTerritoryTNUD";
             MaxCodeLocksOnBBPerTerritoryTNUD.Size = new Size(151, 23);
             MaxCodeLocksOnBBPerTerritoryTNUD.TabIndex = 43;
@@ -197,20 +198,19 @@
             // OnlyInviteGroupMemberTCB
             // 
             OnlyInviteGroupMemberTCB.AutoSize = true;
-            OnlyInviteGroupMemberTCB.ForeColor = SystemColors.Control;
+            OnlyInviteGroupMemberTCB.ForeColor = Color.FromArgb(230, 230, 230);
             OnlyInviteGroupMemberTCB.Location = new Point(269, 294);
             OnlyInviteGroupMemberTCB.Margin = new Padding(4, 3, 4, 3);
             OnlyInviteGroupMemberTCB.Name = "OnlyInviteGroupMemberTCB";
             OnlyInviteGroupMemberTCB.Size = new Size(15, 14);
             OnlyInviteGroupMemberTCB.TabIndex = 1;
             OnlyInviteGroupMemberTCB.TextAlign = ContentAlignment.MiddleRight;
-            OnlyInviteGroupMemberTCB.UseVisualStyleBackColor = true;
             OnlyInviteGroupMemberTCB.CheckedChanged += TerritoriesTCB_CheckedChanged;
             // 
             // darkLabel263
             // 
             darkLabel263.AutoSize = true;
-            darkLabel263.ForeColor = SystemColors.Control;
+            darkLabel263.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel263.Location = new Point(14, 265);
             darkLabel263.Margin = new Padding(4, 0, 4, 0);
             darkLabel263.Name = "darkLabel263";
@@ -220,10 +220,11 @@
             // 
             // TerritoryInviteCooldownNUD
             // 
-            TerritoryInviteCooldownNUD.BackColor = Color.FromArgb(60, 63, 65);
-            TerritoryInviteCooldownNUD.ForeColor = SystemColors.Control;
+            TerritoryInviteCooldownNUD.BackColor = Color.FromArgb(56, 56, 56);
+            TerritoryInviteCooldownNUD.ForeColor = Color.FromArgb(230, 230, 230);
             TerritoryInviteCooldownNUD.Location = new Point(269, 263);
             TerritoryInviteCooldownNUD.Margin = new Padding(4, 3, 4, 3);
+            TerritoryInviteCooldownNUD.BorderStyle = BorderStyle.FixedSingle;
             TerritoryInviteCooldownNUD.Name = "TerritoryInviteCooldownNUD";
             TerritoryInviteCooldownNUD.Size = new Size(151, 23);
             TerritoryInviteCooldownNUD.TabIndex = 9;
@@ -233,20 +234,19 @@
             // AuthenticateCodeLockIfTerritoryMemberTCB
             // 
             AuthenticateCodeLockIfTerritoryMemberTCB.AutoSize = true;
-            AuthenticateCodeLockIfTerritoryMemberTCB.ForeColor = SystemColors.Control;
+            AuthenticateCodeLockIfTerritoryMemberTCB.ForeColor = Color.FromArgb(230, 230, 230);
             AuthenticateCodeLockIfTerritoryMemberTCB.Location = new Point(269, 236);
             AuthenticateCodeLockIfTerritoryMemberTCB.Margin = new Padding(4, 3, 4, 3);
             AuthenticateCodeLockIfTerritoryMemberTCB.Name = "AuthenticateCodeLockIfTerritoryMemberTCB";
             AuthenticateCodeLockIfTerritoryMemberTCB.Size = new Size(15, 14);
             AuthenticateCodeLockIfTerritoryMemberTCB.TabIndex = 8;
             AuthenticateCodeLockIfTerritoryMemberTCB.TextAlign = ContentAlignment.MiddleRight;
-            AuthenticateCodeLockIfTerritoryMemberTCB.UseVisualStyleBackColor = true;
             AuthenticateCodeLockIfTerritoryMemberTCB.CheckedChanged += TerritoriesTCB_CheckedChanged;
             // 
             // darkLabel176
             // 
             darkLabel176.AutoSize = true;
-            darkLabel176.ForeColor = SystemColors.Control;
+            darkLabel176.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel176.Location = new Point(14, 205);
             darkLabel176.Margin = new Padding(4, 0, 4, 0);
             darkLabel176.Name = "darkLabel176";
@@ -256,12 +256,13 @@
             // 
             // TerritoryInviteAcceptRadiusTNUD
             // 
-            TerritoryInviteAcceptRadiusTNUD.BackColor = Color.FromArgb(60, 63, 65);
+            TerritoryInviteAcceptRadiusTNUD.BackColor = Color.FromArgb(56, 56, 56);
             TerritoryInviteAcceptRadiusTNUD.DecimalPlaces = 1;
-            TerritoryInviteAcceptRadiusTNUD.ForeColor = SystemColors.Control;
+            TerritoryInviteAcceptRadiusTNUD.ForeColor = Color.FromArgb(230, 230, 230);
             TerritoryInviteAcceptRadiusTNUD.Location = new Point(269, 203);
             TerritoryInviteAcceptRadiusTNUD.Margin = new Padding(4, 3, 4, 3);
             TerritoryInviteAcceptRadiusTNUD.Maximum = new decimal(new int[] { 1000, 0, 0, 0 });
+            TerritoryInviteAcceptRadiusTNUD.BorderStyle = BorderStyle.FixedSingle;
             TerritoryInviteAcceptRadiusTNUD.Name = "TerritoryInviteAcceptRadiusTNUD";
             TerritoryInviteAcceptRadiusTNUD.Size = new Size(151, 23);
             TerritoryInviteAcceptRadiusTNUD.TabIndex = 7;
@@ -271,7 +272,7 @@
             // darkLabel82
             // 
             darkLabel82.AutoSize = true;
-            darkLabel82.ForeColor = SystemColors.Control;
+            darkLabel82.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel82.Location = new Point(14, 85);
             darkLabel82.Margin = new Padding(4, 0, 4, 0);
             darkLabel82.Name = "darkLabel82";
@@ -281,12 +282,13 @@
             // 
             // TerritorySizeTNUD
             // 
-            TerritorySizeTNUD.BackColor = Color.FromArgb(60, 63, 65);
+            TerritorySizeTNUD.BackColor = Color.FromArgb(56, 56, 56);
             TerritorySizeTNUD.DecimalPlaces = 1;
-            TerritorySizeTNUD.ForeColor = SystemColors.Control;
+            TerritorySizeTNUD.ForeColor = Color.FromArgb(230, 230, 230);
             TerritorySizeTNUD.Location = new Point(269, 83);
             TerritorySizeTNUD.Margin = new Padding(4, 3, 4, 3);
             TerritorySizeTNUD.Maximum = new decimal(new int[] { 1000, 0, 0, 0 });
+            TerritorySizeTNUD.BorderStyle = BorderStyle.FixedSingle;
             TerritorySizeTNUD.Name = "TerritorySizeTNUD";
             TerritorySizeTNUD.Size = new Size(151, 23);
             TerritorySizeTNUD.TabIndex = 3;
@@ -296,7 +298,7 @@
             // darkLabel81
             // 
             darkLabel81.AutoSize = true;
-            darkLabel81.ForeColor = SystemColors.Control;
+            darkLabel81.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel81.Location = new Point(14, 175);
             darkLabel81.Margin = new Padding(4, 0, 4, 0);
             darkLabel81.Name = "darkLabel81";
@@ -306,10 +308,11 @@
             // 
             // MaxTerritoryPerPlayerTNUD
             // 
-            MaxTerritoryPerPlayerTNUD.BackColor = Color.FromArgb(60, 63, 65);
-            MaxTerritoryPerPlayerTNUD.ForeColor = SystemColors.Control;
+            MaxTerritoryPerPlayerTNUD.BackColor = Color.FromArgb(56, 56, 56);
+            MaxTerritoryPerPlayerTNUD.ForeColor = Color.FromArgb(230, 230, 230);
             MaxTerritoryPerPlayerTNUD.Location = new Point(269, 173);
             MaxTerritoryPerPlayerTNUD.Margin = new Padding(4, 3, 4, 3);
+            MaxTerritoryPerPlayerTNUD.BorderStyle = BorderStyle.FixedSingle;
             MaxTerritoryPerPlayerTNUD.Name = "MaxTerritoryPerPlayerTNUD";
             MaxTerritoryPerPlayerTNUD.Size = new Size(151, 23);
             MaxTerritoryPerPlayerTNUD.TabIndex = 6;
@@ -319,7 +322,7 @@
             // darkLabel80
             // 
             darkLabel80.AutoSize = true;
-            darkLabel80.ForeColor = SystemColors.Control;
+            darkLabel80.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel80.Location = new Point(14, 145);
             darkLabel80.Margin = new Padding(4, 0, 4, 0);
             darkLabel80.Name = "darkLabel80";
@@ -329,10 +332,11 @@
             // 
             // MaxMembersInTerritoryTNUD
             // 
-            MaxMembersInTerritoryTNUD.BackColor = Color.FromArgb(60, 63, 65);
-            MaxMembersInTerritoryTNUD.ForeColor = SystemColors.Control;
+            MaxMembersInTerritoryTNUD.BackColor = Color.FromArgb(56, 56, 56);
+            MaxMembersInTerritoryTNUD.ForeColor = Color.FromArgb(230, 230, 230);
             MaxMembersInTerritoryTNUD.Location = new Point(269, 143);
             MaxMembersInTerritoryTNUD.Margin = new Padding(4, 3, 4, 3);
+            MaxMembersInTerritoryTNUD.BorderStyle = BorderStyle.FixedSingle;
             MaxMembersInTerritoryTNUD.Name = "MaxMembersInTerritoryTNUD";
             MaxMembersInTerritoryTNUD.Size = new Size(151, 23);
             MaxMembersInTerritoryTNUD.TabIndex = 5;
@@ -342,7 +346,7 @@
             // darkLabel79
             // 
             darkLabel79.AutoSize = true;
-            darkLabel79.ForeColor = SystemColors.Control;
+            darkLabel79.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel79.Location = new Point(14, 115);
             darkLabel79.Margin = new Padding(4, 0, 4, 0);
             darkLabel79.Name = "darkLabel79";
@@ -352,12 +356,13 @@
             // 
             // TerritoryPerimeterSizeTNUD
             // 
-            TerritoryPerimeterSizeTNUD.BackColor = Color.FromArgb(60, 63, 65);
+            TerritoryPerimeterSizeTNUD.BackColor = Color.FromArgb(56, 56, 56);
             TerritoryPerimeterSizeTNUD.DecimalPlaces = 1;
-            TerritoryPerimeterSizeTNUD.ForeColor = SystemColors.Control;
+            TerritoryPerimeterSizeTNUD.ForeColor = Color.FromArgb(230, 230, 230);
             TerritoryPerimeterSizeTNUD.Location = new Point(269, 113);
             TerritoryPerimeterSizeTNUD.Margin = new Padding(4, 3, 4, 3);
             TerritoryPerimeterSizeTNUD.Maximum = new decimal(new int[] { 1000, 0, 0, 0 });
+            TerritoryPerimeterSizeTNUD.BorderStyle = BorderStyle.FixedSingle;
             TerritoryPerimeterSizeTNUD.Name = "TerritoryPerimeterSizeTNUD";
             TerritoryPerimeterSizeTNUD.Size = new Size(151, 23);
             TerritoryPerimeterSizeTNUD.TabIndex = 4;
@@ -367,36 +372,34 @@
             // EnableTerritoriesTCB
             // 
             EnableTerritoriesTCB.AutoSize = true;
-            EnableTerritoriesTCB.ForeColor = SystemColors.Control;
+            EnableTerritoriesTCB.ForeColor = Color.FromArgb(230, 230, 230);
             EnableTerritoriesTCB.Location = new Point(269, 25);
             EnableTerritoriesTCB.Margin = new Padding(4, 3, 4, 3);
             EnableTerritoriesTCB.Name = "EnableTerritoriesTCB";
             EnableTerritoriesTCB.Size = new Size(15, 14);
             EnableTerritoriesTCB.TabIndex = 0;
             EnableTerritoriesTCB.TextAlign = ContentAlignment.MiddleRight;
-            EnableTerritoriesTCB.UseVisualStyleBackColor = true;
             EnableTerritoriesTCB.CheckedChanged += TerritoriesTCB_CheckedChanged;
             // 
             // UseWholeMapForInviteListTCB
             // 
             UseWholeMapForInviteListTCB.AutoSize = true;
-            UseWholeMapForInviteListTCB.ForeColor = SystemColors.Control;
+            UseWholeMapForInviteListTCB.ForeColor = Color.FromArgb(230, 230, 230);
             UseWholeMapForInviteListTCB.Location = new Point(269, 55);
             UseWholeMapForInviteListTCB.Margin = new Padding(4, 3, 4, 3);
             UseWholeMapForInviteListTCB.Name = "UseWholeMapForInviteListTCB";
             UseWholeMapForInviteListTCB.Size = new Size(15, 14);
             UseWholeMapForInviteListTCB.TabIndex = 2;
             UseWholeMapForInviteListTCB.TextAlign = ContentAlignment.MiddleRight;
-            UseWholeMapForInviteListTCB.UseVisualStyleBackColor = true;
             UseWholeMapForInviteListTCB.CheckedChanged += TerritoriesTCB_CheckedChanged;
             // 
             // ExpansionTerritorySettingsControl
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox28);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionTerritorySettingsControl";
             Size = new Size(436, 397);
             groupBox28.ResumeLayout(false);
@@ -414,28 +417,28 @@
 
         #endregion
 
-        private GroupBox groupBox28;
+        private Day2eEditor.DarkGroupBox groupBox28;
         private Label label1;
         private Label darkLabel299;
-        private NumericUpDown MaxCodeLocksOnItemsPerTerritoryTNUD;
+        private Day2eEditor.DarkNumericUpDown MaxCodeLocksOnItemsPerTerritoryTNUD;
         private Label darkLabel298;
-        private NumericUpDown MaxCodeLocksOnBBPerTerritoryTNUD;
-        private CheckBox OnlyInviteGroupMemberTCB;
+        private Day2eEditor.DarkNumericUpDown MaxCodeLocksOnBBPerTerritoryTNUD;
+        private Day2eEditor.DarkCheckBox OnlyInviteGroupMemberTCB;
         private Label darkLabel263;
-        private NumericUpDown TerritoryInviteCooldownNUD;
-        private CheckBox AuthenticateCodeLockIfTerritoryMemberTCB;
+        private Day2eEditor.DarkNumericUpDown TerritoryInviteCooldownNUD;
+        private Day2eEditor.DarkCheckBox AuthenticateCodeLockIfTerritoryMemberTCB;
         private Label darkLabel176;
-        private NumericUpDown TerritoryInviteAcceptRadiusTNUD;
+        private Day2eEditor.DarkNumericUpDown TerritoryInviteAcceptRadiusTNUD;
         private Label darkLabel82;
-        private NumericUpDown TerritorySizeTNUD;
+        private Day2eEditor.DarkNumericUpDown TerritorySizeTNUD;
         private Label darkLabel81;
-        private NumericUpDown MaxTerritoryPerPlayerTNUD;
+        private Day2eEditor.DarkNumericUpDown MaxTerritoryPerPlayerTNUD;
         private Label darkLabel80;
-        private NumericUpDown MaxMembersInTerritoryTNUD;
+        private Day2eEditor.DarkNumericUpDown MaxMembersInTerritoryTNUD;
         private Label darkLabel79;
-        private NumericUpDown TerritoryPerimeterSizeTNUD;
-        private CheckBox EnableTerritoriesTCB;
-        private CheckBox UseWholeMapForInviteListTCB;
+        private Day2eEditor.DarkNumericUpDown TerritoryPerimeterSizeTNUD;
+        private Day2eEditor.DarkCheckBox EnableTerritoriesTCB;
+        private Day2eEditor.DarkCheckBox UseWholeMapForInviteListTCB;
         private Label label4;
         private Label label3;
         private Label label2;

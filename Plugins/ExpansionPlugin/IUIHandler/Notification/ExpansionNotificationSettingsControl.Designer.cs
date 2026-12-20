@@ -28,54 +28,54 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox27 = new GroupBox();
+            groupBox27 = new Day2eEditor.DarkGroupBox();
             flowLayoutPanel2 = new FlowLayoutPanel();
-            EnableNotificationCB = new CheckBox();
-            ShowPlayerJoinServerCB = new CheckBox();
-            JoinMessageTypeCB = new ComboBox();
-            ShowPlayerLeftServerCB = new CheckBox();
-            LeftMessageTypeCB = new ComboBox();
-            ShowAirdropStartedCB = new CheckBox();
-            ShowAirdropClosingOnCB = new CheckBox();
-            ShowAirdropDroppedCB = new CheckBox();
-            ShowAirdropEndedCB = new CheckBox();
-            ShowPlayerAirdropStartedCB = new CheckBox();
-            ShowPlayerAirdropClosingOnCB = new CheckBox();
-            ShowPlayerAirdropDroppedCB = new CheckBox();
-            ShowTerritoryNotificationsCB = new CheckBox();
-            EnableKillFeedCB = new CheckBox();
-            KillFeedMessageTypeCB = new ComboBox();
-            KillFeedFallCB = new CheckBox();
-            KillFeedCarHitDriverCB = new CheckBox();
-            KillFeedCarHitNoDriverCB = new CheckBox();
-            KillFeedCarCrashCB = new CheckBox();
-            KillFeedCarCrashCrewCB = new CheckBox();
-            KillFeedHeliHitDriverCB = new CheckBox();
-            KillFeedHeliHitNoDriverCB = new CheckBox();
-            KillFeedHeliCrashCB = new CheckBox();
-            KillFeedHeliCrashCrewCB = new CheckBox();
-            KillFeedBoatHitDriverCB = new CheckBox();
-            KillFeedBoatHitNoDriverCB = new CheckBox();
-            KillFeedBoatCrashCB = new CheckBox();
-            KillFeedBoatCrashCrewCB = new CheckBox();
-            KillFeedBarbedWireCB = new CheckBox();
-            KillFeedFireCB = new CheckBox();
-            KillFeedWeaponExplosionCB = new CheckBox();
-            KillFeedDehydrationCB = new CheckBox();
-            KillFeedStarvationCB = new CheckBox();
-            KillFeedBleedingCB = new CheckBox();
-            KillFeedStatusEffectsCB = new CheckBox();
-            KillFeedSuicideCB = new CheckBox();
-            KillFeedWeaponCB = new CheckBox();
-            KillFeedMeleeWeaponCB = new CheckBox();
-            KillFeedBarehandsCB = new CheckBox();
-            KillFeedInfectedCB = new CheckBox();
-            KillFeedAnimalCB = new CheckBox();
-            KillFeedAICB = new CheckBox();
-            KillFeedDrownedCB = new CheckBox();
-            KillFeedKilledUnknownCB = new CheckBox();
-            KillFeedDiedUnknownCB = new CheckBox();
-            EnableKillFeedDiscordMsgCB = new CheckBox();
+            EnableNotificationCB = new Day2eEditor.DarkCheckBox();
+            ShowPlayerJoinServerCB = new Day2eEditor.DarkCheckBox();
+            JoinMessageTypeCB = new Day2eEditor.DarkComboBox();
+            ShowPlayerLeftServerCB = new Day2eEditor.DarkCheckBox();
+            LeftMessageTypeCB = new Day2eEditor.DarkComboBox();
+            ShowAirdropStartedCB = new Day2eEditor.DarkCheckBox();
+            ShowAirdropClosingOnCB = new Day2eEditor.DarkCheckBox();
+            ShowAirdropDroppedCB = new Day2eEditor.DarkCheckBox();
+            ShowAirdropEndedCB = new Day2eEditor.DarkCheckBox();
+            ShowPlayerAirdropStartedCB = new Day2eEditor.DarkCheckBox();
+            ShowPlayerAirdropClosingOnCB = new Day2eEditor.DarkCheckBox();
+            ShowPlayerAirdropDroppedCB = new Day2eEditor.DarkCheckBox();
+            ShowTerritoryNotificationsCB = new Day2eEditor.DarkCheckBox();
+            EnableKillFeedCB = new Day2eEditor.DarkCheckBox();
+            KillFeedMessageTypeCB = new Day2eEditor.DarkComboBox();
+            KillFeedFallCB = new Day2eEditor.DarkCheckBox();
+            KillFeedCarHitDriverCB = new Day2eEditor.DarkCheckBox();
+            KillFeedCarHitNoDriverCB = new Day2eEditor.DarkCheckBox();
+            KillFeedCarCrashCB = new Day2eEditor.DarkCheckBox();
+            KillFeedCarCrashCrewCB = new Day2eEditor.DarkCheckBox();
+            KillFeedHeliHitDriverCB = new Day2eEditor.DarkCheckBox();
+            KillFeedHeliHitNoDriverCB = new Day2eEditor.DarkCheckBox();
+            KillFeedHeliCrashCB = new Day2eEditor.DarkCheckBox();
+            KillFeedHeliCrashCrewCB = new Day2eEditor.DarkCheckBox();
+            KillFeedBoatHitDriverCB = new Day2eEditor.DarkCheckBox();
+            KillFeedBoatHitNoDriverCB = new Day2eEditor.DarkCheckBox();
+            KillFeedBoatCrashCB = new Day2eEditor.DarkCheckBox();
+            KillFeedBoatCrashCrewCB = new Day2eEditor.DarkCheckBox();
+            KillFeedBarbedWireCB = new Day2eEditor.DarkCheckBox();
+            KillFeedFireCB = new Day2eEditor.DarkCheckBox();
+            KillFeedWeaponExplosionCB = new Day2eEditor.DarkCheckBox();
+            KillFeedDehydrationCB = new Day2eEditor.DarkCheckBox();
+            KillFeedStarvationCB = new Day2eEditor.DarkCheckBox();
+            KillFeedBleedingCB = new Day2eEditor.DarkCheckBox();
+            KillFeedStatusEffectsCB = new Day2eEditor.DarkCheckBox();
+            KillFeedSuicideCB = new Day2eEditor.DarkCheckBox();
+            KillFeedWeaponCB = new Day2eEditor.DarkCheckBox();
+            KillFeedMeleeWeaponCB = new Day2eEditor.DarkCheckBox();
+            KillFeedBarehandsCB = new Day2eEditor.DarkCheckBox();
+            KillFeedInfectedCB = new Day2eEditor.DarkCheckBox();
+            KillFeedAnimalCB = new Day2eEditor.DarkCheckBox();
+            KillFeedAICB = new Day2eEditor.DarkCheckBox();
+            KillFeedDrownedCB = new Day2eEditor.DarkCheckBox();
+            KillFeedKilledUnknownCB = new Day2eEditor.DarkCheckBox();
+            KillFeedDiedUnknownCB = new Day2eEditor.DarkCheckBox();
+            EnableKillFeedDiscordMsgCB = new Day2eEditor.DarkCheckBox();
             groupBox27.SuspendLayout();
             flowLayoutPanel2.SuspendLayout();
             SuspendLayout();
@@ -83,7 +83,6 @@
             // groupBox27
             // 
             groupBox27.Controls.Add(flowLayoutPanel2);
-            groupBox27.ForeColor = SystemColors.Control;
             groupBox27.Location = new Point(0, 0);
             groupBox27.Margin = new Padding(4, 3, 4, 3);
             groupBox27.Name = "groupBox27";
@@ -152,7 +151,7 @@
             // EnableNotificationCB
             // 
             EnableNotificationCB.AutoSize = true;
-            EnableNotificationCB.ForeColor = SystemColors.Control;
+            EnableNotificationCB.ForeColor = Color.FromArgb(230, 230, 230);
             EnableNotificationCB.Location = new Point(4, 3);
             EnableNotificationCB.Margin = new Padding(4, 3, 4, 3);
             EnableNotificationCB.Name = "EnableNotificationCB";
@@ -160,13 +159,12 @@
             EnableNotificationCB.TabIndex = 0;
             EnableNotificationCB.Text = "Enable Notification";
             EnableNotificationCB.TextAlign = ContentAlignment.MiddleRight;
-            EnableNotificationCB.UseVisualStyleBackColor = true;
             EnableNotificationCB.CheckedChanged += NotificationCB_CheckedChanged;
             // 
             // ShowPlayerJoinServerCB
             // 
             ShowPlayerJoinServerCB.AutoSize = true;
-            ShowPlayerJoinServerCB.ForeColor = SystemColors.Control;
+            ShowPlayerJoinServerCB.ForeColor = Color.FromArgb(230, 230, 230);
             ShowPlayerJoinServerCB.Location = new Point(4, 28);
             ShowPlayerJoinServerCB.Margin = new Padding(4, 3, 4, 3);
             ShowPlayerJoinServerCB.Name = "ShowPlayerJoinServerCB";
@@ -174,7 +172,6 @@
             ShowPlayerJoinServerCB.TabIndex = 18;
             ShowPlayerJoinServerCB.Text = "Show Player Join Server";
             ShowPlayerJoinServerCB.TextAlign = ContentAlignment.MiddleRight;
-            ShowPlayerJoinServerCB.UseVisualStyleBackColor = true;
             ShowPlayerJoinServerCB.CheckedChanged += NotificationCB_CheckedChanged;
             // 
             // JoinMessageTypeCB
@@ -182,6 +179,8 @@
             JoinMessageTypeCB.FormattingEnabled = true;
             JoinMessageTypeCB.Location = new Point(4, 53);
             JoinMessageTypeCB.Margin = new Padding(4, 3, 4, 3);
+            JoinMessageTypeCB.BackColor = Color.FromArgb(56, 56, 56);
+            JoinMessageTypeCB.ForeColor = Color.FromArgb(230, 230, 230);
             JoinMessageTypeCB.Name = "JoinMessageTypeCB";
             JoinMessageTypeCB.Size = new Size(223, 23);
             JoinMessageTypeCB.TabIndex = 1;
@@ -190,7 +189,7 @@
             // ShowPlayerLeftServerCB
             // 
             ShowPlayerLeftServerCB.AutoSize = true;
-            ShowPlayerLeftServerCB.ForeColor = SystemColors.Control;
+            ShowPlayerLeftServerCB.ForeColor = Color.FromArgb(230, 230, 230);
             ShowPlayerLeftServerCB.Location = new Point(4, 82);
             ShowPlayerLeftServerCB.Margin = new Padding(4, 3, 4, 3);
             ShowPlayerLeftServerCB.Name = "ShowPlayerLeftServerCB";
@@ -198,7 +197,6 @@
             ShowPlayerLeftServerCB.TabIndex = 17;
             ShowPlayerLeftServerCB.Text = "Show Player Left Server";
             ShowPlayerLeftServerCB.TextAlign = ContentAlignment.MiddleRight;
-            ShowPlayerLeftServerCB.UseVisualStyleBackColor = true;
             ShowPlayerLeftServerCB.CheckedChanged += NotificationCB_CheckedChanged;
             // 
             // LeftMessageTypeCB
@@ -206,6 +204,8 @@
             LeftMessageTypeCB.FormattingEnabled = true;
             LeftMessageTypeCB.Location = new Point(4, 107);
             LeftMessageTypeCB.Margin = new Padding(4, 3, 4, 3);
+            LeftMessageTypeCB.BackColor = Color.FromArgb(56, 56, 56);
+            LeftMessageTypeCB.ForeColor = Color.FromArgb(230, 230, 230);
             LeftMessageTypeCB.Name = "LeftMessageTypeCB";
             LeftMessageTypeCB.Size = new Size(223, 23);
             LeftMessageTypeCB.TabIndex = 2;
@@ -214,7 +214,7 @@
             // ShowAirdropStartedCB
             // 
             ShowAirdropStartedCB.AutoSize = true;
-            ShowAirdropStartedCB.ForeColor = SystemColors.Control;
+            ShowAirdropStartedCB.ForeColor = Color.FromArgb(230, 230, 230);
             ShowAirdropStartedCB.Location = new Point(4, 136);
             ShowAirdropStartedCB.Margin = new Padding(4, 3, 4, 3);
             ShowAirdropStartedCB.Name = "ShowAirdropStartedCB";
@@ -222,13 +222,12 @@
             ShowAirdropStartedCB.TabIndex = 3;
             ShowAirdropStartedCB.Text = "Show Airdrop Started";
             ShowAirdropStartedCB.TextAlign = ContentAlignment.MiddleRight;
-            ShowAirdropStartedCB.UseVisualStyleBackColor = true;
             ShowAirdropStartedCB.CheckedChanged += NotificationCB_CheckedChanged;
             // 
             // ShowAirdropClosingOnCB
             // 
             ShowAirdropClosingOnCB.AutoSize = true;
-            ShowAirdropClosingOnCB.ForeColor = SystemColors.Control;
+            ShowAirdropClosingOnCB.ForeColor = Color.FromArgb(230, 230, 230);
             ShowAirdropClosingOnCB.Location = new Point(4, 161);
             ShowAirdropClosingOnCB.Margin = new Padding(4, 3, 4, 3);
             ShowAirdropClosingOnCB.Name = "ShowAirdropClosingOnCB";
@@ -236,13 +235,12 @@
             ShowAirdropClosingOnCB.TabIndex = 4;
             ShowAirdropClosingOnCB.Text = "Show Airdrop Closing in";
             ShowAirdropClosingOnCB.TextAlign = ContentAlignment.MiddleRight;
-            ShowAirdropClosingOnCB.UseVisualStyleBackColor = true;
             ShowAirdropClosingOnCB.CheckedChanged += NotificationCB_CheckedChanged;
             // 
             // ShowAirdropDroppedCB
             // 
             ShowAirdropDroppedCB.AutoSize = true;
-            ShowAirdropDroppedCB.ForeColor = SystemColors.Control;
+            ShowAirdropDroppedCB.ForeColor = Color.FromArgb(230, 230, 230);
             ShowAirdropDroppedCB.Location = new Point(4, 186);
             ShowAirdropDroppedCB.Margin = new Padding(4, 3, 4, 3);
             ShowAirdropDroppedCB.Name = "ShowAirdropDroppedCB";
@@ -250,13 +248,12 @@
             ShowAirdropDroppedCB.TabIndex = 5;
             ShowAirdropDroppedCB.Text = "Show Airdrop Dropped";
             ShowAirdropDroppedCB.TextAlign = ContentAlignment.MiddleRight;
-            ShowAirdropDroppedCB.UseVisualStyleBackColor = true;
             ShowAirdropDroppedCB.CheckedChanged += NotificationCB_CheckedChanged;
             // 
             // ShowAirdropEndedCB
             // 
             ShowAirdropEndedCB.AutoSize = true;
-            ShowAirdropEndedCB.ForeColor = SystemColors.Control;
+            ShowAirdropEndedCB.ForeColor = Color.FromArgb(230, 230, 230);
             ShowAirdropEndedCB.Location = new Point(4, 211);
             ShowAirdropEndedCB.Margin = new Padding(4, 3, 4, 3);
             ShowAirdropEndedCB.Name = "ShowAirdropEndedCB";
@@ -264,13 +261,12 @@
             ShowAirdropEndedCB.TabIndex = 6;
             ShowAirdropEndedCB.Text = "Show Airdrop Ended";
             ShowAirdropEndedCB.TextAlign = ContentAlignment.MiddleRight;
-            ShowAirdropEndedCB.UseVisualStyleBackColor = true;
             ShowAirdropEndedCB.CheckedChanged += NotificationCB_CheckedChanged;
             // 
             // ShowPlayerAirdropStartedCB
             // 
             ShowPlayerAirdropStartedCB.AutoSize = true;
-            ShowPlayerAirdropStartedCB.ForeColor = SystemColors.Control;
+            ShowPlayerAirdropStartedCB.ForeColor = Color.FromArgb(230, 230, 230);
             ShowPlayerAirdropStartedCB.Location = new Point(4, 236);
             ShowPlayerAirdropStartedCB.Margin = new Padding(4, 3, 4, 3);
             ShowPlayerAirdropStartedCB.Name = "ShowPlayerAirdropStartedCB";
@@ -278,13 +274,12 @@
             ShowPlayerAirdropStartedCB.TabIndex = 7;
             ShowPlayerAirdropStartedCB.Text = "Show Player Airdrop Started";
             ShowPlayerAirdropStartedCB.TextAlign = ContentAlignment.MiddleRight;
-            ShowPlayerAirdropStartedCB.UseVisualStyleBackColor = true;
             ShowPlayerAirdropStartedCB.CheckedChanged += NotificationCB_CheckedChanged;
             // 
             // ShowPlayerAirdropClosingOnCB
             // 
             ShowPlayerAirdropClosingOnCB.AutoSize = true;
-            ShowPlayerAirdropClosingOnCB.ForeColor = SystemColors.Control;
+            ShowPlayerAirdropClosingOnCB.ForeColor = Color.FromArgb(230, 230, 230);
             ShowPlayerAirdropClosingOnCB.Location = new Point(4, 261);
             ShowPlayerAirdropClosingOnCB.Margin = new Padding(4, 3, 4, 3);
             ShowPlayerAirdropClosingOnCB.Name = "ShowPlayerAirdropClosingOnCB";
@@ -292,13 +287,12 @@
             ShowPlayerAirdropClosingOnCB.TabIndex = 8;
             ShowPlayerAirdropClosingOnCB.Text = "Show Player Airdrop Closing in";
             ShowPlayerAirdropClosingOnCB.TextAlign = ContentAlignment.MiddleRight;
-            ShowPlayerAirdropClosingOnCB.UseVisualStyleBackColor = true;
             ShowPlayerAirdropClosingOnCB.CheckedChanged += NotificationCB_CheckedChanged;
             // 
             // ShowPlayerAirdropDroppedCB
             // 
             ShowPlayerAirdropDroppedCB.AutoSize = true;
-            ShowPlayerAirdropDroppedCB.ForeColor = SystemColors.Control;
+            ShowPlayerAirdropDroppedCB.ForeColor = Color.FromArgb(230, 230, 230);
             ShowPlayerAirdropDroppedCB.Location = new Point(4, 286);
             ShowPlayerAirdropDroppedCB.Margin = new Padding(4, 3, 4, 3);
             ShowPlayerAirdropDroppedCB.Name = "ShowPlayerAirdropDroppedCB";
@@ -306,13 +300,12 @@
             ShowPlayerAirdropDroppedCB.TabIndex = 9;
             ShowPlayerAirdropDroppedCB.Text = "Show Player Airdrop Dropped";
             ShowPlayerAirdropDroppedCB.TextAlign = ContentAlignment.MiddleRight;
-            ShowPlayerAirdropDroppedCB.UseVisualStyleBackColor = true;
             ShowPlayerAirdropDroppedCB.CheckedChanged += NotificationCB_CheckedChanged;
             // 
             // ShowTerritoryNotificationsCB
             // 
             ShowTerritoryNotificationsCB.AutoSize = true;
-            ShowTerritoryNotificationsCB.ForeColor = SystemColors.Control;
+            ShowTerritoryNotificationsCB.ForeColor = Color.FromArgb(230, 230, 230);
             ShowTerritoryNotificationsCB.Location = new Point(4, 311);
             ShowTerritoryNotificationsCB.Margin = new Padding(4, 3, 4, 3);
             ShowTerritoryNotificationsCB.Name = "ShowTerritoryNotificationsCB";
@@ -320,13 +313,12 @@
             ShowTerritoryNotificationsCB.TabIndex = 10;
             ShowTerritoryNotificationsCB.Text = "Show Territory Notifications";
             ShowTerritoryNotificationsCB.TextAlign = ContentAlignment.MiddleRight;
-            ShowTerritoryNotificationsCB.UseVisualStyleBackColor = true;
             ShowTerritoryNotificationsCB.CheckedChanged += NotificationCB_CheckedChanged;
             // 
             // EnableKillFeedCB
             // 
             EnableKillFeedCB.AutoSize = true;
-            EnableKillFeedCB.ForeColor = SystemColors.Control;
+            EnableKillFeedCB.ForeColor = Color.FromArgb(230, 230, 230);
             EnableKillFeedCB.Location = new Point(235, 3);
             EnableKillFeedCB.Margin = new Padding(4, 3, 4, 3);
             EnableKillFeedCB.Name = "EnableKillFeedCB";
@@ -334,7 +326,6 @@
             EnableKillFeedCB.TabIndex = 30;
             EnableKillFeedCB.Text = "Enable Kill Feed";
             EnableKillFeedCB.TextAlign = ContentAlignment.MiddleRight;
-            EnableKillFeedCB.UseVisualStyleBackColor = true;
             EnableKillFeedCB.CheckedChanged += NotificationCB_CheckedChanged;
             // 
             // KillFeedMessageTypeCB
@@ -342,6 +333,8 @@
             KillFeedMessageTypeCB.FormattingEnabled = true;
             KillFeedMessageTypeCB.Location = new Point(235, 28);
             KillFeedMessageTypeCB.Margin = new Padding(4, 3, 4, 3);
+            KillFeedMessageTypeCB.BackColor = Color.FromArgb(56, 56, 56);
+            KillFeedMessageTypeCB.ForeColor = Color.FromArgb(230, 230, 230);
             KillFeedMessageTypeCB.Name = "KillFeedMessageTypeCB";
             KillFeedMessageTypeCB.Size = new Size(223, 23);
             KillFeedMessageTypeCB.TabIndex = 11;
@@ -350,7 +343,7 @@
             // KillFeedFallCB
             // 
             KillFeedFallCB.AutoSize = true;
-            KillFeedFallCB.ForeColor = SystemColors.Control;
+            KillFeedFallCB.ForeColor = Color.FromArgb(230, 230, 230);
             KillFeedFallCB.Location = new Point(235, 57);
             KillFeedFallCB.Margin = new Padding(4, 3, 4, 3);
             KillFeedFallCB.Name = "KillFeedFallCB";
@@ -358,13 +351,12 @@
             KillFeedFallCB.TabIndex = 12;
             KillFeedFallCB.Text = "Kill Feed Fall";
             KillFeedFallCB.TextAlign = ContentAlignment.MiddleRight;
-            KillFeedFallCB.UseVisualStyleBackColor = true;
             KillFeedFallCB.CheckedChanged += NotificationCB_CheckedChanged;
             // 
             // KillFeedCarHitDriverCB
             // 
             KillFeedCarHitDriverCB.AutoSize = true;
-            KillFeedCarHitDriverCB.ForeColor = SystemColors.Control;
+            KillFeedCarHitDriverCB.ForeColor = Color.FromArgb(230, 230, 230);
             KillFeedCarHitDriverCB.Location = new Point(235, 82);
             KillFeedCarHitDriverCB.Margin = new Padding(4, 3, 4, 3);
             KillFeedCarHitDriverCB.Name = "KillFeedCarHitDriverCB";
@@ -372,13 +364,12 @@
             KillFeedCarHitDriverCB.TabIndex = 13;
             KillFeedCarHitDriverCB.Text = "Kill Feed Car Hit Driver";
             KillFeedCarHitDriverCB.TextAlign = ContentAlignment.MiddleRight;
-            KillFeedCarHitDriverCB.UseVisualStyleBackColor = true;
             KillFeedCarHitDriverCB.CheckedChanged += NotificationCB_CheckedChanged;
             // 
             // KillFeedCarHitNoDriverCB
             // 
             KillFeedCarHitNoDriverCB.AutoSize = true;
-            KillFeedCarHitNoDriverCB.ForeColor = SystemColors.Control;
+            KillFeedCarHitNoDriverCB.ForeColor = Color.FromArgb(230, 230, 230);
             KillFeedCarHitNoDriverCB.Location = new Point(235, 107);
             KillFeedCarHitNoDriverCB.Margin = new Padding(4, 3, 4, 3);
             KillFeedCarHitNoDriverCB.Name = "KillFeedCarHitNoDriverCB";
@@ -386,13 +377,12 @@
             KillFeedCarHitNoDriverCB.TabIndex = 14;
             KillFeedCarHitNoDriverCB.Text = "Kill Feed Car Hit No Driver";
             KillFeedCarHitNoDriverCB.TextAlign = ContentAlignment.MiddleRight;
-            KillFeedCarHitNoDriverCB.UseVisualStyleBackColor = true;
             KillFeedCarHitNoDriverCB.CheckedChanged += NotificationCB_CheckedChanged;
             // 
             // KillFeedCarCrashCB
             // 
             KillFeedCarCrashCB.AutoSize = true;
-            KillFeedCarCrashCB.ForeColor = SystemColors.Control;
+            KillFeedCarCrashCB.ForeColor = Color.FromArgb(230, 230, 230);
             KillFeedCarCrashCB.Location = new Point(235, 132);
             KillFeedCarCrashCB.Margin = new Padding(4, 3, 4, 3);
             KillFeedCarCrashCB.Name = "KillFeedCarCrashCB";
@@ -400,13 +390,12 @@
             KillFeedCarCrashCB.TabIndex = 15;
             KillFeedCarCrashCB.Text = "Kill Feed Car Crash";
             KillFeedCarCrashCB.TextAlign = ContentAlignment.MiddleRight;
-            KillFeedCarCrashCB.UseVisualStyleBackColor = true;
             KillFeedCarCrashCB.CheckedChanged += NotificationCB_CheckedChanged;
             // 
             // KillFeedCarCrashCrewCB
             // 
             KillFeedCarCrashCrewCB.AutoSize = true;
-            KillFeedCarCrashCrewCB.ForeColor = SystemColors.Control;
+            KillFeedCarCrashCrewCB.ForeColor = Color.FromArgb(230, 230, 230);
             KillFeedCarCrashCrewCB.Location = new Point(235, 157);
             KillFeedCarCrashCrewCB.Margin = new Padding(4, 3, 4, 3);
             KillFeedCarCrashCrewCB.Name = "KillFeedCarCrashCrewCB";
@@ -414,13 +403,12 @@
             KillFeedCarCrashCrewCB.TabIndex = 16;
             KillFeedCarCrashCrewCB.Text = "Kill Feed Car Crash Crew";
             KillFeedCarCrashCrewCB.TextAlign = ContentAlignment.MiddleRight;
-            KillFeedCarCrashCrewCB.UseVisualStyleBackColor = true;
             KillFeedCarCrashCrewCB.CheckedChanged += NotificationCB_CheckedChanged;
             // 
             // KillFeedHeliHitDriverCB
             // 
             KillFeedHeliHitDriverCB.AutoSize = true;
-            KillFeedHeliHitDriverCB.ForeColor = SystemColors.Control;
+            KillFeedHeliHitDriverCB.ForeColor = Color.FromArgb(230, 230, 230);
             KillFeedHeliHitDriverCB.Location = new Point(235, 182);
             KillFeedHeliHitDriverCB.Margin = new Padding(4, 3, 4, 3);
             KillFeedHeliHitDriverCB.Name = "KillFeedHeliHitDriverCB";
@@ -428,13 +416,12 @@
             KillFeedHeliHitDriverCB.TabIndex = 17;
             KillFeedHeliHitDriverCB.Text = "Kill Feed Heli Hit Driver";
             KillFeedHeliHitDriverCB.TextAlign = ContentAlignment.MiddleRight;
-            KillFeedHeliHitDriverCB.UseVisualStyleBackColor = true;
             KillFeedHeliHitDriverCB.CheckedChanged += NotificationCB_CheckedChanged;
             // 
             // KillFeedHeliHitNoDriverCB
             // 
             KillFeedHeliHitNoDriverCB.AutoSize = true;
-            KillFeedHeliHitNoDriverCB.ForeColor = SystemColors.Control;
+            KillFeedHeliHitNoDriverCB.ForeColor = Color.FromArgb(230, 230, 230);
             KillFeedHeliHitNoDriverCB.Location = new Point(235, 207);
             KillFeedHeliHitNoDriverCB.Margin = new Padding(4, 3, 4, 3);
             KillFeedHeliHitNoDriverCB.Name = "KillFeedHeliHitNoDriverCB";
@@ -442,13 +429,12 @@
             KillFeedHeliHitNoDriverCB.TabIndex = 18;
             KillFeedHeliHitNoDriverCB.Text = "Kill Feed Heli Hit No Driver";
             KillFeedHeliHitNoDriverCB.TextAlign = ContentAlignment.MiddleRight;
-            KillFeedHeliHitNoDriverCB.UseVisualStyleBackColor = true;
             KillFeedHeliHitNoDriverCB.CheckedChanged += NotificationCB_CheckedChanged;
             // 
             // KillFeedHeliCrashCB
             // 
             KillFeedHeliCrashCB.AutoSize = true;
-            KillFeedHeliCrashCB.ForeColor = SystemColors.Control;
+            KillFeedHeliCrashCB.ForeColor = Color.FromArgb(230, 230, 230);
             KillFeedHeliCrashCB.Location = new Point(235, 232);
             KillFeedHeliCrashCB.Margin = new Padding(4, 3, 4, 3);
             KillFeedHeliCrashCB.Name = "KillFeedHeliCrashCB";
@@ -456,13 +442,12 @@
             KillFeedHeliCrashCB.TabIndex = 19;
             KillFeedHeliCrashCB.Text = "Kill Feed Heli Crash";
             KillFeedHeliCrashCB.TextAlign = ContentAlignment.MiddleRight;
-            KillFeedHeliCrashCB.UseVisualStyleBackColor = true;
             KillFeedHeliCrashCB.CheckedChanged += NotificationCB_CheckedChanged;
             // 
             // KillFeedHeliCrashCrewCB
             // 
             KillFeedHeliCrashCrewCB.AutoSize = true;
-            KillFeedHeliCrashCrewCB.ForeColor = SystemColors.Control;
+            KillFeedHeliCrashCrewCB.ForeColor = Color.FromArgb(230, 230, 230);
             KillFeedHeliCrashCrewCB.Location = new Point(235, 257);
             KillFeedHeliCrashCrewCB.Margin = new Padding(4, 3, 4, 3);
             KillFeedHeliCrashCrewCB.Name = "KillFeedHeliCrashCrewCB";
@@ -470,13 +455,12 @@
             KillFeedHeliCrashCrewCB.TabIndex = 20;
             KillFeedHeliCrashCrewCB.Text = "Kill Feed Heli Crash Crew";
             KillFeedHeliCrashCrewCB.TextAlign = ContentAlignment.MiddleRight;
-            KillFeedHeliCrashCrewCB.UseVisualStyleBackColor = true;
             KillFeedHeliCrashCrewCB.CheckedChanged += NotificationCB_CheckedChanged;
             // 
             // KillFeedBoatHitDriverCB
             // 
             KillFeedBoatHitDriverCB.AutoSize = true;
-            KillFeedBoatHitDriverCB.ForeColor = SystemColors.Control;
+            KillFeedBoatHitDriverCB.ForeColor = Color.FromArgb(230, 230, 230);
             KillFeedBoatHitDriverCB.Location = new Point(235, 282);
             KillFeedBoatHitDriverCB.Margin = new Padding(4, 3, 4, 3);
             KillFeedBoatHitDriverCB.Name = "KillFeedBoatHitDriverCB";
@@ -484,13 +468,12 @@
             KillFeedBoatHitDriverCB.TabIndex = 21;
             KillFeedBoatHitDriverCB.Text = "Kill Feed Boat Hit Driver";
             KillFeedBoatHitDriverCB.TextAlign = ContentAlignment.MiddleRight;
-            KillFeedBoatHitDriverCB.UseVisualStyleBackColor = true;
             KillFeedBoatHitDriverCB.CheckedChanged += NotificationCB_CheckedChanged;
             // 
             // KillFeedBoatHitNoDriverCB
             // 
             KillFeedBoatHitNoDriverCB.AutoSize = true;
-            KillFeedBoatHitNoDriverCB.ForeColor = SystemColors.Control;
+            KillFeedBoatHitNoDriverCB.ForeColor = Color.FromArgb(230, 230, 230);
             KillFeedBoatHitNoDriverCB.Location = new Point(235, 307);
             KillFeedBoatHitNoDriverCB.Margin = new Padding(4, 3, 4, 3);
             KillFeedBoatHitNoDriverCB.Name = "KillFeedBoatHitNoDriverCB";
@@ -498,13 +481,12 @@
             KillFeedBoatHitNoDriverCB.TabIndex = 22;
             KillFeedBoatHitNoDriverCB.Text = "Kill Feed Boat Hit No Driver";
             KillFeedBoatHitNoDriverCB.TextAlign = ContentAlignment.MiddleRight;
-            KillFeedBoatHitNoDriverCB.UseVisualStyleBackColor = true;
             KillFeedBoatHitNoDriverCB.CheckedChanged += NotificationCB_CheckedChanged;
             // 
             // KillFeedBoatCrashCB
             // 
             KillFeedBoatCrashCB.AutoSize = true;
-            KillFeedBoatCrashCB.ForeColor = SystemColors.Control;
+            KillFeedBoatCrashCB.ForeColor = Color.FromArgb(230, 230, 230);
             KillFeedBoatCrashCB.Location = new Point(466, 3);
             KillFeedBoatCrashCB.Margin = new Padding(4, 3, 4, 3);
             KillFeedBoatCrashCB.Name = "KillFeedBoatCrashCB";
@@ -512,13 +494,12 @@
             KillFeedBoatCrashCB.TabIndex = 23;
             KillFeedBoatCrashCB.Text = "Kill Feed Boat Crash";
             KillFeedBoatCrashCB.TextAlign = ContentAlignment.MiddleRight;
-            KillFeedBoatCrashCB.UseVisualStyleBackColor = true;
             KillFeedBoatCrashCB.CheckedChanged += NotificationCB_CheckedChanged;
             // 
             // KillFeedBoatCrashCrewCB
             // 
             KillFeedBoatCrashCrewCB.AutoSize = true;
-            KillFeedBoatCrashCrewCB.ForeColor = SystemColors.Control;
+            KillFeedBoatCrashCrewCB.ForeColor = Color.FromArgb(230, 230, 230);
             KillFeedBoatCrashCrewCB.Location = new Point(466, 28);
             KillFeedBoatCrashCrewCB.Margin = new Padding(4, 3, 4, 3);
             KillFeedBoatCrashCrewCB.Name = "KillFeedBoatCrashCrewCB";
@@ -526,13 +507,12 @@
             KillFeedBoatCrashCrewCB.TabIndex = 24;
             KillFeedBoatCrashCrewCB.Text = "Kill Feed Boat Crash Crew";
             KillFeedBoatCrashCrewCB.TextAlign = ContentAlignment.MiddleRight;
-            KillFeedBoatCrashCrewCB.UseVisualStyleBackColor = true;
             KillFeedBoatCrashCrewCB.CheckedChanged += NotificationCB_CheckedChanged;
             // 
             // KillFeedBarbedWireCB
             // 
             KillFeedBarbedWireCB.AutoSize = true;
-            KillFeedBarbedWireCB.ForeColor = SystemColors.Control;
+            KillFeedBarbedWireCB.ForeColor = Color.FromArgb(230, 230, 230);
             KillFeedBarbedWireCB.Location = new Point(466, 53);
             KillFeedBarbedWireCB.Margin = new Padding(4, 3, 4, 3);
             KillFeedBarbedWireCB.Name = "KillFeedBarbedWireCB";
@@ -540,13 +520,12 @@
             KillFeedBarbedWireCB.TabIndex = 25;
             KillFeedBarbedWireCB.Text = "Kill Feed Barbed Wire";
             KillFeedBarbedWireCB.TextAlign = ContentAlignment.MiddleRight;
-            KillFeedBarbedWireCB.UseVisualStyleBackColor = true;
             KillFeedBarbedWireCB.CheckedChanged += NotificationCB_CheckedChanged;
             // 
             // KillFeedFireCB
             // 
             KillFeedFireCB.AutoSize = true;
-            KillFeedFireCB.ForeColor = SystemColors.Control;
+            KillFeedFireCB.ForeColor = Color.FromArgb(230, 230, 230);
             KillFeedFireCB.Location = new Point(466, 78);
             KillFeedFireCB.Margin = new Padding(4, 3, 4, 3);
             KillFeedFireCB.Name = "KillFeedFireCB";
@@ -554,13 +533,12 @@
             KillFeedFireCB.TabIndex = 26;
             KillFeedFireCB.Text = "Kill Feed Fire";
             KillFeedFireCB.TextAlign = ContentAlignment.MiddleRight;
-            KillFeedFireCB.UseVisualStyleBackColor = true;
             KillFeedFireCB.CheckedChanged += NotificationCB_CheckedChanged;
             // 
             // KillFeedWeaponExplosionCB
             // 
             KillFeedWeaponExplosionCB.AutoSize = true;
-            KillFeedWeaponExplosionCB.ForeColor = SystemColors.Control;
+            KillFeedWeaponExplosionCB.ForeColor = Color.FromArgb(230, 230, 230);
             KillFeedWeaponExplosionCB.Location = new Point(466, 103);
             KillFeedWeaponExplosionCB.Margin = new Padding(4, 3, 4, 3);
             KillFeedWeaponExplosionCB.Name = "KillFeedWeaponExplosionCB";
@@ -568,13 +546,12 @@
             KillFeedWeaponExplosionCB.TabIndex = 27;
             KillFeedWeaponExplosionCB.Text = "Kill Feed Weapon Explosion";
             KillFeedWeaponExplosionCB.TextAlign = ContentAlignment.MiddleRight;
-            KillFeedWeaponExplosionCB.UseVisualStyleBackColor = true;
             KillFeedWeaponExplosionCB.CheckedChanged += NotificationCB_CheckedChanged;
             // 
             // KillFeedDehydrationCB
             // 
             KillFeedDehydrationCB.AutoSize = true;
-            KillFeedDehydrationCB.ForeColor = SystemColors.Control;
+            KillFeedDehydrationCB.ForeColor = Color.FromArgb(230, 230, 230);
             KillFeedDehydrationCB.Location = new Point(466, 128);
             KillFeedDehydrationCB.Margin = new Padding(4, 3, 4, 3);
             KillFeedDehydrationCB.Name = "KillFeedDehydrationCB";
@@ -582,13 +559,12 @@
             KillFeedDehydrationCB.TabIndex = 28;
             KillFeedDehydrationCB.Text = "Kill Feed Dehydration";
             KillFeedDehydrationCB.TextAlign = ContentAlignment.MiddleRight;
-            KillFeedDehydrationCB.UseVisualStyleBackColor = true;
             KillFeedDehydrationCB.CheckedChanged += NotificationCB_CheckedChanged;
             // 
             // KillFeedStarvationCB
             // 
             KillFeedStarvationCB.AutoSize = true;
-            KillFeedStarvationCB.ForeColor = SystemColors.Control;
+            KillFeedStarvationCB.ForeColor = Color.FromArgb(230, 230, 230);
             KillFeedStarvationCB.Location = new Point(466, 153);
             KillFeedStarvationCB.Margin = new Padding(4, 3, 4, 3);
             KillFeedStarvationCB.Name = "KillFeedStarvationCB";
@@ -596,13 +572,12 @@
             KillFeedStarvationCB.TabIndex = 29;
             KillFeedStarvationCB.Text = "Kill Feed Starvation";
             KillFeedStarvationCB.TextAlign = ContentAlignment.MiddleRight;
-            KillFeedStarvationCB.UseVisualStyleBackColor = true;
             KillFeedStarvationCB.CheckedChanged += NotificationCB_CheckedChanged;
             // 
             // KillFeedBleedingCB
             // 
             KillFeedBleedingCB.AutoSize = true;
-            KillFeedBleedingCB.ForeColor = SystemColors.Control;
+            KillFeedBleedingCB.ForeColor = Color.FromArgb(230, 230, 230);
             KillFeedBleedingCB.Location = new Point(466, 178);
             KillFeedBleedingCB.Margin = new Padding(4, 3, 4, 3);
             KillFeedBleedingCB.Name = "KillFeedBleedingCB";
@@ -610,13 +585,12 @@
             KillFeedBleedingCB.TabIndex = 30;
             KillFeedBleedingCB.Text = "Kill Feed Bleeding";
             KillFeedBleedingCB.TextAlign = ContentAlignment.MiddleRight;
-            KillFeedBleedingCB.UseVisualStyleBackColor = true;
             KillFeedBleedingCB.CheckedChanged += NotificationCB_CheckedChanged;
             // 
             // KillFeedStatusEffectsCB
             // 
             KillFeedStatusEffectsCB.AutoSize = true;
-            KillFeedStatusEffectsCB.ForeColor = SystemColors.Control;
+            KillFeedStatusEffectsCB.ForeColor = Color.FromArgb(230, 230, 230);
             KillFeedStatusEffectsCB.Location = new Point(466, 203);
             KillFeedStatusEffectsCB.Margin = new Padding(4, 3, 4, 3);
             KillFeedStatusEffectsCB.Name = "KillFeedStatusEffectsCB";
@@ -624,13 +598,12 @@
             KillFeedStatusEffectsCB.TabIndex = 31;
             KillFeedStatusEffectsCB.Text = "Kill Feed Status Effects";
             KillFeedStatusEffectsCB.TextAlign = ContentAlignment.MiddleRight;
-            KillFeedStatusEffectsCB.UseVisualStyleBackColor = true;
             KillFeedStatusEffectsCB.CheckedChanged += NotificationCB_CheckedChanged;
             // 
             // KillFeedSuicideCB
             // 
             KillFeedSuicideCB.AutoSize = true;
-            KillFeedSuicideCB.ForeColor = SystemColors.Control;
+            KillFeedSuicideCB.ForeColor = Color.FromArgb(230, 230, 230);
             KillFeedSuicideCB.Location = new Point(466, 228);
             KillFeedSuicideCB.Margin = new Padding(4, 3, 4, 3);
             KillFeedSuicideCB.Name = "KillFeedSuicideCB";
@@ -638,13 +611,12 @@
             KillFeedSuicideCB.TabIndex = 32;
             KillFeedSuicideCB.Text = "Kill Feed Suicide";
             KillFeedSuicideCB.TextAlign = ContentAlignment.MiddleRight;
-            KillFeedSuicideCB.UseVisualStyleBackColor = true;
             KillFeedSuicideCB.CheckedChanged += NotificationCB_CheckedChanged;
             // 
             // KillFeedWeaponCB
             // 
             KillFeedWeaponCB.AutoSize = true;
-            KillFeedWeaponCB.ForeColor = SystemColors.Control;
+            KillFeedWeaponCB.ForeColor = Color.FromArgb(230, 230, 230);
             KillFeedWeaponCB.Location = new Point(466, 253);
             KillFeedWeaponCB.Margin = new Padding(4, 3, 4, 3);
             KillFeedWeaponCB.Name = "KillFeedWeaponCB";
@@ -652,13 +624,12 @@
             KillFeedWeaponCB.TabIndex = 33;
             KillFeedWeaponCB.Text = "Kill Feed Weapon";
             KillFeedWeaponCB.TextAlign = ContentAlignment.MiddleRight;
-            KillFeedWeaponCB.UseVisualStyleBackColor = true;
             KillFeedWeaponCB.CheckedChanged += NotificationCB_CheckedChanged;
             // 
             // KillFeedMeleeWeaponCB
             // 
             KillFeedMeleeWeaponCB.AutoSize = true;
-            KillFeedMeleeWeaponCB.ForeColor = SystemColors.Control;
+            KillFeedMeleeWeaponCB.ForeColor = Color.FromArgb(230, 230, 230);
             KillFeedMeleeWeaponCB.Location = new Point(466, 278);
             KillFeedMeleeWeaponCB.Margin = new Padding(4, 3, 4, 3);
             KillFeedMeleeWeaponCB.Name = "KillFeedMeleeWeaponCB";
@@ -666,13 +637,12 @@
             KillFeedMeleeWeaponCB.TabIndex = 34;
             KillFeedMeleeWeaponCB.Text = "Kill Feed Melee Weapon";
             KillFeedMeleeWeaponCB.TextAlign = ContentAlignment.MiddleRight;
-            KillFeedMeleeWeaponCB.UseVisualStyleBackColor = true;
             KillFeedMeleeWeaponCB.CheckedChanged += NotificationCB_CheckedChanged;
             // 
             // KillFeedBarehandsCB
             // 
             KillFeedBarehandsCB.AutoSize = true;
-            KillFeedBarehandsCB.ForeColor = SystemColors.Control;
+            KillFeedBarehandsCB.ForeColor = Color.FromArgb(230, 230, 230);
             KillFeedBarehandsCB.Location = new Point(466, 303);
             KillFeedBarehandsCB.Margin = new Padding(4, 3, 4, 3);
             KillFeedBarehandsCB.Name = "KillFeedBarehandsCB";
@@ -680,13 +650,12 @@
             KillFeedBarehandsCB.TabIndex = 35;
             KillFeedBarehandsCB.Text = "Kill Feed Barehands";
             KillFeedBarehandsCB.TextAlign = ContentAlignment.MiddleRight;
-            KillFeedBarehandsCB.UseVisualStyleBackColor = true;
             KillFeedBarehandsCB.CheckedChanged += NotificationCB_CheckedChanged;
             // 
             // KillFeedInfectedCB
             // 
             KillFeedInfectedCB.AutoSize = true;
-            KillFeedInfectedCB.ForeColor = SystemColors.Control;
+            KillFeedInfectedCB.ForeColor = Color.FromArgb(230, 230, 230);
             KillFeedInfectedCB.Location = new Point(645, 3);
             KillFeedInfectedCB.Margin = new Padding(4, 3, 4, 3);
             KillFeedInfectedCB.Name = "KillFeedInfectedCB";
@@ -694,13 +663,12 @@
             KillFeedInfectedCB.TabIndex = 36;
             KillFeedInfectedCB.Text = "Kill Feed Infected";
             KillFeedInfectedCB.TextAlign = ContentAlignment.MiddleRight;
-            KillFeedInfectedCB.UseVisualStyleBackColor = true;
             KillFeedInfectedCB.CheckedChanged += NotificationCB_CheckedChanged;
             // 
             // KillFeedAnimalCB
             // 
             KillFeedAnimalCB.AutoSize = true;
-            KillFeedAnimalCB.ForeColor = SystemColors.Control;
+            KillFeedAnimalCB.ForeColor = Color.FromArgb(230, 230, 230);
             KillFeedAnimalCB.Location = new Point(645, 28);
             KillFeedAnimalCB.Margin = new Padding(4, 3, 4, 3);
             KillFeedAnimalCB.Name = "KillFeedAnimalCB";
@@ -708,13 +676,12 @@
             KillFeedAnimalCB.TabIndex = 37;
             KillFeedAnimalCB.Text = "Kill Feed Animal";
             KillFeedAnimalCB.TextAlign = ContentAlignment.MiddleRight;
-            KillFeedAnimalCB.UseVisualStyleBackColor = true;
             KillFeedAnimalCB.CheckedChanged += NotificationCB_CheckedChanged;
             // 
             // KillFeedAICB
             // 
             KillFeedAICB.AutoSize = true;
-            KillFeedAICB.ForeColor = SystemColors.Control;
+            KillFeedAICB.ForeColor = Color.FromArgb(230, 230, 230);
             KillFeedAICB.Location = new Point(645, 53);
             KillFeedAICB.Margin = new Padding(4, 3, 4, 3);
             KillFeedAICB.Name = "KillFeedAICB";
@@ -722,13 +689,12 @@
             KillFeedAICB.TabIndex = 40;
             KillFeedAICB.Text = "Kill Feed AI";
             KillFeedAICB.TextAlign = ContentAlignment.MiddleRight;
-            KillFeedAICB.UseVisualStyleBackColor = true;
             KillFeedAICB.CheckedChanged += NotificationCB_CheckedChanged;
             // 
             // KillFeedDrownedCB
             // 
             KillFeedDrownedCB.AutoSize = true;
-            KillFeedDrownedCB.ForeColor = SystemColors.Control;
+            KillFeedDrownedCB.ForeColor = Color.FromArgb(230, 230, 230);
             KillFeedDrownedCB.Location = new Point(645, 53);
             KillFeedDrownedCB.Margin = new Padding(4, 3, 4, 3);
             KillFeedDrownedCB.Name = "KillFeedDrownedCB";
@@ -736,13 +702,12 @@
             KillFeedDrownedCB.TabIndex = 41;
             KillFeedDrownedCB.Text = "Kill Feed Drowned";
             KillFeedDrownedCB.TextAlign = ContentAlignment.MiddleRight;
-            KillFeedDrownedCB.UseVisualStyleBackColor = true;
             KillFeedDrownedCB.CheckedChanged += NotificationCB_CheckedChanged;
             // 
             // KillFeedKilledUnknownCB
             // 
             KillFeedKilledUnknownCB.AutoSize = true;
-            KillFeedKilledUnknownCB.ForeColor = SystemColors.Control;
+            KillFeedKilledUnknownCB.ForeColor = Color.FromArgb(230, 230, 230);
             KillFeedKilledUnknownCB.Location = new Point(645, 78);
             KillFeedKilledUnknownCB.Margin = new Padding(4, 3, 4, 3);
             KillFeedKilledUnknownCB.Name = "KillFeedKilledUnknownCB";
@@ -750,13 +715,12 @@
             KillFeedKilledUnknownCB.TabIndex = 38;
             KillFeedKilledUnknownCB.Text = "Kill Feed Killed Unknown";
             KillFeedKilledUnknownCB.TextAlign = ContentAlignment.MiddleRight;
-            KillFeedKilledUnknownCB.UseVisualStyleBackColor = true;
             KillFeedKilledUnknownCB.CheckedChanged += NotificationCB_CheckedChanged;
             // 
             // KillFeedDiedUnknownCB
             // 
             KillFeedDiedUnknownCB.AutoSize = true;
-            KillFeedDiedUnknownCB.ForeColor = SystemColors.Control;
+            KillFeedDiedUnknownCB.ForeColor = Color.FromArgb(230, 230, 230);
             KillFeedDiedUnknownCB.Location = new Point(645, 103);
             KillFeedDiedUnknownCB.Margin = new Padding(4, 3, 4, 3);
             KillFeedDiedUnknownCB.Name = "KillFeedDiedUnknownCB";
@@ -764,13 +728,12 @@
             KillFeedDiedUnknownCB.TabIndex = 39;
             KillFeedDiedUnknownCB.Text = "Kill Feed Died Unknown";
             KillFeedDiedUnknownCB.TextAlign = ContentAlignment.MiddleRight;
-            KillFeedDiedUnknownCB.UseVisualStyleBackColor = true;
             KillFeedDiedUnknownCB.CheckedChanged += NotificationCB_CheckedChanged;
             // 
             // EnableKillFeedDiscordMsgCB
             // 
             EnableKillFeedDiscordMsgCB.AutoSize = true;
-            EnableKillFeedDiscordMsgCB.ForeColor = SystemColors.Control;
+            EnableKillFeedDiscordMsgCB.ForeColor = Color.FromArgb(230, 230, 230);
             EnableKillFeedDiscordMsgCB.Location = new Point(645, 128);
             EnableKillFeedDiscordMsgCB.Margin = new Padding(4, 3, 4, 3);
             EnableKillFeedDiscordMsgCB.Name = "EnableKillFeedDiscordMsgCB";
@@ -778,16 +741,15 @@
             EnableKillFeedDiscordMsgCB.TabIndex = 40;
             EnableKillFeedDiscordMsgCB.Text = "Enable Kill Feed Discord Msg";
             EnableKillFeedDiscordMsgCB.TextAlign = ContentAlignment.MiddleRight;
-            EnableKillFeedDiscordMsgCB.UseVisualStyleBackColor = true;
             EnableKillFeedDiscordMsgCB.CheckedChanged += NotificationCB_CheckedChanged;
             // 
             // ExpansionNotificationSettingsControl
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox27);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionNotificationSettingsControl";
             Size = new Size(832, 362);
             groupBox27.ResumeLayout(false);
@@ -798,53 +760,53 @@
 
         #endregion
 
-        private GroupBox groupBox27;
+        private Day2eEditor.DarkGroupBox groupBox27;
         private FlowLayoutPanel flowLayoutPanel2;
-        private CheckBox EnableNotificationCB;
-        private CheckBox ShowPlayerJoinServerCB;
-        private ComboBox JoinMessageTypeCB;
-        private CheckBox ShowPlayerLeftServerCB;
-        private ComboBox LeftMessageTypeCB;
-        private CheckBox ShowAirdropClosingOnCB;
-        private CheckBox ShowAirdropDroppedCB;
-        private CheckBox ShowAirdropStartedCB;
-        private CheckBox ShowAirdropEndedCB;
-        private CheckBox ShowPlayerAirdropStartedCB;
-        private CheckBox ShowPlayerAirdropClosingOnCB;
-        private CheckBox ShowPlayerAirdropDroppedCB;
-        private CheckBox ShowTerritoryNotificationsCB;
-        private CheckBox EnableKillFeedCB;
-        private ComboBox KillFeedMessageTypeCB;
-        private CheckBox KillFeedCarHitDriverCB;
-        private CheckBox KillFeedCarHitNoDriverCB;
-        private CheckBox KillFeedFallCB;
-        private CheckBox KillFeedCarCrashCB;
-        private CheckBox KillFeedCarCrashCrewCB;
-        private CheckBox KillFeedHeliHitDriverCB;
-        private CheckBox KillFeedHeliHitNoDriverCB;
-        private CheckBox KillFeedHeliCrashCB;
-        private CheckBox KillFeedHeliCrashCrewCB;
-        private CheckBox KillFeedBoatHitDriverCB;
-        private CheckBox KillFeedBoatCrashCrewCB;
-        private CheckBox KillFeedBarbedWireCB;
-        private CheckBox KillFeedBoatCrashCB;
-        private CheckBox KillFeedBoatHitNoDriverCB;
-        private CheckBox KillFeedDehydrationCB;
-        private CheckBox KillFeedStarvationCB;
-        private CheckBox KillFeedWeaponExplosionCB;
-        private CheckBox KillFeedFireCB;
-        private CheckBox KillFeedBleedingCB;
-        private CheckBox KillFeedStatusEffectsCB;
-        private CheckBox KillFeedSuicideCB;
-        private CheckBox KillFeedWeaponCB;
-        private CheckBox KillFeedMeleeWeaponCB;
-        private CheckBox KillFeedBarehandsCB;
-        private CheckBox KillFeedInfectedCB;
-        private CheckBox KillFeedAnimalCB;
-        private CheckBox KillFeedAICB;
-        private CheckBox KillFeedDrownedCB;
-        private CheckBox KillFeedKilledUnknownCB;
-        private CheckBox KillFeedDiedUnknownCB;
-        private CheckBox EnableKillFeedDiscordMsgCB;
+        private Day2eEditor.DarkCheckBox EnableNotificationCB;
+        private Day2eEditor.DarkCheckBox ShowPlayerJoinServerCB;
+        private Day2eEditor.DarkComboBox JoinMessageTypeCB;
+        private Day2eEditor.DarkCheckBox ShowPlayerLeftServerCB;
+        private Day2eEditor.DarkComboBox LeftMessageTypeCB;
+        private Day2eEditor.DarkCheckBox ShowAirdropClosingOnCB;
+        private Day2eEditor.DarkCheckBox ShowAirdropDroppedCB;
+        private Day2eEditor.DarkCheckBox ShowAirdropStartedCB;
+        private Day2eEditor.DarkCheckBox ShowAirdropEndedCB;
+        private Day2eEditor.DarkCheckBox ShowPlayerAirdropStartedCB;
+        private Day2eEditor.DarkCheckBox ShowPlayerAirdropClosingOnCB;
+        private Day2eEditor.DarkCheckBox ShowPlayerAirdropDroppedCB;
+        private Day2eEditor.DarkCheckBox ShowTerritoryNotificationsCB;
+        private Day2eEditor.DarkCheckBox EnableKillFeedCB;
+        private Day2eEditor.DarkComboBox KillFeedMessageTypeCB;
+        private Day2eEditor.DarkCheckBox KillFeedCarHitDriverCB;
+        private Day2eEditor.DarkCheckBox KillFeedCarHitNoDriverCB;
+        private Day2eEditor.DarkCheckBox KillFeedFallCB;
+        private Day2eEditor.DarkCheckBox KillFeedCarCrashCB;
+        private Day2eEditor.DarkCheckBox KillFeedCarCrashCrewCB;
+        private Day2eEditor.DarkCheckBox KillFeedHeliHitDriverCB;
+        private Day2eEditor.DarkCheckBox KillFeedHeliHitNoDriverCB;
+        private Day2eEditor.DarkCheckBox KillFeedHeliCrashCB;
+        private Day2eEditor.DarkCheckBox KillFeedHeliCrashCrewCB;
+        private Day2eEditor.DarkCheckBox KillFeedBoatHitDriverCB;
+        private Day2eEditor.DarkCheckBox KillFeedBoatCrashCrewCB;
+        private Day2eEditor.DarkCheckBox KillFeedBarbedWireCB;
+        private Day2eEditor.DarkCheckBox KillFeedBoatCrashCB;
+        private Day2eEditor.DarkCheckBox KillFeedBoatHitNoDriverCB;
+        private Day2eEditor.DarkCheckBox KillFeedDehydrationCB;
+        private Day2eEditor.DarkCheckBox KillFeedStarvationCB;
+        private Day2eEditor.DarkCheckBox KillFeedWeaponExplosionCB;
+        private Day2eEditor.DarkCheckBox KillFeedFireCB;
+        private Day2eEditor.DarkCheckBox KillFeedBleedingCB;
+        private Day2eEditor.DarkCheckBox KillFeedStatusEffectsCB;
+        private Day2eEditor.DarkCheckBox KillFeedSuicideCB;
+        private Day2eEditor.DarkCheckBox KillFeedWeaponCB;
+        private Day2eEditor.DarkCheckBox KillFeedMeleeWeaponCB;
+        private Day2eEditor.DarkCheckBox KillFeedBarehandsCB;
+        private Day2eEditor.DarkCheckBox KillFeedInfectedCB;
+        private Day2eEditor.DarkCheckBox KillFeedAnimalCB;
+        private Day2eEditor.DarkCheckBox KillFeedAICB;
+        private Day2eEditor.DarkCheckBox KillFeedDrownedCB;
+        private Day2eEditor.DarkCheckBox KillFeedKilledUnknownCB;
+        private Day2eEditor.DarkCheckBox KillFeedDiedUnknownCB;
+        private Day2eEditor.DarkCheckBox EnableKillFeedDiscordMsgCB;
     }
 }

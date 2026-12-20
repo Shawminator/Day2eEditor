@@ -28,11 +28,11 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox59 = new GroupBox();
-            displayNavInfoCB = new CheckBox();
-            displayPlayerPositionCB = new CheckBox();
-            ignoreNavItemsOwnershipCB = new CheckBox();
-            ignoreMapOwnershipCB = new CheckBox();
+            groupBox59 = new Day2eEditor.DarkGroupBox();
+            displayNavInfoCB = new Day2eEditor.DarkCheckBox();
+            displayPlayerPositionCB = new Day2eEditor.DarkCheckBox();
+            ignoreNavItemsOwnershipCB = new Day2eEditor.DarkCheckBox();
+            ignoreMapOwnershipCB = new Day2eEditor.DarkCheckBox();
             groupBox59.SuspendLayout();
             SuspendLayout();
             // 
@@ -42,7 +42,6 @@
             groupBox59.Controls.Add(displayPlayerPositionCB);
             groupBox59.Controls.Add(ignoreNavItemsOwnershipCB);
             groupBox59.Controls.Add(ignoreMapOwnershipCB);
-            groupBox59.ForeColor = SystemColors.Control;
             groupBox59.Location = new Point(0, 0);
             groupBox59.Margin = new Padding(4, 3, 4, 3);
             groupBox59.Name = "groupBox59";
@@ -61,7 +60,6 @@
             displayNavInfoCB.Size = new Size(111, 19);
             displayNavInfoCB.TabIndex = 3;
             displayNavInfoCB.Text = "display Nav Info";
-            displayNavInfoCB.UseVisualStyleBackColor = true;
             displayNavInfoCB.CheckedChanged += displayNavInfoCB_CheckedChanged;
             // 
             // displayPlayerPositionCB
@@ -73,7 +71,6 @@
             displayPlayerPositionCB.Size = new Size(144, 19);
             displayPlayerPositionCB.TabIndex = 2;
             displayPlayerPositionCB.Text = "display Player Position";
-            displayPlayerPositionCB.UseVisualStyleBackColor = true;
             displayPlayerPositionCB.CheckedChanged += displayPlayerPositionCB_CheckedChanged;
             // 
             // ignoreNavItemsOwnershipCB
@@ -85,7 +82,6 @@
             ignoreNavItemsOwnershipCB.Size = new Size(176, 19);
             ignoreNavItemsOwnershipCB.TabIndex = 1;
             ignoreNavItemsOwnershipCB.Text = "ignore Nav Items Ownership";
-            ignoreNavItemsOwnershipCB.UseVisualStyleBackColor = true;
             ignoreNavItemsOwnershipCB.CheckedChanged += ignoreNavItemsOwnershipCB_CheckedChanged;
             // 
             // ignoreMapOwnershipCB
@@ -97,16 +93,15 @@
             ignoreMapOwnershipCB.Size = new Size(147, 19);
             ignoreMapOwnershipCB.TabIndex = 0;
             ignoreMapOwnershipCB.Text = "ignore Map Ownership";
-            ignoreMapOwnershipCB.UseVisualStyleBackColor = true;
             ignoreMapOwnershipCB.CheckedChanged += ignoreMapOwnershipCB_CheckedChanged;
             // 
             // cfggameplayMapDataControl
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox59);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "cfggameplayMapDataControl";
             Size = new Size(426, 92);
             groupBox59.ResumeLayout(false);
@@ -116,10 +111,10 @@
 
         #endregion
 
-        private GroupBox groupBox59;
-        private CheckBox displayNavInfoCB;
-        private CheckBox displayPlayerPositionCB;
-        private CheckBox ignoreNavItemsOwnershipCB;
-        private CheckBox ignoreMapOwnershipCB;
+        private Day2eEditor.DarkGroupBox groupBox59;
+        private Day2eEditor.DarkCheckBox displayNavInfoCB;
+        private Day2eEditor.DarkCheckBox displayPlayerPositionCB;
+        private Day2eEditor.DarkCheckBox ignoreNavItemsOwnershipCB;
+        private Day2eEditor.DarkCheckBox ignoreMapOwnershipCB;
     }
 }

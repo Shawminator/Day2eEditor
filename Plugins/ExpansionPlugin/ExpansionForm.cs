@@ -57,6 +57,8 @@ namespace ExpansionPlugin
         public ExpansionForm(IPluginForm plugin)
         {
             InitializeComponent();
+            DarkTheme.UseDarkMenus(components);
+            DarkTheme.UseDarkScrollBars(ExpansionTV);
             _plugin = plugin;
             _expansionManager = new ExpansionManager();
             AppServices.Register(_expansionManager);
@@ -6216,6 +6218,7 @@ namespace ExpansionPlugin
             var ctrl = handler.GetControl();
             ctrl.Location = new Point(2, 2);
             splitContainer1.Panel2.Controls.Add(ctrl);
+            DarkTheme.UseDarkScrollBarsIn(ctrl);
             ctrl.BringToFront();
             ctrl.Visible = true;
 
@@ -6773,7 +6776,7 @@ namespace ExpansionPlugin
                 NewP2pTraderwaypoiny = false;
                 NewHordeWaypoint = false;
                 _mapControl.Cursor = Cursors.Hand;
-                button5.BackColor = Color.FromArgb(60, 63, 65);
+                button5.BackColor = DarkTheme.Input;
             }
             else if (button5.BackColor == Color.LimeGreen)
             {
@@ -6961,7 +6964,7 @@ namespace ExpansionPlugin
                 NewTraderVec3 = false;
                 NewSpawnPoint = false;
                 _mapControl.Cursor = Cursors.Hand;
-                button5.BackColor = Color.FromArgb(60, 63, 65);
+                button5.BackColor = DarkTheme.Input;
             }
             _mapControl.RegisterDrawable(new AiPAtrolLegendDrawable(_mapControl.Size));
             if (ShowAllCB.Checked == true)
@@ -7081,7 +7084,7 @@ namespace ExpansionPlugin
                 NewTraderVec3 = false;
                 NewSpawnPoint = false;
                 _mapControl.Cursor = Cursors.Hand;
-                button5.BackColor = Color.FromArgb(60, 63, 65);
+                button5.BackColor = DarkTheme.Input;
             }
             _mapControl.RegisterDrawable(new AiPAtrolLegendDrawable(_mapControl.Size));
             if (ShowAllCB.Checked == true)
@@ -10097,7 +10100,7 @@ namespace ExpansionPlugin
                 {
                     _mapControl.Cursor = Cursors.Hand;
                     NewHordeWaypoint = false;
-                    button5.BackColor = Color.FromArgb(60, 63, 65);
+                    button5.BackColor = DarkTheme.Input;
                 }
             }
             else if (currentTreeNode.Parent.Parent.Tag is ExpansionTraderMaps)
@@ -10112,7 +10115,7 @@ namespace ExpansionPlugin
                 {
                     _mapControl.Cursor = Cursors.Hand;
                     NewTraderVec3 = false;
-                    button5.BackColor = Color.FromArgb(60, 63, 65);
+                    button5.BackColor = DarkTheme.Input;
                 }
             }
             else if (currentTreeNode.Parent.Tag is ExpansionSpawnLocation ||
@@ -10128,7 +10131,7 @@ namespace ExpansionPlugin
                 {
                     _mapControl.Cursor = Cursors.Hand;
                     NewSpawnPoint = false;
-                    button5.BackColor = Color.FromArgb(60, 63, 65);
+                    button5.BackColor = DarkTheme.Input;
                 }
             }
             else if (currentTreeNode.Parent.Parent.Tag is ExpansionAIPatrol)
@@ -10143,7 +10146,7 @@ namespace ExpansionPlugin
                 {
                     _mapControl.Cursor = Cursors.Hand;
                     NewAIVec3 = false;
-                    button5.BackColor = Color.FromArgb(60, 63, 65);
+                    button5.BackColor = DarkTheme.Input;
                 }
             }
             else if (currentTreeNode.Tag.ToString() == "BaseBuildingNoBuldZones" ||
@@ -10159,7 +10162,7 @@ namespace ExpansionPlugin
                 {
                     _mapControl.Cursor = Cursors.Hand;
                     NewNoBuildZone = false;
-                    button5.BackColor = Color.FromArgb(60, 63, 65);
+                    button5.BackColor = DarkTheme.Input;
                 }
             }
             else if (currentTreeNode.Parent.Parent.Tag is ExpansionMissionsConfig)
@@ -10179,7 +10182,7 @@ namespace ExpansionPlugin
                 {
                     _mapControl.Cursor = Cursors.Hand;
                     NewTreasurehunPoint = false;
-                    button5.BackColor = Color.FromArgb(60, 63, 65);
+                    button5.BackColor = DarkTheme.Input;
                 }
             }
             else if (currentTreeNode.Tag.ToString() == "P2PMarketTraderPOSandOri" ||
@@ -10199,7 +10202,7 @@ namespace ExpansionPlugin
                     {
                         _mapControl.Cursor = Cursors.Hand;
                         NewP2pTraderwaypoiny = false;
-                        button5.BackColor = Color.FromArgb(60, 63, 65);
+                        button5.BackColor = DarkTheme.Input;
                     }
                 }
             }

@@ -28,33 +28,33 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
             DebugLoggingL = new Label();
-            DebugLoggingCB = new CheckBox();
-            groupBox2 = new GroupBox();
+            DebugLoggingCB = new Day2eEditor.DarkCheckBox();
+            groupBox2 = new Day2eEditor.DarkGroupBox();
             RepairingAllowRepairFromRuinedL = new Label();
-            RepairingAllowRepairFromRuinedCB = new CheckBox();
+            RepairingAllowRepairFromRuinedCB = new Day2eEditor.DarkCheckBox();
             RepairingRuinedPunishmentMultiplierL = new Label();
-            RepairingRuinedPunishmentMultiplierNUD = new NumericUpDown();
+            RepairingRuinedPunishmentMultiplierNUD = new Day2eEditor.DarkNumericUpDown();
             RepairingSewingKitUsageL = new Label();
-            RepairingSewingKitUsageNUD = new NumericUpDown();
+            RepairingSewingKitUsageNUD = new Day2eEditor.DarkNumericUpDown();
             RepairingLeatherSewingKitUsageL = new Label();
-            RepairingLeatherSewingKitUsageNUD = new NumericUpDown();
+            RepairingLeatherSewingKitUsageNUD = new Day2eEditor.DarkNumericUpDown();
             RepairingWeaponCleaningKitUsageL = new Label();
-            RepairingWeaponCleaningKitUsageNUD = new NumericUpDown();
+            RepairingWeaponCleaningKitUsageNUD = new Day2eEditor.DarkNumericUpDown();
             RepairingWhetstoneUsageL = new Label();
-            RepairingWhetstoneUsageNUD = new NumericUpDown();
+            RepairingWhetstoneUsageNUD = new Day2eEditor.DarkNumericUpDown();
             RepairingTireRepairKitUsageL = new Label();
-            RepairingTireRepairKitUsageNUD = new NumericUpDown();
+            RepairingTireRepairKitUsageNUD = new Day2eEditor.DarkNumericUpDown();
             RepairingElectronicRepairKitUsageL = new Label();
-            RepairingElectronicRepairKitUsageNUD = new NumericUpDown();
+            RepairingElectronicRepairKitUsageNUD = new Day2eEditor.DarkNumericUpDown();
             RepairingEpoxyPuttyUsageL = new Label();
-            RepairingEpoxyPuttyUsageNUD = new NumericUpDown();
-            groupBox3 = new GroupBox();
+            RepairingEpoxyPuttyUsageNUD = new Day2eEditor.DarkNumericUpDown();
+            groupBox3 = new Day2eEditor.DarkGroupBox();
             ToolWearToolDamagePerUseL = new Label();
-            ToolWearToolDamagePerUseNUD = new NumericUpDown();
+            ToolWearToolDamagePerUseNUD = new Day2eEditor.DarkNumericUpDown();
             ToolWearWearPartDamagePerUseL = new Label();
-            ToolWearWearPartDamagePerUseNUD = new NumericUpDown();
+            ToolWearWearPartDamagePerUseNUD = new Day2eEditor.DarkNumericUpDown();
             groupBox1.SuspendLayout();
             groupBox2.SuspendLayout();
             groupBox3.SuspendLayout();
@@ -74,7 +74,6 @@
             //
             groupBox1.Controls.Add(DebugLoggingL);
             groupBox1.Controls.Add(DebugLoggingCB);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
@@ -104,7 +103,6 @@
             groupBox2.Controls.Add(RepairingElectronicRepairKitUsageNUD);
             groupBox2.Controls.Add(RepairingEpoxyPuttyUsageL);
             groupBox2.Controls.Add(RepairingEpoxyPuttyUsageNUD);
-            groupBox2.ForeColor = SystemColors.Control;
             groupBox2.Location = new Point(0, 63);
             groupBox2.Margin = new Padding(4, 3, 4, 3);
             groupBox2.Name = "groupBox2";
@@ -120,7 +118,6 @@
             groupBox3.Controls.Add(ToolWearToolDamagePerUseNUD);
             groupBox3.Controls.Add(ToolWearWearPartDamagePerUseL);
             groupBox3.Controls.Add(ToolWearWearPartDamagePerUseNUD);
-            groupBox3.ForeColor = SystemColors.Control;
             groupBox3.Location = new Point(0, 358);
             groupBox3.Margin = new Padding(4, 3, 4, 3);
             groupBox3.Name = "groupBox3";
@@ -133,7 +130,7 @@
             // DebugLoggingL
             //
             DebugLoggingL.AutoSize = true;
-            DebugLoggingL.ForeColor = Color.FromArgb(220, 220, 220);
+            DebugLoggingL.ForeColor = Color.FromArgb(230, 230, 230);
             DebugLoggingL.Location = new Point(11, 25);
             DebugLoggingL.Margin = new Padding(4, 0, 4, 0);
             DebugLoggingL.Name = "DebugLoggingL";
@@ -149,13 +146,12 @@
             DebugLoggingCB.Name = "DebugLoggingCB";
             DebugLoggingCB.Size = new Size(15, 14);
             DebugLoggingCB.TabIndex = 1;
-            DebugLoggingCB.UseVisualStyleBackColor = true;
             DebugLoggingCB.CheckedChanged += DebugLoggingCB_CheckedChanged;
             //
             // RepairingAllowRepairFromRuinedL
             //
             RepairingAllowRepairFromRuinedL.AutoSize = true;
-            RepairingAllowRepairFromRuinedL.ForeColor = Color.FromArgb(220, 220, 220);
+            RepairingAllowRepairFromRuinedL.ForeColor = Color.FromArgb(230, 230, 230);
             RepairingAllowRepairFromRuinedL.Location = new Point(11, 25);
             RepairingAllowRepairFromRuinedL.Margin = new Padding(4, 0, 4, 0);
             RepairingAllowRepairFromRuinedL.Name = "RepairingAllowRepairFromRuinedL";
@@ -171,13 +167,12 @@
             RepairingAllowRepairFromRuinedCB.Name = "RepairingAllowRepairFromRuinedCB";
             RepairingAllowRepairFromRuinedCB.Size = new Size(15, 14);
             RepairingAllowRepairFromRuinedCB.TabIndex = 4;
-            RepairingAllowRepairFromRuinedCB.UseVisualStyleBackColor = true;
             RepairingAllowRepairFromRuinedCB.CheckedChanged += RepairingAllowRepairFromRuinedCB_CheckedChanged;
             //
             // RepairingRuinedPunishmentMultiplierL
             //
             RepairingRuinedPunishmentMultiplierL.AutoSize = true;
-            RepairingRuinedPunishmentMultiplierL.ForeColor = Color.FromArgb(220, 220, 220);
+            RepairingRuinedPunishmentMultiplierL.ForeColor = Color.FromArgb(230, 230, 230);
             RepairingRuinedPunishmentMultiplierL.Location = new Point(11, 54);
             RepairingRuinedPunishmentMultiplierL.Margin = new Padding(4, 0, 4, 0);
             RepairingRuinedPunishmentMultiplierL.Name = "RepairingRuinedPunishmentMultiplierL";
@@ -187,12 +182,13 @@
             //
             // RepairingRuinedPunishmentMultiplierNUD
             //
-            RepairingRuinedPunishmentMultiplierNUD.BackColor = Color.FromArgb(60, 63, 65);
-            RepairingRuinedPunishmentMultiplierNUD.ForeColor = SystemColors.Control;
+            RepairingRuinedPunishmentMultiplierNUD.BackColor = Color.FromArgb(56, 56, 56);
+            RepairingRuinedPunishmentMultiplierNUD.ForeColor = Color.FromArgb(230, 230, 230);
             RepairingRuinedPunishmentMultiplierNUD.Location = new Point(190, 51);
             RepairingRuinedPunishmentMultiplierNUD.Margin = new Padding(4, 3, 4, 3);
             RepairingRuinedPunishmentMultiplierNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             RepairingRuinedPunishmentMultiplierNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
+            RepairingRuinedPunishmentMultiplierNUD.BorderStyle = BorderStyle.FixedSingle;
             RepairingRuinedPunishmentMultiplierNUD.Name = "RepairingRuinedPunishmentMultiplierNUD";
             RepairingRuinedPunishmentMultiplierNUD.Size = new Size(230, 23);
             RepairingRuinedPunishmentMultiplierNUD.TabIndex = 6;
@@ -202,7 +198,7 @@
             // RepairingSewingKitUsageL
             //
             RepairingSewingKitUsageL.AutoSize = true;
-            RepairingSewingKitUsageL.ForeColor = Color.FromArgb(220, 220, 220);
+            RepairingSewingKitUsageL.ForeColor = Color.FromArgb(230, 230, 230);
             RepairingSewingKitUsageL.Location = new Point(11, 83);
             RepairingSewingKitUsageL.Margin = new Padding(4, 0, 4, 0);
             RepairingSewingKitUsageL.Name = "RepairingSewingKitUsageL";
@@ -212,12 +208,13 @@
             //
             // RepairingSewingKitUsageNUD
             //
-            RepairingSewingKitUsageNUD.BackColor = Color.FromArgb(60, 63, 65);
-            RepairingSewingKitUsageNUD.ForeColor = SystemColors.Control;
+            RepairingSewingKitUsageNUD.BackColor = Color.FromArgb(56, 56, 56);
+            RepairingSewingKitUsageNUD.ForeColor = Color.FromArgb(230, 230, 230);
             RepairingSewingKitUsageNUD.Location = new Point(190, 80);
             RepairingSewingKitUsageNUD.Margin = new Padding(4, 3, 4, 3);
             RepairingSewingKitUsageNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             RepairingSewingKitUsageNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
+            RepairingSewingKitUsageNUD.BorderStyle = BorderStyle.FixedSingle;
             RepairingSewingKitUsageNUD.Name = "RepairingSewingKitUsageNUD";
             RepairingSewingKitUsageNUD.Size = new Size(230, 23);
             RepairingSewingKitUsageNUD.TabIndex = 8;
@@ -227,7 +224,7 @@
             // RepairingLeatherSewingKitUsageL
             //
             RepairingLeatherSewingKitUsageL.AutoSize = true;
-            RepairingLeatherSewingKitUsageL.ForeColor = Color.FromArgb(220, 220, 220);
+            RepairingLeatherSewingKitUsageL.ForeColor = Color.FromArgb(230, 230, 230);
             RepairingLeatherSewingKitUsageL.Location = new Point(11, 112);
             RepairingLeatherSewingKitUsageL.Margin = new Padding(4, 0, 4, 0);
             RepairingLeatherSewingKitUsageL.Name = "RepairingLeatherSewingKitUsageL";
@@ -237,12 +234,13 @@
             //
             // RepairingLeatherSewingKitUsageNUD
             //
-            RepairingLeatherSewingKitUsageNUD.BackColor = Color.FromArgb(60, 63, 65);
-            RepairingLeatherSewingKitUsageNUD.ForeColor = SystemColors.Control;
+            RepairingLeatherSewingKitUsageNUD.BackColor = Color.FromArgb(56, 56, 56);
+            RepairingLeatherSewingKitUsageNUD.ForeColor = Color.FromArgb(230, 230, 230);
             RepairingLeatherSewingKitUsageNUD.Location = new Point(190, 109);
             RepairingLeatherSewingKitUsageNUD.Margin = new Padding(4, 3, 4, 3);
             RepairingLeatherSewingKitUsageNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             RepairingLeatherSewingKitUsageNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
+            RepairingLeatherSewingKitUsageNUD.BorderStyle = BorderStyle.FixedSingle;
             RepairingLeatherSewingKitUsageNUD.Name = "RepairingLeatherSewingKitUsageNUD";
             RepairingLeatherSewingKitUsageNUD.Size = new Size(230, 23);
             RepairingLeatherSewingKitUsageNUD.TabIndex = 10;
@@ -252,7 +250,7 @@
             // RepairingWeaponCleaningKitUsageL
             //
             RepairingWeaponCleaningKitUsageL.AutoSize = true;
-            RepairingWeaponCleaningKitUsageL.ForeColor = Color.FromArgb(220, 220, 220);
+            RepairingWeaponCleaningKitUsageL.ForeColor = Color.FromArgb(230, 230, 230);
             RepairingWeaponCleaningKitUsageL.Location = new Point(11, 141);
             RepairingWeaponCleaningKitUsageL.Margin = new Padding(4, 0, 4, 0);
             RepairingWeaponCleaningKitUsageL.Name = "RepairingWeaponCleaningKitUsageL";
@@ -262,12 +260,13 @@
             //
             // RepairingWeaponCleaningKitUsageNUD
             //
-            RepairingWeaponCleaningKitUsageNUD.BackColor = Color.FromArgb(60, 63, 65);
-            RepairingWeaponCleaningKitUsageNUD.ForeColor = SystemColors.Control;
+            RepairingWeaponCleaningKitUsageNUD.BackColor = Color.FromArgb(56, 56, 56);
+            RepairingWeaponCleaningKitUsageNUD.ForeColor = Color.FromArgb(230, 230, 230);
             RepairingWeaponCleaningKitUsageNUD.Location = new Point(190, 138);
             RepairingWeaponCleaningKitUsageNUD.Margin = new Padding(4, 3, 4, 3);
             RepairingWeaponCleaningKitUsageNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             RepairingWeaponCleaningKitUsageNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
+            RepairingWeaponCleaningKitUsageNUD.BorderStyle = BorderStyle.FixedSingle;
             RepairingWeaponCleaningKitUsageNUD.Name = "RepairingWeaponCleaningKitUsageNUD";
             RepairingWeaponCleaningKitUsageNUD.Size = new Size(230, 23);
             RepairingWeaponCleaningKitUsageNUD.TabIndex = 12;
@@ -277,7 +276,7 @@
             // RepairingWhetstoneUsageL
             //
             RepairingWhetstoneUsageL.AutoSize = true;
-            RepairingWhetstoneUsageL.ForeColor = Color.FromArgb(220, 220, 220);
+            RepairingWhetstoneUsageL.ForeColor = Color.FromArgb(230, 230, 230);
             RepairingWhetstoneUsageL.Location = new Point(11, 170);
             RepairingWhetstoneUsageL.Margin = new Padding(4, 0, 4, 0);
             RepairingWhetstoneUsageL.Name = "RepairingWhetstoneUsageL";
@@ -287,12 +286,13 @@
             //
             // RepairingWhetstoneUsageNUD
             //
-            RepairingWhetstoneUsageNUD.BackColor = Color.FromArgb(60, 63, 65);
-            RepairingWhetstoneUsageNUD.ForeColor = SystemColors.Control;
+            RepairingWhetstoneUsageNUD.BackColor = Color.FromArgb(56, 56, 56);
+            RepairingWhetstoneUsageNUD.ForeColor = Color.FromArgb(230, 230, 230);
             RepairingWhetstoneUsageNUD.Location = new Point(190, 167);
             RepairingWhetstoneUsageNUD.Margin = new Padding(4, 3, 4, 3);
             RepairingWhetstoneUsageNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             RepairingWhetstoneUsageNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
+            RepairingWhetstoneUsageNUD.BorderStyle = BorderStyle.FixedSingle;
             RepairingWhetstoneUsageNUD.Name = "RepairingWhetstoneUsageNUD";
             RepairingWhetstoneUsageNUD.Size = new Size(230, 23);
             RepairingWhetstoneUsageNUD.TabIndex = 14;
@@ -302,7 +302,7 @@
             // RepairingTireRepairKitUsageL
             //
             RepairingTireRepairKitUsageL.AutoSize = true;
-            RepairingTireRepairKitUsageL.ForeColor = Color.FromArgb(220, 220, 220);
+            RepairingTireRepairKitUsageL.ForeColor = Color.FromArgb(230, 230, 230);
             RepairingTireRepairKitUsageL.Location = new Point(11, 199);
             RepairingTireRepairKitUsageL.Margin = new Padding(4, 0, 4, 0);
             RepairingTireRepairKitUsageL.Name = "RepairingTireRepairKitUsageL";
@@ -312,12 +312,13 @@
             //
             // RepairingTireRepairKitUsageNUD
             //
-            RepairingTireRepairKitUsageNUD.BackColor = Color.FromArgb(60, 63, 65);
-            RepairingTireRepairKitUsageNUD.ForeColor = SystemColors.Control;
+            RepairingTireRepairKitUsageNUD.BackColor = Color.FromArgb(56, 56, 56);
+            RepairingTireRepairKitUsageNUD.ForeColor = Color.FromArgb(230, 230, 230);
             RepairingTireRepairKitUsageNUD.Location = new Point(190, 196);
             RepairingTireRepairKitUsageNUD.Margin = new Padding(4, 3, 4, 3);
             RepairingTireRepairKitUsageNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             RepairingTireRepairKitUsageNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
+            RepairingTireRepairKitUsageNUD.BorderStyle = BorderStyle.FixedSingle;
             RepairingTireRepairKitUsageNUD.Name = "RepairingTireRepairKitUsageNUD";
             RepairingTireRepairKitUsageNUD.Size = new Size(230, 23);
             RepairingTireRepairKitUsageNUD.TabIndex = 16;
@@ -327,7 +328,7 @@
             // RepairingElectronicRepairKitUsageL
             //
             RepairingElectronicRepairKitUsageL.AutoSize = true;
-            RepairingElectronicRepairKitUsageL.ForeColor = Color.FromArgb(220, 220, 220);
+            RepairingElectronicRepairKitUsageL.ForeColor = Color.FromArgb(230, 230, 230);
             RepairingElectronicRepairKitUsageL.Location = new Point(11, 228);
             RepairingElectronicRepairKitUsageL.Margin = new Padding(4, 0, 4, 0);
             RepairingElectronicRepairKitUsageL.Name = "RepairingElectronicRepairKitUsageL";
@@ -337,12 +338,13 @@
             //
             // RepairingElectronicRepairKitUsageNUD
             //
-            RepairingElectronicRepairKitUsageNUD.BackColor = Color.FromArgb(60, 63, 65);
-            RepairingElectronicRepairKitUsageNUD.ForeColor = SystemColors.Control;
+            RepairingElectronicRepairKitUsageNUD.BackColor = Color.FromArgb(56, 56, 56);
+            RepairingElectronicRepairKitUsageNUD.ForeColor = Color.FromArgb(230, 230, 230);
             RepairingElectronicRepairKitUsageNUD.Location = new Point(190, 225);
             RepairingElectronicRepairKitUsageNUD.Margin = new Padding(4, 3, 4, 3);
             RepairingElectronicRepairKitUsageNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             RepairingElectronicRepairKitUsageNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
+            RepairingElectronicRepairKitUsageNUD.BorderStyle = BorderStyle.FixedSingle;
             RepairingElectronicRepairKitUsageNUD.Name = "RepairingElectronicRepairKitUsageNUD";
             RepairingElectronicRepairKitUsageNUD.Size = new Size(230, 23);
             RepairingElectronicRepairKitUsageNUD.TabIndex = 18;
@@ -352,7 +354,7 @@
             // RepairingEpoxyPuttyUsageL
             //
             RepairingEpoxyPuttyUsageL.AutoSize = true;
-            RepairingEpoxyPuttyUsageL.ForeColor = Color.FromArgb(220, 220, 220);
+            RepairingEpoxyPuttyUsageL.ForeColor = Color.FromArgb(230, 230, 230);
             RepairingEpoxyPuttyUsageL.Location = new Point(11, 257);
             RepairingEpoxyPuttyUsageL.Margin = new Padding(4, 0, 4, 0);
             RepairingEpoxyPuttyUsageL.Name = "RepairingEpoxyPuttyUsageL";
@@ -362,12 +364,13 @@
             //
             // RepairingEpoxyPuttyUsageNUD
             //
-            RepairingEpoxyPuttyUsageNUD.BackColor = Color.FromArgb(60, 63, 65);
-            RepairingEpoxyPuttyUsageNUD.ForeColor = SystemColors.Control;
+            RepairingEpoxyPuttyUsageNUD.BackColor = Color.FromArgb(56, 56, 56);
+            RepairingEpoxyPuttyUsageNUD.ForeColor = Color.FromArgb(230, 230, 230);
             RepairingEpoxyPuttyUsageNUD.Location = new Point(190, 254);
             RepairingEpoxyPuttyUsageNUD.Margin = new Padding(4, 3, 4, 3);
             RepairingEpoxyPuttyUsageNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             RepairingEpoxyPuttyUsageNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
+            RepairingEpoxyPuttyUsageNUD.BorderStyle = BorderStyle.FixedSingle;
             RepairingEpoxyPuttyUsageNUD.Name = "RepairingEpoxyPuttyUsageNUD";
             RepairingEpoxyPuttyUsageNUD.Size = new Size(230, 23);
             RepairingEpoxyPuttyUsageNUD.TabIndex = 20;
@@ -377,7 +380,7 @@
             // ToolWearToolDamagePerUseL
             //
             ToolWearToolDamagePerUseL.AutoSize = true;
-            ToolWearToolDamagePerUseL.ForeColor = Color.FromArgb(220, 220, 220);
+            ToolWearToolDamagePerUseL.ForeColor = Color.FromArgb(230, 230, 230);
             ToolWearToolDamagePerUseL.Location = new Point(11, 25);
             ToolWearToolDamagePerUseL.Margin = new Padding(4, 0, 4, 0);
             ToolWearToolDamagePerUseL.Name = "ToolWearToolDamagePerUseL";
@@ -387,13 +390,14 @@
             //
             // ToolWearToolDamagePerUseNUD
             //
-            ToolWearToolDamagePerUseNUD.BackColor = Color.FromArgb(60, 63, 65);
+            ToolWearToolDamagePerUseNUD.BackColor = Color.FromArgb(56, 56, 56);
             ToolWearToolDamagePerUseNUD.DecimalPlaces = 2;
-            ToolWearToolDamagePerUseNUD.ForeColor = SystemColors.Control;
+            ToolWearToolDamagePerUseNUD.ForeColor = Color.FromArgb(230, 230, 230);
             ToolWearToolDamagePerUseNUD.Location = new Point(190, 22);
             ToolWearToolDamagePerUseNUD.Margin = new Padding(4, 3, 4, 3);
             ToolWearToolDamagePerUseNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             ToolWearToolDamagePerUseNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
+            ToolWearToolDamagePerUseNUD.BorderStyle = BorderStyle.FixedSingle;
             ToolWearToolDamagePerUseNUD.Name = "ToolWearToolDamagePerUseNUD";
             ToolWearToolDamagePerUseNUD.Size = new Size(230, 23);
             ToolWearToolDamagePerUseNUD.TabIndex = 23;
@@ -403,7 +407,7 @@
             // ToolWearWearPartDamagePerUseL
             //
             ToolWearWearPartDamagePerUseL.AutoSize = true;
-            ToolWearWearPartDamagePerUseL.ForeColor = Color.FromArgb(220, 220, 220);
+            ToolWearWearPartDamagePerUseL.ForeColor = Color.FromArgb(230, 230, 230);
             ToolWearWearPartDamagePerUseL.Location = new Point(11, 54);
             ToolWearWearPartDamagePerUseL.Margin = new Padding(4, 0, 4, 0);
             ToolWearWearPartDamagePerUseL.Name = "ToolWearWearPartDamagePerUseL";
@@ -413,13 +417,14 @@
             //
             // ToolWearWearPartDamagePerUseNUD
             //
-            ToolWearWearPartDamagePerUseNUD.BackColor = Color.FromArgb(60, 63, 65);
+            ToolWearWearPartDamagePerUseNUD.BackColor = Color.FromArgb(56, 56, 56);
             ToolWearWearPartDamagePerUseNUD.DecimalPlaces = 2;
-            ToolWearWearPartDamagePerUseNUD.ForeColor = SystemColors.Control;
+            ToolWearWearPartDamagePerUseNUD.ForeColor = Color.FromArgb(230, 230, 230);
             ToolWearWearPartDamagePerUseNUD.Location = new Point(190, 51);
             ToolWearWearPartDamagePerUseNUD.Margin = new Padding(4, 3, 4, 3);
             ToolWearWearPartDamagePerUseNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             ToolWearWearPartDamagePerUseNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
+            ToolWearWearPartDamagePerUseNUD.BorderStyle = BorderStyle.FixedSingle;
             ToolWearWearPartDamagePerUseNUD.Name = "ToolWearWearPartDamagePerUseNUD";
             ToolWearWearPartDamagePerUseNUD.Size = new Size(230, 23);
             ToolWearWearPartDamagePerUseNUD.TabIndex = 25;
@@ -430,11 +435,11 @@
             //
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
             Controls.Add(groupBox2);
             Controls.Add(groupBox3);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "CapareWorkBenchGeneralControl";
             Size = new Size(435, 450);
             groupBox1.ResumeLayout(false);
@@ -458,32 +463,32 @@
 
         #endregion
 
-        private GroupBox groupBox1;
+        private Day2eEditor.DarkGroupBox groupBox1;
         private Label DebugLoggingL;
-        private CheckBox DebugLoggingCB;
-        private GroupBox groupBox2;
+        private Day2eEditor.DarkCheckBox DebugLoggingCB;
+        private Day2eEditor.DarkGroupBox groupBox2;
         private Label RepairingAllowRepairFromRuinedL;
-        private CheckBox RepairingAllowRepairFromRuinedCB;
+        private Day2eEditor.DarkCheckBox RepairingAllowRepairFromRuinedCB;
         private Label RepairingRuinedPunishmentMultiplierL;
-        private NumericUpDown RepairingRuinedPunishmentMultiplierNUD;
+        private Day2eEditor.DarkNumericUpDown RepairingRuinedPunishmentMultiplierNUD;
         private Label RepairingSewingKitUsageL;
-        private NumericUpDown RepairingSewingKitUsageNUD;
+        private Day2eEditor.DarkNumericUpDown RepairingSewingKitUsageNUD;
         private Label RepairingLeatherSewingKitUsageL;
-        private NumericUpDown RepairingLeatherSewingKitUsageNUD;
+        private Day2eEditor.DarkNumericUpDown RepairingLeatherSewingKitUsageNUD;
         private Label RepairingWeaponCleaningKitUsageL;
-        private NumericUpDown RepairingWeaponCleaningKitUsageNUD;
+        private Day2eEditor.DarkNumericUpDown RepairingWeaponCleaningKitUsageNUD;
         private Label RepairingWhetstoneUsageL;
-        private NumericUpDown RepairingWhetstoneUsageNUD;
+        private Day2eEditor.DarkNumericUpDown RepairingWhetstoneUsageNUD;
         private Label RepairingTireRepairKitUsageL;
-        private NumericUpDown RepairingTireRepairKitUsageNUD;
+        private Day2eEditor.DarkNumericUpDown RepairingTireRepairKitUsageNUD;
         private Label RepairingElectronicRepairKitUsageL;
-        private NumericUpDown RepairingElectronicRepairKitUsageNUD;
+        private Day2eEditor.DarkNumericUpDown RepairingElectronicRepairKitUsageNUD;
         private Label RepairingEpoxyPuttyUsageL;
-        private NumericUpDown RepairingEpoxyPuttyUsageNUD;
-        private GroupBox groupBox3;
+        private Day2eEditor.DarkNumericUpDown RepairingEpoxyPuttyUsageNUD;
+        private Day2eEditor.DarkGroupBox groupBox3;
         private Label ToolWearToolDamagePerUseL;
-        private NumericUpDown ToolWearToolDamagePerUseNUD;
+        private Day2eEditor.DarkNumericUpDown ToolWearToolDamagePerUseNUD;
         private Label ToolWearWearPartDamagePerUseL;
-        private NumericUpDown ToolWearWearPartDamagePerUseNUD;
+        private Day2eEditor.DarkNumericUpDown ToolWearWearPartDamagePerUseNUD;
     }
 }

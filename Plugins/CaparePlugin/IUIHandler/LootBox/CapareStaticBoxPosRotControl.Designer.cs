@@ -28,15 +28,15 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
             PositionL = new Label();
-            PositionXNUD = new NumericUpDown();
-            PositionYNUD = new NumericUpDown();
-            PositionZNUD = new NumericUpDown();
+            PositionXNUD = new Day2eEditor.DarkNumericUpDown();
+            PositionYNUD = new Day2eEditor.DarkNumericUpDown();
+            PositionZNUD = new Day2eEditor.DarkNumericUpDown();
             RotationL = new Label();
-            RotationXNUD = new NumericUpDown();
-            RotationYNUD = new NumericUpDown();
-            RotationZNUD = new NumericUpDown();
+            RotationXNUD = new Day2eEditor.DarkNumericUpDown();
+            RotationYNUD = new Day2eEditor.DarkNumericUpDown();
+            RotationZNUD = new Day2eEditor.DarkNumericUpDown();
             groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)PositionXNUD).BeginInit();
             ((System.ComponentModel.ISupportInitialize)PositionYNUD).BeginInit();
@@ -56,7 +56,6 @@
             groupBox1.Controls.Add(RotationXNUD);
             groupBox1.Controls.Add(RotationYNUD);
             groupBox1.Controls.Add(RotationZNUD);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
@@ -69,7 +68,7 @@
             // PositionL
             //
             PositionL.AutoSize = true;
-            PositionL.ForeColor = Color.FromArgb(220, 220, 220);
+            PositionL.ForeColor = Color.FromArgb(230, 230, 230);
             PositionL.Location = new Point(11, 25);
             PositionL.Margin = new Padding(4, 0, 4, 0);
             PositionL.Name = "PositionL";
@@ -79,13 +78,14 @@
             //
             // PositionXNUD
             //
-            PositionXNUD.BackColor = Color.FromArgb(60, 63, 65);
+            PositionXNUD.BackColor = Color.FromArgb(56, 56, 56);
             PositionXNUD.DecimalPlaces = 3;
-            PositionXNUD.ForeColor = SystemColors.Control;
+            PositionXNUD.ForeColor = Color.FromArgb(230, 230, 230);
             PositionXNUD.Location = new Point(190, 22);
             PositionXNUD.Margin = new Padding(4, 3, 4, 3);
             PositionXNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             PositionXNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
+            PositionXNUD.BorderStyle = BorderStyle.FixedSingle;
             PositionXNUD.Name = "PositionXNUD";
             PositionXNUD.Size = new Size(74, 23);
             PositionXNUD.TabIndex = 1;
@@ -94,13 +94,14 @@
             //
             // PositionYNUD
             //
-            PositionYNUD.BackColor = Color.FromArgb(60, 63, 65);
+            PositionYNUD.BackColor = Color.FromArgb(56, 56, 56);
             PositionYNUD.DecimalPlaces = 3;
-            PositionYNUD.ForeColor = SystemColors.Control;
+            PositionYNUD.ForeColor = Color.FromArgb(230, 230, 230);
             PositionYNUD.Location = new Point(268, 22);
             PositionYNUD.Margin = new Padding(4, 3, 4, 3);
             PositionYNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             PositionYNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
+            PositionYNUD.BorderStyle = BorderStyle.FixedSingle;
             PositionYNUD.Name = "PositionYNUD";
             PositionYNUD.Size = new Size(74, 23);
             PositionYNUD.TabIndex = 2;
@@ -109,13 +110,14 @@
             //
             // PositionZNUD
             //
-            PositionZNUD.BackColor = Color.FromArgb(60, 63, 65);
+            PositionZNUD.BackColor = Color.FromArgb(56, 56, 56);
             PositionZNUD.DecimalPlaces = 3;
-            PositionZNUD.ForeColor = SystemColors.Control;
+            PositionZNUD.ForeColor = Color.FromArgb(230, 230, 230);
             PositionZNUD.Location = new Point(346, 22);
             PositionZNUD.Margin = new Padding(4, 3, 4, 3);
             PositionZNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             PositionZNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
+            PositionZNUD.BorderStyle = BorderStyle.FixedSingle;
             PositionZNUD.Name = "PositionZNUD";
             PositionZNUD.Size = new Size(74, 23);
             PositionZNUD.TabIndex = 3;
@@ -125,7 +127,7 @@
             // RotationL
             //
             RotationL.AutoSize = true;
-            RotationL.ForeColor = Color.FromArgb(220, 220, 220);
+            RotationL.ForeColor = Color.FromArgb(230, 230, 230);
             RotationL.Location = new Point(11, 54);
             RotationL.Margin = new Padding(4, 0, 4, 0);
             RotationL.Name = "RotationL";
@@ -135,13 +137,14 @@
             //
             // RotationXNUD
             //
-            RotationXNUD.BackColor = Color.FromArgb(60, 63, 65);
+            RotationXNUD.BackColor = Color.FromArgb(56, 56, 56);
             RotationXNUD.DecimalPlaces = 3;
-            RotationXNUD.ForeColor = SystemColors.Control;
+            RotationXNUD.ForeColor = Color.FromArgb(230, 230, 230);
             RotationXNUD.Location = new Point(190, 51);
             RotationXNUD.Margin = new Padding(4, 3, 4, 3);
             RotationXNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             RotationXNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
+            RotationXNUD.BorderStyle = BorderStyle.FixedSingle;
             RotationXNUD.Name = "RotationXNUD";
             RotationXNUD.Size = new Size(74, 23);
             RotationXNUD.TabIndex = 6;
@@ -150,13 +153,14 @@
             //
             // RotationYNUD
             //
-            RotationYNUD.BackColor = Color.FromArgb(60, 63, 65);
+            RotationYNUD.BackColor = Color.FromArgb(56, 56, 56);
             RotationYNUD.DecimalPlaces = 3;
-            RotationYNUD.ForeColor = SystemColors.Control;
+            RotationYNUD.ForeColor = Color.FromArgb(230, 230, 230);
             RotationYNUD.Location = new Point(268, 51);
             RotationYNUD.Margin = new Padding(4, 3, 4, 3);
             RotationYNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             RotationYNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
+            RotationYNUD.BorderStyle = BorderStyle.FixedSingle;
             RotationYNUD.Name = "RotationYNUD";
             RotationYNUD.Size = new Size(74, 23);
             RotationYNUD.TabIndex = 7;
@@ -165,13 +169,14 @@
             //
             // RotationZNUD
             //
-            RotationZNUD.BackColor = Color.FromArgb(60, 63, 65);
+            RotationZNUD.BackColor = Color.FromArgb(56, 56, 56);
             RotationZNUD.DecimalPlaces = 3;
-            RotationZNUD.ForeColor = SystemColors.Control;
+            RotationZNUD.ForeColor = Color.FromArgb(230, 230, 230);
             RotationZNUD.Location = new Point(346, 51);
             RotationZNUD.Margin = new Padding(4, 3, 4, 3);
             RotationZNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             RotationZNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
+            RotationZNUD.BorderStyle = BorderStyle.FixedSingle;
             RotationZNUD.Name = "RotationZNUD";
             RotationZNUD.Size = new Size(74, 23);
             RotationZNUD.TabIndex = 8;
@@ -182,9 +187,9 @@
             //
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "CapareStaticBoxPosRotControl";
             Size = new Size(435, 92);
             groupBox1.ResumeLayout(false);
@@ -200,14 +205,14 @@
 
         #endregion
 
-        private GroupBox groupBox1;
+        private Day2eEditor.DarkGroupBox groupBox1;
         private Label PositionL;
-        private NumericUpDown PositionXNUD;
-        private NumericUpDown PositionYNUD;
-        private NumericUpDown PositionZNUD;
+        private Day2eEditor.DarkNumericUpDown PositionXNUD;
+        private Day2eEditor.DarkNumericUpDown PositionYNUD;
+        private Day2eEditor.DarkNumericUpDown PositionZNUD;
         private Label RotationL;
-        private NumericUpDown RotationXNUD;
-        private NumericUpDown RotationYNUD;
-        private NumericUpDown RotationZNUD;
+        private Day2eEditor.DarkNumericUpDown RotationXNUD;
+        private Day2eEditor.DarkNumericUpDown RotationYNUD;
+        private Day2eEditor.DarkNumericUpDown RotationZNUD;
     }
 }

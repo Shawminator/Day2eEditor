@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox95 = new GroupBox();
+            groupBox95 = new Day2eEditor.DarkGroupBox();
             button2 = new Button();
             SpawnLoadoutsLB = new ListBox();
             groupBox95.SuspendLayout();
@@ -38,7 +38,6 @@
             // 
             groupBox95.Controls.Add(button2);
             groupBox95.Controls.Add(SpawnLoadoutsLB);
-            groupBox95.ForeColor = SystemColors.Control;
             groupBox95.Location = new Point(0, 0);
             groupBox95.Margin = new Padding(4, 3, 4, 3);
             groupBox95.Name = "groupBox95";
@@ -53,6 +52,11 @@
             button2.FlatStyle = FlatStyle.Flat;
             button2.Location = new Point(8, 401);
             button2.Margin = new Padding(4, 3, 4, 3);
+            button2.BackColor = Color.FromArgb(76, 194, 255);
+            button2.FlatAppearance.BorderSize = 0;
+            button2.FlatAppearance.MouseOverBackColor = Color.FromArgb(110, 207, 255);
+            button2.ForeColor = Color.Black;
+            button2.UseVisualStyleBackColor = false;
             button2.Name = "button2";
             button2.Size = new Size(314, 27);
             button2.TabIndex = 2;
@@ -61,12 +65,13 @@
             // 
             // SpawnLoadoutsLB
             // 
-            SpawnLoadoutsLB.BackColor = Color.FromArgb(60, 63, 65);
+            SpawnLoadoutsLB.BackColor = Color.FromArgb(56, 56, 56);
             SpawnLoadoutsLB.DrawMode = DrawMode.OwnerDrawFixed;
-            SpawnLoadoutsLB.ForeColor = SystemColors.Control;
+            SpawnLoadoutsLB.ForeColor = Color.FromArgb(230, 230, 230);
             SpawnLoadoutsLB.FormattingEnabled = true;
             SpawnLoadoutsLB.Location = new Point(7, 22);
             SpawnLoadoutsLB.Margin = new Padding(4, 3, 4, 3);
+            SpawnLoadoutsLB.BorderStyle = BorderStyle.None;
             SpawnLoadoutsLB.Name = "SpawnLoadoutsLB";
             SpawnLoadoutsLB.Size = new Size(316, 372);
             SpawnLoadoutsLB.TabIndex = 0;
@@ -76,9 +81,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox95);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionSpawnGearLoadoutsControl";
             Size = new Size(330, 439);
             groupBox95.ResumeLayout(false);
@@ -87,7 +92,7 @@
 
         #endregion
 
-        private GroupBox groupBox95;
+        private Day2eEditor.DarkGroupBox groupBox95;
         private Button button2;
         private ListBox SpawnLoadoutsLB;
     }

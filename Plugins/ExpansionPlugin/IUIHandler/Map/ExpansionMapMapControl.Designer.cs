@@ -28,19 +28,19 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox6 = new GroupBox();
+            groupBox6 = new Day2eEditor.DarkGroupBox();
             flowLayoutPanel1 = new FlowLayoutPanel();
-            EnableMapCB = new CheckBox();
-            EnableHUDGPSCB = new CheckBox();
+            EnableMapCB = new Day2eEditor.DarkCheckBox();
+            EnableHUDGPSCB = new Day2eEditor.DarkCheckBox();
             darkLabel264 = new Label();
-            ShowPlayerPositionCB = new ComboBox();
-            UseMapOnMapItemCB = new CheckBox();
-            CanOpenMapWithKeyBindingCB = new CheckBox();
-            NeedMapItemForKeyBindingCB = new CheckBox();
-            NeedGPSItemForKeyBindingCB = new CheckBox();
-            CreateDeathMarkerCB = new CheckBox();
-            ShowMapStatsCB = new CheckBox();
-            PlayerLocationNotifierCB = new CheckBox();
+            ShowPlayerPositionCB = new Day2eEditor.DarkComboBox();
+            UseMapOnMapItemCB = new Day2eEditor.DarkCheckBox();
+            CanOpenMapWithKeyBindingCB = new Day2eEditor.DarkCheckBox();
+            NeedMapItemForKeyBindingCB = new Day2eEditor.DarkCheckBox();
+            NeedGPSItemForKeyBindingCB = new Day2eEditor.DarkCheckBox();
+            CreateDeathMarkerCB = new Day2eEditor.DarkCheckBox();
+            ShowMapStatsCB = new Day2eEditor.DarkCheckBox();
+            PlayerLocationNotifierCB = new Day2eEditor.DarkCheckBox();
             groupBox6.SuspendLayout();
             flowLayoutPanel1.SuspendLayout();
             SuspendLayout();
@@ -49,7 +49,6 @@
             // 
             groupBox6.Controls.Add(flowLayoutPanel1);
             groupBox6.Dock = DockStyle.Fill;
-            groupBox6.ForeColor = SystemColors.Control;
             groupBox6.Location = new Point(0, 0);
             groupBox6.Margin = new Padding(4, 3, 4, 3);
             groupBox6.Name = "groupBox6";
@@ -82,7 +81,7 @@
             // EnableMapCB
             // 
             EnableMapCB.AutoSize = true;
-            EnableMapCB.ForeColor = SystemColors.Control;
+            EnableMapCB.ForeColor = Color.FromArgb(230, 230, 230);
             EnableMapCB.Location = new Point(4, 3);
             EnableMapCB.Margin = new Padding(4, 3, 4, 3);
             EnableMapCB.Name = "EnableMapCB";
@@ -90,13 +89,12 @@
             EnableMapCB.TabIndex = 0;
             EnableMapCB.Text = "Enable Map";
             EnableMapCB.TextAlign = ContentAlignment.MiddleRight;
-            EnableMapCB.UseVisualStyleBackColor = true;
             EnableMapCB.CheckedChanged += EnableMapCB_CheckedChanged;
             // 
             // EnableHUDGPSCB
             // 
             EnableHUDGPSCB.AutoSize = true;
-            EnableHUDGPSCB.ForeColor = SystemColors.Control;
+            EnableHUDGPSCB.ForeColor = Color.FromArgb(230, 230, 230);
             EnableHUDGPSCB.Location = new Point(4, 28);
             EnableHUDGPSCB.Margin = new Padding(4, 3, 4, 3);
             EnableHUDGPSCB.Name = "EnableHUDGPSCB";
@@ -104,13 +102,12 @@
             EnableHUDGPSCB.TabIndex = 0;
             EnableHUDGPSCB.Text = "Enable HUD GPS";
             EnableHUDGPSCB.TextAlign = ContentAlignment.MiddleRight;
-            EnableHUDGPSCB.UseVisualStyleBackColor = true;
             EnableHUDGPSCB.CheckedChanged += EnableHUDGPSCB_CheckedChanged;
             // 
             // darkLabel264
             // 
             darkLabel264.AutoSize = true;
-            darkLabel264.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel264.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel264.Location = new Point(4, 50);
             darkLabel264.Margin = new Padding(4, 0, 4, 0);
             darkLabel264.Name = "darkLabel264";
@@ -120,8 +117,8 @@
             // 
             // ShowPlayerPositionCB
             // 
-            ShowPlayerPositionCB.BackColor = Color.FromArgb(60, 63, 65);
-            ShowPlayerPositionCB.ForeColor = SystemColors.Control;
+            ShowPlayerPositionCB.BackColor = Color.FromArgb(56, 56, 56);
+            ShowPlayerPositionCB.ForeColor = Color.FromArgb(230, 230, 230);
             ShowPlayerPositionCB.FormattingEnabled = true;
             ShowPlayerPositionCB.Items.AddRange(new object[] { "not visible", "visible", "visible if the player have a compass" });
             ShowPlayerPositionCB.Location = new Point(4, 68);
@@ -134,7 +131,7 @@
             // UseMapOnMapItemCB
             // 
             UseMapOnMapItemCB.AutoSize = true;
-            UseMapOnMapItemCB.ForeColor = SystemColors.Control;
+            UseMapOnMapItemCB.ForeColor = Color.FromArgb(230, 230, 230);
             UseMapOnMapItemCB.Location = new Point(4, 97);
             UseMapOnMapItemCB.Margin = new Padding(4, 3, 4, 3);
             UseMapOnMapItemCB.Name = "UseMapOnMapItemCB";
@@ -142,13 +139,12 @@
             UseMapOnMapItemCB.TabIndex = 1;
             UseMapOnMapItemCB.Text = "Use Map On Map Item";
             UseMapOnMapItemCB.TextAlign = ContentAlignment.MiddleRight;
-            UseMapOnMapItemCB.UseVisualStyleBackColor = true;
             UseMapOnMapItemCB.CheckedChanged += UseMapOnMapItemCB_CheckedChanged;
             // 
             // CanOpenMapWithKeyBindingCB
             // 
             CanOpenMapWithKeyBindingCB.AutoSize = true;
-            CanOpenMapWithKeyBindingCB.ForeColor = SystemColors.Control;
+            CanOpenMapWithKeyBindingCB.ForeColor = Color.FromArgb(230, 230, 230);
             CanOpenMapWithKeyBindingCB.Location = new Point(4, 122);
             CanOpenMapWithKeyBindingCB.Margin = new Padding(4, 3, 4, 3);
             CanOpenMapWithKeyBindingCB.Name = "CanOpenMapWithKeyBindingCB";
@@ -156,13 +152,12 @@
             CanOpenMapWithKeyBindingCB.TabIndex = 5;
             CanOpenMapWithKeyBindingCB.Text = "Can Open Map With Key Binding";
             CanOpenMapWithKeyBindingCB.TextAlign = ContentAlignment.MiddleRight;
-            CanOpenMapWithKeyBindingCB.UseVisualStyleBackColor = true;
             CanOpenMapWithKeyBindingCB.CheckedChanged += CanOpenMapWithKeyBindingCB_CheckedChanged;
             // 
             // NeedMapItemForKeyBindingCB
             // 
             NeedMapItemForKeyBindingCB.AutoSize = true;
-            NeedMapItemForKeyBindingCB.ForeColor = SystemColors.Control;
+            NeedMapItemForKeyBindingCB.ForeColor = Color.FromArgb(230, 230, 230);
             NeedMapItemForKeyBindingCB.Location = new Point(4, 147);
             NeedMapItemForKeyBindingCB.Margin = new Padding(4, 3, 4, 3);
             NeedMapItemForKeyBindingCB.Name = "NeedMapItemForKeyBindingCB";
@@ -170,13 +165,12 @@
             NeedMapItemForKeyBindingCB.TabIndex = 7;
             NeedMapItemForKeyBindingCB.Text = "Need Map Item For Key Binding";
             NeedMapItemForKeyBindingCB.TextAlign = ContentAlignment.MiddleCenter;
-            NeedMapItemForKeyBindingCB.UseVisualStyleBackColor = true;
             NeedMapItemForKeyBindingCB.CheckedChanged += NeedMapItemForKeyBindingCB_CheckedChanged;
             // 
             // NeedGPSItemForKeyBindingCB
             // 
             NeedGPSItemForKeyBindingCB.AutoSize = true;
-            NeedGPSItemForKeyBindingCB.ForeColor = SystemColors.Control;
+            NeedGPSItemForKeyBindingCB.ForeColor = Color.FromArgb(230, 230, 230);
             NeedGPSItemForKeyBindingCB.Location = new Point(4, 172);
             NeedGPSItemForKeyBindingCB.Margin = new Padding(4, 3, 4, 3);
             NeedGPSItemForKeyBindingCB.Name = "NeedGPSItemForKeyBindingCB";
@@ -184,13 +178,12 @@
             NeedGPSItemForKeyBindingCB.TabIndex = 6;
             NeedGPSItemForKeyBindingCB.Text = "Need GPS Item For Key Binding";
             NeedGPSItemForKeyBindingCB.TextAlign = ContentAlignment.MiddleRight;
-            NeedGPSItemForKeyBindingCB.UseVisualStyleBackColor = true;
             NeedGPSItemForKeyBindingCB.CheckedChanged += NeedGPSItemForKeyBindingCB_CheckedChanged;
             // 
             // CreateDeathMarkerCB
             // 
             CreateDeathMarkerCB.AutoSize = true;
-            CreateDeathMarkerCB.ForeColor = SystemColors.Control;
+            CreateDeathMarkerCB.ForeColor = Color.FromArgb(230, 230, 230);
             CreateDeathMarkerCB.Location = new Point(4, 197);
             CreateDeathMarkerCB.Margin = new Padding(4, 3, 4, 3);
             CreateDeathMarkerCB.Name = "CreateDeathMarkerCB";
@@ -198,13 +191,12 @@
             CreateDeathMarkerCB.TabIndex = 8;
             CreateDeathMarkerCB.Text = "Create Death Marker";
             CreateDeathMarkerCB.TextAlign = ContentAlignment.MiddleCenter;
-            CreateDeathMarkerCB.UseVisualStyleBackColor = true;
             CreateDeathMarkerCB.CheckedChanged += CreateDeathMarkerCB_CheckedChanged;
             // 
             // ShowMapStatsCB
             // 
             ShowMapStatsCB.AutoSize = true;
-            ShowMapStatsCB.ForeColor = SystemColors.Control;
+            ShowMapStatsCB.ForeColor = Color.FromArgb(230, 230, 230);
             ShowMapStatsCB.Location = new Point(4, 222);
             ShowMapStatsCB.Margin = new Padding(4, 3, 4, 3);
             ShowMapStatsCB.Name = "ShowMapStatsCB";
@@ -212,13 +204,12 @@
             ShowMapStatsCB.TabIndex = 4;
             ShowMapStatsCB.Text = "Show Map Stats";
             ShowMapStatsCB.TextAlign = ContentAlignment.MiddleRight;
-            ShowMapStatsCB.UseVisualStyleBackColor = true;
             ShowMapStatsCB.CheckedChanged += ShowMapStatsCB_CheckedChanged;
             // 
             // PlayerLocationNotifierCB
             // 
             PlayerLocationNotifierCB.AutoSize = true;
-            PlayerLocationNotifierCB.ForeColor = SystemColors.Control;
+            PlayerLocationNotifierCB.ForeColor = Color.FromArgb(230, 230, 230);
             PlayerLocationNotifierCB.Location = new Point(4, 247);
             PlayerLocationNotifierCB.Margin = new Padding(4, 3, 4, 3);
             PlayerLocationNotifierCB.Name = "PlayerLocationNotifierCB";
@@ -226,16 +217,15 @@
             PlayerLocationNotifierCB.TabIndex = 9;
             PlayerLocationNotifierCB.Text = "Player Location Notifier";
             PlayerLocationNotifierCB.TextAlign = ContentAlignment.MiddleCenter;
-            PlayerLocationNotifierCB.UseVisualStyleBackColor = true;
             PlayerLocationNotifierCB.CheckedChanged += PlayerLocationNotifierCB_CheckedChanged;
             // 
             // ExpansionMapMapControl
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox6);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionMapMapControl";
             Size = new Size(260, 296);
             groupBox6.ResumeLayout(false);
@@ -246,18 +236,18 @@
 
         #endregion
 
-        private GroupBox groupBox6;
+        private Day2eEditor.DarkGroupBox groupBox6;
         private FlowLayoutPanel flowLayoutPanel1;
-        private CheckBox NeedGPSItemForKeyBindingCB;
-        private CheckBox CanOpenMapWithKeyBindingCB;
-        private CheckBox NeedMapItemForKeyBindingCB;
-        private CheckBox CreateDeathMarkerCB;
-        private CheckBox ShowMapStatsCB;
-        private CheckBox PlayerLocationNotifierCB;
-        private CheckBox UseMapOnMapItemCB;
-        private ComboBox ShowPlayerPositionCB;
-        private CheckBox EnableMapCB;
+        private Day2eEditor.DarkCheckBox NeedGPSItemForKeyBindingCB;
+        private Day2eEditor.DarkCheckBox CanOpenMapWithKeyBindingCB;
+        private Day2eEditor.DarkCheckBox NeedMapItemForKeyBindingCB;
+        private Day2eEditor.DarkCheckBox CreateDeathMarkerCB;
+        private Day2eEditor.DarkCheckBox ShowMapStatsCB;
+        private Day2eEditor.DarkCheckBox PlayerLocationNotifierCB;
+        private Day2eEditor.DarkCheckBox UseMapOnMapItemCB;
+        private Day2eEditor.DarkComboBox ShowPlayerPositionCB;
+        private Day2eEditor.DarkCheckBox EnableMapCB;
         private Label darkLabel264;
-        private CheckBox EnableHUDGPSCB;
+        private Day2eEditor.DarkCheckBox EnableHUDGPSCB;
     }
 }

@@ -47,7 +47,7 @@
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(60, 60, 60);
             Controls.Add(label);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ObjectiveNodeControl";
             Padding = new Padding(6);
             Size = new Size(260, 40);

@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox79 = new GroupBox();
+            groupBox79 = new Day2eEditor.DarkGroupBox();
             darkButton83 = new Button();
             darkButton77 = new Button();
             darkButton78 = new Button();
@@ -52,7 +52,6 @@
             groupBox79.Controls.Add(listBox9);
             groupBox79.Controls.Add(listBox7);
             groupBox79.Controls.Add(listBox11);
-            groupBox79.ForeColor = SystemColors.Control;
             groupBox79.Location = new Point(0, 0);
             groupBox79.Margin = new Padding(4, 3, 4, 3);
             groupBox79.Name = "groupBox79";
@@ -67,6 +66,11 @@
             darkButton83.FlatStyle = FlatStyle.Flat;
             darkButton83.Location = new Point(219, 442);
             darkButton83.Margin = new Padding(4, 3, 4, 3);
+            darkButton83.BackColor = Color.FromArgb(56, 56, 56);
+            darkButton83.FlatAppearance.BorderSize = 0;
+            darkButton83.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            darkButton83.ForeColor = Color.FromArgb(230, 230, 230);
+            darkButton83.UseVisualStyleBackColor = false;
             darkButton83.Name = "darkButton83";
             darkButton83.Size = new Size(100, 27);
             darkButton83.TabIndex = 142;
@@ -79,6 +83,11 @@
             darkButton77.FlatStyle = FlatStyle.Flat;
             darkButton77.Location = new Point(327, 413);
             darkButton77.Margin = new Padding(4, 3, 4, 3);
+            darkButton77.BackColor = Color.FromArgb(56, 56, 56);
+            darkButton77.FlatAppearance.BorderSize = 0;
+            darkButton77.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            darkButton77.ForeColor = Color.FromArgb(230, 230, 230);
+            darkButton77.UseVisualStyleBackColor = false;
             darkButton77.Name = "darkButton77";
             darkButton77.Size = new Size(220, 56);
             darkButton77.TabIndex = 141;
@@ -90,6 +99,11 @@
             darkButton78.FlatStyle = FlatStyle.Flat;
             darkButton78.Location = new Point(554, 413);
             darkButton78.Margin = new Padding(4, 3, 4, 3);
+            darkButton78.BackColor = Color.FromArgb(76, 194, 255);
+            darkButton78.FlatAppearance.BorderSize = 0;
+            darkButton78.FlatAppearance.MouseOverBackColor = Color.FromArgb(110, 207, 255);
+            darkButton78.ForeColor = Color.Black;
+            darkButton78.UseVisualStyleBackColor = false;
             darkButton78.Name = "darkButton78";
             darkButton78.Size = new Size(220, 56);
             darkButton78.TabIndex = 140;
@@ -98,10 +112,11 @@
             // 
             // textBox3
             // 
-            textBox3.BackColor = Color.FromArgb(60, 63, 65);
-            textBox3.ForeColor = SystemColors.Control;
+            textBox3.BackColor = Color.FromArgb(56, 56, 56);
+            textBox3.ForeColor = Color.FromArgb(230, 230, 230);
             textBox3.Location = new Point(8, 413);
             textBox3.Margin = new Padding(4, 3, 4, 3);
+            textBox3.BorderStyle = BorderStyle.FixedSingle;
             textBox3.Name = "textBox3";
             textBox3.Size = new Size(312, 23);
             textBox3.TabIndex = 139;
@@ -112,6 +127,11 @@
             darkButton76.FlatStyle = FlatStyle.Flat;
             darkButton76.Location = new Point(113, 442);
             darkButton76.Margin = new Padding(4, 3, 4, 3);
+            darkButton76.BackColor = Color.FromArgb(56, 56, 56);
+            darkButton76.FlatAppearance.BorderSize = 0;
+            darkButton76.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            darkButton76.ForeColor = Color.FromArgb(230, 230, 230);
+            darkButton76.UseVisualStyleBackColor = false;
             darkButton76.Name = "darkButton76";
             darkButton76.Size = new Size(99, 27);
             darkButton76.TabIndex = 138;
@@ -123,6 +143,11 @@
             darkButton27.FlatStyle = FlatStyle.Flat;
             darkButton27.Location = new Point(7, 442);
             darkButton27.Margin = new Padding(4, 3, 4, 3);
+            darkButton27.BackColor = Color.FromArgb(76, 194, 255);
+            darkButton27.FlatAppearance.BorderSize = 0;
+            darkButton27.FlatAppearance.MouseOverBackColor = Color.FromArgb(110, 207, 255);
+            darkButton27.ForeColor = Color.Black;
+            darkButton27.UseVisualStyleBackColor = false;
             darkButton27.Name = "darkButton27";
             darkButton27.Size = new Size(99, 27);
             darkButton27.TabIndex = 137;
@@ -131,12 +156,13 @@
             // 
             // listBox9
             // 
-            listBox9.BackColor = Color.FromArgb(60, 63, 65);
+            listBox9.BackColor = Color.FromArgb(56, 56, 56);
             listBox9.DrawMode = DrawMode.OwnerDrawFixed;
-            listBox9.ForeColor = SystemColors.Control;
+            listBox9.ForeColor = Color.FromArgb(230, 230, 230);
             listBox9.FormattingEnabled = true;
             listBox9.Location = new Point(7, 22);
             listBox9.Margin = new Padding(4, 3, 4, 3);
+            listBox9.BorderStyle = BorderStyle.None;
             listBox9.Name = "listBox9";
             listBox9.Size = new Size(312, 388);
             listBox9.TabIndex = 98;
@@ -145,12 +171,13 @@
             // 
             // listBox7
             // 
-            listBox7.BackColor = Color.FromArgb(60, 63, 65);
+            listBox7.BackColor = Color.FromArgb(56, 56, 56);
             listBox7.DrawMode = DrawMode.OwnerDrawFixed;
-            listBox7.ForeColor = SystemColors.Control;
+            listBox7.ForeColor = Color.FromArgb(230, 230, 230);
             listBox7.FormattingEnabled = true;
             listBox7.Location = new Point(554, 22);
             listBox7.Margin = new Padding(4, 3, 4, 3);
+            listBox7.BorderStyle = BorderStyle.None;
             listBox7.Name = "listBox7";
             listBox7.Size = new Size(220, 388);
             listBox7.TabIndex = 96;
@@ -158,12 +185,13 @@
             // 
             // listBox11
             // 
-            listBox11.BackColor = Color.FromArgb(60, 63, 65);
+            listBox11.BackColor = Color.FromArgb(56, 56, 56);
             listBox11.DrawMode = DrawMode.OwnerDrawFixed;
-            listBox11.ForeColor = SystemColors.Control;
+            listBox11.ForeColor = Color.FromArgb(230, 230, 230);
             listBox11.FormattingEnabled = true;
             listBox11.Location = new Point(327, 22);
             listBox11.Margin = new Padding(4, 3, 4, 3);
+            listBox11.BorderStyle = BorderStyle.None;
             listBox11.Name = "listBox11";
             listBox11.Size = new Size(220, 388);
             listBox11.TabIndex = 100;
@@ -173,9 +201,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox79);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "cfglimitsdefinitionuserUsageControl";
             Size = new Size(787, 478);
             groupBox79.ResumeLayout(false);
@@ -185,7 +213,7 @@
 
         #endregion
 
-        private GroupBox groupBox79;
+        private Day2eEditor.DarkGroupBox groupBox79;
         private Button darkButton83;
         private Button darkButton77;
         private Button darkButton78;

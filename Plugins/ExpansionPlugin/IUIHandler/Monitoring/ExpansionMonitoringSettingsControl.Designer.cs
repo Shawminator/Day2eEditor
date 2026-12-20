@@ -28,15 +28,14 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox62 = new GroupBox();
-            MonitoringSettingsEnabledCB = new CheckBox();
+            groupBox62 = new Day2eEditor.DarkGroupBox();
+            MonitoringSettingsEnabledCB = new Day2eEditor.DarkCheckBox();
             groupBox62.SuspendLayout();
             SuspendLayout();
             // 
             // groupBox62
             // 
             groupBox62.Controls.Add(MonitoringSettingsEnabledCB);
-            groupBox62.ForeColor = SystemColors.Control;
             groupBox62.Location = new Point(0, 0);
             groupBox62.Margin = new Padding(4, 3, 4, 3);
             groupBox62.Name = "groupBox62";
@@ -49,7 +48,7 @@
             // MonitoringSettingsEnabledCB
             // 
             MonitoringSettingsEnabledCB.AutoSize = true;
-            MonitoringSettingsEnabledCB.ForeColor = SystemColors.Control;
+            MonitoringSettingsEnabledCB.ForeColor = Color.FromArgb(230, 230, 230);
             MonitoringSettingsEnabledCB.Location = new Point(26, 22);
             MonitoringSettingsEnabledCB.Margin = new Padding(4, 3, 4, 3);
             MonitoringSettingsEnabledCB.Name = "MonitoringSettingsEnabledCB";
@@ -57,16 +56,15 @@
             MonitoringSettingsEnabledCB.TabIndex = 0;
             MonitoringSettingsEnabledCB.Text = "Enabled";
             MonitoringSettingsEnabledCB.TextAlign = ContentAlignment.MiddleRight;
-            MonitoringSettingsEnabledCB.UseVisualStyleBackColor = true;
             MonitoringSettingsEnabledCB.CheckedChanged += MonitoringSettingsEnabledCB_CheckedChanged;
             // 
             // ExpansionMonitoringSettingsControl
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox62);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionMonitoringSettingsControl";
             Size = new Size(144, 53);
             groupBox62.ResumeLayout(false);
@@ -76,7 +74,7 @@
 
         #endregion
 
-        private GroupBox groupBox62;
-        private CheckBox MonitoringSettingsEnabledCB;
+        private Day2eEditor.DarkGroupBox groupBox62;
+        private Day2eEditor.DarkCheckBox MonitoringSettingsEnabledCB;
     }
 }

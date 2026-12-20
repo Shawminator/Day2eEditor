@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
             IngredientNameL = new Label();
             IngredientNameTB = new TextBox();
             PreviewImageL = new Label();
@@ -36,13 +36,13 @@
             PreviewNameL = new Label();
             PreviewNameTB = new TextBox();
             IsQuantityL = new Label();
-            IsQuantityCB = new CheckBox();
+            IsQuantityCB = new Day2eEditor.DarkCheckBox();
             IngredientAmountL = new Label();
-            IngredientAmountNUD = new NumericUpDown();
+            IngredientAmountNUD = new Day2eEditor.DarkNumericUpDown();
             DestroyAfterUseL = new Label();
-            DestroyAfterUseCB = new CheckBox();
+            DestroyAfterUseCB = new Day2eEditor.DarkCheckBox();
             HealthDecreaseL = new Label();
-            HealthDecreaseNUD = new NumericUpDown();
+            HealthDecreaseNUD = new Day2eEditor.DarkNumericUpDown();
             groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)IngredientAmountNUD).BeginInit();
             ((System.ComponentModel.ISupportInitialize)HealthDecreaseNUD).BeginInit();
@@ -64,7 +64,6 @@
             groupBox1.Controls.Add(DestroyAfterUseCB);
             groupBox1.Controls.Add(HealthDecreaseL);
             groupBox1.Controls.Add(HealthDecreaseNUD);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
@@ -77,7 +76,7 @@
             // IngredientNameL
             //
             IngredientNameL.AutoSize = true;
-            IngredientNameL.ForeColor = Color.FromArgb(220, 220, 220);
+            IngredientNameL.ForeColor = Color.FromArgb(230, 230, 230);
             IngredientNameL.Location = new Point(11, 25);
             IngredientNameL.Margin = new Padding(4, 0, 4, 0);
             IngredientNameL.Name = "IngredientNameL";
@@ -87,10 +86,11 @@
             //
             // IngredientNameTB
             //
-            IngredientNameTB.BackColor = Color.FromArgb(60, 63, 65);
-            IngredientNameTB.ForeColor = SystemColors.Control;
+            IngredientNameTB.BackColor = Color.FromArgb(56, 56, 56);
+            IngredientNameTB.ForeColor = Color.FromArgb(230, 230, 230);
             IngredientNameTB.Location = new Point(190, 22);
             IngredientNameTB.Margin = new Padding(4, 3, 4, 3);
+            IngredientNameTB.BorderStyle = BorderStyle.FixedSingle;
             IngredientNameTB.Name = "IngredientNameTB";
             IngredientNameTB.Size = new Size(230, 23);
             IngredientNameTB.TabIndex = 1;
@@ -99,7 +99,7 @@
             // PreviewImageL
             //
             PreviewImageL.AutoSize = true;
-            PreviewImageL.ForeColor = Color.FromArgb(220, 220, 220);
+            PreviewImageL.ForeColor = Color.FromArgb(230, 230, 230);
             PreviewImageL.Location = new Point(11, 54);
             PreviewImageL.Margin = new Padding(4, 0, 4, 0);
             PreviewImageL.Name = "PreviewImageL";
@@ -109,10 +109,11 @@
             //
             // PreviewImageTB
             //
-            PreviewImageTB.BackColor = Color.FromArgb(60, 63, 65);
-            PreviewImageTB.ForeColor = SystemColors.Control;
+            PreviewImageTB.BackColor = Color.FromArgb(56, 56, 56);
+            PreviewImageTB.ForeColor = Color.FromArgb(230, 230, 230);
             PreviewImageTB.Location = new Point(190, 51);
             PreviewImageTB.Margin = new Padding(4, 3, 4, 3);
+            PreviewImageTB.BorderStyle = BorderStyle.FixedSingle;
             PreviewImageTB.Name = "PreviewImageTB";
             PreviewImageTB.Size = new Size(230, 23);
             PreviewImageTB.TabIndex = 3;
@@ -121,7 +122,7 @@
             // PreviewNameL
             //
             PreviewNameL.AutoSize = true;
-            PreviewNameL.ForeColor = Color.FromArgb(220, 220, 220);
+            PreviewNameL.ForeColor = Color.FromArgb(230, 230, 230);
             PreviewNameL.Location = new Point(11, 83);
             PreviewNameL.Margin = new Padding(4, 0, 4, 0);
             PreviewNameL.Name = "PreviewNameL";
@@ -131,10 +132,11 @@
             //
             // PreviewNameTB
             //
-            PreviewNameTB.BackColor = Color.FromArgb(60, 63, 65);
-            PreviewNameTB.ForeColor = SystemColors.Control;
+            PreviewNameTB.BackColor = Color.FromArgb(56, 56, 56);
+            PreviewNameTB.ForeColor = Color.FromArgb(230, 230, 230);
             PreviewNameTB.Location = new Point(190, 80);
             PreviewNameTB.Margin = new Padding(4, 3, 4, 3);
+            PreviewNameTB.BorderStyle = BorderStyle.FixedSingle;
             PreviewNameTB.Name = "PreviewNameTB";
             PreviewNameTB.Size = new Size(230, 23);
             PreviewNameTB.TabIndex = 5;
@@ -143,7 +145,7 @@
             // IsQuantityL
             //
             IsQuantityL.AutoSize = true;
-            IsQuantityL.ForeColor = Color.FromArgb(220, 220, 220);
+            IsQuantityL.ForeColor = Color.FromArgb(230, 230, 230);
             IsQuantityL.Location = new Point(11, 112);
             IsQuantityL.Margin = new Padding(4, 0, 4, 0);
             IsQuantityL.Name = "IsQuantityL";
@@ -159,13 +161,12 @@
             IsQuantityCB.Name = "IsQuantityCB";
             IsQuantityCB.Size = new Size(15, 14);
             IsQuantityCB.TabIndex = 7;
-            IsQuantityCB.UseVisualStyleBackColor = true;
             IsQuantityCB.CheckedChanged += IsQuantityCB_CheckedChanged;
             //
             // IngredientAmountL
             //
             IngredientAmountL.AutoSize = true;
-            IngredientAmountL.ForeColor = Color.FromArgb(220, 220, 220);
+            IngredientAmountL.ForeColor = Color.FromArgb(230, 230, 230);
             IngredientAmountL.Location = new Point(11, 141);
             IngredientAmountL.Margin = new Padding(4, 0, 4, 0);
             IngredientAmountL.Name = "IngredientAmountL";
@@ -175,12 +176,13 @@
             //
             // IngredientAmountNUD
             //
-            IngredientAmountNUD.BackColor = Color.FromArgb(60, 63, 65);
-            IngredientAmountNUD.ForeColor = SystemColors.Control;
+            IngredientAmountNUD.BackColor = Color.FromArgb(56, 56, 56);
+            IngredientAmountNUD.ForeColor = Color.FromArgb(230, 230, 230);
             IngredientAmountNUD.Location = new Point(190, 138);
             IngredientAmountNUD.Margin = new Padding(4, 3, 4, 3);
             IngredientAmountNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             IngredientAmountNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
+            IngredientAmountNUD.BorderStyle = BorderStyle.FixedSingle;
             IngredientAmountNUD.Name = "IngredientAmountNUD";
             IngredientAmountNUD.Size = new Size(230, 23);
             IngredientAmountNUD.TabIndex = 9;
@@ -190,7 +192,7 @@
             // DestroyAfterUseL
             //
             DestroyAfterUseL.AutoSize = true;
-            DestroyAfterUseL.ForeColor = Color.FromArgb(220, 220, 220);
+            DestroyAfterUseL.ForeColor = Color.FromArgb(230, 230, 230);
             DestroyAfterUseL.Location = new Point(11, 170);
             DestroyAfterUseL.Margin = new Padding(4, 0, 4, 0);
             DestroyAfterUseL.Name = "DestroyAfterUseL";
@@ -206,13 +208,12 @@
             DestroyAfterUseCB.Name = "DestroyAfterUseCB";
             DestroyAfterUseCB.Size = new Size(15, 14);
             DestroyAfterUseCB.TabIndex = 11;
-            DestroyAfterUseCB.UseVisualStyleBackColor = true;
             DestroyAfterUseCB.CheckedChanged += DestroyAfterUseCB_CheckedChanged;
             //
             // HealthDecreaseL
             //
             HealthDecreaseL.AutoSize = true;
-            HealthDecreaseL.ForeColor = Color.FromArgb(220, 220, 220);
+            HealthDecreaseL.ForeColor = Color.FromArgb(230, 230, 230);
             HealthDecreaseL.Location = new Point(11, 199);
             HealthDecreaseL.Margin = new Padding(4, 0, 4, 0);
             HealthDecreaseL.Name = "HealthDecreaseL";
@@ -222,13 +223,14 @@
             //
             // HealthDecreaseNUD
             //
-            HealthDecreaseNUD.BackColor = Color.FromArgb(60, 63, 65);
+            HealthDecreaseNUD.BackColor = Color.FromArgb(56, 56, 56);
             HealthDecreaseNUD.DecimalPlaces = 2;
-            HealthDecreaseNUD.ForeColor = SystemColors.Control;
+            HealthDecreaseNUD.ForeColor = Color.FromArgb(230, 230, 230);
             HealthDecreaseNUD.Location = new Point(190, 196);
             HealthDecreaseNUD.Margin = new Padding(4, 3, 4, 3);
             HealthDecreaseNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             HealthDecreaseNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
+            HealthDecreaseNUD.BorderStyle = BorderStyle.FixedSingle;
             HealthDecreaseNUD.Name = "HealthDecreaseNUD";
             HealthDecreaseNUD.Size = new Size(230, 23);
             HealthDecreaseNUD.TabIndex = 13;
@@ -239,9 +241,9 @@
             //
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "CapareWorkBenchIngredientControl";
             Size = new Size(435, 237);
             groupBox1.ResumeLayout(false);
@@ -253,7 +255,7 @@
 
         #endregion
 
-        private GroupBox groupBox1;
+        private Day2eEditor.DarkGroupBox groupBox1;
         private Label IngredientNameL;
         private TextBox IngredientNameTB;
         private Label PreviewImageL;
@@ -261,12 +263,12 @@
         private Label PreviewNameL;
         private TextBox PreviewNameTB;
         private Label IsQuantityL;
-        private CheckBox IsQuantityCB;
+        private Day2eEditor.DarkCheckBox IsQuantityCB;
         private Label IngredientAmountL;
-        private NumericUpDown IngredientAmountNUD;
+        private Day2eEditor.DarkNumericUpDown IngredientAmountNUD;
         private Label DestroyAfterUseL;
-        private CheckBox DestroyAfterUseCB;
+        private Day2eEditor.DarkCheckBox DestroyAfterUseCB;
         private Label HealthDecreaseL;
-        private NumericUpDown HealthDecreaseNUD;
+        private Day2eEditor.DarkNumericUpDown HealthDecreaseNUD;
     }
 }

@@ -28,10 +28,10 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
-            TraderNameCB = new ComboBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
+            TraderNameCB = new Day2eEditor.DarkComboBox();
             label1 = new Label();
-            NpcClassNameCB = new ComboBox();
+            NpcClassNameCB = new Day2eEditor.DarkComboBox();
             darkLabel141 = new Label();
             groupBox1.SuspendLayout();
             SuspendLayout();
@@ -42,7 +42,6 @@
             groupBox1.Controls.Add(label1);
             groupBox1.Controls.Add(NpcClassNameCB);
             groupBox1.Controls.Add(darkLabel141);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
             groupBox1.Size = new Size(561, 84);
@@ -52,8 +51,8 @@
             // 
             // TraderNameCB
             // 
-            TraderNameCB.BackColor = Color.FromArgb(60, 63, 65);
-            TraderNameCB.ForeColor = SystemColors.Control;
+            TraderNameCB.BackColor = Color.FromArgb(56, 56, 56);
+            TraderNameCB.ForeColor = Color.FromArgb(230, 230, 230);
             TraderNameCB.FormattingEnabled = true;
             TraderNameCB.Location = new Point(164, 51);
             TraderNameCB.Margin = new Padding(4, 3, 4, 3);
@@ -65,7 +64,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.ForeColor = Color.FromArgb(220, 220, 220);
+            label1.ForeColor = Color.FromArgb(230, 230, 230);
             label1.Location = new Point(14, 54);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
@@ -75,8 +74,8 @@
             // 
             // NpcClassNameCB
             // 
-            NpcClassNameCB.BackColor = Color.FromArgb(60, 63, 65);
-            NpcClassNameCB.ForeColor = SystemColors.Control;
+            NpcClassNameCB.BackColor = Color.FromArgb(56, 56, 56);
+            NpcClassNameCB.ForeColor = Color.FromArgb(230, 230, 230);
             NpcClassNameCB.FormattingEnabled = true;
             NpcClassNameCB.Location = new Point(164, 22);
             NpcClassNameCB.Margin = new Padding(4, 3, 4, 3);
@@ -88,7 +87,7 @@
             // darkLabel141
             // 
             darkLabel141.AutoSize = true;
-            darkLabel141.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel141.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel141.Location = new Point(14, 25);
             darkLabel141.Margin = new Padding(4, 0, 4, 0);
             darkLabel141.Name = "darkLabel141";
@@ -100,9 +99,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionTraderMapsControl";
             Size = new Size(572, 88);
             groupBox1.ResumeLayout(false);
@@ -112,10 +111,10 @@
 
         #endregion
 
-        private GroupBox groupBox1;
-        private ComboBox NpcClassNameCB;
+        private Day2eEditor.DarkGroupBox groupBox1;
+        private Day2eEditor.DarkComboBox NpcClassNameCB;
         private Label darkLabel141;
-        private ComboBox TraderNameCB;
+        private Day2eEditor.DarkComboBox TraderNameCB;
         private Label label1;
     }
 }

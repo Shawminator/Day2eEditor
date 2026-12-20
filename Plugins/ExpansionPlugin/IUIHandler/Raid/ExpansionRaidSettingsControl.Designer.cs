@@ -28,8 +28,8 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox25 = new GroupBox();
-            BaseBuildingRaidModeComboBox = new ComboBox();
+            groupBox25 = new Day2eEditor.DarkGroupBox();
+            BaseBuildingRaidModeComboBox = new Day2eEditor.DarkComboBox();
             darkLabel71 = new Label();
             groupBox25.SuspendLayout();
             SuspendLayout();
@@ -38,7 +38,6 @@
             // 
             groupBox25.Controls.Add(BaseBuildingRaidModeComboBox);
             groupBox25.Controls.Add(darkLabel71);
-            groupBox25.ForeColor = SystemColors.Control;
             groupBox25.Location = new Point(0, 0);
             groupBox25.Margin = new Padding(4, 3, 4, 3);
             groupBox25.Name = "groupBox25";
@@ -53,6 +52,8 @@
             BaseBuildingRaidModeComboBox.FormattingEnabled = true;
             BaseBuildingRaidModeComboBox.Location = new Point(82, 22);
             BaseBuildingRaidModeComboBox.Margin = new Padding(4, 3, 4, 3);
+            BaseBuildingRaidModeComboBox.BackColor = Color.FromArgb(56, 56, 56);
+            BaseBuildingRaidModeComboBox.ForeColor = Color.FromArgb(230, 230, 230);
             BaseBuildingRaidModeComboBox.Name = "BaseBuildingRaidModeComboBox";
             BaseBuildingRaidModeComboBox.Size = new Size(560, 23);
             BaseBuildingRaidModeComboBox.TabIndex = 1;
@@ -61,7 +62,7 @@
             // darkLabel71
             // 
             darkLabel71.AutoSize = true;
-            darkLabel71.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel71.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel71.Location = new Point(10, 27);
             darkLabel71.Margin = new Padding(4, 0, 4, 0);
             darkLabel71.Name = "darkLabel71";
@@ -73,9 +74,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox25);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionRaidSettingsControl";
             Size = new Size(650, 57);
             groupBox25.ResumeLayout(false);
@@ -85,8 +86,8 @@
 
         #endregion
 
-        private GroupBox groupBox25;
-        private ComboBox BaseBuildingRaidModeComboBox;
+        private Day2eEditor.DarkGroupBox groupBox25;
+        private Day2eEditor.DarkComboBox BaseBuildingRaidModeComboBox;
         private Label darkLabel71;
     }
 }

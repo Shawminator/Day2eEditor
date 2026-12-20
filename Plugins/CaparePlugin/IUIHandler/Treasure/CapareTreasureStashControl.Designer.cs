@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
             StashNameTBL = new Label();
             StashNameTB = new TextBox();
             DescriptionTBL = new Label();
@@ -36,22 +36,22 @@
             ContainerTypeTBL = new Label();
             ContainerTypeTB = new TextBox();
             IsUndergroundCBL = new Label();
-            IsUndergroundCB = new CheckBox();
+            IsUndergroundCB = new Day2eEditor.DarkCheckBox();
             TriggerRadiusNUDL = new Label();
-            TriggerRadiusNUD = new NumericUpDown();
-            groupBox2 = new GroupBox();
+            TriggerRadiusNUD = new Day2eEditor.DarkNumericUpDown();
+            groupBox2 = new Day2eEditor.DarkGroupBox();
             PositionXNUDL = new Label();
-            PositionXNUD = new NumericUpDown();
+            PositionXNUD = new Day2eEditor.DarkNumericUpDown();
             PositionYNUDL = new Label();
-            PositionYNUD = new NumericUpDown();
+            PositionYNUD = new Day2eEditor.DarkNumericUpDown();
             PositionZNUDL = new Label();
-            PositionZNUD = new NumericUpDown();
+            PositionZNUD = new Day2eEditor.DarkNumericUpDown();
             RotationXNUDL = new Label();
-            RotationXNUD = new NumericUpDown();
+            RotationXNUD = new Day2eEditor.DarkNumericUpDown();
             RotationYNUDL = new Label();
-            RotationYNUD = new NumericUpDown();
+            RotationYNUD = new Day2eEditor.DarkNumericUpDown();
             RotationZNUDL = new Label();
-            RotationZNUD = new NumericUpDown();
+            RotationZNUD = new Day2eEditor.DarkNumericUpDown();
             groupBox1.SuspendLayout();
             groupBox2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)TriggerRadiusNUD).BeginInit();
@@ -75,7 +75,6 @@
             groupBox1.Controls.Add(IsUndergroundCB);
             groupBox1.Controls.Add(TriggerRadiusNUDL);
             groupBox1.Controls.Add(TriggerRadiusNUD);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
@@ -88,7 +87,7 @@
             // StashNameTBL
             //
             StashNameTBL.AutoSize = true;
-            StashNameTBL.ForeColor = Color.FromArgb(220, 220, 220);
+            StashNameTBL.ForeColor = Color.FromArgb(230, 230, 230);
             StashNameTBL.Location = new Point(11, 28);
             StashNameTBL.Margin = new Padding(4, 0, 4, 0);
             StashNameTBL.Name = "StashNameTBL";
@@ -97,9 +96,9 @@
             //
             // StashNameTB
             //
-            StashNameTB.BackColor = Color.FromArgb(60, 63, 65);
+            StashNameTB.BackColor = Color.FromArgb(56, 56, 56);
             StashNameTB.BorderStyle = BorderStyle.FixedSingle;
-            StashNameTB.ForeColor = SystemColors.Control;
+            StashNameTB.ForeColor = Color.FromArgb(230, 230, 230);
             StashNameTB.Location = new Point(190, 25);
             StashNameTB.Margin = new Padding(4, 3, 4, 3);
             StashNameTB.Name = "StashNameTB";
@@ -110,7 +109,7 @@
             // DescriptionTBL
             //
             DescriptionTBL.AutoSize = true;
-            DescriptionTBL.ForeColor = Color.FromArgb(220, 220, 220);
+            DescriptionTBL.ForeColor = Color.FromArgb(230, 230, 230);
             DescriptionTBL.Location = new Point(11, 57);
             DescriptionTBL.Margin = new Padding(4, 0, 4, 0);
             DescriptionTBL.Name = "DescriptionTBL";
@@ -119,9 +118,9 @@
             //
             // DescriptionTB
             //
-            DescriptionTB.BackColor = Color.FromArgb(60, 63, 65);
+            DescriptionTB.BackColor = Color.FromArgb(56, 56, 56);
             DescriptionTB.BorderStyle = BorderStyle.FixedSingle;
-            DescriptionTB.ForeColor = SystemColors.Control;
+            DescriptionTB.ForeColor = Color.FromArgb(230, 230, 230);
             DescriptionTB.Location = new Point(190, 54);
             DescriptionTB.Margin = new Padding(4, 3, 4, 3);
             DescriptionTB.Multiline = true;
@@ -134,7 +133,7 @@
             // ContainerTypeTBL
             //
             ContainerTypeTBL.AutoSize = true;
-            ContainerTypeTBL.ForeColor = Color.FromArgb(220, 220, 220);
+            ContainerTypeTBL.ForeColor = Color.FromArgb(230, 230, 230);
             ContainerTypeTBL.Location = new Point(11, 123);
             ContainerTypeTBL.Margin = new Padding(4, 0, 4, 0);
             ContainerTypeTBL.Name = "ContainerTypeTBL";
@@ -143,9 +142,9 @@
             //
             // ContainerTypeTB
             //
-            ContainerTypeTB.BackColor = Color.FromArgb(60, 63, 65);
+            ContainerTypeTB.BackColor = Color.FromArgb(56, 56, 56);
             ContainerTypeTB.BorderStyle = BorderStyle.FixedSingle;
-            ContainerTypeTB.ForeColor = SystemColors.Control;
+            ContainerTypeTB.ForeColor = Color.FromArgb(230, 230, 230);
             ContainerTypeTB.Location = new Point(190, 120);
             ContainerTypeTB.Margin = new Padding(4, 3, 4, 3);
             ContainerTypeTB.Name = "ContainerTypeTB";
@@ -156,7 +155,7 @@
             // IsUndergroundCBL
             //
             IsUndergroundCBL.AutoSize = true;
-            IsUndergroundCBL.ForeColor = Color.FromArgb(220, 220, 220);
+            IsUndergroundCBL.ForeColor = Color.FromArgb(230, 230, 230);
             IsUndergroundCBL.Location = new Point(11, 149);
             IsUndergroundCBL.Margin = new Padding(4, 0, 4, 0);
             IsUndergroundCBL.Name = "IsUndergroundCBL";
@@ -171,13 +170,12 @@
             IsUndergroundCB.Name = "IsUndergroundCB";
             IsUndergroundCB.Size = new Size(15, 14);
             IsUndergroundCB.TabIndex = 7;
-            IsUndergroundCB.UseVisualStyleBackColor = true;
             IsUndergroundCB.CheckedChanged += IsUndergroundCB_CheckedChanged;
             //
             // TriggerRadiusNUDL
             //
             TriggerRadiusNUDL.AutoSize = true;
-            TriggerRadiusNUDL.ForeColor = Color.FromArgb(220, 220, 220);
+            TriggerRadiusNUDL.ForeColor = Color.FromArgb(230, 230, 230);
             TriggerRadiusNUDL.Location = new Point(11, 181);
             TriggerRadiusNUDL.Margin = new Padding(4, 0, 4, 0);
             TriggerRadiusNUDL.Name = "TriggerRadiusNUDL";
@@ -186,13 +184,14 @@
             //
             // TriggerRadiusNUD
             //
-            TriggerRadiusNUD.BackColor = Color.FromArgb(60, 63, 65);
+            TriggerRadiusNUD.BackColor = Color.FromArgb(56, 56, 56);
             TriggerRadiusNUD.DecimalPlaces = 2;
-            TriggerRadiusNUD.ForeColor = SystemColors.Control;
+            TriggerRadiusNUD.ForeColor = Color.FromArgb(230, 230, 230);
             TriggerRadiusNUD.Location = new Point(190, 178);
             TriggerRadiusNUD.Margin = new Padding(4, 3, 4, 3);
             TriggerRadiusNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             TriggerRadiusNUD.Minimum = new decimal(new int[] { 1, 0, 0, 65536 });
+            TriggerRadiusNUD.BorderStyle = BorderStyle.FixedSingle;
             TriggerRadiusNUD.Name = "TriggerRadiusNUD";
             TriggerRadiusNUD.Size = new Size(230, 23);
             TriggerRadiusNUD.TabIndex = 9;
@@ -213,7 +212,6 @@
             groupBox2.Controls.Add(RotationYNUD);
             groupBox2.Controls.Add(RotationZNUDL);
             groupBox2.Controls.Add(RotationZNUD);
-            groupBox2.ForeColor = SystemColors.Control;
             groupBox2.Location = new Point(0, 217);
             groupBox2.Margin = new Padding(4, 3, 4, 3);
             groupBox2.Name = "groupBox2";
@@ -226,7 +224,7 @@
             // PositionXNUDL
             //
             PositionXNUDL.AutoSize = true;
-            PositionXNUDL.ForeColor = Color.FromArgb(220, 220, 220);
+            PositionXNUDL.ForeColor = Color.FromArgb(230, 230, 230);
             PositionXNUDL.Location = new Point(11, 28);
             PositionXNUDL.Margin = new Padding(4, 0, 4, 0);
             PositionXNUDL.Name = "PositionXNUDL";
@@ -235,13 +233,14 @@
             //
             // PositionXNUD
             //
-            PositionXNUD.BackColor = Color.FromArgb(60, 63, 65);
+            PositionXNUD.BackColor = Color.FromArgb(56, 56, 56);
             PositionXNUD.DecimalPlaces = 6;
-            PositionXNUD.ForeColor = SystemColors.Control;
+            PositionXNUD.ForeColor = Color.FromArgb(230, 230, 230);
             PositionXNUD.Location = new Point(190, 25);
             PositionXNUD.Margin = new Padding(4, 3, 4, 3);
             PositionXNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             PositionXNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
+            PositionXNUD.BorderStyle = BorderStyle.FixedSingle;
             PositionXNUD.Name = "PositionXNUD";
             PositionXNUD.Size = new Size(230, 23);
             PositionXNUD.TabIndex = 11;
@@ -251,7 +250,7 @@
             // PositionYNUDL
             //
             PositionYNUDL.AutoSize = true;
-            PositionYNUDL.ForeColor = Color.FromArgb(220, 220, 220);
+            PositionYNUDL.ForeColor = Color.FromArgb(230, 230, 230);
             PositionYNUDL.Location = new Point(11, 57);
             PositionYNUDL.Margin = new Padding(4, 0, 4, 0);
             PositionYNUDL.Name = "PositionYNUDL";
@@ -260,13 +259,14 @@
             //
             // PositionYNUD
             //
-            PositionYNUD.BackColor = Color.FromArgb(60, 63, 65);
+            PositionYNUD.BackColor = Color.FromArgb(56, 56, 56);
             PositionYNUD.DecimalPlaces = 6;
-            PositionYNUD.ForeColor = SystemColors.Control;
+            PositionYNUD.ForeColor = Color.FromArgb(230, 230, 230);
             PositionYNUD.Location = new Point(190, 54);
             PositionYNUD.Margin = new Padding(4, 3, 4, 3);
             PositionYNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             PositionYNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
+            PositionYNUD.BorderStyle = BorderStyle.FixedSingle;
             PositionYNUD.Name = "PositionYNUD";
             PositionYNUD.Size = new Size(230, 23);
             PositionYNUD.TabIndex = 13;
@@ -276,7 +276,7 @@
             // PositionZNUDL
             //
             PositionZNUDL.AutoSize = true;
-            PositionZNUDL.ForeColor = Color.FromArgb(220, 220, 220);
+            PositionZNUDL.ForeColor = Color.FromArgb(230, 230, 230);
             PositionZNUDL.Location = new Point(11, 86);
             PositionZNUDL.Margin = new Padding(4, 0, 4, 0);
             PositionZNUDL.Name = "PositionZNUDL";
@@ -285,13 +285,14 @@
             //
             // PositionZNUD
             //
-            PositionZNUD.BackColor = Color.FromArgb(60, 63, 65);
+            PositionZNUD.BackColor = Color.FromArgb(56, 56, 56);
             PositionZNUD.DecimalPlaces = 6;
-            PositionZNUD.ForeColor = SystemColors.Control;
+            PositionZNUD.ForeColor = Color.FromArgb(230, 230, 230);
             PositionZNUD.Location = new Point(190, 83);
             PositionZNUD.Margin = new Padding(4, 3, 4, 3);
             PositionZNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             PositionZNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
+            PositionZNUD.BorderStyle = BorderStyle.FixedSingle;
             PositionZNUD.Name = "PositionZNUD";
             PositionZNUD.Size = new Size(230, 23);
             PositionZNUD.TabIndex = 15;
@@ -301,7 +302,7 @@
             // RotationXNUDL
             //
             RotationXNUDL.AutoSize = true;
-            RotationXNUDL.ForeColor = Color.FromArgb(220, 220, 220);
+            RotationXNUDL.ForeColor = Color.FromArgb(230, 230, 230);
             RotationXNUDL.Location = new Point(11, 115);
             RotationXNUDL.Margin = new Padding(4, 0, 4, 0);
             RotationXNUDL.Name = "RotationXNUDL";
@@ -310,13 +311,14 @@
             //
             // RotationXNUD
             //
-            RotationXNUD.BackColor = Color.FromArgb(60, 63, 65);
+            RotationXNUD.BackColor = Color.FromArgb(56, 56, 56);
             RotationXNUD.DecimalPlaces = 3;
-            RotationXNUD.ForeColor = SystemColors.Control;
+            RotationXNUD.ForeColor = Color.FromArgb(230, 230, 230);
             RotationXNUD.Location = new Point(190, 112);
             RotationXNUD.Margin = new Padding(4, 3, 4, 3);
             RotationXNUD.Maximum = new decimal(new int[] { 360, 0, 0, 0 });
             RotationXNUD.Minimum = new decimal(new int[] { 360, 0, 0, int.MinValue });
+            RotationXNUD.BorderStyle = BorderStyle.FixedSingle;
             RotationXNUD.Name = "RotationXNUD";
             RotationXNUD.Size = new Size(230, 23);
             RotationXNUD.TabIndex = 17;
@@ -326,7 +328,7 @@
             // RotationYNUDL
             //
             RotationYNUDL.AutoSize = true;
-            RotationYNUDL.ForeColor = Color.FromArgb(220, 220, 220);
+            RotationYNUDL.ForeColor = Color.FromArgb(230, 230, 230);
             RotationYNUDL.Location = new Point(11, 144);
             RotationYNUDL.Margin = new Padding(4, 0, 4, 0);
             RotationYNUDL.Name = "RotationYNUDL";
@@ -335,13 +337,14 @@
             //
             // RotationYNUD
             //
-            RotationYNUD.BackColor = Color.FromArgb(60, 63, 65);
+            RotationYNUD.BackColor = Color.FromArgb(56, 56, 56);
             RotationYNUD.DecimalPlaces = 3;
-            RotationYNUD.ForeColor = SystemColors.Control;
+            RotationYNUD.ForeColor = Color.FromArgb(230, 230, 230);
             RotationYNUD.Location = new Point(190, 141);
             RotationYNUD.Margin = new Padding(4, 3, 4, 3);
             RotationYNUD.Maximum = new decimal(new int[] { 360, 0, 0, 0 });
             RotationYNUD.Minimum = new decimal(new int[] { 360, 0, 0, int.MinValue });
+            RotationYNUD.BorderStyle = BorderStyle.FixedSingle;
             RotationYNUD.Name = "RotationYNUD";
             RotationYNUD.Size = new Size(230, 23);
             RotationYNUD.TabIndex = 19;
@@ -351,7 +354,7 @@
             // RotationZNUDL
             //
             RotationZNUDL.AutoSize = true;
-            RotationZNUDL.ForeColor = Color.FromArgb(220, 220, 220);
+            RotationZNUDL.ForeColor = Color.FromArgb(230, 230, 230);
             RotationZNUDL.Location = new Point(11, 173);
             RotationZNUDL.Margin = new Padding(4, 0, 4, 0);
             RotationZNUDL.Name = "RotationZNUDL";
@@ -360,13 +363,14 @@
             //
             // RotationZNUD
             //
-            RotationZNUD.BackColor = Color.FromArgb(60, 63, 65);
+            RotationZNUD.BackColor = Color.FromArgb(56, 56, 56);
             RotationZNUD.DecimalPlaces = 3;
-            RotationZNUD.ForeColor = SystemColors.Control;
+            RotationZNUD.ForeColor = Color.FromArgb(230, 230, 230);
             RotationZNUD.Location = new Point(190, 170);
             RotationZNUD.Margin = new Padding(4, 3, 4, 3);
             RotationZNUD.Maximum = new decimal(new int[] { 360, 0, 0, 0 });
             RotationZNUD.Minimum = new decimal(new int[] { 360, 0, 0, int.MinValue });
+            RotationZNUD.BorderStyle = BorderStyle.FixedSingle;
             RotationZNUD.Name = "RotationZNUD";
             RotationZNUD.Size = new Size(230, 23);
             RotationZNUD.TabIndex = 21;
@@ -377,10 +381,10 @@
             //
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
             Controls.Add(groupBox2);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "CapareTreasureStashControl";
             Size = new Size(435, 420);
             groupBox1.ResumeLayout(false);
@@ -399,7 +403,7 @@
 
         #endregion
 
-        private GroupBox groupBox1;
+        private Day2eEditor.DarkGroupBox groupBox1;
         private Label StashNameTBL;
         private TextBox StashNameTB;
         private Label DescriptionTBL;
@@ -407,21 +411,21 @@
         private Label ContainerTypeTBL;
         private TextBox ContainerTypeTB;
         private Label IsUndergroundCBL;
-        private CheckBox IsUndergroundCB;
+        private Day2eEditor.DarkCheckBox IsUndergroundCB;
         private Label TriggerRadiusNUDL;
-        private NumericUpDown TriggerRadiusNUD;
-        private GroupBox groupBox2;
+        private Day2eEditor.DarkNumericUpDown TriggerRadiusNUD;
+        private Day2eEditor.DarkGroupBox groupBox2;
         private Label PositionXNUDL;
-        private NumericUpDown PositionXNUD;
+        private Day2eEditor.DarkNumericUpDown PositionXNUD;
         private Label PositionYNUDL;
-        private NumericUpDown PositionYNUD;
+        private Day2eEditor.DarkNumericUpDown PositionYNUD;
         private Label PositionZNUDL;
-        private NumericUpDown PositionZNUD;
+        private Day2eEditor.DarkNumericUpDown PositionZNUD;
         private Label RotationXNUDL;
-        private NumericUpDown RotationXNUD;
+        private Day2eEditor.DarkNumericUpDown RotationXNUD;
         private Label RotationYNUDL;
-        private NumericUpDown RotationYNUD;
+        private Day2eEditor.DarkNumericUpDown RotationYNUD;
         private Label RotationZNUDL;
-        private NumericUpDown RotationZNUD;
+        private Day2eEditor.DarkNumericUpDown RotationZNUD;
     }
 }

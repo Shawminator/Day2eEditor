@@ -28,9 +28,9 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox66 = new GroupBox();
+            groupBox66 = new Day2eEditor.DarkGroupBox();
             darkLabel172 = new Label();
-            MaleChanceNUD = new NumericUpDown();
+            MaleChanceNUD = new Day2eEditor.DarkNumericUpDown();
             darkButton64 = new Button();
             groupBox66.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)MaleChanceNUD).BeginInit();
@@ -41,7 +41,6 @@
             groupBox66.Controls.Add(darkLabel172);
             groupBox66.Controls.Add(MaleChanceNUD);
             groupBox66.Controls.Add(darkButton64);
-            groupBox66.ForeColor = SystemColors.Control;
             groupBox66.Location = new Point(0, 0);
             groupBox66.Margin = new Padding(4, 3, 4, 3);
             groupBox66.Name = "groupBox66";
@@ -54,7 +53,7 @@
             // darkLabel172
             // 
             darkLabel172.AutoSize = true;
-            darkLabel172.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel172.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel172.Location = new Point(14, 25);
             darkLabel172.Margin = new Padding(4, 0, 4, 0);
             darkLabel172.Name = "darkLabel172";
@@ -64,13 +63,14 @@
             // 
             // MaleChanceNUD
             // 
-            MaleChanceNUD.BackColor = Color.FromArgb(60, 63, 65);
+            MaleChanceNUD.BackColor = Color.FromArgb(56, 56, 56);
             MaleChanceNUD.DecimalPlaces = 2;
-            MaleChanceNUD.ForeColor = SystemColors.Control;
+            MaleChanceNUD.ForeColor = Color.FromArgb(230, 230, 230);
             MaleChanceNUD.Increment = new decimal(new int[] { 1, 0, 0, 131072 });
             MaleChanceNUD.Location = new Point(93, 23);
             MaleChanceNUD.Margin = new Padding(4, 3, 4, 3);
             MaleChanceNUD.Maximum = new decimal(new int[] { 1, 0, 0, 0 });
+            MaleChanceNUD.BorderStyle = BorderStyle.FixedSingle;
             MaleChanceNUD.Name = "MaleChanceNUD";
             MaleChanceNUD.Size = new Size(184, 23);
             MaleChanceNUD.TabIndex = 6;
@@ -83,6 +83,12 @@
             darkButton64.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
             darkButton64.Location = new Point(182, 198);
             darkButton64.Margin = new Padding(4, 3, 4, 3);
+            darkButton64.BackColor = Color.FromArgb(56, 56, 56);
+            darkButton64.FlatStyle = FlatStyle.Flat;
+            darkButton64.FlatAppearance.BorderSize = 0;
+            darkButton64.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            darkButton64.ForeColor = Color.FromArgb(230, 230, 230);
+            darkButton64.UseVisualStyleBackColor = false;
             darkButton64.Name = "darkButton64";
             darkButton64.Size = new Size(142, 27);
             darkButton64.TabIndex = 2;
@@ -92,9 +98,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox66);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionSpawnGearLoadoutControl";
             Size = new Size(293, 66);
             groupBox66.ResumeLayout(false);
@@ -105,9 +111,9 @@
 
         #endregion
 
-        private GroupBox groupBox66;
+        private Day2eEditor.DarkGroupBox groupBox66;
         private Label darkLabel172;
-        private NumericUpDown MaleChanceNUD;
+        private Day2eEditor.DarkNumericUpDown MaleChanceNUD;
         private Button darkButton64;
     }
 }

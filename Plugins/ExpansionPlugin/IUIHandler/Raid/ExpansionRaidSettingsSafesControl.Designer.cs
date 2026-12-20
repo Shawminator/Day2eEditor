@@ -28,19 +28,19 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox23 = new GroupBox();
-            SafeRaidUseScheduleCB = new CheckBox();
+            groupBox23 = new Day2eEditor.DarkGroupBox();
+            SafeRaidUseScheduleCB = new Day2eEditor.DarkCheckBox();
             darkLabel66 = new Label();
-            SafeRaidToolDamagePercentNUD = new NumericUpDown();
+            SafeRaidToolDamagePercentNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel65 = new Label();
-            SafeRaidToolCyclesNUD = new NumericUpDown();
+            SafeRaidToolCyclesNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel62 = new Label();
-            SafeRaidToolTimeSecondsNUD = new NumericUpDown();
+            SafeRaidToolTimeSecondsNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel63 = new Label();
-            SafeProjectileDamageMultiplierNUD = new NumericUpDown();
+            SafeProjectileDamageMultiplierNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel64 = new Label();
-            SafeExplosionDamageMultiplierNUD = new NumericUpDown();
-            CanRaidSafesCB = new CheckBox();
+            SafeExplosionDamageMultiplierNUD = new Day2eEditor.DarkNumericUpDown();
+            CanRaidSafesCB = new Day2eEditor.DarkCheckBox();
             label1 = new Label();
             label2 = new Label();
             groupBox23.SuspendLayout();
@@ -67,7 +67,6 @@
             groupBox23.Controls.Add(darkLabel64);
             groupBox23.Controls.Add(SafeExplosionDamageMultiplierNUD);
             groupBox23.Controls.Add(CanRaidSafesCB);
-            groupBox23.ForeColor = SystemColors.Control;
             groupBox23.Location = new Point(0, 0);
             groupBox23.Margin = new Padding(4, 3, 4, 3);
             groupBox23.Name = "groupBox23";
@@ -80,20 +79,19 @@
             // SafeRaidUseScheduleCB
             // 
             SafeRaidUseScheduleCB.AutoSize = true;
-            SafeRaidUseScheduleCB.ForeColor = SystemColors.Control;
+            SafeRaidUseScheduleCB.ForeColor = Color.FromArgb(230, 230, 230);
             SafeRaidUseScheduleCB.Location = new Point(211, 47);
             SafeRaidUseScheduleCB.Margin = new Padding(4, 3, 4, 3);
             SafeRaidUseScheduleCB.Name = "SafeRaidUseScheduleCB";
             SafeRaidUseScheduleCB.Size = new Size(15, 14);
             SafeRaidUseScheduleCB.TabIndex = 1;
             SafeRaidUseScheduleCB.TextAlign = ContentAlignment.MiddleRight;
-            SafeRaidUseScheduleCB.UseVisualStyleBackColor = true;
             SafeRaidUseScheduleCB.CheckedChanged += SafeRaidUseScheduleCB_CheckedChanged;
             // 
             // darkLabel66
             // 
             darkLabel66.AutoSize = true;
-            darkLabel66.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel66.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel66.Location = new Point(11, 194);
             darkLabel66.Margin = new Padding(4, 0, 4, 0);
             darkLabel66.Name = "darkLabel66";
@@ -103,12 +101,13 @@
             // 
             // SafeRaidToolDamagePercentNUD
             // 
-            SafeRaidToolDamagePercentNUD.BackColor = Color.FromArgb(60, 63, 65);
+            SafeRaidToolDamagePercentNUD.BackColor = Color.FromArgb(56, 56, 56);
             SafeRaidToolDamagePercentNUD.DecimalPlaces = 1;
-            SafeRaidToolDamagePercentNUD.ForeColor = SystemColors.Control;
+            SafeRaidToolDamagePercentNUD.ForeColor = Color.FromArgb(230, 230, 230);
             SafeRaidToolDamagePercentNUD.Location = new Point(211, 192);
             SafeRaidToolDamagePercentNUD.Margin = new Padding(4, 3, 4, 3);
             SafeRaidToolDamagePercentNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            SafeRaidToolDamagePercentNUD.BorderStyle = BorderStyle.FixedSingle;
             SafeRaidToolDamagePercentNUD.Name = "SafeRaidToolDamagePercentNUD";
             SafeRaidToolDamagePercentNUD.Size = new Size(126, 23);
             SafeRaidToolDamagePercentNUD.TabIndex = 15;
@@ -118,7 +117,7 @@
             // darkLabel65
             // 
             darkLabel65.AutoSize = true;
-            darkLabel65.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel65.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel65.Location = new Point(11, 164);
             darkLabel65.Margin = new Padding(4, 0, 4, 0);
             darkLabel65.Name = "darkLabel65";
@@ -128,11 +127,12 @@
             // 
             // SafeRaidToolCyclesNUD
             // 
-            SafeRaidToolCyclesNUD.BackColor = Color.FromArgb(60, 63, 65);
-            SafeRaidToolCyclesNUD.ForeColor = SystemColors.Control;
+            SafeRaidToolCyclesNUD.BackColor = Color.FromArgb(56, 56, 56);
+            SafeRaidToolCyclesNUD.ForeColor = Color.FromArgb(230, 230, 230);
             SafeRaidToolCyclesNUD.Location = new Point(211, 162);
             SafeRaidToolCyclesNUD.Margin = new Padding(4, 3, 4, 3);
             SafeRaidToolCyclesNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            SafeRaidToolCyclesNUD.BorderStyle = BorderStyle.FixedSingle;
             SafeRaidToolCyclesNUD.Name = "SafeRaidToolCyclesNUD";
             SafeRaidToolCyclesNUD.Size = new Size(126, 23);
             SafeRaidToolCyclesNUD.TabIndex = 13;
@@ -142,7 +142,7 @@
             // darkLabel62
             // 
             darkLabel62.AutoSize = true;
-            darkLabel62.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel62.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel62.Location = new Point(11, 134);
             darkLabel62.Margin = new Padding(4, 0, 4, 0);
             darkLabel62.Name = "darkLabel62";
@@ -152,11 +152,12 @@
             // 
             // SafeRaidToolTimeSecondsNUD
             // 
-            SafeRaidToolTimeSecondsNUD.BackColor = Color.FromArgb(60, 63, 65);
-            SafeRaidToolTimeSecondsNUD.ForeColor = SystemColors.Control;
+            SafeRaidToolTimeSecondsNUD.BackColor = Color.FromArgb(56, 56, 56);
+            SafeRaidToolTimeSecondsNUD.ForeColor = Color.FromArgb(230, 230, 230);
             SafeRaidToolTimeSecondsNUD.Location = new Point(211, 132);
             SafeRaidToolTimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             SafeRaidToolTimeSecondsNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            SafeRaidToolTimeSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
             SafeRaidToolTimeSecondsNUD.Name = "SafeRaidToolTimeSecondsNUD";
             SafeRaidToolTimeSecondsNUD.Size = new Size(126, 23);
             SafeRaidToolTimeSecondsNUD.TabIndex = 11;
@@ -166,7 +167,7 @@
             // darkLabel63
             // 
             darkLabel63.AutoSize = true;
-            darkLabel63.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel63.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel63.Location = new Point(11, 48);
             darkLabel63.Margin = new Padding(4, 0, 4, 0);
             darkLabel63.Name = "darkLabel63";
@@ -176,12 +177,13 @@
             // 
             // SafeProjectileDamageMultiplierNUD
             // 
-            SafeProjectileDamageMultiplierNUD.BackColor = Color.FromArgb(60, 63, 65);
+            SafeProjectileDamageMultiplierNUD.BackColor = Color.FromArgb(56, 56, 56);
             SafeProjectileDamageMultiplierNUD.DecimalPlaces = 1;
-            SafeProjectileDamageMultiplierNUD.ForeColor = SystemColors.Control;
+            SafeProjectileDamageMultiplierNUD.ForeColor = Color.FromArgb(230, 230, 230);
             SafeProjectileDamageMultiplierNUD.Location = new Point(211, 102);
             SafeProjectileDamageMultiplierNUD.Margin = new Padding(4, 3, 4, 3);
             SafeProjectileDamageMultiplierNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            SafeProjectileDamageMultiplierNUD.BorderStyle = BorderStyle.FixedSingle;
             SafeProjectileDamageMultiplierNUD.Name = "SafeProjectileDamageMultiplierNUD";
             SafeProjectileDamageMultiplierNUD.Size = new Size(126, 23);
             SafeProjectileDamageMultiplierNUD.TabIndex = 9;
@@ -191,7 +193,7 @@
             // darkLabel64
             // 
             darkLabel64.AutoSize = true;
-            darkLabel64.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel64.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel64.Location = new Point(11, 74);
             darkLabel64.Margin = new Padding(4, 0, 4, 0);
             darkLabel64.Name = "darkLabel64";
@@ -201,12 +203,13 @@
             // 
             // SafeExplosionDamageMultiplierNUD
             // 
-            SafeExplosionDamageMultiplierNUD.BackColor = Color.FromArgb(60, 63, 65);
+            SafeExplosionDamageMultiplierNUD.BackColor = Color.FromArgb(56, 56, 56);
             SafeExplosionDamageMultiplierNUD.DecimalPlaces = 1;
-            SafeExplosionDamageMultiplierNUD.ForeColor = SystemColors.Control;
+            SafeExplosionDamageMultiplierNUD.ForeColor = Color.FromArgb(230, 230, 230);
             SafeExplosionDamageMultiplierNUD.Location = new Point(211, 72);
             SafeExplosionDamageMultiplierNUD.Margin = new Padding(4, 3, 4, 3);
             SafeExplosionDamageMultiplierNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            SafeExplosionDamageMultiplierNUD.BorderStyle = BorderStyle.FixedSingle;
             SafeExplosionDamageMultiplierNUD.Name = "SafeExplosionDamageMultiplierNUD";
             SafeExplosionDamageMultiplierNUD.Size = new Size(126, 23);
             SafeExplosionDamageMultiplierNUD.TabIndex = 7;
@@ -216,20 +219,19 @@
             // CanRaidSafesCB
             // 
             CanRaidSafesCB.AutoSize = true;
-            CanRaidSafesCB.ForeColor = SystemColors.Control;
+            CanRaidSafesCB.ForeColor = Color.FromArgb(230, 230, 230);
             CanRaidSafesCB.Location = new Point(211, 22);
             CanRaidSafesCB.Margin = new Padding(4, 3, 4, 3);
             CanRaidSafesCB.Name = "CanRaidSafesCB";
             CanRaidSafesCB.Size = new Size(15, 14);
             CanRaidSafesCB.TabIndex = 0;
             CanRaidSafesCB.TextAlign = ContentAlignment.MiddleRight;
-            CanRaidSafesCB.UseVisualStyleBackColor = true;
             CanRaidSafesCB.CheckedChanged += CanRaidSafesCB_CheckedChanged;
             // 
             // label1
             // 
             label1.AutoSize = true;
-            label1.ForeColor = Color.FromArgb(220, 220, 220);
+            label1.ForeColor = Color.FromArgb(230, 230, 230);
             label1.Location = new Point(11, 104);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
@@ -240,7 +242,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.ForeColor = Color.FromArgb(220, 220, 220);
+            label2.ForeColor = Color.FromArgb(230, 230, 230);
             label2.Location = new Point(11, 23);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
@@ -252,9 +254,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox23);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionRaidSettingsSafesControl";
             Size = new Size(353, 229);
             groupBox23.ResumeLayout(false);
@@ -269,20 +271,20 @@
 
         #endregion
 
-        private GroupBox groupBox23;
+        private Day2eEditor.DarkGroupBox groupBox23;
         private Label label2;
         private Label label1;
-        private CheckBox SafeRaidUseScheduleCB;
+        private Day2eEditor.DarkCheckBox SafeRaidUseScheduleCB;
         private Label darkLabel66;
-        private NumericUpDown SafeRaidToolDamagePercentNUD;
+        private Day2eEditor.DarkNumericUpDown SafeRaidToolDamagePercentNUD;
         private Label darkLabel65;
-        private NumericUpDown SafeRaidToolCyclesNUD;
+        private Day2eEditor.DarkNumericUpDown SafeRaidToolCyclesNUD;
         private Label darkLabel62;
-        private NumericUpDown SafeRaidToolTimeSecondsNUD;
+        private Day2eEditor.DarkNumericUpDown SafeRaidToolTimeSecondsNUD;
         private Label darkLabel63;
-        private NumericUpDown SafeProjectileDamageMultiplierNUD;
+        private Day2eEditor.DarkNumericUpDown SafeProjectileDamageMultiplierNUD;
         private Label darkLabel64;
-        private NumericUpDown SafeExplosionDamageMultiplierNUD;
-        private CheckBox CanRaidSafesCB;
+        private Day2eEditor.DarkNumericUpDown SafeExplosionDamageMultiplierNUD;
+        private Day2eEditor.DarkCheckBox CanRaidSafesCB;
     }
 }

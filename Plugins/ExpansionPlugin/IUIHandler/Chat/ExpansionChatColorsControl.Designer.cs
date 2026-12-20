@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox34 = new GroupBox();
+            groupBox34 = new Day2eEditor.DarkGroupBox();
             DefaultMessageColorPB = new PictureBox();
             darkLabel159 = new Label();
             ImportantMessageColorPB = new PictureBox();
@@ -94,7 +94,6 @@
             groupBox34.Controls.Add(darkLabel93);
             groupBox34.Controls.Add(SystemChatColorPB);
             groupBox34.Controls.Add(darkLabel92);
-            groupBox34.ForeColor = SystemColors.Control;
             groupBox34.Location = new Point(0, 0);
             groupBox34.Margin = new Padding(4, 3, 4, 3);
             groupBox34.Name = "groupBox34";
@@ -117,7 +116,7 @@
             // darkLabel159
             // 
             darkLabel159.AutoSize = true;
-            darkLabel159.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel159.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel159.Location = new Point(11, 260);
             darkLabel159.Margin = new Padding(4, 0, 4, 0);
             darkLabel159.Name = "darkLabel159";
@@ -138,7 +137,7 @@
             // darkLabel158
             // 
             darkLabel158.AutoSize = true;
-            darkLabel158.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel158.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel158.Location = new Point(11, 238);
             darkLabel158.Margin = new Padding(4, 0, 4, 0);
             darkLabel158.Name = "darkLabel158";
@@ -159,7 +158,7 @@
             // darkLabel23
             // 
             darkLabel23.AutoSize = true;
-            darkLabel23.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel23.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel23.Location = new Point(11, 216);
             darkLabel23.Margin = new Padding(4, 0, 4, 0);
             darkLabel23.Name = "darkLabel23";
@@ -180,7 +179,7 @@
             // darkLabel22
             // 
             darkLabel22.AutoSize = true;
-            darkLabel22.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel22.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel22.Location = new Point(11, 195);
             darkLabel22.Margin = new Padding(4, 0, 4, 0);
             darkLabel22.Name = "darkLabel22";
@@ -201,7 +200,7 @@
             // darkLabel21
             // 
             darkLabel21.AutoSize = true;
-            darkLabel21.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel21.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel21.Location = new Point(11, 174);
             darkLabel21.Margin = new Padding(4, 0, 4, 0);
             darkLabel21.Name = "darkLabel21";
@@ -222,7 +221,7 @@
             // darkLabel98
             // 
             darkLabel98.AutoSize = true;
-            darkLabel98.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel98.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel98.Location = new Point(11, 152);
             darkLabel98.Margin = new Padding(4, 0, 4, 0);
             darkLabel98.Name = "darkLabel98";
@@ -243,7 +242,7 @@
             // darkLabel97
             // 
             darkLabel97.AutoSize = true;
-            darkLabel97.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel97.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel97.Location = new Point(11, 132);
             darkLabel97.Margin = new Padding(4, 0, 4, 0);
             darkLabel97.Name = "darkLabel97";
@@ -264,7 +263,7 @@
             // darkLabel96
             // 
             darkLabel96.AutoSize = true;
-            darkLabel96.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel96.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel96.Location = new Point(11, 110);
             darkLabel96.Margin = new Padding(4, 0, 4, 0);
             darkLabel96.Name = "darkLabel96";
@@ -285,7 +284,7 @@
             // darkLabel95
             // 
             darkLabel95.AutoSize = true;
-            darkLabel95.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel95.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel95.Location = new Point(11, 88);
             darkLabel95.Margin = new Padding(4, 0, 4, 0);
             darkLabel95.Name = "darkLabel95";
@@ -306,7 +305,7 @@
             // GlobalChatColorL
             // 
             GlobalChatColorL.AutoSize = true;
-            GlobalChatColorL.ForeColor = Color.FromArgb(220, 220, 220);
+            GlobalChatColorL.ForeColor = Color.FromArgb(230, 230, 230);
             GlobalChatColorL.Location = new Point(11, 66);
             GlobalChatColorL.Margin = new Padding(4, 0, 4, 0);
             GlobalChatColorL.Name = "GlobalChatColorL";
@@ -327,7 +326,7 @@
             // darkLabel93
             // 
             darkLabel93.AutoSize = true;
-            darkLabel93.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel93.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel93.Location = new Point(11, 44);
             darkLabel93.Margin = new Padding(4, 0, 4, 0);
             darkLabel93.Name = "darkLabel93";
@@ -348,7 +347,7 @@
             // darkLabel92
             // 
             darkLabel92.AutoSize = true;
-            darkLabel92.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel92.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel92.Location = new Point(11, 22);
             darkLabel92.Margin = new Padding(4, 0, 4, 0);
             darkLabel92.Name = "darkLabel92";
@@ -360,9 +359,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox34);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionChatColorsControl";
             Size = new Size(315, 287);
             groupBox34.ResumeLayout(false);
@@ -384,7 +383,7 @@
 
         #endregion
 
-        private GroupBox groupBox34;
+        private Day2eEditor.DarkGroupBox groupBox34;
         private PictureBox DefaultMessageColorPB;
         private Label darkLabel159;
         private PictureBox ImportantMessageColorPB;

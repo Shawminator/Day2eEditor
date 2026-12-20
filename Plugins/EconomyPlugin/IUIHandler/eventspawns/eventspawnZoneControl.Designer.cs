@@ -28,17 +28,17 @@
         /// </summary>
         private void InitializeComponent()
         {
-            EventspawnZoneGB = new GroupBox();
+            EventspawnZoneGB = new Day2eEditor.DarkGroupBox();
             label126 = new Label();
-            eventzonedNUD = new NumericUpDown();
+            eventzonedNUD = new Day2eEditor.DarkNumericUpDown();
             label122 = new Label();
             label125 = new Label();
-            eventzonesminNUD = new NumericUpDown();
+            eventzonesminNUD = new Day2eEditor.DarkNumericUpDown();
             label123 = new Label();
             label124 = new Label();
-            eventzonedmaxNUD = new NumericUpDown();
-            eventzonesmaxNUD = new NumericUpDown();
-            eventzonedminNUD = new NumericUpDown();
+            eventzonedmaxNUD = new Day2eEditor.DarkNumericUpDown();
+            eventzonesmaxNUD = new Day2eEditor.DarkNumericUpDown();
+            eventzonedminNUD = new Day2eEditor.DarkNumericUpDown();
             EventspawnZoneGB.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)eventzonedNUD).BeginInit();
             ((System.ComponentModel.ISupportInitialize)eventzonesminNUD).BeginInit();
@@ -59,7 +59,6 @@
             EventspawnZoneGB.Controls.Add(eventzonedmaxNUD);
             EventspawnZoneGB.Controls.Add(eventzonesmaxNUD);
             EventspawnZoneGB.Controls.Add(eventzonedminNUD);
-            EventspawnZoneGB.ForeColor = SystemColors.Control;
             EventspawnZoneGB.Location = new Point(0, 0);
             EventspawnZoneGB.Margin = new Padding(4, 3, 4, 3);
             EventspawnZoneGB.Name = "EventspawnZoneGB";
@@ -72,7 +71,7 @@
             // label126
             // 
             label126.AutoSize = true;
-            label126.ForeColor = SystemColors.Control;
+            label126.ForeColor = Color.FromArgb(230, 230, 230);
             label126.Location = new Point(8, 144);
             label126.Margin = new Padding(4, 0, 4, 0);
             label126.Name = "label126";
@@ -82,12 +81,13 @@
             // 
             // eventzonedNUD
             // 
-            eventzonedNUD.BackColor = Color.FromArgb(60, 63, 65);
-            eventzonedNUD.ForeColor = SystemColors.Control;
+            eventzonedNUD.BackColor = Color.FromArgb(56, 56, 56);
+            eventzonedNUD.ForeColor = Color.FromArgb(230, 230, 230);
             eventzonedNUD.Location = new Point(62, 142);
             eventzonedNUD.Margin = new Padding(4, 3, 4, 3);
             eventzonedNUD.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
             eventzonedNUD.Minimum = new decimal(new int[] { 30000, 0, 0, int.MinValue });
+            eventzonedNUD.BorderStyle = BorderStyle.FixedSingle;
             eventzonedNUD.Name = "eventzonedNUD";
             eventzonedNUD.Size = new Size(115, 23);
             eventzonedNUD.TabIndex = 9;
@@ -97,7 +97,7 @@
             // label122
             // 
             label122.AutoSize = true;
-            label122.ForeColor = SystemColors.Control;
+            label122.ForeColor = Color.FromArgb(230, 230, 230);
             label122.Location = new Point(8, 114);
             label122.Margin = new Padding(4, 0, 4, 0);
             label122.Name = "label122";
@@ -108,7 +108,7 @@
             // label125
             // 
             label125.AutoSize = true;
-            label125.ForeColor = SystemColors.Control;
+            label125.ForeColor = Color.FromArgb(230, 230, 230);
             label125.Location = new Point(8, 24);
             label125.Margin = new Padding(4, 0, 4, 0);
             label125.Name = "label125";
@@ -118,12 +118,13 @@
             // 
             // eventzonesminNUD
             // 
-            eventzonesminNUD.BackColor = Color.FromArgb(60, 63, 65);
-            eventzonesminNUD.ForeColor = SystemColors.Control;
+            eventzonesminNUD.BackColor = Color.FromArgb(56, 56, 56);
+            eventzonesminNUD.ForeColor = Color.FromArgb(230, 230, 230);
             eventzonesminNUD.Location = new Point(62, 22);
             eventzonesminNUD.Margin = new Padding(4, 3, 4, 3);
             eventzonesminNUD.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
             eventzonesminNUD.Minimum = new decimal(new int[] { 30000, 0, 0, int.MinValue });
+            eventzonesminNUD.BorderStyle = BorderStyle.FixedSingle;
             eventzonesminNUD.Name = "eventzonesminNUD";
             eventzonesminNUD.Size = new Size(115, 23);
             eventzonesminNUD.TabIndex = 1;
@@ -133,7 +134,7 @@
             // label123
             // 
             label123.AutoSize = true;
-            label123.ForeColor = SystemColors.Control;
+            label123.ForeColor = Color.FromArgb(230, 230, 230);
             label123.Location = new Point(8, 84);
             label123.Margin = new Padding(4, 0, 4, 0);
             label123.Name = "label123";
@@ -144,7 +145,7 @@
             // label124
             // 
             label124.AutoSize = true;
-            label124.ForeColor = SystemColors.Control;
+            label124.ForeColor = Color.FromArgb(230, 230, 230);
             label124.Location = new Point(8, 54);
             label124.Margin = new Padding(4, 0, 4, 0);
             label124.Name = "label124";
@@ -154,12 +155,13 @@
             // 
             // eventzonedmaxNUD
             // 
-            eventzonedmaxNUD.BackColor = Color.FromArgb(60, 63, 65);
-            eventzonedmaxNUD.ForeColor = SystemColors.Control;
+            eventzonedmaxNUD.BackColor = Color.FromArgb(56, 56, 56);
+            eventzonedmaxNUD.ForeColor = Color.FromArgb(230, 230, 230);
             eventzonedmaxNUD.Location = new Point(62, 112);
             eventzonedmaxNUD.Margin = new Padding(4, 3, 4, 3);
             eventzonedmaxNUD.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
             eventzonedmaxNUD.Minimum = new decimal(new int[] { 30000, 0, 0, int.MinValue });
+            eventzonedmaxNUD.BorderStyle = BorderStyle.FixedSingle;
             eventzonedmaxNUD.Name = "eventzonedmaxNUD";
             eventzonedmaxNUD.Size = new Size(115, 23);
             eventzonedmaxNUD.TabIndex = 7;
@@ -168,12 +170,13 @@
             // 
             // eventzonesmaxNUD
             // 
-            eventzonesmaxNUD.BackColor = Color.FromArgb(60, 63, 65);
-            eventzonesmaxNUD.ForeColor = SystemColors.Control;
+            eventzonesmaxNUD.BackColor = Color.FromArgb(56, 56, 56);
+            eventzonesmaxNUD.ForeColor = Color.FromArgb(230, 230, 230);
             eventzonesmaxNUD.Location = new Point(62, 52);
             eventzonesmaxNUD.Margin = new Padding(4, 3, 4, 3);
             eventzonesmaxNUD.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
             eventzonesmaxNUD.Minimum = new decimal(new int[] { 30000, 0, 0, int.MinValue });
+            eventzonesmaxNUD.BorderStyle = BorderStyle.FixedSingle;
             eventzonesmaxNUD.Name = "eventzonesmaxNUD";
             eventzonesmaxNUD.Size = new Size(115, 23);
             eventzonesmaxNUD.TabIndex = 3;
@@ -182,12 +185,13 @@
             // 
             // eventzonedminNUD
             // 
-            eventzonedminNUD.BackColor = Color.FromArgb(60, 63, 65);
-            eventzonedminNUD.ForeColor = SystemColors.Control;
+            eventzonedminNUD.BackColor = Color.FromArgb(56, 56, 56);
+            eventzonedminNUD.ForeColor = Color.FromArgb(230, 230, 230);
             eventzonedminNUD.Location = new Point(62, 82);
             eventzonedminNUD.Margin = new Padding(4, 3, 4, 3);
             eventzonedminNUD.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
             eventzonedminNUD.Minimum = new decimal(new int[] { 30000, 0, 0, int.MinValue });
+            eventzonedminNUD.BorderStyle = BorderStyle.FixedSingle;
             eventzonedminNUD.Name = "eventzonedminNUD";
             eventzonedminNUD.Size = new Size(115, 23);
             eventzonedminNUD.TabIndex = 5;
@@ -198,9 +202,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(EventspawnZoneGB);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "eventspawnZoneControl";
             Size = new Size(206, 187);
             EventspawnZoneGB.ResumeLayout(false);
@@ -215,16 +219,16 @@
 
         #endregion
 
-        private GroupBox EventspawnZoneGB;
+        private Day2eEditor.DarkGroupBox EventspawnZoneGB;
         private Label label126;
-        private NumericUpDown eventzonedNUD;
+        private Day2eEditor.DarkNumericUpDown eventzonedNUD;
         private Label label122;
         private Label label125;
-        private NumericUpDown eventzonesminNUD;
+        private Day2eEditor.DarkNumericUpDown eventzonesminNUD;
         private Label label123;
         private Label label124;
-        private NumericUpDown eventzonedmaxNUD;
-        private NumericUpDown eventzonesmaxNUD;
-        private NumericUpDown eventzonedminNUD;
+        private Day2eEditor.DarkNumericUpDown eventzonedmaxNUD;
+        private Day2eEditor.DarkNumericUpDown eventzonesmaxNUD;
+        private Day2eEditor.DarkNumericUpDown eventzonedminNUD;
     }
 }

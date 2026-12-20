@@ -33,7 +33,6 @@
             // 
             // _canvas
             // 
-            _canvas.BackColor = Color.FromArgb(70, 70, 70);
             _canvas.Dock = DockStyle.Fill;
             _canvas.Location = new Point(0, 0);
             _canvas.Name = "_canvas";

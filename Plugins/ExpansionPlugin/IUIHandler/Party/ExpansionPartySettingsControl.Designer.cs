@@ -28,28 +28,28 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox9 = new GroupBox();
-            DisplayPartyTagCB = new CheckBox();
+            groupBox9 = new Day2eEditor.DarkGroupBox();
+            DisplayPartyTagCB = new Day2eEditor.DarkCheckBox();
             darkLabel262 = new Label();
-            InviteCooldownNUD = new NumericUpDown();
-            ForcePartyToHaveTagsCB = new CheckBox();
-            ShowHUDMemberDistanceCB = new CheckBox();
-            ShowPartyMemberMapMarkersCB = new CheckBox();
-            ShowHUDMemberStanceCB = new CheckBox();
-            ShowHUDMemberStatesCB = new CheckBox();
-            ShowHUDMemberBloodCB = new CheckBox();
+            InviteCooldownNUD = new Day2eEditor.DarkNumericUpDown();
+            ForcePartyToHaveTagsCB = new Day2eEditor.DarkCheckBox();
+            ShowHUDMemberDistanceCB = new Day2eEditor.DarkCheckBox();
+            ShowPartyMemberMapMarkersCB = new Day2eEditor.DarkCheckBox();
+            ShowHUDMemberStanceCB = new Day2eEditor.DarkCheckBox();
+            ShowHUDMemberStatesCB = new Day2eEditor.DarkCheckBox();
+            ShowHUDMemberBloodCB = new Day2eEditor.DarkCheckBox();
             darkLabel29 = new Label();
-            MaxMembersInPartyNUD = new NumericUpDown();
-            ShowPartyMemberHUDCB = new CheckBox();
-            CanCreatePartyMarkersCB = new CheckBox();
-            ShowNameOnQuickMarkersCB = new CheckBox();
-            ShowDistanceUnderPartyMembersMarkersCB = new CheckBox();
-            ShowNameOnPartyMembersMarkersCB = new CheckBox();
-            ShowDistanceUnderQuickMarkersCB = new CheckBox();
-            EnableQuickMarkerCB = new CheckBox();
-            EnablePartiesCB = new CheckBox();
-            ShowPartyMember3DMarkersCB = new CheckBox();
-            UseWholeMapForInviteListCB = new CheckBox();
+            MaxMembersInPartyNUD = new Day2eEditor.DarkNumericUpDown();
+            ShowPartyMemberHUDCB = new Day2eEditor.DarkCheckBox();
+            CanCreatePartyMarkersCB = new Day2eEditor.DarkCheckBox();
+            ShowNameOnQuickMarkersCB = new Day2eEditor.DarkCheckBox();
+            ShowDistanceUnderPartyMembersMarkersCB = new Day2eEditor.DarkCheckBox();
+            ShowNameOnPartyMembersMarkersCB = new Day2eEditor.DarkCheckBox();
+            ShowDistanceUnderQuickMarkersCB = new Day2eEditor.DarkCheckBox();
+            EnableQuickMarkerCB = new Day2eEditor.DarkCheckBox();
+            EnablePartiesCB = new Day2eEditor.DarkCheckBox();
+            ShowPartyMember3DMarkersCB = new Day2eEditor.DarkCheckBox();
+            UseWholeMapForInviteListCB = new Day2eEditor.DarkCheckBox();
             groupBox9.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)InviteCooldownNUD).BeginInit();
             ((System.ComponentModel.ISupportInitialize)MaxMembersInPartyNUD).BeginInit();
@@ -78,7 +78,6 @@
             groupBox9.Controls.Add(EnablePartiesCB);
             groupBox9.Controls.Add(ShowPartyMember3DMarkersCB);
             groupBox9.Controls.Add(UseWholeMapForInviteListCB);
-            groupBox9.ForeColor = SystemColors.Control;
             groupBox9.Location = new Point(0, 0);
             groupBox9.Margin = new Padding(4, 3, 4, 3);
             groupBox9.Name = "groupBox9";
@@ -91,7 +90,7 @@
             // DisplayPartyTagCB
             // 
             DisplayPartyTagCB.AutoSize = true;
-            DisplayPartyTagCB.ForeColor = SystemColors.Control;
+            DisplayPartyTagCB.ForeColor = Color.FromArgb(230, 230, 230);
             DisplayPartyTagCB.Location = new Point(296, 264);
             DisplayPartyTagCB.Margin = new Padding(4, 3, 4, 3);
             DisplayPartyTagCB.Name = "DisplayPartyTagCB";
@@ -99,13 +98,12 @@
             DisplayPartyTagCB.TabIndex = 18;
             DisplayPartyTagCB.Text = "Display Party Tag";
             DisplayPartyTagCB.TextAlign = ContentAlignment.MiddleRight;
-            DisplayPartyTagCB.UseVisualStyleBackColor = true;
             DisplayPartyTagCB.CheckedChanged += PartySettingsCB_CheckedChanged;
             // 
             // darkLabel262
             // 
             darkLabel262.AutoSize = true;
-            darkLabel262.ForeColor = SystemColors.Control;
+            darkLabel262.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel262.Location = new Point(296, 214);
             darkLabel262.Margin = new Padding(4, 0, 4, 0);
             darkLabel262.Name = "darkLabel262";
@@ -115,11 +113,12 @@
             // 
             // InviteCooldownNUD
             // 
-            InviteCooldownNUD.BackColor = Color.FromArgb(60, 63, 65);
-            InviteCooldownNUD.ForeColor = SystemColors.Control;
+            InviteCooldownNUD.BackColor = Color.FromArgb(56, 56, 56);
+            InviteCooldownNUD.ForeColor = Color.FromArgb(230, 230, 230);
             InviteCooldownNUD.Location = new Point(296, 232);
             InviteCooldownNUD.Margin = new Padding(4, 3, 4, 3);
             InviteCooldownNUD.Maximum = new decimal(new int[] { 4000000, 0, 0, 0 });
+            InviteCooldownNUD.BorderStyle = BorderStyle.FixedSingle;
             InviteCooldownNUD.Name = "InviteCooldownNUD";
             InviteCooldownNUD.Size = new Size(126, 23);
             InviteCooldownNUD.TabIndex = 17;
@@ -129,7 +128,7 @@
             // ForcePartyToHaveTagsCB
             // 
             ForcePartyToHaveTagsCB.AutoSize = true;
-            ForcePartyToHaveTagsCB.ForeColor = SystemColors.Control;
+            ForcePartyToHaveTagsCB.ForeColor = Color.FromArgb(230, 230, 230);
             ForcePartyToHaveTagsCB.Location = new Point(295, 185);
             ForcePartyToHaveTagsCB.Margin = new Padding(4, 3, 4, 3);
             ForcePartyToHaveTagsCB.Name = "ForcePartyToHaveTagsCB";
@@ -137,13 +136,12 @@
             ForcePartyToHaveTagsCB.TabIndex = 16;
             ForcePartyToHaveTagsCB.Text = "Force Party To Have Tags";
             ForcePartyToHaveTagsCB.TextAlign = ContentAlignment.MiddleRight;
-            ForcePartyToHaveTagsCB.UseVisualStyleBackColor = true;
             ForcePartyToHaveTagsCB.CheckedChanged += PartySettingsCB_CheckedChanged;
             // 
             // ShowHUDMemberDistanceCB
             // 
             ShowHUDMemberDistanceCB.AutoSize = true;
-            ShowHUDMemberDistanceCB.ForeColor = SystemColors.Control;
+            ShowHUDMemberDistanceCB.ForeColor = Color.FromArgb(230, 230, 230);
             ShowHUDMemberDistanceCB.Location = new Point(295, 160);
             ShowHUDMemberDistanceCB.Margin = new Padding(4, 3, 4, 3);
             ShowHUDMemberDistanceCB.Name = "ShowHUDMemberDistanceCB";
@@ -151,13 +149,12 @@
             ShowHUDMemberDistanceCB.TabIndex = 15;
             ShowHUDMemberDistanceCB.Text = "Show HUD Member Distance";
             ShowHUDMemberDistanceCB.TextAlign = ContentAlignment.MiddleRight;
-            ShowHUDMemberDistanceCB.UseVisualStyleBackColor = true;
             ShowHUDMemberDistanceCB.CheckedChanged += PartySettingsCB_CheckedChanged;
             // 
             // ShowPartyMemberMapMarkersCB
             // 
             ShowPartyMemberMapMarkersCB.AutoSize = true;
-            ShowPartyMemberMapMarkersCB.ForeColor = SystemColors.Control;
+            ShowPartyMemberMapMarkersCB.ForeColor = Color.FromArgb(230, 230, 230);
             ShowPartyMemberMapMarkersCB.Location = new Point(295, 132);
             ShowPartyMemberMapMarkersCB.Margin = new Padding(4, 3, 4, 3);
             ShowPartyMemberMapMarkersCB.Name = "ShowPartyMemberMapMarkersCB";
@@ -165,13 +162,12 @@
             ShowPartyMemberMapMarkersCB.TabIndex = 14;
             ShowPartyMemberMapMarkersCB.Text = "Show Party Member Map Markers";
             ShowPartyMemberMapMarkersCB.TextAlign = ContentAlignment.MiddleRight;
-            ShowPartyMemberMapMarkersCB.UseVisualStyleBackColor = true;
             ShowPartyMemberMapMarkersCB.CheckedChanged += PartySettingsCB_CheckedChanged;
             // 
             // ShowHUDMemberStanceCB
             // 
             ShowHUDMemberStanceCB.AutoSize = true;
-            ShowHUDMemberStanceCB.ForeColor = SystemColors.Control;
+            ShowHUDMemberStanceCB.ForeColor = Color.FromArgb(230, 230, 230);
             ShowHUDMemberStanceCB.Location = new Point(296, 105);
             ShowHUDMemberStanceCB.Margin = new Padding(4, 3, 4, 3);
             ShowHUDMemberStanceCB.Name = "ShowHUDMemberStanceCB";
@@ -179,13 +175,12 @@
             ShowHUDMemberStanceCB.TabIndex = 13;
             ShowHUDMemberStanceCB.Text = "Show HUD Member Stance";
             ShowHUDMemberStanceCB.TextAlign = ContentAlignment.MiddleRight;
-            ShowHUDMemberStanceCB.UseVisualStyleBackColor = true;
             ShowHUDMemberStanceCB.CheckedChanged += PartySettingsCB_CheckedChanged;
             // 
             // ShowHUDMemberStatesCB
             // 
             ShowHUDMemberStatesCB.AutoSize = true;
-            ShowHUDMemberStatesCB.ForeColor = SystemColors.Control;
+            ShowHUDMemberStatesCB.ForeColor = Color.FromArgb(230, 230, 230);
             ShowHUDMemberStatesCB.Location = new Point(296, 78);
             ShowHUDMemberStatesCB.Margin = new Padding(4, 3, 4, 3);
             ShowHUDMemberStatesCB.Name = "ShowHUDMemberStatesCB";
@@ -193,13 +188,12 @@
             ShowHUDMemberStatesCB.TabIndex = 12;
             ShowHUDMemberStatesCB.Text = "Show HUD Member States";
             ShowHUDMemberStatesCB.TextAlign = ContentAlignment.MiddleRight;
-            ShowHUDMemberStatesCB.UseVisualStyleBackColor = true;
             ShowHUDMemberStatesCB.CheckedChanged += PartySettingsCB_CheckedChanged;
             // 
             // ShowHUDMemberBloodCB
             // 
             ShowHUDMemberBloodCB.AutoSize = true;
-            ShowHUDMemberBloodCB.ForeColor = SystemColors.Control;
+            ShowHUDMemberBloodCB.ForeColor = Color.FromArgb(230, 230, 230);
             ShowHUDMemberBloodCB.Location = new Point(296, 48);
             ShowHUDMemberBloodCB.Margin = new Padding(4, 3, 4, 3);
             ShowHUDMemberBloodCB.Name = "ShowHUDMemberBloodCB";
@@ -207,13 +201,12 @@
             ShowHUDMemberBloodCB.TabIndex = 11;
             ShowHUDMemberBloodCB.Text = "Show HUD Member Blood";
             ShowHUDMemberBloodCB.TextAlign = ContentAlignment.MiddleRight;
-            ShowHUDMemberBloodCB.UseVisualStyleBackColor = true;
             ShowHUDMemberBloodCB.CheckedChanged += PartySettingsCB_CheckedChanged;
             // 
             // darkLabel29
             // 
             darkLabel29.AutoSize = true;
-            darkLabel29.ForeColor = SystemColors.Control;
+            darkLabel29.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel29.Location = new Point(93, 50);
             darkLabel29.Margin = new Padding(4, 0, 4, 0);
             darkLabel29.Name = "darkLabel29";
@@ -223,10 +216,11 @@
             // 
             // MaxMembersInPartyNUD
             // 
-            MaxMembersInPartyNUD.BackColor = Color.FromArgb(60, 63, 65);
-            MaxMembersInPartyNUD.ForeColor = SystemColors.Control;
+            MaxMembersInPartyNUD.BackColor = Color.FromArgb(56, 56, 56);
+            MaxMembersInPartyNUD.ForeColor = Color.FromArgb(230, 230, 230);
             MaxMembersInPartyNUD.Location = new Point(9, 45);
             MaxMembersInPartyNUD.Margin = new Padding(4, 3, 4, 3);
+            MaxMembersInPartyNUD.BorderStyle = BorderStyle.FixedSingle;
             MaxMembersInPartyNUD.Name = "MaxMembersInPartyNUD";
             MaxMembersInPartyNUD.Size = new Size(76, 23);
             MaxMembersInPartyNUD.TabIndex = 1;
@@ -236,7 +230,7 @@
             // ShowPartyMemberHUDCB
             // 
             ShowPartyMemberHUDCB.AutoSize = true;
-            ShowPartyMemberHUDCB.ForeColor = SystemColors.Control;
+            ShowPartyMemberHUDCB.ForeColor = Color.FromArgb(230, 230, 230);
             ShowPartyMemberHUDCB.Location = new Point(296, 22);
             ShowPartyMemberHUDCB.Margin = new Padding(4, 3, 4, 3);
             ShowPartyMemberHUDCB.Name = "ShowPartyMemberHUDCB";
@@ -244,13 +238,12 @@
             ShowPartyMemberHUDCB.TabIndex = 10;
             ShowPartyMemberHUDCB.Text = "Show Party Member HUD";
             ShowPartyMemberHUDCB.TextAlign = ContentAlignment.MiddleRight;
-            ShowPartyMemberHUDCB.UseVisualStyleBackColor = true;
             ShowPartyMemberHUDCB.CheckedChanged += PartySettingsCB_CheckedChanged;
             // 
             // CanCreatePartyMarkersCB
             // 
             CanCreatePartyMarkersCB.AutoSize = true;
-            CanCreatePartyMarkersCB.ForeColor = SystemColors.Control;
+            CanCreatePartyMarkersCB.ForeColor = Color.FromArgb(230, 230, 230);
             CanCreatePartyMarkersCB.Location = new Point(10, 264);
             CanCreatePartyMarkersCB.Margin = new Padding(4, 3, 4, 3);
             CanCreatePartyMarkersCB.Name = "CanCreatePartyMarkersCB";
@@ -258,13 +251,12 @@
             CanCreatePartyMarkersCB.TabIndex = 9;
             CanCreatePartyMarkersCB.Text = "Can Create Party Markers";
             CanCreatePartyMarkersCB.TextAlign = ContentAlignment.MiddleRight;
-            CanCreatePartyMarkersCB.UseVisualStyleBackColor = true;
             CanCreatePartyMarkersCB.CheckedChanged += PartySettingsCB_CheckedChanged;
             // 
             // ShowNameOnQuickMarkersCB
             // 
             ShowNameOnQuickMarkersCB.AutoSize = true;
-            ShowNameOnQuickMarkersCB.ForeColor = SystemColors.Control;
+            ShowNameOnQuickMarkersCB.ForeColor = Color.FromArgb(230, 230, 230);
             ShowNameOnQuickMarkersCB.Location = new Point(10, 239);
             ShowNameOnQuickMarkersCB.Margin = new Padding(4, 3, 4, 3);
             ShowNameOnQuickMarkersCB.Name = "ShowNameOnQuickMarkersCB";
@@ -272,13 +264,12 @@
             ShowNameOnQuickMarkersCB.TabIndex = 8;
             ShowNameOnQuickMarkersCB.Text = "Show Name On Quick Markers";
             ShowNameOnQuickMarkersCB.TextAlign = ContentAlignment.MiddleRight;
-            ShowNameOnQuickMarkersCB.UseVisualStyleBackColor = true;
             ShowNameOnQuickMarkersCB.CheckedChanged += PartySettingsCB_CheckedChanged;
             // 
             // ShowDistanceUnderPartyMembersMarkersCB
             // 
             ShowDistanceUnderPartyMembersMarkersCB.AutoSize = true;
-            ShowDistanceUnderPartyMembersMarkersCB.ForeColor = SystemColors.Control;
+            ShowDistanceUnderPartyMembersMarkersCB.ForeColor = Color.FromArgb(230, 230, 230);
             ShowDistanceUnderPartyMembersMarkersCB.Location = new Point(10, 132);
             ShowDistanceUnderPartyMembersMarkersCB.Margin = new Padding(4, 3, 4, 3);
             ShowDistanceUnderPartyMembersMarkersCB.Name = "ShowDistanceUnderPartyMembersMarkersCB";
@@ -286,13 +277,12 @@
             ShowDistanceUnderPartyMembersMarkersCB.TabIndex = 4;
             ShowDistanceUnderPartyMembersMarkersCB.Text = "Show Distance Under Party Members Markers";
             ShowDistanceUnderPartyMembersMarkersCB.TextAlign = ContentAlignment.MiddleRight;
-            ShowDistanceUnderPartyMembersMarkersCB.UseVisualStyleBackColor = true;
             ShowDistanceUnderPartyMembersMarkersCB.CheckedChanged += PartySettingsCB_CheckedChanged;
             // 
             // ShowNameOnPartyMembersMarkersCB
             // 
             ShowNameOnPartyMembersMarkersCB.AutoSize = true;
-            ShowNameOnPartyMembersMarkersCB.ForeColor = SystemColors.Control;
+            ShowNameOnPartyMembersMarkersCB.ForeColor = Color.FromArgb(230, 230, 230);
             ShowNameOnPartyMembersMarkersCB.Location = new Point(10, 159);
             ShowNameOnPartyMembersMarkersCB.Margin = new Padding(4, 3, 4, 3);
             ShowNameOnPartyMembersMarkersCB.Name = "ShowNameOnPartyMembersMarkersCB";
@@ -300,13 +290,12 @@
             ShowNameOnPartyMembersMarkersCB.TabIndex = 5;
             ShowNameOnPartyMembersMarkersCB.Text = "Show Name On Party Members Markers";
             ShowNameOnPartyMembersMarkersCB.TextAlign = ContentAlignment.MiddleRight;
-            ShowNameOnPartyMembersMarkersCB.UseVisualStyleBackColor = true;
             ShowNameOnPartyMembersMarkersCB.CheckedChanged += PartySettingsCB_CheckedChanged;
             // 
             // ShowDistanceUnderQuickMarkersCB
             // 
             ShowDistanceUnderQuickMarkersCB.AutoSize = true;
-            ShowDistanceUnderQuickMarkersCB.ForeColor = SystemColors.Control;
+            ShowDistanceUnderQuickMarkersCB.ForeColor = Color.FromArgb(230, 230, 230);
             ShowDistanceUnderQuickMarkersCB.Location = new Point(10, 212);
             ShowDistanceUnderQuickMarkersCB.Margin = new Padding(4, 3, 4, 3);
             ShowDistanceUnderQuickMarkersCB.Name = "ShowDistanceUnderQuickMarkersCB";
@@ -314,13 +303,12 @@
             ShowDistanceUnderQuickMarkersCB.TabIndex = 7;
             ShowDistanceUnderQuickMarkersCB.Text = "Show Distance Under Quick Markers";
             ShowDistanceUnderQuickMarkersCB.TextAlign = ContentAlignment.MiddleRight;
-            ShowDistanceUnderQuickMarkersCB.UseVisualStyleBackColor = true;
             ShowDistanceUnderQuickMarkersCB.CheckedChanged += PartySettingsCB_CheckedChanged;
             // 
             // EnableQuickMarkerCB
             // 
             EnableQuickMarkerCB.AutoSize = true;
-            EnableQuickMarkerCB.ForeColor = SystemColors.Control;
+            EnableQuickMarkerCB.ForeColor = Color.FromArgb(230, 230, 230);
             EnableQuickMarkerCB.Location = new Point(11, 186);
             EnableQuickMarkerCB.Margin = new Padding(4, 3, 4, 3);
             EnableQuickMarkerCB.Name = "EnableQuickMarkerCB";
@@ -328,13 +316,12 @@
             EnableQuickMarkerCB.TabIndex = 6;
             EnableQuickMarkerCB.Text = "Enable Quick Marker";
             EnableQuickMarkerCB.TextAlign = ContentAlignment.MiddleRight;
-            EnableQuickMarkerCB.UseVisualStyleBackColor = true;
             EnableQuickMarkerCB.CheckedChanged += PartySettingsCB_CheckedChanged;
             // 
             // EnablePartiesCB
             // 
             EnablePartiesCB.AutoSize = true;
-            EnablePartiesCB.ForeColor = SystemColors.Control;
+            EnablePartiesCB.ForeColor = Color.FromArgb(230, 230, 230);
             EnablePartiesCB.Location = new Point(10, 22);
             EnablePartiesCB.Margin = new Padding(4, 3, 4, 3);
             EnablePartiesCB.Name = "EnablePartiesCB";
@@ -342,13 +329,12 @@
             EnablePartiesCB.TabIndex = 0;
             EnablePartiesCB.Text = "EnableParties";
             EnablePartiesCB.TextAlign = ContentAlignment.MiddleRight;
-            EnablePartiesCB.UseVisualStyleBackColor = true;
             EnablePartiesCB.CheckedChanged += PartySettingsCB_CheckedChanged;
             // 
             // ShowPartyMember3DMarkersCB
             // 
             ShowPartyMember3DMarkersCB.AutoSize = true;
-            ShowPartyMember3DMarkersCB.ForeColor = SystemColors.Control;
+            ShowPartyMember3DMarkersCB.ForeColor = Color.FromArgb(230, 230, 230);
             ShowPartyMember3DMarkersCB.Location = new Point(10, 105);
             ShowPartyMember3DMarkersCB.Margin = new Padding(4, 3, 4, 3);
             ShowPartyMember3DMarkersCB.Name = "ShowPartyMember3DMarkersCB";
@@ -356,13 +342,12 @@
             ShowPartyMember3DMarkersCB.TabIndex = 3;
             ShowPartyMember3DMarkersCB.Text = "Show Party Member 3D Markers";
             ShowPartyMember3DMarkersCB.TextAlign = ContentAlignment.MiddleRight;
-            ShowPartyMember3DMarkersCB.UseVisualStyleBackColor = true;
             ShowPartyMember3DMarkersCB.CheckedChanged += PartySettingsCB_CheckedChanged;
             // 
             // UseWholeMapForInviteListCB
             // 
             UseWholeMapForInviteListCB.AutoSize = true;
-            UseWholeMapForInviteListCB.ForeColor = SystemColors.Control;
+            UseWholeMapForInviteListCB.ForeColor = Color.FromArgb(230, 230, 230);
             UseWholeMapForInviteListCB.Location = new Point(10, 78);
             UseWholeMapForInviteListCB.Margin = new Padding(4, 3, 4, 3);
             UseWholeMapForInviteListCB.Name = "UseWholeMapForInviteListCB";
@@ -370,16 +355,15 @@
             UseWholeMapForInviteListCB.TabIndex = 2;
             UseWholeMapForInviteListCB.Text = "Use Whole Map For Invite List";
             UseWholeMapForInviteListCB.TextAlign = ContentAlignment.MiddleRight;
-            UseWholeMapForInviteListCB.UseVisualStyleBackColor = true;
             UseWholeMapForInviteListCB.CheckedChanged += PartySettingsCB_CheckedChanged;
             // 
             // ExpansionPartySettingsControl
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox9);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionPartySettingsControl";
             Size = new Size(540, 288);
             groupBox9.ResumeLayout(false);
@@ -391,27 +375,27 @@
 
         #endregion
 
-        private GroupBox groupBox9;
-        private CheckBox DisplayPartyTagCB;
+        private Day2eEditor.DarkGroupBox groupBox9;
+        private Day2eEditor.DarkCheckBox DisplayPartyTagCB;
         private Label darkLabel262;
-        private NumericUpDown InviteCooldownNUD;
-        private CheckBox ForcePartyToHaveTagsCB;
-        private CheckBox ShowHUDMemberDistanceCB;
-        private CheckBox ShowPartyMemberMapMarkersCB;
-        private CheckBox ShowHUDMemberStanceCB;
-        private CheckBox ShowHUDMemberStatesCB;
-        private CheckBox ShowHUDMemberBloodCB;
+        private Day2eEditor.DarkNumericUpDown InviteCooldownNUD;
+        private Day2eEditor.DarkCheckBox ForcePartyToHaveTagsCB;
+        private Day2eEditor.DarkCheckBox ShowHUDMemberDistanceCB;
+        private Day2eEditor.DarkCheckBox ShowPartyMemberMapMarkersCB;
+        private Day2eEditor.DarkCheckBox ShowHUDMemberStanceCB;
+        private Day2eEditor.DarkCheckBox ShowHUDMemberStatesCB;
+        private Day2eEditor.DarkCheckBox ShowHUDMemberBloodCB;
         private Label darkLabel29;
-        private NumericUpDown MaxMembersInPartyNUD;
-        private CheckBox ShowPartyMemberHUDCB;
-        private CheckBox CanCreatePartyMarkersCB;
-        private CheckBox ShowNameOnQuickMarkersCB;
-        private CheckBox ShowDistanceUnderPartyMembersMarkersCB;
-        private CheckBox ShowNameOnPartyMembersMarkersCB;
-        private CheckBox ShowDistanceUnderQuickMarkersCB;
-        private CheckBox EnableQuickMarkerCB;
-        private CheckBox EnablePartiesCB;
-        private CheckBox ShowPartyMember3DMarkersCB;
-        private CheckBox UseWholeMapForInviteListCB;
+        private Day2eEditor.DarkNumericUpDown MaxMembersInPartyNUD;
+        private Day2eEditor.DarkCheckBox ShowPartyMemberHUDCB;
+        private Day2eEditor.DarkCheckBox CanCreatePartyMarkersCB;
+        private Day2eEditor.DarkCheckBox ShowNameOnQuickMarkersCB;
+        private Day2eEditor.DarkCheckBox ShowDistanceUnderPartyMembersMarkersCB;
+        private Day2eEditor.DarkCheckBox ShowNameOnPartyMembersMarkersCB;
+        private Day2eEditor.DarkCheckBox ShowDistanceUnderQuickMarkersCB;
+        private Day2eEditor.DarkCheckBox EnableQuickMarkerCB;
+        private Day2eEditor.DarkCheckBox EnablePartiesCB;
+        private Day2eEditor.DarkCheckBox ShowPartyMember3DMarkersCB;
+        private Day2eEditor.DarkCheckBox UseWholeMapForInviteListCB;
     }
 }

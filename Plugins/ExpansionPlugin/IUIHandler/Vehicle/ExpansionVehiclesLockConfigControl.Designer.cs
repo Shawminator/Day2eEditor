@@ -28,8 +28,8 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox43 = new GroupBox();
-            LockComplexityNUD = new NumericUpDown();
+            groupBox43 = new Day2eEditor.DarkGroupBox();
+            LockComplexityNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel171 = new Label();
             darkLabel128 = new Label();
             ClassNameTB = new TextBox();
@@ -45,7 +45,6 @@
             groupBox43.Controls.Add(darkLabel171);
             groupBox43.Controls.Add(darkLabel128);
             groupBox43.Controls.Add(ClassNameTB);
-            groupBox43.ForeColor = SystemColors.Control;
             groupBox43.Location = new Point(0, 0);
             groupBox43.Margin = new Padding(4, 3, 4, 3);
             groupBox43.Name = "groupBox43";
@@ -57,12 +56,13 @@
             // 
             // LockComplexityNUD
             // 
-            LockComplexityNUD.BackColor = Color.FromArgb(60, 63, 65);
+            LockComplexityNUD.BackColor = Color.FromArgb(56, 56, 56);
             LockComplexityNUD.DecimalPlaces = 1;
-            LockComplexityNUD.ForeColor = SystemColors.Control;
+            LockComplexityNUD.ForeColor = Color.FromArgb(230, 230, 230);
             LockComplexityNUD.Location = new Point(126, 53);
             LockComplexityNUD.Margin = new Padding(4, 3, 4, 3);
             LockComplexityNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            LockComplexityNUD.BorderStyle = BorderStyle.FixedSingle;
             LockComplexityNUD.Name = "LockComplexityNUD";
             LockComplexityNUD.Size = new Size(112, 23);
             LockComplexityNUD.TabIndex = 6;
@@ -73,7 +73,7 @@
             // darkLabel171
             // 
             darkLabel171.AutoSize = true;
-            darkLabel171.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel171.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel171.Location = new Point(14, 55);
             darkLabel171.Margin = new Padding(4, 0, 4, 0);
             darkLabel171.Name = "darkLabel171";
@@ -84,7 +84,7 @@
             // darkLabel128
             // 
             darkLabel128.AutoSize = true;
-            darkLabel128.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel128.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel128.Location = new Point(14, 25);
             darkLabel128.Margin = new Padding(4, 0, 4, 0);
             darkLabel128.Name = "darkLabel128";
@@ -94,10 +94,11 @@
             // 
             // ClassNameTB
             // 
-            ClassNameTB.BackColor = Color.FromArgb(60, 63, 65);
-            ClassNameTB.ForeColor = SystemColors.Control;
+            ClassNameTB.BackColor = Color.FromArgb(56, 56, 56);
+            ClassNameTB.ForeColor = Color.FromArgb(230, 230, 230);
             ClassNameTB.Location = new Point(126, 22);
             ClassNameTB.Margin = new Padding(4, 3, 4, 3);
+            ClassNameTB.BorderStyle = BorderStyle.FixedSingle;
             ClassNameTB.Name = "ClassNameTB";
             ClassNameTB.ReadOnly = true;
             ClassNameTB.Size = new Size(249, 23);
@@ -109,6 +110,11 @@
             button1.FlatStyle = FlatStyle.Flat;
             button1.Location = new Point(383, 19);
             button1.Margin = new Padding(4, 3, 4, 3);
+            button1.BackColor = Color.FromArgb(56, 56, 56);
+            button1.FlatAppearance.BorderSize = 0;
+            button1.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            button1.ForeColor = Color.FromArgb(230, 230, 230);
+            button1.UseVisualStyleBackColor = false;
             button1.Name = "button1";
             button1.Size = new Size(82, 27);
             button1.TabIndex = 7;
@@ -119,9 +125,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox43);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionVehiclesLockConfigControl";
             Size = new Size(473, 86);
             groupBox43.ResumeLayout(false);
@@ -132,8 +138,8 @@
 
         #endregion
 
-        private GroupBox groupBox43;
-        private NumericUpDown LockComplexityNUD;
+        private Day2eEditor.DarkGroupBox groupBox43;
+        private Day2eEditor.DarkNumericUpDown LockComplexityNUD;
         private Label darkLabel171;
         private Label darkLabel128;
         private TextBox ClassNameTB;

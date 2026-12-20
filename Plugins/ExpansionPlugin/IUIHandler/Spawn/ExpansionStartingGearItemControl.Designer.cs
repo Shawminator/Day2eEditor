@@ -28,10 +28,10 @@
         /// </summary>
         private void InitializeComponent()
         {
-            PrimaryWeaponGB = new GroupBox();
+            PrimaryWeaponGB = new Day2eEditor.DarkGroupBox();
             button1 = new Button();
             darkLabel152 = new Label();
-            GearItemQuantityNUD = new NumericUpDown();
+            GearItemQuantityNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel153 = new Label();
             GearItemNameTB = new TextBox();
             PrimaryWeaponGB.SuspendLayout();
@@ -45,7 +45,6 @@
             PrimaryWeaponGB.Controls.Add(GearItemQuantityNUD);
             PrimaryWeaponGB.Controls.Add(darkLabel153);
             PrimaryWeaponGB.Controls.Add(GearItemNameTB);
-            PrimaryWeaponGB.ForeColor = SystemColors.Control;
             PrimaryWeaponGB.Location = new Point(0, 0);
             PrimaryWeaponGB.Margin = new Padding(4, 3, 4, 3);
             PrimaryWeaponGB.Name = "PrimaryWeaponGB";
@@ -60,6 +59,11 @@
             button1.FlatStyle = FlatStyle.Flat;
             button1.Location = new Point(376, 21);
             button1.Margin = new Padding(4, 3, 4, 3);
+            button1.BackColor = Color.FromArgb(56, 56, 56);
+            button1.FlatAppearance.BorderSize = 0;
+            button1.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            button1.ForeColor = Color.FromArgb(230, 230, 230);
+            button1.UseVisualStyleBackColor = false;
             button1.Name = "button1";
             button1.Size = new Size(82, 27);
             button1.TabIndex = 5;
@@ -69,7 +73,7 @@
             // darkLabel152
             // 
             darkLabel152.AutoSize = true;
-            darkLabel152.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel152.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel152.Location = new Point(14, 55);
             darkLabel152.Margin = new Padding(4, 0, 4, 0);
             darkLabel152.Name = "darkLabel152";
@@ -79,12 +83,13 @@
             // 
             // GearItemQuantityNUD
             // 
-            GearItemQuantityNUD.BackColor = Color.FromArgb(60, 63, 65);
-            GearItemQuantityNUD.ForeColor = SystemColors.Control;
+            GearItemQuantityNUD.BackColor = Color.FromArgb(56, 56, 56);
+            GearItemQuantityNUD.ForeColor = Color.FromArgb(230, 230, 230);
             GearItemQuantityNUD.Location = new Point(79, 51);
             GearItemQuantityNUD.Margin = new Padding(4, 3, 4, 3);
             GearItemQuantityNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             GearItemQuantityNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
+            GearItemQuantityNUD.BorderStyle = BorderStyle.FixedSingle;
             GearItemQuantityNUD.Name = "GearItemQuantityNUD";
             GearItemQuantityNUD.Size = new Size(127, 23);
             GearItemQuantityNUD.TabIndex = 4;
@@ -95,7 +100,7 @@
             // darkLabel153
             // 
             darkLabel153.AutoSize = true;
-            darkLabel153.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel153.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel153.Location = new Point(14, 25);
             darkLabel153.Margin = new Padding(4, 0, 4, 0);
             darkLabel153.Name = "darkLabel153";
@@ -105,10 +110,11 @@
             // 
             // GearItemNameTB
             // 
-            GearItemNameTB.BackColor = Color.FromArgb(60, 63, 65);
-            GearItemNameTB.ForeColor = SystemColors.Control;
+            GearItemNameTB.BackColor = Color.FromArgb(56, 56, 56);
+            GearItemNameTB.ForeColor = Color.FromArgb(230, 230, 230);
             GearItemNameTB.Location = new Point(79, 22);
             GearItemNameTB.Margin = new Padding(4, 3, 4, 3);
+            GearItemNameTB.BorderStyle = BorderStyle.FixedSingle;
             GearItemNameTB.Name = "GearItemNameTB";
             GearItemNameTB.ReadOnly = true;
             GearItemNameTB.Size = new Size(289, 23);
@@ -118,9 +124,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(PrimaryWeaponGB);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionStartingGearItemControl";
             Size = new Size(473, 86);
             PrimaryWeaponGB.ResumeLayout(false);
@@ -131,10 +137,10 @@
 
         #endregion
 
-        private GroupBox PrimaryWeaponGB;
+        private Day2eEditor.DarkGroupBox PrimaryWeaponGB;
         private Button button1;
         private Label darkLabel152;
-        private NumericUpDown GearItemQuantityNUD;
+        private Day2eEditor.DarkNumericUpDown GearItemQuantityNUD;
         private Label darkLabel153;
         private TextBox GearItemNameTB;
     }

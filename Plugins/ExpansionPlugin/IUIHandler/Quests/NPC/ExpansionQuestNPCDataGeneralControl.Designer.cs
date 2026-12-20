@@ -28,27 +28,27 @@
         /// </summary>
         private void InitializeComponent()
         {
-            QuestObjectivesBaseInfoGB = new GroupBox();
+            QuestObjectivesBaseInfoGB = new Day2eEditor.DarkGroupBox();
             darkButton36 = new Button();
-            NPCLoadoutFileCB = new ComboBox();
+            NPCLoadoutFileCB = new Day2eEditor.DarkComboBox();
             label5 = new Label();
             DefaultNPCTextTB = new TextBox();
             label4 = new Label();
             NPCNameTB = new TextBox();
             label3 = new Label();
-            ClassNameCB = new ComboBox();
+            ClassNameCB = new Day2eEditor.DarkComboBox();
             label1 = new Label();
             FilenameTB = new TextBox();
             darkLabel44 = new Label();
-            ConfigVersionNUD = new NumericUpDown();
-            IDNUD = new NumericUpDown();
+            ConfigVersionNUD = new Day2eEditor.DarkNumericUpDown();
+            IDNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel45 = new Label();
-            NPCTypeCB = new ComboBox();
+            NPCTypeCB = new Day2eEditor.DarkComboBox();
             darkLabel46 = new Label();
-            ActiveCB = new CheckBox();
+            ActiveCB = new Day2eEditor.DarkCheckBox();
             darkLabel47 = new Label();
             label2 = new Label();
-            NPCFactionCB = new ComboBox();
+            NPCFactionCB = new Day2eEditor.DarkComboBox();
             label6 = new Label();
             QuestObjectivesBaseInfoGB.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)ConfigVersionNUD).BeginInit();
@@ -78,7 +78,6 @@
             QuestObjectivesBaseInfoGB.Controls.Add(ActiveCB);
             QuestObjectivesBaseInfoGB.Controls.Add(darkLabel47);
             QuestObjectivesBaseInfoGB.Controls.Add(label2);
-            QuestObjectivesBaseInfoGB.ForeColor = SystemColors.Control;
             QuestObjectivesBaseInfoGB.Location = new Point(0, 0);
             QuestObjectivesBaseInfoGB.Margin = new Padding(4, 3, 4, 3);
             QuestObjectivesBaseInfoGB.Name = "QuestObjectivesBaseInfoGB";
@@ -94,6 +93,11 @@
             darkButton36.FlatStyle = FlatStyle.Flat;
             darkButton36.Location = new Point(361, 171);
             darkButton36.Margin = new Padding(4, 3, 4, 3);
+            darkButton36.BackColor = Color.FromArgb(56, 56, 56);
+            darkButton36.FlatAppearance.BorderSize = 0;
+            darkButton36.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            darkButton36.ForeColor = Color.FromArgb(230, 230, 230);
+            darkButton36.UseVisualStyleBackColor = false;
             darkButton36.Name = "darkButton36";
             darkButton36.Size = new Size(48, 24);
             darkButton36.TabIndex = 173;
@@ -102,8 +106,8 @@
             // 
             // NPCLoadoutFileCB
             // 
-            NPCLoadoutFileCB.BackColor = Color.FromArgb(60, 63, 65);
-            NPCLoadoutFileCB.ForeColor = SystemColors.Control;
+            NPCLoadoutFileCB.BackColor = Color.FromArgb(56, 56, 56);
+            NPCLoadoutFileCB.ForeColor = Color.FromArgb(230, 230, 230);
             NPCLoadoutFileCB.FormattingEnabled = true;
             NPCLoadoutFileCB.Location = new Point(119, 232);
             NPCLoadoutFileCB.Margin = new Padding(4, 3, 4, 3);
@@ -115,7 +119,7 @@
             // label5
             // 
             label5.AutoSize = true;
-            label5.ForeColor = Color.FromArgb(220, 220, 220);
+            label5.ForeColor = Color.FromArgb(230, 230, 230);
             label5.Location = new Point(12, 235);
             label5.Margin = new Padding(4, 0, 4, 0);
             label5.Name = "label5";
@@ -125,10 +129,11 @@
             // 
             // DefaultNPCTextTB
             // 
-            DefaultNPCTextTB.BackColor = Color.FromArgb(60, 63, 65);
-            DefaultNPCTextTB.ForeColor = SystemColors.Control;
+            DefaultNPCTextTB.BackColor = Color.FromArgb(56, 56, 56);
+            DefaultNPCTextTB.ForeColor = Color.FromArgb(230, 230, 230);
             DefaultNPCTextTB.Location = new Point(120, 202);
             DefaultNPCTextTB.Margin = new Padding(4, 3, 4, 3);
+            DefaultNPCTextTB.BorderStyle = BorderStyle.FixedSingle;
             DefaultNPCTextTB.Name = "DefaultNPCTextTB";
             DefaultNPCTextTB.Size = new Size(289, 23);
             DefaultNPCTextTB.TabIndex = 169;
@@ -137,7 +142,7 @@
             // label4
             // 
             label4.AutoSize = true;
-            label4.ForeColor = Color.FromArgb(220, 220, 220);
+            label4.ForeColor = Color.FromArgb(230, 230, 230);
             label4.Location = new Point(15, 205);
             label4.Margin = new Padding(4, 0, 4, 0);
             label4.Name = "label4";
@@ -147,10 +152,11 @@
             // 
             // NPCNameTB
             // 
-            NPCNameTB.BackColor = Color.FromArgb(60, 63, 65);
-            NPCNameTB.ForeColor = SystemColors.Control;
+            NPCNameTB.BackColor = Color.FromArgb(56, 56, 56);
+            NPCNameTB.ForeColor = Color.FromArgb(230, 230, 230);
             NPCNameTB.Location = new Point(120, 172);
             NPCNameTB.Margin = new Padding(4, 3, 4, 3);
+            NPCNameTB.BorderStyle = BorderStyle.FixedSingle;
             NPCNameTB.Name = "NPCNameTB";
             NPCNameTB.Size = new Size(233, 23);
             NPCNameTB.TabIndex = 167;
@@ -159,7 +165,7 @@
             // label3
             // 
             label3.AutoSize = true;
-            label3.ForeColor = Color.FromArgb(220, 220, 220);
+            label3.ForeColor = Color.FromArgb(230, 230, 230);
             label3.Location = new Point(15, 175);
             label3.Margin = new Padding(4, 0, 4, 0);
             label3.Name = "label3";
@@ -169,8 +175,8 @@
             // 
             // ClassNameCB
             // 
-            ClassNameCB.BackColor = Color.FromArgb(60, 63, 65);
-            ClassNameCB.ForeColor = SystemColors.Control;
+            ClassNameCB.BackColor = Color.FromArgb(56, 56, 56);
+            ClassNameCB.ForeColor = Color.FromArgb(230, 230, 230);
             ClassNameCB.FormattingEnabled = true;
             ClassNameCB.Location = new Point(120, 142);
             ClassNameCB.Margin = new Padding(4, 3, 4, 3);
@@ -182,7 +188,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.ForeColor = Color.FromArgb(220, 220, 220);
+            label1.ForeColor = Color.FromArgb(230, 230, 230);
             label1.Location = new Point(15, 145);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
@@ -192,10 +198,11 @@
             // 
             // FilenameTB
             // 
-            FilenameTB.BackColor = Color.FromArgb(60, 63, 65);
-            FilenameTB.ForeColor = SystemColors.Control;
+            FilenameTB.BackColor = Color.FromArgb(56, 56, 56);
+            FilenameTB.ForeColor = Color.FromArgb(230, 230, 230);
             FilenameTB.Location = new Point(120, 22);
             FilenameTB.Margin = new Padding(4, 3, 4, 3);
+            FilenameTB.BorderStyle = BorderStyle.FixedSingle;
             FilenameTB.Name = "FilenameTB";
             FilenameTB.Size = new Size(289, 23);
             FilenameTB.TabIndex = 110;
@@ -204,7 +211,7 @@
             // darkLabel44
             // 
             darkLabel44.AutoSize = true;
-            darkLabel44.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel44.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel44.Location = new Point(15, 25);
             darkLabel44.Margin = new Padding(4, 0, 4, 0);
             darkLabel44.Name = "darkLabel44";
@@ -214,11 +221,12 @@
             // 
             // ConfigVersionNUD
             // 
-            ConfigVersionNUD.BackColor = Color.FromArgb(60, 63, 65);
-            ConfigVersionNUD.ForeColor = SystemColors.Control;
+            ConfigVersionNUD.BackColor = Color.FromArgb(56, 56, 56);
+            ConfigVersionNUD.ForeColor = Color.FromArgb(230, 230, 230);
             ConfigVersionNUD.Location = new Point(120, 53);
             ConfigVersionNUD.Margin = new Padding(4, 3, 4, 3);
             ConfigVersionNUD.Maximum = new decimal(new int[] { 1000000000, 0, 0, 0 });
+            ConfigVersionNUD.BorderStyle = BorderStyle.FixedSingle;
             ConfigVersionNUD.Name = "ConfigVersionNUD";
             ConfigVersionNUD.ReadOnly = true;
             ConfigVersionNUD.Size = new Size(140, 23);
@@ -228,11 +236,12 @@
             // 
             // IDNUD
             // 
-            IDNUD.BackColor = Color.FromArgb(60, 63, 65);
-            IDNUD.ForeColor = SystemColors.Control;
+            IDNUD.BackColor = Color.FromArgb(56, 56, 56);
+            IDNUD.ForeColor = Color.FromArgb(230, 230, 230);
             IDNUD.Location = new Point(120, 83);
             IDNUD.Margin = new Padding(4, 3, 4, 3);
             IDNUD.Maximum = new decimal(new int[] { 1000000000, 0, 0, 0 });
+            IDNUD.BorderStyle = BorderStyle.FixedSingle;
             IDNUD.Name = "IDNUD";
             IDNUD.Size = new Size(140, 23);
             IDNUD.TabIndex = 107;
@@ -242,7 +251,7 @@
             // darkLabel45
             // 
             darkLabel45.AutoSize = true;
-            darkLabel45.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel45.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel45.Location = new Point(15, 55);
             darkLabel45.Margin = new Padding(4, 0, 4, 0);
             darkLabel45.Name = "darkLabel45";
@@ -252,8 +261,8 @@
             // 
             // NPCTypeCB
             // 
-            NPCTypeCB.BackColor = Color.FromArgb(60, 63, 65);
-            NPCTypeCB.ForeColor = SystemColors.Control;
+            NPCTypeCB.BackColor = Color.FromArgb(56, 56, 56);
+            NPCTypeCB.ForeColor = Color.FromArgb(230, 230, 230);
             NPCTypeCB.FormattingEnabled = true;
             NPCTypeCB.Location = new Point(120, 112);
             NPCTypeCB.Margin = new Padding(4, 3, 4, 3);
@@ -265,7 +274,7 @@
             // darkLabel46
             // 
             darkLabel46.AutoSize = true;
-            darkLabel46.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel46.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel46.Location = new Point(15, 85);
             darkLabel46.Margin = new Padding(4, 0, 4, 0);
             darkLabel46.Name = "darkLabel46";
@@ -276,19 +285,18 @@
             // ActiveCB
             // 
             ActiveCB.AutoSize = true;
-            ActiveCB.ForeColor = SystemColors.Control;
+            ActiveCB.ForeColor = Color.FromArgb(230, 230, 230);
             ActiveCB.Location = new Point(120, 296);
             ActiveCB.Margin = new Padding(4, 3, 4, 3);
             ActiveCB.Name = "ActiveCB";
             ActiveCB.Size = new Size(15, 14);
             ActiveCB.TabIndex = 164;
-            ActiveCB.UseVisualStyleBackColor = true;
             ActiveCB.CheckedChanged += ActiveCB_CheckedChanged;
             // 
             // darkLabel47
             // 
             darkLabel47.AutoSize = true;
-            darkLabel47.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel47.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel47.Location = new Point(15, 115);
             darkLabel47.Margin = new Padding(4, 0, 4, 0);
             darkLabel47.Name = "darkLabel47";
@@ -299,7 +307,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.ForeColor = SystemColors.Control;
+            label2.ForeColor = Color.FromArgb(230, 230, 230);
             label2.Location = new Point(15, 295);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
@@ -309,8 +317,8 @@
             // 
             // NPCFactionCB
             // 
-            NPCFactionCB.BackColor = Color.FromArgb(60, 63, 65);
-            NPCFactionCB.ForeColor = SystemColors.Control;
+            NPCFactionCB.BackColor = Color.FromArgb(56, 56, 56);
+            NPCFactionCB.ForeColor = Color.FromArgb(230, 230, 230);
             NPCFactionCB.FormattingEnabled = true;
             NPCFactionCB.Location = new Point(120, 262);
             NPCFactionCB.Margin = new Padding(4, 3, 4, 3);
@@ -322,7 +330,7 @@
             // label6
             // 
             label6.AutoSize = true;
-            label6.ForeColor = Color.FromArgb(220, 220, 220);
+            label6.ForeColor = Color.FromArgb(230, 230, 230);
             label6.Location = new Point(15, 265);
             label6.Margin = new Padding(4, 0, 4, 0);
             label6.Name = "label6";
@@ -334,9 +342,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(QuestObjectivesBaseInfoGB);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionQuestNPCDataGeneralControl";
             Size = new Size(428, 319);
             QuestObjectivesBaseInfoGB.ResumeLayout(false);
@@ -348,27 +356,27 @@
 
         #endregion
 
-        private GroupBox QuestObjectivesBaseInfoGB;
+        private Day2eEditor.DarkGroupBox QuestObjectivesBaseInfoGB;
         private TextBox FilenameTB;
         private Label darkLabel44;
-        private NumericUpDown ConfigVersionNUD;
-        private NumericUpDown IDNUD;
+        private Day2eEditor.DarkNumericUpDown ConfigVersionNUD;
+        private Day2eEditor.DarkNumericUpDown IDNUD;
         private Label darkLabel45;
-        private ComboBox NPCTypeCB;
+        private Day2eEditor.DarkComboBox NPCTypeCB;
         private Label darkLabel46;
-        private CheckBox ActiveCB;
+        private Day2eEditor.DarkCheckBox ActiveCB;
         private Label darkLabel47;
         private Label label2;
-        private ComboBox NPCLoadoutFileCB;
+        private Day2eEditor.DarkComboBox NPCLoadoutFileCB;
         private Label label5;
         private TextBox DefaultNPCTextTB;
         private Label label4;
         private TextBox NPCNameTB;
         private Label label3;
-        private ComboBox ClassNameCB;
+        private Day2eEditor.DarkComboBox ClassNameCB;
         private Label label1;
         private Button darkButton36;
-        private ComboBox NPCFactionCB;
+        private Day2eEditor.DarkComboBox NPCFactionCB;
         private Label label6;
     }
 }

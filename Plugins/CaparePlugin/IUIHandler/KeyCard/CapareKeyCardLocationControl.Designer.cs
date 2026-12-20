@@ -28,25 +28,25 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
             building_xNUDL = new Label();
-            building_xNUD = new NumericUpDown();
+            building_xNUD = new Day2eEditor.DarkNumericUpDown();
             building_yNUDL = new Label();
-            building_yNUD = new NumericUpDown();
+            building_yNUD = new Day2eEditor.DarkNumericUpDown();
             building_zNUDL = new Label();
-            building_zNUD = new NumericUpDown();
+            building_zNUD = new Day2eEditor.DarkNumericUpDown();
             BuildingClassNameTBL = new Label();
             BuildingClassNameTB = new TextBox();
             door_indexNUDL = new Label();
-            door_indexNUD = new NumericUpDown();
+            door_indexNUD = new Day2eEditor.DarkNumericUpDown();
             KeycardClassNameComboBoxL = new Label();
-            KeycardClassNameComboBox = new ComboBox();
+            KeycardClassNameComboBox = new Day2eEditor.DarkComboBox();
             SingleUseCBL = new Label();
-            SingleUseCB = new CheckBox();
+            SingleUseCB = new Day2eEditor.DarkCheckBox();
             AutomaticCloseTimerNUDL = new Label();
-            AutomaticCloseTimerNUD = new NumericUpDown();
+            AutomaticCloseTimerNUD = new Day2eEditor.DarkNumericUpDown();
             CloseWarningCBL = new Label();
-            CloseWarningCB = new CheckBox();
+            CloseWarningCB = new Day2eEditor.DarkCheckBox();
             groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)building_xNUD).BeginInit();
             ((System.ComponentModel.ISupportInitialize)building_yNUD).BeginInit();
@@ -75,7 +75,6 @@
             groupBox1.Controls.Add(AutomaticCloseTimerNUD);
             groupBox1.Controls.Add(CloseWarningCBL);
             groupBox1.Controls.Add(CloseWarningCB);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
@@ -88,7 +87,7 @@
             // building_xNUDL
             //
             building_xNUDL.AutoSize = true;
-            building_xNUDL.ForeColor = Color.FromArgb(220, 220, 220);
+            building_xNUDL.ForeColor = Color.FromArgb(230, 230, 230);
             building_xNUDL.Location = new Point(11, 28);
             building_xNUDL.Margin = new Padding(4, 0, 4, 0);
             building_xNUDL.Name = "building_xNUDL";
@@ -97,13 +96,14 @@
             //
             // building_xNUD
             //
-            building_xNUD.BackColor = Color.FromArgb(60, 63, 65);
+            building_xNUD.BackColor = Color.FromArgb(56, 56, 56);
             building_xNUD.DecimalPlaces = 6;
-            building_xNUD.ForeColor = SystemColors.Control;
+            building_xNUD.ForeColor = Color.FromArgb(230, 230, 230);
             building_xNUD.Location = new Point(190, 25);
             building_xNUD.Margin = new Padding(4, 3, 4, 3);
             building_xNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             building_xNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
+            building_xNUD.BorderStyle = BorderStyle.FixedSingle;
             building_xNUD.Name = "building_xNUD";
             building_xNUD.Size = new Size(230, 23);
             building_xNUD.TabIndex = 1;
@@ -113,7 +113,7 @@
             // building_yNUDL
             //
             building_yNUDL.AutoSize = true;
-            building_yNUDL.ForeColor = Color.FromArgb(220, 220, 220);
+            building_yNUDL.ForeColor = Color.FromArgb(230, 230, 230);
             building_yNUDL.Location = new Point(11, 57);
             building_yNUDL.Margin = new Padding(4, 0, 4, 0);
             building_yNUDL.Name = "building_yNUDL";
@@ -122,13 +122,14 @@
             //
             // building_yNUD
             //
-            building_yNUD.BackColor = Color.FromArgb(60, 63, 65);
+            building_yNUD.BackColor = Color.FromArgb(56, 56, 56);
             building_yNUD.DecimalPlaces = 6;
-            building_yNUD.ForeColor = SystemColors.Control;
+            building_yNUD.ForeColor = Color.FromArgb(230, 230, 230);
             building_yNUD.Location = new Point(190, 54);
             building_yNUD.Margin = new Padding(4, 3, 4, 3);
             building_yNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             building_yNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
+            building_yNUD.BorderStyle = BorderStyle.FixedSingle;
             building_yNUD.Name = "building_yNUD";
             building_yNUD.Size = new Size(230, 23);
             building_yNUD.TabIndex = 3;
@@ -138,7 +139,7 @@
             // building_zNUDL
             //
             building_zNUDL.AutoSize = true;
-            building_zNUDL.ForeColor = Color.FromArgb(220, 220, 220);
+            building_zNUDL.ForeColor = Color.FromArgb(230, 230, 230);
             building_zNUDL.Location = new Point(11, 86);
             building_zNUDL.Margin = new Padding(4, 0, 4, 0);
             building_zNUDL.Name = "building_zNUDL";
@@ -147,13 +148,14 @@
             //
             // building_zNUD
             //
-            building_zNUD.BackColor = Color.FromArgb(60, 63, 65);
+            building_zNUD.BackColor = Color.FromArgb(56, 56, 56);
             building_zNUD.DecimalPlaces = 6;
-            building_zNUD.ForeColor = SystemColors.Control;
+            building_zNUD.ForeColor = Color.FromArgb(230, 230, 230);
             building_zNUD.Location = new Point(190, 83);
             building_zNUD.Margin = new Padding(4, 3, 4, 3);
             building_zNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             building_zNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
+            building_zNUD.BorderStyle = BorderStyle.FixedSingle;
             building_zNUD.Name = "building_zNUD";
             building_zNUD.Size = new Size(230, 23);
             building_zNUD.TabIndex = 5;
@@ -163,7 +165,7 @@
             // BuildingClassNameTBL
             //
             BuildingClassNameTBL.AutoSize = true;
-            BuildingClassNameTBL.ForeColor = Color.FromArgb(220, 220, 220);
+            BuildingClassNameTBL.ForeColor = Color.FromArgb(230, 230, 230);
             BuildingClassNameTBL.Location = new Point(11, 115);
             BuildingClassNameTBL.Margin = new Padding(4, 0, 4, 0);
             BuildingClassNameTBL.Name = "BuildingClassNameTBL";
@@ -172,9 +174,9 @@
             //
             // BuildingClassNameTB
             //
-            BuildingClassNameTB.BackColor = Color.FromArgb(60, 63, 65);
+            BuildingClassNameTB.BackColor = Color.FromArgb(56, 56, 56);
             BuildingClassNameTB.BorderStyle = BorderStyle.FixedSingle;
-            BuildingClassNameTB.ForeColor = SystemColors.Control;
+            BuildingClassNameTB.ForeColor = Color.FromArgb(230, 230, 230);
             BuildingClassNameTB.Location = new Point(190, 112);
             BuildingClassNameTB.Margin = new Padding(4, 3, 4, 3);
             BuildingClassNameTB.Name = "BuildingClassNameTB";
@@ -185,7 +187,7 @@
             // door_indexNUDL
             //
             door_indexNUDL.AutoSize = true;
-            door_indexNUDL.ForeColor = Color.FromArgb(220, 220, 220);
+            door_indexNUDL.ForeColor = Color.FromArgb(230, 230, 230);
             door_indexNUDL.Location = new Point(11, 144);
             door_indexNUDL.Margin = new Padding(4, 0, 4, 0);
             door_indexNUDL.Name = "door_indexNUDL";
@@ -194,11 +196,12 @@
             //
             // door_indexNUD
             //
-            door_indexNUD.BackColor = Color.FromArgb(60, 63, 65);
-            door_indexNUD.ForeColor = SystemColors.Control;
+            door_indexNUD.BackColor = Color.FromArgb(56, 56, 56);
+            door_indexNUD.ForeColor = Color.FromArgb(230, 230, 230);
             door_indexNUD.Location = new Point(190, 141);
             door_indexNUD.Margin = new Padding(4, 3, 4, 3);
             door_indexNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
+            door_indexNUD.BorderStyle = BorderStyle.FixedSingle;
             door_indexNUD.Name = "door_indexNUD";
             door_indexNUD.Size = new Size(230, 23);
             door_indexNUD.TabIndex = 9;
@@ -208,7 +211,7 @@
             // KeycardClassNameComboBoxL
             //
             KeycardClassNameComboBoxL.AutoSize = true;
-            KeycardClassNameComboBoxL.ForeColor = Color.FromArgb(220, 220, 220);
+            KeycardClassNameComboBoxL.ForeColor = Color.FromArgb(230, 230, 230);
             KeycardClassNameComboBoxL.Location = new Point(11, 173);
             KeycardClassNameComboBoxL.Margin = new Padding(4, 0, 4, 0);
             KeycardClassNameComboBoxL.Name = "KeycardClassNameComboBoxL";
@@ -217,10 +220,9 @@
             //
             // KeycardClassNameComboBox
             //
-            KeycardClassNameComboBox.BackColor = Color.FromArgb(60, 63, 65);
+            KeycardClassNameComboBox.BackColor = Color.FromArgb(56, 56, 56);
             KeycardClassNameComboBox.DropDownStyle = ComboBoxStyle.DropDown;
-            KeycardClassNameComboBox.FlatStyle = FlatStyle.Flat;
-            KeycardClassNameComboBox.ForeColor = SystemColors.Control;
+            KeycardClassNameComboBox.ForeColor = Color.FromArgb(230, 230, 230);
             KeycardClassNameComboBox.FormattingEnabled = true;
             KeycardClassNameComboBox.Location = new Point(190, 170);
             KeycardClassNameComboBox.Margin = new Padding(4, 3, 4, 3);
@@ -232,7 +234,7 @@
             // SingleUseCBL
             //
             SingleUseCBL.AutoSize = true;
-            SingleUseCBL.ForeColor = Color.FromArgb(220, 220, 220);
+            SingleUseCBL.ForeColor = Color.FromArgb(230, 230, 230);
             SingleUseCBL.Location = new Point(11, 199);
             SingleUseCBL.Margin = new Padding(4, 0, 4, 0);
             SingleUseCBL.Name = "SingleUseCBL";
@@ -247,13 +249,12 @@
             SingleUseCB.Name = "SingleUseCB";
             SingleUseCB.Size = new Size(15, 14);
             SingleUseCB.TabIndex = 13;
-            SingleUseCB.UseVisualStyleBackColor = true;
             SingleUseCB.CheckedChanged += SingleUseCB_CheckedChanged;
             //
             // AutomaticCloseTimerNUDL
             //
             AutomaticCloseTimerNUDL.AutoSize = true;
-            AutomaticCloseTimerNUDL.ForeColor = Color.FromArgb(220, 220, 220);
+            AutomaticCloseTimerNUDL.ForeColor = Color.FromArgb(230, 230, 230);
             AutomaticCloseTimerNUDL.Location = new Point(11, 231);
             AutomaticCloseTimerNUDL.Margin = new Padding(4, 0, 4, 0);
             AutomaticCloseTimerNUDL.Name = "AutomaticCloseTimerNUDL";
@@ -262,11 +263,12 @@
             //
             // AutomaticCloseTimerNUD
             //
-            AutomaticCloseTimerNUD.BackColor = Color.FromArgb(60, 63, 65);
-            AutomaticCloseTimerNUD.ForeColor = SystemColors.Control;
+            AutomaticCloseTimerNUD.BackColor = Color.FromArgb(56, 56, 56);
+            AutomaticCloseTimerNUD.ForeColor = Color.FromArgb(230, 230, 230);
             AutomaticCloseTimerNUD.Location = new Point(190, 228);
             AutomaticCloseTimerNUD.Margin = new Padding(4, 3, 4, 3);
             AutomaticCloseTimerNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
+            AutomaticCloseTimerNUD.BorderStyle = BorderStyle.FixedSingle;
             AutomaticCloseTimerNUD.Name = "AutomaticCloseTimerNUD";
             AutomaticCloseTimerNUD.Size = new Size(230, 23);
             AutomaticCloseTimerNUD.TabIndex = 15;
@@ -276,7 +278,7 @@
             // CloseWarningCBL
             //
             CloseWarningCBL.AutoSize = true;
-            CloseWarningCBL.ForeColor = Color.FromArgb(220, 220, 220);
+            CloseWarningCBL.ForeColor = Color.FromArgb(230, 230, 230);
             CloseWarningCBL.Location = new Point(11, 257);
             CloseWarningCBL.Margin = new Padding(4, 0, 4, 0);
             CloseWarningCBL.Name = "CloseWarningCBL";
@@ -291,16 +293,15 @@
             CloseWarningCB.Name = "CloseWarningCB";
             CloseWarningCB.Size = new Size(15, 14);
             CloseWarningCB.TabIndex = 17;
-            CloseWarningCB.UseVisualStyleBackColor = true;
             CloseWarningCB.CheckedChanged += CloseWarningCB_CheckedChanged;
             //
             // CapareKeyCardLocationControl
             //
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "CapareKeyCardLocationControl";
             Size = new Size(435, 290);
             groupBox1.ResumeLayout(false);
@@ -315,24 +316,24 @@
 
         #endregion
 
-        private GroupBox groupBox1;
+        private Day2eEditor.DarkGroupBox groupBox1;
         private Label building_xNUDL;
-        private NumericUpDown building_xNUD;
+        private Day2eEditor.DarkNumericUpDown building_xNUD;
         private Label building_yNUDL;
-        private NumericUpDown building_yNUD;
+        private Day2eEditor.DarkNumericUpDown building_yNUD;
         private Label building_zNUDL;
-        private NumericUpDown building_zNUD;
+        private Day2eEditor.DarkNumericUpDown building_zNUD;
         private Label BuildingClassNameTBL;
         private TextBox BuildingClassNameTB;
         private Label door_indexNUDL;
-        private NumericUpDown door_indexNUD;
+        private Day2eEditor.DarkNumericUpDown door_indexNUD;
         private Label KeycardClassNameComboBoxL;
-        private ComboBox KeycardClassNameComboBox;
+        private Day2eEditor.DarkComboBox KeycardClassNameComboBox;
         private Label SingleUseCBL;
-        private CheckBox SingleUseCB;
+        private Day2eEditor.DarkCheckBox SingleUseCB;
         private Label AutomaticCloseTimerNUDL;
-        private NumericUpDown AutomaticCloseTimerNUD;
+        private Day2eEditor.DarkNumericUpDown AutomaticCloseTimerNUD;
         private Label CloseWarningCBL;
-        private CheckBox CloseWarningCB;
+        private Day2eEditor.DarkCheckBox CloseWarningCB;
     }
 }

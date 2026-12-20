@@ -28,117 +28,117 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
             label12 = new Label();
-            StaticPatrolCanSpawnInContaminatedAreaCB = new CheckBox();
-            groupBox2 = new GroupBox();
-            StaticPatrolShoryukenDamageMultiplierGeneralCB = new CheckBox();
-            StaticPatrolShoryukenDamageMultiplierNID = new NumericUpDown();
+            StaticPatrolCanSpawnInContaminatedAreaCB = new Day2eEditor.DarkCheckBox();
+            groupBox2 = new Day2eEditor.DarkGroupBox();
+            StaticPatrolShoryukenDamageMultiplierGeneralCB = new Day2eEditor.DarkCheckBox();
+            StaticPatrolShoryukenDamageMultiplierNID = new Day2eEditor.DarkNumericUpDown();
             label14 = new Label();
-            staticPatrolShoryukenChanceGeneralCB = new CheckBox();
-            StaticPatrolShoryukenChanceNUD = new NumericUpDown();
+            staticPatrolShoryukenChanceGeneralCB = new Day2eEditor.DarkCheckBox();
+            StaticPatrolShoryukenChanceNUD = new Day2eEditor.DarkNumericUpDown();
             label13 = new Label();
             label10 = new Label();
-            StaticPatrolDespawnTimeNUD = new NumericUpDown();
+            StaticPatrolDespawnTimeNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel53 = new Label();
             darkLabel55 = new Label();
-            StaticPatrolFormationScaleGeneralCB = new CheckBox();
-            StaticPatrolAccuracyMinNUD = new NumericUpDown();
-            StaticPatrolEnableFlankingOutsideCombatGeneralCB = new CheckBox();
+            StaticPatrolFormationScaleGeneralCB = new Day2eEditor.DarkCheckBox();
+            StaticPatrolAccuracyMinNUD = new Day2eEditor.DarkNumericUpDown();
+            StaticPatrolEnableFlankingOutsideCombatGeneralCB = new Day2eEditor.DarkCheckBox();
             darkLabel39 = new Label();
-            StaticPatrolDamageMultiplierGeneralCB = new CheckBox();
-            StaticPatrolThreatDistanceLimitNUD = new NumericUpDown();
-            StaticPatrolRespawnTimeNWonttRespawnCB = new CheckBox();
-            StaticPatrolAccuracyMaxNUD = new NumericUpDown();
-            StsticPatrolMaxFlankingDistanceGeneralCB = new CheckBox();
-            StaticPatrolMinDistRadiusNUD = new NumericUpDown();
+            StaticPatrolDamageMultiplierGeneralCB = new Day2eEditor.DarkCheckBox();
+            StaticPatrolThreatDistanceLimitNUD = new Day2eEditor.DarkNumericUpDown();
+            StaticPatrolRespawnTimeNWonttRespawnCB = new Day2eEditor.DarkCheckBox();
+            StaticPatrolAccuracyMaxNUD = new Day2eEditor.DarkNumericUpDown();
+            StsticPatrolMaxFlankingDistanceGeneralCB = new Day2eEditor.DarkCheckBox();
+            StaticPatrolMinDistRadiusNUD = new Day2eEditor.DarkNumericUpDown();
             label9 = new Label();
             darkLabel43 = new Label();
-            StaticPatrolDamageReceivedMultiplierGeneralCB = new CheckBox();
+            StaticPatrolDamageReceivedMultiplierGeneralCB = new Day2eEditor.DarkCheckBox();
             darkLabel27 = new Label();
             label8 = new Label();
-            StaticPatrolDespawnRadiusNUD = new NumericUpDown();
-            StaticPatrolNoiseInvestigationDistanceLimitGeneralCB = new CheckBox();
+            StaticPatrolDespawnRadiusNUD = new Day2eEditor.DarkNumericUpDown();
+            StaticPatrolNoiseInvestigationDistanceLimitGeneralCB = new Day2eEditor.DarkCheckBox();
             darkLabel54 = new Label();
-            StaticPatrolMaxDistRadiusNUD = new NumericUpDown();
-            StaticPatrolMinDistRadiusGeneralCB = new CheckBox();
-            StaticPatrolDamageMultiplierNUD = new NumericUpDown();
+            StaticPatrolMaxDistRadiusNUD = new Day2eEditor.DarkNumericUpDown();
+            StaticPatrolMinDistRadiusGeneralCB = new Day2eEditor.DarkCheckBox();
+            StaticPatrolDamageMultiplierNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel26 = new Label();
-            StaticPatrolThreatDistanceLimitGeneralCB = new CheckBox();
+            StaticPatrolThreatDistanceLimitGeneralCB = new Day2eEditor.DarkCheckBox();
             darkLabel6 = new Label();
-            StaticPatrolEnableFlankingOutsideCombatCB = new CheckBox();
-            StaticPatrolRespawnTimeNUD = new NumericUpDown();
-            StaticPatrolMaxDistRadiusGeneralCB = new CheckBox();
+            StaticPatrolEnableFlankingOutsideCombatCB = new Day2eEditor.DarkCheckBox();
+            StaticPatrolRespawnTimeNUD = new Day2eEditor.DarkNumericUpDown();
+            StaticPatrolMaxDistRadiusGeneralCB = new Day2eEditor.DarkCheckBox();
             darkLabel42 = new Label();
-            StsticPatrolMaxFlankingDistanceNUD = new NumericUpDown();
-            StaticPatrolDamageReceivedMultiplierNUD = new NumericUpDown();
-            StaticPatrolAccuracyMaxGenerralCB = new CheckBox();
+            StsticPatrolMaxFlankingDistanceNUD = new Day2eEditor.DarkNumericUpDown();
+            StaticPatrolDamageReceivedMultiplierNUD = new Day2eEditor.DarkNumericUpDown();
+            StaticPatrolAccuracyMaxGenerralCB = new Day2eEditor.DarkCheckBox();
             darkLabel76 = new Label();
-            StaticPatrolNoiseInvestigationDistanceLimitNUD = new NumericUpDown();
-            StaticPatrolDespawnTimeGeneralCB = new CheckBox();
+            StaticPatrolNoiseInvestigationDistanceLimitNUD = new Day2eEditor.DarkNumericUpDown();
+            StaticPatrolDespawnTimeGeneralCB = new Day2eEditor.DarkCheckBox();
             darkLabel77 = new Label();
-            StaticPatrolFormationScaleNUD = new NumericUpDown();
-            StaticPatrolAccuracyMinGeneralCB = new CheckBox();
+            StaticPatrolFormationScaleNUD = new Day2eEditor.DarkNumericUpDown();
+            StaticPatrolAccuracyMinGeneralCB = new Day2eEditor.DarkCheckBox();
             darkLabel178 = new Label();
-            StaticPatrolRespawnTimeGeneralCB = new CheckBox();
-            StaticPatrolDespawnRadiusGeneralCB = new CheckBox();
-            StaticPatrolNumberOfAIMaxNUD = new NumericUpDown();
+            StaticPatrolRespawnTimeGeneralCB = new Day2eEditor.DarkCheckBox();
+            StaticPatrolDespawnRadiusGeneralCB = new Day2eEditor.DarkCheckBox();
+            StaticPatrolNumberOfAIMaxNUD = new Day2eEditor.DarkNumericUpDown();
             label11 = new Label();
             label7 = new Label();
             label6 = new Label();
             label5 = new Label();
             label4 = new Label();
             label3 = new Label();
-            StaticPatrolDefaultLookAngleNUD = new NumericUpDown();
-            StaticPatrolDefaultStanceCB = new ComboBox();
+            StaticPatrolDefaultLookAngleNUD = new Day2eEditor.DarkNumericUpDown();
+            StaticPatrolDefaultStanceCB = new Day2eEditor.DarkComboBox();
             label2 = new Label();
             label1 = new Label();
-            StaticPatrolHeadshotResistanceNUD = new NumericUpDown();
-            StaticPatrolLootDropOnDeathCB = new ComboBox();
+            StaticPatrolHeadshotResistanceNUD = new Day2eEditor.DarkNumericUpDown();
+            StaticPatrolLootDropOnDeathCB = new Day2eEditor.DarkComboBox();
             darkLabel10 = new Label();
             textBox6 = new TextBox();
             darkLabel204 = new Label();
-            StaticPatrolLoadBalancingCategoryCB = new ComboBox();
+            StaticPatrolLoadBalancingCategoryCB = new Day2eEditor.DarkComboBox();
             darkLabel179 = new Label();
-            groupBox19 = new GroupBox();
+            groupBox19 = new Day2eEditor.DarkGroupBox();
             StaticPatrolLootingBehaviousCLB = new CheckedListBox();
-            StaticPatrolCanBeTriggeredByAICB = new CheckBox();
-            groupBox16 = new GroupBox();
-            StaticPatrolURVehiclesCB = new CheckBox();
-            StaticPatrolURPlayersCB = new CheckBox();
-            StaticPatrolURInfectedCB = new CheckBox();
-            StaticPatrolURAnimalsCB = new CheckBox();
-            StaticPatrolPersistCB = new CheckBox();
+            StaticPatrolCanBeTriggeredByAICB = new Day2eEditor.DarkCheckBox();
+            groupBox16 = new Day2eEditor.DarkGroupBox();
+            StaticPatrolURVehiclesCB = new Day2eEditor.DarkCheckBox();
+            StaticPatrolURPlayersCB = new Day2eEditor.DarkCheckBox();
+            StaticPatrolURInfectedCB = new Day2eEditor.DarkCheckBox();
+            StaticPatrolURAnimalsCB = new Day2eEditor.DarkCheckBox();
+            StaticPatrolPersistCB = new Day2eEditor.DarkCheckBox();
             darkLabel65 = new Label();
             darkLabel34 = new Label();
-            StaticPatrolFactionCB = new ComboBox();
-            StaticPatrolLoadoutsCB = new ComboBox();
-            StaticPatrolSniperProneDistanceThresholdNUD = new NumericUpDown();
+            StaticPatrolFactionCB = new Day2eEditor.DarkComboBox();
+            StaticPatrolLoadoutsCB = new Day2eEditor.DarkComboBox();
+            StaticPatrolSniperProneDistanceThresholdNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel32 = new Label();
             darkLabel68 = new Label();
-            StaticPatrolNumberOfAINUD = new NumericUpDown();
+            StaticPatrolNumberOfAINUD = new Day2eEditor.DarkNumericUpDown();
             StaticPatrolNameTB = new TextBox();
             darkLabel31 = new Label();
-            StaticPatrolBehaviorCB = new ComboBox();
+            StaticPatrolBehaviorCB = new Day2eEditor.DarkComboBox();
             darkLabel64 = new Label();
             darkLabel30 = new Label();
-            StaticPatrolFormationLoosenessNUD = new NumericUpDown();
-            StaticPatrolSpeedCB = new ComboBox();
+            StaticPatrolFormationLoosenessNUD = new Day2eEditor.DarkNumericUpDown();
+            StaticPatrolSpeedCB = new Day2eEditor.DarkComboBox();
             darkLabel29 = new Label();
-            StaticPatrolUnderThreatSpeedCB = new ComboBox();
+            StaticPatrolUnderThreatSpeedCB = new Day2eEditor.DarkComboBox();
             darkLabel28 = new Label();
-            StaticPatrolCanBeLotedCB = new CheckBox();
-            StaticPatrolMinSpreadRadiusNUD = new NumericUpDown();
+            StaticPatrolCanBeLotedCB = new Day2eEditor.DarkCheckBox();
+            StaticPatrolMinSpreadRadiusNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel13 = new Label();
-            StaticPatrolMaxSpreadRadiusNUD = new NumericUpDown();
+            StaticPatrolMaxSpreadRadiusNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel8 = new Label();
             darkLabel12 = new Label();
-            StaticPatrolChanceCB = new NumericUpDown();
+            StaticPatrolChanceCB = new Day2eEditor.DarkNumericUpDown();
             darkLabel47 = new Label();
-            StaticPatrolFormationCB = new ComboBox();
+            StaticPatrolFormationCB = new Day2eEditor.DarkComboBox();
             darkLabel48 = new Label();
-            StaticPatrolWaypointInterpolationCB = new ComboBox();
-            StaticPatrolUseRandomWaypointAsStartPointCB = new CheckBox();
+            StaticPatrolWaypointInterpolationCB = new Day2eEditor.DarkComboBox();
+            StaticPatrolUseRandomWaypointAsStartPointCB = new Day2eEditor.DarkCheckBox();
             groupBox1.SuspendLayout();
             groupBox2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)StaticPatrolShoryukenDamageMultiplierNID).BeginInit();
@@ -227,7 +227,6 @@
             groupBox1.Controls.Add(StaticPatrolWaypointInterpolationCB);
             groupBox1.Controls.Add(StaticPatrolUseRandomWaypointAsStartPointCB);
             groupBox1.Dock = DockStyle.Fill;
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
@@ -241,7 +240,7 @@
             // label12
             // 
             label12.AutoSize = true;
-            label12.ForeColor = Color.FromArgb(220, 220, 220);
+            label12.ForeColor = Color.FromArgb(230, 230, 230);
             label12.Location = new Point(24, 538);
             label12.Margin = new Padding(4, 0, 4, 0);
             label12.Name = "label12";
@@ -253,13 +252,12 @@
             // 
             StaticPatrolCanSpawnInContaminatedAreaCB.AutoSize = true;
             StaticPatrolCanSpawnInContaminatedAreaCB.CheckAlign = ContentAlignment.MiddleRight;
-            StaticPatrolCanSpawnInContaminatedAreaCB.ForeColor = SystemColors.Control;
+            StaticPatrolCanSpawnInContaminatedAreaCB.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolCanSpawnInContaminatedAreaCB.Location = new Point(250, 539);
             StaticPatrolCanSpawnInContaminatedAreaCB.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolCanSpawnInContaminatedAreaCB.Name = "StaticPatrolCanSpawnInContaminatedAreaCB";
             StaticPatrolCanSpawnInContaminatedAreaCB.Size = new Size(15, 14);
             StaticPatrolCanSpawnInContaminatedAreaCB.TabIndex = 408;
-            StaticPatrolCanSpawnInContaminatedAreaCB.UseVisualStyleBackColor = true;
             StaticPatrolCanSpawnInContaminatedAreaCB.CheckedChanged += StaticPatrolCanSpawnInContaminatedAreaCB_CheckedChanged;
             // 
             // groupBox2
@@ -314,7 +312,6 @@
             groupBox2.Controls.Add(darkLabel178);
             groupBox2.Controls.Add(StaticPatrolRespawnTimeGeneralCB);
             groupBox2.Controls.Add(StaticPatrolDespawnRadiusGeneralCB);
-            groupBox2.ForeColor = SystemColors.Control;
             groupBox2.Location = new Point(544, 20);
             groupBox2.Name = "groupBox2";
             groupBox2.Size = new Size(432, 598);
@@ -326,7 +323,7 @@
             // 
             StaticPatrolShoryukenDamageMultiplierGeneralCB.AutoSize = true;
             StaticPatrolShoryukenDamageMultiplierGeneralCB.CheckAlign = ContentAlignment.MiddleRight;
-            StaticPatrolShoryukenDamageMultiplierGeneralCB.ForeColor = SystemColors.Control;
+            StaticPatrolShoryukenDamageMultiplierGeneralCB.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolShoryukenDamageMultiplierGeneralCB.Location = new Point(382, 448);
             StaticPatrolShoryukenDamageMultiplierGeneralCB.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolShoryukenDamageMultiplierGeneralCB.Name = "StaticPatrolShoryukenDamageMultiplierGeneralCB";
@@ -334,17 +331,17 @@
             StaticPatrolShoryukenDamageMultiplierGeneralCB.Size = new Size(15, 14);
             StaticPatrolShoryukenDamageMultiplierGeneralCB.TabIndex = 410;
             StaticPatrolShoryukenDamageMultiplierGeneralCB.TextAlign = ContentAlignment.TopCenter;
-            StaticPatrolShoryukenDamageMultiplierGeneralCB.UseVisualStyleBackColor = true;
             StaticPatrolShoryukenDamageMultiplierGeneralCB.CheckedChanged += StaticPatrolShoryukenDamageMultiplierGeneralCB_CheckedChanged;
             // 
             // StaticPatrolShoryukenDamageMultiplierNID
             // 
-            StaticPatrolShoryukenDamageMultiplierNID.BackColor = Color.FromArgb(60, 63, 65);
+            StaticPatrolShoryukenDamageMultiplierNID.BackColor = Color.FromArgb(56, 56, 56);
             StaticPatrolShoryukenDamageMultiplierNID.DecimalPlaces = 2;
-            StaticPatrolShoryukenDamageMultiplierNID.ForeColor = SystemColors.Control;
+            StaticPatrolShoryukenDamageMultiplierNID.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolShoryukenDamageMultiplierNID.Location = new Point(226, 446);
             StaticPatrolShoryukenDamageMultiplierNID.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolShoryukenDamageMultiplierNID.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
+            StaticPatrolShoryukenDamageMultiplierNID.BorderStyle = BorderStyle.FixedSingle;
             StaticPatrolShoryukenDamageMultiplierNID.Name = "StaticPatrolShoryukenDamageMultiplierNID";
             StaticPatrolShoryukenDamageMultiplierNID.Size = new Size(139, 23);
             StaticPatrolShoryukenDamageMultiplierNID.TabIndex = 408;
@@ -354,7 +351,7 @@
             // label14
             // 
             label14.AutoSize = true;
-            label14.ForeColor = Color.FromArgb(220, 220, 220);
+            label14.ForeColor = Color.FromArgb(230, 230, 230);
             label14.Location = new Point(20, 447);
             label14.Margin = new Padding(4, 0, 4, 0);
             label14.Name = "label14";
@@ -366,7 +363,7 @@
             // 
             staticPatrolShoryukenChanceGeneralCB.AutoSize = true;
             staticPatrolShoryukenChanceGeneralCB.CheckAlign = ContentAlignment.MiddleRight;
-            staticPatrolShoryukenChanceGeneralCB.ForeColor = SystemColors.Control;
+            staticPatrolShoryukenChanceGeneralCB.ForeColor = Color.FromArgb(230, 230, 230);
             staticPatrolShoryukenChanceGeneralCB.Location = new Point(382, 419);
             staticPatrolShoryukenChanceGeneralCB.Margin = new Padding(4, 3, 4, 3);
             staticPatrolShoryukenChanceGeneralCB.Name = "staticPatrolShoryukenChanceGeneralCB";
@@ -374,17 +371,17 @@
             staticPatrolShoryukenChanceGeneralCB.Size = new Size(15, 14);
             staticPatrolShoryukenChanceGeneralCB.TabIndex = 407;
             staticPatrolShoryukenChanceGeneralCB.TextAlign = ContentAlignment.TopCenter;
-            staticPatrolShoryukenChanceGeneralCB.UseVisualStyleBackColor = true;
             staticPatrolShoryukenChanceGeneralCB.CheckedChanged += staticPatrolShoryukenChanceGeneralCB_CheckedChanged;
             // 
             // StaticPatrolShoryukenChanceNUD
             // 
-            StaticPatrolShoryukenChanceNUD.BackColor = Color.FromArgb(60, 63, 65);
+            StaticPatrolShoryukenChanceNUD.BackColor = Color.FromArgb(56, 56, 56);
             StaticPatrolShoryukenChanceNUD.DecimalPlaces = 2;
-            StaticPatrolShoryukenChanceNUD.ForeColor = SystemColors.Control;
+            StaticPatrolShoryukenChanceNUD.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolShoryukenChanceNUD.Location = new Point(226, 417);
             StaticPatrolShoryukenChanceNUD.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolShoryukenChanceNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
+            StaticPatrolShoryukenChanceNUD.BorderStyle = BorderStyle.FixedSingle;
             StaticPatrolShoryukenChanceNUD.Name = "StaticPatrolShoryukenChanceNUD";
             StaticPatrolShoryukenChanceNUD.Size = new Size(139, 23);
             StaticPatrolShoryukenChanceNUD.TabIndex = 405;
@@ -394,7 +391,7 @@
             // label13
             // 
             label13.AutoSize = true;
-            label13.ForeColor = Color.FromArgb(220, 220, 220);
+            label13.ForeColor = Color.FromArgb(230, 230, 230);
             label13.Location = new Point(20, 418);
             label13.Margin = new Padding(4, 0, 4, 0);
             label13.Name = "label13";
@@ -405,7 +402,7 @@
             // label10
             // 
             label10.AutoSize = true;
-            label10.ForeColor = Color.FromArgb(220, 220, 220);
+            label10.ForeColor = Color.FromArgb(230, 230, 230);
             label10.Location = new Point(356, 19);
             label10.Margin = new Padding(4, 0, 4, 0);
             label10.Name = "label10";
@@ -415,12 +412,13 @@
             // 
             // StaticPatrolDespawnTimeNUD
             // 
-            StaticPatrolDespawnTimeNUD.BackColor = Color.FromArgb(60, 63, 65);
+            StaticPatrolDespawnTimeNUD.BackColor = Color.FromArgb(56, 56, 56);
             StaticPatrolDespawnTimeNUD.DecimalPlaces = 2;
-            StaticPatrolDespawnTimeNUD.ForeColor = SystemColors.Control;
+            StaticPatrolDespawnTimeNUD.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolDespawnTimeNUD.Location = new Point(226, 121);
             StaticPatrolDespawnTimeNUD.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolDespawnTimeNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
+            StaticPatrolDespawnTimeNUD.BorderStyle = BorderStyle.FixedSingle;
             StaticPatrolDespawnTimeNUD.Name = "StaticPatrolDespawnTimeNUD";
             StaticPatrolDespawnTimeNUD.Size = new Size(139, 23);
             StaticPatrolDespawnTimeNUD.TabIndex = 340;
@@ -430,7 +428,7 @@
             // darkLabel53
             // 
             darkLabel53.AutoSize = true;
-            darkLabel53.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel53.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel53.Location = new Point(20, 122);
             darkLabel53.Margin = new Padding(4, 0, 4, 0);
             darkLabel53.Name = "darkLabel53";
@@ -441,7 +439,7 @@
             // darkLabel55
             // 
             darkLabel55.AutoSize = true;
-            darkLabel55.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel55.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel55.Location = new Point(20, 267);
             darkLabel55.Margin = new Padding(4, 0, 4, 0);
             darkLabel55.Name = "darkLabel55";
@@ -453,7 +451,7 @@
             // 
             StaticPatrolFormationScaleGeneralCB.AutoSize = true;
             StaticPatrolFormationScaleGeneralCB.CheckAlign = ContentAlignment.MiddleRight;
-            StaticPatrolFormationScaleGeneralCB.ForeColor = SystemColors.Control;
+            StaticPatrolFormationScaleGeneralCB.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolFormationScaleGeneralCB.Location = new Point(382, 62);
             StaticPatrolFormationScaleGeneralCB.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolFormationScaleGeneralCB.Name = "StaticPatrolFormationScaleGeneralCB";
@@ -461,18 +459,18 @@
             StaticPatrolFormationScaleGeneralCB.Size = new Size(15, 14);
             StaticPatrolFormationScaleGeneralCB.TabIndex = 397;
             StaticPatrolFormationScaleGeneralCB.TextAlign = ContentAlignment.TopCenter;
-            StaticPatrolFormationScaleGeneralCB.UseVisualStyleBackColor = true;
             StaticPatrolFormationScaleGeneralCB.CheckedChanged += StaticPatrolFormationScaleGeneralCB_CheckedChanged;
             // 
             // StaticPatrolAccuracyMinNUD
             // 
-            StaticPatrolAccuracyMinNUD.BackColor = Color.FromArgb(60, 63, 65);
+            StaticPatrolAccuracyMinNUD.BackColor = Color.FromArgb(56, 56, 56);
             StaticPatrolAccuracyMinNUD.DecimalPlaces = 2;
-            StaticPatrolAccuracyMinNUD.ForeColor = SystemColors.Control;
+            StaticPatrolAccuracyMinNUD.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolAccuracyMinNUD.Increment = new decimal(new int[] { 5, 0, 0, 131072 });
             StaticPatrolAccuracyMinNUD.Location = new Point(226, 237);
             StaticPatrolAccuracyMinNUD.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolAccuracyMinNUD.Maximum = new decimal(new int[] { 1, 0, 0, 0 });
+            StaticPatrolAccuracyMinNUD.BorderStyle = BorderStyle.FixedSingle;
             StaticPatrolAccuracyMinNUD.Name = "StaticPatrolAccuracyMinNUD";
             StaticPatrolAccuracyMinNUD.Size = new Size(139, 23);
             StaticPatrolAccuracyMinNUD.TabIndex = 342;
@@ -483,7 +481,7 @@
             // 
             StaticPatrolEnableFlankingOutsideCombatGeneralCB.AutoSize = true;
             StaticPatrolEnableFlankingOutsideCombatGeneralCB.CheckAlign = ContentAlignment.MiddleRight;
-            StaticPatrolEnableFlankingOutsideCombatGeneralCB.ForeColor = SystemColors.Control;
+            StaticPatrolEnableFlankingOutsideCombatGeneralCB.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolEnableFlankingOutsideCombatGeneralCB.Location = new Point(382, 504);
             StaticPatrolEnableFlankingOutsideCombatGeneralCB.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolEnableFlankingOutsideCombatGeneralCB.Name = "StaticPatrolEnableFlankingOutsideCombatGeneralCB";
@@ -491,13 +489,12 @@
             StaticPatrolEnableFlankingOutsideCombatGeneralCB.Size = new Size(15, 14);
             StaticPatrolEnableFlankingOutsideCombatGeneralCB.TabIndex = 389;
             StaticPatrolEnableFlankingOutsideCombatGeneralCB.TextAlign = ContentAlignment.TopCenter;
-            StaticPatrolEnableFlankingOutsideCombatGeneralCB.UseVisualStyleBackColor = true;
             StaticPatrolEnableFlankingOutsideCombatGeneralCB.CheckedChanged += StaticPatrolEnableFlankingOutsideCombatGeneralCB_CheckedChanged;
             // 
             // darkLabel39
             // 
             darkLabel39.AutoSize = true;
-            darkLabel39.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel39.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel39.Location = new Point(20, 209);
             darkLabel39.Margin = new Padding(4, 0, 4, 0);
             darkLabel39.Name = "darkLabel39";
@@ -509,7 +506,7 @@
             // 
             StaticPatrolDamageMultiplierGeneralCB.AutoSize = true;
             StaticPatrolDamageMultiplierGeneralCB.CheckAlign = ContentAlignment.MiddleRight;
-            StaticPatrolDamageMultiplierGeneralCB.ForeColor = SystemColors.Control;
+            StaticPatrolDamageMultiplierGeneralCB.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolDamageMultiplierGeneralCB.Location = new Point(382, 356);
             StaticPatrolDamageMultiplierGeneralCB.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolDamageMultiplierGeneralCB.Name = "StaticPatrolDamageMultiplierGeneralCB";
@@ -517,17 +514,17 @@
             StaticPatrolDamageMultiplierGeneralCB.Size = new Size(15, 14);
             StaticPatrolDamageMultiplierGeneralCB.TabIndex = 390;
             StaticPatrolDamageMultiplierGeneralCB.TextAlign = ContentAlignment.TopCenter;
-            StaticPatrolDamageMultiplierGeneralCB.UseVisualStyleBackColor = true;
             StaticPatrolDamageMultiplierGeneralCB.CheckedChanged += StaticPatrolDamageMultiplierGeneralCB_CheckedChanged;
             // 
             // StaticPatrolThreatDistanceLimitNUD
             // 
-            StaticPatrolThreatDistanceLimitNUD.BackColor = Color.FromArgb(60, 63, 65);
+            StaticPatrolThreatDistanceLimitNUD.BackColor = Color.FromArgb(56, 56, 56);
             StaticPatrolThreatDistanceLimitNUD.DecimalPlaces = 2;
-            StaticPatrolThreatDistanceLimitNUD.ForeColor = SystemColors.Control;
+            StaticPatrolThreatDistanceLimitNUD.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolThreatDistanceLimitNUD.Location = new Point(226, 297);
             StaticPatrolThreatDistanceLimitNUD.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolThreatDistanceLimitNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
+            StaticPatrolThreatDistanceLimitNUD.BorderStyle = BorderStyle.FixedSingle;
             StaticPatrolThreatDistanceLimitNUD.Name = "StaticPatrolThreatDistanceLimitNUD";
             StaticPatrolThreatDistanceLimitNUD.Size = new Size(139, 23);
             StaticPatrolThreatDistanceLimitNUD.TabIndex = 346;
@@ -538,7 +535,7 @@
             // 
             StaticPatrolRespawnTimeNWonttRespawnCB.AutoSize = true;
             StaticPatrolRespawnTimeNWonttRespawnCB.CheckAlign = ContentAlignment.MiddleRight;
-            StaticPatrolRespawnTimeNWonttRespawnCB.ForeColor = SystemColors.Control;
+            StaticPatrolRespawnTimeNWonttRespawnCB.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolRespawnTimeNWonttRespawnCB.Location = new Point(103, 90);
             StaticPatrolRespawnTimeNWonttRespawnCB.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolRespawnTimeNWonttRespawnCB.Name = "StaticPatrolRespawnTimeNWonttRespawnCB";
@@ -546,18 +543,18 @@
             StaticPatrolRespawnTimeNWonttRespawnCB.TabIndex = 403;
             StaticPatrolRespawnTimeNWonttRespawnCB.Text = "(Wont Respawn)";
             StaticPatrolRespawnTimeNWonttRespawnCB.TextAlign = ContentAlignment.TopCenter;
-            StaticPatrolRespawnTimeNWonttRespawnCB.UseVisualStyleBackColor = true;
             StaticPatrolRespawnTimeNWonttRespawnCB.CheckedChanged += StaticPatrolRespawnTimeNWonttRespawnCB_CheckedChanged;
             // 
             // StaticPatrolAccuracyMaxNUD
             // 
-            StaticPatrolAccuracyMaxNUD.BackColor = Color.FromArgb(60, 63, 65);
+            StaticPatrolAccuracyMaxNUD.BackColor = Color.FromArgb(56, 56, 56);
             StaticPatrolAccuracyMaxNUD.DecimalPlaces = 2;
-            StaticPatrolAccuracyMaxNUD.ForeColor = SystemColors.Control;
+            StaticPatrolAccuracyMaxNUD.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolAccuracyMaxNUD.Increment = new decimal(new int[] { 5, 0, 0, 131072 });
             StaticPatrolAccuracyMaxNUD.Location = new Point(226, 266);
             StaticPatrolAccuracyMaxNUD.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolAccuracyMaxNUD.Maximum = new decimal(new int[] { 1, 0, 0, 0 });
+            StaticPatrolAccuracyMaxNUD.BorderStyle = BorderStyle.FixedSingle;
             StaticPatrolAccuracyMaxNUD.Name = "StaticPatrolAccuracyMaxNUD";
             StaticPatrolAccuracyMaxNUD.Size = new Size(139, 23);
             StaticPatrolAccuracyMaxNUD.TabIndex = 344;
@@ -568,7 +565,7 @@
             // 
             StsticPatrolMaxFlankingDistanceGeneralCB.AutoSize = true;
             StsticPatrolMaxFlankingDistanceGeneralCB.CheckAlign = ContentAlignment.MiddleRight;
-            StsticPatrolMaxFlankingDistanceGeneralCB.ForeColor = SystemColors.Control;
+            StsticPatrolMaxFlankingDistanceGeneralCB.ForeColor = Color.FromArgb(230, 230, 230);
             StsticPatrolMaxFlankingDistanceGeneralCB.Location = new Point(382, 478);
             StsticPatrolMaxFlankingDistanceGeneralCB.Margin = new Padding(4, 3, 4, 3);
             StsticPatrolMaxFlankingDistanceGeneralCB.Name = "StsticPatrolMaxFlankingDistanceGeneralCB";
@@ -576,17 +573,17 @@
             StsticPatrolMaxFlankingDistanceGeneralCB.Size = new Size(15, 14);
             StsticPatrolMaxFlankingDistanceGeneralCB.TabIndex = 402;
             StsticPatrolMaxFlankingDistanceGeneralCB.TextAlign = ContentAlignment.TopCenter;
-            StsticPatrolMaxFlankingDistanceGeneralCB.UseVisualStyleBackColor = true;
             StsticPatrolMaxFlankingDistanceGeneralCB.CheckedChanged += StsticPatrolMaxFlankingDistanceGeneralCB_CheckedChanged;
             // 
             // StaticPatrolMinDistRadiusNUD
             // 
-            StaticPatrolMinDistRadiusNUD.BackColor = Color.FromArgb(60, 63, 65);
+            StaticPatrolMinDistRadiusNUD.BackColor = Color.FromArgb(56, 56, 56);
             StaticPatrolMinDistRadiusNUD.DecimalPlaces = 2;
-            StaticPatrolMinDistRadiusNUD.ForeColor = SystemColors.Control;
+            StaticPatrolMinDistRadiusNUD.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolMinDistRadiusNUD.Location = new Point(226, 150);
             StaticPatrolMinDistRadiusNUD.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolMinDistRadiusNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
+            StaticPatrolMinDistRadiusNUD.BorderStyle = BorderStyle.FixedSingle;
             StaticPatrolMinDistRadiusNUD.Name = "StaticPatrolMinDistRadiusNUD";
             StaticPatrolMinDistRadiusNUD.Size = new Size(139, 23);
             StaticPatrolMinDistRadiusNUD.TabIndex = 321;
@@ -596,7 +593,7 @@
             // label9
             // 
             label9.AutoSize = true;
-            label9.ForeColor = Color.FromArgb(220, 220, 220);
+            label9.ForeColor = Color.FromArgb(230, 230, 230);
             label9.Location = new Point(20, 505);
             label9.Margin = new Padding(4, 0, 4, 0);
             label9.Name = "label9";
@@ -607,7 +604,7 @@
             // darkLabel43
             // 
             darkLabel43.AutoSize = true;
-            darkLabel43.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel43.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel43.Location = new Point(20, 298);
             darkLabel43.Margin = new Padding(4, 0, 4, 0);
             darkLabel43.Name = "darkLabel43";
@@ -619,7 +616,7 @@
             // 
             StaticPatrolDamageReceivedMultiplierGeneralCB.AutoSize = true;
             StaticPatrolDamageReceivedMultiplierGeneralCB.CheckAlign = ContentAlignment.MiddleRight;
-            StaticPatrolDamageReceivedMultiplierGeneralCB.ForeColor = SystemColors.Control;
+            StaticPatrolDamageReceivedMultiplierGeneralCB.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolDamageReceivedMultiplierGeneralCB.Location = new Point(382, 390);
             StaticPatrolDamageReceivedMultiplierGeneralCB.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolDamageReceivedMultiplierGeneralCB.Name = "StaticPatrolDamageReceivedMultiplierGeneralCB";
@@ -627,13 +624,12 @@
             StaticPatrolDamageReceivedMultiplierGeneralCB.Size = new Size(15, 14);
             StaticPatrolDamageReceivedMultiplierGeneralCB.TabIndex = 391;
             StaticPatrolDamageReceivedMultiplierGeneralCB.TextAlign = ContentAlignment.TopCenter;
-            StaticPatrolDamageReceivedMultiplierGeneralCB.UseVisualStyleBackColor = true;
             StaticPatrolDamageReceivedMultiplierGeneralCB.CheckedChanged += StaticPatrolDamageReceivedMultiplierGeneralCB_CheckedChanged;
             // 
             // darkLabel27
             // 
             darkLabel27.AutoSize = true;
-            darkLabel27.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel27.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel27.Location = new Point(20, 151);
             darkLabel27.Margin = new Padding(4, 0, 4, 0);
             darkLabel27.Name = "darkLabel27";
@@ -644,7 +640,7 @@
             // label8
             // 
             label8.AutoSize = true;
-            label8.ForeColor = Color.FromArgb(220, 220, 220);
+            label8.ForeColor = Color.FromArgb(230, 230, 230);
             label8.Location = new Point(20, 477);
             label8.Margin = new Padding(4, 0, 4, 0);
             label8.Name = "label8";
@@ -654,12 +650,13 @@
             // 
             // StaticPatrolDespawnRadiusNUD
             // 
-            StaticPatrolDespawnRadiusNUD.BackColor = Color.FromArgb(60, 63, 65);
+            StaticPatrolDespawnRadiusNUD.BackColor = Color.FromArgb(56, 56, 56);
             StaticPatrolDespawnRadiusNUD.DecimalPlaces = 2;
-            StaticPatrolDespawnRadiusNUD.ForeColor = SystemColors.Control;
+            StaticPatrolDespawnRadiusNUD.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolDespawnRadiusNUD.Location = new Point(226, 208);
             StaticPatrolDespawnRadiusNUD.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolDespawnRadiusNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
+            StaticPatrolDespawnRadiusNUD.BorderStyle = BorderStyle.FixedSingle;
             StaticPatrolDespawnRadiusNUD.Name = "StaticPatrolDespawnRadiusNUD";
             StaticPatrolDespawnRadiusNUD.Size = new Size(139, 23);
             StaticPatrolDespawnRadiusNUD.TabIndex = 334;
@@ -670,7 +667,7 @@
             // 
             StaticPatrolNoiseInvestigationDistanceLimitGeneralCB.AutoSize = true;
             StaticPatrolNoiseInvestigationDistanceLimitGeneralCB.CheckAlign = ContentAlignment.MiddleRight;
-            StaticPatrolNoiseInvestigationDistanceLimitGeneralCB.ForeColor = SystemColors.Control;
+            StaticPatrolNoiseInvestigationDistanceLimitGeneralCB.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolNoiseInvestigationDistanceLimitGeneralCB.Location = new Point(382, 326);
             StaticPatrolNoiseInvestigationDistanceLimitGeneralCB.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolNoiseInvestigationDistanceLimitGeneralCB.Name = "StaticPatrolNoiseInvestigationDistanceLimitGeneralCB";
@@ -678,13 +675,12 @@
             StaticPatrolNoiseInvestigationDistanceLimitGeneralCB.Size = new Size(15, 14);
             StaticPatrolNoiseInvestigationDistanceLimitGeneralCB.TabIndex = 401;
             StaticPatrolNoiseInvestigationDistanceLimitGeneralCB.TextAlign = ContentAlignment.TopCenter;
-            StaticPatrolNoiseInvestigationDistanceLimitGeneralCB.UseVisualStyleBackColor = true;
             StaticPatrolNoiseInvestigationDistanceLimitGeneralCB.CheckedChanged += StaticPatrolNoiseInvestigationDistanceLimitGeneralCB_CheckedChanged;
             // 
             // darkLabel54
             // 
             darkLabel54.AutoSize = true;
-            darkLabel54.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel54.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel54.Location = new Point(20, 238);
             darkLabel54.Margin = new Padding(4, 0, 4, 0);
             darkLabel54.Name = "darkLabel54";
@@ -694,12 +690,13 @@
             // 
             // StaticPatrolMaxDistRadiusNUD
             // 
-            StaticPatrolMaxDistRadiusNUD.BackColor = Color.FromArgb(60, 63, 65);
+            StaticPatrolMaxDistRadiusNUD.BackColor = Color.FromArgb(56, 56, 56);
             StaticPatrolMaxDistRadiusNUD.DecimalPlaces = 2;
-            StaticPatrolMaxDistRadiusNUD.ForeColor = SystemColors.Control;
+            StaticPatrolMaxDistRadiusNUD.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolMaxDistRadiusNUD.Location = new Point(226, 179);
             StaticPatrolMaxDistRadiusNUD.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolMaxDistRadiusNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
+            StaticPatrolMaxDistRadiusNUD.BorderStyle = BorderStyle.FixedSingle;
             StaticPatrolMaxDistRadiusNUD.Name = "StaticPatrolMaxDistRadiusNUD";
             StaticPatrolMaxDistRadiusNUD.Size = new Size(139, 23);
             StaticPatrolMaxDistRadiusNUD.TabIndex = 323;
@@ -710,7 +707,7 @@
             // 
             StaticPatrolMinDistRadiusGeneralCB.AutoSize = true;
             StaticPatrolMinDistRadiusGeneralCB.CheckAlign = ContentAlignment.MiddleRight;
-            StaticPatrolMinDistRadiusGeneralCB.ForeColor = SystemColors.Control;
+            StaticPatrolMinDistRadiusGeneralCB.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolMinDistRadiusGeneralCB.Location = new Point(382, 150);
             StaticPatrolMinDistRadiusGeneralCB.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolMinDistRadiusGeneralCB.Name = "StaticPatrolMinDistRadiusGeneralCB";
@@ -718,17 +715,17 @@
             StaticPatrolMinDistRadiusGeneralCB.Size = new Size(15, 14);
             StaticPatrolMinDistRadiusGeneralCB.TabIndex = 392;
             StaticPatrolMinDistRadiusGeneralCB.TextAlign = ContentAlignment.TopCenter;
-            StaticPatrolMinDistRadiusGeneralCB.UseVisualStyleBackColor = true;
             StaticPatrolMinDistRadiusGeneralCB.CheckedChanged += StaticPatrolMinDistRadiusGeneralCB_CheckedChanged;
             // 
             // StaticPatrolDamageMultiplierNUD
             // 
-            StaticPatrolDamageMultiplierNUD.BackColor = Color.FromArgb(60, 63, 65);
+            StaticPatrolDamageMultiplierNUD.BackColor = Color.FromArgb(56, 56, 56);
             StaticPatrolDamageMultiplierNUD.DecimalPlaces = 2;
-            StaticPatrolDamageMultiplierNUD.ForeColor = SystemColors.Control;
+            StaticPatrolDamageMultiplierNUD.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolDamageMultiplierNUD.Location = new Point(226, 355);
             StaticPatrolDamageMultiplierNUD.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolDamageMultiplierNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
+            StaticPatrolDamageMultiplierNUD.BorderStyle = BorderStyle.FixedSingle;
             StaticPatrolDamageMultiplierNUD.Name = "StaticPatrolDamageMultiplierNUD";
             StaticPatrolDamageMultiplierNUD.Size = new Size(139, 23);
             StaticPatrolDamageMultiplierNUD.TabIndex = 348;
@@ -738,7 +735,7 @@
             // darkLabel26
             // 
             darkLabel26.AutoSize = true;
-            darkLabel26.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel26.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel26.Location = new Point(20, 180);
             darkLabel26.Margin = new Padding(4, 0, 4, 0);
             darkLabel26.Name = "darkLabel26";
@@ -750,7 +747,7 @@
             // 
             StaticPatrolThreatDistanceLimitGeneralCB.AutoSize = true;
             StaticPatrolThreatDistanceLimitGeneralCB.CheckAlign = ContentAlignment.MiddleRight;
-            StaticPatrolThreatDistanceLimitGeneralCB.ForeColor = SystemColors.Control;
+            StaticPatrolThreatDistanceLimitGeneralCB.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolThreatDistanceLimitGeneralCB.Location = new Point(382, 299);
             StaticPatrolThreatDistanceLimitGeneralCB.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolThreatDistanceLimitGeneralCB.Name = "StaticPatrolThreatDistanceLimitGeneralCB";
@@ -758,13 +755,12 @@
             StaticPatrolThreatDistanceLimitGeneralCB.Size = new Size(15, 14);
             StaticPatrolThreatDistanceLimitGeneralCB.TabIndex = 400;
             StaticPatrolThreatDistanceLimitGeneralCB.TextAlign = ContentAlignment.TopCenter;
-            StaticPatrolThreatDistanceLimitGeneralCB.UseVisualStyleBackColor = true;
             StaticPatrolThreatDistanceLimitGeneralCB.CheckedChanged += StaticPatrolThreatDistanceLimitGeneralCB_CheckedChanged;
             // 
             // darkLabel6
             // 
             darkLabel6.AutoSize = true;
-            darkLabel6.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel6.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel6.Location = new Point(20, 90);
             darkLabel6.Margin = new Padding(4, 0, 4, 0);
             darkLabel6.Name = "darkLabel6";
@@ -776,7 +772,7 @@
             // 
             StaticPatrolEnableFlankingOutsideCombatCB.AutoSize = true;
             StaticPatrolEnableFlankingOutsideCombatCB.CheckAlign = ContentAlignment.MiddleRight;
-            StaticPatrolEnableFlankingOutsideCombatCB.ForeColor = SystemColors.Control;
+            StaticPatrolEnableFlankingOutsideCombatCB.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolEnableFlankingOutsideCombatCB.Location = new Point(226, 505);
             StaticPatrolEnableFlankingOutsideCombatCB.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolEnableFlankingOutsideCombatCB.Name = "StaticPatrolEnableFlankingOutsideCombatCB";
@@ -784,16 +780,16 @@
             StaticPatrolEnableFlankingOutsideCombatCB.Size = new Size(15, 14);
             StaticPatrolEnableFlankingOutsideCombatCB.TabIndex = 384;
             StaticPatrolEnableFlankingOutsideCombatCB.TextAlign = ContentAlignment.TopCenter;
-            StaticPatrolEnableFlankingOutsideCombatCB.UseVisualStyleBackColor = true;
             // 
             // StaticPatrolRespawnTimeNUD
             // 
-            StaticPatrolRespawnTimeNUD.BackColor = Color.FromArgb(60, 63, 65);
+            StaticPatrolRespawnTimeNUD.BackColor = Color.FromArgb(56, 56, 56);
             StaticPatrolRespawnTimeNUD.DecimalPlaces = 2;
-            StaticPatrolRespawnTimeNUD.ForeColor = SystemColors.Control;
+            StaticPatrolRespawnTimeNUD.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolRespawnTimeNUD.Location = new Point(226, 89);
             StaticPatrolRespawnTimeNUD.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolRespawnTimeNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
+            StaticPatrolRespawnTimeNUD.BorderStyle = BorderStyle.FixedSingle;
             StaticPatrolRespawnTimeNUD.Name = "StaticPatrolRespawnTimeNUD";
             StaticPatrolRespawnTimeNUD.Size = new Size(139, 23);
             StaticPatrolRespawnTimeNUD.TabIndex = 330;
@@ -804,7 +800,7 @@
             // 
             StaticPatrolMaxDistRadiusGeneralCB.AutoSize = true;
             StaticPatrolMaxDistRadiusGeneralCB.CheckAlign = ContentAlignment.MiddleRight;
-            StaticPatrolMaxDistRadiusGeneralCB.ForeColor = SystemColors.Control;
+            StaticPatrolMaxDistRadiusGeneralCB.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolMaxDistRadiusGeneralCB.Location = new Point(382, 179);
             StaticPatrolMaxDistRadiusGeneralCB.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolMaxDistRadiusGeneralCB.Name = "StaticPatrolMaxDistRadiusGeneralCB";
@@ -812,13 +808,12 @@
             StaticPatrolMaxDistRadiusGeneralCB.Size = new Size(15, 14);
             StaticPatrolMaxDistRadiusGeneralCB.TabIndex = 393;
             StaticPatrolMaxDistRadiusGeneralCB.TextAlign = ContentAlignment.TopCenter;
-            StaticPatrolMaxDistRadiusGeneralCB.UseVisualStyleBackColor = true;
             StaticPatrolMaxDistRadiusGeneralCB.CheckedChanged += StaticPatrolMaxDistRadiusGeneralCB_CheckedChanged;
             // 
             // darkLabel42
             // 
             darkLabel42.AutoSize = true;
-            darkLabel42.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel42.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel42.Location = new Point(20, 361);
             darkLabel42.Margin = new Padding(4, 0, 4, 0);
             darkLabel42.Name = "darkLabel42";
@@ -828,13 +823,14 @@
             // 
             // StsticPatrolMaxFlankingDistanceNUD
             // 
-            StsticPatrolMaxFlankingDistanceNUD.BackColor = Color.FromArgb(60, 63, 65);
+            StsticPatrolMaxFlankingDistanceNUD.BackColor = Color.FromArgb(56, 56, 56);
             StsticPatrolMaxFlankingDistanceNUD.DecimalPlaces = 2;
-            StsticPatrolMaxFlankingDistanceNUD.ForeColor = SystemColors.Control;
+            StsticPatrolMaxFlankingDistanceNUD.ForeColor = Color.FromArgb(230, 230, 230);
             StsticPatrolMaxFlankingDistanceNUD.Increment = new decimal(new int[] { 5, 0, 0, 131072 });
             StsticPatrolMaxFlankingDistanceNUD.Location = new Point(226, 475);
             StsticPatrolMaxFlankingDistanceNUD.Margin = new Padding(4, 3, 4, 3);
             StsticPatrolMaxFlankingDistanceNUD.Maximum = new decimal(new int[] { 200000, 0, 0, 0 });
+            StsticPatrolMaxFlankingDistanceNUD.BorderStyle = BorderStyle.FixedSingle;
             StsticPatrolMaxFlankingDistanceNUD.Name = "StsticPatrolMaxFlankingDistanceNUD";
             StsticPatrolMaxFlankingDistanceNUD.Size = new Size(139, 23);
             StsticPatrolMaxFlankingDistanceNUD.TabIndex = 383;
@@ -842,12 +838,13 @@
             // 
             // StaticPatrolDamageReceivedMultiplierNUD
             // 
-            StaticPatrolDamageReceivedMultiplierNUD.BackColor = Color.FromArgb(60, 63, 65);
+            StaticPatrolDamageReceivedMultiplierNUD.BackColor = Color.FromArgb(56, 56, 56);
             StaticPatrolDamageReceivedMultiplierNUD.DecimalPlaces = 2;
-            StaticPatrolDamageReceivedMultiplierNUD.ForeColor = SystemColors.Control;
+            StaticPatrolDamageReceivedMultiplierNUD.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolDamageReceivedMultiplierNUD.Location = new Point(226, 388);
             StaticPatrolDamageReceivedMultiplierNUD.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolDamageReceivedMultiplierNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
+            StaticPatrolDamageReceivedMultiplierNUD.BorderStyle = BorderStyle.FixedSingle;
             StaticPatrolDamageReceivedMultiplierNUD.Name = "StaticPatrolDamageReceivedMultiplierNUD";
             StaticPatrolDamageReceivedMultiplierNUD.Size = new Size(139, 23);
             StaticPatrolDamageReceivedMultiplierNUD.TabIndex = 356;
@@ -858,7 +855,7 @@
             // 
             StaticPatrolAccuracyMaxGenerralCB.AutoSize = true;
             StaticPatrolAccuracyMaxGenerralCB.CheckAlign = ContentAlignment.MiddleRight;
-            StaticPatrolAccuracyMaxGenerralCB.ForeColor = SystemColors.Control;
+            StaticPatrolAccuracyMaxGenerralCB.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolAccuracyMaxGenerralCB.Location = new Point(382, 266);
             StaticPatrolAccuracyMaxGenerralCB.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolAccuracyMaxGenerralCB.Name = "StaticPatrolAccuracyMaxGenerralCB";
@@ -866,13 +863,12 @@
             StaticPatrolAccuracyMaxGenerralCB.Size = new Size(15, 14);
             StaticPatrolAccuracyMaxGenerralCB.TabIndex = 399;
             StaticPatrolAccuracyMaxGenerralCB.TextAlign = ContentAlignment.TopCenter;
-            StaticPatrolAccuracyMaxGenerralCB.UseVisualStyleBackColor = true;
             StaticPatrolAccuracyMaxGenerralCB.CheckedChanged += StaticPatrolAccuracyMaxGenerralCB_CheckedChanged;
             // 
             // darkLabel76
             // 
             darkLabel76.AutoSize = true;
-            darkLabel76.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel76.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel76.Location = new Point(20, 389);
             darkLabel76.Margin = new Padding(4, 0, 4, 0);
             darkLabel76.Name = "darkLabel76";
@@ -882,12 +878,13 @@
             // 
             // StaticPatrolNoiseInvestigationDistanceLimitNUD
             // 
-            StaticPatrolNoiseInvestigationDistanceLimitNUD.BackColor = Color.FromArgb(60, 63, 65);
+            StaticPatrolNoiseInvestigationDistanceLimitNUD.BackColor = Color.FromArgb(56, 56, 56);
             StaticPatrolNoiseInvestigationDistanceLimitNUD.DecimalPlaces = 2;
-            StaticPatrolNoiseInvestigationDistanceLimitNUD.ForeColor = SystemColors.Control;
+            StaticPatrolNoiseInvestigationDistanceLimitNUD.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolNoiseInvestigationDistanceLimitNUD.Location = new Point(226, 326);
             StaticPatrolNoiseInvestigationDistanceLimitNUD.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolNoiseInvestigationDistanceLimitNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
+            StaticPatrolNoiseInvestigationDistanceLimitNUD.BorderStyle = BorderStyle.FixedSingle;
             StaticPatrolNoiseInvestigationDistanceLimitNUD.Name = "StaticPatrolNoiseInvestigationDistanceLimitNUD";
             StaticPatrolNoiseInvestigationDistanceLimitNUD.Size = new Size(139, 23);
             StaticPatrolNoiseInvestigationDistanceLimitNUD.TabIndex = 358;
@@ -898,7 +895,7 @@
             // 
             StaticPatrolDespawnTimeGeneralCB.AutoSize = true;
             StaticPatrolDespawnTimeGeneralCB.CheckAlign = ContentAlignment.MiddleRight;
-            StaticPatrolDespawnTimeGeneralCB.ForeColor = SystemColors.Control;
+            StaticPatrolDespawnTimeGeneralCB.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolDespawnTimeGeneralCB.Location = new Point(382, 123);
             StaticPatrolDespawnTimeGeneralCB.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolDespawnTimeGeneralCB.Name = "StaticPatrolDespawnTimeGeneralCB";
@@ -906,13 +903,12 @@
             StaticPatrolDespawnTimeGeneralCB.Size = new Size(15, 14);
             StaticPatrolDespawnTimeGeneralCB.TabIndex = 394;
             StaticPatrolDespawnTimeGeneralCB.TextAlign = ContentAlignment.TopCenter;
-            StaticPatrolDespawnTimeGeneralCB.UseVisualStyleBackColor = true;
             StaticPatrolDespawnTimeGeneralCB.CheckedChanged += StaticPatrolDespawnTimeGeneralCB_CheckedChanged;
             // 
             // darkLabel77
             // 
             darkLabel77.AutoSize = true;
-            darkLabel77.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel77.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel77.Location = new Point(20, 327);
             darkLabel77.Margin = new Padding(4, 0, 4, 0);
             darkLabel77.Name = "darkLabel77";
@@ -922,12 +918,13 @@
             // 
             // StaticPatrolFormationScaleNUD
             // 
-            StaticPatrolFormationScaleNUD.BackColor = Color.FromArgb(60, 63, 65);
+            StaticPatrolFormationScaleNUD.BackColor = Color.FromArgb(56, 56, 56);
             StaticPatrolFormationScaleNUD.DecimalPlaces = 1;
-            StaticPatrolFormationScaleNUD.ForeColor = SystemColors.Control;
+            StaticPatrolFormationScaleNUD.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolFormationScaleNUD.Location = new Point(226, 60);
             StaticPatrolFormationScaleNUD.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolFormationScaleNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
+            StaticPatrolFormationScaleNUD.BorderStyle = BorderStyle.FixedSingle;
             StaticPatrolFormationScaleNUD.Name = "StaticPatrolFormationScaleNUD";
             StaticPatrolFormationScaleNUD.Size = new Size(139, 23);
             StaticPatrolFormationScaleNUD.TabIndex = 366;
@@ -938,7 +935,7 @@
             // 
             StaticPatrolAccuracyMinGeneralCB.AutoSize = true;
             StaticPatrolAccuracyMinGeneralCB.CheckAlign = ContentAlignment.MiddleRight;
-            StaticPatrolAccuracyMinGeneralCB.ForeColor = SystemColors.Control;
+            StaticPatrolAccuracyMinGeneralCB.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolAccuracyMinGeneralCB.Location = new Point(382, 239);
             StaticPatrolAccuracyMinGeneralCB.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolAccuracyMinGeneralCB.Name = "StaticPatrolAccuracyMinGeneralCB";
@@ -946,13 +943,12 @@
             StaticPatrolAccuracyMinGeneralCB.Size = new Size(15, 14);
             StaticPatrolAccuracyMinGeneralCB.TabIndex = 398;
             StaticPatrolAccuracyMinGeneralCB.TextAlign = ContentAlignment.TopCenter;
-            StaticPatrolAccuracyMinGeneralCB.UseVisualStyleBackColor = true;
             StaticPatrolAccuracyMinGeneralCB.CheckedChanged += StaticPatrolAccuracyMinGeneralCB_CheckedChanged;
             // 
             // darkLabel178
             // 
             darkLabel178.AutoSize = true;
-            darkLabel178.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel178.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel178.Location = new Point(20, 61);
             darkLabel178.Margin = new Padding(4, 0, 4, 0);
             darkLabel178.Name = "darkLabel178";
@@ -964,7 +960,7 @@
             // 
             StaticPatrolRespawnTimeGeneralCB.AutoSize = true;
             StaticPatrolRespawnTimeGeneralCB.CheckAlign = ContentAlignment.MiddleRight;
-            StaticPatrolRespawnTimeGeneralCB.ForeColor = SystemColors.Control;
+            StaticPatrolRespawnTimeGeneralCB.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolRespawnTimeGeneralCB.Location = new Point(382, 91);
             StaticPatrolRespawnTimeGeneralCB.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolRespawnTimeGeneralCB.Name = "StaticPatrolRespawnTimeGeneralCB";
@@ -972,14 +968,13 @@
             StaticPatrolRespawnTimeGeneralCB.Size = new Size(15, 14);
             StaticPatrolRespawnTimeGeneralCB.TabIndex = 396;
             StaticPatrolRespawnTimeGeneralCB.TextAlign = ContentAlignment.TopCenter;
-            StaticPatrolRespawnTimeGeneralCB.UseVisualStyleBackColor = true;
             StaticPatrolRespawnTimeGeneralCB.CheckedChanged += StaticPatrolRespawnTimeGeneralCB_CheckedChanged;
             // 
             // StaticPatrolDespawnRadiusGeneralCB
             // 
             StaticPatrolDespawnRadiusGeneralCB.AutoSize = true;
             StaticPatrolDespawnRadiusGeneralCB.CheckAlign = ContentAlignment.MiddleRight;
-            StaticPatrolDespawnRadiusGeneralCB.ForeColor = SystemColors.Control;
+            StaticPatrolDespawnRadiusGeneralCB.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolDespawnRadiusGeneralCB.Location = new Point(382, 210);
             StaticPatrolDespawnRadiusGeneralCB.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolDespawnRadiusGeneralCB.Name = "StaticPatrolDespawnRadiusGeneralCB";
@@ -987,17 +982,17 @@
             StaticPatrolDespawnRadiusGeneralCB.Size = new Size(15, 14);
             StaticPatrolDespawnRadiusGeneralCB.TabIndex = 395;
             StaticPatrolDespawnRadiusGeneralCB.TextAlign = ContentAlignment.TopCenter;
-            StaticPatrolDespawnRadiusGeneralCB.UseVisualStyleBackColor = true;
             StaticPatrolDespawnRadiusGeneralCB.CheckedChanged += StaticPatrolDespawnRadiusGeneralCB_CheckedChanged;
             // 
             // StaticPatrolNumberOfAIMaxNUD
             // 
-            StaticPatrolNumberOfAIMaxNUD.BackColor = Color.FromArgb(60, 63, 65);
-            StaticPatrolNumberOfAIMaxNUD.ForeColor = SystemColors.Control;
+            StaticPatrolNumberOfAIMaxNUD.BackColor = Color.FromArgb(56, 56, 56);
+            StaticPatrolNumberOfAIMaxNUD.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolNumberOfAIMaxNUD.Location = new Point(255, 228);
             StaticPatrolNumberOfAIMaxNUD.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolNumberOfAIMaxNUD.Maximum = new decimal(new int[] { 50, 0, 0, 0 });
             StaticPatrolNumberOfAIMaxNUD.Minimum = new decimal(new int[] { 50, 0, 0, int.MinValue });
+            StaticPatrolNumberOfAIMaxNUD.BorderStyle = BorderStyle.FixedSingle;
             StaticPatrolNumberOfAIMaxNUD.Name = "StaticPatrolNumberOfAIMaxNUD";
             StaticPatrolNumberOfAIMaxNUD.Size = new Size(122, 23);
             StaticPatrolNumberOfAIMaxNUD.TabIndex = 405;
@@ -1007,7 +1002,7 @@
             // label11
             // 
             label11.AutoSize = true;
-            label11.ForeColor = Color.FromArgb(220, 220, 220);
+            label11.ForeColor = Color.FromArgb(230, 230, 230);
             label11.Location = new Point(24, 228);
             label11.Margin = new Padding(4, 0, 4, 0);
             label11.Name = "label11";
@@ -1018,7 +1013,7 @@
             // label7
             // 
             label7.AutoSize = true;
-            label7.ForeColor = Color.FromArgb(220, 220, 220);
+            label7.ForeColor = Color.FromArgb(230, 230, 230);
             label7.Location = new Point(24, 733);
             label7.Margin = new Padding(4, 0, 4, 0);
             label7.Name = "label7";
@@ -1029,7 +1024,7 @@
             // label6
             // 
             label6.AutoSize = true;
-            label6.ForeColor = Color.FromArgb(220, 220, 220);
+            label6.ForeColor = Color.FromArgb(230, 230, 230);
             label6.Location = new Point(24, 515);
             label6.Margin = new Padding(4, 0, 4, 0);
             label6.Name = "label6";
@@ -1040,7 +1035,7 @@
             // label5
             // 
             label5.AutoSize = true;
-            label5.ForeColor = Color.FromArgb(220, 220, 220);
+            label5.ForeColor = Color.FromArgb(230, 230, 230);
             label5.Location = new Point(24, 405);
             label5.Margin = new Padding(4, 0, 4, 0);
             label5.Name = "label5";
@@ -1051,7 +1046,7 @@
             // label4
             // 
             label4.AutoSize = true;
-            label4.ForeColor = Color.FromArgb(220, 220, 220);
+            label4.ForeColor = Color.FromArgb(230, 230, 230);
             label4.Location = new Point(24, 679);
             label4.Margin = new Padding(4, 0, 4, 0);
             label4.Name = "label4";
@@ -1062,7 +1057,7 @@
             // label3
             // 
             label3.AutoSize = true;
-            label3.ForeColor = Color.FromArgb(220, 220, 220);
+            label3.ForeColor = Color.FromArgb(230, 230, 230);
             label3.Location = new Point(24, 378);
             label3.Margin = new Padding(4, 0, 4, 0);
             label3.Name = "label3";
@@ -1072,13 +1067,14 @@
             // 
             // StaticPatrolDefaultLookAngleNUD
             // 
-            StaticPatrolDefaultLookAngleNUD.BackColor = Color.FromArgb(60, 63, 65);
+            StaticPatrolDefaultLookAngleNUD.BackColor = Color.FromArgb(56, 56, 56);
             StaticPatrolDefaultLookAngleNUD.DecimalPlaces = 2;
-            StaticPatrolDefaultLookAngleNUD.ForeColor = SystemColors.Control;
+            StaticPatrolDefaultLookAngleNUD.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolDefaultLookAngleNUD.Increment = new decimal(new int[] { 5, 0, 0, 131072 });
             StaticPatrolDefaultLookAngleNUD.Location = new Point(254, 378);
             StaticPatrolDefaultLookAngleNUD.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolDefaultLookAngleNUD.Maximum = new decimal(new int[] { 360, 0, 0, 0 });
+            StaticPatrolDefaultLookAngleNUD.BorderStyle = BorderStyle.FixedSingle;
             StaticPatrolDefaultLookAngleNUD.Name = "StaticPatrolDefaultLookAngleNUD";
             StaticPatrolDefaultLookAngleNUD.Size = new Size(122, 23);
             StaticPatrolDefaultLookAngleNUD.TabIndex = 379;
@@ -1086,8 +1082,8 @@
             // 
             // StaticPatrolDefaultStanceCB
             // 
-            StaticPatrolDefaultStanceCB.BackColor = Color.FromArgb(60, 63, 65);
-            StaticPatrolDefaultStanceCB.ForeColor = SystemColors.Control;
+            StaticPatrolDefaultStanceCB.BackColor = Color.FromArgb(56, 56, 56);
+            StaticPatrolDefaultStanceCB.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolDefaultStanceCB.FormattingEnabled = true;
             StaticPatrolDefaultStanceCB.Items.AddRange(new object[] { "STANDING", "CROUCHED", "PRONE" });
             StaticPatrolDefaultStanceCB.Location = new Point(254, 346);
@@ -1099,7 +1095,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.ForeColor = Color.FromArgb(220, 220, 220);
+            label2.ForeColor = Color.FromArgb(230, 230, 230);
             label2.Location = new Point(24, 347);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
@@ -1110,7 +1106,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.ForeColor = Color.FromArgb(220, 220, 220);
+            label1.ForeColor = Color.FromArgb(230, 230, 230);
             label1.Location = new Point(24, 486);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
@@ -1120,13 +1116,14 @@
             // 
             // StaticPatrolHeadshotResistanceNUD
             // 
-            StaticPatrolHeadshotResistanceNUD.BackColor = Color.FromArgb(60, 63, 65);
+            StaticPatrolHeadshotResistanceNUD.BackColor = Color.FromArgb(56, 56, 56);
             StaticPatrolHeadshotResistanceNUD.DecimalPlaces = 2;
-            StaticPatrolHeadshotResistanceNUD.ForeColor = SystemColors.Control;
+            StaticPatrolHeadshotResistanceNUD.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolHeadshotResistanceNUD.Increment = new decimal(new int[] { 1, 0, 0, 65536 });
             StaticPatrolHeadshotResistanceNUD.Location = new Point(252, 486);
             StaticPatrolHeadshotResistanceNUD.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolHeadshotResistanceNUD.Maximum = new decimal(new int[] { 1, 0, 0, 0 });
+            StaticPatrolHeadshotResistanceNUD.BorderStyle = BorderStyle.FixedSingle;
             StaticPatrolHeadshotResistanceNUD.Name = "StaticPatrolHeadshotResistanceNUD";
             StaticPatrolHeadshotResistanceNUD.Size = new Size(122, 23);
             StaticPatrolHeadshotResistanceNUD.TabIndex = 375;
@@ -1135,8 +1132,8 @@
             // 
             // StaticPatrolLootDropOnDeathCB
             // 
-            StaticPatrolLootDropOnDeathCB.BackColor = Color.FromArgb(60, 63, 65);
-            StaticPatrolLootDropOnDeathCB.ForeColor = SystemColors.Control;
+            StaticPatrolLootDropOnDeathCB.BackColor = Color.FromArgb(56, 56, 56);
+            StaticPatrolLootDropOnDeathCB.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolLootDropOnDeathCB.FormattingEnabled = true;
             StaticPatrolLootDropOnDeathCB.Location = new Point(252, 428);
             StaticPatrolLootDropOnDeathCB.Margin = new Padding(4, 3, 4, 3);
@@ -1148,7 +1145,7 @@
             // darkLabel10
             // 
             darkLabel10.AutoSize = true;
-            darkLabel10.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel10.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel10.Location = new Point(24, 429);
             darkLabel10.Margin = new Padding(4, 0, 4, 0);
             darkLabel10.Name = "darkLabel10";
@@ -1158,10 +1155,11 @@
             // 
             // textBox6
             // 
-            textBox6.BackColor = Color.FromArgb(60, 63, 65);
-            textBox6.ForeColor = SystemColors.Control;
+            textBox6.BackColor = Color.FromArgb(56, 56, 56);
+            textBox6.ForeColor = Color.FromArgb(230, 230, 230);
             textBox6.Location = new Point(252, 676);
             textBox6.Margin = new Padding(4, 3, 4, 3);
+            textBox6.BorderStyle = BorderStyle.FixedSingle;
             textBox6.Name = "textBox6";
             textBox6.Size = new Size(267, 23);
             textBox6.TabIndex = 370;
@@ -1170,7 +1168,7 @@
             // darkLabel204
             // 
             darkLabel204.AutoSize = true;
-            darkLabel204.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel204.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel204.Location = new Point(25, 55);
             darkLabel204.Margin = new Padding(4, 0, 4, 0);
             darkLabel204.Name = "darkLabel204";
@@ -1180,8 +1178,8 @@
             // 
             // StaticPatrolLoadBalancingCategoryCB
             // 
-            StaticPatrolLoadBalancingCategoryCB.BackColor = Color.FromArgb(60, 63, 65);
-            StaticPatrolLoadBalancingCategoryCB.ForeColor = SystemColors.Control;
+            StaticPatrolLoadBalancingCategoryCB.BackColor = Color.FromArgb(56, 56, 56);
+            StaticPatrolLoadBalancingCategoryCB.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolLoadBalancingCategoryCB.FormattingEnabled = true;
             StaticPatrolLoadBalancingCategoryCB.Items.AddRange(new object[] { "", "CatmullRom", "NaturalCubic", "UniformCubic" });
             StaticPatrolLoadBalancingCategoryCB.Location = new Point(252, 647);
@@ -1194,7 +1192,7 @@
             // darkLabel179
             // 
             darkLabel179.AutoSize = true;
-            darkLabel179.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel179.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel179.Location = new Point(24, 650);
             darkLabel179.Margin = new Padding(4, 0, 4, 0);
             darkLabel179.Name = "darkLabel179";
@@ -1205,7 +1203,6 @@
             // groupBox19
             // 
             groupBox19.Controls.Add(StaticPatrolLootingBehaviousCLB);
-            groupBox19.ForeColor = SystemColors.Control;
             groupBox19.Location = new Point(983, 20);
             groupBox19.Margin = new Padding(4, 3, 4, 3);
             groupBox19.Name = "groupBox19";
@@ -1217,13 +1214,14 @@
             // 
             // StaticPatrolLootingBehaviousCLB
             // 
-            StaticPatrolLootingBehaviousCLB.BackColor = Color.FromArgb(60, 63, 65);
+            StaticPatrolLootingBehaviousCLB.BackColor = Color.FromArgb(56, 56, 56);
             StaticPatrolLootingBehaviousCLB.CheckOnClick = true;
-            StaticPatrolLootingBehaviousCLB.ForeColor = SystemColors.Control;
+            StaticPatrolLootingBehaviousCLB.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolLootingBehaviousCLB.FormattingEnabled = true;
             StaticPatrolLootingBehaviousCLB.Items.AddRange(new object[] { "WEAPONS_FIREARMS", "WEAPONS_LAUNCHERS", "WEAPONS_MELEE", "WEAPONS", "BANDAGES", "CLOTHING_ARMBAND", "CLOTHING_BACK_LARGE", "CLOTHING_BACK_MEDIUM", "CLOTHING_BACK_SMALL", "CLOTHING_BODY", "CLOTHING_EYEWEAR", "CLOTHING_FEET", "CLOTHING_GLOVES", "CLOTHING_HEADGEAR", "CLOTHING_HIPS", "CLOTHING_LEGS", "CLOTHING_MASK", "CLOTHING_MELEE", "CLOTHING_SHOULDER", "CLOTHING_VEST", "CLOTHING_SIMILAR", "CLOTHING_IDENTICAL", "CLOTHING", "FOOD", "UPGRADE", "DEFAULT", "ALL" });
             StaticPatrolLootingBehaviousCLB.Location = new Point(7, 14);
             StaticPatrolLootingBehaviousCLB.Margin = new Padding(4, 3, 4, 3);
+            StaticPatrolLootingBehaviousCLB.BorderStyle = BorderStyle.None;
             StaticPatrolLootingBehaviousCLB.Name = "StaticPatrolLootingBehaviousCLB";
             StaticPatrolLootingBehaviousCLB.Size = new Size(243, 490);
             StaticPatrolLootingBehaviousCLB.TabIndex = 302;
@@ -1234,13 +1232,12 @@
             // 
             StaticPatrolCanBeTriggeredByAICB.AutoSize = true;
             StaticPatrolCanBeTriggeredByAICB.CheckAlign = ContentAlignment.MiddleRight;
-            StaticPatrolCanBeTriggeredByAICB.ForeColor = SystemColors.Control;
+            StaticPatrolCanBeTriggeredByAICB.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolCanBeTriggeredByAICB.Location = new Point(250, 515);
             StaticPatrolCanBeTriggeredByAICB.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolCanBeTriggeredByAICB.Name = "StaticPatrolCanBeTriggeredByAICB";
             StaticPatrolCanBeTriggeredByAICB.Size = new Size(15, 14);
             StaticPatrolCanBeTriggeredByAICB.TabIndex = 364;
-            StaticPatrolCanBeTriggeredByAICB.UseVisualStyleBackColor = true;
             StaticPatrolCanBeTriggeredByAICB.CheckedChanged += StaticPatrolCanBeTriggeredByAICB_CheckedChanged;
             // 
             // groupBox16
@@ -1249,7 +1246,6 @@
             groupBox16.Controls.Add(StaticPatrolURPlayersCB);
             groupBox16.Controls.Add(StaticPatrolURInfectedCB);
             groupBox16.Controls.Add(StaticPatrolURAnimalsCB);
-            groupBox16.ForeColor = SystemColors.Control;
             groupBox16.Location = new Point(983, 533);
             groupBox16.Margin = new Padding(4, 3, 4, 3);
             groupBox16.Name = "groupBox16";
@@ -1263,75 +1259,70 @@
             // 
             StaticPatrolURVehiclesCB.AutoSize = true;
             StaticPatrolURVehiclesCB.CheckAlign = ContentAlignment.MiddleRight;
-            StaticPatrolURVehiclesCB.ForeColor = SystemColors.Control;
+            StaticPatrolURVehiclesCB.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolURVehiclesCB.Location = new Point(143, 48);
             StaticPatrolURVehiclesCB.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolURVehiclesCB.Name = "StaticPatrolURVehiclesCB";
             StaticPatrolURVehiclesCB.Size = new Size(68, 19);
             StaticPatrolURVehiclesCB.TabIndex = 295;
             StaticPatrolURVehiclesCB.Text = "Vehicles";
-            StaticPatrolURVehiclesCB.UseVisualStyleBackColor = true;
             StaticPatrolURVehiclesCB.CheckedChanged += StaticPatrolURBitmaskCB_CheckedChanged;
             // 
             // StaticPatrolURPlayersCB
             // 
             StaticPatrolURPlayersCB.AutoSize = true;
             StaticPatrolURPlayersCB.CheckAlign = ContentAlignment.MiddleRight;
-            StaticPatrolURPlayersCB.ForeColor = SystemColors.Control;
+            StaticPatrolURPlayersCB.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolURPlayersCB.Location = new Point(27, 48);
             StaticPatrolURPlayersCB.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolURPlayersCB.Name = "StaticPatrolURPlayersCB";
             StaticPatrolURPlayersCB.Size = new Size(63, 19);
             StaticPatrolURPlayersCB.TabIndex = 294;
             StaticPatrolURPlayersCB.Text = "Players";
-            StaticPatrolURPlayersCB.UseVisualStyleBackColor = true;
             StaticPatrolURPlayersCB.CheckedChanged += StaticPatrolURBitmaskCB_CheckedChanged;
             // 
             // StaticPatrolURInfectedCB
             // 
             StaticPatrolURInfectedCB.AutoSize = true;
             StaticPatrolURInfectedCB.CheckAlign = ContentAlignment.MiddleRight;
-            StaticPatrolURInfectedCB.ForeColor = SystemColors.Control;
+            StaticPatrolURInfectedCB.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolURInfectedCB.Location = new Point(143, 22);
             StaticPatrolURInfectedCB.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolURInfectedCB.Name = "StaticPatrolURInfectedCB";
             StaticPatrolURInfectedCB.Size = new Size(69, 19);
             StaticPatrolURInfectedCB.TabIndex = 293;
             StaticPatrolURInfectedCB.Text = "Infected";
-            StaticPatrolURInfectedCB.UseVisualStyleBackColor = true;
             StaticPatrolURInfectedCB.CheckedChanged += StaticPatrolURBitmaskCB_CheckedChanged;
             // 
             // StaticPatrolURAnimalsCB
             // 
             StaticPatrolURAnimalsCB.AutoSize = true;
             StaticPatrolURAnimalsCB.CheckAlign = ContentAlignment.MiddleRight;
-            StaticPatrolURAnimalsCB.ForeColor = SystemColors.Control;
+            StaticPatrolURAnimalsCB.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolURAnimalsCB.Location = new Point(24, 22);
             StaticPatrolURAnimalsCB.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolURAnimalsCB.Name = "StaticPatrolURAnimalsCB";
             StaticPatrolURAnimalsCB.Size = new Size(69, 19);
             StaticPatrolURAnimalsCB.TabIndex = 292;
             StaticPatrolURAnimalsCB.Text = "Animals";
-            StaticPatrolURAnimalsCB.UseVisualStyleBackColor = true;
             StaticPatrolURAnimalsCB.CheckedChanged += StaticPatrolURBitmaskCB_CheckedChanged;
             // 
             // StaticPatrolPersistCB
             // 
             StaticPatrolPersistCB.AutoSize = true;
             StaticPatrolPersistCB.CheckAlign = ContentAlignment.MiddleRight;
-            StaticPatrolPersistCB.ForeColor = SystemColors.Control;
+            StaticPatrolPersistCB.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolPersistCB.Location = new Point(256, 56);
             StaticPatrolPersistCB.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolPersistCB.Name = "StaticPatrolPersistCB";
             StaticPatrolPersistCB.Size = new Size(15, 14);
             StaticPatrolPersistCB.TabIndex = 362;
-            StaticPatrolPersistCB.UseVisualStyleBackColor = true;
             StaticPatrolPersistCB.CheckedChanged += StaticPatrolPersistCB_CheckedChanged;
             // 
             // darkLabel65
             // 
             darkLabel65.AutoSize = true;
-            darkLabel65.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel65.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel65.Location = new Point(25, 25);
             darkLabel65.Margin = new Padding(4, 0, 4, 0);
             darkLabel65.Name = "darkLabel65";
@@ -1342,7 +1333,7 @@
             // darkLabel34
             // 
             darkLabel34.AutoSize = true;
-            darkLabel34.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel34.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel34.Location = new Point(25, 86);
             darkLabel34.Margin = new Padding(4, 0, 4, 0);
             darkLabel34.Name = "darkLabel34";
@@ -1352,8 +1343,8 @@
             // 
             // StaticPatrolFactionCB
             // 
-            StaticPatrolFactionCB.BackColor = Color.FromArgb(60, 63, 65);
-            StaticPatrolFactionCB.ForeColor = SystemColors.Control;
+            StaticPatrolFactionCB.BackColor = Color.FromArgb(56, 56, 56);
+            StaticPatrolFactionCB.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolFactionCB.FormattingEnabled = true;
             StaticPatrolFactionCB.Location = new Point(256, 83);
             StaticPatrolFactionCB.Margin = new Padding(4, 3, 4, 3);
@@ -1364,8 +1355,8 @@
             // 
             // StaticPatrolLoadoutsCB
             // 
-            StaticPatrolLoadoutsCB.BackColor = Color.FromArgb(60, 63, 65);
-            StaticPatrolLoadoutsCB.ForeColor = SystemColors.Control;
+            StaticPatrolLoadoutsCB.BackColor = Color.FromArgb(56, 56, 56);
+            StaticPatrolLoadoutsCB.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolLoadoutsCB.FormattingEnabled = true;
             StaticPatrolLoadoutsCB.Location = new Point(256, 170);
             StaticPatrolLoadoutsCB.Margin = new Padding(4, 3, 4, 3);
@@ -1376,14 +1367,15 @@
             // 
             // StaticPatrolSniperProneDistanceThresholdNUD
             // 
-            StaticPatrolSniperProneDistanceThresholdNUD.BackColor = Color.FromArgb(60, 63, 65);
+            StaticPatrolSniperProneDistanceThresholdNUD.BackColor = Color.FromArgb(56, 56, 56);
             StaticPatrolSniperProneDistanceThresholdNUD.DecimalPlaces = 2;
-            StaticPatrolSniperProneDistanceThresholdNUD.ForeColor = SystemColors.Control;
+            StaticPatrolSniperProneDistanceThresholdNUD.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolSniperProneDistanceThresholdNUD.Increment = new decimal(new int[] { 5, 0, 0, 131072 });
             StaticPatrolSniperProneDistanceThresholdNUD.Location = new Point(252, 457);
             StaticPatrolSniperProneDistanceThresholdNUD.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolSniperProneDistanceThresholdNUD.Maximum = new decimal(new int[] { 200000, 0, 0, 0 });
             StaticPatrolSniperProneDistanceThresholdNUD.Minimum = new decimal(new int[] { 2, 0, 0, int.MinValue });
+            StaticPatrolSniperProneDistanceThresholdNUD.BorderStyle = BorderStyle.FixedSingle;
             StaticPatrolSniperProneDistanceThresholdNUD.Name = "StaticPatrolSniperProneDistanceThresholdNUD";
             StaticPatrolSniperProneDistanceThresholdNUD.Size = new Size(122, 23);
             StaticPatrolSniperProneDistanceThresholdNUD.TabIndex = 354;
@@ -1393,7 +1385,7 @@
             // darkLabel32
             // 
             darkLabel32.AutoSize = true;
-            darkLabel32.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel32.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel32.Location = new Point(25, 171);
             darkLabel32.Margin = new Padding(4, 0, 4, 0);
             darkLabel32.Name = "darkLabel32";
@@ -1404,7 +1396,7 @@
             // darkLabel68
             // 
             darkLabel68.AutoSize = true;
-            darkLabel68.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel68.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel68.Location = new Point(24, 459);
             darkLabel68.Margin = new Padding(4, 0, 4, 0);
             darkLabel68.Name = "darkLabel68";
@@ -1414,12 +1406,13 @@
             // 
             // StaticPatrolNumberOfAINUD
             // 
-            StaticPatrolNumberOfAINUD.BackColor = Color.FromArgb(60, 63, 65);
-            StaticPatrolNumberOfAINUD.ForeColor = SystemColors.Control;
+            StaticPatrolNumberOfAINUD.BackColor = Color.FromArgb(56, 56, 56);
+            StaticPatrolNumberOfAINUD.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolNumberOfAINUD.Location = new Point(256, 199);
             StaticPatrolNumberOfAINUD.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolNumberOfAINUD.Maximum = new decimal(new int[] { 50, 0, 0, 0 });
             StaticPatrolNumberOfAINUD.Minimum = new decimal(new int[] { 50, 0, 0, int.MinValue });
+            StaticPatrolNumberOfAINUD.BorderStyle = BorderStyle.FixedSingle;
             StaticPatrolNumberOfAINUD.Name = "StaticPatrolNumberOfAINUD";
             StaticPatrolNumberOfAINUD.Size = new Size(122, 23);
             StaticPatrolNumberOfAINUD.TabIndex = 313;
@@ -1428,10 +1421,11 @@
             // 
             // StaticPatrolNameTB
             // 
-            StaticPatrolNameTB.BackColor = Color.FromArgb(60, 63, 65);
-            StaticPatrolNameTB.ForeColor = SystemColors.Control;
+            StaticPatrolNameTB.BackColor = Color.FromArgb(56, 56, 56);
+            StaticPatrolNameTB.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolNameTB.Location = new Point(255, 24);
             StaticPatrolNameTB.Margin = new Padding(4, 3, 4, 3);
+            StaticPatrolNameTB.BorderStyle = BorderStyle.FixedSingle;
             StaticPatrolNameTB.Name = "StaticPatrolNameTB";
             StaticPatrolNameTB.Size = new Size(269, 23);
             StaticPatrolNameTB.TabIndex = 352;
@@ -1440,7 +1434,7 @@
             // darkLabel31
             // 
             darkLabel31.AutoSize = true;
-            darkLabel31.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel31.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel31.Location = new Point(25, 199);
             darkLabel31.Margin = new Padding(4, 0, 4, 0);
             darkLabel31.Name = "darkLabel31";
@@ -1450,8 +1444,8 @@
             // 
             // StaticPatrolBehaviorCB
             // 
-            StaticPatrolBehaviorCB.BackColor = Color.FromArgb(60, 63, 65);
-            StaticPatrolBehaviorCB.ForeColor = SystemColors.Control;
+            StaticPatrolBehaviorCB.BackColor = Color.FromArgb(56, 56, 56);
+            StaticPatrolBehaviorCB.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolBehaviorCB.FormattingEnabled = true;
             StaticPatrolBehaviorCB.Items.AddRange(new object[] { "HALT", "LOOP", "ALTERNATE", "LOOP_OR_ALTERNATE", "ONCE", "HALT_OR_LOOP", "HALT_OR_ALTERNATE", "ROAMING", "ROAMING_LOCAL" });
             StaticPatrolBehaviorCB.Location = new Point(255, 257);
@@ -1464,7 +1458,7 @@
             // darkLabel64
             // 
             darkLabel64.AutoSize = true;
-            darkLabel64.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel64.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel64.Location = new Point(24, 141);
             darkLabel64.Margin = new Padding(4, 0, 4, 0);
             darkLabel64.Name = "darkLabel64";
@@ -1475,7 +1469,7 @@
             // darkLabel30
             // 
             darkLabel30.AutoSize = true;
-            darkLabel30.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel30.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel30.Location = new Point(24, 258);
             darkLabel30.Margin = new Padding(4, 0, 4, 0);
             darkLabel30.Name = "darkLabel30";
@@ -1485,13 +1479,14 @@
             // 
             // StaticPatrolFormationLoosenessNUD
             // 
-            StaticPatrolFormationLoosenessNUD.BackColor = Color.FromArgb(60, 63, 65);
+            StaticPatrolFormationLoosenessNUD.BackColor = Color.FromArgb(56, 56, 56);
             StaticPatrolFormationLoosenessNUD.DecimalPlaces = 1;
-            StaticPatrolFormationLoosenessNUD.ForeColor = SystemColors.Control;
+            StaticPatrolFormationLoosenessNUD.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolFormationLoosenessNUD.Location = new Point(255, 141);
             StaticPatrolFormationLoosenessNUD.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolFormationLoosenessNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             StaticPatrolFormationLoosenessNUD.Minimum = new decimal(new int[] { 2, 0, 0, int.MinValue });
+            StaticPatrolFormationLoosenessNUD.BorderStyle = BorderStyle.FixedSingle;
             StaticPatrolFormationLoosenessNUD.Name = "StaticPatrolFormationLoosenessNUD";
             StaticPatrolFormationLoosenessNUD.Size = new Size(122, 23);
             StaticPatrolFormationLoosenessNUD.TabIndex = 350;
@@ -1500,8 +1495,8 @@
             // 
             // StaticPatrolSpeedCB
             // 
-            StaticPatrolSpeedCB.BackColor = Color.FromArgb(60, 63, 65);
-            StaticPatrolSpeedCB.ForeColor = SystemColors.Control;
+            StaticPatrolSpeedCB.BackColor = Color.FromArgb(56, 56, 56);
+            StaticPatrolSpeedCB.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolSpeedCB.FormattingEnabled = true;
             StaticPatrolSpeedCB.Items.AddRange(new object[] { "STATIC", "WALK", "JOG", "SPRINT", "RANDOM", "RANDOM_NONSTATIC " });
             StaticPatrolSpeedCB.Location = new Point(255, 286);
@@ -1518,7 +1513,7 @@
             // darkLabel29
             // 
             darkLabel29.AutoSize = true;
-            darkLabel29.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel29.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel29.Location = new Point(25, 285);
             darkLabel29.Margin = new Padding(4, 0, 4, 0);
             darkLabel29.Name = "darkLabel29";
@@ -1528,8 +1523,8 @@
             // 
             // StaticPatrolUnderThreatSpeedCB
             // 
-            StaticPatrolUnderThreatSpeedCB.BackColor = Color.FromArgb(60, 63, 65);
-            StaticPatrolUnderThreatSpeedCB.ForeColor = SystemColors.Control;
+            StaticPatrolUnderThreatSpeedCB.BackColor = Color.FromArgb(56, 56, 56);
+            StaticPatrolUnderThreatSpeedCB.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolUnderThreatSpeedCB.FormattingEnabled = true;
             StaticPatrolUnderThreatSpeedCB.Items.AddRange(new object[] { "STATIC", "WALK", "JOG", "SPRINT", "RANDOM", "RANDOM_NONSTATIC " });
             StaticPatrolUnderThreatSpeedCB.Location = new Point(255, 317);
@@ -1542,7 +1537,7 @@
             // darkLabel28
             // 
             darkLabel28.AutoSize = true;
-            darkLabel28.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel28.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel28.Location = new Point(24, 318);
             darkLabel28.Margin = new Padding(4, 0, 4, 0);
             darkLabel28.Name = "darkLabel28";
@@ -1554,24 +1549,24 @@
             // 
             StaticPatrolCanBeLotedCB.AutoSize = true;
             StaticPatrolCanBeLotedCB.CheckAlign = ContentAlignment.MiddleRight;
-            StaticPatrolCanBeLotedCB.ForeColor = SystemColors.Control;
+            StaticPatrolCanBeLotedCB.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolCanBeLotedCB.Location = new Point(252, 408);
             StaticPatrolCanBeLotedCB.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolCanBeLotedCB.Name = "StaticPatrolCanBeLotedCB";
             StaticPatrolCanBeLotedCB.Size = new Size(15, 14);
             StaticPatrolCanBeLotedCB.TabIndex = 325;
-            StaticPatrolCanBeLotedCB.UseVisualStyleBackColor = true;
             StaticPatrolCanBeLotedCB.CheckedChanged += StaticPatrolCanBeLotedCB_CheckedChanged;
             // 
             // StaticPatrolMinSpreadRadiusNUD
             // 
-            StaticPatrolMinSpreadRadiusNUD.BackColor = Color.FromArgb(60, 63, 65);
+            StaticPatrolMinSpreadRadiusNUD.BackColor = Color.FromArgb(56, 56, 56);
             StaticPatrolMinSpreadRadiusNUD.DecimalPlaces = 2;
-            StaticPatrolMinSpreadRadiusNUD.ForeColor = SystemColors.Control;
+            StaticPatrolMinSpreadRadiusNUD.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolMinSpreadRadiusNUD.Location = new Point(252, 560);
             StaticPatrolMinSpreadRadiusNUD.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolMinSpreadRadiusNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             StaticPatrolMinSpreadRadiusNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
+            StaticPatrolMinSpreadRadiusNUD.BorderStyle = BorderStyle.FixedSingle;
             StaticPatrolMinSpreadRadiusNUD.Name = "StaticPatrolMinSpreadRadiusNUD";
             StaticPatrolMinSpreadRadiusNUD.Size = new Size(122, 23);
             StaticPatrolMinSpreadRadiusNUD.TabIndex = 328;
@@ -1581,7 +1576,7 @@
             // darkLabel13
             // 
             darkLabel13.AutoSize = true;
-            darkLabel13.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel13.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel13.Location = new Point(24, 562);
             darkLabel13.Margin = new Padding(4, 0, 4, 0);
             darkLabel13.Name = "darkLabel13";
@@ -1591,13 +1586,14 @@
             // 
             // StaticPatrolMaxSpreadRadiusNUD
             // 
-            StaticPatrolMaxSpreadRadiusNUD.BackColor = Color.FromArgb(60, 63, 65);
+            StaticPatrolMaxSpreadRadiusNUD.BackColor = Color.FromArgb(56, 56, 56);
             StaticPatrolMaxSpreadRadiusNUD.DecimalPlaces = 2;
-            StaticPatrolMaxSpreadRadiusNUD.ForeColor = SystemColors.Control;
+            StaticPatrolMaxSpreadRadiusNUD.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolMaxSpreadRadiusNUD.Location = new Point(252, 589);
             StaticPatrolMaxSpreadRadiusNUD.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolMaxSpreadRadiusNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             StaticPatrolMaxSpreadRadiusNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
+            StaticPatrolMaxSpreadRadiusNUD.BorderStyle = BorderStyle.FixedSingle;
             StaticPatrolMaxSpreadRadiusNUD.Name = "StaticPatrolMaxSpreadRadiusNUD";
             StaticPatrolMaxSpreadRadiusNUD.Size = new Size(122, 23);
             StaticPatrolMaxSpreadRadiusNUD.TabIndex = 332;
@@ -1607,7 +1603,7 @@
             // darkLabel8
             // 
             darkLabel8.AutoSize = true;
-            darkLabel8.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel8.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel8.Location = new Point(23, 591);
             darkLabel8.Margin = new Padding(4, 0, 4, 0);
             darkLabel8.Name = "darkLabel8";
@@ -1618,7 +1614,7 @@
             // darkLabel12
             // 
             darkLabel12.AutoSize = true;
-            darkLabel12.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel12.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel12.Location = new Point(24, 620);
             darkLabel12.Margin = new Padding(4, 0, 4, 0);
             darkLabel12.Name = "darkLabel12";
@@ -1628,12 +1624,13 @@
             // 
             // StaticPatrolChanceCB
             // 
-            StaticPatrolChanceCB.BackColor = Color.FromArgb(60, 63, 65);
+            StaticPatrolChanceCB.BackColor = Color.FromArgb(56, 56, 56);
             StaticPatrolChanceCB.DecimalPlaces = 2;
-            StaticPatrolChanceCB.ForeColor = SystemColors.Control;
+            StaticPatrolChanceCB.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolChanceCB.Location = new Point(252, 618);
             StaticPatrolChanceCB.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolChanceCB.Maximum = new decimal(new int[] { 1, 0, 0, 0 });
+            StaticPatrolChanceCB.BorderStyle = BorderStyle.FixedSingle;
             StaticPatrolChanceCB.Name = "StaticPatrolChanceCB";
             StaticPatrolChanceCB.Size = new Size(122, 23);
             StaticPatrolChanceCB.TabIndex = 326;
@@ -1643,7 +1640,7 @@
             // darkLabel47
             // 
             darkLabel47.AutoSize = true;
-            darkLabel47.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel47.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel47.Location = new Point(25, 115);
             darkLabel47.Margin = new Padding(4, 0, 4, 0);
             darkLabel47.Name = "darkLabel47";
@@ -1653,8 +1650,8 @@
             // 
             // StaticPatrolFormationCB
             // 
-            StaticPatrolFormationCB.BackColor = Color.FromArgb(60, 63, 65);
-            StaticPatrolFormationCB.ForeColor = SystemColors.Control;
+            StaticPatrolFormationCB.BackColor = Color.FromArgb(56, 56, 56);
+            StaticPatrolFormationCB.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolFormationCB.FormattingEnabled = true;
             StaticPatrolFormationCB.Items.AddRange(new object[] { "Column", "File", "Vee", "Wall", "RANDOM" });
             StaticPatrolFormationCB.Location = new Point(255, 112);
@@ -1667,7 +1664,7 @@
             // darkLabel48
             // 
             darkLabel48.AutoSize = true;
-            darkLabel48.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel48.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel48.Location = new Point(24, 708);
             darkLabel48.Margin = new Padding(4, 0, 4, 0);
             darkLabel48.Name = "darkLabel48";
@@ -1677,8 +1674,8 @@
             // 
             // StaticPatrolWaypointInterpolationCB
             // 
-            StaticPatrolWaypointInterpolationCB.BackColor = Color.FromArgb(60, 63, 65);
-            StaticPatrolWaypointInterpolationCB.ForeColor = SystemColors.Control;
+            StaticPatrolWaypointInterpolationCB.BackColor = Color.FromArgb(56, 56, 56);
+            StaticPatrolWaypointInterpolationCB.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolWaypointInterpolationCB.FormattingEnabled = true;
             StaticPatrolWaypointInterpolationCB.Items.AddRange(new object[] { "", "CatmullRom", "NaturalCubic", "UniformCubic" });
             StaticPatrolWaypointInterpolationCB.Location = new Point(250, 705);
@@ -1692,22 +1689,21 @@
             // 
             StaticPatrolUseRandomWaypointAsStartPointCB.AutoSize = true;
             StaticPatrolUseRandomWaypointAsStartPointCB.CheckAlign = ContentAlignment.MiddleRight;
-            StaticPatrolUseRandomWaypointAsStartPointCB.ForeColor = SystemColors.Control;
+            StaticPatrolUseRandomWaypointAsStartPointCB.ForeColor = Color.FromArgb(230, 230, 230);
             StaticPatrolUseRandomWaypointAsStartPointCB.Location = new Point(250, 734);
             StaticPatrolUseRandomWaypointAsStartPointCB.Margin = new Padding(4, 3, 4, 3);
             StaticPatrolUseRandomWaypointAsStartPointCB.Name = "StaticPatrolUseRandomWaypointAsStartPointCB";
             StaticPatrolUseRandomWaypointAsStartPointCB.Size = new Size(15, 14);
             StaticPatrolUseRandomWaypointAsStartPointCB.TabIndex = 374;
-            StaticPatrolUseRandomWaypointAsStartPointCB.UseVisualStyleBackColor = true;
             StaticPatrolUseRandomWaypointAsStartPointCB.CheckedChanged += StaticPatrolUseRandomWaypointAsStartPointCB_CheckedChanged;
             // 
             // AIPatrolControl
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "AIPatrolControl";
             Size = new Size(1266, 760);
             groupBox1.ResumeLayout(false);
@@ -1746,116 +1742,116 @@
 
         #endregion
 
-        private GroupBox groupBox1;
-        private ComboBox StaticPatrolLootDropOnDeathCB;
+        private Day2eEditor.DarkGroupBox groupBox1;
+        private Day2eEditor.DarkComboBox StaticPatrolLootDropOnDeathCB;
         private Label darkLabel10;
         private TextBox textBox6;
         private Label darkLabel204;
-        private ComboBox StaticPatrolLoadBalancingCategoryCB;
+        private Day2eEditor.DarkComboBox StaticPatrolLoadBalancingCategoryCB;
         private Label darkLabel179;
         private Label darkLabel178;
-        private NumericUpDown StaticPatrolFormationScaleNUD;
-        private GroupBox groupBox19;
+        private Day2eEditor.DarkNumericUpDown StaticPatrolFormationScaleNUD;
+        private Day2eEditor.DarkGroupBox groupBox19;
         private CheckedListBox StaticPatrolLootingBehaviousCLB;
-        private CheckBox StaticPatrolCanBeTriggeredByAICB;
-        private GroupBox groupBox16;
-        private CheckBox StaticPatrolURVehiclesCB;
-        private CheckBox StaticPatrolURPlayersCB;
-        private CheckBox StaticPatrolURInfectedCB;
-        private CheckBox StaticPatrolURAnimalsCB;
-        private CheckBox StaticPatrolPersistCB;
+        private Day2eEditor.DarkCheckBox StaticPatrolCanBeTriggeredByAICB;
+        private Day2eEditor.DarkGroupBox groupBox16;
+        private Day2eEditor.DarkCheckBox StaticPatrolURVehiclesCB;
+        private Day2eEditor.DarkCheckBox StaticPatrolURPlayersCB;
+        private Day2eEditor.DarkCheckBox StaticPatrolURInfectedCB;
+        private Day2eEditor.DarkCheckBox StaticPatrolURAnimalsCB;
+        private Day2eEditor.DarkCheckBox StaticPatrolPersistCB;
         private Label darkLabel77;
-        private NumericUpDown StaticPatrolNoiseInvestigationDistanceLimitNUD;
+        private Day2eEditor.DarkNumericUpDown StaticPatrolNoiseInvestigationDistanceLimitNUD;
         private Label darkLabel65;
         private Label darkLabel76;
         private Label darkLabel34;
-        private ComboBox StaticPatrolFactionCB;
-        private NumericUpDown StaticPatrolDamageReceivedMultiplierNUD;
-        private ComboBox StaticPatrolLoadoutsCB;
-        private NumericUpDown StaticPatrolSniperProneDistanceThresholdNUD;
+        private Day2eEditor.DarkComboBox StaticPatrolFactionCB;
+        private Day2eEditor.DarkNumericUpDown StaticPatrolDamageReceivedMultiplierNUD;
+        private Day2eEditor.DarkComboBox StaticPatrolLoadoutsCB;
+        private Day2eEditor.DarkNumericUpDown StaticPatrolSniperProneDistanceThresholdNUD;
         private Label darkLabel32;
         private Label darkLabel68;
-        private NumericUpDown StaticPatrolNumberOfAINUD;
+        private Day2eEditor.DarkNumericUpDown StaticPatrolNumberOfAINUD;
         private TextBox StaticPatrolNameTB;
         private Label darkLabel31;
         private Label darkLabel64;
         private Label darkLabel30;
-        private NumericUpDown StaticPatrolFormationLoosenessNUD;
-        private ComboBox StaticPatrolSpeedCB;
+        private Day2eEditor.DarkNumericUpDown StaticPatrolFormationLoosenessNUD;
+        private Day2eEditor.DarkComboBox StaticPatrolSpeedCB;
         private Label darkLabel29;
-        private ComboBox StaticPatrolUnderThreatSpeedCB;
+        private Day2eEditor.DarkComboBox StaticPatrolUnderThreatSpeedCB;
         private Label darkLabel28;
-        private CheckBox StaticPatrolCanBeLotedCB;
+        private Day2eEditor.DarkCheckBox StaticPatrolCanBeLotedCB;
         private Label darkLabel42;
-        private NumericUpDown StaticPatrolMinSpreadRadiusNUD;
+        private Day2eEditor.DarkNumericUpDown StaticPatrolMinSpreadRadiusNUD;
         private Label darkLabel13;
-        private NumericUpDown StaticPatrolRespawnTimeNUD;
+        private Day2eEditor.DarkNumericUpDown StaticPatrolRespawnTimeNUD;
         private Label darkLabel6;
-        private NumericUpDown StaticPatrolMaxSpreadRadiusNUD;
+        private Day2eEditor.DarkNumericUpDown StaticPatrolMaxSpreadRadiusNUD;
         private Label darkLabel26;
-        private NumericUpDown StaticPatrolDamageMultiplierNUD;
+        private Day2eEditor.DarkNumericUpDown StaticPatrolDamageMultiplierNUD;
         private Label darkLabel8;
-        private NumericUpDown StaticPatrolMaxDistRadiusNUD;
+        private Day2eEditor.DarkNumericUpDown StaticPatrolMaxDistRadiusNUD;
         private Label darkLabel54;
-        private NumericUpDown StaticPatrolDespawnRadiusNUD;
+        private Day2eEditor.DarkNumericUpDown StaticPatrolDespawnRadiusNUD;
         private Label darkLabel27;
         private Label darkLabel43;
-        private NumericUpDown StaticPatrolMinDistRadiusNUD;
+        private Day2eEditor.DarkNumericUpDown StaticPatrolMinDistRadiusNUD;
         private Label darkLabel12;
-        private NumericUpDown StaticPatrolAccuracyMaxNUD;
-        private NumericUpDown StaticPatrolChanceCB;
-        private NumericUpDown StaticPatrolThreatDistanceLimitNUD;
+        private Day2eEditor.DarkNumericUpDown StaticPatrolAccuracyMaxNUD;
+        private Day2eEditor.DarkNumericUpDown StaticPatrolChanceCB;
+        private Day2eEditor.DarkNumericUpDown StaticPatrolThreatDistanceLimitNUD;
         private Label darkLabel39;
         private Label darkLabel47;
-        private NumericUpDown StaticPatrolAccuracyMinNUD;
-        private ComboBox StaticPatrolFormationCB;
+        private Day2eEditor.DarkNumericUpDown StaticPatrolAccuracyMinNUD;
+        private Day2eEditor.DarkComboBox StaticPatrolFormationCB;
         private Label darkLabel55;
         private Label darkLabel48;
         private Label darkLabel53;
-        private ComboBox StaticPatrolWaypointInterpolationCB;
-        private NumericUpDown StaticPatrolDespawnTimeNUD;
-        private CheckBox StaticPatrolUseRandomWaypointAsStartPointCB;
+        private Day2eEditor.DarkComboBox StaticPatrolWaypointInterpolationCB;
+        private Day2eEditor.DarkNumericUpDown StaticPatrolDespawnTimeNUD;
+        private Day2eEditor.DarkCheckBox StaticPatrolUseRandomWaypointAsStartPointCB;
         private Label label1;
-        private NumericUpDown StaticPatrolHeadshotResistanceNUD;
-        private ComboBox StaticPatrolDefaultStanceCB;
+        private Day2eEditor.DarkNumericUpDown StaticPatrolHeadshotResistanceNUD;
+        private Day2eEditor.DarkComboBox StaticPatrolDefaultStanceCB;
         private Label label2;
         private Label label3;
-        private NumericUpDown StaticPatrolDefaultLookAngleNUD;
+        private Day2eEditor.DarkNumericUpDown StaticPatrolDefaultLookAngleNUD;
         private Label label4;
         private Label label5;
-        private ComboBox StaticPatrolBehaviorCB;
-        private CheckBox StaticPatrolEnableFlankingOutsideCombatCB;
-        private NumericUpDown StsticPatrolMaxFlankingDistanceNUD;
+        private Day2eEditor.DarkComboBox StaticPatrolBehaviorCB;
+        private Day2eEditor.DarkCheckBox StaticPatrolEnableFlankingOutsideCombatCB;
+        private Day2eEditor.DarkNumericUpDown StsticPatrolMaxFlankingDistanceNUD;
         private Label label7;
         private Label label6;
-        private CheckBox StaticPatrolDamageReceivedMultiplierGeneralCB;
-        private CheckBox StaticPatrolDamageMultiplierGeneralCB;
-        private CheckBox StaticPatrolEnableFlankingOutsideCombatGeneralCB;
+        private Day2eEditor.DarkCheckBox StaticPatrolDamageReceivedMultiplierGeneralCB;
+        private Day2eEditor.DarkCheckBox StaticPatrolDamageMultiplierGeneralCB;
+        private Day2eEditor.DarkCheckBox StaticPatrolEnableFlankingOutsideCombatGeneralCB;
         private Label label9;
         private Label label8;
-        private CheckBox StaticPatrolRespawnTimeNWonttRespawnCB;
-        private CheckBox StsticPatrolMaxFlankingDistanceGeneralCB;
-        private CheckBox StaticPatrolNoiseInvestigationDistanceLimitGeneralCB;
-        private CheckBox StaticPatrolThreatDistanceLimitGeneralCB;
-        private CheckBox StaticPatrolAccuracyMaxGenerralCB;
-        private CheckBox StaticPatrolAccuracyMinGeneralCB;
-        private CheckBox StaticPatrolFormationScaleGeneralCB;
-        private CheckBox StaticPatrolRespawnTimeGeneralCB;
-        private CheckBox StaticPatrolDespawnRadiusGeneralCB;
-        private CheckBox StaticPatrolDespawnTimeGeneralCB;
-        private CheckBox StaticPatrolMaxDistRadiusGeneralCB;
-        private CheckBox StaticPatrolMinDistRadiusGeneralCB;
+        private Day2eEditor.DarkCheckBox StaticPatrolRespawnTimeNWonttRespawnCB;
+        private Day2eEditor.DarkCheckBox StsticPatrolMaxFlankingDistanceGeneralCB;
+        private Day2eEditor.DarkCheckBox StaticPatrolNoiseInvestigationDistanceLimitGeneralCB;
+        private Day2eEditor.DarkCheckBox StaticPatrolThreatDistanceLimitGeneralCB;
+        private Day2eEditor.DarkCheckBox StaticPatrolAccuracyMaxGenerralCB;
+        private Day2eEditor.DarkCheckBox StaticPatrolAccuracyMinGeneralCB;
+        private Day2eEditor.DarkCheckBox StaticPatrolFormationScaleGeneralCB;
+        private Day2eEditor.DarkCheckBox StaticPatrolRespawnTimeGeneralCB;
+        private Day2eEditor.DarkCheckBox StaticPatrolDespawnRadiusGeneralCB;
+        private Day2eEditor.DarkCheckBox StaticPatrolDespawnTimeGeneralCB;
+        private Day2eEditor.DarkCheckBox StaticPatrolMaxDistRadiusGeneralCB;
+        private Day2eEditor.DarkCheckBox StaticPatrolMinDistRadiusGeneralCB;
         private Label label10;
-        private NumericUpDown StaticPatrolNumberOfAIMaxNUD;
+        private Day2eEditor.DarkNumericUpDown StaticPatrolNumberOfAIMaxNUD;
         private Label label11;
-        private GroupBox groupBox2;
+        private Day2eEditor.DarkGroupBox groupBox2;
         private Label label12;
-        private CheckBox StaticPatrolCanSpawnInContaminatedAreaCB;
-        private CheckBox StaticPatrolShoryukenDamageMultiplierGeneralCB;
-        private NumericUpDown StaticPatrolShoryukenDamageMultiplierNID;
+        private Day2eEditor.DarkCheckBox StaticPatrolCanSpawnInContaminatedAreaCB;
+        private Day2eEditor.DarkCheckBox StaticPatrolShoryukenDamageMultiplierGeneralCB;
+        private Day2eEditor.DarkNumericUpDown StaticPatrolShoryukenDamageMultiplierNID;
         private Label label14;
-        private CheckBox staticPatrolShoryukenChanceGeneralCB;
-        private NumericUpDown StaticPatrolShoryukenChanceNUD;
+        private Day2eEditor.DarkCheckBox staticPatrolShoryukenChanceGeneralCB;
+        private Day2eEditor.DarkNumericUpDown StaticPatrolShoryukenChanceNUD;
         private Label label13;
     }
 }

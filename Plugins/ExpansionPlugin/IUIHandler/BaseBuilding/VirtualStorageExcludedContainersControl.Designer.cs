@@ -28,15 +28,14 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox79 = new GroupBox();
-            EnableVirtualStorageCB = new CheckBox();
+            groupBox79 = new Day2eEditor.DarkGroupBox();
+            EnableVirtualStorageCB = new Day2eEditor.DarkCheckBox();
             groupBox79.SuspendLayout();
             SuspendLayout();
             // 
             // groupBox79
             // 
             groupBox79.Controls.Add(EnableVirtualStorageCB);
-            groupBox79.ForeColor = SystemColors.Control;
             groupBox79.Location = new Point(0, 0);
             groupBox79.Margin = new Padding(4, 3, 4, 3);
             groupBox79.Name = "groupBox79";
@@ -49,7 +48,7 @@
             // EnableVirtualStorageCB
             // 
             EnableVirtualStorageCB.AutoSize = true;
-            EnableVirtualStorageCB.ForeColor = SystemColors.Control;
+            EnableVirtualStorageCB.ForeColor = Color.FromArgb(230, 230, 230);
             EnableVirtualStorageCB.Location = new Point(19, 22);
             EnableVirtualStorageCB.Margin = new Padding(4, 3, 4, 3);
             EnableVirtualStorageCB.Name = "EnableVirtualStorageCB";
@@ -57,16 +56,15 @@
             EnableVirtualStorageCB.TabIndex = 0;
             EnableVirtualStorageCB.Text = "Enable Virtual Storage";
             EnableVirtualStorageCB.TextAlign = ContentAlignment.MiddleRight;
-            EnableVirtualStorageCB.UseVisualStyleBackColor = true;
             EnableVirtualStorageCB.CheckedChanged += EnableVirtualStorageCB_CheckedChanged;
             // 
             // VirtualStorageExcludedContainersControl
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox79);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "VirtualStorageExcludedContainersControl";
             Size = new Size(248, 57);
             groupBox79.ResumeLayout(false);
@@ -76,7 +74,7 @@
 
         #endregion
 
-        private GroupBox groupBox79;
-        private CheckBox EnableVirtualStorageCB;
+        private Day2eEditor.DarkGroupBox groupBox79;
+        private Day2eEditor.DarkCheckBox EnableVirtualStorageCB;
     }
 }

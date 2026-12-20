@@ -28,9 +28,9 @@
         /// </summary>
         private void InitializeComponent()
         {
-            ObjectivesTresureHuntGB = new GroupBox();
+            ObjectivesTresureHuntGB = new Day2eEditor.DarkGroupBox();
             darkLabel136 = new Label();
-            ExecutionAmountNUD = new NumericUpDown();
+            ExecutionAmountNUD = new Day2eEditor.DarkNumericUpDown();
             ObjectivesTresureHuntGB.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)ExecutionAmountNUD).BeginInit();
             SuspendLayout();
@@ -39,7 +39,6 @@
             // 
             ObjectivesTresureHuntGB.Controls.Add(darkLabel136);
             ObjectivesTresureHuntGB.Controls.Add(ExecutionAmountNUD);
-            ObjectivesTresureHuntGB.ForeColor = SystemColors.Control;
             ObjectivesTresureHuntGB.Location = new Point(0, 0);
             ObjectivesTresureHuntGB.Margin = new Padding(4, 3, 4, 3);
             ObjectivesTresureHuntGB.Name = "ObjectivesTresureHuntGB";
@@ -52,7 +51,7 @@
             // darkLabel136
             // 
             darkLabel136.AutoSize = true;
-            darkLabel136.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel136.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel136.Location = new Point(16, 25);
             darkLabel136.Margin = new Padding(4, 0, 4, 0);
             darkLabel136.Name = "darkLabel136";
@@ -62,11 +61,12 @@
             // 
             // ExecutionAmountNUD
             // 
-            ExecutionAmountNUD.BackColor = Color.FromArgb(60, 63, 65);
-            ExecutionAmountNUD.ForeColor = SystemColors.Control;
+            ExecutionAmountNUD.BackColor = Color.FromArgb(56, 56, 56);
+            ExecutionAmountNUD.ForeColor = Color.FromArgb(230, 230, 230);
             ExecutionAmountNUD.Location = new Point(159, 23);
             ExecutionAmountNUD.Margin = new Padding(4, 3, 4, 3);
             ExecutionAmountNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
+            ExecutionAmountNUD.BorderStyle = BorderStyle.FixedSingle;
             ExecutionAmountNUD.Name = "ExecutionAmountNUD";
             ExecutionAmountNUD.Size = new Size(124, 23);
             ExecutionAmountNUD.TabIndex = 324;
@@ -77,9 +77,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(ObjectivesTresureHuntGB);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionQuestObjectiveCraftingConfigControl";
             Size = new Size(314, 69);
             ObjectivesTresureHuntGB.ResumeLayout(false);
@@ -90,8 +90,8 @@
 
         #endregion
 
-        private GroupBox ObjectivesTresureHuntGB;
+        private Day2eEditor.DarkGroupBox ObjectivesTresureHuntGB;
         private Label darkLabel136;
-        private NumericUpDown ExecutionAmountNUD;
+        private Day2eEditor.DarkNumericUpDown ExecutionAmountNUD;
     }
 }

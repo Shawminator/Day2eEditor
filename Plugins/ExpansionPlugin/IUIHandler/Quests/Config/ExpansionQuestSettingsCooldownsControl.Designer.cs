@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
             darkLabel2 = new Label();
             QuestCooldownTitleTB = new TextBox();
             darkLabel1 = new Label();
@@ -42,7 +42,6 @@
             groupBox1.Controls.Add(QuestCooldownTitleTB);
             groupBox1.Controls.Add(darkLabel1);
             groupBox1.Controls.Add(QuestCooldownTextTB);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
             groupBox1.Size = new Size(483, 130);
@@ -53,7 +52,7 @@
             // darkLabel2
             // 
             darkLabel2.AutoSize = true;
-            darkLabel2.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel2.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel2.Location = new Point(15, 25);
             darkLabel2.Margin = new Padding(4, 0, 4, 0);
             darkLabel2.Name = "darkLabel2";
@@ -63,10 +62,11 @@
             // 
             // QuestCooldownTitleTB
             // 
-            QuestCooldownTitleTB.BackColor = Color.FromArgb(60, 63, 65);
-            QuestCooldownTitleTB.ForeColor = SystemColors.Control;
+            QuestCooldownTitleTB.BackColor = Color.FromArgb(56, 56, 56);
+            QuestCooldownTitleTB.ForeColor = Color.FromArgb(230, 230, 230);
             QuestCooldownTitleTB.Location = new Point(183, 22);
             QuestCooldownTitleTB.Margin = new Padding(4, 3, 4, 3);
+            QuestCooldownTitleTB.BorderStyle = BorderStyle.FixedSingle;
             QuestCooldownTitleTB.Name = "QuestCooldownTitleTB";
             QuestCooldownTitleTB.Size = new Size(285, 23);
             QuestCooldownTitleTB.TabIndex = 183;
@@ -75,7 +75,7 @@
             // darkLabel1
             // 
             darkLabel1.AutoSize = true;
-            darkLabel1.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel1.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel1.Location = new Point(15, 55);
             darkLabel1.Margin = new Padding(4, 0, 4, 0);
             darkLabel1.Name = "darkLabel1";
@@ -85,11 +85,12 @@
             // 
             // QuestCooldownTextTB
             // 
-            QuestCooldownTextTB.BackColor = Color.FromArgb(60, 63, 65);
-            QuestCooldownTextTB.ForeColor = SystemColors.Control;
+            QuestCooldownTextTB.BackColor = Color.FromArgb(56, 56, 56);
+            QuestCooldownTextTB.ForeColor = Color.FromArgb(230, 230, 230);
             QuestCooldownTextTB.Location = new Point(183, 52);
             QuestCooldownTextTB.Margin = new Padding(4, 3, 4, 3);
             QuestCooldownTextTB.Multiline = true;
+            QuestCooldownTextTB.BorderStyle = BorderStyle.FixedSingle;
             QuestCooldownTextTB.Name = "QuestCooldownTextTB";
             QuestCooldownTextTB.ScrollBars = ScrollBars.Vertical;
             QuestCooldownTextTB.Size = new Size(285, 65);
@@ -100,9 +101,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionQuestSettingsCooldownsControl";
             Size = new Size(483, 130);
             groupBox1.ResumeLayout(false);
@@ -112,7 +113,7 @@
 
         #endregion
 
-        private GroupBox groupBox1;
+        private Day2eEditor.DarkGroupBox groupBox1;
         private Label darkLabel2;
         private TextBox QuestCooldownTitleTB;
         private Label darkLabel1;

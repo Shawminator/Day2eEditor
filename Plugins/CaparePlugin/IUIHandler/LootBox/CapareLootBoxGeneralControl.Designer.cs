@@ -28,11 +28,11 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
             LootBoxLifetimeL = new Label();
-            LootBoxLifetimeNUD = new NumericUpDown();
+            LootBoxLifetimeNUD = new Day2eEditor.DarkNumericUpDown();
             StaticLootBoxEnabledL = new Label();
-            StaticLootBoxEnabledCB = new CheckBox();
+            StaticLootBoxEnabledCB = new Day2eEditor.DarkCheckBox();
             groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)LootBoxLifetimeNUD).BeginInit();
             SuspendLayout();
@@ -43,7 +43,6 @@
             groupBox1.Controls.Add(LootBoxLifetimeNUD);
             groupBox1.Controls.Add(StaticLootBoxEnabledL);
             groupBox1.Controls.Add(StaticLootBoxEnabledCB);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
@@ -56,7 +55,7 @@
             // LootBoxLifetimeL
             //
             LootBoxLifetimeL.AutoSize = true;
-            LootBoxLifetimeL.ForeColor = Color.FromArgb(220, 220, 220);
+            LootBoxLifetimeL.ForeColor = Color.FromArgb(230, 230, 230);
             LootBoxLifetimeL.Location = new Point(11, 25);
             LootBoxLifetimeL.Margin = new Padding(4, 0, 4, 0);
             LootBoxLifetimeL.Name = "LootBoxLifetimeL";
@@ -66,12 +65,13 @@
             //
             // LootBoxLifetimeNUD
             //
-            LootBoxLifetimeNUD.BackColor = Color.FromArgb(60, 63, 65);
-            LootBoxLifetimeNUD.ForeColor = SystemColors.Control;
+            LootBoxLifetimeNUD.BackColor = Color.FromArgb(56, 56, 56);
+            LootBoxLifetimeNUD.ForeColor = Color.FromArgb(230, 230, 230);
             LootBoxLifetimeNUD.Location = new Point(190, 22);
             LootBoxLifetimeNUD.Margin = new Padding(4, 3, 4, 3);
             LootBoxLifetimeNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             LootBoxLifetimeNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
+            LootBoxLifetimeNUD.BorderStyle = BorderStyle.FixedSingle;
             LootBoxLifetimeNUD.Name = "LootBoxLifetimeNUD";
             LootBoxLifetimeNUD.Size = new Size(230, 23);
             LootBoxLifetimeNUD.TabIndex = 1;
@@ -81,7 +81,7 @@
             // StaticLootBoxEnabledL
             //
             StaticLootBoxEnabledL.AutoSize = true;
-            StaticLootBoxEnabledL.ForeColor = Color.FromArgb(220, 220, 220);
+            StaticLootBoxEnabledL.ForeColor = Color.FromArgb(230, 230, 230);
             StaticLootBoxEnabledL.Location = new Point(11, 54);
             StaticLootBoxEnabledL.Margin = new Padding(4, 0, 4, 0);
             StaticLootBoxEnabledL.Name = "StaticLootBoxEnabledL";
@@ -97,16 +97,15 @@
             StaticLootBoxEnabledCB.Name = "StaticLootBoxEnabledCB";
             StaticLootBoxEnabledCB.Size = new Size(15, 14);
             StaticLootBoxEnabledCB.TabIndex = 3;
-            StaticLootBoxEnabledCB.UseVisualStyleBackColor = true;
             StaticLootBoxEnabledCB.CheckedChanged += StaticLootBoxEnabledCB_CheckedChanged;
             //
             // CapareLootBoxGeneralControl
             //
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "CapareLootBoxGeneralControl";
             Size = new Size(435, 92);
             groupBox1.ResumeLayout(false);
@@ -117,10 +116,10 @@
 
         #endregion
 
-        private GroupBox groupBox1;
+        private Day2eEditor.DarkGroupBox groupBox1;
         private Label LootBoxLifetimeL;
-        private NumericUpDown LootBoxLifetimeNUD;
+        private Day2eEditor.DarkNumericUpDown LootBoxLifetimeNUD;
         private Label StaticLootBoxEnabledL;
-        private CheckBox StaticLootBoxEnabledCB;
+        private Day2eEditor.DarkCheckBox StaticLootBoxEnabledCB;
     }
 }

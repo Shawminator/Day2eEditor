@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            nameLBCGB = new GroupBox();
+            nameLBCGB = new Day2eEditor.DarkGroupBox();
             NameLBCTB = new TextBox();
             darkLabel199 = new Label();
             nameLBCGB.SuspendLayout();
@@ -38,7 +38,6 @@
             // 
             nameLBCGB.Controls.Add(NameLBCTB);
             nameLBCGB.Controls.Add(darkLabel199);
-            nameLBCGB.ForeColor = SystemColors.Control;
             nameLBCGB.Location = new Point(0, 0);
             nameLBCGB.Margin = new Padding(4, 3, 4, 3);
             nameLBCGB.Name = "nameLBCGB";
@@ -50,10 +49,11 @@
             // 
             // NameLBCTB
             // 
-            NameLBCTB.BackColor = Color.FromArgb(60, 63, 65);
-            NameLBCTB.ForeColor = SystemColors.Control;
+            NameLBCTB.BackColor = Color.FromArgb(56, 56, 56);
+            NameLBCTB.ForeColor = Color.FromArgb(230, 230, 230);
             NameLBCTB.Location = new Point(72, 32);
             NameLBCTB.Margin = new Padding(4, 3, 4, 3);
+            NameLBCTB.BorderStyle = BorderStyle.FixedSingle;
             NameLBCTB.Name = "NameLBCTB";
             NameLBCTB.Size = new Size(382, 23);
             NameLBCTB.TabIndex = 204;
@@ -62,7 +62,7 @@
             // darkLabel199
             // 
             darkLabel199.AutoSize = true;
-            darkLabel199.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel199.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel199.Location = new Point(15, 36);
             darkLabel199.Margin = new Padding(4, 0, 4, 0);
             darkLabel199.Name = "darkLabel199";
@@ -74,9 +74,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(nameLBCGB);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "AIPatrolLoadbalancingcategorieControl";
             Size = new Size(470, 76);
             nameLBCGB.ResumeLayout(false);
@@ -86,7 +86,7 @@
 
         #endregion
 
-        private GroupBox nameLBCGB;
+        private Day2eEditor.DarkGroupBox nameLBCGB;
         private TextBox NameLBCTB;
         private Label darkLabel199;
     }

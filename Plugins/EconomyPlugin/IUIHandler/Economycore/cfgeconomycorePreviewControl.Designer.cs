@@ -35,6 +35,9 @@
             // 
             xmlPreview.Dock = DockStyle.Fill;
             xmlPreview.Location = new Point(0, 0);
+            xmlPreview.BackColor = Color.FromArgb(56, 56, 56);
+            xmlPreview.ForeColor = Color.FromArgb(230, 230, 230);
+            xmlPreview.BorderStyle = BorderStyle.None;
             xmlPreview.Name = "xmlPreview";
             xmlPreview.ReadOnly = true;
             xmlPreview.Size = new Size(647, 287);
@@ -45,9 +48,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(xmlPreview);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "cfgeconomycorePreviewControl";
             Size = new Size(647, 287);
             ResumeLayout(false);

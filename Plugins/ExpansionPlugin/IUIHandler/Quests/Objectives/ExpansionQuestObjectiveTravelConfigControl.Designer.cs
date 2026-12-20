@@ -28,14 +28,14 @@
         /// </summary>
         private void InitializeComponent()
         {
-            ObjectivesTravelGB = new GroupBox();
-            checkBox9 = new CheckBox();
-            checkBox8 = new CheckBox();
+            ObjectivesTravelGB = new Day2eEditor.DarkGroupBox();
+            checkBox9 = new Day2eEditor.DarkCheckBox();
+            checkBox8 = new Day2eEditor.DarkCheckBox();
             ObjectivesTravelMarkerNameTB = new TextBox();
             darkLabel131 = new Label();
-            ObjectivesTravelShowDistanceCB = new CheckBox();
+            ObjectivesTravelShowDistanceCB = new Day2eEditor.DarkCheckBox();
             darkLabel130 = new Label();
-            ObjectivesTravelMaxDistanceNUD = new NumericUpDown();
+            ObjectivesTravelMaxDistanceNUD = new Day2eEditor.DarkNumericUpDown();
             label1 = new Label();
             label2 = new Label();
             label3 = new Label();
@@ -55,7 +55,6 @@
             ObjectivesTravelGB.Controls.Add(ObjectivesTravelShowDistanceCB);
             ObjectivesTravelGB.Controls.Add(darkLabel130);
             ObjectivesTravelGB.Controls.Add(ObjectivesTravelMaxDistanceNUD);
-            ObjectivesTravelGB.ForeColor = SystemColors.Control;
             ObjectivesTravelGB.Location = new Point(0, 0);
             ObjectivesTravelGB.Margin = new Padding(4, 3, 4, 3);
             ObjectivesTravelGB.Name = "ObjectivesTravelGB";
@@ -68,33 +67,32 @@
             // checkBox9
             // 
             checkBox9.AutoSize = true;
-            checkBox9.ForeColor = SystemColors.Control;
+            checkBox9.ForeColor = Color.FromArgb(230, 230, 230);
             checkBox9.Location = new Point(121, 146);
             checkBox9.Margin = new Padding(4, 3, 4, 3);
             checkBox9.Name = "checkBox9";
             checkBox9.Size = new Size(15, 14);
             checkBox9.TabIndex = 347;
-            checkBox9.UseVisualStyleBackColor = true;
             checkBox9.CheckedChanged += checkBox9_CheckedChanged;
             // 
             // checkBox8
             // 
             checkBox8.AutoSize = true;
-            checkBox8.ForeColor = SystemColors.Control;
+            checkBox8.ForeColor = Color.FromArgb(230, 230, 230);
             checkBox8.Location = new Point(121, 116);
             checkBox8.Margin = new Padding(4, 3, 4, 3);
             checkBox8.Name = "checkBox8";
             checkBox8.Size = new Size(15, 14);
             checkBox8.TabIndex = 346;
-            checkBox8.UseVisualStyleBackColor = true;
             checkBox8.CheckedChanged += checkBox8_CheckedChanged;
             // 
             // ObjectivesTravelMarkerNameTB
             // 
-            ObjectivesTravelMarkerNameTB.BackColor = Color.FromArgb(60, 63, 65);
-            ObjectivesTravelMarkerNameTB.ForeColor = SystemColors.Control;
+            ObjectivesTravelMarkerNameTB.BackColor = Color.FromArgb(56, 56, 56);
+            ObjectivesTravelMarkerNameTB.ForeColor = Color.FromArgb(230, 230, 230);
             ObjectivesTravelMarkerNameTB.Location = new Point(121, 52);
             ObjectivesTravelMarkerNameTB.Margin = new Padding(4, 3, 4, 3);
+            ObjectivesTravelMarkerNameTB.BorderStyle = BorderStyle.FixedSingle;
             ObjectivesTravelMarkerNameTB.Name = "ObjectivesTravelMarkerNameTB";
             ObjectivesTravelMarkerNameTB.Size = new Size(257, 23);
             ObjectivesTravelMarkerNameTB.TabIndex = 345;
@@ -103,7 +101,7 @@
             // darkLabel131
             // 
             darkLabel131.AutoSize = true;
-            darkLabel131.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel131.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel131.Location = new Point(15, 55);
             darkLabel131.Margin = new Padding(4, 0, 4, 0);
             darkLabel131.Name = "darkLabel131";
@@ -114,19 +112,18 @@
             // ObjectivesTravelShowDistanceCB
             // 
             ObjectivesTravelShowDistanceCB.AutoSize = true;
-            ObjectivesTravelShowDistanceCB.ForeColor = SystemColors.Control;
+            ObjectivesTravelShowDistanceCB.ForeColor = Color.FromArgb(230, 230, 230);
             ObjectivesTravelShowDistanceCB.Location = new Point(121, 86);
             ObjectivesTravelShowDistanceCB.Margin = new Padding(4, 3, 4, 3);
             ObjectivesTravelShowDistanceCB.Name = "ObjectivesTravelShowDistanceCB";
             ObjectivesTravelShowDistanceCB.Size = new Size(15, 14);
             ObjectivesTravelShowDistanceCB.TabIndex = 343;
-            ObjectivesTravelShowDistanceCB.UseVisualStyleBackColor = true;
             ObjectivesTravelShowDistanceCB.CheckedChanged += ObjectivesTravelShowDistanceCB_CheckedChanged;
             // 
             // darkLabel130
             // 
             darkLabel130.AutoSize = true;
-            darkLabel130.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel130.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel130.Location = new Point(15, 25);
             darkLabel130.Margin = new Padding(4, 0, 4, 0);
             darkLabel130.Name = "darkLabel130";
@@ -136,14 +133,15 @@
             // 
             // ObjectivesTravelMaxDistanceNUD
             // 
-            ObjectivesTravelMaxDistanceNUD.BackColor = Color.FromArgb(60, 63, 65);
+            ObjectivesTravelMaxDistanceNUD.BackColor = Color.FromArgb(56, 56, 56);
             ObjectivesTravelMaxDistanceNUD.DecimalPlaces = 2;
-            ObjectivesTravelMaxDistanceNUD.ForeColor = SystemColors.Control;
+            ObjectivesTravelMaxDistanceNUD.ForeColor = Color.FromArgb(230, 230, 230);
             ObjectivesTravelMaxDistanceNUD.Increment = new decimal(new int[] { 5, 0, 0, 131072 });
             ObjectivesTravelMaxDistanceNUD.Location = new Point(121, 23);
             ObjectivesTravelMaxDistanceNUD.Margin = new Padding(4, 3, 4, 3);
             ObjectivesTravelMaxDistanceNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             ObjectivesTravelMaxDistanceNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
+            ObjectivesTravelMaxDistanceNUD.BorderStyle = BorderStyle.FixedSingle;
             ObjectivesTravelMaxDistanceNUD.Name = "ObjectivesTravelMaxDistanceNUD";
             ObjectivesTravelMaxDistanceNUD.Size = new Size(124, 23);
             ObjectivesTravelMaxDistanceNUD.TabIndex = 341;
@@ -153,7 +151,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.ForeColor = Color.FromArgb(220, 220, 220);
+            label1.ForeColor = Color.FromArgb(230, 230, 230);
             label1.Location = new Point(15, 145);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
@@ -164,7 +162,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.ForeColor = Color.FromArgb(220, 220, 220);
+            label2.ForeColor = Color.FromArgb(230, 230, 230);
             label2.Location = new Point(15, 115);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
@@ -175,7 +173,7 @@
             // label3
             // 
             label3.AutoSize = true;
-            label3.ForeColor = Color.FromArgb(220, 220, 220);
+            label3.ForeColor = Color.FromArgb(230, 230, 230);
             label3.Location = new Point(15, 85);
             label3.Margin = new Padding(4, 0, 4, 0);
             label3.Name = "label3";
@@ -187,9 +185,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(ObjectivesTravelGB);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionQuestObjectiveTravelConfigControl";
             Size = new Size(418, 177);
             ObjectivesTravelGB.ResumeLayout(false);
@@ -200,16 +198,16 @@
 
         #endregion
 
-        private GroupBox ObjectivesTravelGB;
+        private Day2eEditor.DarkGroupBox ObjectivesTravelGB;
         private Label label3;
         private Label label2;
         private Label label1;
-        private CheckBox checkBox9;
-        private CheckBox checkBox8;
+        private Day2eEditor.DarkCheckBox checkBox9;
+        private Day2eEditor.DarkCheckBox checkBox8;
         private TextBox ObjectivesTravelMarkerNameTB;
         private Label darkLabel131;
-        private CheckBox ObjectivesTravelShowDistanceCB;
+        private Day2eEditor.DarkCheckBox ObjectivesTravelShowDistanceCB;
         private Label darkLabel130;
-        private NumericUpDown ObjectivesTravelMaxDistanceNUD;
+        private Day2eEditor.DarkNumericUpDown ObjectivesTravelMaxDistanceNUD;
     }
 }

@@ -28,17 +28,17 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
             darkLabel59 = new Label();
-            QuestRewardChanceNUD = new NumericUpDown();
+            QuestRewardChanceNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel153 = new Label();
-            QuestRewardsQuestIDNUD = new NumericUpDown();
+            QuestRewardsQuestIDNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel152 = new Label();
-            QuestRewardsDamagePercentNUD = new NumericUpDown();
+            QuestRewardsDamagePercentNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel137 = new Label();
-            QuestRewardsHealthPercentNUD = new NumericUpDown();
+            QuestRewardsHealthPercentNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel68 = new Label();
-            QuestRewardsAmountNUD = new NumericUpDown();
+            QuestRewardsAmountNUD = new Day2eEditor.DarkNumericUpDown();
             darkButton56 = new Button();
             darkLabel32 = new Label();
             QuestItemClassnameTB = new TextBox();
@@ -65,7 +65,6 @@
             groupBox1.Controls.Add(darkButton56);
             groupBox1.Controls.Add(darkLabel32);
             groupBox1.Controls.Add(QuestItemClassnameTB);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
             groupBox1.Size = new Size(424, 208);
@@ -76,7 +75,7 @@
             // darkLabel59
             // 
             darkLabel59.AutoSize = true;
-            darkLabel59.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel59.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel59.Location = new Point(15, 175);
             darkLabel59.Margin = new Padding(4, 0, 4, 0);
             darkLabel59.Name = "darkLabel59";
@@ -86,13 +85,14 @@
             // 
             // QuestRewardChanceNUD
             // 
-            QuestRewardChanceNUD.BackColor = Color.FromArgb(60, 63, 65);
+            QuestRewardChanceNUD.BackColor = Color.FromArgb(56, 56, 56);
             QuestRewardChanceNUD.DecimalPlaces = 2;
-            QuestRewardChanceNUD.ForeColor = SystemColors.Control;
+            QuestRewardChanceNUD.ForeColor = Color.FromArgb(230, 230, 230);
             QuestRewardChanceNUD.Increment = new decimal(new int[] { 1, 0, 0, 65536 });
             QuestRewardChanceNUD.Location = new Point(129, 173);
             QuestRewardChanceNUD.Margin = new Padding(4, 3, 4, 3);
             QuestRewardChanceNUD.Maximum = new decimal(new int[] { 1, 0, 0, 0 });
+            QuestRewardChanceNUD.BorderStyle = BorderStyle.FixedSingle;
             QuestRewardChanceNUD.Name = "QuestRewardChanceNUD";
             QuestRewardChanceNUD.Size = new Size(140, 23);
             QuestRewardChanceNUD.TabIndex = 108;
@@ -102,7 +102,7 @@
             // darkLabel153
             // 
             darkLabel153.AutoSize = true;
-            darkLabel153.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel153.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel153.Location = new Point(15, 145);
             darkLabel153.Margin = new Padding(4, 0, 4, 0);
             darkLabel153.Name = "darkLabel153";
@@ -112,12 +112,13 @@
             // 
             // QuestRewardsQuestIDNUD
             // 
-            QuestRewardsQuestIDNUD.BackColor = Color.FromArgb(60, 63, 65);
-            QuestRewardsQuestIDNUD.ForeColor = SystemColors.Control;
+            QuestRewardsQuestIDNUD.BackColor = Color.FromArgb(56, 56, 56);
+            QuestRewardsQuestIDNUD.ForeColor = Color.FromArgb(230, 230, 230);
             QuestRewardsQuestIDNUD.Location = new Point(129, 143);
             QuestRewardsQuestIDNUD.Margin = new Padding(4, 3, 4, 3);
             QuestRewardsQuestIDNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             QuestRewardsQuestIDNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
+            QuestRewardsQuestIDNUD.BorderStyle = BorderStyle.FixedSingle;
             QuestRewardsQuestIDNUD.Name = "QuestRewardsQuestIDNUD";
             QuestRewardsQuestIDNUD.Size = new Size(140, 23);
             QuestRewardsQuestIDNUD.TabIndex = 108;
@@ -127,7 +128,7 @@
             // darkLabel152
             // 
             darkLabel152.AutoSize = true;
-            darkLabel152.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel152.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel152.Location = new Point(15, 115);
             darkLabel152.Margin = new Padding(4, 0, 4, 0);
             darkLabel152.Name = "darkLabel152";
@@ -137,10 +138,11 @@
             // 
             // QuestRewardsDamagePercentNUD
             // 
-            QuestRewardsDamagePercentNUD.BackColor = Color.FromArgb(60, 63, 65);
-            QuestRewardsDamagePercentNUD.ForeColor = SystemColors.Control;
+            QuestRewardsDamagePercentNUD.BackColor = Color.FromArgb(56, 56, 56);
+            QuestRewardsDamagePercentNUD.ForeColor = Color.FromArgb(230, 230, 230);
             QuestRewardsDamagePercentNUD.Location = new Point(129, 113);
             QuestRewardsDamagePercentNUD.Margin = new Padding(4, 3, 4, 3);
+            QuestRewardsDamagePercentNUD.BorderStyle = BorderStyle.FixedSingle;
             QuestRewardsDamagePercentNUD.Name = "QuestRewardsDamagePercentNUD";
             QuestRewardsDamagePercentNUD.Size = new Size(140, 23);
             QuestRewardsDamagePercentNUD.TabIndex = 108;
@@ -150,7 +152,7 @@
             // darkLabel137
             // 
             darkLabel137.AutoSize = true;
-            darkLabel137.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel137.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel137.Location = new Point(15, 85);
             darkLabel137.Margin = new Padding(4, 0, 4, 0);
             darkLabel137.Name = "darkLabel137";
@@ -160,10 +162,11 @@
             // 
             // QuestRewardsHealthPercentNUD
             // 
-            QuestRewardsHealthPercentNUD.BackColor = Color.FromArgb(60, 63, 65);
-            QuestRewardsHealthPercentNUD.ForeColor = SystemColors.Control;
+            QuestRewardsHealthPercentNUD.BackColor = Color.FromArgb(56, 56, 56);
+            QuestRewardsHealthPercentNUD.ForeColor = Color.FromArgb(230, 230, 230);
             QuestRewardsHealthPercentNUD.Location = new Point(129, 83);
             QuestRewardsHealthPercentNUD.Margin = new Padding(4, 3, 4, 3);
+            QuestRewardsHealthPercentNUD.BorderStyle = BorderStyle.FixedSingle;
             QuestRewardsHealthPercentNUD.Name = "QuestRewardsHealthPercentNUD";
             QuestRewardsHealthPercentNUD.Size = new Size(140, 23);
             QuestRewardsHealthPercentNUD.TabIndex = 108;
@@ -173,7 +176,7 @@
             // darkLabel68
             // 
             darkLabel68.AutoSize = true;
-            darkLabel68.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel68.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel68.Location = new Point(15, 55);
             darkLabel68.Margin = new Padding(4, 0, 4, 0);
             darkLabel68.Name = "darkLabel68";
@@ -183,11 +186,12 @@
             // 
             // QuestRewardsAmountNUD
             // 
-            QuestRewardsAmountNUD.BackColor = Color.FromArgb(60, 63, 65);
-            QuestRewardsAmountNUD.ForeColor = SystemColors.Control;
+            QuestRewardsAmountNUD.BackColor = Color.FromArgb(56, 56, 56);
+            QuestRewardsAmountNUD.ForeColor = Color.FromArgb(230, 230, 230);
             QuestRewardsAmountNUD.Location = new Point(129, 53);
             QuestRewardsAmountNUD.Margin = new Padding(4, 3, 4, 3);
             QuestRewardsAmountNUD.Maximum = new decimal(new int[] { 1000000000, 0, 0, 0 });
+            QuestRewardsAmountNUD.BorderStyle = BorderStyle.FixedSingle;
             QuestRewardsAmountNUD.Name = "QuestRewardsAmountNUD";
             QuestRewardsAmountNUD.Size = new Size(140, 23);
             QuestRewardsAmountNUD.TabIndex = 108;
@@ -199,6 +203,11 @@
             darkButton56.FlatStyle = FlatStyle.Flat;
             darkButton56.Font = new Font("Microsoft Sans Serif", 10F, FontStyle.Regular, GraphicsUnit.Point, 0);
             darkButton56.Location = new Point(392, 18);
+            darkButton56.BackColor = Color.FromArgb(56, 56, 56);
+            darkButton56.FlatAppearance.BorderSize = 0;
+            darkButton56.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            darkButton56.ForeColor = Color.FromArgb(230, 230, 230);
+            darkButton56.UseVisualStyleBackColor = false;
             darkButton56.Name = "darkButton56";
             darkButton56.Size = new Size(23, 23);
             darkButton56.TabIndex = 334;
@@ -208,7 +217,7 @@
             // darkLabel32
             // 
             darkLabel32.AutoSize = true;
-            darkLabel32.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel32.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel32.Location = new Point(15, 25);
             darkLabel32.Margin = new Padding(4, 0, 4, 0);
             darkLabel32.Name = "darkLabel32";
@@ -218,10 +227,11 @@
             // 
             // QuestItemClassnameTB
             // 
-            QuestItemClassnameTB.BackColor = Color.FromArgb(60, 63, 65);
-            QuestItemClassnameTB.ForeColor = SystemColors.Control;
+            QuestItemClassnameTB.BackColor = Color.FromArgb(56, 56, 56);
+            QuestItemClassnameTB.ForeColor = Color.FromArgb(230, 230, 230);
             QuestItemClassnameTB.Location = new Point(129, 18);
             QuestItemClassnameTB.Margin = new Padding(4, 3, 4, 3);
+            QuestItemClassnameTB.BorderStyle = BorderStyle.FixedSingle;
             QuestItemClassnameTB.Name = "QuestItemClassnameTB";
             QuestItemClassnameTB.Size = new Size(256, 23);
             QuestItemClassnameTB.TabIndex = 332;
@@ -231,9 +241,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionQuestRewardConfigControl";
             Size = new Size(424, 208);
             groupBox1.ResumeLayout(false);
@@ -248,17 +258,17 @@
 
         #endregion
 
-        private GroupBox groupBox1;
+        private Day2eEditor.DarkGroupBox groupBox1;
         private Label darkLabel59;
-        private NumericUpDown QuestRewardChanceNUD;
+        private Day2eEditor.DarkNumericUpDown QuestRewardChanceNUD;
         private Label darkLabel153;
-        private NumericUpDown QuestRewardsQuestIDNUD;
+        private Day2eEditor.DarkNumericUpDown QuestRewardsQuestIDNUD;
         private Label darkLabel152;
-        private NumericUpDown QuestRewardsDamagePercentNUD;
+        private Day2eEditor.DarkNumericUpDown QuestRewardsDamagePercentNUD;
         private Label darkLabel137;
-        private NumericUpDown QuestRewardsHealthPercentNUD;
+        private Day2eEditor.DarkNumericUpDown QuestRewardsHealthPercentNUD;
         private Label darkLabel68;
-        private NumericUpDown QuestRewardsAmountNUD;
+        private Day2eEditor.DarkNumericUpDown QuestRewardsAmountNUD;
         private Button darkButton56;
         private Label darkLabel32;
         private TextBox QuestItemClassnameTB;

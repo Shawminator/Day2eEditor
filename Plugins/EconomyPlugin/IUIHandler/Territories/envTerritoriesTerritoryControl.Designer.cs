@@ -28,13 +28,13 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
             label3 = new Label();
             TypeTB = new TextBox();
             label2 = new Label();
             nameTB = new TextBox();
             label1 = new Label();
-            BehaviorCB = new ComboBox();
+            BehaviorCB = new Day2eEditor.DarkComboBox();
             groupBox1.SuspendLayout();
             SuspendLayout();
             // 
@@ -46,7 +46,6 @@
             groupBox1.Controls.Add(label2);
             groupBox1.Controls.Add(nameTB);
             groupBox1.Controls.Add(label1);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
             groupBox1.Size = new Size(571, 131);
@@ -65,9 +64,10 @@
             // 
             // TypeTB
             // 
-            TypeTB.BackColor = Color.FromArgb(60, 63, 65);
-            TypeTB.ForeColor = SystemColors.Control;
+            TypeTB.BackColor = Color.FromArgb(56, 56, 56);
+            TypeTB.ForeColor = Color.FromArgb(230, 230, 230);
             TypeTB.Location = new Point(96, 60);
+            TypeTB.BorderStyle = BorderStyle.FixedSingle;
             TypeTB.Name = "TypeTB";
             TypeTB.Size = new Size(453, 23);
             TypeTB.TabIndex = 3;
@@ -84,9 +84,10 @@
             // 
             // nameTB
             // 
-            nameTB.BackColor = Color.FromArgb(60, 63, 65);
-            nameTB.ForeColor = SystemColors.Control;
+            nameTB.BackColor = Color.FromArgb(56, 56, 56);
+            nameTB.ForeColor = Color.FromArgb(230, 230, 230);
             nameTB.Location = new Point(96, 31);
+            nameTB.BorderStyle = BorderStyle.FixedSingle;
             nameTB.Name = "nameTB";
             nameTB.Size = new Size(453, 23);
             nameTB.TabIndex = 1;
@@ -103,8 +104,8 @@
             // 
             // BehaviorCB
             // 
-            BehaviorCB.BackColor = Color.FromArgb(60, 63, 65);
-            BehaviorCB.ForeColor = SystemColors.Control;
+            BehaviorCB.BackColor = Color.FromArgb(56, 56, 56);
+            BehaviorCB.ForeColor = Color.FromArgb(230, 230, 230);
             BehaviorCB.FormattingEnabled = true;
             BehaviorCB.Items.AddRange(new object[] { "DZDeerGroupBeh", "DZdomesticGroupBeh", "DZSheepGroupBeh", "DZWolfGroupBeh", "BlissBearGroupBeh", "DZAmbientLifeGroupBeh", "DZdomesticGroupBeh" });
             BehaviorCB.Location = new Point(96, 89);
@@ -118,9 +119,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "envTerritoriesTerritoryControl";
             Size = new Size(580, 145);
             groupBox1.ResumeLayout(false);
@@ -130,12 +131,12 @@
 
         #endregion
 
-        private GroupBox groupBox1;
+        private Day2eEditor.DarkGroupBox groupBox1;
         private Label label3;
         private TextBox TypeTB;
         private Label label2;
         private TextBox nameTB;
         private Label label1;
-        private ComboBox BehaviorCB;
+        private Day2eEditor.DarkComboBox BehaviorCB;
     }
 }

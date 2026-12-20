@@ -28,11 +28,11 @@
         /// </summary>
         private void InitializeComponent()
         {
-            economyGB = new GroupBox();
-            economysaveCB = new CheckBox();
-            economyrespawnCB = new CheckBox();
-            economyloadCB = new CheckBox();
-            economyinitCB = new CheckBox();
+            economyGB = new Day2eEditor.DarkGroupBox();
+            economysaveCB = new Day2eEditor.DarkCheckBox();
+            economyrespawnCB = new Day2eEditor.DarkCheckBox();
+            economyloadCB = new Day2eEditor.DarkCheckBox();
+            economyinitCB = new Day2eEditor.DarkCheckBox();
             economyGB.SuspendLayout();
             SuspendLayout();
             // 
@@ -42,7 +42,6 @@
             economyGB.Controls.Add(economyrespawnCB);
             economyGB.Controls.Add(economyloadCB);
             economyGB.Controls.Add(economyinitCB);
-            economyGB.ForeColor = SystemColors.Control;
             economyGB.Location = new Point(0, 0);
             economyGB.Name = "economyGB";
             economyGB.Size = new Size(125, 128);
@@ -59,7 +58,6 @@
             economysaveCB.Size = new Size(49, 19);
             economysaveCB.TabIndex = 3;
             economysaveCB.Text = "save";
-            economysaveCB.UseVisualStyleBackColor = true;
             economysaveCB.CheckedChanged += economysaveCB_CheckedChanged;
             // 
             // economyrespawnCB
@@ -71,7 +69,6 @@
             economyrespawnCB.Size = new Size(70, 19);
             economyrespawnCB.TabIndex = 2;
             economyrespawnCB.Text = "respawn";
-            economyrespawnCB.UseVisualStyleBackColor = true;
             economyrespawnCB.CheckedChanged += economyrespawnCB_CheckedChanged;
             // 
             // economyloadCB
@@ -83,7 +80,6 @@
             economyloadCB.Size = new Size(49, 19);
             economyloadCB.TabIndex = 1;
             economyloadCB.Text = "load";
-            economyloadCB.UseVisualStyleBackColor = true;
             economyloadCB.CheckedChanged += economyloadCB_CheckedChanged;
             // 
             // economyinitCB
@@ -95,16 +91,15 @@
             economyinitCB.Size = new Size(43, 19);
             economyinitCB.TabIndex = 0;
             economyinitCB.Text = "init";
-            economyinitCB.UseVisualStyleBackColor = true;
             economyinitCB.CheckedChanged += economyinitCB_CheckedChanged;
             // 
             // economyControl
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(economyGB);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "economyControl";
             Size = new Size(129, 131);
             economyGB.ResumeLayout(false);
@@ -114,10 +109,10 @@
 
         #endregion
 
-        private GroupBox economyGB;
-        private CheckBox economysaveCB;
-        private CheckBox economyrespawnCB;
-        private CheckBox economyloadCB;
-        private CheckBox economyinitCB;
+        private Day2eEditor.DarkGroupBox economyGB;
+        private Day2eEditor.DarkCheckBox economysaveCB;
+        private Day2eEditor.DarkCheckBox economyrespawnCB;
+        private Day2eEditor.DarkCheckBox economyloadCB;
+        private Day2eEditor.DarkCheckBox economyinitCB;
     }
 }

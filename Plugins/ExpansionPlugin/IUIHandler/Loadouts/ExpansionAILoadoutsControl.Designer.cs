@@ -28,21 +28,21 @@
         /// </summary>
         private void InitializeComponent()
         {
-            LoadOutGB = new GroupBox();
+            LoadOutGB = new Day2eEditor.DarkGroupBox();
             flowLayoutPanel1 = new FlowLayoutPanel();
-            groupBox7 = new GroupBox();
+            groupBox7 = new Day2eEditor.DarkGroupBox();
             textBox1 = new TextBox();
             darkButton11 = new Button();
             darkLabel40 = new Label();
             darkLabel43 = new Label();
-            numericUpDown1 = new NumericUpDown();
-            groupBox2 = new GroupBox();
-            numericUpDown2 = new NumericUpDown();
+            numericUpDown1 = new Day2eEditor.DarkNumericUpDown();
+            groupBox2 = new Day2eEditor.DarkGroupBox();
+            numericUpDown2 = new Day2eEditor.DarkNumericUpDown();
             darkLabel41 = new Label();
             darkLabel42 = new Label();
-            numericUpDown3 = new NumericUpDown();
-            HealthGB = new GroupBox();
-            PrefabGB = new GroupBox();
+            numericUpDown3 = new Day2eEditor.DarkNumericUpDown();
+            HealthGB = new Day2eEditor.DarkGroupBox();
+            PrefabGB = new Day2eEditor.DarkGroupBox();
             darkLabel47 = new Label();
             IncludeTB = new TextBox();
             darkLabel48 = new Label();
@@ -50,13 +50,13 @@
             ConstructionPartTB = new TextBox();
             AddConstructionPartBT = new Button();
             RemoveConstructionPartBT = new Button();
-            groupBox1 = new GroupBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
             darkLabel45 = new Label();
             textBox2 = new TextBox();
             darkLabel46 = new Label();
             darkLabel44 = new Label();
-            numericUpDown5 = new NumericUpDown();
-            numericUpDown4 = new NumericUpDown();
+            numericUpDown5 = new Day2eEditor.DarkNumericUpDown();
+            numericUpDown4 = new Day2eEditor.DarkNumericUpDown();
             darkButton8 = new Button();
             darkButton9 = new Button();
             listBox1 = new ListBox();
@@ -77,7 +77,6 @@
             // LoadOutGB
             // 
             LoadOutGB.Controls.Add(flowLayoutPanel1);
-            LoadOutGB.ForeColor = SystemColors.Control;
             LoadOutGB.Location = new Point(0, 0);
             LoadOutGB.Margin = new Padding(4, 3, 4, 3);
             LoadOutGB.Name = "LoadOutGB";
@@ -107,7 +106,6 @@
             groupBox7.Controls.Add(darkLabel40);
             groupBox7.Controls.Add(darkLabel43);
             groupBox7.Controls.Add(numericUpDown1);
-            groupBox7.ForeColor = SystemColors.Control;
             groupBox7.Location = new Point(4, 3);
             groupBox7.Margin = new Padding(4, 3, 4, 3);
             groupBox7.Name = "groupBox7";
@@ -118,10 +116,11 @@
             // 
             // textBox1
             // 
-            textBox1.BackColor = Color.FromArgb(60, 63, 65);
-            textBox1.ForeColor = SystemColors.Control;
+            textBox1.BackColor = Color.FromArgb(56, 56, 56);
+            textBox1.ForeColor = Color.FromArgb(230, 230, 230);
             textBox1.Location = new Point(102, 22);
             textBox1.Margin = new Padding(4, 3, 4, 3);
+            textBox1.BorderStyle = BorderStyle.FixedSingle;
             textBox1.Name = "textBox1";
             textBox1.Size = new Size(167, 23);
             textBox1.TabIndex = 180;
@@ -133,6 +132,11 @@
             darkButton11.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             darkButton11.Location = new Point(276, 21);
             darkButton11.Margin = new Padding(4, 3, 4, 3);
+            darkButton11.BackColor = Color.FromArgb(56, 56, 56);
+            darkButton11.FlatAppearance.BorderSize = 0;
+            darkButton11.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            darkButton11.ForeColor = Color.FromArgb(230, 230, 230);
+            darkButton11.UseVisualStyleBackColor = false;
             darkButton11.Name = "darkButton11";
             darkButton11.Size = new Size(23, 23);
             darkButton11.TabIndex = 179;
@@ -142,7 +146,7 @@
             // darkLabel40
             // 
             darkLabel40.AutoSize = true;
-            darkLabel40.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel40.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel40.Location = new Point(15, 55);
             darkLabel40.Margin = new Padding(4, 0, 4, 0);
             darkLabel40.Name = "darkLabel40";
@@ -153,7 +157,7 @@
             // darkLabel43
             // 
             darkLabel43.AutoSize = true;
-            darkLabel43.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel43.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel43.Location = new Point(15, 27);
             darkLabel43.Margin = new Padding(4, 0, 4, 0);
             darkLabel43.Name = "darkLabel43";
@@ -163,13 +167,14 @@
             // 
             // numericUpDown1
             // 
-            numericUpDown1.BackColor = Color.FromArgb(60, 63, 65);
+            numericUpDown1.BackColor = Color.FromArgb(56, 56, 56);
             numericUpDown1.DecimalPlaces = 3;
-            numericUpDown1.ForeColor = SystemColors.Control;
+            numericUpDown1.ForeColor = Color.FromArgb(230, 230, 230);
             numericUpDown1.Increment = new decimal(new int[] { 1, 0, 0, 65536 });
             numericUpDown1.Location = new Point(102, 52);
             numericUpDown1.Margin = new Padding(4, 3, 4, 3);
             numericUpDown1.Maximum = new decimal(new int[] { 1, 0, 0, 0 });
+            numericUpDown1.BorderStyle = BorderStyle.FixedSingle;
             numericUpDown1.Name = "numericUpDown1";
             numericUpDown1.Size = new Size(122, 23);
             numericUpDown1.TabIndex = 186;
@@ -182,7 +187,6 @@
             groupBox2.Controls.Add(darkLabel41);
             groupBox2.Controls.Add(darkLabel42);
             groupBox2.Controls.Add(numericUpDown3);
-            groupBox2.ForeColor = SystemColors.Control;
             groupBox2.Location = new Point(4, 99);
             groupBox2.Margin = new Padding(4, 3, 4, 3);
             groupBox2.Name = "groupBox2";
@@ -194,14 +198,15 @@
             // 
             // numericUpDown2
             // 
-            numericUpDown2.BackColor = Color.FromArgb(60, 63, 65);
+            numericUpDown2.BackColor = Color.FromArgb(56, 56, 56);
             numericUpDown2.DecimalPlaces = 3;
-            numericUpDown2.ForeColor = SystemColors.Control;
+            numericUpDown2.ForeColor = Color.FromArgb(230, 230, 230);
             numericUpDown2.Increment = new decimal(new int[] { 1, 0, 0, 65536 });
             numericUpDown2.Location = new Point(102, 22);
             numericUpDown2.Margin = new Padding(4, 3, 4, 3);
             numericUpDown2.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             numericUpDown2.Minimum = new decimal(new int[] { 1000000, 0, 0, int.MinValue });
+            numericUpDown2.BorderStyle = BorderStyle.FixedSingle;
             numericUpDown2.Name = "numericUpDown2";
             numericUpDown2.Size = new Size(122, 23);
             numericUpDown2.TabIndex = 184;
@@ -211,7 +216,7 @@
             // darkLabel41
             // 
             darkLabel41.AutoSize = true;
-            darkLabel41.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel41.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel41.Location = new Point(15, 54);
             darkLabel41.Margin = new Padding(4, 0, 4, 0);
             darkLabel41.Name = "darkLabel41";
@@ -222,7 +227,7 @@
             // darkLabel42
             // 
             darkLabel42.AutoSize = true;
-            darkLabel42.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel42.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel42.Location = new Point(14, 24);
             darkLabel42.Margin = new Padding(4, 0, 4, 0);
             darkLabel42.Name = "darkLabel42";
@@ -232,14 +237,15 @@
             // 
             // numericUpDown3
             // 
-            numericUpDown3.BackColor = Color.FromArgb(60, 63, 65);
+            numericUpDown3.BackColor = Color.FromArgb(56, 56, 56);
             numericUpDown3.DecimalPlaces = 3;
-            numericUpDown3.ForeColor = SystemColors.Control;
+            numericUpDown3.ForeColor = Color.FromArgb(230, 230, 230);
             numericUpDown3.Increment = new decimal(new int[] { 1, 0, 0, 65536 });
             numericUpDown3.Location = new Point(102, 51);
             numericUpDown3.Margin = new Padding(4, 3, 4, 3);
             numericUpDown3.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             numericUpDown3.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
+            numericUpDown3.BorderStyle = BorderStyle.FixedSingle;
             numericUpDown3.Name = "numericUpDown3";
             numericUpDown3.Size = new Size(122, 23);
             numericUpDown3.TabIndex = 182;
@@ -252,7 +258,6 @@
             HealthGB.Controls.Add(darkButton8);
             HealthGB.Controls.Add(darkButton9);
             HealthGB.Controls.Add(listBox1);
-            HealthGB.ForeColor = SystemColors.Control;
             HealthGB.Location = new Point(4, 195);
             HealthGB.Margin = new Padding(4, 3, 4, 3);
             HealthGB.Name = "HealthGB";
@@ -271,7 +276,6 @@
             PrefabGB.Controls.Add(darkLabel48);
             PrefabGB.Controls.Add(IncludeTB);
             PrefabGB.Controls.Add(darkLabel47);
-            PrefabGB.ForeColor = SystemColors.Control;
             PrefabGB.Location = new Point(4, 506);
             PrefabGB.Margin = new Padding(4, 3, 4, 3);
             PrefabGB.Name = "PrefabGB";
@@ -293,10 +297,11 @@
             // 
             // IncludeTB
             // 
-            IncludeTB.BackColor = Color.FromArgb(60, 63, 65);
-            IncludeTB.ForeColor = SystemColors.Control;
+            IncludeTB.BackColor = Color.FromArgb(56, 56, 56);
+            IncludeTB.ForeColor = Color.FromArgb(230, 230, 230);
             IncludeTB.Location = new Point(102, 22);
             IncludeTB.Margin = new Padding(4, 3, 4, 3);
+            IncludeTB.BorderStyle = BorderStyle.FixedSingle;
             IncludeTB.Name = "IncludeTB";
             IncludeTB.Size = new Size(197, 23);
             IncludeTB.TabIndex = 1;
@@ -314,12 +319,13 @@
             // 
             // ConstructionPartsLB
             // 
-            ConstructionPartsLB.BackColor = Color.FromArgb(60, 63, 65);
+            ConstructionPartsLB.BackColor = Color.FromArgb(56, 56, 56);
             ConstructionPartsLB.DrawMode = DrawMode.OwnerDrawFixed;
-            ConstructionPartsLB.ForeColor = SystemColors.Control;
+            ConstructionPartsLB.ForeColor = Color.FromArgb(230, 230, 230);
             ConstructionPartsLB.FormattingEnabled = true;
             ConstructionPartsLB.Location = new Point(8, 75);
             ConstructionPartsLB.Margin = new Padding(4, 3, 4, 3);
+            ConstructionPartsLB.BorderStyle = BorderStyle.None;
             ConstructionPartsLB.Name = "ConstructionPartsLB";
             ConstructionPartsLB.Size = new Size(296, 94);
             ConstructionPartsLB.TabIndex = 3;
@@ -327,10 +333,11 @@
             // 
             // ConstructionPartTB
             // 
-            ConstructionPartTB.BackColor = Color.FromArgb(60, 63, 65);
-            ConstructionPartTB.ForeColor = SystemColors.Control;
+            ConstructionPartTB.BackColor = Color.FromArgb(56, 56, 56);
+            ConstructionPartTB.ForeColor = Color.FromArgb(230, 230, 230);
             ConstructionPartTB.Location = new Point(8, 177);
             ConstructionPartTB.Margin = new Padding(4, 3, 4, 3);
+            ConstructionPartTB.BorderStyle = BorderStyle.FixedSingle;
             ConstructionPartTB.Name = "ConstructionPartTB";
             ConstructionPartTB.Size = new Size(164, 23);
             ConstructionPartTB.TabIndex = 4;
@@ -340,6 +347,11 @@
             AddConstructionPartBT.FlatStyle = FlatStyle.Flat;
             AddConstructionPartBT.Location = new Point(178, 175);
             AddConstructionPartBT.Margin = new Padding(4, 3, 4, 3);
+            AddConstructionPartBT.BackColor = Color.FromArgb(76, 194, 255);
+            AddConstructionPartBT.FlatAppearance.BorderSize = 0;
+            AddConstructionPartBT.FlatAppearance.MouseOverBackColor = Color.FromArgb(110, 207, 255);
+            AddConstructionPartBT.ForeColor = Color.Black;
+            AddConstructionPartBT.UseVisualStyleBackColor = false;
             AddConstructionPartBT.Name = "AddConstructionPartBT";
             AddConstructionPartBT.Size = new Size(60, 27);
             AddConstructionPartBT.TabIndex = 5;
@@ -351,6 +363,11 @@
             RemoveConstructionPartBT.FlatStyle = FlatStyle.Flat;
             RemoveConstructionPartBT.Location = new Point(244, 175);
             RemoveConstructionPartBT.Margin = new Padding(4, 3, 4, 3);
+            RemoveConstructionPartBT.BackColor = Color.FromArgb(56, 56, 56);
+            RemoveConstructionPartBT.FlatAppearance.BorderSize = 0;
+            RemoveConstructionPartBT.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            RemoveConstructionPartBT.ForeColor = Color.FromArgb(230, 230, 230);
+            RemoveConstructionPartBT.UseVisualStyleBackColor = false;
             RemoveConstructionPartBT.Name = "RemoveConstructionPartBT";
             RemoveConstructionPartBT.Size = new Size(60, 27);
             RemoveConstructionPartBT.TabIndex = 6;
@@ -365,7 +382,6 @@
             groupBox1.Controls.Add(darkLabel44);
             groupBox1.Controls.Add(numericUpDown5);
             groupBox1.Controls.Add(numericUpDown4);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(8, 188);
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
@@ -378,7 +394,7 @@
             // darkLabel45
             // 
             darkLabel45.AutoSize = true;
-            darkLabel45.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel45.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel45.Location = new Point(13, 18);
             darkLabel45.Margin = new Padding(4, 0, 4, 0);
             darkLabel45.Name = "darkLabel45";
@@ -388,10 +404,11 @@
             // 
             // textBox2
             // 
-            textBox2.BackColor = Color.FromArgb(60, 63, 65);
-            textBox2.ForeColor = SystemColors.Control;
+            textBox2.BackColor = Color.FromArgb(56, 56, 56);
+            textBox2.ForeColor = Color.FromArgb(230, 230, 230);
             textBox2.Location = new Point(74, 76);
             textBox2.Margin = new Padding(4, 3, 4, 3);
+            textBox2.BorderStyle = BorderStyle.FixedSingle;
             textBox2.Name = "textBox2";
             textBox2.Size = new Size(196, 23);
             textBox2.TabIndex = 195;
@@ -400,7 +417,7 @@
             // darkLabel46
             // 
             darkLabel46.AutoSize = true;
-            darkLabel46.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel46.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel46.Location = new Point(15, 80);
             darkLabel46.Margin = new Padding(4, 0, 4, 0);
             darkLabel46.Name = "darkLabel46";
@@ -411,7 +428,7 @@
             // darkLabel44
             // 
             darkLabel44.AutoSize = true;
-            darkLabel44.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel44.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel44.Location = new Point(13, 48);
             darkLabel44.Margin = new Padding(4, 0, 4, 0);
             darkLabel44.Name = "darkLabel44";
@@ -421,13 +438,14 @@
             // 
             // numericUpDown5
             // 
-            numericUpDown5.BackColor = Color.FromArgb(60, 63, 65);
+            numericUpDown5.BackColor = Color.FromArgb(56, 56, 56);
             numericUpDown5.DecimalPlaces = 3;
-            numericUpDown5.ForeColor = SystemColors.Control;
+            numericUpDown5.ForeColor = Color.FromArgb(230, 230, 230);
             numericUpDown5.Increment = new decimal(new int[] { 1, 0, 0, 65536 });
             numericUpDown5.Location = new Point(148, 46);
             numericUpDown5.Margin = new Padding(4, 3, 4, 3);
             numericUpDown5.Maximum = new decimal(new int[] { 1, 0, 0, 0 });
+            numericUpDown5.BorderStyle = BorderStyle.FixedSingle;
             numericUpDown5.Name = "numericUpDown5";
             numericUpDown5.Size = new Size(122, 23);
             numericUpDown5.TabIndex = 191;
@@ -436,13 +454,14 @@
             // 
             // numericUpDown4
             // 
-            numericUpDown4.BackColor = Color.FromArgb(60, 63, 65);
+            numericUpDown4.BackColor = Color.FromArgb(56, 56, 56);
             numericUpDown4.DecimalPlaces = 3;
-            numericUpDown4.ForeColor = SystemColors.Control;
+            numericUpDown4.ForeColor = Color.FromArgb(230, 230, 230);
             numericUpDown4.Increment = new decimal(new int[] { 1, 0, 0, 65536 });
             numericUpDown4.Location = new Point(149, 16);
             numericUpDown4.Margin = new Padding(4, 3, 4, 3);
             numericUpDown4.Maximum = new decimal(new int[] { 1, 0, 0, 0 });
+            numericUpDown4.BorderStyle = BorderStyle.FixedSingle;
             numericUpDown4.Name = "numericUpDown4";
             numericUpDown4.Size = new Size(122, 23);
             numericUpDown4.TabIndex = 193;
@@ -456,6 +475,11 @@
             darkButton8.FlatStyle = FlatStyle.Flat;
             darkButton8.Location = new Point(8, 155);
             darkButton8.Margin = new Padding(4, 3, 4, 3);
+            darkButton8.BackColor = Color.FromArgb(76, 194, 255);
+            darkButton8.FlatAppearance.BorderSize = 0;
+            darkButton8.FlatAppearance.MouseOverBackColor = Color.FromArgb(110, 207, 255);
+            darkButton8.ForeColor = Color.Black;
+            darkButton8.UseVisualStyleBackColor = false;
             darkButton8.Name = "darkButton8";
             darkButton8.Size = new Size(128, 27);
             darkButton8.TabIndex = 199;
@@ -468,6 +492,11 @@
             darkButton9.FlatStyle = FlatStyle.Flat;
             darkButton9.Location = new Point(176, 155);
             darkButton9.Margin = new Padding(4, 3, 4, 3);
+            darkButton9.BackColor = Color.FromArgb(56, 56, 56);
+            darkButton9.FlatAppearance.BorderSize = 0;
+            darkButton9.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            darkButton9.ForeColor = Color.FromArgb(230, 230, 230);
+            darkButton9.UseVisualStyleBackColor = false;
             darkButton9.Name = "darkButton9";
             darkButton9.Size = new Size(121, 27);
             darkButton9.TabIndex = 198;
@@ -477,12 +506,13 @@
             // listBox1
             // 
             listBox1.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left;
-            listBox1.BackColor = Color.FromArgb(60, 63, 65);
+            listBox1.BackColor = Color.FromArgb(56, 56, 56);
             listBox1.DrawMode = DrawMode.OwnerDrawFixed;
-            listBox1.ForeColor = SystemColors.Control;
+            listBox1.ForeColor = Color.FromArgb(230, 230, 230);
             listBox1.FormattingEnabled = true;
             listBox1.Location = new Point(8, 17);
             listBox1.Margin = new Padding(4, 3, 4, 3);
+            listBox1.BorderStyle = BorderStyle.None;
             listBox1.Name = "listBox1";
             listBox1.Size = new Size(289, 132);
             listBox1.TabIndex = 197;
@@ -493,9 +523,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(LoadOutGB);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionAILoadoutsControl";
             Size = new Size(324, 742);
             LoadOutGB.ResumeLayout(false);
@@ -519,21 +549,21 @@
 
         #endregion
 
-        private GroupBox LoadOutGB;
+        private Day2eEditor.DarkGroupBox LoadOutGB;
         private FlowLayoutPanel flowLayoutPanel1;
-        private GroupBox groupBox7;
+        private Day2eEditor.DarkGroupBox groupBox7;
         private TextBox textBox1;
         private Button darkButton11;
         private Label darkLabel40;
         private Label darkLabel43;
-        private NumericUpDown numericUpDown1;
-        private GroupBox groupBox2;
-        private NumericUpDown numericUpDown2;
+        private Day2eEditor.DarkNumericUpDown numericUpDown1;
+        private Day2eEditor.DarkGroupBox groupBox2;
+        private Day2eEditor.DarkNumericUpDown numericUpDown2;
         private Label darkLabel41;
         private Label darkLabel42;
-        private NumericUpDown numericUpDown3;
-        private GroupBox HealthGB;
-        private GroupBox PrefabGB;
+        private Day2eEditor.DarkNumericUpDown numericUpDown3;
+        private Day2eEditor.DarkGroupBox HealthGB;
+        private Day2eEditor.DarkGroupBox PrefabGB;
         private Label darkLabel47;
         private TextBox IncludeTB;
         private Label darkLabel48;
@@ -541,13 +571,13 @@
         private TextBox ConstructionPartTB;
         private Button AddConstructionPartBT;
         private Button RemoveConstructionPartBT;
-        private GroupBox groupBox1;
+        private Day2eEditor.DarkGroupBox groupBox1;
         private Label darkLabel45;
         private TextBox textBox2;
         private Label darkLabel46;
         private Label darkLabel44;
-        private NumericUpDown numericUpDown5;
-        private NumericUpDown numericUpDown4;
+        private Day2eEditor.DarkNumericUpDown numericUpDown5;
+        private Day2eEditor.DarkNumericUpDown numericUpDown4;
         private Button darkButton8;
         private Button darkButton9;
         private ListBox listBox1;

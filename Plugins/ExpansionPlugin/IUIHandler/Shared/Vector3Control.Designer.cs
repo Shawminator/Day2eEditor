@@ -29,12 +29,12 @@
         private void InitializeComponent()
         {
             darkLabel30 = new Label();
-            POSZNUD = new NumericUpDown();
-            POSYNUD = new NumericUpDown();
+            POSZNUD = new Day2eEditor.DarkNumericUpDown();
+            POSYNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel45 = new Label();
-            POSXNUD = new NumericUpDown();
+            POSXNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel44 = new Label();
-            groupBox1 = new GroupBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
             ((System.ComponentModel.ISupportInitialize)POSZNUD).BeginInit();
             ((System.ComponentModel.ISupportInitialize)POSYNUD).BeginInit();
             ((System.ComponentModel.ISupportInitialize)POSXNUD).BeginInit();
@@ -44,23 +44,24 @@
             // darkLabel30
             // 
             darkLabel30.AutoSize = true;
-            darkLabel30.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel30.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel30.Location = new Point(15, 81);
             darkLabel30.Margin = new Padding(4, 0, 4, 0);
             darkLabel30.Name = "darkLabel30";
             darkLabel30.Size = new Size(17, 15);
             darkLabel30.TabIndex = 202;
-            darkLabel30.Text = "Z:";
+            darkLabel30.Text = "Z";
             // 
             // POSZNUD
             // 
-            POSZNUD.BackColor = Color.FromArgb(60, 63, 65);
+            POSZNUD.BackColor = Color.FromArgb(56, 56, 56);
             POSZNUD.DecimalPlaces = 6;
-            POSZNUD.ForeColor = SystemColors.Control;
+            POSZNUD.ForeColor = Color.FromArgb(230, 230, 230);
             POSZNUD.Location = new Point(50, 82);
             POSZNUD.Margin = new Padding(4, 3, 4, 3);
             POSZNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             POSZNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
+            POSZNUD.BorderStyle = BorderStyle.FixedSingle;
             POSZNUD.Name = "POSZNUD";
             POSZNUD.Size = new Size(227, 23);
             POSZNUD.TabIndex = 203;
@@ -69,13 +70,14 @@
             // 
             // POSYNUD
             // 
-            POSYNUD.BackColor = Color.FromArgb(60, 63, 65);
+            POSYNUD.BackColor = Color.FromArgb(56, 56, 56);
             POSYNUD.DecimalPlaces = 6;
-            POSYNUD.ForeColor = SystemColors.Control;
+            POSYNUD.ForeColor = Color.FromArgb(230, 230, 230);
             POSYNUD.Location = new Point(50, 52);
             POSYNUD.Margin = new Padding(4, 3, 4, 3);
             POSYNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             POSYNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
+            POSYNUD.BorderStyle = BorderStyle.FixedSingle;
             POSYNUD.Name = "POSYNUD";
             POSYNUD.Size = new Size(227, 23);
             POSYNUD.TabIndex = 198;
@@ -85,23 +87,24 @@
             // darkLabel45
             // 
             darkLabel45.AutoSize = true;
-            darkLabel45.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel45.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel45.Location = new Point(16, 24);
             darkLabel45.Margin = new Padding(4, 0, 4, 0);
             darkLabel45.Name = "darkLabel45";
             darkLabel45.Size = new Size(17, 15);
             darkLabel45.TabIndex = 199;
-            darkLabel45.Text = "X:";
+            darkLabel45.Text = "X";
             // 
             // POSXNUD
             // 
-            POSXNUD.BackColor = Color.FromArgb(60, 63, 65);
+            POSXNUD.BackColor = Color.FromArgb(56, 56, 56);
             POSXNUD.DecimalPlaces = 6;
-            POSXNUD.ForeColor = SystemColors.Control;
+            POSXNUD.ForeColor = Color.FromArgb(230, 230, 230);
             POSXNUD.Location = new Point(51, 22);
             POSXNUD.Margin = new Padding(4, 3, 4, 3);
             POSXNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             POSXNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
+            POSXNUD.BorderStyle = BorderStyle.FixedSingle;
             POSXNUD.Name = "POSXNUD";
             POSXNUD.Size = new Size(227, 23);
             POSXNUD.TabIndex = 200;
@@ -111,13 +114,13 @@
             // darkLabel44
             // 
             darkLabel44.AutoSize = true;
-            darkLabel44.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel44.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel44.Location = new Point(15, 54);
             darkLabel44.Margin = new Padding(4, 0, 4, 0);
             darkLabel44.Name = "darkLabel44";
             darkLabel44.Size = new Size(17, 15);
             darkLabel44.TabIndex = 201;
-            darkLabel44.Text = "Y:";
+            darkLabel44.Text = "Y";
             // 
             // groupBox1
             // 
@@ -127,7 +130,6 @@
             groupBox1.Controls.Add(POSZNUD);
             groupBox1.Controls.Add(darkLabel45);
             groupBox1.Controls.Add(POSYNUD);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
             groupBox1.Size = new Size(293, 124);
@@ -139,9 +141,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "Vector3Control";
             Size = new Size(293, 124);
             ((System.ComponentModel.ISupportInitialize)POSZNUD).EndInit();
@@ -155,11 +157,11 @@
         #endregion
 
         private Label darkLabel30;
-        private NumericUpDown POSZNUD;
-        private NumericUpDown POSYNUD;
+        private Day2eEditor.DarkNumericUpDown POSZNUD;
+        private Day2eEditor.DarkNumericUpDown POSYNUD;
         private Label darkLabel45;
-        private NumericUpDown POSXNUD;
+        private Day2eEditor.DarkNumericUpDown POSXNUD;
         private Label darkLabel44;
-        private GroupBox groupBox1;
+        private Day2eEditor.DarkGroupBox groupBox1;
     }
 }

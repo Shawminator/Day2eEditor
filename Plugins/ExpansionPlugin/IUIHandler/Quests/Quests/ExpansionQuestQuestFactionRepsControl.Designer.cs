@@ -28,9 +28,9 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
-            FactionCB = new ComboBox();
-            ReputationNUD = new NumericUpDown();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
+            FactionCB = new Day2eEditor.DarkComboBox();
+            ReputationNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel38 = new Label();
             darkLabel39 = new Label();
             groupBox1.SuspendLayout();
@@ -43,7 +43,6 @@
             groupBox1.Controls.Add(ReputationNUD);
             groupBox1.Controls.Add(darkLabel38);
             groupBox1.Controls.Add(darkLabel39);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
             groupBox1.Size = new Size(514, 85);
@@ -53,8 +52,8 @@
             // 
             // FactionCB
             // 
-            FactionCB.BackColor = Color.FromArgb(60, 63, 65);
-            FactionCB.ForeColor = SystemColors.Control;
+            FactionCB.BackColor = Color.FromArgb(56, 56, 56);
+            FactionCB.ForeColor = Color.FromArgb(230, 230, 230);
             FactionCB.FormattingEnabled = true;
             FactionCB.Location = new Point(216, 22);
             FactionCB.Margin = new Padding(4, 3, 4, 3);
@@ -65,11 +64,12 @@
             // 
             // ReputationNUD
             // 
-            ReputationNUD.BackColor = Color.FromArgb(60, 63, 65);
-            ReputationNUD.ForeColor = SystemColors.Control;
+            ReputationNUD.BackColor = Color.FromArgb(56, 56, 56);
+            ReputationNUD.ForeColor = Color.FromArgb(230, 230, 230);
             ReputationNUD.Location = new Point(216, 53);
             ReputationNUD.Margin = new Padding(4, 3, 4, 3);
             ReputationNUD.Maximum = new decimal(new int[] { 1000000000, 0, 0, 0 });
+            ReputationNUD.BorderStyle = BorderStyle.FixedSingle;
             ReputationNUD.Name = "ReputationNUD";
             ReputationNUD.Size = new Size(140, 23);
             ReputationNUD.TabIndex = 183;
@@ -79,7 +79,7 @@
             // darkLabel38
             // 
             darkLabel38.AutoSize = true;
-            darkLabel38.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel38.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel38.Location = new Point(15, 25);
             darkLabel38.Margin = new Padding(4, 0, 4, 0);
             darkLabel38.Name = "darkLabel38";
@@ -90,7 +90,7 @@
             // darkLabel39
             // 
             darkLabel39.AutoSize = true;
-            darkLabel39.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel39.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel39.Location = new Point(15, 55);
             darkLabel39.Margin = new Padding(4, 0, 4, 0);
             darkLabel39.Name = "darkLabel39";
@@ -102,9 +102,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionQuestQuestFactionRepsControl";
             Size = new Size(514, 85);
             groupBox1.ResumeLayout(false);
@@ -115,9 +115,9 @@
 
         #endregion
 
-        private GroupBox groupBox1;
-        private ComboBox FactionCB;
-        private NumericUpDown ReputationNUD;
+        private Day2eEditor.DarkGroupBox groupBox1;
+        private Day2eEditor.DarkComboBox FactionCB;
+        private Day2eEditor.DarkNumericUpDown ReputationNUD;
         private Label darkLabel38;
         private Label darkLabel39;
     }

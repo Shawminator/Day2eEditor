@@ -28,26 +28,30 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox70 = new GroupBox();
+            groupBox70 = new Day2eEditor.DarkGroupBox();
             darkButton63 = new Button();
+            setDefsRB = new RadioButton();
+            userDefsRB = new RadioButton();
+            tiersHost = new Panel();
             tabControl24 = new TabControl();
             tabPage20 = new TabPage();
             flowLayoutPanel1 = new FlowLayoutPanel();
             tabPage21 = new TabPage();
             flowLayoutPanel2 = new FlowLayoutPanel();
-            groupBox68 = new GroupBox();
-            MapGroupProtoGroupUseLootMaxNUD = new NumericUpDown();
-            MapGroupprotoGroupUseLootmaxCB = new CheckBox();
+            groupBox68 = new Day2eEditor.DarkGroupBox();
+            MapGroupProtoGroupUseLootMaxNUD = new Day2eEditor.DarkNumericUpDown();
+            MapGroupprotoGroupUseLootmaxCB = new Day2eEditor.DarkCheckBox();
             MapgroupprotoGroupNameTB = new TextBox();
             label147 = new Label();
-            groupBox64 = new GroupBox();
-            groupBox62 = new GroupBox();
+            groupBox64 = new Day2eEditor.DarkGroupBox();
+            groupBox62 = new Day2eEditor.DarkGroupBox();
             darkButton56 = new Button();
-            MapGroupProtoUsageCB = new ComboBox();
+            MapGroupProtoUsageCB = new Day2eEditor.DarkComboBox();
             MapGroupProtoGroupUsageLB = new ListBox();
             darkButton58 = new Button();
-            groupBox1 = new GroupBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
             groupBox70.SuspendLayout();
+            tiersHost.SuspendLayout();
             tabControl24.SuspendLayout();
             tabPage20.SuspendLayout();
             tabPage21.SuspendLayout();
@@ -61,8 +65,9 @@
             // groupBox70
             // 
             groupBox70.Controls.Add(darkButton63);
-            groupBox70.Controls.Add(tabControl24);
-            groupBox70.ForeColor = SystemColors.ButtonHighlight;
+            groupBox70.Controls.Add(userDefsRB);
+            groupBox70.Controls.Add(setDefsRB);
+            groupBox70.Controls.Add(tiersHost);
             groupBox70.Location = new Point(7, 110);
             groupBox70.Margin = new Padding(4, 3, 4, 3);
             groupBox70.Name = "groupBox70";
@@ -75,35 +80,89 @@
             // darkButton63
             // 
             darkButton63.FlatStyle = FlatStyle.Flat;
-            darkButton63.Location = new Point(202, 19);
+            darkButton63.Location = new Point(343, 22);
             darkButton63.Margin = new Padding(4, 3, 4, 3);
+            darkButton63.BackColor = Color.FromArgb(56, 56, 56);
+            darkButton63.FlatAppearance.BorderSize = 0;
+            darkButton63.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            darkButton63.ForeColor = Color.FromArgb(230, 230, 230);
+            darkButton63.UseVisualStyleBackColor = false;
             darkButton63.Name = "darkButton63";
-            darkButton63.Size = new Size(259, 26);
+            darkButton63.Size = new Size(118, 26);
             darkButton63.TabIndex = 7;
             darkButton63.Text = "Clear All";
             // 
+            // setDefsRB
+            // 
+            setDefsRB.Appearance = Appearance.Button;
+            setDefsRB.BackColor = Color.FromArgb(56, 56, 56);
+            setDefsRB.Checked = true;
+            setDefsRB.FlatAppearance.BorderSize = 0;
+            setDefsRB.FlatAppearance.CheckedBackColor = Color.FromArgb(85, 85, 85);
+            setDefsRB.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            setDefsRB.FlatStyle = FlatStyle.Flat;
+            setDefsRB.ForeColor = Color.FromArgb(230, 230, 230);
+            setDefsRB.Location = new Point(8, 22);
+            setDefsRB.Name = "setDefsRB";
+            setDefsRB.Size = new Size(121, 26);
+            setDefsRB.TabIndex = 40;
+            setDefsRB.TabStop = true;
+            setDefsRB.Text = "Set definitions";
+            setDefsRB.TextAlign = ContentAlignment.MiddleCenter;
+            setDefsRB.UseVisualStyleBackColor = false;
+            setDefsRB.CheckedChanged += TierModeRB_CheckedChanged;
+            // 
+            // userDefsRB
+            // 
+            userDefsRB.Appearance = Appearance.Button;
+            userDefsRB.BackColor = Color.FromArgb(56, 56, 56);
+            userDefsRB.FlatAppearance.BorderSize = 0;
+            userDefsRB.FlatAppearance.CheckedBackColor = Color.FromArgb(85, 85, 85);
+            userDefsRB.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            userDefsRB.FlatStyle = FlatStyle.Flat;
+            userDefsRB.ForeColor = Color.FromArgb(230, 230, 230);
+            userDefsRB.Location = new Point(133, 22);
+            userDefsRB.Name = "userDefsRB";
+            userDefsRB.Size = new Size(121, 26);
+            userDefsRB.TabIndex = 41;
+            userDefsRB.TabStop = true;
+            userDefsRB.Text = "User definitions";
+            userDefsRB.TextAlign = ContentAlignment.MiddleCenter;
+            userDefsRB.UseVisualStyleBackColor = false;
+            userDefsRB.CheckedChanged += TierModeRB_CheckedChanged;
+            // 
+            // tiersHost
+            // 
+            tiersHost.Controls.Add(tabControl24);
+            tiersHost.Location = new Point(4, 54);
+            tiersHost.Name = "tiersHost";
+            tiersHost.Size = new Size(464, 146);
+            tiersHost.TabIndex = 42;
+            // 
             // tabControl24
             // 
-            tabControl24.Appearance = TabAppearance.Buttons;
+            tabControl24.Appearance = TabAppearance.FlatButtons;
             tabControl24.Controls.Add(tabPage20);
             tabControl24.Controls.Add(tabPage21);
-            tabControl24.Dock = DockStyle.Fill;
-            tabControl24.Location = new Point(4, 19);
+            tabControl24.ItemSize = new Size(0, 1);
+            tabControl24.Location = new Point(-4, -5);
+            tabControl24.SizeMode = TabSizeMode.Fixed;
+            tabControl24.SelectedIndexChanged += tabControl24_SelectedIndexChanged;
             tabControl24.Margin = new Padding(4, 3, 4, 3);
             tabControl24.Name = "tabControl24";
             tabControl24.SelectedIndex = 0;
-            tabControl24.Size = new Size(464, 182);
+            tabControl24.Size = new Size(472, 155);
             tabControl24.TabIndex = 15;
             // 
             // tabPage20
             // 
-            tabPage20.BackColor = Color.FromArgb(60, 63, 65);
+            tabPage20.BackColor = Color.FromArgb(43, 43, 43);
             tabPage20.Controls.Add(flowLayoutPanel1);
-            tabPage20.Location = new Point(4, 27);
+            tabPage20.Location = new Point(4, 5);
             tabPage20.Margin = new Padding(4, 3, 4, 3);
             tabPage20.Name = "tabPage20";
             tabPage20.Padding = new Padding(4, 3, 4, 3);
-            tabPage20.Size = new Size(456, 151);
+            tabPage20.Size = new Size(464, 146);
             tabPage20.TabIndex = 0;
             tabPage20.Text = "Set definitions";
             // 
@@ -119,13 +178,13 @@
             // 
             // tabPage21
             // 
-            tabPage21.BackColor = Color.FromArgb(60, 63, 65);
+            tabPage21.BackColor = Color.FromArgb(43, 43, 43);
             tabPage21.Controls.Add(flowLayoutPanel2);
-            tabPage21.Location = new Point(4, 27);
+            tabPage21.Location = new Point(4, 5);
             tabPage21.Margin = new Padding(4, 3, 4, 3);
             tabPage21.Name = "tabPage21";
             tabPage21.Padding = new Padding(4, 3, 4, 3);
-            tabPage21.Size = new Size(456, 151);
+            tabPage21.Size = new Size(464, 146);
             tabPage21.TabIndex = 1;
             tabPage21.Text = "User Definitions";
             // 
@@ -145,7 +204,6 @@
             groupBox68.Controls.Add(MapGroupprotoGroupUseLootmaxCB);
             groupBox68.Controls.Add(MapgroupprotoGroupNameTB);
             groupBox68.Controls.Add(label147);
-            groupBox68.ForeColor = SystemColors.Control;
             groupBox68.Location = new Point(7, 22);
             groupBox68.Margin = new Padding(4, 3, 4, 3);
             groupBox68.Name = "groupBox68";
@@ -157,11 +215,12 @@
             // 
             // MapGroupProtoGroupUseLootMaxNUD
             // 
-            MapGroupProtoGroupUseLootMaxNUD.BackColor = Color.FromArgb(60, 63, 65);
-            MapGroupProtoGroupUseLootMaxNUD.ForeColor = SystemColors.Control;
+            MapGroupProtoGroupUseLootMaxNUD.BackColor = Color.FromArgb(56, 56, 56);
+            MapGroupProtoGroupUseLootMaxNUD.ForeColor = Color.FromArgb(230, 230, 230);
             MapGroupProtoGroupUseLootMaxNUD.Location = new Point(120, 45);
             MapGroupProtoGroupUseLootMaxNUD.Margin = new Padding(4, 3, 4, 3);
             MapGroupProtoGroupUseLootMaxNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
+            MapGroupProtoGroupUseLootMaxNUD.BorderStyle = BorderStyle.FixedSingle;
             MapGroupProtoGroupUseLootMaxNUD.Name = "MapGroupProtoGroupUseLootMaxNUD";
             MapGroupProtoGroupUseLootMaxNUD.Size = new Size(79, 23);
             MapGroupProtoGroupUseLootMaxNUD.TabIndex = 10;
@@ -177,14 +236,13 @@
             MapGroupprotoGroupUseLootmaxCB.Size = new Size(94, 19);
             MapGroupprotoGroupUseLootmaxCB.TabIndex = 2;
             MapGroupprotoGroupUseLootmaxCB.Text = "Use Lootmax";
-            MapGroupprotoGroupUseLootmaxCB.UseVisualStyleBackColor = true;
             MapGroupprotoGroupUseLootmaxCB.CheckedChanged += MapGroupprotoGroupUseLootmaxCB_CheckedChanged;
             // 
             // MapgroupprotoGroupNameTB
             // 
-            MapgroupprotoGroupNameTB.BackColor = Color.FromArgb(69, 73, 74);
+            MapgroupprotoGroupNameTB.BackColor = Color.FromArgb(56, 56, 56);
             MapgroupprotoGroupNameTB.BorderStyle = BorderStyle.FixedSingle;
-            MapgroupprotoGroupNameTB.ForeColor = SystemColors.Control;
+            MapgroupprotoGroupNameTB.ForeColor = Color.FromArgb(230, 230, 230);
             MapgroupprotoGroupNameTB.Location = new Point(55, 16);
             MapgroupprotoGroupNameTB.Margin = new Padding(4, 3, 4, 3);
             MapgroupprotoGroupNameTB.Name = "MapgroupprotoGroupNameTB";
@@ -207,7 +265,6 @@
             groupBox64.Controls.Add(groupBox62);
             groupBox64.Controls.Add(MapGroupProtoGroupUsageLB);
             groupBox64.Controls.Add(darkButton58);
-            groupBox64.ForeColor = SystemColors.Control;
             groupBox64.Location = new Point(7, 320);
             groupBox64.Margin = new Padding(4, 3, 4, 3);
             groupBox64.Name = "groupBox64";
@@ -221,7 +278,6 @@
             // 
             groupBox62.Controls.Add(darkButton56);
             groupBox62.Controls.Add(MapGroupProtoUsageCB);
-            groupBox62.ForeColor = SystemColors.ButtonHighlight;
             groupBox62.Location = new Point(230, 20);
             groupBox62.Margin = new Padding(4, 3, 4, 3);
             groupBox62.Name = "groupBox62";
@@ -236,6 +292,11 @@
             darkButton56.FlatStyle = FlatStyle.Flat;
             darkButton56.Location = new Point(7, 58);
             darkButton56.Margin = new Padding(4, 3, 4, 3);
+            darkButton56.BackColor = Color.FromArgb(76, 194, 255);
+            darkButton56.FlatAppearance.BorderSize = 0;
+            darkButton56.FlatAppearance.MouseOverBackColor = Color.FromArgb(110, 207, 255);
+            darkButton56.ForeColor = Color.Black;
+            darkButton56.UseVisualStyleBackColor = false;
             darkButton56.Name = "darkButton56";
             darkButton56.Size = new Size(221, 51);
             darkButton56.TabIndex = 3;
@@ -244,8 +305,8 @@
             // 
             // MapGroupProtoUsageCB
             // 
-            MapGroupProtoUsageCB.BackColor = Color.FromArgb(60, 63, 65);
-            MapGroupProtoUsageCB.ForeColor = SystemColors.Control;
+            MapGroupProtoUsageCB.BackColor = Color.FromArgb(56, 56, 56);
+            MapGroupProtoUsageCB.ForeColor = Color.FromArgb(230, 230, 230);
             MapGroupProtoUsageCB.FormattingEnabled = true;
             MapGroupProtoUsageCB.Location = new Point(7, 27);
             MapGroupProtoUsageCB.Margin = new Padding(4, 3, 4, 3);
@@ -255,12 +316,13 @@
             // 
             // MapGroupProtoGroupUsageLB
             // 
-            MapGroupProtoGroupUsageLB.BackColor = Color.FromArgb(60, 63, 65);
+            MapGroupProtoGroupUsageLB.BackColor = Color.FromArgb(56, 56, 56);
             MapGroupProtoGroupUsageLB.DrawMode = DrawMode.OwnerDrawFixed;
-            MapGroupProtoGroupUsageLB.ForeColor = SystemColors.Control;
+            MapGroupProtoGroupUsageLB.ForeColor = Color.FromArgb(230, 230, 230);
             MapGroupProtoGroupUsageLB.FormattingEnabled = true;
             MapGroupProtoGroupUsageLB.Location = new Point(9, 22);
             MapGroupProtoGroupUsageLB.Margin = new Padding(4, 3, 4, 3);
+            MapGroupProtoGroupUsageLB.BorderStyle = BorderStyle.None;
             MapGroupProtoGroupUsageLB.Name = "MapGroupProtoGroupUsageLB";
             MapGroupProtoGroupUsageLB.Size = new Size(213, 84);
             MapGroupProtoGroupUsageLB.TabIndex = 59;
@@ -271,6 +333,11 @@
             darkButton58.FlatStyle = FlatStyle.Flat;
             darkButton58.Location = new Point(9, 108);
             darkButton58.Margin = new Padding(4, 3, 4, 3);
+            darkButton58.BackColor = Color.FromArgb(56, 56, 56);
+            darkButton58.FlatAppearance.BorderSize = 0;
+            darkButton58.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            darkButton58.ForeColor = Color.FromArgb(230, 230, 230);
+            darkButton58.UseVisualStyleBackColor = false;
             darkButton58.Name = "darkButton58";
             darkButton58.Size = new Size(214, 27);
             darkButton58.TabIndex = 60;
@@ -282,7 +349,6 @@
             groupBox1.Controls.Add(groupBox68);
             groupBox1.Controls.Add(groupBox70);
             groupBox1.Controls.Add(groupBox64);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
             groupBox1.Size = new Size(493, 486);
@@ -294,12 +360,13 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "prototypeGroupControl";
             Size = new Size(501, 496);
             groupBox70.ResumeLayout(false);
+            tiersHost.ResumeLayout(false);
             tabControl24.ResumeLayout(false);
             tabPage20.ResumeLayout(false);
             tabPage21.ResumeLayout(false);
@@ -314,24 +381,27 @@
 
         #endregion
 
-        private GroupBox groupBox70;
+        private Day2eEditor.DarkGroupBox groupBox70;
         private Button darkButton63;
+        private RadioButton setDefsRB;
+        private RadioButton userDefsRB;
+        private Panel tiersHost;
         private TabControl tabControl24;
         private TabPage tabPage20;
         private FlowLayoutPanel flowLayoutPanel2;
         private TabPage tabPage21;
-        private GroupBox groupBox68;
-        private NumericUpDown MapGroupProtoGroupUseLootMaxNUD;
-        private CheckBox MapGroupprotoGroupUseLootmaxCB;
+        private Day2eEditor.DarkGroupBox groupBox68;
+        private Day2eEditor.DarkNumericUpDown MapGroupProtoGroupUseLootMaxNUD;
+        private Day2eEditor.DarkCheckBox MapGroupprotoGroupUseLootmaxCB;
         private TextBox MapgroupprotoGroupNameTB;
         private Label label147;
-        private GroupBox groupBox64;
-        private GroupBox groupBox62;
+        private Day2eEditor.DarkGroupBox groupBox64;
+        private Day2eEditor.DarkGroupBox groupBox62;
         private Button darkButton56;
-        private ComboBox MapGroupProtoUsageCB;
+        private Day2eEditor.DarkComboBox MapGroupProtoUsageCB;
         private ListBox MapGroupProtoGroupUsageLB;
         private Button darkButton58;
         private FlowLayoutPanel flowLayoutPanel1;
-        private GroupBox groupBox1;
+        private Day2eEditor.DarkGroupBox groupBox1;
     }
 }

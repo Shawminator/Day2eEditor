@@ -28,10 +28,10 @@
         /// </summary>
         private void InitializeComponent()
         {
-            SpawnabletypestagGB = new GroupBox();
+            SpawnabletypestagGB = new Day2eEditor.DarkGroupBox();
             textBox2 = new TextBox();
-            groupBox24 = new GroupBox();
-            comboBox5 = new ComboBox();
+            groupBox24 = new Day2eEditor.DarkGroupBox();
+            comboBox5 = new Day2eEditor.DarkComboBox();
             darkButton29 = new Button();
             SpawnabletypestagGB.SuspendLayout();
             groupBox24.SuspendLayout();
@@ -41,7 +41,6 @@
             // 
             SpawnabletypestagGB.Controls.Add(textBox2);
             SpawnabletypestagGB.Controls.Add(groupBox24);
-            SpawnabletypestagGB.ForeColor = SystemColors.ButtonHighlight;
             SpawnabletypestagGB.Location = new Point(0, 0);
             SpawnabletypestagGB.Margin = new Padding(4, 3, 4, 3);
             SpawnabletypestagGB.Name = "SpawnabletypestagGB";
@@ -53,10 +52,11 @@
             // 
             // textBox2
             // 
-            textBox2.BackColor = Color.FromArgb(60, 63, 65);
-            textBox2.ForeColor = SystemColors.Control;
+            textBox2.BackColor = Color.FromArgb(56, 56, 56);
+            textBox2.ForeColor = Color.FromArgb(230, 230, 230);
             textBox2.Location = new Point(10, 22);
             textBox2.Margin = new Padding(4, 3, 4, 3);
+            textBox2.BorderStyle = BorderStyle.FixedSingle;
             textBox2.Name = "textBox2";
             textBox2.ReadOnly = true;
             textBox2.Size = new Size(254, 23);
@@ -66,7 +66,6 @@
             // 
             groupBox24.Controls.Add(comboBox5);
             groupBox24.Controls.Add(darkButton29);
-            groupBox24.ForeColor = SystemColors.ButtonHighlight;
             groupBox24.Location = new Point(10, 52);
             groupBox24.Margin = new Padding(4, 3, 4, 3);
             groupBox24.Name = "groupBox24";
@@ -78,8 +77,8 @@
             // 
             // comboBox5
             // 
-            comboBox5.BackColor = Color.FromArgb(60, 63, 65);
-            comboBox5.ForeColor = SystemColors.Control;
+            comboBox5.BackColor = Color.FromArgb(56, 56, 56);
+            comboBox5.ForeColor = Color.FromArgb(230, 230, 230);
             comboBox5.FormattingEnabled = true;
             comboBox5.Location = new Point(12, 29);
             comboBox5.Margin = new Padding(4, 3, 4, 3);
@@ -92,6 +91,11 @@
             darkButton29.FlatStyle = FlatStyle.Flat;
             darkButton29.Location = new Point(9, 60);
             darkButton29.Margin = new Padding(4, 3, 4, 3);
+            darkButton29.BackColor = Color.FromArgb(56, 56, 56);
+            darkButton29.FlatAppearance.BorderSize = 0;
+            darkButton29.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            darkButton29.ForeColor = Color.FromArgb(230, 230, 230);
+            darkButton29.UseVisualStyleBackColor = false;
             darkButton29.Name = "darkButton29";
             darkButton29.Size = new Size(238, 31);
             darkButton29.TabIndex = 5;
@@ -102,9 +106,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(SpawnabletypestagGB);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "SpawnabletypesTagsControl";
             Size = new Size(291, 189);
             SpawnabletypestagGB.ResumeLayout(false);
@@ -115,10 +119,10 @@
 
         #endregion
 
-        private GroupBox SpawnabletypestagGB;
+        private Day2eEditor.DarkGroupBox SpawnabletypestagGB;
         private TextBox textBox2;
-        private GroupBox groupBox24;
-        private ComboBox comboBox5;
+        private Day2eEditor.DarkGroupBox groupBox24;
+        private Day2eEditor.DarkComboBox comboBox5;
         private Button darkButton29;
     }
 }

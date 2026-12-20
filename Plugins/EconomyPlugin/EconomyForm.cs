@@ -3003,6 +3003,7 @@ namespace EconomyPlugin
             var ctrl = handler.GetControl();
             ctrl.Location = new Point(2, 2);
             splitContainer1.Panel2.Controls.Add(ctrl);
+            DarkTheme.UseDarkScrollBarsIn(ctrl);
             ctrl.BringToFront();
             ctrl.Visible = true;
 
@@ -3516,7 +3517,7 @@ namespace EconomyPlugin
                 PRABoxescopy = false;
                 BunkerProxyCopy = false;
                 _mapControl.Cursor = Cursors.Hand;
-                button5.BackColor = Color.FromArgb(60, 63, 65);
+                button5.BackColor = DarkTheme.Accent;
             }
             else if (button5.BackColor == Color.LimeGreen)
             {
@@ -4667,7 +4668,7 @@ namespace EconomyPlugin
                 {
                     _mapControl.Cursor = Cursors.Hand;
                     TerritoryCopy = false;
-                    button5.BackColor = Color.FromArgb(60, 63, 65);
+                    button5.BackColor = DarkTheme.Accent;
                 }
             }
             else if (currentTreeNode.Tag is playerspawnpointsGroupPos playerspawnpointsGroupPos)
@@ -4682,7 +4683,7 @@ namespace EconomyPlugin
                 {
                     _mapControl.Cursor = Cursors.Hand;
                     playerspawnCopy = false;
-                    button5.BackColor = Color.FromArgb(60, 63, 65);
+                    button5.BackColor = DarkTheme.Accent;
                 }
             }
             else if (currentTreeNode.Tag is eventposdefEventPos eventposdefEventPos)
@@ -4697,7 +4698,7 @@ namespace EconomyPlugin
                 {
                     _mapControl.Cursor = Cursors.Hand;
                     EventPosCopy = false;
-                    button5.BackColor = Color.FromArgb(60, 63, 65);
+                    button5.BackColor = DarkTheme.Accent;
                 }
             }
             else if (currentTreeNode.Tag is cfgeffectareaSafePosition cfgeffectareaSafePosition)
@@ -4712,7 +4713,7 @@ namespace EconomyPlugin
                 {
                     _mapControl.Cursor = Cursors.Hand;
                     safepositioncopy = false;
-                    button5.BackColor = Color.FromArgb(60, 63, 65);
+                    button5.BackColor = DarkTheme.Accent;
                 }
             }
             else if (currentTreeNode.Tag is Areas area)
@@ -4727,7 +4728,7 @@ namespace EconomyPlugin
                 {
                     _mapControl.Cursor = Cursors.Hand;
                     effectareacopy = false;
-                    button5.BackColor = Color.FromArgb(60, 63, 65);
+                    button5.BackColor = DarkTheme.Accent;
                 }
             }
             else if (currentTreeNode.Tag is Vec3 PRASafePosition)
@@ -4742,7 +4743,7 @@ namespace EconomyPlugin
                 {
                     _mapControl.Cursor = Cursors.Hand;
                     PRASafePositioncopy = false;
-                    button5.BackColor = Color.FromArgb(60, 63, 65);
+                    button5.BackColor = DarkTheme.Accent;
                 }
             }
             else if (currentTreeNode.Tag is PRABoxes PRABoxes)
@@ -4757,7 +4758,7 @@ namespace EconomyPlugin
                 {
                     _mapControl.Cursor = Cursors.Hand;
                     PRABoxescopy = false;
-                    button5.BackColor = Color.FromArgb(60, 63, 65);
+                    button5.BackColor = DarkTheme.Accent;
                 }
             }
         }

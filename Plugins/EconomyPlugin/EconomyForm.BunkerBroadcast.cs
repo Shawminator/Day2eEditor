@@ -27,7 +27,7 @@ namespace EconomyPlugin
         {
             _bunkerBroadcastCM = new ContextMenuStrip
             {
-                BackColor = Color.FromArgb(60, 63, 65),
+                BackColor = DarkTheme.Card,
                 ShowImageMargin = false
             };
             _createBunkerBroadcastMenuItem = CreateBunkerMenuItem("Create cfgbunkerbroadcast.json", createBunkerBroadcastMenuItem_Click);
@@ -178,7 +178,7 @@ namespace EconomyPlugin
 
             BunkerProxyCopy = !BunkerProxyCopy;
             _mapControl.Cursor = BunkerProxyCopy ? Cursors.Cross : Cursors.Hand;
-            button5.BackColor = BunkerProxyCopy ? Color.LimeGreen : Color.FromArgb(60, 63, 65);
+            button5.BackColor = BunkerProxyCopy ? Color.LimeGreen : DarkTheme.Accent;
             return true;
         }
         private void ResetBunkerProxyMap()

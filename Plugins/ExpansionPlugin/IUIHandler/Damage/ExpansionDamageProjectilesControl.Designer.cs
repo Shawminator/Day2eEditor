@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
             darkLabel245 = new Label();
             ExplosionTB = new TextBox();
             label1 = new Label();
@@ -42,7 +42,6 @@
             groupBox1.Controls.Add(label1);
             groupBox1.Controls.Add(darkLabel245);
             groupBox1.Controls.Add(ExplosionTB);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
             groupBox1.Size = new Size(465, 114);
@@ -53,7 +52,7 @@
             // darkLabel245
             // 
             darkLabel245.AutoSize = true;
-            darkLabel245.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel245.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel245.Location = new Point(22, 37);
             darkLabel245.Margin = new Padding(4, 0, 4, 0);
             darkLabel245.Name = "darkLabel245";
@@ -63,10 +62,11 @@
             // 
             // ExplosionTB
             // 
-            ExplosionTB.BackColor = Color.FromArgb(60, 63, 65);
-            ExplosionTB.ForeColor = SystemColors.Control;
+            ExplosionTB.BackColor = Color.FromArgb(56, 56, 56);
+            ExplosionTB.ForeColor = Color.FromArgb(230, 230, 230);
             ExplosionTB.Location = new Point(88, 34);
             ExplosionTB.Margin = new Padding(4, 3, 4, 3);
+            ExplosionTB.BorderStyle = BorderStyle.FixedSingle;
             ExplosionTB.Name = "ExplosionTB";
             ExplosionTB.Size = new Size(361, 23);
             ExplosionTB.TabIndex = 3;
@@ -75,7 +75,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.ForeColor = Color.FromArgb(220, 220, 220);
+            label1.ForeColor = Color.FromArgb(230, 230, 230);
             label1.Location = new Point(22, 67);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
@@ -85,10 +85,11 @@
             // 
             // AmmoTB
             // 
-            AmmoTB.BackColor = Color.FromArgb(60, 63, 65);
-            AmmoTB.ForeColor = SystemColors.Control;
+            AmmoTB.BackColor = Color.FromArgb(56, 56, 56);
+            AmmoTB.ForeColor = Color.FromArgb(230, 230, 230);
             AmmoTB.Location = new Point(88, 67);
             AmmoTB.Margin = new Padding(4, 3, 4, 3);
+            AmmoTB.BorderStyle = BorderStyle.FixedSingle;
             AmmoTB.Name = "AmmoTB";
             AmmoTB.Size = new Size(361, 23);
             AmmoTB.TabIndex = 5;
@@ -98,9 +99,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionDamageProjectilesControl";
             Size = new Size(465, 114);
             groupBox1.ResumeLayout(false);
@@ -110,7 +111,7 @@
 
         #endregion
 
-        private GroupBox groupBox1;
+        private Day2eEditor.DarkGroupBox groupBox1;
         private Label darkLabel245;
         private TextBox ExplosionTB;
         private TextBox AmmoTB;

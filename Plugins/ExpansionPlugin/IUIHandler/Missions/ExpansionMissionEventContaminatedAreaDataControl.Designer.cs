@@ -28,45 +28,45 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox35 = new GroupBox();
+            groupBox35 = new Day2eEditor.DarkGroupBox();
             richTextBox1 = new RichTextBox();
             darkLabel11 = new Label();
             darkLabel10 = new Label();
             darkLabel9 = new Label();
             darkLabel8 = new Label();
             darkLabel7 = new Label();
-            UseEffectModifierCB = new CheckBox();
-            UseEffectDurationCB = new CheckBox();
-            UseEffectIntervalCB = new CheckBox();
-            EffectModifierCB = new CheckBox();
-            EffectIntervalNUD = new NumericUpDown();
-            EffectDurationNUD = new NumericUpDown();
-            UseParticleNameCB = new CheckBox();
-            UseVerticalOffsetCB = new CheckBox();
-            UseVerticalLayersCB = new CheckBox();
-            UseOuterPartDistCB = new CheckBox();
-            VerticalOffsetNUD = new NumericUpDown();
-            UseOuterOffsetCB = new CheckBox();
+            UseEffectModifierCB = new Day2eEditor.DarkCheckBox();
+            UseEffectDurationCB = new Day2eEditor.DarkCheckBox();
+            UseEffectIntervalCB = new Day2eEditor.DarkCheckBox();
+            EffectModifierCB = new Day2eEditor.DarkCheckBox();
+            EffectIntervalNUD = new Day2eEditor.DarkNumericUpDown();
+            EffectDurationNUD = new Day2eEditor.DarkNumericUpDown();
+            UseParticleNameCB = new Day2eEditor.DarkCheckBox();
+            UseVerticalOffsetCB = new Day2eEditor.DarkCheckBox();
+            UseVerticalLayersCB = new Day2eEditor.DarkCheckBox();
+            UseOuterPartDistCB = new Day2eEditor.DarkCheckBox();
+            VerticalOffsetNUD = new Day2eEditor.DarkNumericUpDown();
+            UseOuterOffsetCB = new Day2eEditor.DarkCheckBox();
             ParticleNameTB = new TextBox();
-            UseOuterRingToggleCB = new CheckBox();
-            OuterRingToggleCB = new CheckBox();
-            UseInnerPartDistCB = new CheckBox();
-            OuterPartDistNUD = new NumericUpDown();
-            VerticalLayersNUD = new NumericUpDown();
-            UseInnerRingCountCB = new CheckBox();
-            InnerRingCountNUD = new NumericUpDown();
-            NegHeightNUD = new NumericUpDown();
+            UseOuterRingToggleCB = new Day2eEditor.DarkCheckBox();
+            OuterRingToggleCB = new Day2eEditor.DarkCheckBox();
+            UseInnerPartDistCB = new Day2eEditor.DarkCheckBox();
+            OuterPartDistNUD = new Day2eEditor.DarkNumericUpDown();
+            VerticalLayersNUD = new Day2eEditor.DarkNumericUpDown();
+            UseInnerRingCountCB = new Day2eEditor.DarkCheckBox();
+            InnerRingCountNUD = new Day2eEditor.DarkNumericUpDown();
+            NegHeightNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel19 = new Label();
-            PosHeightNUD = new NumericUpDown();
+            PosHeightNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel20 = new Label();
-            RadiusNUD = new NumericUpDown();
+            RadiusNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel21 = new Label();
-            posZNUD = new NumericUpDown();
-            OuterOffsetNUD = new NumericUpDown();
-            posYNUD = new NumericUpDown();
-            PosXNUD = new NumericUpDown();
+            posZNUD = new Day2eEditor.DarkNumericUpDown();
+            OuterOffsetNUD = new Day2eEditor.DarkNumericUpDown();
+            posYNUD = new Day2eEditor.DarkNumericUpDown();
+            PosXNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel69 = new Label();
-            InnerPartDistNUD = new NumericUpDown();
+            InnerPartDistNUD = new Day2eEditor.DarkNumericUpDown();
             groupBox35.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)EffectIntervalNUD).BeginInit();
             ((System.ComponentModel.ISupportInitialize)EffectDurationNUD).BeginInit();
@@ -124,7 +124,6 @@
             groupBox35.Controls.Add(PosXNUD);
             groupBox35.Controls.Add(darkLabel69);
             groupBox35.Controls.Add(InnerPartDistNUD);
-            groupBox35.ForeColor = SystemColors.Control;
             groupBox35.Location = new Point(0, 0);
             groupBox35.Margin = new Padding(4, 3, 4, 3);
             groupBox35.Name = "groupBox35";
@@ -136,10 +135,11 @@
             // 
             // richTextBox1
             // 
-            richTextBox1.BackColor = Color.FromArgb(60, 63, 65);
-            richTextBox1.ForeColor = SystemColors.Control;
+            richTextBox1.BackColor = Color.FromArgb(56, 56, 56);
+            richTextBox1.ForeColor = Color.FromArgb(230, 230, 230);
             richTextBox1.Location = new Point(408, 98);
             richTextBox1.Margin = new Padding(4, 3, 4, 3);
+            richTextBox1.BorderStyle = BorderStyle.None;
             richTextBox1.Name = "richTextBox1";
             richTextBox1.Size = new Size(327, 87);
             richTextBox1.TabIndex = 164;
@@ -148,7 +148,7 @@
             // darkLabel11
             // 
             darkLabel11.AutoSize = true;
-            darkLabel11.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel11.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel11.Location = new Point(330, 278);
             darkLabel11.Margin = new Padding(4, 0, 4, 0);
             darkLabel11.Name = "darkLabel11";
@@ -159,7 +159,7 @@
             // darkLabel10
             // 
             darkLabel10.AutoSize = true;
-            darkLabel10.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel10.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel10.Location = new Point(330, 248);
             darkLabel10.Margin = new Padding(4, 0, 4, 0);
             darkLabel10.Name = "darkLabel10";
@@ -170,7 +170,7 @@
             // darkLabel9
             // 
             darkLabel9.AutoSize = true;
-            darkLabel9.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel9.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel9.Location = new Point(330, 188);
             darkLabel9.Margin = new Padding(4, 0, 4, 0);
             darkLabel9.Name = "darkLabel9";
@@ -181,7 +181,7 @@
             // darkLabel8
             // 
             darkLabel8.AutoSize = true;
-            darkLabel8.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel8.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel8.Location = new Point(330, 158);
             darkLabel8.Margin = new Padding(4, 0, 4, 0);
             darkLabel8.Name = "darkLabel8";
@@ -192,7 +192,7 @@
             // darkLabel7
             // 
             darkLabel7.AutoSize = true;
-            darkLabel7.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel7.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel7.Location = new Point(330, 102);
             darkLabel7.Margin = new Padding(4, 0, 4, 0);
             darkLabel7.Name = "darkLabel7";
@@ -210,7 +210,6 @@
             UseEffectModifierCB.Size = new Size(123, 19);
             UseEffectModifierCB.TabIndex = 158;
             UseEffectModifierCB.Text = "Use EffectModifier";
-            UseEffectModifierCB.UseVisualStyleBackColor = true;
             UseEffectModifierCB.CheckedChanged += UseEffectModifierCB_CheckedChanged;
             // 
             // UseEffectDurationCB
@@ -223,7 +222,6 @@
             UseEffectDurationCB.Size = new Size(124, 19);
             UseEffectDurationCB.TabIndex = 157;
             UseEffectDurationCB.Text = "Use EffectDuration";
-            UseEffectDurationCB.UseVisualStyleBackColor = true;
             UseEffectDurationCB.CheckedChanged += UseEffectDurationCB_CheckedChanged;
             // 
             // UseEffectIntervalCB
@@ -236,7 +234,6 @@
             UseEffectIntervalCB.Size = new Size(117, 19);
             UseEffectIntervalCB.TabIndex = 156;
             UseEffectIntervalCB.Text = "Use EffectInterval";
-            UseEffectIntervalCB.UseVisualStyleBackColor = true;
             UseEffectIntervalCB.CheckedChanged += UseEffectIntervalCB_CheckedChanged;
             // 
             // EffectModifierCB
@@ -247,16 +244,16 @@
             EffectModifierCB.Name = "EffectModifierCB";
             EffectModifierCB.Size = new Size(15, 14);
             EffectModifierCB.TabIndex = 155;
-            EffectModifierCB.UseVisualStyleBackColor = true;
             EffectModifierCB.Visible = false;
             // 
             // EffectIntervalNUD
             // 
-            EffectIntervalNUD.BackColor = Color.FromArgb(60, 63, 65);
-            EffectIntervalNUD.ForeColor = SystemColors.Control;
+            EffectIntervalNUD.BackColor = Color.FromArgb(56, 56, 56);
+            EffectIntervalNUD.ForeColor = Color.FromArgb(230, 230, 230);
             EffectIntervalNUD.Location = new Point(216, 332);
             EffectIntervalNUD.Margin = new Padding(4, 3, 4, 3);
             EffectIntervalNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            EffectIntervalNUD.BorderStyle = BorderStyle.FixedSingle;
             EffectIntervalNUD.Name = "EffectIntervalNUD";
             EffectIntervalNUD.Size = new Size(106, 23);
             EffectIntervalNUD.TabIndex = 153;
@@ -266,12 +263,13 @@
             // 
             // EffectDurationNUD
             // 
-            EffectDurationNUD.BackColor = Color.FromArgb(60, 63, 65);
-            EffectDurationNUD.ForeColor = SystemColors.Control;
+            EffectDurationNUD.BackColor = Color.FromArgb(56, 56, 56);
+            EffectDurationNUD.ForeColor = Color.FromArgb(230, 230, 230);
             EffectDurationNUD.Location = new Point(216, 362);
             EffectDurationNUD.Margin = new Padding(4, 3, 4, 3);
             EffectDurationNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             EffectDurationNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
+            EffectDurationNUD.BorderStyle = BorderStyle.FixedSingle;
             EffectDurationNUD.Name = "EffectDurationNUD";
             EffectDurationNUD.Size = new Size(106, 23);
             EffectDurationNUD.TabIndex = 154;
@@ -289,7 +287,6 @@
             UseParticleNameCB.Size = new Size(119, 19);
             UseParticleNameCB.TabIndex = 152;
             UseParticleNameCB.Text = "Use ParticleName";
-            UseParticleNameCB.UseVisualStyleBackColor = true;
             UseParticleNameCB.CheckedChanged += UseParticleNameCB_CheckedChanged;
             // 
             // UseVerticalOffsetCB
@@ -302,7 +299,6 @@
             UseVerticalOffsetCB.Size = new Size(118, 19);
             UseVerticalOffsetCB.TabIndex = 151;
             UseVerticalOffsetCB.Text = "Use VerticalOffset";
-            UseVerticalOffsetCB.UseVisualStyleBackColor = true;
             UseVerticalOffsetCB.CheckedChanged += UseVerticalOffsetCB_CheckedChanged;
             // 
             // UseVerticalLayersCB
@@ -315,7 +311,6 @@
             UseVerticalLayersCB.Size = new Size(119, 19);
             UseVerticalLayersCB.TabIndex = 150;
             UseVerticalLayersCB.Text = "Use VerticalLayers";
-            UseVerticalLayersCB.UseVisualStyleBackColor = true;
             UseVerticalLayersCB.CheckedChanged += UseVerticalLayersCB_CheckedChanged;
             // 
             // UseOuterPartDistCB
@@ -328,17 +323,17 @@
             UseOuterPartDistCB.Size = new Size(119, 19);
             UseOuterPartDistCB.TabIndex = 149;
             UseOuterPartDistCB.Text = "Use OuterPartDist";
-            UseOuterPartDistCB.UseVisualStyleBackColor = true;
             UseOuterPartDistCB.CheckedChanged += UseOuterPartDistCB_CheckedChanged;
             // 
             // VerticalOffsetNUD
             // 
-            VerticalOffsetNUD.BackColor = Color.FromArgb(60, 63, 65);
-            VerticalOffsetNUD.ForeColor = SystemColors.Control;
+            VerticalOffsetNUD.BackColor = Color.FromArgb(56, 56, 56);
+            VerticalOffsetNUD.ForeColor = Color.FromArgb(230, 230, 230);
             VerticalOffsetNUD.Location = new Point(216, 272);
             VerticalOffsetNUD.Margin = new Padding(4, 3, 4, 3);
             VerticalOffsetNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             VerticalOffsetNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
+            VerticalOffsetNUD.BorderStyle = BorderStyle.FixedSingle;
             VerticalOffsetNUD.Name = "VerticalOffsetNUD";
             VerticalOffsetNUD.Size = new Size(106, 23);
             VerticalOffsetNUD.TabIndex = 142;
@@ -356,15 +351,15 @@
             UseOuterOffsetCB.Size = new Size(110, 19);
             UseOuterOffsetCB.TabIndex = 145;
             UseOuterOffsetCB.Text = "Use OuterOffset";
-            UseOuterOffsetCB.UseVisualStyleBackColor = true;
             UseOuterOffsetCB.CheckedChanged += UseOuterOffsetCB_CheckedChanged;
             // 
             // ParticleNameTB
             // 
-            ParticleNameTB.BackColor = Color.FromArgb(60, 63, 65);
-            ParticleNameTB.ForeColor = SystemColors.Control;
+            ParticleNameTB.BackColor = Color.FromArgb(56, 56, 56);
+            ParticleNameTB.ForeColor = Color.FromArgb(230, 230, 230);
             ParticleNameTB.Location = new Point(216, 302);
             ParticleNameTB.Margin = new Padding(4, 3, 4, 3);
+            ParticleNameTB.BorderStyle = BorderStyle.FixedSingle;
             ParticleNameTB.Name = "ParticleNameTB";
             ParticleNameTB.Size = new Size(520, 23);
             ParticleNameTB.TabIndex = 127;
@@ -380,7 +375,6 @@
             UseOuterRingToggleCB.Size = new Size(138, 19);
             UseOuterRingToggleCB.TabIndex = 148;
             UseOuterRingToggleCB.Text = "Use OuterRingToggle";
-            UseOuterRingToggleCB.UseVisualStyleBackColor = true;
             UseOuterRingToggleCB.CheckedChanged += UseOuterRingToggleCB_CheckedChanged;
             // 
             // OuterRingToggleCB
@@ -391,7 +385,6 @@
             OuterRingToggleCB.Name = "OuterRingToggleCB";
             OuterRingToggleCB.Size = new Size(15, 14);
             OuterRingToggleCB.TabIndex = 144;
-            OuterRingToggleCB.UseVisualStyleBackColor = true;
             OuterRingToggleCB.Visible = false;
             // 
             // UseInnerPartDistCB
@@ -404,17 +397,17 @@
             UseInnerPartDistCB.Size = new Size(116, 19);
             UseInnerPartDistCB.TabIndex = 147;
             UseInnerPartDistCB.Text = "Use InnerPartDist";
-            UseInnerPartDistCB.UseVisualStyleBackColor = true;
             UseInnerPartDistCB.CheckedChanged += UseInnerPartDistCB_CheckedChanged;
             // 
             // OuterPartDistNUD
             // 
-            OuterPartDistNUD.BackColor = Color.FromArgb(60, 63, 65);
-            OuterPartDistNUD.ForeColor = SystemColors.Control;
+            OuterPartDistNUD.BackColor = Color.FromArgb(56, 56, 56);
+            OuterPartDistNUD.ForeColor = Color.FromArgb(230, 230, 230);
             OuterPartDistNUD.Location = new Point(216, 182);
             OuterPartDistNUD.Margin = new Padding(4, 3, 4, 3);
             OuterPartDistNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             OuterPartDistNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
+            OuterPartDistNUD.BorderStyle = BorderStyle.FixedSingle;
             OuterPartDistNUD.Name = "OuterPartDistNUD";
             OuterPartDistNUD.Size = new Size(106, 23);
             OuterPartDistNUD.TabIndex = 136;
@@ -424,12 +417,13 @@
             // 
             // VerticalLayersNUD
             // 
-            VerticalLayersNUD.BackColor = Color.FromArgb(60, 63, 65);
-            VerticalLayersNUD.ForeColor = SystemColors.Control;
+            VerticalLayersNUD.BackColor = Color.FromArgb(56, 56, 56);
+            VerticalLayersNUD.ForeColor = Color.FromArgb(230, 230, 230);
             VerticalLayersNUD.Location = new Point(216, 242);
             VerticalLayersNUD.Margin = new Padding(4, 3, 4, 3);
             VerticalLayersNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             VerticalLayersNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
+            VerticalLayersNUD.BorderStyle = BorderStyle.FixedSingle;
             VerticalLayersNUD.Name = "VerticalLayersNUD";
             VerticalLayersNUD.Size = new Size(106, 23);
             VerticalLayersNUD.TabIndex = 140;
@@ -447,16 +441,16 @@
             UseInnerRingCountCB.Size = new Size(132, 19);
             UseInnerRingCountCB.TabIndex = 146;
             UseInnerRingCountCB.Text = "Use InnerRingCount";
-            UseInnerRingCountCB.UseVisualStyleBackColor = true;
             UseInnerRingCountCB.CheckedChanged += UseInnerRingCountCB_CheckedChanged;
             // 
             // InnerRingCountNUD
             // 
-            InnerRingCountNUD.BackColor = Color.FromArgb(60, 63, 65);
-            InnerRingCountNUD.ForeColor = SystemColors.Control;
+            InnerRingCountNUD.BackColor = Color.FromArgb(56, 56, 56);
+            InnerRingCountNUD.ForeColor = Color.FromArgb(230, 230, 230);
             InnerRingCountNUD.Location = new Point(216, 99);
             InnerRingCountNUD.Margin = new Padding(4, 3, 4, 3);
             InnerRingCountNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            InnerRingCountNUD.BorderStyle = BorderStyle.FixedSingle;
             InnerRingCountNUD.Name = "InnerRingCountNUD";
             InnerRingCountNUD.Size = new Size(106, 23);
             InnerRingCountNUD.TabIndex = 130;
@@ -466,13 +460,14 @@
             // 
             // NegHeightNUD
             // 
-            NegHeightNUD.BackColor = Color.FromArgb(60, 63, 65);
+            NegHeightNUD.BackColor = Color.FromArgb(56, 56, 56);
             NegHeightNUD.DecimalPlaces = 2;
-            NegHeightNUD.ForeColor = SystemColors.Control;
+            NegHeightNUD.ForeColor = Color.FromArgb(230, 230, 230);
             NegHeightNUD.Location = new Point(579, 59);
             NegHeightNUD.Margin = new Padding(4, 3, 4, 3);
             NegHeightNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             NegHeightNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
+            NegHeightNUD.BorderStyle = BorderStyle.FixedSingle;
             NegHeightNUD.Name = "NegHeightNUD";
             NegHeightNUD.Size = new Size(158, 23);
             NegHeightNUD.TabIndex = 128;
@@ -482,7 +477,7 @@
             // darkLabel19
             // 
             darkLabel19.AutoSize = true;
-            darkLabel19.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel19.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel19.Location = new Point(505, 61);
             darkLabel19.Margin = new Padding(4, 0, 4, 0);
             darkLabel19.Name = "darkLabel19";
@@ -492,13 +487,14 @@
             // 
             // PosHeightNUD
             // 
-            PosHeightNUD.BackColor = Color.FromArgb(60, 63, 65);
+            PosHeightNUD.BackColor = Color.FromArgb(56, 56, 56);
             PosHeightNUD.DecimalPlaces = 2;
-            PosHeightNUD.ForeColor = SystemColors.Control;
+            PosHeightNUD.ForeColor = Color.FromArgb(230, 230, 230);
             PosHeightNUD.Location = new Point(329, 59);
             PosHeightNUD.Margin = new Padding(4, 3, 4, 3);
             PosHeightNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             PosHeightNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
+            PosHeightNUD.BorderStyle = BorderStyle.FixedSingle;
             PosHeightNUD.Name = "PosHeightNUD";
             PosHeightNUD.Size = new Size(160, 23);
             PosHeightNUD.TabIndex = 126;
@@ -508,7 +504,7 @@
             // darkLabel20
             // 
             darkLabel20.AutoSize = true;
-            darkLabel20.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel20.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel20.Location = new Point(258, 61);
             darkLabel20.Margin = new Padding(4, 0, 4, 0);
             darkLabel20.Name = "darkLabel20";
@@ -518,13 +514,14 @@
             // 
             // RadiusNUD
             // 
-            RadiusNUD.BackColor = Color.FromArgb(60, 63, 65);
+            RadiusNUD.BackColor = Color.FromArgb(56, 56, 56);
             RadiusNUD.DecimalPlaces = 2;
-            RadiusNUD.ForeColor = SystemColors.Control;
+            RadiusNUD.ForeColor = Color.FromArgb(230, 230, 230);
             RadiusNUD.Location = new Point(94, 59);
             RadiusNUD.Margin = new Padding(4, 3, 4, 3);
             RadiusNUD.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
             RadiusNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
+            RadiusNUD.BorderStyle = BorderStyle.FixedSingle;
             RadiusNUD.Name = "RadiusNUD";
             RadiusNUD.Size = new Size(160, 23);
             RadiusNUD.TabIndex = 124;
@@ -534,7 +531,7 @@
             // darkLabel21
             // 
             darkLabel21.AutoSize = true;
-            darkLabel21.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel21.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel21.Location = new Point(21, 61);
             darkLabel21.Margin = new Padding(4, 0, 4, 0);
             darkLabel21.Name = "darkLabel21";
@@ -544,13 +541,14 @@
             // 
             // posZNUD
             // 
-            posZNUD.BackColor = Color.FromArgb(60, 63, 65);
+            posZNUD.BackColor = Color.FromArgb(56, 56, 56);
             posZNUD.DecimalPlaces = 4;
-            posZNUD.ForeColor = SystemColors.Control;
+            posZNUD.ForeColor = Color.FromArgb(230, 230, 230);
             posZNUD.Location = new Point(428, 29);
             posZNUD.Margin = new Padding(4, 3, 4, 3);
             posZNUD.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
             posZNUD.Minimum = new decimal(new int[] { 50000, 0, 0, int.MinValue });
+            posZNUD.BorderStyle = BorderStyle.FixedSingle;
             posZNUD.Name = "posZNUD";
             posZNUD.Size = new Size(160, 23);
             posZNUD.TabIndex = 123;
@@ -559,12 +557,13 @@
             // 
             // OuterOffsetNUD
             // 
-            OuterOffsetNUD.BackColor = Color.FromArgb(60, 63, 65);
-            OuterOffsetNUD.ForeColor = SystemColors.Control;
+            OuterOffsetNUD.BackColor = Color.FromArgb(56, 56, 56);
+            OuterOffsetNUD.ForeColor = Color.FromArgb(230, 230, 230);
             OuterOffsetNUD.Location = new Point(216, 212);
             OuterOffsetNUD.Margin = new Padding(4, 3, 4, 3);
             OuterOffsetNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             OuterOffsetNUD.Minimum = new decimal(new int[] { 20000, 0, 0, int.MinValue });
+            OuterOffsetNUD.BorderStyle = BorderStyle.FixedSingle;
             OuterOffsetNUD.Name = "OuterOffsetNUD";
             OuterOffsetNUD.Size = new Size(106, 23);
             OuterOffsetNUD.TabIndex = 138;
@@ -574,13 +573,14 @@
             // 
             // posYNUD
             // 
-            posYNUD.BackColor = Color.FromArgb(60, 63, 65);
+            posYNUD.BackColor = Color.FromArgb(56, 56, 56);
             posYNUD.DecimalPlaces = 4;
-            posYNUD.ForeColor = SystemColors.Control;
+            posYNUD.ForeColor = Color.FromArgb(230, 230, 230);
             posYNUD.Location = new Point(261, 29);
             posYNUD.Margin = new Padding(4, 3, 4, 3);
             posYNUD.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
             posYNUD.Minimum = new decimal(new int[] { 50000, 0, 0, int.MinValue });
+            posYNUD.BorderStyle = BorderStyle.FixedSingle;
             posYNUD.Name = "posYNUD";
             posYNUD.Size = new Size(160, 23);
             posYNUD.TabIndex = 122;
@@ -589,13 +589,14 @@
             // 
             // PosXNUD
             // 
-            PosXNUD.BackColor = Color.FromArgb(60, 63, 65);
+            PosXNUD.BackColor = Color.FromArgb(56, 56, 56);
             PosXNUD.DecimalPlaces = 4;
-            PosXNUD.ForeColor = SystemColors.Control;
+            PosXNUD.ForeColor = Color.FromArgb(230, 230, 230);
             PosXNUD.Location = new Point(94, 29);
             PosXNUD.Margin = new Padding(4, 3, 4, 3);
             PosXNUD.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
             PosXNUD.Minimum = new decimal(new int[] { 50000, 0, 0, int.MinValue });
+            PosXNUD.BorderStyle = BorderStyle.FixedSingle;
             PosXNUD.Name = "PosXNUD";
             PosXNUD.Size = new Size(160, 23);
             PosXNUD.TabIndex = 120;
@@ -605,7 +606,7 @@
             // darkLabel69
             // 
             darkLabel69.AutoSize = true;
-            darkLabel69.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel69.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel69.Location = new Point(21, 31);
             darkLabel69.Margin = new Padding(4, 0, 4, 0);
             darkLabel69.Name = "darkLabel69";
@@ -615,12 +616,13 @@
             // 
             // InnerPartDistNUD
             // 
-            InnerPartDistNUD.BackColor = Color.FromArgb(60, 63, 65);
-            InnerPartDistNUD.ForeColor = SystemColors.Control;
+            InnerPartDistNUD.BackColor = Color.FromArgb(56, 56, 56);
+            InnerPartDistNUD.ForeColor = Color.FromArgb(230, 230, 230);
             InnerPartDistNUD.Location = new Point(216, 129);
             InnerPartDistNUD.Margin = new Padding(4, 3, 4, 3);
             InnerPartDistNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             InnerPartDistNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
+            InnerPartDistNUD.BorderStyle = BorderStyle.FixedSingle;
             InnerPartDistNUD.Name = "InnerPartDistNUD";
             InnerPartDistNUD.Size = new Size(106, 23);
             InnerPartDistNUD.TabIndex = 132;
@@ -632,9 +634,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox35);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "cfgeffectAreaDataControl";
             Size = new Size(753, 432);
             groupBox35.ResumeLayout(false);
@@ -658,44 +660,44 @@
 
         #endregion
 
-        private GroupBox groupBox35;
+        private Day2eEditor.DarkGroupBox groupBox35;
         private RichTextBox richTextBox1;
         private Label darkLabel11;
         private Label darkLabel10;
         private Label darkLabel9;
         private Label darkLabel8;
         private Label darkLabel7;
-        private CheckBox UseEffectModifierCB;
-        private CheckBox UseEffectDurationCB;
-        private CheckBox UseEffectIntervalCB;
-        private CheckBox EffectModifierCB;
-        private NumericUpDown EffectIntervalNUD;
-        private NumericUpDown EffectDurationNUD;
-        private CheckBox UseParticleNameCB;
-        private CheckBox UseVerticalOffsetCB;
-        private CheckBox UseVerticalLayersCB;
-        private CheckBox UseOuterPartDistCB;
-        private NumericUpDown VerticalOffsetNUD;
-        private CheckBox UseOuterOffsetCB;
+        private Day2eEditor.DarkCheckBox UseEffectModifierCB;
+        private Day2eEditor.DarkCheckBox UseEffectDurationCB;
+        private Day2eEditor.DarkCheckBox UseEffectIntervalCB;
+        private Day2eEditor.DarkCheckBox EffectModifierCB;
+        private Day2eEditor.DarkNumericUpDown EffectIntervalNUD;
+        private Day2eEditor.DarkNumericUpDown EffectDurationNUD;
+        private Day2eEditor.DarkCheckBox UseParticleNameCB;
+        private Day2eEditor.DarkCheckBox UseVerticalOffsetCB;
+        private Day2eEditor.DarkCheckBox UseVerticalLayersCB;
+        private Day2eEditor.DarkCheckBox UseOuterPartDistCB;
+        private Day2eEditor.DarkNumericUpDown VerticalOffsetNUD;
+        private Day2eEditor.DarkCheckBox UseOuterOffsetCB;
         private TextBox ParticleNameTB;
-        private CheckBox UseOuterRingToggleCB;
-        private CheckBox OuterRingToggleCB;
-        private CheckBox UseInnerPartDistCB;
-        private NumericUpDown OuterPartDistNUD;
-        private NumericUpDown VerticalLayersNUD;
-        private CheckBox UseInnerRingCountCB;
-        private NumericUpDown InnerRingCountNUD;
-        private NumericUpDown NegHeightNUD;
+        private Day2eEditor.DarkCheckBox UseOuterRingToggleCB;
+        private Day2eEditor.DarkCheckBox OuterRingToggleCB;
+        private Day2eEditor.DarkCheckBox UseInnerPartDistCB;
+        private Day2eEditor.DarkNumericUpDown OuterPartDistNUD;
+        private Day2eEditor.DarkNumericUpDown VerticalLayersNUD;
+        private Day2eEditor.DarkCheckBox UseInnerRingCountCB;
+        private Day2eEditor.DarkNumericUpDown InnerRingCountNUD;
+        private Day2eEditor.DarkNumericUpDown NegHeightNUD;
         private Label darkLabel19;
-        private NumericUpDown PosHeightNUD;
+        private Day2eEditor.DarkNumericUpDown PosHeightNUD;
         private Label darkLabel20;
-        private NumericUpDown RadiusNUD;
+        private Day2eEditor.DarkNumericUpDown RadiusNUD;
         private Label darkLabel21;
-        private NumericUpDown posZNUD;
-        private NumericUpDown OuterOffsetNUD;
-        private NumericUpDown posYNUD;
-        private NumericUpDown PosXNUD;
+        private Day2eEditor.DarkNumericUpDown posZNUD;
+        private Day2eEditor.DarkNumericUpDown OuterOffsetNUD;
+        private Day2eEditor.DarkNumericUpDown posYNUD;
+        private Day2eEditor.DarkNumericUpDown PosXNUD;
         private Label darkLabel69;
-        private NumericUpDown InnerPartDistNUD;
+        private Day2eEditor.DarkNumericUpDown InnerPartDistNUD;
     }
 }

@@ -28,11 +28,11 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
             label1 = new Label();
             label2 = new Label();
-            StartDecayLifetimeNUD = new NumericUpDown();
-            FinishDecayLifetimeNUD = new NumericUpDown();
+            StartDecayLifetimeNUD = new Day2eEditor.DarkNumericUpDown();
+            FinishDecayLifetimeNUD = new Day2eEditor.DarkNumericUpDown();
             groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)StartDecayLifetimeNUD).BeginInit();
             ((System.ComponentModel.ISupportInitialize)FinishDecayLifetimeNUD).BeginInit();
@@ -44,7 +44,6 @@
             groupBox1.Controls.Add(StartDecayLifetimeNUD);
             groupBox1.Controls.Add(label2);
             groupBox1.Controls.Add(label1);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
             groupBox1.Size = new Size(311, 87);
@@ -72,12 +71,13 @@
             // 
             // StartDecayLifetimeNUD
             // 
-            StartDecayLifetimeNUD.BackColor = Color.FromArgb(60, 63, 65);
+            StartDecayLifetimeNUD.BackColor = Color.FromArgb(56, 56, 56);
             StartDecayLifetimeNUD.DecimalPlaces = 1;
-            StartDecayLifetimeNUD.ForeColor = SystemColors.Control;
+            StartDecayLifetimeNUD.ForeColor = Color.FromArgb(230, 230, 230);
             StartDecayLifetimeNUD.Location = new Point(151, 22);
             StartDecayLifetimeNUD.Margin = new Padding(4, 3, 4, 3);
             StartDecayLifetimeNUD.Maximum = new decimal(new int[] { 1410065407, 2, 0, 0 });
+            StartDecayLifetimeNUD.BorderStyle = BorderStyle.FixedSingle;
             StartDecayLifetimeNUD.Name = "StartDecayLifetimeNUD";
             StartDecayLifetimeNUD.Size = new Size(148, 23);
             StartDecayLifetimeNUD.TabIndex = 13;
@@ -86,12 +86,13 @@
             // 
             // FinishDecayLifetimeNUD
             // 
-            FinishDecayLifetimeNUD.BackColor = Color.FromArgb(60, 63, 65);
+            FinishDecayLifetimeNUD.BackColor = Color.FromArgb(56, 56, 56);
             FinishDecayLifetimeNUD.DecimalPlaces = 1;
-            FinishDecayLifetimeNUD.ForeColor = SystemColors.Control;
+            FinishDecayLifetimeNUD.ForeColor = Color.FromArgb(230, 230, 230);
             FinishDecayLifetimeNUD.Location = new Point(151, 51);
             FinishDecayLifetimeNUD.Margin = new Padding(4, 3, 4, 3);
             FinishDecayLifetimeNUD.Maximum = new decimal(new int[] { 1410065407, 2, 0, 0 });
+            FinishDecayLifetimeNUD.BorderStyle = BorderStyle.FixedSingle;
             FinishDecayLifetimeNUD.Name = "FinishDecayLifetimeNUD";
             FinishDecayLifetimeNUD.Size = new Size(148, 23);
             FinishDecayLifetimeNUD.TabIndex = 14;
@@ -102,9 +103,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionMissionEventContaminatedAreaControl";
             Size = new Size(311, 87);
             groupBox1.ResumeLayout(false);
@@ -116,10 +117,10 @@
 
         #endregion
 
-        private GroupBox groupBox1;
+        private Day2eEditor.DarkGroupBox groupBox1;
         private Label label2;
         private Label label1;
-        private NumericUpDown FinishDecayLifetimeNUD;
-        private NumericUpDown StartDecayLifetimeNUD;
+        private Day2eEditor.DarkNumericUpDown FinishDecayLifetimeNUD;
+        private Day2eEditor.DarkNumericUpDown StartDecayLifetimeNUD;
     }
 }

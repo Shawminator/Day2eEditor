@@ -28,11 +28,11 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox7 = new GroupBox();
-            EnableInventoryCargoTidyCB = new CheckBox();
-            ForceExactCEItemLifetimeCB = new CheckBox();
+            groupBox7 = new Day2eEditor.DarkGroupBox();
+            EnableInventoryCargoTidyCB = new Day2eEditor.DarkCheckBox();
+            ForceExactCEItemLifetimeCB = new Day2eEditor.DarkCheckBox();
             darkLabel215 = new Label();
-            ServerUpdateRateLimitNUD = new NumericUpDown();
+            ServerUpdateRateLimitNUD = new Day2eEditor.DarkNumericUpDown();
             groupBox7.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)ServerUpdateRateLimitNUD).BeginInit();
             SuspendLayout();
@@ -43,7 +43,6 @@
             groupBox7.Controls.Add(ForceExactCEItemLifetimeCB);
             groupBox7.Controls.Add(darkLabel215);
             groupBox7.Controls.Add(ServerUpdateRateLimitNUD);
-            groupBox7.ForeColor = SystemColors.Control;
             groupBox7.Location = new Point(0, 0);
             groupBox7.Margin = new Padding(4, 3, 4, 3);
             groupBox7.Name = "groupBox7";
@@ -56,7 +55,7 @@
             // EnableInventoryCargoTidyCB
             // 
             EnableInventoryCargoTidyCB.AutoSize = true;
-            EnableInventoryCargoTidyCB.ForeColor = SystemColors.Control;
+            EnableInventoryCargoTidyCB.ForeColor = Color.FromArgb(230, 230, 230);
             EnableInventoryCargoTidyCB.Location = new Point(8, 78);
             EnableInventoryCargoTidyCB.Margin = new Padding(4, 3, 4, 3);
             EnableInventoryCargoTidyCB.Name = "EnableInventoryCargoTidyCB";
@@ -64,13 +63,12 @@
             EnableInventoryCargoTidyCB.TabIndex = 41;
             EnableInventoryCargoTidyCB.Text = "Enable Inventory Cargo Tidy";
             EnableInventoryCargoTidyCB.TextAlign = ContentAlignment.MiddleRight;
-            EnableInventoryCargoTidyCB.UseVisualStyleBackColor = true;
             EnableInventoryCargoTidyCB.CheckedChanged += EnableInventoryCargoTidyCB_CheckedChanged;
             // 
             // ForceExactCEItemLifetimeCB
             // 
             ForceExactCEItemLifetimeCB.AutoSize = true;
-            ForceExactCEItemLifetimeCB.ForeColor = SystemColors.Control;
+            ForceExactCEItemLifetimeCB.ForeColor = Color.FromArgb(230, 230, 230);
             ForceExactCEItemLifetimeCB.Location = new Point(8, 52);
             ForceExactCEItemLifetimeCB.Margin = new Padding(4, 3, 4, 3);
             ForceExactCEItemLifetimeCB.Name = "ForceExactCEItemLifetimeCB";
@@ -78,13 +76,12 @@
             ForceExactCEItemLifetimeCB.TabIndex = 40;
             ForceExactCEItemLifetimeCB.Text = "Force Exact CE Item Lifetime";
             ForceExactCEItemLifetimeCB.TextAlign = ContentAlignment.MiddleRight;
-            ForceExactCEItemLifetimeCB.UseVisualStyleBackColor = true;
             ForceExactCEItemLifetimeCB.CheckedChanged += ForceExactCEItemLifetimeCB_CheckedChanged;
             // 
             // darkLabel215
             // 
             darkLabel215.AutoSize = true;
-            darkLabel215.ForeColor = SystemColors.Control;
+            darkLabel215.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel215.Location = new Point(92, 27);
             darkLabel215.Margin = new Padding(4, 0, 4, 0);
             darkLabel215.Name = "darkLabel215";
@@ -94,11 +91,12 @@
             // 
             // ServerUpdateRateLimitNUD
             // 
-            ServerUpdateRateLimitNUD.BackColor = Color.FromArgb(60, 63, 65);
-            ServerUpdateRateLimitNUD.ForeColor = SystemColors.Control;
+            ServerUpdateRateLimitNUD.BackColor = Color.FromArgb(56, 56, 56);
+            ServerUpdateRateLimitNUD.ForeColor = Color.FromArgb(230, 230, 230);
             ServerUpdateRateLimitNUD.Location = new Point(8, 22);
             ServerUpdateRateLimitNUD.Margin = new Padding(4, 3, 4, 3);
             ServerUpdateRateLimitNUD.Maximum = new decimal(new int[] { 1000, 0, 0, 0 });
+            ServerUpdateRateLimitNUD.BorderStyle = BorderStyle.FixedSingle;
             ServerUpdateRateLimitNUD.Name = "ServerUpdateRateLimitNUD";
             ServerUpdateRateLimitNUD.Size = new Size(76, 23);
             ServerUpdateRateLimitNUD.TabIndex = 1;
@@ -109,9 +107,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox7);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionCoreControl";
             Size = new Size(351, 114);
             groupBox7.ResumeLayout(false);
@@ -122,10 +120,10 @@
 
         #endregion
 
-        private GroupBox groupBox7;
-        private CheckBox EnableInventoryCargoTidyCB;
-        private CheckBox ForceExactCEItemLifetimeCB;
+        private Day2eEditor.DarkGroupBox groupBox7;
+        private Day2eEditor.DarkCheckBox EnableInventoryCargoTidyCB;
+        private Day2eEditor.DarkCheckBox ForceExactCEItemLifetimeCB;
         private Label darkLabel215;
-        private NumericUpDown ServerUpdateRateLimitNUD;
+        private Day2eEditor.DarkNumericUpDown ServerUpdateRateLimitNUD;
     }
 }

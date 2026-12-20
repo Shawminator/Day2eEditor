@@ -35,12 +35,12 @@ namespace EconomyPlugin
                 Cat = selectedNodes[0].Tag as Category;
                 isCat = true;
                 CollectionNameTB.Text = Cat.Name;
-                label1.Text = "Category:-";
+                label1.Text = "Category";
             }
             else
             {
                 CollectionNameTB.Text = _data.FileName;
-                label1.Text = "Filename:-";
+                label1.Text = "Filename";
             }
 
         }

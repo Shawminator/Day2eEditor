@@ -28,9 +28,9 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox45 = new GroupBox();
-            SetRandomHealthCB = new CheckBox();
-            EnableCustomClothingCB = new CheckBox();
+            groupBox45 = new Day2eEditor.DarkGroupBox();
+            SetRandomHealthCB = new Day2eEditor.DarkCheckBox();
+            EnableCustomClothingCB = new Day2eEditor.DarkCheckBox();
             label1 = new Label();
             label2 = new Label();
             groupBox45.SuspendLayout();
@@ -42,7 +42,6 @@
             groupBox45.Controls.Add(label1);
             groupBox45.Controls.Add(SetRandomHealthCB);
             groupBox45.Controls.Add(EnableCustomClothingCB);
-            groupBox45.ForeColor = SystemColors.Control;
             groupBox45.Location = new Point(0, 0);
             groupBox45.Margin = new Padding(4, 3, 4, 3);
             groupBox45.Name = "groupBox45";
@@ -61,7 +60,6 @@
             SetRandomHealthCB.Size = new Size(15, 14);
             SetRandomHealthCB.TabIndex = 1;
             SetRandomHealthCB.Tag = "SetRandomHealth";
-            SetRandomHealthCB.UseVisualStyleBackColor = true;
             SetRandomHealthCB.CheckedChanged += SetRandomHealthCB_CheckedChanged;
             // 
             // EnableCustomClothingCB
@@ -73,7 +71,6 @@
             EnableCustomClothingCB.Size = new Size(15, 14);
             EnableCustomClothingCB.TabIndex = 0;
             EnableCustomClothingCB.Tag = "EnableCustomClothing";
-            EnableCustomClothingCB.UseVisualStyleBackColor = true;
             EnableCustomClothingCB.CheckedChanged += EnableCustomClothingCB_CheckedChanged;
             // 
             // label1
@@ -98,9 +95,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox45);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionStartingClothingGeneralControl";
             Size = new Size(214, 87);
             groupBox45.ResumeLayout(false);
@@ -110,10 +107,10 @@
 
         #endregion
 
-        private GroupBox groupBox45;
+        private Day2eEditor.DarkGroupBox groupBox45;
         private Label label2;
         private Label label1;
-        private CheckBox SetRandomHealthCB;
-        private CheckBox EnableCustomClothingCB;
+        private Day2eEditor.DarkCheckBox SetRandomHealthCB;
+        private Day2eEditor.DarkCheckBox EnableCustomClothingCB;
     }
 }

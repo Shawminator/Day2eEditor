@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            CFGUBreadCrumbGB = new GroupBox();
+            CFGUBreadCrumbGB = new Day2eEditor.DarkGroupBox();
             CommentTB = new TextBox();
             label3 = new Label();
             CFGUBreadCrumbGB.SuspendLayout();
@@ -38,7 +38,6 @@
             // 
             CFGUBreadCrumbGB.Controls.Add(CommentTB);
             CFGUBreadCrumbGB.Controls.Add(label3);
-            CFGUBreadCrumbGB.ForeColor = SystemColors.Control;
             CFGUBreadCrumbGB.Location = new Point(0, 0);
             CFGUBreadCrumbGB.Margin = new Padding(4, 3, 4, 3);
             CFGUBreadCrumbGB.Name = "CFGUBreadCrumbGB";
@@ -50,9 +49,10 @@
             // 
             // CommentTB
             // 
-            CommentTB.BackColor = Color.FromArgb(60, 63, 65);
-            CommentTB.ForeColor = SystemColors.Control;
+            CommentTB.BackColor = Color.FromArgb(56, 56, 56);
+            CommentTB.ForeColor = Color.FromArgb(230, 230, 230);
             CommentTB.Location = new Point(107, 22);
+            CommentTB.BorderStyle = BorderStyle.FixedSingle;
             CommentTB.Name = "CommentTB";
             CommentTB.Size = new Size(380, 23);
             CommentTB.TabIndex = 223;
@@ -61,7 +61,7 @@
             // label3
             // 
             label3.AutoSize = true;
-            label3.ForeColor = Color.FromArgb(220, 220, 220);
+            label3.ForeColor = Color.FromArgb(230, 230, 230);
             label3.Location = new Point(15, 25);
             label3.Margin = new Padding(4, 0, 4, 0);
             label3.Name = "label3";
@@ -73,9 +73,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(CFGUBreadCrumbGB);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExternalvaluecontrollertypeControl";
             Size = new Size(499, 55);
             CFGUBreadCrumbGB.ResumeLayout(false);
@@ -85,7 +85,7 @@
 
         #endregion
 
-        private GroupBox CFGUBreadCrumbGB;
+        private Day2eEditor.DarkGroupBox CFGUBreadCrumbGB;
         private TextBox CommentTB;
         private Label label3;
     }

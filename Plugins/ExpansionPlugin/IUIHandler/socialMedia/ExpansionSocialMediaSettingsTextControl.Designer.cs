@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox29 = new GroupBox();
+            groupBox29 = new Day2eEditor.DarkGroupBox();
             ExpansionNewsFeedTextSettingTitleTB = new TextBox();
             label4 = new Label();
             ExpansionNewsFeedTextSettingTextTB = new TextBox();
@@ -42,7 +42,6 @@
             groupBox29.Controls.Add(label4);
             groupBox29.Controls.Add(ExpansionNewsFeedTextSettingTextTB);
             groupBox29.Controls.Add(label6);
-            groupBox29.ForeColor = SystemColors.Control;
             groupBox29.Location = new Point(0, 0);
             groupBox29.Margin = new Padding(4, 3, 4, 3);
             groupBox29.Name = "groupBox29";
@@ -54,10 +53,11 @@
             // 
             // ExpansionNewsFeedTextSettingTitleTB
             // 
-            ExpansionNewsFeedTextSettingTitleTB.BackColor = Color.FromArgb(60, 63, 65);
-            ExpansionNewsFeedTextSettingTitleTB.ForeColor = SystemColors.Control;
+            ExpansionNewsFeedTextSettingTitleTB.BackColor = Color.FromArgb(56, 56, 56);
+            ExpansionNewsFeedTextSettingTitleTB.ForeColor = Color.FromArgb(230, 230, 230);
             ExpansionNewsFeedTextSettingTitleTB.Location = new Point(50, 26);
             ExpansionNewsFeedTextSettingTitleTB.Margin = new Padding(4, 3, 4, 3);
+            ExpansionNewsFeedTextSettingTitleTB.BorderStyle = BorderStyle.FixedSingle;
             ExpansionNewsFeedTextSettingTitleTB.Name = "ExpansionNewsFeedTextSettingTitleTB";
             ExpansionNewsFeedTextSettingTitleTB.Size = new Size(324, 23);
             ExpansionNewsFeedTextSettingTitleTB.TabIndex = 3;
@@ -75,10 +75,11 @@
             // 
             // ExpansionNewsFeedTextSettingTextTB
             // 
-            ExpansionNewsFeedTextSettingTextTB.BackColor = Color.FromArgb(60, 63, 65);
-            ExpansionNewsFeedTextSettingTextTB.ForeColor = SystemColors.Control;
+            ExpansionNewsFeedTextSettingTextTB.BackColor = Color.FromArgb(56, 56, 56);
+            ExpansionNewsFeedTextSettingTextTB.ForeColor = Color.FromArgb(230, 230, 230);
             ExpansionNewsFeedTextSettingTextTB.Location = new Point(50, 55);
             ExpansionNewsFeedTextSettingTextTB.Margin = new Padding(4, 3, 4, 3);
+            ExpansionNewsFeedTextSettingTextTB.BorderStyle = BorderStyle.FixedSingle;
             ExpansionNewsFeedTextSettingTextTB.Name = "ExpansionNewsFeedTextSettingTextTB";
             ExpansionNewsFeedTextSettingTextTB.Size = new Size(324, 23);
             ExpansionNewsFeedTextSettingTextTB.TabIndex = 4;
@@ -98,9 +99,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox29);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionSocialMediaSettingsTextControl";
             Size = new Size(386, 89);
             groupBox29.ResumeLayout(false);
@@ -110,7 +111,7 @@
 
         #endregion
 
-        private GroupBox groupBox29;
+        private Day2eEditor.DarkGroupBox groupBox29;
         private TextBox ExpansionNewsFeedTextSettingTitleTB;
         private Label label4;
         private TextBox ExpansionNewsFeedTextSettingTextTB;

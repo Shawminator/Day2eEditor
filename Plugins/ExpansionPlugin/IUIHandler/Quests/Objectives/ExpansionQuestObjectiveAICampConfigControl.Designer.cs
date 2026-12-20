@@ -28,13 +28,13 @@
         /// </summary>
         private void InitializeComponent()
         {
-            ObjectivesTresureHuntGB = new GroupBox();
+            ObjectivesTresureHuntGB = new Day2eEditor.DarkGroupBox();
             darkLabel100 = new Label();
-            QuestObjectovesInfectedDeletionRadiusNUD = new NumericUpDown();
+            QuestObjectovesInfectedDeletionRadiusNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel64 = new Label();
             darkLabel65 = new Label();
-            ObjectivesAICampMinDistanceNUD = new NumericUpDown();
-            ObjectivesAICampMaxDistanceNUD = new NumericUpDown();
+            ObjectivesAICampMinDistanceNUD = new Day2eEditor.DarkNumericUpDown();
+            ObjectivesAICampMaxDistanceNUD = new Day2eEditor.DarkNumericUpDown();
             ObjectivesTresureHuntGB.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)QuestObjectovesInfectedDeletionRadiusNUD).BeginInit();
             ((System.ComponentModel.ISupportInitialize)ObjectivesAICampMinDistanceNUD).BeginInit();
@@ -49,7 +49,6 @@
             ObjectivesTresureHuntGB.Controls.Add(darkLabel65);
             ObjectivesTresureHuntGB.Controls.Add(ObjectivesAICampMinDistanceNUD);
             ObjectivesTresureHuntGB.Controls.Add(ObjectivesAICampMaxDistanceNUD);
-            ObjectivesTresureHuntGB.ForeColor = SystemColors.Control;
             ObjectivesTresureHuntGB.Location = new Point(0, 0);
             ObjectivesTresureHuntGB.Margin = new Padding(4, 3, 4, 3);
             ObjectivesTresureHuntGB.Name = "ObjectivesTresureHuntGB";
@@ -62,7 +61,7 @@
             // darkLabel100
             // 
             darkLabel100.AutoSize = true;
-            darkLabel100.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel100.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel100.Location = new Point(15, 25);
             darkLabel100.Margin = new Padding(4, 0, 4, 0);
             darkLabel100.Name = "darkLabel100";
@@ -72,11 +71,12 @@
             // 
             // QuestObjectovesInfectedDeletionRadiusNUD
             // 
-            QuestObjectovesInfectedDeletionRadiusNUD.BackColor = Color.FromArgb(60, 63, 65);
-            QuestObjectovesInfectedDeletionRadiusNUD.ForeColor = SystemColors.Control;
+            QuestObjectovesInfectedDeletionRadiusNUD.BackColor = Color.FromArgb(56, 56, 56);
+            QuestObjectovesInfectedDeletionRadiusNUD.ForeColor = Color.FromArgb(230, 230, 230);
             QuestObjectovesInfectedDeletionRadiusNUD.Location = new Point(174, 23);
             QuestObjectovesInfectedDeletionRadiusNUD.Margin = new Padding(4, 3, 4, 3);
             QuestObjectovesInfectedDeletionRadiusNUD.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
+            QuestObjectovesInfectedDeletionRadiusNUD.BorderStyle = BorderStyle.FixedSingle;
             QuestObjectovesInfectedDeletionRadiusNUD.Name = "QuestObjectovesInfectedDeletionRadiusNUD";
             QuestObjectovesInfectedDeletionRadiusNUD.Size = new Size(124, 23);
             QuestObjectovesInfectedDeletionRadiusNUD.TabIndex = 278;
@@ -86,7 +86,7 @@
             // darkLabel64
             // 
             darkLabel64.AutoSize = true;
-            darkLabel64.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel64.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel64.Location = new Point(15, 85);
             darkLabel64.Margin = new Padding(4, 0, 4, 0);
             darkLabel64.Name = "darkLabel64";
@@ -97,7 +97,7 @@
             // darkLabel65
             // 
             darkLabel65.AutoSize = true;
-            darkLabel65.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel65.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel65.Location = new Point(15, 55);
             darkLabel65.Margin = new Padding(4, 0, 4, 0);
             darkLabel65.Name = "darkLabel65";
@@ -107,13 +107,14 @@
             // 
             // ObjectivesAICampMinDistanceNUD
             // 
-            ObjectivesAICampMinDistanceNUD.BackColor = Color.FromArgb(60, 63, 65);
+            ObjectivesAICampMinDistanceNUD.BackColor = Color.FromArgb(56, 56, 56);
             ObjectivesAICampMinDistanceNUD.DecimalPlaces = 2;
-            ObjectivesAICampMinDistanceNUD.ForeColor = SystemColors.Control;
+            ObjectivesAICampMinDistanceNUD.ForeColor = Color.FromArgb(230, 230, 230);
             ObjectivesAICampMinDistanceNUD.Location = new Point(174, 53);
             ObjectivesAICampMinDistanceNUD.Margin = new Padding(4, 3, 4, 3);
             ObjectivesAICampMinDistanceNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             ObjectivesAICampMinDistanceNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
+            ObjectivesAICampMinDistanceNUD.BorderStyle = BorderStyle.FixedSingle;
             ObjectivesAICampMinDistanceNUD.Name = "ObjectivesAICampMinDistanceNUD";
             ObjectivesAICampMinDistanceNUD.Size = new Size(124, 23);
             ObjectivesAICampMinDistanceNUD.TabIndex = 274;
@@ -122,13 +123,14 @@
             // 
             // ObjectivesAICampMaxDistanceNUD
             // 
-            ObjectivesAICampMaxDistanceNUD.BackColor = Color.FromArgb(60, 63, 65);
+            ObjectivesAICampMaxDistanceNUD.BackColor = Color.FromArgb(56, 56, 56);
             ObjectivesAICampMaxDistanceNUD.DecimalPlaces = 2;
-            ObjectivesAICampMaxDistanceNUD.ForeColor = SystemColors.Control;
+            ObjectivesAICampMaxDistanceNUD.ForeColor = Color.FromArgb(230, 230, 230);
             ObjectivesAICampMaxDistanceNUD.Location = new Point(174, 83);
             ObjectivesAICampMaxDistanceNUD.Margin = new Padding(4, 3, 4, 3);
             ObjectivesAICampMaxDistanceNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             ObjectivesAICampMaxDistanceNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
+            ObjectivesAICampMaxDistanceNUD.BorderStyle = BorderStyle.FixedSingle;
             ObjectivesAICampMaxDistanceNUD.Name = "ObjectivesAICampMaxDistanceNUD";
             ObjectivesAICampMaxDistanceNUD.Size = new Size(124, 23);
             ObjectivesAICampMaxDistanceNUD.TabIndex = 275;
@@ -139,9 +141,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(ObjectivesTresureHuntGB);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionQuestObjectiveAICampConfigControl";
             Size = new Size(318, 118);
             ObjectivesTresureHuntGB.ResumeLayout(false);
@@ -154,12 +156,12 @@
 
         #endregion
 
-        private GroupBox ObjectivesTresureHuntGB;
+        private Day2eEditor.DarkGroupBox ObjectivesTresureHuntGB;
         private Label darkLabel100;
-        private NumericUpDown QuestObjectovesInfectedDeletionRadiusNUD;
+        private Day2eEditor.DarkNumericUpDown QuestObjectovesInfectedDeletionRadiusNUD;
         private Label darkLabel64;
         private Label darkLabel65;
-        private NumericUpDown ObjectivesAICampMinDistanceNUD;
-        private NumericUpDown ObjectivesAICampMaxDistanceNUD;
+        private Day2eEditor.DarkNumericUpDown ObjectivesAICampMinDistanceNUD;
+        private Day2eEditor.DarkNumericUpDown ObjectivesAICampMaxDistanceNUD;
     }
 }

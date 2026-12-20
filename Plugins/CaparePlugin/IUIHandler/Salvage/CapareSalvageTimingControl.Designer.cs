@@ -28,17 +28,17 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
             BaseSecondsL = new Label();
-            BaseSecondsNUD = new NumericUpDown();
+            BaseSecondsNUD = new Day2eEditor.DarkNumericUpDown();
             SecondsPerScrapL = new Label();
-            SecondsPerScrapNUD = new NumericUpDown();
+            SecondsPerScrapNUD = new Day2eEditor.DarkNumericUpDown();
             SecondsPerKgL = new Label();
-            SecondsPerKgNUD = new NumericUpDown();
+            SecondsPerKgNUD = new Day2eEditor.DarkNumericUpDown();
             MinSecondsL = new Label();
-            MinSecondsNUD = new NumericUpDown();
+            MinSecondsNUD = new Day2eEditor.DarkNumericUpDown();
             MaxSecondsL = new Label();
-            MaxSecondsNUD = new NumericUpDown();
+            MaxSecondsNUD = new Day2eEditor.DarkNumericUpDown();
             groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)BaseSecondsNUD).BeginInit();
             ((System.ComponentModel.ISupportInitialize)SecondsPerScrapNUD).BeginInit();
@@ -59,7 +59,6 @@
             groupBox1.Controls.Add(MinSecondsNUD);
             groupBox1.Controls.Add(MaxSecondsL);
             groupBox1.Controls.Add(MaxSecondsNUD);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
@@ -72,7 +71,7 @@
             // BaseSecondsL
             //
             BaseSecondsL.AutoSize = true;
-            BaseSecondsL.ForeColor = Color.FromArgb(220, 220, 220);
+            BaseSecondsL.ForeColor = Color.FromArgb(230, 230, 230);
             BaseSecondsL.Location = new Point(11, 25);
             BaseSecondsL.Margin = new Padding(4, 0, 4, 0);
             BaseSecondsL.Name = "BaseSecondsL";
@@ -82,13 +81,14 @@
             //
             // BaseSecondsNUD
             //
-            BaseSecondsNUD.BackColor = Color.FromArgb(60, 63, 65);
+            BaseSecondsNUD.BackColor = Color.FromArgb(56, 56, 56);
             BaseSecondsNUD.DecimalPlaces = 2;
-            BaseSecondsNUD.ForeColor = SystemColors.Control;
+            BaseSecondsNUD.ForeColor = Color.FromArgb(230, 230, 230);
             BaseSecondsNUD.Location = new Point(190, 22);
             BaseSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             BaseSecondsNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             BaseSecondsNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
+            BaseSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
             BaseSecondsNUD.Name = "BaseSecondsNUD";
             BaseSecondsNUD.Size = new Size(230, 23);
             BaseSecondsNUD.TabIndex = 1;
@@ -98,7 +98,7 @@
             // SecondsPerScrapL
             //
             SecondsPerScrapL.AutoSize = true;
-            SecondsPerScrapL.ForeColor = Color.FromArgb(220, 220, 220);
+            SecondsPerScrapL.ForeColor = Color.FromArgb(230, 230, 230);
             SecondsPerScrapL.Location = new Point(11, 54);
             SecondsPerScrapL.Margin = new Padding(4, 0, 4, 0);
             SecondsPerScrapL.Name = "SecondsPerScrapL";
@@ -108,13 +108,14 @@
             //
             // SecondsPerScrapNUD
             //
-            SecondsPerScrapNUD.BackColor = Color.FromArgb(60, 63, 65);
+            SecondsPerScrapNUD.BackColor = Color.FromArgb(56, 56, 56);
             SecondsPerScrapNUD.DecimalPlaces = 3;
-            SecondsPerScrapNUD.ForeColor = SystemColors.Control;
+            SecondsPerScrapNUD.ForeColor = Color.FromArgb(230, 230, 230);
             SecondsPerScrapNUD.Location = new Point(190, 51);
             SecondsPerScrapNUD.Margin = new Padding(4, 3, 4, 3);
             SecondsPerScrapNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             SecondsPerScrapNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
+            SecondsPerScrapNUD.BorderStyle = BorderStyle.FixedSingle;
             SecondsPerScrapNUD.Name = "SecondsPerScrapNUD";
             SecondsPerScrapNUD.Size = new Size(230, 23);
             SecondsPerScrapNUD.TabIndex = 3;
@@ -124,7 +125,7 @@
             // SecondsPerKgL
             //
             SecondsPerKgL.AutoSize = true;
-            SecondsPerKgL.ForeColor = Color.FromArgb(220, 220, 220);
+            SecondsPerKgL.ForeColor = Color.FromArgb(230, 230, 230);
             SecondsPerKgL.Location = new Point(11, 83);
             SecondsPerKgL.Margin = new Padding(4, 0, 4, 0);
             SecondsPerKgL.Name = "SecondsPerKgL";
@@ -134,13 +135,14 @@
             //
             // SecondsPerKgNUD
             //
-            SecondsPerKgNUD.BackColor = Color.FromArgb(60, 63, 65);
+            SecondsPerKgNUD.BackColor = Color.FromArgb(56, 56, 56);
             SecondsPerKgNUD.DecimalPlaces = 2;
-            SecondsPerKgNUD.ForeColor = SystemColors.Control;
+            SecondsPerKgNUD.ForeColor = Color.FromArgb(230, 230, 230);
             SecondsPerKgNUD.Location = new Point(190, 80);
             SecondsPerKgNUD.Margin = new Padding(4, 3, 4, 3);
             SecondsPerKgNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             SecondsPerKgNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
+            SecondsPerKgNUD.BorderStyle = BorderStyle.FixedSingle;
             SecondsPerKgNUD.Name = "SecondsPerKgNUD";
             SecondsPerKgNUD.Size = new Size(230, 23);
             SecondsPerKgNUD.TabIndex = 5;
@@ -150,7 +152,7 @@
             // MinSecondsL
             //
             MinSecondsL.AutoSize = true;
-            MinSecondsL.ForeColor = Color.FromArgb(220, 220, 220);
+            MinSecondsL.ForeColor = Color.FromArgb(230, 230, 230);
             MinSecondsL.Location = new Point(11, 112);
             MinSecondsL.Margin = new Padding(4, 0, 4, 0);
             MinSecondsL.Name = "MinSecondsL";
@@ -160,13 +162,14 @@
             //
             // MinSecondsNUD
             //
-            MinSecondsNUD.BackColor = Color.FromArgb(60, 63, 65);
+            MinSecondsNUD.BackColor = Color.FromArgb(56, 56, 56);
             MinSecondsNUD.DecimalPlaces = 2;
-            MinSecondsNUD.ForeColor = SystemColors.Control;
+            MinSecondsNUD.ForeColor = Color.FromArgb(230, 230, 230);
             MinSecondsNUD.Location = new Point(190, 109);
             MinSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             MinSecondsNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             MinSecondsNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
+            MinSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
             MinSecondsNUD.Name = "MinSecondsNUD";
             MinSecondsNUD.Size = new Size(230, 23);
             MinSecondsNUD.TabIndex = 7;
@@ -176,7 +179,7 @@
             // MaxSecondsL
             //
             MaxSecondsL.AutoSize = true;
-            MaxSecondsL.ForeColor = Color.FromArgb(220, 220, 220);
+            MaxSecondsL.ForeColor = Color.FromArgb(230, 230, 230);
             MaxSecondsL.Location = new Point(11, 141);
             MaxSecondsL.Margin = new Padding(4, 0, 4, 0);
             MaxSecondsL.Name = "MaxSecondsL";
@@ -186,13 +189,14 @@
             //
             // MaxSecondsNUD
             //
-            MaxSecondsNUD.BackColor = Color.FromArgb(60, 63, 65);
+            MaxSecondsNUD.BackColor = Color.FromArgb(56, 56, 56);
             MaxSecondsNUD.DecimalPlaces = 2;
-            MaxSecondsNUD.ForeColor = SystemColors.Control;
+            MaxSecondsNUD.ForeColor = Color.FromArgb(230, 230, 230);
             MaxSecondsNUD.Location = new Point(190, 138);
             MaxSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             MaxSecondsNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             MaxSecondsNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
+            MaxSecondsNUD.BorderStyle = BorderStyle.FixedSingle;
             MaxSecondsNUD.Name = "MaxSecondsNUD";
             MaxSecondsNUD.Size = new Size(230, 23);
             MaxSecondsNUD.TabIndex = 9;
@@ -203,9 +207,9 @@
             //
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "CapareSalvageTimingControl";
             Size = new Size(435, 179);
             groupBox1.ResumeLayout(false);
@@ -220,16 +224,16 @@
 
         #endregion
 
-        private GroupBox groupBox1;
+        private Day2eEditor.DarkGroupBox groupBox1;
         private Label BaseSecondsL;
-        private NumericUpDown BaseSecondsNUD;
+        private Day2eEditor.DarkNumericUpDown BaseSecondsNUD;
         private Label SecondsPerScrapL;
-        private NumericUpDown SecondsPerScrapNUD;
+        private Day2eEditor.DarkNumericUpDown SecondsPerScrapNUD;
         private Label SecondsPerKgL;
-        private NumericUpDown SecondsPerKgNUD;
+        private Day2eEditor.DarkNumericUpDown SecondsPerKgNUD;
         private Label MinSecondsL;
-        private NumericUpDown MinSecondsNUD;
+        private Day2eEditor.DarkNumericUpDown MinSecondsNUD;
         private Label MaxSecondsL;
-        private NumericUpDown MaxSecondsNUD;
+        private Day2eEditor.DarkNumericUpDown MaxSecondsNUD;
     }
 }

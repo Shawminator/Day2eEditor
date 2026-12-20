@@ -28,11 +28,11 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
             label1 = new Label();
             label2 = new Label();
             NameTB = new TextBox();
-            UseCooldownCB = new CheckBox();
+            UseCooldownCB = new Day2eEditor.DarkCheckBox();
             groupBox1.SuspendLayout();
             SuspendLayout();
             // 
@@ -42,7 +42,6 @@
             groupBox1.Controls.Add(UseCooldownCB);
             groupBox1.Controls.Add(label2);
             groupBox1.Controls.Add(label1);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
             groupBox1.Size = new Size(405, 83);
@@ -70,10 +69,11 @@
             // 
             // NameTB
             // 
-            NameTB.BackColor = Color.FromArgb(60, 63, 65);
-            NameTB.ForeColor = SystemColors.Control;
+            NameTB.BackColor = Color.FromArgb(56, 56, 56);
+            NameTB.ForeColor = Color.FromArgb(230, 230, 230);
             NameTB.Location = new Point(118, 22);
             NameTB.Margin = new Padding(4, 3, 4, 3);
+            NameTB.BorderStyle = BorderStyle.FixedSingle;
             NameTB.Name = "NameTB";
             NameTB.Size = new Size(280, 23);
             NameTB.TabIndex = 21;
@@ -88,16 +88,15 @@
             UseCooldownCB.Size = new Size(15, 14);
             UseCooldownCB.TabIndex = 20;
             UseCooldownCB.Tag = "CreateDeathMarker";
-            UseCooldownCB.UseVisualStyleBackColor = true;
             UseCooldownCB.CheckedChanged += UseCooldownCB_CheckedChanged;
             // 
             // ExpansionSpawnLocationControl
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionSpawnLocationControl";
             Size = new Size(405, 83);
             groupBox1.ResumeLayout(false);
@@ -107,10 +106,10 @@
 
         #endregion
 
-        private GroupBox groupBox1;
+        private Day2eEditor.DarkGroupBox groupBox1;
         private Label label1;
         private Label label2;
         private TextBox NameTB;
-        private CheckBox UseCooldownCB;
+        private Day2eEditor.DarkCheckBox UseCooldownCB;
     }
 }

@@ -28,13 +28,13 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox21 = new GroupBox();
+            groupBox21 = new Day2eEditor.DarkGroupBox();
             flowLayoutPanel1 = new FlowLayoutPanel();
-            CanCreateMarkerCB = new CheckBox();
-            NeedGPSItemForCreateMarkerCB = new CheckBox();
-            CanCreate3DMarkerCB = new CheckBox();
-            ShowDistanceOnPersonalMarkersCB = new CheckBox();
-            NeedPenItemForCreateMarkerCB = new CheckBox();
+            CanCreateMarkerCB = new Day2eEditor.DarkCheckBox();
+            NeedGPSItemForCreateMarkerCB = new Day2eEditor.DarkCheckBox();
+            CanCreate3DMarkerCB = new Day2eEditor.DarkCheckBox();
+            ShowDistanceOnPersonalMarkersCB = new Day2eEditor.DarkCheckBox();
+            NeedPenItemForCreateMarkerCB = new Day2eEditor.DarkCheckBox();
             groupBox21.SuspendLayout();
             flowLayoutPanel1.SuspendLayout();
             SuspendLayout();
@@ -43,7 +43,6 @@
             // 
             groupBox21.Controls.Add(flowLayoutPanel1);
             groupBox21.Dock = DockStyle.Fill;
-            groupBox21.ForeColor = SystemColors.Control;
             groupBox21.Location = new Point(0, 0);
             groupBox21.Margin = new Padding(4, 3, 4, 3);
             groupBox21.Name = "groupBox21";
@@ -70,7 +69,7 @@
             // CanCreateMarkerCB
             // 
             CanCreateMarkerCB.AutoSize = true;
-            CanCreateMarkerCB.ForeColor = SystemColors.Control;
+            CanCreateMarkerCB.ForeColor = Color.FromArgb(230, 230, 230);
             CanCreateMarkerCB.Location = new Point(4, 3);
             CanCreateMarkerCB.Margin = new Padding(4, 3, 4, 3);
             CanCreateMarkerCB.Name = "CanCreateMarkerCB";
@@ -78,13 +77,12 @@
             CanCreateMarkerCB.TabIndex = 0;
             CanCreateMarkerCB.Text = "Can Create Marker";
             CanCreateMarkerCB.TextAlign = ContentAlignment.MiddleRight;
-            CanCreateMarkerCB.UseVisualStyleBackColor = true;
             CanCreateMarkerCB.CheckedChanged += CanCreateMarkerCB_CheckedChanged;
             // 
             // NeedGPSItemForCreateMarkerCB
             // 
             NeedGPSItemForCreateMarkerCB.AutoSize = true;
-            NeedGPSItemForCreateMarkerCB.ForeColor = SystemColors.Control;
+            NeedGPSItemForCreateMarkerCB.ForeColor = Color.FromArgb(230, 230, 230);
             NeedGPSItemForCreateMarkerCB.Location = new Point(4, 28);
             NeedGPSItemForCreateMarkerCB.Margin = new Padding(4, 3, 4, 3);
             NeedGPSItemForCreateMarkerCB.Name = "NeedGPSItemForCreateMarkerCB";
@@ -92,13 +90,12 @@
             NeedGPSItemForCreateMarkerCB.TabIndex = 3;
             NeedGPSItemForCreateMarkerCB.Text = "Need GPS Item For Create Marker";
             NeedGPSItemForCreateMarkerCB.TextAlign = ContentAlignment.MiddleRight;
-            NeedGPSItemForCreateMarkerCB.UseVisualStyleBackColor = true;
             NeedGPSItemForCreateMarkerCB.CheckedChanged += NeedGPSItemForCreateMarkerCB_CheckedChanged;
             // 
             // CanCreate3DMarkerCB
             // 
             CanCreate3DMarkerCB.AutoSize = true;
-            CanCreate3DMarkerCB.ForeColor = SystemColors.Control;
+            CanCreate3DMarkerCB.ForeColor = Color.FromArgb(230, 230, 230);
             CanCreate3DMarkerCB.Location = new Point(4, 53);
             CanCreate3DMarkerCB.Margin = new Padding(4, 3, 4, 3);
             CanCreate3DMarkerCB.Name = "CanCreate3DMarkerCB";
@@ -106,13 +103,12 @@
             CanCreate3DMarkerCB.TabIndex = 1;
             CanCreate3DMarkerCB.Text = "Can Create 3D Marker";
             CanCreate3DMarkerCB.TextAlign = ContentAlignment.MiddleCenter;
-            CanCreate3DMarkerCB.UseVisualStyleBackColor = true;
             CanCreate3DMarkerCB.CheckedChanged += CanCreate3DMarkerCB_CheckedChanged;
             // 
             // ShowDistanceOnPersonalMarkersCB
             // 
             ShowDistanceOnPersonalMarkersCB.AutoSize = true;
-            ShowDistanceOnPersonalMarkersCB.ForeColor = SystemColors.Control;
+            ShowDistanceOnPersonalMarkersCB.ForeColor = Color.FromArgb(230, 230, 230);
             ShowDistanceOnPersonalMarkersCB.Location = new Point(4, 78);
             ShowDistanceOnPersonalMarkersCB.Margin = new Padding(4, 3, 4, 3);
             ShowDistanceOnPersonalMarkersCB.Name = "ShowDistanceOnPersonalMarkersCB";
@@ -120,13 +116,12 @@
             ShowDistanceOnPersonalMarkersCB.TabIndex = 4;
             ShowDistanceOnPersonalMarkersCB.Text = "Show Distance On Personal Markers";
             ShowDistanceOnPersonalMarkersCB.TextAlign = ContentAlignment.MiddleRight;
-            ShowDistanceOnPersonalMarkersCB.UseVisualStyleBackColor = true;
             ShowDistanceOnPersonalMarkersCB.CheckedChanged += ShowDistanceOnPersonalMarkersCB_CheckedChanged;
             // 
             // NeedPenItemForCreateMarkerCB
             // 
             NeedPenItemForCreateMarkerCB.AutoSize = true;
-            NeedPenItemForCreateMarkerCB.ForeColor = SystemColors.Control;
+            NeedPenItemForCreateMarkerCB.ForeColor = Color.FromArgb(230, 230, 230);
             NeedPenItemForCreateMarkerCB.Location = new Point(4, 103);
             NeedPenItemForCreateMarkerCB.Margin = new Padding(4, 3, 4, 3);
             NeedPenItemForCreateMarkerCB.Name = "NeedPenItemForCreateMarkerCB";
@@ -134,16 +129,15 @@
             NeedPenItemForCreateMarkerCB.TabIndex = 2;
             NeedPenItemForCreateMarkerCB.Text = "Need Pen Item For Create Marker";
             NeedPenItemForCreateMarkerCB.TextAlign = ContentAlignment.MiddleRight;
-            NeedPenItemForCreateMarkerCB.UseVisualStyleBackColor = true;
             NeedPenItemForCreateMarkerCB.CheckedChanged += NeedPenItemForCreateMarkerCB_CheckedChanged;
             // 
             // ExpansionMapPersonalMarkersControl
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox21);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionMapPersonalMarkersControl";
             Size = new Size(243, 155);
             groupBox21.ResumeLayout(false);
@@ -154,12 +148,12 @@
 
         #endregion
 
-        private GroupBox groupBox21;
+        private Day2eEditor.DarkGroupBox groupBox21;
         private FlowLayoutPanel flowLayoutPanel1;
-        private CheckBox CanCreateMarkerCB;
-        private CheckBox NeedGPSItemForCreateMarkerCB;
-        private CheckBox CanCreate3DMarkerCB;
-        private CheckBox ShowDistanceOnPersonalMarkersCB;
-        private CheckBox NeedPenItemForCreateMarkerCB;
+        private Day2eEditor.DarkCheckBox CanCreateMarkerCB;
+        private Day2eEditor.DarkCheckBox NeedGPSItemForCreateMarkerCB;
+        private Day2eEditor.DarkCheckBox CanCreate3DMarkerCB;
+        private Day2eEditor.DarkCheckBox ShowDistanceOnPersonalMarkersCB;
+        private Day2eEditor.DarkCheckBox NeedPenItemForCreateMarkerCB;
     }
 }

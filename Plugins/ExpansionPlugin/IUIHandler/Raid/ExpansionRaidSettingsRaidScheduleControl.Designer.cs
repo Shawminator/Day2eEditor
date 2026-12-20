@@ -28,15 +28,15 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox84 = new GroupBox();
+            groupBox84 = new Day2eEditor.DarkGroupBox();
             darkLabel255 = new Label();
-            DurationMinutesNUD = new NumericUpDown();
+            DurationMinutesNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel257 = new Label();
-            StartMinuteNUD = new NumericUpDown();
+            StartMinuteNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel258 = new Label();
-            StartHourNUD = new NumericUpDown();
+            StartHourNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel259 = new Label();
-            WeekdayCB = new ComboBox();
+            WeekdayCB = new Day2eEditor.DarkComboBox();
             groupBox84.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)DurationMinutesNUD).BeginInit();
             ((System.ComponentModel.ISupportInitialize)StartMinuteNUD).BeginInit();
@@ -53,7 +53,6 @@
             groupBox84.Controls.Add(darkLabel258);
             groupBox84.Controls.Add(StartHourNUD);
             groupBox84.Controls.Add(darkLabel259);
-            groupBox84.ForeColor = SystemColors.Control;
             groupBox84.Location = new Point(0, 0);
             groupBox84.Margin = new Padding(4, 3, 4, 3);
             groupBox84.Name = "groupBox84";
@@ -66,7 +65,7 @@
             // darkLabel255
             // 
             darkLabel255.AutoSize = true;
-            darkLabel255.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel255.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel255.Location = new Point(15, 115);
             darkLabel255.Margin = new Padding(4, 0, 4, 0);
             darkLabel255.Name = "darkLabel255";
@@ -76,11 +75,12 @@
             // 
             // DurationMinutesNUD
             // 
-            DurationMinutesNUD.BackColor = Color.FromArgb(60, 63, 65);
-            DurationMinutesNUD.ForeColor = SystemColors.Control;
+            DurationMinutesNUD.BackColor = Color.FromArgb(56, 56, 56);
+            DurationMinutesNUD.ForeColor = Color.FromArgb(230, 230, 230);
             DurationMinutesNUD.Location = new Point(133, 112);
             DurationMinutesNUD.Margin = new Padding(4, 3, 4, 3);
             DurationMinutesNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            DurationMinutesNUD.BorderStyle = BorderStyle.FixedSingle;
             DurationMinutesNUD.Name = "DurationMinutesNUD";
             DurationMinutesNUD.Size = new Size(141, 23);
             DurationMinutesNUD.TabIndex = 10;
@@ -90,7 +90,7 @@
             // darkLabel257
             // 
             darkLabel257.AutoSize = true;
-            darkLabel257.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel257.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel257.Location = new Point(15, 85);
             darkLabel257.Margin = new Padding(4, 0, 4, 0);
             darkLabel257.Name = "darkLabel257";
@@ -100,11 +100,12 @@
             // 
             // StartMinuteNUD
             // 
-            StartMinuteNUD.BackColor = Color.FromArgb(60, 63, 65);
-            StartMinuteNUD.ForeColor = SystemColors.Control;
+            StartMinuteNUD.BackColor = Color.FromArgb(56, 56, 56);
+            StartMinuteNUD.ForeColor = Color.FromArgb(230, 230, 230);
             StartMinuteNUD.Location = new Point(133, 82);
             StartMinuteNUD.Margin = new Padding(4, 3, 4, 3);
             StartMinuteNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            StartMinuteNUD.BorderStyle = BorderStyle.FixedSingle;
             StartMinuteNUD.Name = "StartMinuteNUD";
             StartMinuteNUD.Size = new Size(141, 23);
             StartMinuteNUD.TabIndex = 8;
@@ -114,7 +115,7 @@
             // darkLabel258
             // 
             darkLabel258.AutoSize = true;
-            darkLabel258.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel258.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel258.Location = new Point(15, 55);
             darkLabel258.Margin = new Padding(4, 0, 4, 0);
             darkLabel258.Name = "darkLabel258";
@@ -124,11 +125,12 @@
             // 
             // StartHourNUD
             // 
-            StartHourNUD.BackColor = Color.FromArgb(60, 63, 65);
-            StartHourNUD.ForeColor = SystemColors.Control;
+            StartHourNUD.BackColor = Color.FromArgb(56, 56, 56);
+            StartHourNUD.ForeColor = Color.FromArgb(230, 230, 230);
             StartHourNUD.Location = new Point(133, 52);
             StartHourNUD.Margin = new Padding(4, 3, 4, 3);
             StartHourNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
+            StartHourNUD.BorderStyle = BorderStyle.FixedSingle;
             StartHourNUD.Name = "StartHourNUD";
             StartHourNUD.Size = new Size(141, 23);
             StartHourNUD.TabIndex = 6;
@@ -138,7 +140,7 @@
             // darkLabel259
             // 
             darkLabel259.AutoSize = true;
-            darkLabel259.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel259.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel259.Location = new Point(14, 25);
             darkLabel259.Margin = new Padding(4, 0, 4, 0);
             darkLabel259.Name = "darkLabel259";
@@ -148,8 +150,8 @@
             // 
             // WeekdayCB
             // 
-            WeekdayCB.BackColor = Color.FromArgb(60, 63, 65);
-            WeekdayCB.ForeColor = SystemColors.Control;
+            WeekdayCB.BackColor = Color.FromArgb(56, 56, 56);
+            WeekdayCB.ForeColor = Color.FromArgb(230, 230, 230);
             WeekdayCB.FormattingEnabled = true;
             WeekdayCB.Location = new Point(133, 25);
             WeekdayCB.Name = "WeekdayCB";
@@ -161,9 +163,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox84);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionRaidSettingsRaidScheduleControl";
             Size = new Size(415, 149);
             groupBox84.ResumeLayout(false);
@@ -176,14 +178,14 @@
 
         #endregion
 
-        private GroupBox groupBox84;
+        private Day2eEditor.DarkGroupBox groupBox84;
         private Label darkLabel255;
-        private NumericUpDown DurationMinutesNUD;
+        private Day2eEditor.DarkNumericUpDown DurationMinutesNUD;
         private Label darkLabel257;
-        private NumericUpDown StartMinuteNUD;
+        private Day2eEditor.DarkNumericUpDown StartMinuteNUD;
         private Label darkLabel258;
-        private NumericUpDown StartHourNUD;
+        private Day2eEditor.DarkNumericUpDown StartHourNUD;
         private Label darkLabel259;
-        private ComboBox WeekdayCB;
+        private Day2eEditor.DarkComboBox WeekdayCB;
     }
 }

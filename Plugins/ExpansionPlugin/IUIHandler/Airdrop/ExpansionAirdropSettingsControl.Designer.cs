@@ -28,39 +28,39 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox1 = new GroupBox();
+            groupBox1 = new Day2eEditor.DarkGroupBox();
             label1 = new Label();
-            checkBox1 = new CheckBox();
+            checkBox1 = new Day2eEditor.DarkCheckBox();
             darkLabel300 = new Label();
-            checkBox11 = new CheckBox();
-            numericUpDown33 = new NumericUpDown();
+            checkBox11 = new Day2eEditor.DarkCheckBox();
+            numericUpDown33 = new Day2eEditor.DarkNumericUpDown();
             darkLabel266 = new Label();
-            numericUpDown31 = new NumericUpDown();
+            numericUpDown31 = new Day2eEditor.DarkNumericUpDown();
             darkLabel265 = new Label();
-            numericUpDown12 = new NumericUpDown();
+            numericUpDown12 = new Day2eEditor.DarkNumericUpDown();
             darkLabel231 = new Label();
             label20 = new Label();
             textBox1 = new TextBox();
             darkLabel218 = new Label();
-            checkBox8 = new CheckBox();
-            numericUpDown7 = new NumericUpDown();
-            numericUpDown6 = new NumericUpDown();
+            checkBox8 = new Day2eEditor.DarkCheckBox();
+            numericUpDown7 = new Day2eEditor.DarkNumericUpDown();
+            numericUpDown6 = new Day2eEditor.DarkNumericUpDown();
             darkLabel2 = new Label();
-            numericUpDown5 = new NumericUpDown();
+            numericUpDown5 = new Day2eEditor.DarkNumericUpDown();
             darkLabel3 = new Label();
-            numericUpDown4 = new NumericUpDown();
+            numericUpDown4 = new Day2eEditor.DarkNumericUpDown();
             darkLabel4 = new Label();
-            numericUpDown3 = new NumericUpDown();
+            numericUpDown3 = new Day2eEditor.DarkNumericUpDown();
             darkLabel5 = new Label();
-            numericUpDown2 = new NumericUpDown();
+            numericUpDown2 = new Day2eEditor.DarkNumericUpDown();
             darkLabel6 = new Label();
-            numericUpDown1 = new NumericUpDown();
+            numericUpDown1 = new Day2eEditor.DarkNumericUpDown();
             darkLabel7 = new Label();
-            checkBox4 = new CheckBox();
+            checkBox4 = new Day2eEditor.DarkCheckBox();
             darkLabel8 = new Label();
-            checkBox3 = new CheckBox();
+            checkBox3 = new Day2eEditor.DarkCheckBox();
             darkLabel9 = new Label();
-            checkBox2 = new CheckBox();
+            checkBox2 = new Day2eEditor.DarkCheckBox();
             darkLabel10 = new Label();
             darkLabel11 = new Label();
             groupBox1.SuspendLayout();
@@ -112,7 +112,6 @@
             groupBox1.Controls.Add(checkBox2);
             groupBox1.Controls.Add(darkLabel10);
             groupBox1.Controls.Add(darkLabel11);
-            groupBox1.ForeColor = SystemColors.Control;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
@@ -125,7 +124,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.ForeColor = Color.FromArgb(220, 220, 220);
+            label1.ForeColor = Color.FromArgb(230, 230, 230);
             label1.Location = new Point(20, 23);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
@@ -141,13 +140,12 @@
             checkBox1.Name = "checkBox1";
             checkBox1.Size = new Size(15, 14);
             checkBox1.TabIndex = 161;
-            checkBox1.UseVisualStyleBackColor = true;
             checkBox1.CheckedChanged += checkBox1_CheckedChanged;
             // 
             // darkLabel300
             // 
             darkLabel300.AutoSize = true;
-            darkLabel300.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel300.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel300.Location = new Point(425, 63);
             darkLabel300.Margin = new Padding(4, 0, 4, 0);
             darkLabel300.Name = "darkLabel300";
@@ -163,17 +161,17 @@
             checkBox11.Name = "checkBox11";
             checkBox11.Size = new Size(15, 14);
             checkBox11.TabIndex = 159;
-            checkBox11.UseVisualStyleBackColor = true;
             checkBox11.CheckedChanged += checkBox11_CheckedChanged;
             // 
             // numericUpDown33
             // 
-            numericUpDown33.BackColor = Color.FromArgb(60, 63, 65);
+            numericUpDown33.BackColor = Color.FromArgb(56, 56, 56);
             numericUpDown33.DecimalPlaces = 1;
-            numericUpDown33.ForeColor = SystemColors.Control;
+            numericUpDown33.ForeColor = Color.FromArgb(230, 230, 230);
             numericUpDown33.Location = new Point(197, 171);
             numericUpDown33.Margin = new Padding(4, 3, 4, 3);
             numericUpDown33.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
+            numericUpDown33.BorderStyle = BorderStyle.FixedSingle;
             numericUpDown33.Name = "numericUpDown33";
             numericUpDown33.Size = new Size(140, 23);
             numericUpDown33.TabIndex = 156;
@@ -183,7 +181,7 @@
             // darkLabel266
             // 
             darkLabel266.AutoSize = true;
-            darkLabel266.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel266.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel266.Location = new Point(20, 174);
             darkLabel266.Margin = new Padding(4, 0, 4, 0);
             darkLabel266.Name = "darkLabel266";
@@ -193,12 +191,13 @@
             // 
             // numericUpDown31
             // 
-            numericUpDown31.BackColor = Color.FromArgb(60, 63, 65);
+            numericUpDown31.BackColor = Color.FromArgb(56, 56, 56);
             numericUpDown31.DecimalPlaces = 1;
-            numericUpDown31.ForeColor = SystemColors.Control;
+            numericUpDown31.ForeColor = Color.FromArgb(230, 230, 230);
             numericUpDown31.Location = new Point(563, 145);
             numericUpDown31.Margin = new Padding(4, 3, 4, 3);
             numericUpDown31.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
+            numericUpDown31.BorderStyle = BorderStyle.FixedSingle;
             numericUpDown31.Name = "numericUpDown31";
             numericUpDown31.Size = new Size(140, 23);
             numericUpDown31.TabIndex = 154;
@@ -208,7 +207,7 @@
             // darkLabel265
             // 
             darkLabel265.AutoSize = true;
-            darkLabel265.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel265.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel265.Location = new Point(386, 148);
             darkLabel265.Margin = new Padding(4, 0, 4, 0);
             darkLabel265.Name = "darkLabel265";
@@ -218,12 +217,13 @@
             // 
             // numericUpDown12
             // 
-            numericUpDown12.BackColor = Color.FromArgb(60, 63, 65);
+            numericUpDown12.BackColor = Color.FromArgb(56, 56, 56);
             numericUpDown12.DecimalPlaces = 1;
-            numericUpDown12.ForeColor = SystemColors.Control;
+            numericUpDown12.ForeColor = Color.FromArgb(230, 230, 230);
             numericUpDown12.Location = new Point(197, 142);
             numericUpDown12.Margin = new Padding(4, 3, 4, 3);
             numericUpDown12.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
+            numericUpDown12.BorderStyle = BorderStyle.FixedSingle;
             numericUpDown12.Name = "numericUpDown12";
             numericUpDown12.Size = new Size(140, 23);
             numericUpDown12.TabIndex = 152;
@@ -233,7 +233,7 @@
             // darkLabel231
             // 
             darkLabel231.AutoSize = true;
-            darkLabel231.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel231.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel231.Location = new Point(20, 145);
             darkLabel231.Margin = new Padding(4, 0, 4, 0);
             darkLabel231.Name = "darkLabel231";
@@ -253,10 +253,11 @@
             // 
             // textBox1
             // 
-            textBox1.BackColor = Color.FromArgb(60, 63, 65);
-            textBox1.ForeColor = SystemColors.Control;
+            textBox1.BackColor = Color.FromArgb(56, 56, 56);
+            textBox1.ForeColor = Color.FromArgb(230, 230, 230);
             textBox1.Location = new Point(197, 232);
             textBox1.Margin = new Padding(4, 3, 4, 3);
+            textBox1.BorderStyle = BorderStyle.FixedSingle;
             textBox1.Name = "textBox1";
             textBox1.Size = new Size(506, 23);
             textBox1.TabIndex = 150;
@@ -265,7 +266,7 @@
             // darkLabel218
             // 
             darkLabel218.AutoSize = true;
-            darkLabel218.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel218.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel218.Location = new Point(19, 61);
             darkLabel218.Margin = new Padding(4, 0, 4, 0);
             darkLabel218.Name = "darkLabel218";
@@ -281,17 +282,17 @@
             checkBox8.Name = "checkBox8";
             checkBox8.Size = new Size(15, 14);
             checkBox8.TabIndex = 149;
-            checkBox8.UseVisualStyleBackColor = true;
             checkBox8.CheckedChanged += checkBox8_CheckedChanged;
             // 
             // numericUpDown7
             // 
-            numericUpDown7.BackColor = Color.FromArgb(60, 63, 65);
-            numericUpDown7.ForeColor = SystemColors.Control;
+            numericUpDown7.BackColor = Color.FromArgb(56, 56, 56);
+            numericUpDown7.ForeColor = Color.FromArgb(230, 230, 230);
             numericUpDown7.Location = new Point(563, 203);
             numericUpDown7.Margin = new Padding(4, 3, 4, 3);
             numericUpDown7.Maximum = new decimal(new int[] { int.MaxValue, 0, 0, 0 });
             numericUpDown7.Minimum = new decimal(new int[] { int.MaxValue, 0, 0, int.MinValue });
+            numericUpDown7.BorderStyle = BorderStyle.FixedSingle;
             numericUpDown7.Name = "numericUpDown7";
             numericUpDown7.Size = new Size(140, 23);
             numericUpDown7.TabIndex = 138;
@@ -300,11 +301,12 @@
             // 
             // numericUpDown6
             // 
-            numericUpDown6.BackColor = Color.FromArgb(60, 63, 65);
-            numericUpDown6.ForeColor = SystemColors.Control;
+            numericUpDown6.BackColor = Color.FromArgb(56, 56, 56);
+            numericUpDown6.ForeColor = Color.FromArgb(230, 230, 230);
             numericUpDown6.Location = new Point(197, 200);
             numericUpDown6.Margin = new Padding(4, 3, 4, 3);
             numericUpDown6.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
+            numericUpDown6.BorderStyle = BorderStyle.FixedSingle;
             numericUpDown6.Name = "numericUpDown6";
             numericUpDown6.Size = new Size(140, 23);
             numericUpDown6.TabIndex = 137;
@@ -314,7 +316,7 @@
             // darkLabel2
             // 
             darkLabel2.AutoSize = true;
-            darkLabel2.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel2.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel2.Location = new Point(426, 23);
             darkLabel2.Margin = new Padding(4, 0, 4, 0);
             darkLabel2.Name = "darkLabel2";
@@ -324,12 +326,13 @@
             // 
             // numericUpDown5
             // 
-            numericUpDown5.BackColor = Color.FromArgb(60, 63, 65);
+            numericUpDown5.BackColor = Color.FromArgb(56, 56, 56);
             numericUpDown5.DecimalPlaces = 1;
-            numericUpDown5.ForeColor = SystemColors.Control;
+            numericUpDown5.ForeColor = Color.FromArgb(230, 230, 230);
             numericUpDown5.Location = new Point(563, 174);
             numericUpDown5.Margin = new Padding(4, 3, 4, 3);
             numericUpDown5.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
+            numericUpDown5.BorderStyle = BorderStyle.FixedSingle;
             numericUpDown5.Name = "numericUpDown5";
             numericUpDown5.Size = new Size(140, 23);
             numericUpDown5.TabIndex = 136;
@@ -339,7 +342,7 @@
             // darkLabel3
             // 
             darkLabel3.AutoSize = true;
-            darkLabel3.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel3.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel3.Location = new Point(20, 43);
             darkLabel3.Margin = new Padding(4, 0, 4, 0);
             darkLabel3.Name = "darkLabel3";
@@ -349,12 +352,13 @@
             // 
             // numericUpDown4
             // 
-            numericUpDown4.BackColor = Color.FromArgb(60, 63, 65);
+            numericUpDown4.BackColor = Color.FromArgb(56, 56, 56);
             numericUpDown4.DecimalPlaces = 1;
-            numericUpDown4.ForeColor = SystemColors.Control;
+            numericUpDown4.ForeColor = Color.FromArgb(230, 230, 230);
             numericUpDown4.Location = new Point(563, 115);
             numericUpDown4.Margin = new Padding(4, 3, 4, 3);
             numericUpDown4.Maximum = new decimal(new int[] { 500, 0, 0, 0 });
+            numericUpDown4.BorderStyle = BorderStyle.FixedSingle;
             numericUpDown4.Name = "numericUpDown4";
             numericUpDown4.Size = new Size(140, 23);
             numericUpDown4.TabIndex = 135;
@@ -364,7 +368,7 @@
             // darkLabel4
             // 
             darkLabel4.AutoSize = true;
-            darkLabel4.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel4.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel4.Location = new Point(426, 43);
             darkLabel4.Margin = new Padding(4, 0, 4, 0);
             darkLabel4.Name = "darkLabel4";
@@ -374,12 +378,13 @@
             // 
             // numericUpDown3
             // 
-            numericUpDown3.BackColor = Color.FromArgb(60, 63, 65);
+            numericUpDown3.BackColor = Color.FromArgb(56, 56, 56);
             numericUpDown3.DecimalPlaces = 1;
-            numericUpDown3.ForeColor = SystemColors.Control;
+            numericUpDown3.ForeColor = Color.FromArgb(230, 230, 230);
             numericUpDown3.Location = new Point(197, 113);
             numericUpDown3.Margin = new Padding(4, 3, 4, 3);
             numericUpDown3.Maximum = new decimal(new int[] { 2000, 0, 0, 0 });
+            numericUpDown3.BorderStyle = BorderStyle.FixedSingle;
             numericUpDown3.Name = "numericUpDown3";
             numericUpDown3.Size = new Size(140, 23);
             numericUpDown3.TabIndex = 134;
@@ -389,7 +394,7 @@
             // darkLabel5
             // 
             darkLabel5.AutoSize = true;
-            darkLabel5.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel5.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel5.Location = new Point(20, 86);
             darkLabel5.Margin = new Padding(4, 0, 4, 0);
             darkLabel5.Name = "darkLabel5";
@@ -399,11 +404,12 @@
             // 
             // numericUpDown2
             // 
-            numericUpDown2.BackColor = Color.FromArgb(60, 63, 65);
+            numericUpDown2.BackColor = Color.FromArgb(56, 56, 56);
             numericUpDown2.DecimalPlaces = 1;
-            numericUpDown2.ForeColor = SystemColors.Control;
+            numericUpDown2.ForeColor = Color.FromArgb(230, 230, 230);
             numericUpDown2.Location = new Point(563, 86);
             numericUpDown2.Margin = new Padding(4, 3, 4, 3);
+            numericUpDown2.BorderStyle = BorderStyle.FixedSingle;
             numericUpDown2.Name = "numericUpDown2";
             numericUpDown2.Size = new Size(140, 23);
             numericUpDown2.TabIndex = 133;
@@ -413,7 +419,7 @@
             // darkLabel6
             // 
             darkLabel6.AutoSize = true;
-            darkLabel6.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel6.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel6.Location = new Point(386, 88);
             darkLabel6.Margin = new Padding(4, 0, 4, 0);
             darkLabel6.Name = "darkLabel6";
@@ -423,12 +429,13 @@
             // 
             // numericUpDown1
             // 
-            numericUpDown1.BackColor = Color.FromArgb(60, 63, 65);
+            numericUpDown1.BackColor = Color.FromArgb(56, 56, 56);
             numericUpDown1.DecimalPlaces = 1;
-            numericUpDown1.ForeColor = SystemColors.Control;
+            numericUpDown1.ForeColor = Color.FromArgb(230, 230, 230);
             numericUpDown1.Location = new Point(197, 84);
             numericUpDown1.Margin = new Padding(4, 3, 4, 3);
             numericUpDown1.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
+            numericUpDown1.BorderStyle = BorderStyle.FixedSingle;
             numericUpDown1.Name = "numericUpDown1";
             numericUpDown1.Size = new Size(140, 23);
             numericUpDown1.TabIndex = 132;
@@ -438,7 +445,7 @@
             // darkLabel7
             // 
             darkLabel7.AutoSize = true;
-            darkLabel7.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel7.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel7.Location = new Point(20, 115);
             darkLabel7.Margin = new Padding(4, 0, 4, 0);
             darkLabel7.Name = "darkLabel7";
@@ -454,13 +461,12 @@
             checkBox4.Name = "checkBox4";
             checkBox4.Size = new Size(15, 14);
             checkBox4.TabIndex = 148;
-            checkBox4.UseVisualStyleBackColor = true;
             checkBox4.CheckedChanged += checkBox4_CheckedChanged;
             // 
             // darkLabel8
             // 
             darkLabel8.AutoSize = true;
-            darkLabel8.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel8.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel8.Location = new Point(386, 117);
             darkLabel8.Margin = new Padding(4, 0, 4, 0);
             darkLabel8.Name = "darkLabel8";
@@ -476,13 +482,12 @@
             checkBox3.Name = "checkBox3";
             checkBox3.Size = new Size(15, 14);
             checkBox3.TabIndex = 147;
-            checkBox3.UseVisualStyleBackColor = true;
             checkBox3.CheckedChanged += checkBox3_CheckedChanged;
             // 
             // darkLabel9
             // 
             darkLabel9.AutoSize = true;
-            darkLabel9.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel9.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel9.Location = new Point(386, 176);
             darkLabel9.Margin = new Padding(4, 0, 4, 0);
             darkLabel9.Name = "darkLabel9";
@@ -498,13 +503,12 @@
             checkBox2.Name = "checkBox2";
             checkBox2.Size = new Size(15, 14);
             checkBox2.TabIndex = 146;
-            checkBox2.UseVisualStyleBackColor = true;
             checkBox2.CheckedChanged += checkBox2_CheckedChanged;
             // 
             // darkLabel10
             // 
             darkLabel10.AutoSize = true;
-            darkLabel10.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel10.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel10.Location = new Point(20, 202);
             darkLabel10.Margin = new Padding(4, 0, 4, 0);
             darkLabel10.Name = "darkLabel10";
@@ -515,7 +519,7 @@
             // darkLabel11
             // 
             darkLabel11.AutoSize = true;
-            darkLabel11.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel11.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel11.Location = new Point(386, 205);
             darkLabel11.Margin = new Padding(4, 0, 4, 0);
             darkLabel11.Name = "darkLabel11";
@@ -527,9 +531,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox1);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionAirdropSettingsControl";
             Size = new Size(724, 269);
             groupBox1.ResumeLayout(false);
@@ -549,40 +553,40 @@
 
         #endregion
 
-        private GroupBox groupBox1;
+        private Day2eEditor.DarkGroupBox groupBox1;
         private Label darkLabel300;
-        private CheckBox checkBox11;
-        private NumericUpDown numericUpDown33;
+        private Day2eEditor.DarkCheckBox checkBox11;
+        private Day2eEditor.DarkNumericUpDown numericUpDown33;
         private Label darkLabel266;
-        private NumericUpDown numericUpDown31;
+        private Day2eEditor.DarkNumericUpDown numericUpDown31;
         private Label darkLabel265;
-        private NumericUpDown numericUpDown12;
+        private Day2eEditor.DarkNumericUpDown numericUpDown12;
         private Label darkLabel231;
         private Label label20;
         private TextBox textBox1;
         private Label darkLabel218;
-        private CheckBox checkBox8;
-        private NumericUpDown numericUpDown7;
-        private NumericUpDown numericUpDown6;
+        private Day2eEditor.DarkCheckBox checkBox8;
+        private Day2eEditor.DarkNumericUpDown numericUpDown7;
+        private Day2eEditor.DarkNumericUpDown numericUpDown6;
         private Label darkLabel2;
-        private NumericUpDown numericUpDown5;
+        private Day2eEditor.DarkNumericUpDown numericUpDown5;
         private Label darkLabel3;
-        private NumericUpDown numericUpDown4;
+        private Day2eEditor.DarkNumericUpDown numericUpDown4;
         private Label darkLabel4;
-        private NumericUpDown numericUpDown3;
+        private Day2eEditor.DarkNumericUpDown numericUpDown3;
         private Label darkLabel5;
-        private NumericUpDown numericUpDown2;
+        private Day2eEditor.DarkNumericUpDown numericUpDown2;
         private Label darkLabel6;
-        private NumericUpDown numericUpDown1;
+        private Day2eEditor.DarkNumericUpDown numericUpDown1;
         private Label darkLabel7;
-        private CheckBox checkBox4;
+        private Day2eEditor.DarkCheckBox checkBox4;
         private Label darkLabel8;
-        private CheckBox checkBox3;
+        private Day2eEditor.DarkCheckBox checkBox3;
         private Label darkLabel9;
-        private CheckBox checkBox2;
+        private Day2eEditor.DarkCheckBox checkBox2;
         private Label darkLabel10;
         private Label darkLabel11;
         private Label label1;
-        private CheckBox checkBox1;
+        private Day2eEditor.DarkCheckBox checkBox1;
     }
 }

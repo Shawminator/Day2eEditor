@@ -28,11 +28,11 @@
         /// </summary>
         private void InitializeComponent()
         {
-            groupBox18 = new GroupBox();
+            groupBox18 = new Day2eEditor.DarkGroupBox();
             flowLayoutPanel1 = new FlowLayoutPanel();
-            EnableHUDCompassCB = new CheckBox();
-            NeedGPSItemForHUDCompassCB = new CheckBox();
-            NeedCompassItemForHUDCompassCB = new CheckBox();
+            EnableHUDCompassCB = new Day2eEditor.DarkCheckBox();
+            NeedGPSItemForHUDCompassCB = new Day2eEditor.DarkCheckBox();
+            NeedCompassItemForHUDCompassCB = new Day2eEditor.DarkCheckBox();
             panel1 = new Panel();
             CompassColorPB = new PictureBox();
             darkLabel55 = new Label();
@@ -51,7 +51,6 @@
             // 
             groupBox18.Controls.Add(flowLayoutPanel1);
             groupBox18.Dock = DockStyle.Fill;
-            groupBox18.ForeColor = SystemColors.Control;
             groupBox18.Location = new Point(0, 0);
             groupBox18.Margin = new Padding(4, 3, 4, 3);
             groupBox18.Name = "groupBox18";
@@ -78,7 +77,7 @@
             // EnableHUDCompassCB
             // 
             EnableHUDCompassCB.AutoSize = true;
-            EnableHUDCompassCB.ForeColor = SystemColors.Control;
+            EnableHUDCompassCB.ForeColor = Color.FromArgb(230, 230, 230);
             EnableHUDCompassCB.Location = new Point(4, 3);
             EnableHUDCompassCB.Margin = new Padding(4, 3, 4, 3);
             EnableHUDCompassCB.Name = "EnableHUDCompassCB";
@@ -86,13 +85,12 @@
             EnableHUDCompassCB.TabIndex = 0;
             EnableHUDCompassCB.Text = "Enable HUD Compass";
             EnableHUDCompassCB.TextAlign = ContentAlignment.MiddleRight;
-            EnableHUDCompassCB.UseVisualStyleBackColor = true;
             EnableHUDCompassCB.CheckedChanged += EnableHUDCompassCB_CheckedChanged;
             // 
             // NeedGPSItemForHUDCompassCB
             // 
             NeedGPSItemForHUDCompassCB.AutoSize = true;
-            NeedGPSItemForHUDCompassCB.ForeColor = SystemColors.Control;
+            NeedGPSItemForHUDCompassCB.ForeColor = Color.FromArgb(230, 230, 230);
             NeedGPSItemForHUDCompassCB.Location = new Point(4, 28);
             NeedGPSItemForHUDCompassCB.Margin = new Padding(4, 3, 4, 3);
             NeedGPSItemForHUDCompassCB.Name = "NeedGPSItemForHUDCompassCB";
@@ -100,13 +98,12 @@
             NeedGPSItemForHUDCompassCB.TabIndex = 2;
             NeedGPSItemForHUDCompassCB.Text = "Need GPS Item For HUD Compass";
             NeedGPSItemForHUDCompassCB.TextAlign = ContentAlignment.MiddleCenter;
-            NeedGPSItemForHUDCompassCB.UseVisualStyleBackColor = true;
             NeedGPSItemForHUDCompassCB.CheckedChanged += NeedGPSItemForHUDCompassCB_CheckedChanged;
             // 
             // NeedCompassItemForHUDCompassCB
             // 
             NeedCompassItemForHUDCompassCB.AutoSize = true;
-            NeedCompassItemForHUDCompassCB.ForeColor = SystemColors.Control;
+            NeedCompassItemForHUDCompassCB.ForeColor = Color.FromArgb(230, 230, 230);
             NeedCompassItemForHUDCompassCB.Location = new Point(4, 53);
             NeedCompassItemForHUDCompassCB.Margin = new Padding(4, 3, 4, 3);
             NeedCompassItemForHUDCompassCB.Name = "NeedCompassItemForHUDCompassCB";
@@ -114,7 +111,6 @@
             NeedCompassItemForHUDCompassCB.TabIndex = 1;
             NeedCompassItemForHUDCompassCB.Text = "Need Compass Item For HUD Compass";
             NeedCompassItemForHUDCompassCB.TextAlign = ContentAlignment.MiddleRight;
-            NeedCompassItemForHUDCompassCB.UseVisualStyleBackColor = true;
             NeedCompassItemForHUDCompassCB.CheckedChanged += NeedCompassItemForHUDCompassCB_CheckedChanged;
             // 
             // panel1
@@ -139,7 +135,7 @@
             // darkLabel55
             // 
             darkLabel55.AutoSize = true;
-            darkLabel55.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel55.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel55.Location = new Point(0, 0);
             darkLabel55.Margin = new Padding(4, 0, 4, 0);
             darkLabel55.Name = "darkLabel55";
@@ -169,7 +165,7 @@
             // darkLabel224
             // 
             darkLabel224.AutoSize = true;
-            darkLabel224.ForeColor = Color.FromArgb(220, 220, 220);
+            darkLabel224.ForeColor = Color.FromArgb(230, 230, 230);
             darkLabel224.Location = new Point(0, 0);
             darkLabel224.Margin = new Padding(4, 0, 4, 0);
             darkLabel224.Name = "darkLabel224";
@@ -181,9 +177,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(groupBox18);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionMapCompassControl";
             Size = new Size(273, 145);
             groupBox18.ResumeLayout(false);
@@ -200,11 +196,11 @@
 
         #endregion
 
-        private GroupBox groupBox18;
+        private Day2eEditor.DarkGroupBox groupBox18;
         private FlowLayoutPanel flowLayoutPanel1;
-        private CheckBox EnableHUDCompassCB;
-        private CheckBox NeedGPSItemForHUDCompassCB;
-        private CheckBox NeedCompassItemForHUDCompassCB;
+        private Day2eEditor.DarkCheckBox EnableHUDCompassCB;
+        private Day2eEditor.DarkCheckBox NeedGPSItemForHUDCompassCB;
+        private Day2eEditor.DarkCheckBox NeedCompassItemForHUDCompassCB;
         private Panel panel1;
         private PictureBox CompassColorPB;
         private Label darkLabel55;

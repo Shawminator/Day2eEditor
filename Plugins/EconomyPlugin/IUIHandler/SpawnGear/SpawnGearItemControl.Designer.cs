@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            itemTypeGB = new GroupBox();
+            itemTypeGB = new Day2eEditor.DarkGroupBox();
             darkButton70 = new Button();
             SpawnGearItemTypeTB = new TextBox();
             itemTypeGB.SuspendLayout();
@@ -38,7 +38,6 @@
             // 
             itemTypeGB.Controls.Add(darkButton70);
             itemTypeGB.Controls.Add(SpawnGearItemTypeTB);
-            itemTypeGB.ForeColor = SystemColors.Control;
             itemTypeGB.Location = new Point(0, 0);
             itemTypeGB.Margin = new Padding(4, 3, 4, 3);
             itemTypeGB.Name = "itemTypeGB";
@@ -54,6 +53,11 @@
             darkButton70.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             darkButton70.Location = new Point(290, 21);
             darkButton70.Margin = new Padding(4, 3, 4, 3);
+            darkButton70.BackColor = Color.FromArgb(56, 56, 56);
+            darkButton70.FlatAppearance.BorderSize = 0;
+            darkButton70.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
+            darkButton70.ForeColor = Color.FromArgb(230, 230, 230);
+            darkButton70.UseVisualStyleBackColor = false;
             darkButton70.Name = "darkButton70";
             darkButton70.Size = new Size(25, 25);
             darkButton70.TabIndex = 179;
@@ -62,10 +66,11 @@
             // 
             // SpawnGearItemTypeTB
             // 
-            SpawnGearItemTypeTB.BackColor = Color.FromArgb(60, 63, 65);
-            SpawnGearItemTypeTB.ForeColor = SystemColors.Control;
+            SpawnGearItemTypeTB.BackColor = Color.FromArgb(56, 56, 56);
+            SpawnGearItemTypeTB.ForeColor = Color.FromArgb(230, 230, 230);
             SpawnGearItemTypeTB.Location = new Point(7, 22);
             SpawnGearItemTypeTB.Margin = new Padding(4, 3, 4, 3);
+            SpawnGearItemTypeTB.BorderStyle = BorderStyle.FixedSingle;
             SpawnGearItemTypeTB.Name = "SpawnGearItemTypeTB";
             SpawnGearItemTypeTB.ReadOnly = true;
             SpawnGearItemTypeTB.Size = new Size(279, 23);
@@ -75,9 +80,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(60, 63, 65);
+            BackColor = Color.FromArgb(32, 32, 32);
             Controls.Add(itemTypeGB);
-            ForeColor = SystemColors.Control;
+            ForeColor = Color.FromArgb(230, 230, 230);
             Name = "SpawnGearItemControl";
             Size = new Size(332, 68);
             itemTypeGB.ResumeLayout(false);
@@ -87,7 +92,7 @@
 
         #endregion
 
-        private GroupBox itemTypeGB;
+        private Day2eEditor.DarkGroupBox itemTypeGB;
         private Button darkButton70;
         private TextBox SpawnGearItemTypeTB;
     }
