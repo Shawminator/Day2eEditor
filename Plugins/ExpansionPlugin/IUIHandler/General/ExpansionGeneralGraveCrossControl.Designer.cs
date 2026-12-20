@@ -54,7 +54,7 @@
             groupBox33.Margin = new Padding(4, 3, 4, 3);
             groupBox33.Name = "groupBox33";
             groupBox33.Padding = new Padding(4, 3, 4, 3);
-            groupBox33.Size = new Size(278, 202);
+            groupBox33.Size = new Size(278, 214);
             groupBox33.TabIndex = 15;
             groupBox33.TabStop = false;
             groupBox33.Text = "Grave Cross";
@@ -62,7 +62,7 @@
             // EnableAIGravecrossCB
             // 
             EnableAIGravecrossCB.AutoSize = true;
-            EnableAIGravecrossCB.Location = new Point(21, 48);
+            EnableAIGravecrossCB.Location = new Point(21, 60);
             EnableAIGravecrossCB.Margin = new Padding(4, 3, 4, 3);
             EnableAIGravecrossCB.Name = "EnableAIGravecrossCB";
             EnableAIGravecrossCB.Size = new Size(135, 19);
@@ -74,7 +74,7 @@
             // 
             darkLabel228.AutoSize = true;
             darkLabel228.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel228.Location = new Point(16, 147);
+            darkLabel228.Location = new Point(16, 159);
             darkLabel228.Margin = new Padding(4, 0, 4, 0);
             darkLabel228.Name = "darkLabel228";
             darkLabel228.Size = new Size(163, 15);
@@ -86,21 +86,21 @@
             GravecrossSpawnTimeDelayNUD.BackColor = Color.FromArgb(56, 56, 56);
             GravecrossSpawnTimeDelayNUD.DecimalPlaces = 1;
             GravecrossSpawnTimeDelayNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            GravecrossSpawnTimeDelayNUD.Location = new Point(19, 165);
+            GravecrossSpawnTimeDelayNUD.Location = new Point(19, 177);
             GravecrossSpawnTimeDelayNUD.Margin = new Padding(4, 3, 4, 3);
             GravecrossSpawnTimeDelayNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             GravecrossSpawnTimeDelayNUD.BorderStyle = BorderStyle.None;
+            GravecrossSpawnTimeDelayNUD.TextAlign = HorizontalAlignment.Right;
             GravecrossSpawnTimeDelayNUD.Name = "GravecrossSpawnTimeDelayNUD";
             GravecrossSpawnTimeDelayNUD.Size = new Size(130, 23);
             GravecrossSpawnTimeDelayNUD.TabIndex = 6;
-            GravecrossSpawnTimeDelayNUD.TextAlign = HorizontalAlignment.Center;
             GravecrossSpawnTimeDelayNUD.ValueChanged += GravecrossSpawnTimeDelayNUD_ValueChanged;
             // 
             // darkLabel89
             // 
             darkLabel89.AutoSize = true;
             darkLabel89.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel89.Location = new Point(16, 98);
+            darkLabel89.Location = new Point(16, 110);
             darkLabel89.Margin = new Padding(4, 0, 4, 0);
             darkLabel89.Name = "darkLabel89";
             darkLabel89.Size = new Size(148, 15);
@@ -110,7 +110,7 @@
             // EnableGravecrossCB
             // 
             EnableGravecrossCB.AutoSize = true;
-            EnableGravecrossCB.Location = new Point(21, 22);
+            EnableGravecrossCB.Location = new Point(21, 34);
             EnableGravecrossCB.Margin = new Padding(4, 3, 4, 3);
             EnableGravecrossCB.Name = "EnableGravecrossCB";
             EnableGravecrossCB.Size = new Size(121, 19);
@@ -121,7 +121,7 @@
             // GravecrossDeleteBodyCB
             // 
             GravecrossDeleteBodyCB.AutoSize = true;
-            GravecrossDeleteBodyCB.Location = new Point(20, 75);
+            GravecrossDeleteBodyCB.Location = new Point(20, 87);
             GravecrossDeleteBodyCB.Margin = new Padding(4, 3, 4, 3);
             GravecrossDeleteBodyCB.Name = "GravecrossDeleteBodyCB";
             GravecrossDeleteBodyCB.Size = new Size(149, 19);
@@ -134,14 +134,14 @@
             GravecrossTimeThresholdNUD.BackColor = Color.FromArgb(56, 56, 56);
             GravecrossTimeThresholdNUD.DecimalPlaces = 1;
             GravecrossTimeThresholdNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            GravecrossTimeThresholdNUD.Location = new Point(19, 117);
+            GravecrossTimeThresholdNUD.Location = new Point(19, 129);
             GravecrossTimeThresholdNUD.Margin = new Padding(4, 3, 4, 3);
             GravecrossTimeThresholdNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             GravecrossTimeThresholdNUD.BorderStyle = BorderStyle.None;
+            GravecrossTimeThresholdNUD.TextAlign = HorizontalAlignment.Right;
             GravecrossTimeThresholdNUD.Name = "GravecrossTimeThresholdNUD";
             GravecrossTimeThresholdNUD.Size = new Size(130, 23);
             GravecrossTimeThresholdNUD.TabIndex = 4;
-            GravecrossTimeThresholdNUD.TextAlign = HorizontalAlignment.Center;
             GravecrossTimeThresholdNUD.ValueChanged += GravecrossTimeThresholdNUD_ValueChanged;
             // 
             // ExpansionGeneralGraveCrossControl
@@ -152,7 +152,7 @@
             Controls.Add(groupBox33);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionGeneralGraveCrossControl";
-            Size = new Size(278, 202);
+            Size = new Size(278, 214);
             groupBox33.ResumeLayout(false);
             groupBox33.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)GravecrossSpawnTimeDelayNUD).EndInit();

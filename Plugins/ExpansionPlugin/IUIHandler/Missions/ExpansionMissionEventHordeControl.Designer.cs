@@ -71,7 +71,7 @@
             groupBox1.Controls.Add(label1);
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(311, 236);
+            groupBox1.Size = new Size(311, 248);
             groupBox1.TabIndex = 0;
             groupBox1.TabStop = false;
             groupBox1.Text = "Horde";
@@ -79,7 +79,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(14, 25);
+            label1.Location = new Point(14, 37);
             label1.Name = "label1";
             label1.Size = new Size(133, 15);
             label1.TabIndex = 0;
@@ -88,7 +88,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(14, 55);
+            label2.Location = new Point(14, 67);
             label2.Name = "label2";
             label2.Size = new Size(133, 15);
             label2.TabIndex = 1;
@@ -97,7 +97,7 @@
             // label3
             // 
             label3.AutoSize = true;
-            label3.Location = new Point(14, 85);
+            label3.Location = new Point(14, 97);
             label3.Name = "label3";
             label3.Size = new Size(70, 15);
             label3.TabIndex = 2;
@@ -106,7 +106,7 @@
             // label4
             // 
             label4.AutoSize = true;
-            label4.Location = new Point(14, 115);
+            label4.Location = new Point(14, 127);
             label4.Name = "label4";
             label4.Size = new Size(70, 15);
             label4.TabIndex = 3;
@@ -115,7 +115,7 @@
             // label5
             // 
             label5.AutoSize = true;
-            label5.Location = new Point(14, 145);
+            label5.Location = new Point(14, 157);
             label5.Name = "label5";
             label5.Size = new Size(70, 15);
             label5.TabIndex = 4;
@@ -124,7 +124,7 @@
             // label6
             // 
             label6.AutoSize = true;
-            label6.Location = new Point(14, 175);
+            label6.Location = new Point(14, 187);
             label6.Name = "label6";
             label6.Size = new Size(140, 15);
             label6.TabIndex = 5;
@@ -133,7 +133,7 @@
             // label7
             // 
             label7.AutoSize = true;
-            label7.Location = new Point(14, 205);
+            label7.Location = new Point(14, 217);
             label7.Name = "label7";
             label7.Size = new Size(140, 15);
             label7.TabIndex = 6;
@@ -143,28 +143,28 @@
             // 
             MinInfectedAmountNUD.BackColor = Color.FromArgb(56, 56, 56);
             MinInfectedAmountNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            MinInfectedAmountNUD.Location = new Point(151, 22);
+            MinInfectedAmountNUD.Location = new Point(151, 34);
             MinInfectedAmountNUD.Margin = new Padding(4, 3, 4, 3);
             MinInfectedAmountNUD.Maximum = new decimal(new int[] { 1000, 0, 0, 0 });
             MinInfectedAmountNUD.BorderStyle = BorderStyle.None;
+            MinInfectedAmountNUD.TextAlign = HorizontalAlignment.Right;
             MinInfectedAmountNUD.Name = "MinInfectedAmountNUD";
             MinInfectedAmountNUD.Size = new Size(148, 23);
             MinInfectedAmountNUD.TabIndex = 7;
-            MinInfectedAmountNUD.TextAlign = HorizontalAlignment.Center;
             MinInfectedAmountNUD.ValueChanged += MinInfectedAmountNUD_ValueChanged;
             // 
             // MaxInfectedAmountNUD
             // 
             MaxInfectedAmountNUD.BackColor = Color.FromArgb(56, 56, 56);
             MaxInfectedAmountNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            MaxInfectedAmountNUD.Location = new Point(151, 52);
+            MaxInfectedAmountNUD.Location = new Point(151, 64);
             MaxInfectedAmountNUD.Margin = new Padding(4, 3, 4, 3);
             MaxInfectedAmountNUD.Maximum = new decimal(new int[] { 1000, 0, 0, 0 });
             MaxInfectedAmountNUD.BorderStyle = BorderStyle.None;
+            MaxInfectedAmountNUD.TextAlign = HorizontalAlignment.Right;
             MaxInfectedAmountNUD.Name = "MaxInfectedAmountNUD";
             MaxInfectedAmountNUD.Size = new Size(148, 23);
             MaxInfectedAmountNUD.TabIndex = 8;
-            MaxInfectedAmountNUD.TextAlign = HorizontalAlignment.Center;
             MaxInfectedAmountNUD.ValueChanged += MaxInfectedAmountNUD_ValueChanged;
             // 
             // PositionXNUD
@@ -172,14 +172,14 @@
             PositionXNUD.BackColor = Color.FromArgb(56, 56, 56);
             PositionXNUD.DecimalPlaces = 2;
             PositionXNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            PositionXNUD.Location = new Point(151, 82);
+            PositionXNUD.Location = new Point(151, 94);
             PositionXNUD.Margin = new Padding(4, 3, 4, 3);
             PositionXNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             PositionXNUD.BorderStyle = BorderStyle.None;
+            PositionXNUD.TextAlign = HorizontalAlignment.Right;
             PositionXNUD.Name = "PositionXNUD";
             PositionXNUD.Size = new Size(148, 23);
             PositionXNUD.TabIndex = 9;
-            PositionXNUD.TextAlign = HorizontalAlignment.Center;
             PositionXNUD.ValueChanged += PositionNUD_ValueChanged;
             // 
             // PositionYNUD
@@ -187,15 +187,15 @@
             PositionYNUD.BackColor = Color.FromArgb(56, 56, 56);
             PositionYNUD.DecimalPlaces = 2;
             PositionYNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            PositionYNUD.Location = new Point(151, 112);
+            PositionYNUD.Location = new Point(151, 124);
             PositionYNUD.Margin = new Padding(4, 3, 4, 3);
             PositionYNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             PositionYNUD.Minimum = new decimal(new int[] { 10000, 0, 0, int.MinValue });
             PositionYNUD.BorderStyle = BorderStyle.None;
+            PositionYNUD.TextAlign = HorizontalAlignment.Right;
             PositionYNUD.Name = "PositionYNUD";
             PositionYNUD.Size = new Size(148, 23);
             PositionYNUD.TabIndex = 10;
-            PositionYNUD.TextAlign = HorizontalAlignment.Center;
             PositionYNUD.ValueChanged += PositionNUD_ValueChanged;
             // 
             // PositionZNUD
@@ -203,14 +203,14 @@
             PositionZNUD.BackColor = Color.FromArgb(56, 56, 56);
             PositionZNUD.DecimalPlaces = 2;
             PositionZNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            PositionZNUD.Location = new Point(151, 142);
+            PositionZNUD.Location = new Point(151, 154);
             PositionZNUD.Margin = new Padding(4, 3, 4, 3);
             PositionZNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             PositionZNUD.BorderStyle = BorderStyle.None;
+            PositionZNUD.TextAlign = HorizontalAlignment.Right;
             PositionZNUD.Name = "PositionZNUD";
             PositionZNUD.Size = new Size(148, 23);
             PositionZNUD.TabIndex = 11;
-            PositionZNUD.TextAlign = HorizontalAlignment.Center;
             PositionZNUD.ValueChanged += PositionNUD_ValueChanged;
             // 
             // MinimumSpawnRadiusNUD
@@ -218,14 +218,14 @@
             MinimumSpawnRadiusNUD.BackColor = Color.FromArgb(56, 56, 56);
             MinimumSpawnRadiusNUD.DecimalPlaces = 1;
             MinimumSpawnRadiusNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            MinimumSpawnRadiusNUD.Location = new Point(151, 172);
+            MinimumSpawnRadiusNUD.Location = new Point(151, 184);
             MinimumSpawnRadiusNUD.Margin = new Padding(4, 3, 4, 3);
             MinimumSpawnRadiusNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             MinimumSpawnRadiusNUD.BorderStyle = BorderStyle.None;
+            MinimumSpawnRadiusNUD.TextAlign = HorizontalAlignment.Right;
             MinimumSpawnRadiusNUD.Name = "MinimumSpawnRadiusNUD";
             MinimumSpawnRadiusNUD.Size = new Size(148, 23);
             MinimumSpawnRadiusNUD.TabIndex = 12;
-            MinimumSpawnRadiusNUD.TextAlign = HorizontalAlignment.Center;
             MinimumSpawnRadiusNUD.ValueChanged += MinimumSpawnRadiusNUD_ValueChanged;
             // 
             // MaximumSpawnRadiusNUD
@@ -233,14 +233,14 @@
             MaximumSpawnRadiusNUD.BackColor = Color.FromArgb(56, 56, 56);
             MaximumSpawnRadiusNUD.DecimalPlaces = 1;
             MaximumSpawnRadiusNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            MaximumSpawnRadiusNUD.Location = new Point(151, 202);
+            MaximumSpawnRadiusNUD.Location = new Point(151, 214);
             MaximumSpawnRadiusNUD.Margin = new Padding(4, 3, 4, 3);
             MaximumSpawnRadiusNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             MaximumSpawnRadiusNUD.BorderStyle = BorderStyle.None;
+            MaximumSpawnRadiusNUD.TextAlign = HorizontalAlignment.Right;
             MaximumSpawnRadiusNUD.Name = "MaximumSpawnRadiusNUD";
             MaximumSpawnRadiusNUD.Size = new Size(148, 23);
             MaximumSpawnRadiusNUD.TabIndex = 13;
-            MaximumSpawnRadiusNUD.TextAlign = HorizontalAlignment.Center;
             MaximumSpawnRadiusNUD.ValueChanged += MaximumSpawnRadiusNUD_ValueChanged;
             // 
             // ExpansionMissionEventHordeControl
@@ -251,7 +251,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionMissionEventHordeControl";
-            Size = new Size(311, 236);
+            Size = new Size(311, 248);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)MinInfectedAmountNUD).EndInit();

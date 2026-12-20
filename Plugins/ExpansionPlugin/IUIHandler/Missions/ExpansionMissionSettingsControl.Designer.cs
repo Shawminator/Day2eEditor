@@ -67,7 +67,7 @@
             groupBox39.Margin = new Padding(4, 3, 4, 3);
             groupBox39.Name = "groupBox39";
             groupBox39.Padding = new Padding(4, 3, 4, 3);
-            groupBox39.Size = new Size(423, 211);
+            groupBox39.Size = new Size(423, 223);
             groupBox39.TabIndex = 2;
             groupBox39.TabStop = false;
             groupBox39.Text = "Settings";
@@ -76,7 +76,7 @@
             // 
             darkLabel115.AutoSize = true;
             darkLabel115.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel115.Location = new Point(14, 175);
+            darkLabel115.Location = new Point(14, 187);
             darkLabel115.Margin = new Padding(4, 0, 4, 0);
             darkLabel115.Name = "darkLabel115";
             darkLabel115.Size = new Size(159, 15);
@@ -88,22 +88,22 @@
             // 
             MinPlayersToStartMissionsNUD.BackColor = Color.FromArgb(56, 56, 56);
             MinPlayersToStartMissionsNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            MinPlayersToStartMissionsNUD.Location = new Point(257, 173);
+            MinPlayersToStartMissionsNUD.Location = new Point(257, 185);
             MinPlayersToStartMissionsNUD.Margin = new Padding(4, 3, 4, 3);
             MinPlayersToStartMissionsNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             MinPlayersToStartMissionsNUD.BorderStyle = BorderStyle.None;
+            MinPlayersToStartMissionsNUD.TextAlign = HorizontalAlignment.Right;
             MinPlayersToStartMissionsNUD.Name = "MinPlayersToStartMissionsNUD";
             MinPlayersToStartMissionsNUD.Size = new Size(150, 23);
             MinPlayersToStartMissionsNUD.TabIndex = 10;
             MinPlayersToStartMissionsNUD.Tag = "MinPlayersToStartMissions";
-            MinPlayersToStartMissionsNUD.TextAlign = HorizontalAlignment.Center;
             MinPlayersToStartMissionsNUD.ValueChanged += MinPlayersToStartMissionsNUD_ValueChanged;
             // 
             // darkLabel113
             // 
             darkLabel113.AutoSize = true;
             darkLabel113.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel113.Location = new Point(14, 145);
+            darkLabel113.Location = new Point(14, 157);
             darkLabel113.Margin = new Padding(4, 0, 4, 0);
             darkLabel113.Name = "darkLabel113";
             darkLabel113.Size = new Size(79, 15);
@@ -115,22 +115,22 @@
             // 
             MaxMissionsNUD.BackColor = Color.FromArgb(56, 56, 56);
             MaxMissionsNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            MaxMissionsNUD.Location = new Point(257, 143);
+            MaxMissionsNUD.Location = new Point(257, 155);
             MaxMissionsNUD.Margin = new Padding(4, 3, 4, 3);
             MaxMissionsNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             MaxMissionsNUD.BorderStyle = BorderStyle.None;
+            MaxMissionsNUD.TextAlign = HorizontalAlignment.Right;
             MaxMissionsNUD.Name = "MaxMissionsNUD";
             MaxMissionsNUD.Size = new Size(150, 23);
             MaxMissionsNUD.TabIndex = 8;
             MaxMissionsNUD.Tag = "MaxMissions";
-            MaxMissionsNUD.TextAlign = HorizontalAlignment.Center;
             MaxMissionsNUD.ValueChanged += MaxMissionsNUD_ValueChanged;
             // 
             // darkLabel114
             // 
             darkLabel114.AutoSize = true;
             darkLabel114.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel114.Location = new Point(14, 115);
+            darkLabel114.Location = new Point(14, 127);
             darkLabel114.Margin = new Padding(4, 0, 4, 0);
             darkLabel114.Name = "darkLabel114";
             darkLabel114.Size = new Size(77, 15);
@@ -142,22 +142,22 @@
             // 
             MinMissionsNUD.BackColor = Color.FromArgb(56, 56, 56);
             MinMissionsNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            MinMissionsNUD.Location = new Point(257, 113);
+            MinMissionsNUD.Location = new Point(257, 125);
             MinMissionsNUD.Margin = new Padding(4, 3, 4, 3);
             MinMissionsNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             MinMissionsNUD.BorderStyle = BorderStyle.None;
+            MinMissionsNUD.TextAlign = HorizontalAlignment.Right;
             MinMissionsNUD.Name = "MinMissionsNUD";
             MinMissionsNUD.Size = new Size(150, 23);
             MinMissionsNUD.TabIndex = 6;
             MinMissionsNUD.Tag = "MinMissions";
-            MinMissionsNUD.TextAlign = HorizontalAlignment.Center;
             MinMissionsNUD.ValueChanged += MinMissionsNUD_ValueChanged;
             // 
             // darkLabel112
             // 
             darkLabel112.AutoSize = true;
             darkLabel112.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel112.Location = new Point(14, 85);
+            darkLabel112.Location = new Point(14, 97);
             darkLabel112.Margin = new Padding(4, 0, 4, 0);
             darkLabel112.Name = "darkLabel112";
             darkLabel112.Size = new Size(173, 15);
@@ -169,22 +169,22 @@
             // 
             TimeBetweenMissionsNUD.BackColor = Color.FromArgb(56, 56, 56);
             TimeBetweenMissionsNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            TimeBetweenMissionsNUD.Location = new Point(257, 83);
+            TimeBetweenMissionsNUD.Location = new Point(257, 95);
             TimeBetweenMissionsNUD.Margin = new Padding(4, 3, 4, 3);
             TimeBetweenMissionsNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             TimeBetweenMissionsNUD.BorderStyle = BorderStyle.None;
+            TimeBetweenMissionsNUD.TextAlign = HorizontalAlignment.Right;
             TimeBetweenMissionsNUD.Name = "TimeBetweenMissionsNUD";
             TimeBetweenMissionsNUD.Size = new Size(150, 23);
             TimeBetweenMissionsNUD.TabIndex = 4;
             TimeBetweenMissionsNUD.Tag = "TimeBetweenMissions";
-            TimeBetweenMissionsNUD.TextAlign = HorizontalAlignment.Center;
             TimeBetweenMissionsNUD.ValueChanged += TimeBetweenMissionsNUD_ValueChanged;
             // 
             // darkLabel111
             // 
             darkLabel111.AutoSize = true;
             darkLabel111.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel111.Location = new Point(14, 55);
+            darkLabel111.Location = new Point(14, 67);
             darkLabel111.Margin = new Padding(4, 0, 4, 0);
             darkLabel111.Name = "darkLabel111";
             darkLabel111.Size = new Size(182, 15);
@@ -196,22 +196,22 @@
             // 
             InitialMissionStartDelayNUD.BackColor = Color.FromArgb(56, 56, 56);
             InitialMissionStartDelayNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            InitialMissionStartDelayNUD.Location = new Point(257, 53);
+            InitialMissionStartDelayNUD.Location = new Point(257, 65);
             InitialMissionStartDelayNUD.Margin = new Padding(4, 3, 4, 3);
             InitialMissionStartDelayNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             InitialMissionStartDelayNUD.BorderStyle = BorderStyle.None;
+            InitialMissionStartDelayNUD.TextAlign = HorizontalAlignment.Right;
             InitialMissionStartDelayNUD.Name = "InitialMissionStartDelayNUD";
             InitialMissionStartDelayNUD.Size = new Size(150, 23);
             InitialMissionStartDelayNUD.TabIndex = 2;
             InitialMissionStartDelayNUD.Tag = "InitialMissionStartDelay";
-            InitialMissionStartDelayNUD.TextAlign = HorizontalAlignment.Center;
             InitialMissionStartDelayNUD.ValueChanged += InitialMissionStartDelayNUD_ValueChanged;
             // 
             // MissionsEnabledCB
             // 
             MissionsEnabledCB.AutoSize = true;
             MissionsEnabledCB.ForeColor = Color.FromArgb(230, 230, 230);
-            MissionsEnabledCB.Location = new Point(257, 24);
+            MissionsEnabledCB.Location = new Point(257, 36);
             MissionsEnabledCB.Margin = new Padding(4, 3, 4, 3);
             MissionsEnabledCB.Name = "MissionsEnabledCB";
             MissionsEnabledCB.Size = new Size(15, 14);
@@ -224,7 +224,7 @@
             // 
             label1.AutoSize = true;
             label1.ForeColor = Color.FromArgb(230, 230, 230);
-            label1.Location = new Point(14, 25);
+            label1.Location = new Point(14, 37);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
             label1.Size = new Size(98, 15);
@@ -240,7 +240,7 @@
             Controls.Add(groupBox39);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionMissionSettingsControl";
-            Size = new Size(423, 211);
+            Size = new Size(423, 223);
             groupBox39.ResumeLayout(false);
             groupBox39.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)MinPlayersToStartMissionsNUD).EndInit();

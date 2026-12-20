@@ -61,7 +61,7 @@
             groupBox65.Margin = new Padding(4, 3, 4, 3);
             groupBox65.Name = "groupBox65";
             groupBox65.Padding = new Padding(4, 3, 4, 3);
-            groupBox65.Size = new Size(421, 174);
+            groupBox65.Size = new Size(421, 186);
             groupBox65.TabIndex = 16;
             groupBox65.TabStop = false;
             groupBox65.Text = "Containers";
@@ -70,7 +70,7 @@
             // 
             LockOnContainerRaidUseScheduleCB.AutoSize = true;
             LockOnContainerRaidUseScheduleCB.ForeColor = Color.FromArgb(230, 230, 230);
-            LockOnContainerRaidUseScheduleCB.Location = new Point(288, 53);
+            LockOnContainerRaidUseScheduleCB.Location = new Point(288, 65);
             LockOnContainerRaidUseScheduleCB.Margin = new Padding(4, 3, 4, 3);
             LockOnContainerRaidUseScheduleCB.Name = "LockOnContainerRaidUseScheduleCB";
             LockOnContainerRaidUseScheduleCB.Size = new Size(15, 14);
@@ -82,7 +82,7 @@
             // 
             darkLabel162.AutoSize = true;
             darkLabel162.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel162.Location = new Point(12, 138);
+            darkLabel162.Location = new Point(12, 150);
             darkLabel162.Margin = new Padding(4, 0, 4, 0);
             darkLabel162.Name = "darkLabel162";
             darkLabel162.Size = new Size(247, 15);
@@ -94,21 +94,21 @@
             LockOnContainerRaidToolDamagePercentNUD.BackColor = Color.FromArgb(56, 56, 56);
             LockOnContainerRaidToolDamagePercentNUD.DecimalPlaces = 1;
             LockOnContainerRaidToolDamagePercentNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            LockOnContainerRaidToolDamagePercentNUD.Location = new Point(288, 136);
+            LockOnContainerRaidToolDamagePercentNUD.Location = new Point(288, 148);
             LockOnContainerRaidToolDamagePercentNUD.Margin = new Padding(4, 3, 4, 3);
             LockOnContainerRaidToolDamagePercentNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             LockOnContainerRaidToolDamagePercentNUD.BorderStyle = BorderStyle.None;
+            LockOnContainerRaidToolDamagePercentNUD.TextAlign = HorizontalAlignment.Right;
             LockOnContainerRaidToolDamagePercentNUD.Name = "LockOnContainerRaidToolDamagePercentNUD";
             LockOnContainerRaidToolDamagePercentNUD.Size = new Size(121, 23);
             LockOnContainerRaidToolDamagePercentNUD.TabIndex = 11;
-            LockOnContainerRaidToolDamagePercentNUD.TextAlign = HorizontalAlignment.Center;
             LockOnContainerRaidToolDamagePercentNUD.ValueChanged += LockOnContainerRaidToolDamagePercentNUD_ValueChanged;
             // 
             // darkLabel168
             // 
             darkLabel168.AutoSize = true;
             darkLabel168.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel168.Location = new Point(12, 109);
+            darkLabel168.Location = new Point(12, 121);
             darkLabel168.Margin = new Padding(4, 0, 4, 0);
             darkLabel168.Name = "darkLabel168";
             darkLabel168.Size = new Size(194, 15);
@@ -119,21 +119,21 @@
             // 
             LockOnContainerRaidToolCyclesNUD.BackColor = Color.FromArgb(56, 56, 56);
             LockOnContainerRaidToolCyclesNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            LockOnContainerRaidToolCyclesNUD.Location = new Point(288, 107);
+            LockOnContainerRaidToolCyclesNUD.Location = new Point(288, 119);
             LockOnContainerRaidToolCyclesNUD.Margin = new Padding(4, 3, 4, 3);
             LockOnContainerRaidToolCyclesNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             LockOnContainerRaidToolCyclesNUD.BorderStyle = BorderStyle.None;
+            LockOnContainerRaidToolCyclesNUD.TextAlign = HorizontalAlignment.Right;
             LockOnContainerRaidToolCyclesNUD.Name = "LockOnContainerRaidToolCyclesNUD";
             LockOnContainerRaidToolCyclesNUD.Size = new Size(121, 23);
             LockOnContainerRaidToolCyclesNUD.TabIndex = 9;
-            LockOnContainerRaidToolCyclesNUD.TextAlign = HorizontalAlignment.Center;
             LockOnContainerRaidToolCyclesNUD.ValueChanged += LockOnContainerRaidToolCyclesNUD_ValueChanged;
             // 
             // darkLabel170
             // 
             darkLabel170.AutoSize = true;
             darkLabel170.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel170.Location = new Point(12, 78);
+            darkLabel170.Location = new Point(12, 90);
             darkLabel170.Margin = new Padding(4, 0, 4, 0);
             darkLabel170.Name = "darkLabel170";
             darkLabel170.Size = new Size(233, 15);
@@ -144,21 +144,21 @@
             // 
             LockOnContainerRaidToolTimeSecondsNUD.BackColor = Color.FromArgb(56, 56, 56);
             LockOnContainerRaidToolTimeSecondsNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            LockOnContainerRaidToolTimeSecondsNUD.Location = new Point(288, 78);
+            LockOnContainerRaidToolTimeSecondsNUD.Location = new Point(288, 90);
             LockOnContainerRaidToolTimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             LockOnContainerRaidToolTimeSecondsNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             LockOnContainerRaidToolTimeSecondsNUD.BorderStyle = BorderStyle.None;
+            LockOnContainerRaidToolTimeSecondsNUD.TextAlign = HorizontalAlignment.Right;
             LockOnContainerRaidToolTimeSecondsNUD.Name = "LockOnContainerRaidToolTimeSecondsNUD";
             LockOnContainerRaidToolTimeSecondsNUD.Size = new Size(121, 23);
             LockOnContainerRaidToolTimeSecondsNUD.TabIndex = 7;
-            LockOnContainerRaidToolTimeSecondsNUD.TextAlign = HorizontalAlignment.Center;
             LockOnContainerRaidToolTimeSecondsNUD.ValueChanged += LockOnContainerRaidToolTimeSecondsNUD_ValueChanged;
             // 
             // CanRaidLocksOnContainersCB
             // 
             CanRaidLocksOnContainersCB.AutoSize = true;
             CanRaidLocksOnContainersCB.ForeColor = Color.FromArgb(230, 230, 230);
-            CanRaidLocksOnContainersCB.Location = new Point(288, 28);
+            CanRaidLocksOnContainersCB.Location = new Point(288, 40);
             CanRaidLocksOnContainersCB.Margin = new Padding(4, 3, 4, 3);
             CanRaidLocksOnContainersCB.Name = "CanRaidLocksOnContainersCB";
             CanRaidLocksOnContainersCB.Size = new Size(15, 14);
@@ -170,7 +170,7 @@
             // 
             label1.AutoSize = true;
             label1.ForeColor = Color.FromArgb(230, 230, 230);
-            label1.Location = new Point(12, 54);
+            label1.Location = new Point(12, 66);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
             label1.Size = new Size(205, 15);
@@ -181,7 +181,7 @@
             // 
             label2.AutoSize = true;
             label2.ForeColor = Color.FromArgb(230, 230, 230);
-            label2.Location = new Point(12, 29);
+            label2.Location = new Point(12, 41);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
             label2.Size = new Size(171, 15);
@@ -196,7 +196,7 @@
             Controls.Add(groupBox65);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "expansionRaidContainersControl";
-            Size = new Size(421, 174);
+            Size = new Size(421, 186);
             groupBox65.ResumeLayout(false);
             groupBox65.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)LockOnContainerRaidToolDamagePercentNUD).EndInit();

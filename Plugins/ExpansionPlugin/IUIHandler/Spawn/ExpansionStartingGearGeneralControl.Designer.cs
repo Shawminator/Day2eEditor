@@ -50,7 +50,7 @@
             groupBox49.Margin = new Padding(4, 3, 4, 3);
             groupBox49.Name = "groupBox49";
             groupBox49.Padding = new Padding(4, 3, 4, 3);
-            groupBox49.Size = new Size(195, 118);
+            groupBox49.Size = new Size(195, 130);
             groupBox49.TabIndex = 3;
             groupBox49.TabStop = false;
             groupBox49.Text = "General Settings";
@@ -58,7 +58,7 @@
             // label3
             // 
             label3.AutoSize = true;
-            label3.Location = new Point(14, 85);
+            label3.Location = new Point(14, 97);
             label3.Name = "label3";
             label3.Size = new Size(121, 15);
             label3.TabIndex = 5;
@@ -67,7 +67,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(14, 55);
+            label2.Location = new Point(14, 67);
             label2.Name = "label2";
             label2.Size = new Size(109, 15);
             label2.TabIndex = 4;
@@ -76,7 +76,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(14, 25);
+            label1.Location = new Point(14, 37);
             label1.Name = "label1";
             label1.Size = new Size(113, 15);
             label1.TabIndex = 3;
@@ -85,7 +85,7 @@
             // ApplyEnergySourcesCB
             // 
             ApplyEnergySourcesCB.AutoSize = true;
-            ApplyEnergySourcesCB.Location = new Point(161, 86);
+            ApplyEnergySourcesCB.Location = new Point(161, 98);
             ApplyEnergySourcesCB.Margin = new Padding(4, 3, 4, 3);
             ApplyEnergySourcesCB.Name = "ApplyEnergySourcesCB";
             ApplyEnergySourcesCB.Size = new Size(15, 14);
@@ -96,7 +96,7 @@
             // SetRandomHealthSGCB
             // 
             SetRandomHealthSGCB.AutoSize = true;
-            SetRandomHealthSGCB.Location = new Point(161, 56);
+            SetRandomHealthSGCB.Location = new Point(161, 68);
             SetRandomHealthSGCB.Margin = new Padding(4, 3, 4, 3);
             SetRandomHealthSGCB.Name = "SetRandomHealthSGCB";
             SetRandomHealthSGCB.Size = new Size(15, 14);
@@ -107,7 +107,7 @@
             // EnableStartingGearCB
             // 
             EnableStartingGearCB.AutoSize = true;
-            EnableStartingGearCB.Location = new Point(161, 26);
+            EnableStartingGearCB.Location = new Point(161, 38);
             EnableStartingGearCB.Margin = new Padding(4, 3, 4, 3);
             EnableStartingGearCB.Name = "EnableStartingGearCB";
             EnableStartingGearCB.Size = new Size(15, 14);
@@ -123,7 +123,7 @@
             Controls.Add(groupBox49);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionStartingGearGeneralControl";
-            Size = new Size(195, 118);
+            Size = new Size(195, 130);
             groupBox49.ResumeLayout(false);
             groupBox49.PerformLayout();
             ResumeLayout(false);

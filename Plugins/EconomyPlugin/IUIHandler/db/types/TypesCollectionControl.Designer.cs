@@ -39,7 +39,7 @@
             SyncMIntoNomButton = new Button();
             SyncNomtoMinButton = new Button();
             ZeroiseButton = new Button();
-            CollectionNameTB = new TextBox();
+            CollectionNameTB = new Day2eEditor.DarkTextBox();
             label1 = new Label();
             TypesCollectionGB.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)CollectionCustomNUD).BeginInit();
@@ -62,7 +62,7 @@
             TypesCollectionGB.Dock = DockStyle.Fill;
             TypesCollectionGB.Location = new Point(0, 0);
             TypesCollectionGB.Name = "TypesCollectionGB";
-            TypesCollectionGB.Size = new Size(645, 197);
+            TypesCollectionGB.Size = new Size(645, 209);
             TypesCollectionGB.TabIndex = 0;
             TypesCollectionGB.TabStop = false;
             TypesCollectionGB.Text = "Types Collection";
@@ -70,7 +70,7 @@
             // if0setto1CB
             // 
             if0setto1CB.AutoSize = true;
-            if0setto1CB.Location = new Point(483, 107);
+            if0setto1CB.Location = new Point(483, 119);
             if0setto1CB.Name = "if0setto1CB";
             if0setto1CB.RightToLeft = RightToLeft.Yes;
             if0setto1CB.Size = new Size(143, 19);
@@ -80,7 +80,7 @@
             // ChangeMinCheckBox
             // 
             ChangeMinCheckBox.AutoSize = true;
-            ChangeMinCheckBox.Location = new Point(345, 107);
+            ChangeMinCheckBox.Location = new Point(345, 119);
             ChangeMinCheckBox.Name = "ChangeMinCheckBox";
             ChangeMinCheckBox.RightToLeft = RightToLeft.Yes;
             ChangeMinCheckBox.Size = new Size(123, 19);
@@ -91,7 +91,7 @@
             // 
             MultiplierButton.BackColor = Color.FromArgb(56, 56, 56);
             MultiplierButton.FlatStyle = FlatStyle.Flat;
-            MultiplierButton.Location = new Point(15, 105);
+            MultiplierButton.Location = new Point(15, 117);
             MultiplierButton.FlatAppearance.BorderSize = 0;
             MultiplierButton.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
             MultiplierButton.ForeColor = Color.FromArgb(230, 230, 230);
@@ -108,7 +108,7 @@
             MultiplierCB.ForeColor = Color.FromArgb(230, 230, 230);
             MultiplierCB.FormattingEnabled = true;
             MultiplierCB.Items.AddRange(new object[] { "x10", "x9", "x8", "x7", "x6", "x5", "x4", "x3", "x2", "x1.5", "/1.5", "/2", "/3", "/4", "/5", "/6", "/7", "/8", "/9", "/10" });
-            MultiplierCB.Location = new Point(180, 105);
+            MultiplierCB.Location = new Point(180, 117);
             MultiplierCB.Name = "MultiplierCB";
             MultiplierCB.Size = new Size(159, 23);
             MultiplierCB.TabIndex = 32;
@@ -116,7 +116,7 @@
             // ChangeMinCB
             // 
             ChangeMinCB.AutoSize = true;
-            ChangeMinCB.Location = new Point(345, 77);
+            ChangeMinCB.Location = new Point(345, 89);
             ChangeMinCB.Name = "ChangeMinCB";
             ChangeMinCB.RightToLeft = RightToLeft.Yes;
             ChangeMinCB.Size = new Size(123, 19);
@@ -127,7 +127,7 @@
             // 
             SetCustomButton.BackColor = Color.FromArgb(56, 56, 56);
             SetCustomButton.FlatStyle = FlatStyle.Flat;
-            SetCustomButton.Location = new Point(15, 76);
+            SetCustomButton.Location = new Point(15, 88);
             SetCustomButton.FlatAppearance.BorderSize = 0;
             SetCustomButton.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
             SetCustomButton.ForeColor = Color.FromArgb(230, 230, 230);
@@ -142,19 +142,19 @@
             // 
             CollectionCustomNUD.BackColor = Color.FromArgb(56, 56, 56);
             CollectionCustomNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            CollectionCustomNUD.Location = new Point(180, 76);
+            CollectionCustomNUD.Location = new Point(180, 88);
             CollectionCustomNUD.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
             CollectionCustomNUD.BorderStyle = BorderStyle.None;
+            CollectionCustomNUD.TextAlign = HorizontalAlignment.Right;
             CollectionCustomNUD.Name = "CollectionCustomNUD";
             CollectionCustomNUD.Size = new Size(159, 23);
             CollectionCustomNUD.TabIndex = 29;
-            CollectionCustomNUD.TextAlign = HorizontalAlignment.Center;
             // 
             // SyncMIntoNomButton
             // 
             SyncMIntoNomButton.BackColor = Color.FromArgb(56, 56, 56);
             SyncMIntoNomButton.FlatStyle = FlatStyle.Flat;
-            SyncMIntoNomButton.Location = new Point(15, 134);
+            SyncMIntoNomButton.Location = new Point(15, 146);
             SyncMIntoNomButton.FlatAppearance.BorderSize = 0;
             SyncMIntoNomButton.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
             SyncMIntoNomButton.ForeColor = Color.FromArgb(230, 230, 230);
@@ -169,7 +169,7 @@
             // 
             SyncNomtoMinButton.BackColor = Color.FromArgb(56, 56, 56);
             SyncNomtoMinButton.FlatStyle = FlatStyle.Flat;
-            SyncNomtoMinButton.Location = new Point(15, 163);
+            SyncNomtoMinButton.Location = new Point(15, 175);
             SyncNomtoMinButton.FlatAppearance.BorderSize = 0;
             SyncNomtoMinButton.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
             SyncNomtoMinButton.ForeColor = Color.FromArgb(230, 230, 230);
@@ -184,7 +184,7 @@
             // 
             ZeroiseButton.BackColor = Color.FromArgb(56, 56, 56);
             ZeroiseButton.FlatStyle = FlatStyle.Flat;
-            ZeroiseButton.Location = new Point(15, 47);
+            ZeroiseButton.Location = new Point(15, 59);
             ZeroiseButton.FlatAppearance.BorderSize = 0;
             ZeroiseButton.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
             ZeroiseButton.ForeColor = Color.FromArgb(230, 230, 230);
@@ -200,7 +200,7 @@
             CollectionNameTB.BackColor = Color.FromArgb(56, 56, 56);
             CollectionNameTB.BorderStyle = BorderStyle.None;
             CollectionNameTB.ForeColor = Color.FromArgb(230, 230, 230);
-            CollectionNameTB.Location = new Point(101, 25);
+            CollectionNameTB.Location = new Point(101, 37);
             CollectionNameTB.Margin = new Padding(4, 3, 4, 3);
             CollectionNameTB.Name = "CollectionNameTB";
             CollectionNameTB.ReadOnly = true;
@@ -211,7 +211,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(15, 25);
+            label1.Location = new Point(15, 37);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
             label1.Size = new Size(70, 15);
@@ -226,7 +226,7 @@
             Controls.Add(TypesCollectionGB);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "TypesCollectionControl";
-            Size = new Size(645, 197);
+            Size = new Size(645, 209);
             TypesCollectionGB.ResumeLayout(false);
             TypesCollectionGB.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)CollectionCustomNUD).EndInit();
@@ -236,7 +236,7 @@
         #endregion
 
         private Day2eEditor.DarkGroupBox TypesCollectionGB;
-        private TextBox CollectionNameTB;
+        private Day2eEditor.DarkTextBox CollectionNameTB;
         private Label label1;
         private Button ZeroiseButton;
         private Button SyncMIntoNomButton;

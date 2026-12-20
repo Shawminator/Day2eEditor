@@ -53,7 +53,7 @@
             EventspawnPositionGB.Margin = new Padding(4, 3, 4, 3);
             EventspawnPositionGB.Name = "EventspawnPositionGB";
             EventspawnPositionGB.Padding = new Padding(4, 3, 4, 3);
-            EventspawnPositionGB.Size = new Size(326, 120);
+            EventspawnPositionGB.Size = new Size(326, 132);
             EventspawnPositionGB.TabIndex = 6;
             EventspawnPositionGB.TabStop = false;
             EventspawnPositionGB.Text = "Position";
@@ -62,7 +62,7 @@
             // 
             label2.AutoSize = true;
             label2.ForeColor = Color.FromArgb(230, 230, 230);
-            label2.Location = new Point(14, 85);
+            label2.Location = new Point(14, 97);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
             label2.Size = new Size(63, 15);
@@ -73,7 +73,7 @@
             // 
             label1.AutoSize = true;
             label1.ForeColor = Color.FromArgb(230, 230, 230);
-            label1.Location = new Point(14, 55);
+            label1.Location = new Point(14, 67);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
             label1.Size = new Size(41, 15);
@@ -84,22 +84,22 @@
             // 
             MAPXNUD.BackColor = Color.FromArgb(56, 56, 56);
             MAPXNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            MAPXNUD.Location = new Point(98, 23);
+            MAPXNUD.Location = new Point(98, 35);
             MAPXNUD.Margin = new Padding(4, 3, 4, 3);
             MAPXNUD.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
             MAPXNUD.Minimum = new decimal(new int[] { 30000, 0, 0, int.MinValue });
             MAPXNUD.BorderStyle = BorderStyle.None;
+            MAPXNUD.TextAlign = HorizontalAlignment.Right;
             MAPXNUD.Name = "MAPXNUD";
             MAPXNUD.Size = new Size(217, 23);
             MAPXNUD.TabIndex = 1;
-            MAPXNUD.TextAlign = HorizontalAlignment.Center;
             MAPXNUD.ValueChanged += MAPXNUD_ValueChanged;
             // 
             // label116
             // 
             label116.AutoSize = true;
             label116.ForeColor = Color.FromArgb(230, 230, 230);
-            label116.Location = new Point(14, 25);
+            label116.Location = new Point(14, 37);
             label116.Margin = new Padding(4, 0, 4, 0);
             label116.Name = "label116";
             label116.Size = new Size(41, 15);
@@ -111,30 +111,30 @@
             RESOLUTIONNUD.BackColor = Color.FromArgb(56, 56, 56);
             RESOLUTIONNUD.DecimalPlaces = 1;
             RESOLUTIONNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            RESOLUTIONNUD.Location = new Point(98, 83);
+            RESOLUTIONNUD.Location = new Point(98, 95);
             RESOLUTIONNUD.Margin = new Padding(4, 3, 4, 3);
             RESOLUTIONNUD.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
             RESOLUTIONNUD.Minimum = new decimal(new int[] { 30000, 0, 0, int.MinValue });
             RESOLUTIONNUD.BorderStyle = BorderStyle.None;
+            RESOLUTIONNUD.TextAlign = HorizontalAlignment.Right;
             RESOLUTIONNUD.Name = "RESOLUTIONNUD";
             RESOLUTIONNUD.Size = new Size(217, 23);
             RESOLUTIONNUD.TabIndex = 5;
-            RESOLUTIONNUD.TextAlign = HorizontalAlignment.Center;
             RESOLUTIONNUD.ValueChanged += RESOLUTIONNUD_ValueChanged;
             // 
             // MAPZNUD
             // 
             MAPZNUD.BackColor = Color.FromArgb(56, 56, 56);
             MAPZNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            MAPZNUD.Location = new Point(98, 53);
+            MAPZNUD.Location = new Point(98, 65);
             MAPZNUD.Margin = new Padding(4, 3, 4, 3);
             MAPZNUD.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
             MAPZNUD.Minimum = new decimal(new int[] { 30000, 0, 0, int.MinValue });
             MAPZNUD.BorderStyle = BorderStyle.None;
+            MAPZNUD.TextAlign = HorizontalAlignment.Right;
             MAPZNUD.Name = "MAPZNUD";
             MAPZNUD.Size = new Size(217, 23);
             MAPZNUD.TabIndex = 3;
-            MAPZNUD.TextAlign = HorizontalAlignment.Center;
             MAPZNUD.ValueChanged += MAPZNUD_ValueChanged;
             // 
             // EnfusionScriptfileXYZMapper
@@ -145,7 +145,7 @@
             Controls.Add(EventspawnPositionGB);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "EnfusionScriptfileXYZMapper";
-            Size = new Size(326, 120);
+            Size = new Size(326, 132);
             EventspawnPositionGB.ResumeLayout(false);
             EventspawnPositionGB.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)MAPXNUD).EndInit();

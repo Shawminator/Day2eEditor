@@ -39,7 +39,7 @@
             label130 = new Label();
             eventgroupLootminNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel26 = new Label();
-            eventgroupnameTB = new TextBox();
+            eventgroupnameTB = new Day2eEditor.DarkTextBox();
             eventgroupANUD = new Day2eEditor.DarkNumericUpDown();
             label117 = new Label();
             eventgroupZNUD = new Day2eEditor.DarkNumericUpDown();
@@ -82,7 +82,7 @@
             groupBox58.Margin = new Padding(4, 3, 4, 3);
             groupBox58.Name = "groupBox58";
             groupBox58.Padding = new Padding(4, 3, 4, 3);
-            groupBox58.Size = new Size(442, 325);
+            groupBox58.Size = new Size(442, 337);
             groupBox58.TabIndex = 3;
             groupBox58.TabStop = false;
             groupBox58.Text = "Child Info";
@@ -90,7 +90,7 @@
             // eventgroupdelootCB
             // 
             eventgroupdelootCB.AutoSize = true;
-            eventgroupdelootCB.Location = new Point(192, 232);
+            eventgroupdelootCB.Location = new Point(192, 244);
             eventgroupdelootCB.Margin = new Padding(4, 3, 4, 3);
             eventgroupdelootCB.Name = "eventgroupdelootCB";
             eventgroupdelootCB.RightToLeft = RightToLeft.Yes;
@@ -103,7 +103,7 @@
             // eventgroupSecondarySpawnRB
             // 
             eventgroupSecondarySpawnRB.AutoSize = true;
-            eventgroupSecondarySpawnRB.Location = new Point(160, 197);
+            eventgroupSecondarySpawnRB.Location = new Point(160, 209);
             eventgroupSecondarySpawnRB.Margin = new Padding(4, 3, 4, 3);
             eventgroupSecondarySpawnRB.Name = "eventgroupSecondarySpawnRB";
             eventgroupSecondarySpawnRB.Size = new Size(118, 19);
@@ -115,7 +115,7 @@
             // eventgroupLootoptionRB
             // 
             eventgroupLootoptionRB.AutoSize = true;
-            eventgroupLootoptionRB.Location = new Point(21, 197);
+            eventgroupLootoptionRB.Location = new Point(21, 209);
             eventgroupLootoptionRB.Margin = new Padding(4, 3, 4, 3);
             eventgroupLootoptionRB.Name = "eventgroupLootoptionRB";
             eventgroupLootoptionRB.Size = new Size(94, 19);
@@ -127,7 +127,7 @@
             // eventgroupSecondarySpawnCB
             // 
             eventgroupSecondarySpawnCB.AutoSize = true;
-            eventgroupSecondarySpawnCB.Location = new Point(127, 232);
+            eventgroupSecondarySpawnCB.Location = new Point(127, 244);
             eventgroupSecondarySpawnCB.Margin = new Padding(4, 3, 4, 3);
             eventgroupSecondarySpawnCB.Name = "eventgroupSecondarySpawnCB";
             eventgroupSecondarySpawnCB.RightToLeft = RightToLeft.Yes;
@@ -140,7 +140,7 @@
             // checkBox112
             // 
             checkBox112.AutoSize = true;
-            checkBox112.Location = new Point(266, 95);
+            checkBox112.Location = new Point(266, 107);
             checkBox112.Margin = new Padding(4, 3, 4, 3);
             checkBox112.Name = "checkBox112";
             checkBox112.Size = new Size(15, 14);
@@ -151,14 +151,14 @@
             // 
             eventgrouplootmaxNUD.BackColor = Color.FromArgb(56, 56, 56);
             eventgrouplootmaxNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            eventgrouplootmaxNUD.Location = new Point(99, 288);
+            eventgrouplootmaxNUD.Location = new Point(99, 300);
             eventgrouplootmaxNUD.Margin = new Padding(4, 3, 4, 3);
             eventgrouplootmaxNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             eventgrouplootmaxNUD.BorderStyle = BorderStyle.None;
+            eventgrouplootmaxNUD.TextAlign = HorizontalAlignment.Right;
             eventgrouplootmaxNUD.Name = "eventgrouplootmaxNUD";
             eventgrouplootmaxNUD.Size = new Size(159, 23);
             eventgrouplootmaxNUD.TabIndex = 18;
-            eventgrouplootmaxNUD.TextAlign = HorizontalAlignment.Center;
             eventgrouplootmaxNUD.Visible = false;
             eventgrouplootmaxNUD.ValueChanged += eventgrouplootmaxNUD_ValueChanged;
             // 
@@ -166,7 +166,7 @@
             // 
             label129.AutoSize = true;
             label129.ForeColor = Color.FromArgb(230, 230, 230);
-            label129.Location = new Point(17, 261);
+            label129.Location = new Point(17, 273);
             label129.Margin = new Padding(4, 0, 4, 0);
             label129.Name = "label129";
             label129.Size = new Size(66, 15);
@@ -178,7 +178,7 @@
             // 
             label130.AutoSize = true;
             label130.ForeColor = Color.FromArgb(230, 230, 230);
-            label130.Location = new Point(16, 291);
+            label130.Location = new Point(16, 303);
             label130.Margin = new Padding(4, 0, 4, 0);
             label130.Name = "label130";
             label130.Size = new Size(67, 15);
@@ -190,14 +190,14 @@
             // 
             eventgroupLootminNUD.BackColor = Color.FromArgb(56, 56, 56);
             eventgroupLootminNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            eventgroupLootminNUD.Location = new Point(99, 258);
+            eventgroupLootminNUD.Location = new Point(99, 270);
             eventgroupLootminNUD.Margin = new Padding(4, 3, 4, 3);
             eventgroupLootminNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             eventgroupLootminNUD.BorderStyle = BorderStyle.None;
+            eventgroupLootminNUD.TextAlign = HorizontalAlignment.Right;
             eventgroupLootminNUD.Name = "eventgroupLootminNUD";
             eventgroupLootminNUD.Size = new Size(159, 23);
             eventgroupLootminNUD.TabIndex = 15;
-            eventgroupLootminNUD.TextAlign = HorizontalAlignment.Center;
             eventgroupLootminNUD.Visible = false;
             eventgroupLootminNUD.ValueChanged += eventgroupLootminNUD_ValueChanged;
             // 
@@ -205,7 +205,7 @@
             // 
             darkLabel26.AutoSize = true;
             darkLabel26.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel26.Location = new Point(17, 36);
+            darkLabel26.Location = new Point(17, 48);
             darkLabel26.Margin = new Padding(4, 0, 4, 0);
             darkLabel26.Name = "darkLabel26";
             darkLabel26.Size = new Size(50, 15);
@@ -216,7 +216,7 @@
             // 
             eventgroupnameTB.BackColor = Color.FromArgb(56, 56, 56);
             eventgroupnameTB.ForeColor = Color.FromArgb(230, 230, 230);
-            eventgroupnameTB.Location = new Point(99, 32);
+            eventgroupnameTB.Location = new Point(99, 44);
             eventgroupnameTB.Margin = new Padding(4, 3, 4, 3);
             eventgroupnameTB.BorderStyle = BorderStyle.FixedSingle;
             eventgroupnameTB.Name = "eventgroupnameTB";
@@ -229,22 +229,22 @@
             eventgroupANUD.BackColor = Color.FromArgb(56, 56, 56);
             eventgroupANUD.DecimalPlaces = 6;
             eventgroupANUD.ForeColor = Color.FromArgb(230, 230, 230);
-            eventgroupANUD.Location = new Point(99, 152);
+            eventgroupANUD.Location = new Point(99, 164);
             eventgroupANUD.Margin = new Padding(4, 3, 4, 3);
             eventgroupANUD.Maximum = new decimal(new int[] { 100000000, 0, 0, 0 });
             eventgroupANUD.Minimum = new decimal(new int[] { 1000000, 0, 0, int.MinValue });
             eventgroupANUD.BorderStyle = BorderStyle.None;
+            eventgroupANUD.TextAlign = HorizontalAlignment.Right;
             eventgroupANUD.Name = "eventgroupANUD";
             eventgroupANUD.Size = new Size(159, 23);
             eventgroupANUD.TabIndex = 10;
-            eventgroupANUD.TextAlign = HorizontalAlignment.Center;
             eventgroupANUD.ValueChanged += eventgroupANUD_ValueChanged;
             // 
             // label117
             // 
             label117.AutoSize = true;
             label117.ForeColor = Color.FromArgb(230, 230, 230);
-            label117.Location = new Point(17, 156);
+            label117.Location = new Point(17, 168);
             label117.Margin = new Padding(4, 0, 4, 0);
             label117.Name = "label117";
             label117.Size = new Size(65, 15);
@@ -256,22 +256,22 @@
             eventgroupZNUD.BackColor = Color.FromArgb(56, 56, 56);
             eventgroupZNUD.DecimalPlaces = 6;
             eventgroupZNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            eventgroupZNUD.Location = new Point(99, 122);
+            eventgroupZNUD.Location = new Point(99, 134);
             eventgroupZNUD.Margin = new Padding(4, 3, 4, 3);
             eventgroupZNUD.Maximum = new decimal(new int[] { 100000000, 0, 0, 0 });
             eventgroupZNUD.Minimum = new decimal(new int[] { 1000000, 0, 0, int.MinValue });
             eventgroupZNUD.BorderStyle = BorderStyle.None;
+            eventgroupZNUD.TextAlign = HorizontalAlignment.Right;
             eventgroupZNUD.Name = "eventgroupZNUD";
             eventgroupZNUD.Size = new Size(159, 23);
             eventgroupZNUD.TabIndex = 8;
-            eventgroupZNUD.TextAlign = HorizontalAlignment.Center;
             eventgroupZNUD.ValueChanged += eventgroupZNUD_ValueChanged;
             // 
             // label119
             // 
             label119.AutoSize = true;
             label119.ForeColor = Color.FromArgb(230, 230, 230);
-            label119.Location = new Point(16, 125);
+            label119.Location = new Point(16, 137);
             label119.Margin = new Padding(4, 0, 4, 0);
             label119.Name = "label119";
             label119.Size = new Size(25, 15);
@@ -283,22 +283,22 @@
             eventgroupYNUD.BackColor = Color.FromArgb(56, 56, 56);
             eventgroupYNUD.DecimalPlaces = 6;
             eventgroupYNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            eventgroupYNUD.Location = new Point(99, 92);
+            eventgroupYNUD.Location = new Point(99, 104);
             eventgroupYNUD.Margin = new Padding(4, 3, 4, 3);
             eventgroupYNUD.Maximum = new decimal(new int[] { 100000000, 0, 0, 0 });
             eventgroupYNUD.Minimum = new decimal(new int[] { 1000000, 0, 0, int.MinValue });
             eventgroupYNUD.BorderStyle = BorderStyle.None;
+            eventgroupYNUD.TextAlign = HorizontalAlignment.Right;
             eventgroupYNUD.Name = "eventgroupYNUD";
             eventgroupYNUD.Size = new Size(159, 23);
             eventgroupYNUD.TabIndex = 5;
-            eventgroupYNUD.TextAlign = HorizontalAlignment.Center;
             eventgroupYNUD.ValueChanged += eventgroupYNUD_ValueChanged;
             // 
             // label127
             // 
             label127.AutoSize = true;
             label127.ForeColor = Color.FromArgb(230, 230, 230);
-            label127.Location = new Point(16, 95);
+            label127.Location = new Point(16, 107);
             label127.Margin = new Padding(4, 0, 4, 0);
             label127.Name = "label127";
             label127.Size = new Size(25, 15);
@@ -310,22 +310,22 @@
             eventgroupXNUD.BackColor = Color.FromArgb(56, 56, 56);
             eventgroupXNUD.DecimalPlaces = 6;
             eventgroupXNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            eventgroupXNUD.Location = new Point(99, 62);
+            eventgroupXNUD.Location = new Point(99, 74);
             eventgroupXNUD.Margin = new Padding(4, 3, 4, 3);
             eventgroupXNUD.Maximum = new decimal(new int[] { 100000000, 0, 0, 0 });
             eventgroupXNUD.Minimum = new decimal(new int[] { 1000000, 0, 0, int.MinValue });
             eventgroupXNUD.BorderStyle = BorderStyle.None;
+            eventgroupXNUD.TextAlign = HorizontalAlignment.Right;
             eventgroupXNUD.Name = "eventgroupXNUD";
             eventgroupXNUD.Size = new Size(159, 23);
             eventgroupXNUD.TabIndex = 3;
-            eventgroupXNUD.TextAlign = HorizontalAlignment.Center;
             eventgroupXNUD.ValueChanged += eventgroupXNUD_ValueChanged;
             // 
             // label128
             // 
             label128.AutoSize = true;
             label128.ForeColor = Color.FromArgb(230, 230, 230);
-            label128.Location = new Point(16, 65);
+            label128.Location = new Point(16, 77);
             label128.Margin = new Padding(4, 0, 4, 0);
             label128.Name = "label128";
             label128.Size = new Size(25, 15);
@@ -340,7 +340,7 @@
             Controls.Add(groupBox58);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "eventspawngroupchildinfoControl";
-            Size = new Size(452, 334);
+            Size = new Size(452, 346);
             groupBox58.ResumeLayout(false);
             groupBox58.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)eventgrouplootmaxNUD).EndInit();
@@ -365,7 +365,7 @@
         private Label label130;
         private Day2eEditor.DarkNumericUpDown eventgroupLootminNUD;
         private Label darkLabel26;
-        private TextBox eventgroupnameTB;
+        private Day2eEditor.DarkTextBox eventgroupnameTB;
         private Day2eEditor.DarkNumericUpDown eventgroupANUD;
         private Label label117;
         private Day2eEditor.DarkNumericUpDown eventgroupZNUD;

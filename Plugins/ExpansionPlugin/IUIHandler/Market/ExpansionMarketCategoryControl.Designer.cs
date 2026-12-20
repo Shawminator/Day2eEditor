@@ -30,8 +30,8 @@
         {
             groupBox1 = new Day2eEditor.DarkGroupBox();
             IconCB = new Day2eEditor.DarkComboBox();
-            textBox11 = new TextBox();
-            textBox9 = new TextBox();
+            textBox11 = new Day2eEditor.DarkTextBox();
+            textBox9 = new Day2eEditor.DarkTextBox();
             darkLabel2 = new Label();
             darkLabel4 = new Label();
             darkLabel13 = new Label();
@@ -69,7 +69,7 @@
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
             groupBox1.Padding = new Padding(4, 3, 4, 3);
-            groupBox1.Size = new Size(567, 345);
+            groupBox1.Size = new Size(567, 357);
             groupBox1.TabIndex = 1;
             groupBox1.TabStop = false;
             groupBox1.Text = "Market Category Info";
@@ -79,7 +79,7 @@
             IconCB.BackColor = Color.FromArgb(56, 56, 56);
             IconCB.ForeColor = Color.FromArgb(230, 230, 230);
             IconCB.FormattingEnabled = true;
-            IconCB.Location = new Point(132, 82);
+            IconCB.Location = new Point(132, 94);
             IconCB.Margin = new Padding(4, 3, 4, 3);
             IconCB.Name = "IconCB";
             IconCB.Size = new Size(427, 23);
@@ -90,7 +90,7 @@
             // 
             textBox11.BackColor = Color.FromArgb(56, 56, 56);
             textBox11.ForeColor = Color.FromArgb(230, 230, 230);
-            textBox11.Location = new Point(132, 22);
+            textBox11.Location = new Point(132, 34);
             textBox11.Margin = new Padding(4, 3, 4, 3);
             textBox11.BorderStyle = BorderStyle.FixedSingle;
             textBox11.Name = "textBox11";
@@ -102,7 +102,7 @@
             // 
             textBox9.BackColor = Color.FromArgb(56, 56, 56);
             textBox9.ForeColor = Color.FromArgb(230, 230, 230);
-            textBox9.Location = new Point(132, 52);
+            textBox9.Location = new Point(132, 64);
             textBox9.Margin = new Padding(4, 3, 4, 3);
             textBox9.BorderStyle = BorderStyle.FixedSingle;
             textBox9.Name = "textBox9";
@@ -114,7 +114,7 @@
             // 
             darkLabel2.AutoSize = true;
             darkLabel2.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel2.Location = new Point(15, 55);
+            darkLabel2.Location = new Point(15, 67);
             darkLabel2.Margin = new Padding(4, 0, 4, 0);
             darkLabel2.Name = "darkLabel2";
             darkLabel2.Size = new Size(80, 15);
@@ -125,7 +125,7 @@
             // 
             darkLabel4.AutoSize = true;
             darkLabel4.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel4.Location = new Point(15, 25);
+            darkLabel4.Location = new Point(15, 37);
             darkLabel4.Margin = new Padding(4, 0, 4, 0);
             darkLabel4.Name = "darkLabel4";
             darkLabel4.Size = new Size(60, 15);
@@ -136,7 +136,7 @@
             // 
             darkLabel13.AutoSize = true;
             darkLabel13.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel13.Location = new Point(15, 285);
+            darkLabel13.Location = new Point(15, 297);
             darkLabel13.Margin = new Padding(4, 0, 4, 0);
             darkLabel13.Name = "darkLabel13";
             darkLabel13.Size = new Size(68, 15);
@@ -147,7 +147,7 @@
             // 
             IsExchangeCB.AutoSize = true;
             IsExchangeCB.ForeColor = Color.FromArgb(230, 230, 230);
-            IsExchangeCB.Location = new Point(131, 285);
+            IsExchangeCB.Location = new Point(131, 297);
             IsExchangeCB.Margin = new Padding(4, 3, 4, 3);
             IsExchangeCB.Name = "IsExchangeCB";
             IsExchangeCB.Size = new Size(15, 14);
@@ -159,20 +159,20 @@
             InitStockPercentNUD.BackColor = Color.FromArgb(56, 56, 56);
             InitStockPercentNUD.DecimalPlaces = 1;
             InitStockPercentNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            InitStockPercentNUD.Location = new Point(132, 313);
+            InitStockPercentNUD.Location = new Point(132, 325);
             InitStockPercentNUD.Margin = new Padding(4, 3, 4, 3);
             InitStockPercentNUD.BorderStyle = BorderStyle.None;
+            InitStockPercentNUD.TextAlign = HorizontalAlignment.Right;
             InitStockPercentNUD.Name = "InitStockPercentNUD";
             InitStockPercentNUD.Size = new Size(132, 23);
             InitStockPercentNUD.TabIndex = 111;
-            InitStockPercentNUD.TextAlign = HorizontalAlignment.Center;
             InitStockPercentNUD.ValueChanged += InitStockPercentNUD_ValueChanged;
             // 
             // darkLabel76
             // 
             darkLabel76.AutoSize = true;
             darkLabel76.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel76.Location = new Point(15, 315);
+            darkLabel76.Location = new Point(15, 327);
             darkLabel76.Margin = new Padding(4, 0, 4, 0);
             darkLabel76.Name = "darkLabel76";
             darkLabel76.Size = new Size(98, 15);
@@ -181,7 +181,7 @@
             // 
             // ColorPB
             // 
-            ColorPB.Location = new Point(132, 115);
+            ColorPB.Location = new Point(132, 127);
             ColorPB.Margin = new Padding(4, 3, 4, 3);
             ColorPB.Name = "ColorPB";
             ColorPB.Size = new Size(257, 18);
@@ -193,7 +193,7 @@
             // 
             IconLabel.AutoSize = true;
             IconLabel.ForeColor = Color.FromArgb(230, 230, 230);
-            IconLabel.Location = new Point(15, 85);
+            IconLabel.Location = new Point(15, 97);
             IconLabel.Margin = new Padding(4, 0, 4, 0);
             IconLabel.Name = "IconLabel";
             IconLabel.Size = new Size(30, 15);
@@ -204,7 +204,7 @@
             // 
             darkLabel75.AutoSize = true;
             darkLabel75.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel75.Location = new Point(15, 115);
+            darkLabel75.Location = new Point(15, 127);
             darkLabel75.Margin = new Padding(4, 0, 4, 0);
             darkLabel75.Name = "darkLabel75";
             darkLabel75.Size = new Size(43, 15);
@@ -213,7 +213,7 @@
             // 
             // pictureBox1
             // 
-            pictureBox1.Location = new Point(132, 145);
+            pictureBox1.Location = new Point(132, 157);
             pictureBox1.Name = "pictureBox1";
             pictureBox1.Size = new Size(128, 128);
             pictureBox1.TabIndex = 198;
@@ -223,7 +223,7 @@
             // 
             label2.AutoSize = true;
             label2.ForeColor = Color.FromArgb(230, 230, 230);
-            label2.Location = new Point(15, 145);
+            label2.Location = new Point(15, 157);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
             label2.Size = new Size(74, 15);
@@ -238,7 +238,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionMarketCategoryControl";
-            Size = new Size(567, 345);
+            Size = new Size(567, 357);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)InitStockPercentNUD).EndInit();
@@ -250,8 +250,8 @@
         #endregion
 
         private Day2eEditor.DarkGroupBox groupBox1;
-        private TextBox textBox11;
-        private TextBox textBox9;
+        private Day2eEditor.DarkTextBox textBox11;
+        private Day2eEditor.DarkTextBox textBox9;
         private Label darkLabel2;
         private Label darkLabel4;
         private Label darkLabel13;

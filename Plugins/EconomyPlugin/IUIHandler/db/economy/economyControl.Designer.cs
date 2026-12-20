@@ -44,7 +44,7 @@
             economyGB.Controls.Add(economyinitCB);
             economyGB.Location = new Point(0, 0);
             economyGB.Name = "economyGB";
-            economyGB.Size = new Size(125, 128);
+            economyGB.Size = new Size(125, 140);
             economyGB.TabIndex = 0;
             economyGB.TabStop = false;
             economyGB.Text = "groupBox1";
@@ -52,7 +52,7 @@
             // economysaveCB
             // 
             economysaveCB.AutoSize = true;
-            economysaveCB.Location = new Point(38, 97);
+            economysaveCB.Location = new Point(38, 109);
             economysaveCB.Name = "economysaveCB";
             economysaveCB.RightToLeft = RightToLeft.Yes;
             economysaveCB.Size = new Size(49, 19);
@@ -63,7 +63,7 @@
             // economyrespawnCB
             // 
             economyrespawnCB.AutoSize = true;
-            economyrespawnCB.Location = new Point(17, 72);
+            economyrespawnCB.Location = new Point(17, 84);
             economyrespawnCB.Name = "economyrespawnCB";
             economyrespawnCB.RightToLeft = RightToLeft.Yes;
             economyrespawnCB.Size = new Size(70, 19);
@@ -74,7 +74,7 @@
             // economyloadCB
             // 
             economyloadCB.AutoSize = true;
-            economyloadCB.Location = new Point(38, 47);
+            economyloadCB.Location = new Point(38, 59);
             economyloadCB.Name = "economyloadCB";
             economyloadCB.RightToLeft = RightToLeft.Yes;
             economyloadCB.Size = new Size(49, 19);
@@ -85,7 +85,7 @@
             // economyinitCB
             // 
             economyinitCB.AutoSize = true;
-            economyinitCB.Location = new Point(44, 22);
+            economyinitCB.Location = new Point(44, 34);
             economyinitCB.Name = "economyinitCB";
             economyinitCB.RightToLeft = RightToLeft.Yes;
             economyinitCB.Size = new Size(43, 19);
@@ -101,7 +101,7 @@
             Controls.Add(economyGB);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "economyControl";
-            Size = new Size(129, 131);
+            Size = new Size(129, 143);
             economyGB.ResumeLayout(false);
             economyGB.PerformLayout();
             ResumeLayout(false);

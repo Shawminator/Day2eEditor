@@ -45,7 +45,7 @@
             groupBox1.Controls.Add(darkLabel39);
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(514, 85);
+            groupBox1.Size = new Size(514, 97);
             groupBox1.TabIndex = 2;
             groupBox1.TabStop = false;
             groupBox1.Text = "Faction Reps";
@@ -55,7 +55,7 @@
             FactionCB.BackColor = Color.FromArgb(56, 56, 56);
             FactionCB.ForeColor = Color.FromArgb(230, 230, 230);
             FactionCB.FormattingEnabled = true;
-            FactionCB.Location = new Point(216, 22);
+            FactionCB.Location = new Point(216, 34);
             FactionCB.Margin = new Padding(4, 3, 4, 3);
             FactionCB.Name = "FactionCB";
             FactionCB.Size = new Size(289, 23);
@@ -66,21 +66,21 @@
             // 
             ReputationNUD.BackColor = Color.FromArgb(56, 56, 56);
             ReputationNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            ReputationNUD.Location = new Point(216, 53);
+            ReputationNUD.Location = new Point(216, 65);
             ReputationNUD.Margin = new Padding(4, 3, 4, 3);
             ReputationNUD.Maximum = new decimal(new int[] { 1000000000, 0, 0, 0 });
             ReputationNUD.BorderStyle = BorderStyle.None;
+            ReputationNUD.TextAlign = HorizontalAlignment.Right;
             ReputationNUD.Name = "ReputationNUD";
             ReputationNUD.Size = new Size(140, 23);
             ReputationNUD.TabIndex = 183;
-            ReputationNUD.TextAlign = HorizontalAlignment.Center;
             ReputationNUD.ValueChanged += ReputationNUD_ValueChanged;
             // 
             // darkLabel38
             // 
             darkLabel38.AutoSize = true;
             darkLabel38.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel38.Location = new Point(15, 25);
+            darkLabel38.Location = new Point(15, 37);
             darkLabel38.Margin = new Padding(4, 0, 4, 0);
             darkLabel38.Name = "darkLabel38";
             darkLabel38.Size = new Size(46, 15);
@@ -91,7 +91,7 @@
             // 
             darkLabel39.AutoSize = true;
             darkLabel39.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel39.Location = new Point(15, 55);
+            darkLabel39.Location = new Point(15, 67);
             darkLabel39.Margin = new Padding(4, 0, 4, 0);
             darkLabel39.Name = "darkLabel39";
             darkLabel39.Size = new Size(65, 15);
@@ -106,7 +106,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionQuestQuestFactionRepsControl";
-            Size = new Size(514, 85);
+            Size = new Size(514, 97);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)ReputationNUD).EndInit();

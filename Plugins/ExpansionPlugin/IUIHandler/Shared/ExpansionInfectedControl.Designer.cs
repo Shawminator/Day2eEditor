@@ -29,7 +29,7 @@
         private void InitializeComponent()
         {
             groupBox1 = new Day2eEditor.DarkGroupBox();
-            textBox1 = new TextBox();
+            textBox1 = new Day2eEditor.DarkTextBox();
             button2 = new Button();
             label3 = new Label();
             button1 = new Button();
@@ -54,7 +54,7 @@
             groupBox1.Controls.Add(label1);
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(643, 629);
+            groupBox1.Size = new Size(643, 641);
             groupBox1.TabIndex = 0;
             groupBox1.TabStop = false;
             groupBox1.Text = "Infected";
@@ -63,7 +63,7 @@
             // 
             textBox1.BackColor = Color.FromArgb(56, 56, 56);
             textBox1.ForeColor = Color.FromArgb(230, 230, 230);
-            textBox1.Location = new Point(7, 560);
+            textBox1.Location = new Point(7, 572);
             textBox1.BorderStyle = BorderStyle.FixedSingle;
             textBox1.Name = "textBox1";
             textBox1.Size = new Size(627, 23);
@@ -72,7 +72,7 @@
             // button2
             // 
             button2.FlatStyle = FlatStyle.Flat;
-            button2.Location = new Point(9, 589);
+            button2.Location = new Point(9, 601);
             button2.Margin = new Padding(4, 3, 4, 3);
             button2.BackColor = Color.FromArgb(76, 194, 255);
             button2.FlatAppearance.BorderSize = 0;
@@ -88,7 +88,7 @@
             // label3
             // 
             label3.AutoSize = true;
-            label3.Location = new Point(6, 542);
+            label3.Location = new Point(6, 554);
             label3.Name = "label3";
             label3.Size = new Size(187, 15);
             label3.TabIndex = 227;
@@ -97,7 +97,7 @@
             // button1
             // 
             button1.FlatStyle = FlatStyle.Flat;
-            button1.Location = new Point(323, 512);
+            button1.Location = new Point(323, 524);
             button1.Margin = new Padding(4, 3, 4, 3);
             button1.BackColor = Color.FromArgb(76, 194, 255);
             button1.FlatAppearance.BorderSize = 0;
@@ -113,7 +113,7 @@
             // ExpansionLootitemSetAllChanceButton
             // 
             ExpansionLootitemSetAllChanceButton.FlatStyle = FlatStyle.Flat;
-            ExpansionLootitemSetAllChanceButton.Location = new Point(7, 512);
+            ExpansionLootitemSetAllChanceButton.Location = new Point(7, 524);
             ExpansionLootitemSetAllChanceButton.Margin = new Padding(4, 3, 4, 3);
             ExpansionLootitemSetAllChanceButton.BackColor = Color.FromArgb(56, 56, 56);
             ExpansionLootitemSetAllChanceButton.FlatAppearance.BorderSize = 0;
@@ -132,7 +132,7 @@
             listBox2.DrawMode = DrawMode.OwnerDrawFixed;
             listBox2.ForeColor = Color.FromArgb(230, 230, 230);
             listBox2.FormattingEnabled = true;
-            listBox2.Location = new Point(323, 37);
+            listBox2.Location = new Point(323, 49);
             listBox2.BorderStyle = BorderStyle.None;
             listBox2.Name = "listBox2";
             listBox2.SelectionMode = SelectionMode.MultiExtended;
@@ -146,7 +146,7 @@
             listBox1.DrawMode = DrawMode.OwnerDrawFixed;
             listBox1.ForeColor = Color.FromArgb(230, 230, 230);
             listBox1.FormattingEnabled = true;
-            listBox1.Location = new Point(6, 37);
+            listBox1.Location = new Point(6, 49);
             listBox1.BorderStyle = BorderStyle.None;
             listBox1.Name = "listBox1";
             listBox1.SelectionMode = SelectionMode.MultiExtended;
@@ -157,7 +157,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(323, 19);
+            label2.Location = new Point(323, 31);
             label2.Name = "label2";
             label2.Size = new Size(93, 15);
             label2.TabIndex = 1;
@@ -166,7 +166,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(6, 19);
+            label1.Location = new Point(6, 31);
             label1.Name = "label1";
             label1.Size = new Size(53, 15);
             label1.TabIndex = 0;
@@ -180,7 +180,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionInfectedControl";
-            Size = new Size(643, 629);
+            Size = new Size(643, 641);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ResumeLayout(false);
@@ -193,7 +193,7 @@
         private ListBox listBox1;
         private Label label2;
         private Label label1;
-        private TextBox textBox1;
+        private Day2eEditor.DarkTextBox textBox1;
         private Button button2;
         private Label label3;
         private Button button1;

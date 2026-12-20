@@ -44,7 +44,7 @@
             groupBox1.Controls.Add(darkLabel141);
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(561, 58);
+            groupBox1.Size = new Size(561, 70);
             groupBox1.TabIndex = 0;
             groupBox1.TabStop = false;
             groupBox1.Text = "Expansion Market Trader Item";
@@ -54,7 +54,7 @@
             ExpansionMarketTraderBuySellCB.BackColor = Color.FromArgb(56, 56, 56);
             ExpansionMarketTraderBuySellCB.ForeColor = Color.FromArgb(230, 230, 230);
             ExpansionMarketTraderBuySellCB.FormattingEnabled = true;
-            ExpansionMarketTraderBuySellCB.Location = new Point(164, 22);
+            ExpansionMarketTraderBuySellCB.Location = new Point(164, 34);
             ExpansionMarketTraderBuySellCB.Margin = new Padding(4, 3, 4, 3);
             ExpansionMarketTraderBuySellCB.Name = "ExpansionMarketTraderBuySellCB";
             ExpansionMarketTraderBuySellCB.Size = new Size(390, 23);
@@ -65,7 +65,7 @@
             // 
             darkLabel141.AutoSize = true;
             darkLabel141.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel141.Location = new Point(14, 25);
+            darkLabel141.Location = new Point(14, 37);
             darkLabel141.Margin = new Padding(4, 0, 4, 0);
             darkLabel141.Name = "darkLabel141";
             darkLabel141.Size = new Size(84, 15);
@@ -88,7 +88,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionMarketTraderItemControl";
-            Size = new Size(561, 58);
+            Size = new Size(561, 70);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ResumeLayout(false);

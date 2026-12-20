@@ -48,7 +48,7 @@
             ObjectivesTresureHuntGB.Margin = new Padding(4, 3, 4, 3);
             ObjectivesTresureHuntGB.Name = "ObjectivesTresureHuntGB";
             ObjectivesTresureHuntGB.Padding = new Padding(4, 3, 4, 3);
-            ObjectivesTresureHuntGB.Size = new Size(318, 87);
+            ObjectivesTresureHuntGB.Size = new Size(318, 99);
             ObjectivesTresureHuntGB.TabIndex = 241;
             ObjectivesTresureHuntGB.TabStop = false;
             ObjectivesTresureHuntGB.Text = "Action";
@@ -57,7 +57,7 @@
             // 
             darkLabel64.AutoSize = true;
             darkLabel64.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel64.Location = new Point(16, 55);
+            darkLabel64.Location = new Point(16, 67);
             darkLabel64.Margin = new Padding(4, 0, 4, 0);
             darkLabel64.Name = "darkLabel64";
             darkLabel64.Size = new Size(77, 15);
@@ -68,7 +68,7 @@
             // 
             darkLabel65.AutoSize = true;
             darkLabel65.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel65.Location = new Point(16, 25);
+            darkLabel65.Location = new Point(16, 37);
             darkLabel65.Margin = new Padding(4, 0, 4, 0);
             darkLabel65.Name = "darkLabel65";
             darkLabel65.Size = new Size(76, 15);
@@ -80,15 +80,15 @@
             ObjectivesAIPatrolMaxDistanceNUD.BackColor = Color.FromArgb(56, 56, 56);
             ObjectivesAIPatrolMaxDistanceNUD.DecimalPlaces = 2;
             ObjectivesAIPatrolMaxDistanceNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            ObjectivesAIPatrolMaxDistanceNUD.Location = new Point(174, 23);
+            ObjectivesAIPatrolMaxDistanceNUD.Location = new Point(174, 35);
             ObjectivesAIPatrolMaxDistanceNUD.Margin = new Padding(4, 3, 4, 3);
             ObjectivesAIPatrolMaxDistanceNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             ObjectivesAIPatrolMaxDistanceNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
             ObjectivesAIPatrolMaxDistanceNUD.BorderStyle = BorderStyle.None;
+            ObjectivesAIPatrolMaxDistanceNUD.TextAlign = HorizontalAlignment.Right;
             ObjectivesAIPatrolMaxDistanceNUD.Name = "ObjectivesAIPatrolMaxDistanceNUD";
             ObjectivesAIPatrolMaxDistanceNUD.Size = new Size(124, 23);
             ObjectivesAIPatrolMaxDistanceNUD.TabIndex = 274;
-            ObjectivesAIPatrolMaxDistanceNUD.TextAlign = HorizontalAlignment.Center;
             ObjectivesAIPatrolMaxDistanceNUD.ValueChanged += ObjectivesAIPatrolMaxDistanceNUD_ValueChanged;
             // 
             // ObjectivesAIPatrolMinDistanceNUD
@@ -96,15 +96,15 @@
             ObjectivesAIPatrolMinDistanceNUD.BackColor = Color.FromArgb(56, 56, 56);
             ObjectivesAIPatrolMinDistanceNUD.DecimalPlaces = 2;
             ObjectivesAIPatrolMinDistanceNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            ObjectivesAIPatrolMinDistanceNUD.Location = new Point(174, 53);
+            ObjectivesAIPatrolMinDistanceNUD.Location = new Point(174, 65);
             ObjectivesAIPatrolMinDistanceNUD.Margin = new Padding(4, 3, 4, 3);
             ObjectivesAIPatrolMinDistanceNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             ObjectivesAIPatrolMinDistanceNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
             ObjectivesAIPatrolMinDistanceNUD.BorderStyle = BorderStyle.None;
+            ObjectivesAIPatrolMinDistanceNUD.TextAlign = HorizontalAlignment.Right;
             ObjectivesAIPatrolMinDistanceNUD.Name = "ObjectivesAIPatrolMinDistanceNUD";
             ObjectivesAIPatrolMinDistanceNUD.Size = new Size(124, 23);
             ObjectivesAIPatrolMinDistanceNUD.TabIndex = 275;
-            ObjectivesAIPatrolMinDistanceNUD.TextAlign = HorizontalAlignment.Center;
             ObjectivesAIPatrolMinDistanceNUD.ValueChanged += ObjectivesAIPatrolMinDistanceNUD_ValueChanged;
             // 
             // ExpansionQuestObjectiveAIPatrolConfigControl
@@ -115,7 +115,7 @@
             Controls.Add(ObjectivesTresureHuntGB);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionQuestObjectiveAIPatrolConfigControl";
-            Size = new Size(318, 87);
+            Size = new Size(318, 99);
             ObjectivesTresureHuntGB.ResumeLayout(false);
             ObjectivesTresureHuntGB.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)ObjectivesAIPatrolMaxDistanceNUD).EndInit();

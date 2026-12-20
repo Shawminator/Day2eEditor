@@ -64,7 +64,7 @@
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
             groupBox1.Padding = new Padding(4, 3, 4, 3);
-            groupBox1.Size = new Size(414, 275);
+            groupBox1.Size = new Size(414, 287);
             groupBox1.TabIndex = 0;
             groupBox1.TabStop = false;
             groupBox1.Text = "Scheduler Settings";
@@ -73,7 +73,7 @@
             // 
             label1.AutoSize = true;
             label1.ForeColor = Color.FromArgb(230, 230, 230);
-            label1.Location = new Point(14, 25);
+            label1.Location = new Point(14, 37);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
             label1.TabIndex = 1;
@@ -83,22 +83,22 @@
             // 
             batchLifetimeLengthNUD.BackColor = Color.FromArgb(56, 56, 56);
             batchLifetimeLengthNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            batchLifetimeLengthNUD.Location = new Point(271, 23);
+            batchLifetimeLengthNUD.Location = new Point(271, 35);
             batchLifetimeLengthNUD.Margin = new Padding(4, 3, 4, 3);
             batchLifetimeLengthNUD.Maximum = new decimal(new int[] { 1000, 0, 0, 0 });
             batchLifetimeLengthNUD.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
             batchLifetimeLengthNUD.BorderStyle = BorderStyle.None;
+            batchLifetimeLengthNUD.TextAlign = HorizontalAlignment.Right;
             batchLifetimeLengthNUD.Name = "batchLifetimeLengthNUD";
             batchLifetimeLengthNUD.Size = new Size(113, 23);
             batchLifetimeLengthNUD.TabIndex = 2;
-            batchLifetimeLengthNUD.TextAlign = HorizontalAlignment.Center;
             batchLifetimeLengthNUD.ValueChanged += batchLifetimeLengthNUD_ValueChanged;
             // 
             // label2
             // 
             label2.AutoSize = true;
             label2.ForeColor = Color.FromArgb(230, 230, 230);
-            label2.Location = new Point(14, 55);
+            label2.Location = new Point(14, 67);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
             label2.TabIndex = 3;
@@ -108,22 +108,22 @@
             // 
             reportIntervalNUD.BackColor = Color.FromArgb(56, 56, 56);
             reportIntervalNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            reportIntervalNUD.Location = new Point(271, 53);
+            reportIntervalNUD.Location = new Point(271, 65);
             reportIntervalNUD.Margin = new Padding(4, 3, 4, 3);
             reportIntervalNUD.Maximum = new decimal(new int[] { 120, 0, 0, 0 });
             reportIntervalNUD.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
             reportIntervalNUD.BorderStyle = BorderStyle.None;
+            reportIntervalNUD.TextAlign = HorizontalAlignment.Right;
             reportIntervalNUD.Name = "reportIntervalNUD";
             reportIntervalNUD.Size = new Size(113, 23);
             reportIntervalNUD.TabIndex = 4;
-            reportIntervalNUD.TextAlign = HorizontalAlignment.Center;
             reportIntervalNUD.ValueChanged += reportIntervalNUD_ValueChanged;
             // 
             // periodsLabel
             // 
             periodsLabel.AutoSize = true;
             periodsLabel.ForeColor = Color.FromArgb(230, 230, 230);
-            periodsLabel.Location = new Point(14, 85);
+            periodsLabel.Location = new Point(14, 97);
             periodsLabel.Name = "periodsLabel";
             periodsLabel.Text = "Broadcast Periods (24h, may cross midnight)";
             // 
@@ -133,7 +133,7 @@
             periodsLB.ForeColor = Color.FromArgb(230, 230, 230);
             periodsLB.FormattingEnabled = true;
             periodsLB.ItemHeight = 15;
-            periodsLB.Location = new Point(14, 105);
+            periodsLB.Location = new Point(14, 117);
             periodsLB.BorderStyle = BorderStyle.None;
             periodsLB.Name = "periodsLB";
             periodsLB.Size = new Size(240, 94);
@@ -142,7 +142,7 @@
             // addPeriodButton
             // 
             addPeriodButton.FlatStyle = FlatStyle.Flat;
-            addPeriodButton.Location = new Point(271, 105);
+            addPeriodButton.Location = new Point(271, 117);
             addPeriodButton.BackColor = Color.FromArgb(76, 194, 255);
             addPeriodButton.FlatAppearance.BorderSize = 0;
             addPeriodButton.FlatAppearance.MouseOverBackColor = Color.FromArgb(110, 207, 255);
@@ -156,7 +156,7 @@
             // removePeriodButton
             // 
             removePeriodButton.FlatStyle = FlatStyle.Flat;
-            removePeriodButton.Location = new Point(271, 135);
+            removePeriodButton.Location = new Point(271, 147);
             removePeriodButton.BackColor = Color.FromArgb(56, 56, 56);
             removePeriodButton.FlatAppearance.BorderSize = 0;
             removePeriodButton.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
@@ -171,7 +171,7 @@
             // 
             startTimeDTPLabel.AutoSize = true;
             startTimeDTPLabel.ForeColor = Color.FromArgb(230, 230, 230);
-            startTimeDTPLabel.Location = new Point(14, 209);
+            startTimeDTPLabel.Location = new Point(14, 221);
             startTimeDTPLabel.Name = "startTimeDTPLabel";
             startTimeDTPLabel.Text = "Start Time";
             // 
@@ -179,7 +179,7 @@
             // 
             startTimeDTP.CustomFormat = "HH:mm";
             startTimeDTP.Format = DateTimePickerFormat.Custom;
-            startTimeDTP.Location = new Point(271, 207);
+            startTimeDTP.Location = new Point(271, 219);
             startTimeDTP.Name = "startTimeDTP";
             startTimeDTP.ShowUpDown = true;
             startTimeDTP.Size = new Size(113, 23);
@@ -189,7 +189,7 @@
             // 
             endTimeDTPLabel.AutoSize = true;
             endTimeDTPLabel.ForeColor = Color.FromArgb(230, 230, 230);
-            endTimeDTPLabel.Location = new Point(14, 239);
+            endTimeDTPLabel.Location = new Point(14, 251);
             endTimeDTPLabel.Name = "endTimeDTPLabel";
             endTimeDTPLabel.Text = "End Time";
             // 
@@ -197,7 +197,7 @@
             // 
             endTimeDTP.CustomFormat = "HH:mm";
             endTimeDTP.Format = DateTimePickerFormat.Custom;
-            endTimeDTP.Location = new Point(271, 237);
+            endTimeDTP.Location = new Point(271, 249);
             endTimeDTP.Name = "endTimeDTP";
             endTimeDTP.ShowUpDown = true;
             endTimeDTP.Size = new Size(113, 23);
@@ -211,7 +211,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "cfgbunkerbroadcastSchedulerControl";
-            Size = new Size(414, 275);
+            Size = new Size(414, 287);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)batchLifetimeLengthNUD).EndInit();

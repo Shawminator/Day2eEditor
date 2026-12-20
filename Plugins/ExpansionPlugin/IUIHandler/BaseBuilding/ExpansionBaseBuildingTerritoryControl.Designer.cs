@@ -56,7 +56,7 @@
             groupBox5.Margin = new Padding(4, 3, 4, 3);
             groupBox5.Name = "groupBox5";
             groupBox5.Padding = new Padding(4, 3, 4, 3);
-            groupBox5.Size = new Size(330, 256);
+            groupBox5.Size = new Size(330, 268);
             groupBox5.TabIndex = 5;
             groupBox5.TabStop = false;
             groupBox5.Text = "Territory";
@@ -65,7 +65,7 @@
             // 
             PreventItemAccessThroughObstructingItemsCB.AutoSize = true;
             PreventItemAccessThroughObstructingItemsCB.ForeColor = Color.FromArgb(230, 230, 230);
-            PreventItemAccessThroughObstructingItemsCB.Location = new Point(22, 226);
+            PreventItemAccessThroughObstructingItemsCB.Location = new Point(22, 238);
             PreventItemAccessThroughObstructingItemsCB.Margin = new Padding(4, 3, 4, 3);
             PreventItemAccessThroughObstructingItemsCB.Name = "PreventItemAccessThroughObstructingItemsCB";
             PreventItemAccessThroughObstructingItemsCB.Size = new Size(278, 19);
@@ -78,7 +78,7 @@
             // 
             darkLabel129.AutoSize = true;
             darkLabel129.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel129.Location = new Point(19, 95);
+            darkLabel129.Location = new Point(19, 107);
             darkLabel129.Margin = new Padding(4, 0, 4, 0);
             darkLabel129.Name = "darkLabel129";
             darkLabel129.Size = new Size(97, 15);
@@ -90,7 +90,7 @@
             FlagMenuModeComboBox.BackColor = Color.FromArgb(56, 56, 56);
             FlagMenuModeComboBox.ForeColor = Color.FromArgb(230, 230, 230);
             FlagMenuModeComboBox.FormattingEnabled = true;
-            FlagMenuModeComboBox.Location = new Point(20, 113);
+            FlagMenuModeComboBox.Location = new Point(20, 125);
             FlagMenuModeComboBox.Margin = new Padding(4, 3, 4, 3);
             FlagMenuModeComboBox.Name = "FlagMenuModeComboBox";
             FlagMenuModeComboBox.Size = new Size(288, 23);
@@ -101,7 +101,7 @@
             // 
             SimpleTerritoryCB.AutoSize = true;
             SimpleTerritoryCB.ForeColor = Color.FromArgb(230, 230, 230);
-            SimpleTerritoryCB.Location = new Point(22, 18);
+            SimpleTerritoryCB.Location = new Point(22, 30);
             SimpleTerritoryCB.Margin = new Padding(4, 3, 4, 3);
             SimpleTerritoryCB.Name = "SimpleTerritoryCB";
             SimpleTerritoryCB.Size = new Size(108, 19);
@@ -114,7 +114,7 @@
             // 
             AllowBuildingWithoutATerritoryCB.AutoSize = true;
             AllowBuildingWithoutATerritoryCB.ForeColor = Color.FromArgb(230, 230, 230);
-            AllowBuildingWithoutATerritoryCB.Location = new Point(22, 45);
+            AllowBuildingWithoutATerritoryCB.Location = new Point(22, 57);
             AllowBuildingWithoutATerritoryCB.Margin = new Padding(4, 3, 4, 3);
             AllowBuildingWithoutATerritoryCB.Name = "AllowBuildingWithoutATerritoryCB";
             AllowBuildingWithoutATerritoryCB.Size = new Size(203, 19);
@@ -127,7 +127,7 @@
             // 
             CanBuildAnywhereCB.AutoSize = true;
             CanBuildAnywhereCB.ForeColor = Color.FromArgb(230, 230, 230);
-            CanBuildAnywhereCB.Location = new Point(22, 72);
+            CanBuildAnywhereCB.Location = new Point(22, 84);
             CanBuildAnywhereCB.Margin = new Padding(4, 3, 4, 3);
             CanBuildAnywhereCB.Name = "CanBuildAnywhereCB";
             CanBuildAnywhereCB.Size = new Size(133, 19);
@@ -140,7 +140,7 @@
             // 
             DismantleInsideTerritoryCB.AutoSize = true;
             DismantleInsideTerritoryCB.ForeColor = Color.FromArgb(230, 230, 230);
-            DismantleInsideTerritoryCB.Location = new Point(22, 202);
+            DismantleInsideTerritoryCB.Location = new Point(22, 214);
             DismantleInsideTerritoryCB.Margin = new Padding(4, 3, 4, 3);
             DismantleInsideTerritoryCB.Name = "DismantleInsideTerritoryCB";
             DismantleInsideTerritoryCB.Size = new Size(159, 19);
@@ -153,7 +153,7 @@
             // 
             DismantleOutsideTerritoryCB.AutoSize = true;
             DismantleOutsideTerritoryCB.ForeColor = Color.FromArgb(230, 230, 230);
-            DismantleOutsideTerritoryCB.Location = new Point(22, 175);
+            DismantleOutsideTerritoryCB.Location = new Point(22, 187);
             DismantleOutsideTerritoryCB.Margin = new Padding(4, 3, 4, 3);
             DismantleOutsideTerritoryCB.Name = "DismantleOutsideTerritoryCB";
             DismantleOutsideTerritoryCB.Size = new Size(169, 19);
@@ -166,7 +166,7 @@
             // 
             AutomaticFlagOnCreationCB.AutoSize = true;
             AutomaticFlagOnCreationCB.ForeColor = Color.FromArgb(230, 230, 230);
-            AutomaticFlagOnCreationCB.Location = new Point(22, 149);
+            AutomaticFlagOnCreationCB.Location = new Point(22, 161);
             AutomaticFlagOnCreationCB.Margin = new Padding(4, 3, 4, 3);
             AutomaticFlagOnCreationCB.Name = "AutomaticFlagOnCreationCB";
             AutomaticFlagOnCreationCB.Size = new Size(174, 19);
@@ -183,7 +183,7 @@
             Controls.Add(groupBox5);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionBaseBuildingTerritoryControl";
-            Size = new Size(330, 256);
+            Size = new Size(330, 268);
             groupBox5.ResumeLayout(false);
             groupBox5.PerformLayout();
             ResumeLayout(false);

@@ -53,7 +53,7 @@
             LBCGB.Margin = new Padding(4, 3, 4, 3);
             LBCGB.Name = "LBCGB";
             LBCGB.Padding = new Padding(4, 3, 4, 3);
-            LBCGB.Size = new Size(288, 142);
+            LBCGB.Size = new Size(288, 154);
             LBCGB.TabIndex = 217;
             LBCGB.TabStop = false;
             LBCGB.Text = "Load Balancing";
@@ -63,22 +63,22 @@
             MaxPatrolsLBCNUD.BackColor = Color.FromArgb(56, 56, 56);
             MaxPatrolsLBCNUD.ForeColor = Color.FromArgb(230, 230, 230);
             MaxPatrolsLBCNUD.Increment = new decimal(new int[] { 5, 0, 0, 131072 });
-            MaxPatrolsLBCNUD.Location = new Point(120, 93);
+            MaxPatrolsLBCNUD.Location = new Point(120, 105);
             MaxPatrolsLBCNUD.Margin = new Padding(4, 3, 4, 3);
             MaxPatrolsLBCNUD.Maximum = new decimal(new int[] { 255, 0, 0, 0 });
             MaxPatrolsLBCNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
             MaxPatrolsLBCNUD.BorderStyle = BorderStyle.None;
+            MaxPatrolsLBCNUD.TextAlign = HorizontalAlignment.Right;
             MaxPatrolsLBCNUD.Name = "MaxPatrolsLBCNUD";
             MaxPatrolsLBCNUD.Size = new Size(139, 23);
             MaxPatrolsLBCNUD.TabIndex = 206;
-            MaxPatrolsLBCNUD.TextAlign = HorizontalAlignment.Center;
             MaxPatrolsLBCNUD.ValueChanged += MaxPatrolsLBCNUD_ValueChanged;
             // 
             // darkLabel194
             // 
             darkLabel194.AutoSize = true;
             darkLabel194.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel194.Location = new Point(16, 96);
+            darkLabel194.Location = new Point(16, 108);
             darkLabel194.Margin = new Padding(4, 0, 4, 0);
             darkLabel194.Name = "darkLabel194";
             darkLabel194.Size = new Size(69, 15);
@@ -90,22 +90,22 @@
             MaxPlayersLBCNUD.BackColor = Color.FromArgb(56, 56, 56);
             MaxPlayersLBCNUD.ForeColor = Color.FromArgb(230, 230, 230);
             MaxPlayersLBCNUD.Increment = new decimal(new int[] { 5, 0, 0, 131072 });
-            MaxPlayersLBCNUD.Location = new Point(120, 63);
+            MaxPlayersLBCNUD.Location = new Point(120, 75);
             MaxPlayersLBCNUD.Margin = new Padding(4, 3, 4, 3);
             MaxPlayersLBCNUD.Maximum = new decimal(new int[] { 255, 0, 0, 0 });
             MaxPlayersLBCNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
             MaxPlayersLBCNUD.BorderStyle = BorderStyle.None;
+            MaxPlayersLBCNUD.TextAlign = HorizontalAlignment.Right;
             MaxPlayersLBCNUD.Name = "MaxPlayersLBCNUD";
             MaxPlayersLBCNUD.Size = new Size(139, 23);
             MaxPlayersLBCNUD.TabIndex = 204;
-            MaxPlayersLBCNUD.TextAlign = HorizontalAlignment.Center;
             MaxPlayersLBCNUD.ValueChanged += MaxPlayersLBCNUD_ValueChanged;
             // 
             // darkLabel195
             // 
             darkLabel195.AutoSize = true;
             darkLabel195.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel195.Location = new Point(16, 66);
+            darkLabel195.Location = new Point(16, 78);
             darkLabel195.Margin = new Padding(4, 0, 4, 0);
             darkLabel195.Name = "darkLabel195";
             darkLabel195.Size = new Size(70, 15);
@@ -116,22 +116,22 @@
             // 
             MinPlayersLBCNUD.BackColor = Color.FromArgb(56, 56, 56);
             MinPlayersLBCNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            MinPlayersLBCNUD.Location = new Point(120, 33);
+            MinPlayersLBCNUD.Location = new Point(120, 45);
             MinPlayersLBCNUD.Margin = new Padding(4, 3, 4, 3);
             MinPlayersLBCNUD.Maximum = new decimal(new int[] { 255, 0, 0, 0 });
             MinPlayersLBCNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
             MinPlayersLBCNUD.BorderStyle = BorderStyle.None;
+            MinPlayersLBCNUD.TextAlign = HorizontalAlignment.Right;
             MinPlayersLBCNUD.Name = "MinPlayersLBCNUD";
             MinPlayersLBCNUD.Size = new Size(139, 23);
             MinPlayersLBCNUD.TabIndex = 202;
-            MinPlayersLBCNUD.TextAlign = HorizontalAlignment.Center;
             MinPlayersLBCNUD.ValueChanged += MinPlayersLBCNUD_ValueChanged;
             // 
             // darkLabel196
             // 
             darkLabel196.AutoSize = true;
             darkLabel196.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel196.Location = new Point(15, 36);
+            darkLabel196.Location = new Point(15, 48);
             darkLabel196.Margin = new Padding(4, 0, 4, 0);
             darkLabel196.Name = "darkLabel196";
             darkLabel196.Size = new Size(68, 15);
@@ -146,7 +146,7 @@
             Controls.Add(LBCGB);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "AIPAtrolLoadbalancingcategoriesControl";
-            Size = new Size(288, 142);
+            Size = new Size(288, 154);
             LBCGB.ResumeLayout(false);
             LBCGB.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)MaxPatrolsLBCNUD).EndInit();

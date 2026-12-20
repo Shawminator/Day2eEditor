@@ -73,7 +73,7 @@
             groupBox8.Margin = new Padding(4, 3, 4, 3);
             groupBox8.Name = "groupBox8";
             groupBox8.Padding = new Padding(4, 3, 4, 3);
-            groupBox8.Size = new Size(631, 227);
+            groupBox8.Size = new Size(631, 239);
             groupBox8.TabIndex = 24;
             groupBox8.TabStop = false;
             groupBox8.Text = "Logs";
@@ -529,7 +529,7 @@
             Controls.Add(groupBox8);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionHardlineLogsControl";
-            Size = new Size(631, 227);
+            Size = new Size(631, 239);
             groupBox8.ResumeLayout(false);
             flowLayoutPanel1.ResumeLayout(false);
             flowLayoutPanel1.PerformLayout();

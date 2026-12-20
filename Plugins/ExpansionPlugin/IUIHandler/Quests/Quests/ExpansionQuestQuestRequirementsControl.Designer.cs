@@ -54,7 +54,7 @@
             groupBox1.Controls.Add(darkLabel39);
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(514, 146);
+            groupBox1.Size = new Size(514, 158);
             groupBox1.TabIndex = 1;
             groupBox1.TabStop = false;
             groupBox1.Text = "Reputation / Faction";
@@ -64,7 +64,7 @@
             RequiredFactionCB.BackColor = Color.FromArgb(56, 56, 56);
             RequiredFactionCB.ForeColor = Color.FromArgb(230, 230, 230);
             RequiredFactionCB.FormattingEnabled = true;
-            RequiredFactionCB.Location = new Point(216, 82);
+            RequiredFactionCB.Location = new Point(216, 94);
             RequiredFactionCB.Margin = new Padding(4, 3, 4, 3);
             RequiredFactionCB.Name = "RequiredFactionCB";
             RequiredFactionCB.Size = new Size(289, 23);
@@ -75,15 +75,15 @@
             // 
             ReputationRequirementNUD.BackColor = Color.FromArgb(56, 56, 56);
             ReputationRequirementNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            ReputationRequirementNUD.Location = new Point(216, 53);
+            ReputationRequirementNUD.Location = new Point(216, 65);
             ReputationRequirementNUD.Margin = new Padding(4, 3, 4, 3);
             ReputationRequirementNUD.Maximum = new decimal(new int[] { 1000000000, 0, 0, 0 });
             ReputationRequirementNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
             ReputationRequirementNUD.BorderStyle = BorderStyle.None;
+            ReputationRequirementNUD.TextAlign = HorizontalAlignment.Right;
             ReputationRequirementNUD.Name = "ReputationRequirementNUD";
             ReputationRequirementNUD.Size = new Size(140, 23);
             ReputationRequirementNUD.TabIndex = 183;
-            ReputationRequirementNUD.TextAlign = HorizontalAlignment.Center;
             ReputationRequirementNUD.Value = new decimal(new int[] { 1, 0, 0, int.MinValue });
             ReputationRequirementNUD.ValueChanged += ReputationRequirementNUD_ValueChanged;
             // 
@@ -91,21 +91,21 @@
             // 
             ReputationRewardNUD.BackColor = Color.FromArgb(56, 56, 56);
             ReputationRewardNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            ReputationRewardNUD.Location = new Point(216, 23);
+            ReputationRewardNUD.Location = new Point(216, 35);
             ReputationRewardNUD.Margin = new Padding(4, 3, 4, 3);
             ReputationRewardNUD.Maximum = new decimal(new int[] { 1000000000, 0, 0, 0 });
             ReputationRewardNUD.BorderStyle = BorderStyle.None;
+            ReputationRewardNUD.TextAlign = HorizontalAlignment.Right;
             ReputationRewardNUD.Name = "ReputationRewardNUD";
             ReputationRewardNUD.Size = new Size(140, 23);
             ReputationRewardNUD.TabIndex = 182;
-            ReputationRewardNUD.TextAlign = HorizontalAlignment.Center;
             ReputationRewardNUD.ValueChanged += ReputationRewardNUD_ValueChanged;
             // 
             // darkLabel155
             // 
             darkLabel155.AutoSize = true;
             darkLabel155.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel155.Location = new Point(15, 115);
+            darkLabel155.Location = new Point(15, 127);
             darkLabel155.Margin = new Padding(4, 0, 4, 0);
             darkLabel155.Name = "darkLabel155";
             darkLabel155.Size = new Size(88, 15);
@@ -116,7 +116,7 @@
             // 
             darkLabel154.AutoSize = true;
             darkLabel154.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel154.Location = new Point(15, 85);
+            darkLabel154.Location = new Point(15, 97);
             darkLabel154.Margin = new Padding(4, 0, 4, 0);
             darkLabel154.Name = "darkLabel154";
             darkLabel154.Size = new Size(96, 15);
@@ -127,7 +127,7 @@
             // 
             darkLabel38.AutoSize = true;
             darkLabel38.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel38.Location = new Point(15, 25);
+            darkLabel38.Location = new Point(15, 37);
             darkLabel38.Margin = new Padding(4, 0, 4, 0);
             darkLabel38.Name = "darkLabel38";
             darkLabel38.Size = new Size(107, 15);
@@ -138,7 +138,7 @@
             // 
             darkLabel39.AutoSize = true;
             darkLabel39.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel39.Location = new Point(15, 55);
+            darkLabel39.Location = new Point(15, 67);
             darkLabel39.Margin = new Padding(4, 0, 4, 0);
             darkLabel39.Name = "darkLabel39";
             darkLabel39.Size = new Size(136, 15);
@@ -150,7 +150,7 @@
             FactionRewardCB.BackColor = Color.FromArgb(56, 56, 56);
             FactionRewardCB.ForeColor = Color.FromArgb(230, 230, 230);
             FactionRewardCB.FormattingEnabled = true;
-            FactionRewardCB.Location = new Point(216, 112);
+            FactionRewardCB.Location = new Point(216, 124);
             FactionRewardCB.Margin = new Padding(4, 3, 4, 3);
             FactionRewardCB.Name = "FactionRewardCB";
             FactionRewardCB.Size = new Size(289, 23);
@@ -165,7 +165,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionQuestQuestRequirementsControl";
-            Size = new Size(519, 157);
+            Size = new Size(519, 169);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)ReputationRequirementNUD).EndInit();

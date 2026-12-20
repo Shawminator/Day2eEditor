@@ -60,7 +60,7 @@
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
             groupBox1.Padding = new Padding(4, 3, 4, 3);
-            groupBox1.Size = new Size(435, 86);
+            groupBox1.Size = new Size(435, 98);
             groupBox1.TabIndex = 10;
             groupBox1.TabStop = false;
             groupBox1.Text = "Loot Spawn Point";
@@ -69,7 +69,7 @@
             //
             PositionL.AutoSize = true;
             PositionL.ForeColor = Color.FromArgb(230, 230, 230);
-            PositionL.Location = new Point(11, 25);
+            PositionL.Location = new Point(11, 37);
             PositionL.Margin = new Padding(4, 0, 4, 0);
             PositionL.Name = "PositionL";
             PositionL.Size = new Size(56, 15);
@@ -81,15 +81,15 @@
             PositionXNUD.BackColor = Color.FromArgb(56, 56, 56);
             PositionXNUD.DecimalPlaces = 3;
             PositionXNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            PositionXNUD.Location = new Point(190, 22);
+            PositionXNUD.Location = new Point(190, 34);
             PositionXNUD.Margin = new Padding(4, 3, 4, 3);
             PositionXNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             PositionXNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
             PositionXNUD.BorderStyle = BorderStyle.None;
+            PositionXNUD.TextAlign = HorizontalAlignment.Right;
             PositionXNUD.Name = "PositionXNUD";
             PositionXNUD.Size = new Size(74, 23);
             PositionXNUD.TabIndex = 1;
-            PositionXNUD.TextAlign = HorizontalAlignment.Center;
             PositionXNUD.ValueChanged += PositionXNUD_ValueChanged;
             //
             // PositionYNUD
@@ -97,15 +97,15 @@
             PositionYNUD.BackColor = Color.FromArgb(56, 56, 56);
             PositionYNUD.DecimalPlaces = 3;
             PositionYNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            PositionYNUD.Location = new Point(268, 22);
+            PositionYNUD.Location = new Point(268, 34);
             PositionYNUD.Margin = new Padding(4, 3, 4, 3);
             PositionYNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             PositionYNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
             PositionYNUD.BorderStyle = BorderStyle.None;
+            PositionYNUD.TextAlign = HorizontalAlignment.Right;
             PositionYNUD.Name = "PositionYNUD";
             PositionYNUD.Size = new Size(74, 23);
             PositionYNUD.TabIndex = 2;
-            PositionYNUD.TextAlign = HorizontalAlignment.Center;
             PositionYNUD.ValueChanged += PositionYNUD_ValueChanged;
             //
             // PositionZNUD
@@ -113,22 +113,22 @@
             PositionZNUD.BackColor = Color.FromArgb(56, 56, 56);
             PositionZNUD.DecimalPlaces = 3;
             PositionZNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            PositionZNUD.Location = new Point(346, 22);
+            PositionZNUD.Location = new Point(346, 34);
             PositionZNUD.Margin = new Padding(4, 3, 4, 3);
             PositionZNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             PositionZNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
             PositionZNUD.BorderStyle = BorderStyle.None;
+            PositionZNUD.TextAlign = HorizontalAlignment.Right;
             PositionZNUD.Name = "PositionZNUD";
             PositionZNUD.Size = new Size(74, 23);
             PositionZNUD.TabIndex = 3;
-            PositionZNUD.TextAlign = HorizontalAlignment.Center;
             PositionZNUD.ValueChanged += PositionZNUD_ValueChanged;
             //
             // OrientationL
             //
             OrientationL.AutoSize = true;
             OrientationL.ForeColor = Color.FromArgb(230, 230, 230);
-            OrientationL.Location = new Point(11, 54);
+            OrientationL.Location = new Point(11, 66);
             OrientationL.Margin = new Padding(4, 0, 4, 0);
             OrientationL.Name = "OrientationL";
             OrientationL.Size = new Size(77, 15);
@@ -140,15 +140,15 @@
             OrientationXNUD.BackColor = Color.FromArgb(56, 56, 56);
             OrientationXNUD.DecimalPlaces = 3;
             OrientationXNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            OrientationXNUD.Location = new Point(190, 51);
+            OrientationXNUD.Location = new Point(190, 63);
             OrientationXNUD.Margin = new Padding(4, 3, 4, 3);
             OrientationXNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             OrientationXNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
             OrientationXNUD.BorderStyle = BorderStyle.None;
+            OrientationXNUD.TextAlign = HorizontalAlignment.Right;
             OrientationXNUD.Name = "OrientationXNUD";
             OrientationXNUD.Size = new Size(74, 23);
             OrientationXNUD.TabIndex = 6;
-            OrientationXNUD.TextAlign = HorizontalAlignment.Center;
             OrientationXNUD.ValueChanged += OrientationXNUD_ValueChanged;
             //
             // OrientationYNUD
@@ -156,15 +156,15 @@
             OrientationYNUD.BackColor = Color.FromArgb(56, 56, 56);
             OrientationYNUD.DecimalPlaces = 3;
             OrientationYNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            OrientationYNUD.Location = new Point(268, 51);
+            OrientationYNUD.Location = new Point(268, 63);
             OrientationYNUD.Margin = new Padding(4, 3, 4, 3);
             OrientationYNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             OrientationYNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
             OrientationYNUD.BorderStyle = BorderStyle.None;
+            OrientationYNUD.TextAlign = HorizontalAlignment.Right;
             OrientationYNUD.Name = "OrientationYNUD";
             OrientationYNUD.Size = new Size(74, 23);
             OrientationYNUD.TabIndex = 7;
-            OrientationYNUD.TextAlign = HorizontalAlignment.Center;
             OrientationYNUD.ValueChanged += OrientationYNUD_ValueChanged;
             //
             // OrientationZNUD
@@ -172,15 +172,15 @@
             OrientationZNUD.BackColor = Color.FromArgb(56, 56, 56);
             OrientationZNUD.DecimalPlaces = 3;
             OrientationZNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            OrientationZNUD.Location = new Point(346, 51);
+            OrientationZNUD.Location = new Point(346, 63);
             OrientationZNUD.Margin = new Padding(4, 3, 4, 3);
             OrientationZNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             OrientationZNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
             OrientationZNUD.BorderStyle = BorderStyle.None;
+            OrientationZNUD.TextAlign = HorizontalAlignment.Right;
             OrientationZNUD.Name = "OrientationZNUD";
             OrientationZNUD.Size = new Size(74, 23);
             OrientationZNUD.TabIndex = 8;
-            OrientationZNUD.TextAlign = HorizontalAlignment.Center;
             OrientationZNUD.ValueChanged += OrientationZNUD_ValueChanged;
             //
             // CapareKeyCardLootLocationControl
@@ -191,7 +191,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "CapareKeyCardLootLocationControl";
-            Size = new Size(435, 92);
+            Size = new Size(435, 104);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)PositionXNUD).EndInit();

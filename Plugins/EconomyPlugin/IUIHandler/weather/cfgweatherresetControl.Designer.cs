@@ -38,7 +38,7 @@
             groupBox1.Controls.Add(checkBox1);
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(101, 55);
+            groupBox1.Size = new Size(101, 67);
             groupBox1.TabIndex = 0;
             groupBox1.TabStop = false;
             groupBox1.Text = "Reset";
@@ -46,7 +46,7 @@
             // checkBox1
             // 
             checkBox1.AutoSize = true;
-            checkBox1.Location = new Point(15, 22);
+            checkBox1.Location = new Point(15, 34);
             checkBox1.Name = "checkBox1";
             checkBox1.RightToLeft = RightToLeft.Yes;
             checkBox1.Size = new Size(54, 19);
@@ -62,7 +62,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "cfgweatherresetControl";
-            Size = new Size(107, 62);
+            Size = new Size(107, 74);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ResumeLayout(false);

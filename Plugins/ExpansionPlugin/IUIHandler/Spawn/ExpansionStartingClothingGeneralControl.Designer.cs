@@ -46,7 +46,7 @@
             groupBox45.Margin = new Padding(4, 3, 4, 3);
             groupBox45.Name = "groupBox45";
             groupBox45.Padding = new Padding(4, 3, 4, 3);
-            groupBox45.Size = new Size(214, 87);
+            groupBox45.Size = new Size(214, 99);
             groupBox45.TabIndex = 2;
             groupBox45.TabStop = false;
             groupBox45.Text = "General Settings";
@@ -54,7 +54,7 @@
             // SetRandomHealthCB
             // 
             SetRandomHealthCB.AutoSize = true;
-            SetRandomHealthCB.Location = new Point(183, 56);
+            SetRandomHealthCB.Location = new Point(183, 68);
             SetRandomHealthCB.Margin = new Padding(4, 3, 4, 3);
             SetRandomHealthCB.Name = "SetRandomHealthCB";
             SetRandomHealthCB.Size = new Size(15, 14);
@@ -65,7 +65,7 @@
             // EnableCustomClothingCB
             // 
             EnableCustomClothingCB.AutoSize = true;
-            EnableCustomClothingCB.Location = new Point(183, 26);
+            EnableCustomClothingCB.Location = new Point(183, 38);
             EnableCustomClothingCB.Margin = new Padding(4, 3, 4, 3);
             EnableCustomClothingCB.Name = "EnableCustomClothingCB";
             EnableCustomClothingCB.Size = new Size(15, 14);
@@ -76,7 +76,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(14, 25);
+            label1.Location = new Point(14, 37);
             label1.Name = "label1";
             label1.Size = new Size(136, 15);
             label1.TabIndex = 2;
@@ -85,7 +85,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(14, 55);
+            label2.Location = new Point(14, 67);
             label2.Name = "label2";
             label2.Size = new Size(109, 15);
             label2.TabIndex = 3;
@@ -99,7 +99,7 @@
             Controls.Add(groupBox45);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionStartingClothingGeneralControl";
-            Size = new Size(214, 87);
+            Size = new Size(214, 99);
             groupBox45.ResumeLayout(false);
             groupBox45.PerformLayout();
             ResumeLayout(false);

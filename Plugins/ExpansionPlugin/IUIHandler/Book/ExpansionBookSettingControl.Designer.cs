@@ -30,11 +30,11 @@
         {
             groupBox12 = new Day2eEditor.DarkGroupBox();
             darkLabel35 = new Label();
-            textBox7 = new TextBox();
+            textBox7 = new Day2eEditor.DarkTextBox();
             darkLabel34 = new Label();
-            textBox6 = new TextBox();
+            textBox6 = new Day2eEditor.DarkTextBox();
             darkLabel36 = new Label();
-            textBox8 = new TextBox();
+            textBox8 = new Day2eEditor.DarkTextBox();
             groupBox12.SuspendLayout();
             SuspendLayout();
             // 
@@ -50,7 +50,7 @@
             groupBox12.Margin = new Padding(4, 3, 4, 3);
             groupBox12.Name = "groupBox12";
             groupBox12.Padding = new Padding(4, 3, 4, 3);
-            groupBox12.Size = new Size(567, 189);
+            groupBox12.Size = new Size(567, 201);
             groupBox12.TabIndex = 5;
             groupBox12.TabStop = false;
             groupBox12.Text = "Book Settings";
@@ -59,7 +59,7 @@
             // 
             darkLabel35.AutoSize = true;
             darkLabel35.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel35.Location = new Point(15, 56);
+            darkLabel35.Location = new Point(15, 68);
             darkLabel35.Margin = new Padding(4, 0, 4, 0);
             darkLabel35.Name = "darkLabel35";
             darkLabel35.Size = new Size(54, 15);
@@ -70,7 +70,7 @@
             // 
             textBox7.BackColor = Color.FromArgb(56, 56, 56);
             textBox7.ForeColor = Color.FromArgb(230, 230, 230);
-            textBox7.Location = new Point(114, 61);
+            textBox7.Location = new Point(114, 73);
             textBox7.Margin = new Padding(4, 3, 4, 3);
             textBox7.Multiline = true;
             textBox7.BorderStyle = BorderStyle.FixedSingle;
@@ -83,7 +83,7 @@
             // 
             darkLabel34.AutoSize = true;
             darkLabel34.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel34.Location = new Point(15, 34);
+            darkLabel34.Location = new Point(15, 46);
             darkLabel34.Margin = new Padding(4, 0, 4, 0);
             darkLabel34.Name = "darkLabel34";
             darkLabel34.Size = new Size(87, 15);
@@ -94,7 +94,7 @@
             // 
             textBox6.BackColor = Color.FromArgb(56, 56, 56);
             textBox6.ForeColor = Color.FromArgb(230, 230, 230);
-            textBox6.Location = new Point(114, 31);
+            textBox6.Location = new Point(114, 43);
             textBox6.Margin = new Padding(4, 3, 4, 3);
             textBox6.BorderStyle = BorderStyle.FixedSingle;
             textBox6.Name = "textBox6";
@@ -106,7 +106,7 @@
             // 
             darkLabel36.AutoSize = true;
             darkLabel36.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel36.Location = new Point(15, 157);
+            darkLabel36.Location = new Point(15, 169);
             darkLabel36.Margin = new Padding(4, 0, 4, 0);
             darkLabel36.Name = "darkLabel36";
             darkLabel36.Size = new Size(77, 15);
@@ -117,7 +117,7 @@
             // 
             textBox8.BackColor = Color.FromArgb(56, 56, 56);
             textBox8.ForeColor = Color.FromArgb(230, 230, 230);
-            textBox8.Location = new Point(114, 154);
+            textBox8.Location = new Point(114, 166);
             textBox8.Margin = new Padding(4, 3, 4, 3);
             textBox8.BorderStyle = BorderStyle.FixedSingle;
             textBox8.Name = "textBox8";
@@ -133,7 +133,7 @@
             Controls.Add(groupBox12);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionBookSettingControl";
-            Size = new Size(567, 189);
+            Size = new Size(567, 201);
             groupBox12.ResumeLayout(false);
             groupBox12.PerformLayout();
             ResumeLayout(false);
@@ -143,10 +143,10 @@
 
         private Day2eEditor.DarkGroupBox groupBox12;
         private Label darkLabel35;
-        private TextBox textBox7;
+        private Day2eEditor.DarkTextBox textBox7;
         private Label darkLabel34;
-        private TextBox textBox6;
+        private Day2eEditor.DarkTextBox textBox6;
         private Label darkLabel36;
-        private TextBox textBox8;
+        private Day2eEditor.DarkTextBox textBox8;
     }
 }

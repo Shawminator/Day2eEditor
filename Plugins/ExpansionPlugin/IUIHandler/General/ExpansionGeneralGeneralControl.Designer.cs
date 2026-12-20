@@ -48,7 +48,7 @@
             groupBox32.Margin = new Padding(4, 3, 4, 3);
             groupBox32.Name = "groupBox32";
             groupBox32.Padding = new Padding(4, 3, 4, 3);
-            groupBox32.Size = new Size(256, 155);
+            groupBox32.Size = new Size(256, 167);
             groupBox32.TabIndex = 13;
             groupBox32.TabStop = false;
             groupBox32.Text = "General";
@@ -56,7 +56,7 @@
             // EnableEarPlugsCB
             // 
             EnableEarPlugsCB.AutoSize = true;
-            EnableEarPlugsCB.Location = new Point(23, 122);
+            EnableEarPlugsCB.Location = new Point(23, 134);
             EnableEarPlugsCB.Margin = new Padding(4, 3, 4, 3);
             EnableEarPlugsCB.Name = "EnableEarPlugsCB";
             EnableEarPlugsCB.Size = new Size(112, 19);
@@ -67,7 +67,7 @@
             // DisableShootToUnlockCB
             // 
             DisableShootToUnlockCB.AutoSize = true;
-            DisableShootToUnlockCB.Location = new Point(24, 22);
+            DisableShootToUnlockCB.Location = new Point(24, 34);
             DisableShootToUnlockCB.Margin = new Padding(4, 3, 4, 3);
             DisableShootToUnlockCB.Name = "DisableShootToUnlockCB";
             DisableShootToUnlockCB.Size = new Size(153, 19);
@@ -78,7 +78,7 @@
             // DisableMagicCrosshairCB
             // 
             DisableMagicCrosshairCB.AutoSize = true;
-            DisableMagicCrosshairCB.Location = new Point(24, 72);
+            DisableMagicCrosshairCB.Location = new Point(24, 84);
             DisableMagicCrosshairCB.Margin = new Padding(4, 3, 4, 3);
             DisableMagicCrosshairCB.Name = "DisableMagicCrosshairCB";
             DisableMagicCrosshairCB.Size = new Size(152, 19);
@@ -89,7 +89,7 @@
             // EnableAutoRunCB
             // 
             EnableAutoRunCB.AutoSize = true;
-            EnableAutoRunCB.Location = new Point(23, 97);
+            EnableAutoRunCB.Location = new Point(23, 109);
             EnableAutoRunCB.Margin = new Padding(4, 3, 4, 3);
             EnableAutoRunCB.Name = "EnableAutoRunCB";
             EnableAutoRunCB.Size = new Size(114, 19);
@@ -100,7 +100,7 @@
             // EnableHUDNightvisionOverlayCB
             // 
             EnableHUDNightvisionOverlayCB.AutoSize = true;
-            EnableHUDNightvisionOverlayCB.Location = new Point(24, 47);
+            EnableHUDNightvisionOverlayCB.Location = new Point(24, 59);
             EnableHUDNightvisionOverlayCB.Margin = new Padding(4, 3, 4, 3);
             EnableHUDNightvisionOverlayCB.Name = "EnableHUDNightvisionOverlayCB";
             EnableHUDNightvisionOverlayCB.Size = new Size(199, 19);
@@ -116,7 +116,7 @@
             Controls.Add(groupBox32);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionGeneralGeneralControl";
-            Size = new Size(256, 155);
+            Size = new Size(256, 167);
             groupBox32.ResumeLayout(false);
             groupBox32.PerformLayout();
             ResumeLayout(false);

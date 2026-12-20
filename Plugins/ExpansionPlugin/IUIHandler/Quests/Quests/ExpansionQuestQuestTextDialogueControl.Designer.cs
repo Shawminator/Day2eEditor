@@ -30,15 +30,15 @@
         {
             groupBox1 = new Day2eEditor.DarkGroupBox();
             darkLabel2 = new Label();
-            QuestTitleTB = new TextBox();
+            QuestTitleTB = new Day2eEditor.DarkTextBox();
             darkLabel15 = new Label();
-            QuestDescription3TB = new TextBox();
+            QuestDescription3TB = new Day2eEditor.DarkTextBox();
             darkLabel17 = new Label();
-            QuestDescription2TB = new TextBox();
+            QuestDescription2TB = new Day2eEditor.DarkTextBox();
             darkLabel16 = new Label();
-            QuestDescription1TB = new TextBox();
+            QuestDescription1TB = new Day2eEditor.DarkTextBox();
             darkLabel1 = new Label();
-            QuestTextTB = new TextBox();
+            QuestTextTB = new Day2eEditor.DarkTextBox();
             groupBox1.SuspendLayout();
             SuspendLayout();
             // 
@@ -56,7 +56,7 @@
             groupBox1.Controls.Add(QuestTextTB);
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(680, 505);
+            groupBox1.Size = new Size(680, 517);
             groupBox1.TabIndex = 0;
             groupBox1.TabStop = false;
             groupBox1.Text = "Text / Dialogue";
@@ -65,7 +65,7 @@
             // 
             darkLabel2.AutoSize = true;
             darkLabel2.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel2.Location = new Point(15, 25);
+            darkLabel2.Location = new Point(15, 37);
             darkLabel2.Margin = new Padding(4, 0, 4, 0);
             darkLabel2.Name = "darkLabel2";
             darkLabel2.Size = new Size(30, 15);
@@ -76,7 +76,7 @@
             // 
             QuestTitleTB.BackColor = Color.FromArgb(56, 56, 56);
             QuestTitleTB.ForeColor = Color.FromArgb(230, 230, 230);
-            QuestTitleTB.Location = new Point(206, 22);
+            QuestTitleTB.Location = new Point(206, 34);
             QuestTitleTB.Margin = new Padding(4, 3, 4, 3);
             QuestTitleTB.BorderStyle = BorderStyle.FixedSingle;
             QuestTitleTB.Name = "QuestTitleTB";
@@ -88,7 +88,7 @@
             // 
             darkLabel15.AutoSize = true;
             darkLabel15.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel15.Location = new Point(15, 85);
+            darkLabel15.Location = new Point(15, 97);
             darkLabel15.Margin = new Padding(4, 0, 4, 0);
             darkLabel15.Name = "darkLabel15";
             darkLabel15.Size = new Size(157, 15);
@@ -99,7 +99,7 @@
             // 
             QuestDescription3TB.BackColor = Color.FromArgb(56, 56, 56);
             QuestDescription3TB.ForeColor = Color.FromArgb(230, 230, 230);
-            QuestDescription3TB.Location = new Point(206, 394);
+            QuestDescription3TB.Location = new Point(206, 406);
             QuestDescription3TB.Margin = new Padding(4, 3, 4, 3);
             QuestDescription3TB.Multiline = true;
             QuestDescription3TB.BorderStyle = BorderStyle.FixedSingle;
@@ -113,7 +113,7 @@
             // 
             darkLabel17.AutoSize = true;
             darkLabel17.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel17.Location = new Point(15, 397);
+            darkLabel17.Location = new Point(15, 409);
             darkLabel17.Margin = new Padding(4, 0, 4, 0);
             darkLabel17.Name = "darkLabel17";
             darkLabel17.Size = new Size(169, 15);
@@ -124,7 +124,7 @@
             // 
             QuestDescription2TB.BackColor = Color.FromArgb(56, 56, 56);
             QuestDescription2TB.ForeColor = Color.FromArgb(230, 230, 230);
-            QuestDescription2TB.Location = new Point(206, 288);
+            QuestDescription2TB.Location = new Point(206, 300);
             QuestDescription2TB.Margin = new Padding(4, 3, 4, 3);
             QuestDescription2TB.Multiline = true;
             QuestDescription2TB.BorderStyle = BorderStyle.FixedSingle;
@@ -138,7 +138,7 @@
             // 
             darkLabel16.AutoSize = true;
             darkLabel16.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel16.Location = new Point(15, 291);
+            darkLabel16.Location = new Point(15, 303);
             darkLabel16.Margin = new Padding(4, 0, 4, 0);
             darkLabel16.Name = "darkLabel16";
             darkLabel16.Size = new Size(175, 15);
@@ -149,7 +149,7 @@
             // 
             QuestDescription1TB.BackColor = Color.FromArgb(56, 56, 56);
             QuestDescription1TB.ForeColor = Color.FromArgb(230, 230, 230);
-            QuestDescription1TB.Location = new Point(206, 82);
+            QuestDescription1TB.Location = new Point(206, 94);
             QuestDescription1TB.Margin = new Padding(4, 3, 4, 3);
             QuestDescription1TB.Multiline = true;
             QuestDescription1TB.BorderStyle = BorderStyle.FixedSingle;
@@ -163,7 +163,7 @@
             // 
             darkLabel1.AutoSize = true;
             darkLabel1.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel1.Location = new Point(15, 55);
+            darkLabel1.Location = new Point(15, 67);
             darkLabel1.Margin = new Padding(4, 0, 4, 0);
             darkLabel1.Name = "darkLabel1";
             darkLabel1.Size = new Size(81, 15);
@@ -174,7 +174,7 @@
             // 
             QuestTextTB.BackColor = Color.FromArgb(56, 56, 56);
             QuestTextTB.ForeColor = Color.FromArgb(230, 230, 230);
-            QuestTextTB.Location = new Point(206, 52);
+            QuestTextTB.Location = new Point(206, 64);
             QuestTextTB.Margin = new Padding(4, 3, 4, 3);
             QuestTextTB.BorderStyle = BorderStyle.FixedSingle;
             QuestTextTB.Name = "QuestTextTB";
@@ -190,7 +190,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionQuestQuestTextDialogueControl";
-            Size = new Size(680, 505);
+            Size = new Size(680, 517);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ResumeLayout(false);
@@ -200,14 +200,14 @@
 
         private Day2eEditor.DarkGroupBox groupBox1;
         private Label darkLabel2;
-        private TextBox QuestTitleTB;
+        private Day2eEditor.DarkTextBox QuestTitleTB;
         private Label darkLabel15;
-        private TextBox QuestDescription3TB;
+        private Day2eEditor.DarkTextBox QuestDescription3TB;
         private Label darkLabel17;
-        private TextBox QuestDescription2TB;
+        private Day2eEditor.DarkTextBox QuestDescription2TB;
         private Label darkLabel16;
-        private TextBox QuestDescription1TB;
+        private Day2eEditor.DarkTextBox QuestDescription1TB;
         private Label darkLabel1;
-        private TextBox QuestTextTB;
+        private Day2eEditor.DarkTextBox QuestTextTB;
     }
 }

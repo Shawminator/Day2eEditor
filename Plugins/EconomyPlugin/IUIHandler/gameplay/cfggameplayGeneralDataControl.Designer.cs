@@ -46,7 +46,7 @@
             groupBox23.Margin = new Padding(4, 3, 4, 3);
             groupBox23.Name = "groupBox23";
             groupBox23.Padding = new Padding(4, 3, 4, 3);
-            groupBox23.Size = new Size(282, 125);
+            groupBox23.Size = new Size(282, 137);
             groupBox23.TabIndex = 82;
             groupBox23.TabStop = false;
             groupBox23.Text = "General Data";
@@ -54,7 +54,7 @@
             // disableRespawnInUnconsciousnessCB
             // 
             disableRespawnInUnconsciousnessCB.AutoSize = true;
-            disableRespawnInUnconsciousnessCB.Location = new Point(14, 97);
+            disableRespawnInUnconsciousnessCB.Location = new Point(14, 109);
             disableRespawnInUnconsciousnessCB.Margin = new Padding(4, 3, 4, 3);
             disableRespawnInUnconsciousnessCB.Name = "disableRespawnInUnconsciousnessCB";
             disableRespawnInUnconsciousnessCB.Size = new Size(217, 19);
@@ -65,7 +65,7 @@
             // disableRespawnDialogCB
             // 
             disableRespawnDialogCB.AutoSize = true;
-            disableRespawnDialogCB.Location = new Point(14, 70);
+            disableRespawnDialogCB.Location = new Point(14, 82);
             disableRespawnDialogCB.Margin = new Padding(4, 3, 4, 3);
             disableRespawnDialogCB.Name = "disableRespawnDialogCB";
             disableRespawnDialogCB.Size = new Size(151, 19);
@@ -76,7 +76,7 @@
             // disableContainerDamageCB
             // 
             disableContainerDamageCB.AutoSize = true;
-            disableContainerDamageCB.Location = new Point(14, 44);
+            disableContainerDamageCB.Location = new Point(14, 56);
             disableContainerDamageCB.Margin = new Padding(4, 3, 4, 3);
             disableContainerDamageCB.Name = "disableContainerDamageCB";
             disableContainerDamageCB.Size = new Size(166, 19);
@@ -87,7 +87,7 @@
             // disableBaseDamageCB
             // 
             disableBaseDamageCB.AutoSize = true;
-            disableBaseDamageCB.Location = new Point(14, 17);
+            disableBaseDamageCB.Location = new Point(14, 29);
             disableBaseDamageCB.Margin = new Padding(4, 3, 4, 3);
             disableBaseDamageCB.Name = "disableBaseDamageCB";
             disableBaseDamageCB.Size = new Size(138, 19);
@@ -103,7 +103,7 @@
             Controls.Add(groupBox23);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "cfggameplayGeneralDataControl";
-            Size = new Size(295, 137);
+            Size = new Size(295, 149);
             groupBox23.ResumeLayout(false);
             groupBox23.PerformLayout();
             ResumeLayout(false);

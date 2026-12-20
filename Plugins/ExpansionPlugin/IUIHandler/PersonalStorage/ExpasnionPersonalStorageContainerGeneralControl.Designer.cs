@@ -29,7 +29,7 @@
         private void InitializeComponent()
         {
             groupBox1 = new Day2eEditor.DarkGroupBox();
-            FileNameTB = new TextBox();
+            FileNameTB = new Day2eEditor.DarkTextBox();
             label1 = new Label();
             IconCB = new Day2eEditor.DarkComboBox();
             pictureBox1 = new PictureBox();
@@ -44,9 +44,9 @@
             darkLabel280 = new Label();
             darkLabel274 = new Label();
             StorageIDNUD = new Day2eEditor.DarkNumericUpDown();
-            PSClassNameTB = new TextBox();
+            PSClassNameTB = new Day2eEditor.DarkTextBox();
             darkLabel275 = new Label();
-            PSDisplayNameTB = new TextBox();
+            PSDisplayNameTB = new Day2eEditor.DarkTextBox();
             darkLabel276 = new Label();
             darkLabel277 = new Label();
             groupBox1.SuspendLayout();
@@ -79,7 +79,7 @@
             groupBox1.Controls.Add(darkLabel277);
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(631, 439);
+            groupBox1.Size = new Size(631, 451);
             groupBox1.TabIndex = 0;
             groupBox1.TabStop = false;
             groupBox1.Text = "General";
@@ -88,7 +88,7 @@
             // 
             FileNameTB.BackColor = Color.FromArgb(56, 56, 56);
             FileNameTB.ForeColor = Color.FromArgb(230, 230, 230);
-            FileNameTB.Location = new Point(135, 22);
+            FileNameTB.Location = new Point(135, 34);
             FileNameTB.Margin = new Padding(4, 3, 4, 3);
             FileNameTB.BorderStyle = BorderStyle.FixedSingle;
             FileNameTB.Name = "FileNameTB";
@@ -100,7 +100,7 @@
             // 
             label1.AutoSize = true;
             label1.ForeColor = Color.FromArgb(230, 230, 230);
-            label1.Location = new Point(15, 25);
+            label1.Location = new Point(15, 37);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
             label1.Size = new Size(55, 15);
@@ -112,7 +112,7 @@
             IconCB.BackColor = Color.FromArgb(56, 56, 56);
             IconCB.ForeColor = Color.FromArgb(230, 230, 230);
             IconCB.FormattingEnabled = true;
-            IconCB.Location = new Point(135, 142);
+            IconCB.Location = new Point(135, 154);
             IconCB.Margin = new Padding(4, 3, 4, 3);
             IconCB.Name = "IconCB";
             IconCB.Size = new Size(477, 23);
@@ -121,7 +121,7 @@
             // 
             // pictureBox1
             // 
-            pictureBox1.Location = new Point(135, 175);
+            pictureBox1.Location = new Point(135, 187);
             pictureBox1.Name = "pictureBox1";
             pictureBox1.Size = new Size(128, 128);
             pictureBox1.TabIndex = 200;
@@ -131,7 +131,7 @@
             // 
             label2.AutoSize = true;
             label2.ForeColor = Color.FromArgb(230, 230, 230);
-            label2.Location = new Point(15, 175);
+            label2.Location = new Point(15, 187);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
             label2.Size = new Size(74, 15);
@@ -143,7 +143,7 @@
             QuestIDCB.BackColor = Color.FromArgb(56, 56, 56);
             QuestIDCB.ForeColor = Color.FromArgb(230, 230, 230);
             QuestIDCB.FormattingEnabled = true;
-            QuestIDCB.Location = new Point(135, 316);
+            QuestIDCB.Location = new Point(135, 328);
             QuestIDCB.Margin = new Padding(4, 3, 4, 3);
             QuestIDCB.Name = "QuestIDCB";
             QuestIDCB.Size = new Size(477, 23);
@@ -155,7 +155,7 @@
             FactionCB.BackColor = Color.FromArgb(56, 56, 56);
             FactionCB.ForeColor = Color.FromArgb(230, 230, 230);
             FactionCB.FormattingEnabled = true;
-            FactionCB.Location = new Point(135, 376);
+            FactionCB.Location = new Point(135, 388);
             FactionCB.Margin = new Padding(4, 3, 4, 3);
             FactionCB.Name = "FactionCB";
             FactionCB.Size = new Size(477, 23);
@@ -166,7 +166,7 @@
             // 
             darkLabel283.AutoSize = true;
             darkLabel283.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel283.Location = new Point(16, 409);
+            darkLabel283.Location = new Point(16, 421);
             darkLabel283.Margin = new Padding(4, 0, 4, 0);
             darkLabel283.Name = "darkLabel283";
             darkLabel283.Size = new Size(95, 15);
@@ -176,7 +176,7 @@
             // IsGlobalStorageCB
             // 
             IsGlobalStorageCB.AutoSize = true;
-            IsGlobalStorageCB.Location = new Point(135, 410);
+            IsGlobalStorageCB.Location = new Point(135, 422);
             IsGlobalStorageCB.Margin = new Padding(4, 3, 4, 3);
             IsGlobalStorageCB.Name = "IsGlobalStorageCB";
             IsGlobalStorageCB.Size = new Size(15, 14);
@@ -187,7 +187,7 @@
             // 
             darkLabel282.AutoSize = true;
             darkLabel282.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel282.Location = new Point(16, 379);
+            darkLabel282.Location = new Point(16, 391);
             darkLabel282.Margin = new Padding(4, 0, 4, 0);
             darkLabel282.Name = "darkLabel282";
             darkLabel282.Size = new Size(46, 15);
@@ -198,21 +198,21 @@
             // 
             ReputationNUD.BackColor = Color.FromArgb(56, 56, 56);
             ReputationNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            ReputationNUD.Location = new Point(135, 347);
+            ReputationNUD.Location = new Point(135, 359);
             ReputationNUD.Margin = new Padding(4, 3, 4, 3);
             ReputationNUD.Maximum = new decimal(new int[] { int.MaxValue, 0, 0, 0 });
             ReputationNUD.BorderStyle = BorderStyle.None;
+            ReputationNUD.TextAlign = HorizontalAlignment.Right;
             ReputationNUD.Name = "ReputationNUD";
             ReputationNUD.Size = new Size(160, 23);
             ReputationNUD.TabIndex = 54;
-            ReputationNUD.TextAlign = HorizontalAlignment.Center;
             ReputationNUD.ValueChanged += ReputationNUD_ValueChanged;
             // 
             // darkLabel281
             // 
             darkLabel281.AutoSize = true;
             darkLabel281.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel281.Location = new Point(16, 349);
+            darkLabel281.Location = new Point(16, 361);
             darkLabel281.Margin = new Padding(4, 0, 4, 0);
             darkLabel281.Name = "darkLabel281";
             darkLabel281.Size = new Size(65, 15);
@@ -223,7 +223,7 @@
             // 
             darkLabel280.AutoSize = true;
             darkLabel280.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel280.Location = new Point(16, 319);
+            darkLabel280.Location = new Point(16, 331);
             darkLabel280.Margin = new Padding(4, 0, 4, 0);
             darkLabel280.Name = "darkLabel280";
             darkLabel280.Size = new Size(49, 15);
@@ -234,7 +234,7 @@
             // 
             darkLabel274.AutoSize = true;
             darkLabel274.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel274.Location = new Point(15, 55);
+            darkLabel274.Location = new Point(15, 67);
             darkLabel274.Margin = new Padding(4, 0, 4, 0);
             darkLabel274.Name = "darkLabel274";
             darkLabel274.Size = new Size(58, 15);
@@ -245,22 +245,22 @@
             // 
             StorageIDNUD.BackColor = Color.FromArgb(56, 56, 56);
             StorageIDNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            StorageIDNUD.Location = new Point(135, 53);
+            StorageIDNUD.Location = new Point(135, 65);
             StorageIDNUD.Margin = new Padding(4, 3, 4, 3);
             StorageIDNUD.Maximum = new decimal(new int[] { 500, 0, 0, 0 });
             StorageIDNUD.BorderStyle = BorderStyle.None;
+            StorageIDNUD.TextAlign = HorizontalAlignment.Right;
             StorageIDNUD.Name = "StorageIDNUD";
             StorageIDNUD.ReadOnly = true;
             StorageIDNUD.Size = new Size(159, 23);
             StorageIDNUD.TabIndex = 36;
-            StorageIDNUD.TextAlign = HorizontalAlignment.Center;
             StorageIDNUD.ValueChanged += StorageIDNUD_ValueChanged;
             // 
             // PSClassNameTB
             // 
             PSClassNameTB.BackColor = Color.FromArgb(56, 56, 56);
             PSClassNameTB.ForeColor = Color.FromArgb(230, 230, 230);
-            PSClassNameTB.Location = new Point(135, 82);
+            PSClassNameTB.Location = new Point(135, 94);
             PSClassNameTB.Margin = new Padding(4, 3, 4, 3);
             PSClassNameTB.BorderStyle = BorderStyle.FixedSingle;
             PSClassNameTB.Name = "PSClassNameTB";
@@ -272,7 +272,7 @@
             // 
             darkLabel275.AutoSize = true;
             darkLabel275.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel275.Location = new Point(15, 85);
+            darkLabel275.Location = new Point(15, 97);
             darkLabel275.Margin = new Padding(4, 0, 4, 0);
             darkLabel275.Name = "darkLabel275";
             darkLabel275.Size = new Size(66, 15);
@@ -283,7 +283,7 @@
             // 
             PSDisplayNameTB.BackColor = Color.FromArgb(56, 56, 56);
             PSDisplayNameTB.ForeColor = Color.FromArgb(230, 230, 230);
-            PSDisplayNameTB.Location = new Point(135, 112);
+            PSDisplayNameTB.Location = new Point(135, 124);
             PSDisplayNameTB.Margin = new Padding(4, 3, 4, 3);
             PSDisplayNameTB.BorderStyle = BorderStyle.FixedSingle;
             PSDisplayNameTB.Name = "PSDisplayNameTB";
@@ -295,7 +295,7 @@
             // 
             darkLabel276.AutoSize = true;
             darkLabel276.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel276.Location = new Point(15, 115);
+            darkLabel276.Location = new Point(15, 127);
             darkLabel276.Margin = new Padding(4, 0, 4, 0);
             darkLabel276.Name = "darkLabel276";
             darkLabel276.Size = new Size(77, 15);
@@ -306,7 +306,7 @@
             // 
             darkLabel277.AutoSize = true;
             darkLabel277.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel277.Location = new Point(15, 145);
+            darkLabel277.Location = new Point(15, 157);
             darkLabel277.Margin = new Padding(4, 0, 4, 0);
             darkLabel277.Name = "darkLabel277";
             darkLabel277.Size = new Size(68, 15);
@@ -321,7 +321,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpasnionPersonalStorageContainerGeneralControl";
-            Size = new Size(631, 439);
+            Size = new Size(631, 451);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
@@ -335,9 +335,9 @@
         private Day2eEditor.DarkGroupBox groupBox1;
         private Label darkLabel274;
         private Day2eEditor.DarkNumericUpDown StorageIDNUD;
-        private TextBox PSClassNameTB;
+        private Day2eEditor.DarkTextBox PSClassNameTB;
         private Label darkLabel275;
-        private TextBox PSDisplayNameTB;
+        private Day2eEditor.DarkTextBox PSDisplayNameTB;
         private Label darkLabel276;
         private Label darkLabel277;
         private Day2eEditor.DarkComboBox QuestIDCB;
@@ -351,7 +351,7 @@
         private PictureBox pictureBox1;
         private Label label2;
         private Day2eEditor.DarkComboBox IconCB;
-        private TextBox FileNameTB;
+        private Day2eEditor.DarkTextBox FileNameTB;
         private Label label1;
     }
 }

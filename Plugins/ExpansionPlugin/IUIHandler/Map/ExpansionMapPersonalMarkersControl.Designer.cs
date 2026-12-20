@@ -47,7 +47,7 @@
             groupBox21.Margin = new Padding(4, 3, 4, 3);
             groupBox21.Name = "groupBox21";
             groupBox21.Padding = new Padding(4, 3, 4, 3);
-            groupBox21.Size = new Size(243, 155);
+            groupBox21.Size = new Size(243, 167);
             groupBox21.TabIndex = 8;
             groupBox21.TabStop = false;
             groupBox21.Text = "Personal Markers";
@@ -139,7 +139,7 @@
             Controls.Add(groupBox21);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionMapPersonalMarkersControl";
-            Size = new Size(243, 155);
+            Size = new Size(243, 167);
             groupBox21.ResumeLayout(false);
             flowLayoutPanel1.ResumeLayout(false);
             flowLayoutPanel1.PerformLayout();

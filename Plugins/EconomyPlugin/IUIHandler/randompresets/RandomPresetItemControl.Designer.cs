@@ -30,7 +30,7 @@
         {
             economyGB = new Day2eEditor.DarkGroupBox();
             darkButton60 = new Button();
-            RandomPresetItemNameTB = new TextBox();
+            RandomPresetItemNameTB = new Day2eEditor.DarkTextBox();
             RandomPresetItemChanceNUD = new Day2eEditor.DarkNumericUpDown();
             label23 = new Label();
             economyGB.SuspendLayout();
@@ -45,7 +45,7 @@
             economyGB.Controls.Add(label23);
             economyGB.Location = new Point(0, 0);
             economyGB.Name = "economyGB";
-            economyGB.Size = new Size(246, 115);
+            economyGB.Size = new Size(246, 127);
             economyGB.TabIndex = 0;
             economyGB.TabStop = false;
             economyGB.Text = "Item";
@@ -53,7 +53,7 @@
             // darkButton60
             // 
             darkButton60.FlatStyle = FlatStyle.Flat;
-            darkButton60.Location = new Point(15, 80);
+            darkButton60.Location = new Point(15, 92);
             darkButton60.Margin = new Padding(4, 3, 4, 3);
             darkButton60.BackColor = Color.FromArgb(56, 56, 56);
             darkButton60.FlatAppearance.BorderSize = 0;
@@ -70,7 +70,7 @@
             // 
             RandomPresetItemNameTB.BackColor = Color.FromArgb(56, 56, 56);
             RandomPresetItemNameTB.ForeColor = Color.FromArgb(230, 230, 230);
-            RandomPresetItemNameTB.Location = new Point(15, 22);
+            RandomPresetItemNameTB.Location = new Point(15, 34);
             RandomPresetItemNameTB.Margin = new Padding(4, 3, 4, 3);
             RandomPresetItemNameTB.BorderStyle = BorderStyle.FixedSingle;
             RandomPresetItemNameTB.Name = "RandomPresetItemNameTB";
@@ -84,21 +84,21 @@
             RandomPresetItemChanceNUD.DecimalPlaces = 2;
             RandomPresetItemChanceNUD.ForeColor = Color.FromArgb(230, 230, 230);
             RandomPresetItemChanceNUD.Increment = new decimal(new int[] { 5, 0, 0, 65536 });
-            RandomPresetItemChanceNUD.Location = new Point(117, 51);
+            RandomPresetItemChanceNUD.Location = new Point(117, 63);
             RandomPresetItemChanceNUD.Margin = new Padding(4, 3, 4, 3);
             RandomPresetItemChanceNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             RandomPresetItemChanceNUD.BorderStyle = BorderStyle.None;
+            RandomPresetItemChanceNUD.TextAlign = HorizontalAlignment.Right;
             RandomPresetItemChanceNUD.Name = "RandomPresetItemChanceNUD";
             RandomPresetItemChanceNUD.Size = new Size(116, 23);
             RandomPresetItemChanceNUD.TabIndex = 63;
-            RandomPresetItemChanceNUD.TextAlign = HorizontalAlignment.Center;
             RandomPresetItemChanceNUD.ValueChanged += RandomPresetItemChanceNUD_ValueChanged;
             // 
             // label23
             // 
             label23.AutoSize = true;
             label23.ForeColor = Color.FromArgb(230, 230, 230);
-            label23.Location = new Point(15, 53);
+            label23.Location = new Point(15, 65);
             label23.Margin = new Padding(4, 0, 4, 0);
             label23.Name = "label23";
             label23.Size = new Size(82, 15);
@@ -113,7 +113,7 @@
             Controls.Add(economyGB);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "RandomPresetItemControl";
-            Size = new Size(252, 125);
+            Size = new Size(252, 137);
             economyGB.ResumeLayout(false);
             economyGB.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)RandomPresetItemChanceNUD).EndInit();
@@ -123,7 +123,7 @@
         #endregion
 
         private Day2eEditor.DarkGroupBox economyGB;
-        private TextBox RandomPresetItemNameTB;
+        private Day2eEditor.DarkTextBox RandomPresetItemNameTB;
         private Day2eEditor.DarkNumericUpDown RandomPresetItemChanceNUD;
         private Label label23;
         private Button darkButton60;

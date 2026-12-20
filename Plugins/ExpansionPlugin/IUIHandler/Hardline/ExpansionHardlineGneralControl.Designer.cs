@@ -52,7 +52,7 @@
             groupBox72.Margin = new Padding(4, 3, 4, 3);
             groupBox72.Name = "groupBox72";
             groupBox72.Padding = new Padding(4, 3, 4, 3);
-            groupBox72.Size = new Size(266, 297);
+            groupBox72.Size = new Size(266, 309);
             groupBox72.TabIndex = 21;
             groupBox72.TabStop = false;
             groupBox72.Text = "General";
@@ -208,7 +208,7 @@
             Controls.Add(groupBox72);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionHardlineGneralControl";
-            Size = new Size(266, 297);
+            Size = new Size(266, 309);
             groupBox72.ResumeLayout(false);
             flowLayoutPanel1.ResumeLayout(false);
             flowLayoutPanel1.PerformLayout();

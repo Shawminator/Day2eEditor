@@ -63,7 +63,7 @@
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
             groupBox1.Padding = new Padding(4, 3, 4, 3);
-            groupBox1.Size = new Size(435, 173);
+            groupBox1.Size = new Size(435, 185);
             groupBox1.TabIndex = 10;
             groupBox1.TabStop = false;
             groupBox1.Text = "Salvage Timing";
@@ -72,7 +72,7 @@
             //
             BaseSecondsL.AutoSize = true;
             BaseSecondsL.ForeColor = Color.FromArgb(230, 230, 230);
-            BaseSecondsL.Location = new Point(11, 25);
+            BaseSecondsL.Location = new Point(11, 37);
             BaseSecondsL.Margin = new Padding(4, 0, 4, 0);
             BaseSecondsL.Name = "BaseSecondsL";
             BaseSecondsL.Size = new Size(84, 15);
@@ -84,22 +84,22 @@
             BaseSecondsNUD.BackColor = Color.FromArgb(56, 56, 56);
             BaseSecondsNUD.DecimalPlaces = 2;
             BaseSecondsNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            BaseSecondsNUD.Location = new Point(190, 22);
+            BaseSecondsNUD.Location = new Point(190, 34);
             BaseSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             BaseSecondsNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             BaseSecondsNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
             BaseSecondsNUD.BorderStyle = BorderStyle.None;
+            BaseSecondsNUD.TextAlign = HorizontalAlignment.Right;
             BaseSecondsNUD.Name = "BaseSecondsNUD";
             BaseSecondsNUD.Size = new Size(230, 23);
             BaseSecondsNUD.TabIndex = 1;
-            BaseSecondsNUD.TextAlign = HorizontalAlignment.Center;
             BaseSecondsNUD.ValueChanged += BaseSecondsNUD_ValueChanged;
             //
             // SecondsPerScrapL
             //
             SecondsPerScrapL.AutoSize = true;
             SecondsPerScrapL.ForeColor = Color.FromArgb(230, 230, 230);
-            SecondsPerScrapL.Location = new Point(11, 54);
+            SecondsPerScrapL.Location = new Point(11, 66);
             SecondsPerScrapL.Margin = new Padding(4, 0, 4, 0);
             SecondsPerScrapL.Name = "SecondsPerScrapL";
             SecondsPerScrapL.Size = new Size(119, 15);
@@ -111,22 +111,22 @@
             SecondsPerScrapNUD.BackColor = Color.FromArgb(56, 56, 56);
             SecondsPerScrapNUD.DecimalPlaces = 3;
             SecondsPerScrapNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            SecondsPerScrapNUD.Location = new Point(190, 51);
+            SecondsPerScrapNUD.Location = new Point(190, 63);
             SecondsPerScrapNUD.Margin = new Padding(4, 3, 4, 3);
             SecondsPerScrapNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             SecondsPerScrapNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
             SecondsPerScrapNUD.BorderStyle = BorderStyle.None;
+            SecondsPerScrapNUD.TextAlign = HorizontalAlignment.Right;
             SecondsPerScrapNUD.Name = "SecondsPerScrapNUD";
             SecondsPerScrapNUD.Size = new Size(230, 23);
             SecondsPerScrapNUD.TabIndex = 3;
-            SecondsPerScrapNUD.TextAlign = HorizontalAlignment.Center;
             SecondsPerScrapNUD.ValueChanged += SecondsPerScrapNUD_ValueChanged;
             //
             // SecondsPerKgL
             //
             SecondsPerKgL.AutoSize = true;
             SecondsPerKgL.ForeColor = Color.FromArgb(230, 230, 230);
-            SecondsPerKgL.Location = new Point(11, 83);
+            SecondsPerKgL.Location = new Point(11, 95);
             SecondsPerKgL.Margin = new Padding(4, 0, 4, 0);
             SecondsPerKgL.Name = "SecondsPerKgL";
             SecondsPerKgL.Size = new Size(98, 15);
@@ -138,22 +138,22 @@
             SecondsPerKgNUD.BackColor = Color.FromArgb(56, 56, 56);
             SecondsPerKgNUD.DecimalPlaces = 2;
             SecondsPerKgNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            SecondsPerKgNUD.Location = new Point(190, 80);
+            SecondsPerKgNUD.Location = new Point(190, 92);
             SecondsPerKgNUD.Margin = new Padding(4, 3, 4, 3);
             SecondsPerKgNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             SecondsPerKgNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
             SecondsPerKgNUD.BorderStyle = BorderStyle.None;
+            SecondsPerKgNUD.TextAlign = HorizontalAlignment.Right;
             SecondsPerKgNUD.Name = "SecondsPerKgNUD";
             SecondsPerKgNUD.Size = new Size(230, 23);
             SecondsPerKgNUD.TabIndex = 5;
-            SecondsPerKgNUD.TextAlign = HorizontalAlignment.Center;
             SecondsPerKgNUD.ValueChanged += SecondsPerKgNUD_ValueChanged;
             //
             // MinSecondsL
             //
             MinSecondsL.AutoSize = true;
             MinSecondsL.ForeColor = Color.FromArgb(230, 230, 230);
-            MinSecondsL.Location = new Point(11, 112);
+            MinSecondsL.Location = new Point(11, 124);
             MinSecondsL.Margin = new Padding(4, 0, 4, 0);
             MinSecondsL.Name = "MinSecondsL";
             MinSecondsL.Size = new Size(77, 15);
@@ -165,22 +165,22 @@
             MinSecondsNUD.BackColor = Color.FromArgb(56, 56, 56);
             MinSecondsNUD.DecimalPlaces = 2;
             MinSecondsNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            MinSecondsNUD.Location = new Point(190, 109);
+            MinSecondsNUD.Location = new Point(190, 121);
             MinSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             MinSecondsNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             MinSecondsNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
             MinSecondsNUD.BorderStyle = BorderStyle.None;
+            MinSecondsNUD.TextAlign = HorizontalAlignment.Right;
             MinSecondsNUD.Name = "MinSecondsNUD";
             MinSecondsNUD.Size = new Size(230, 23);
             MinSecondsNUD.TabIndex = 7;
-            MinSecondsNUD.TextAlign = HorizontalAlignment.Center;
             MinSecondsNUD.ValueChanged += MinSecondsNUD_ValueChanged;
             //
             // MaxSecondsL
             //
             MaxSecondsL.AutoSize = true;
             MaxSecondsL.ForeColor = Color.FromArgb(230, 230, 230);
-            MaxSecondsL.Location = new Point(11, 141);
+            MaxSecondsL.Location = new Point(11, 153);
             MaxSecondsL.Margin = new Padding(4, 0, 4, 0);
             MaxSecondsL.Name = "MaxSecondsL";
             MaxSecondsL.Size = new Size(77, 15);
@@ -192,15 +192,15 @@
             MaxSecondsNUD.BackColor = Color.FromArgb(56, 56, 56);
             MaxSecondsNUD.DecimalPlaces = 2;
             MaxSecondsNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            MaxSecondsNUD.Location = new Point(190, 138);
+            MaxSecondsNUD.Location = new Point(190, 150);
             MaxSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             MaxSecondsNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             MaxSecondsNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
             MaxSecondsNUD.BorderStyle = BorderStyle.None;
+            MaxSecondsNUD.TextAlign = HorizontalAlignment.Right;
             MaxSecondsNUD.Name = "MaxSecondsNUD";
             MaxSecondsNUD.Size = new Size(230, 23);
             MaxSecondsNUD.TabIndex = 9;
-            MaxSecondsNUD.TextAlign = HorizontalAlignment.Center;
             MaxSecondsNUD.ValueChanged += MaxSecondsNUD_ValueChanged;
             //
             // CapareSalvageTimingControl
@@ -211,7 +211,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "CapareSalvageTimingControl";
-            Size = new Size(435, 179);
+            Size = new Size(435, 191);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)BaseSecondsNUD).EndInit();

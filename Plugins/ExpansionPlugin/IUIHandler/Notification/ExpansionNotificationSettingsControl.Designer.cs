@@ -87,7 +87,7 @@
             groupBox27.Margin = new Padding(4, 3, 4, 3);
             groupBox27.Name = "groupBox27";
             groupBox27.Padding = new Padding(4, 3, 4, 3);
-            groupBox27.Size = new Size(832, 362);
+            groupBox27.Size = new Size(832, 374);
             groupBox27.TabIndex = 11;
             groupBox27.TabStop = false;
             groupBox27.Text = "Notifications";
@@ -751,7 +751,7 @@
             Controls.Add(groupBox27);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionNotificationSettingsControl";
-            Size = new Size(832, 362);
+            Size = new Size(832, 374);
             groupBox27.ResumeLayout(false);
             flowLayoutPanel2.ResumeLayout(false);
             flowLayoutPanel2.PerformLayout();

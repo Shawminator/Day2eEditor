@@ -46,7 +46,7 @@
             groupBox1.Controls.Add(label1);
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(311, 87);
+            groupBox1.Size = new Size(311, 99);
             groupBox1.TabIndex = 0;
             groupBox1.TabStop = false;
             groupBox1.Text = "General";
@@ -54,7 +54,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(14, 25);
+            label1.Location = new Point(14, 37);
             label1.Name = "label1";
             label1.Size = new Size(112, 15);
             label1.TabIndex = 0;
@@ -63,7 +63,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(14, 55);
+            label2.Location = new Point(14, 67);
             label2.Name = "label2";
             label2.Size = new Size(119, 15);
             label2.TabIndex = 1;
@@ -74,14 +74,14 @@
             StartDecayLifetimeNUD.BackColor = Color.FromArgb(56, 56, 56);
             StartDecayLifetimeNUD.DecimalPlaces = 1;
             StartDecayLifetimeNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            StartDecayLifetimeNUD.Location = new Point(151, 22);
+            StartDecayLifetimeNUD.Location = new Point(151, 34);
             StartDecayLifetimeNUD.Margin = new Padding(4, 3, 4, 3);
             StartDecayLifetimeNUD.Maximum = new decimal(new int[] { 1410065407, 2, 0, 0 });
             StartDecayLifetimeNUD.BorderStyle = BorderStyle.None;
+            StartDecayLifetimeNUD.TextAlign = HorizontalAlignment.Right;
             StartDecayLifetimeNUD.Name = "StartDecayLifetimeNUD";
             StartDecayLifetimeNUD.Size = new Size(148, 23);
             StartDecayLifetimeNUD.TabIndex = 13;
-            StartDecayLifetimeNUD.TextAlign = HorizontalAlignment.Center;
             StartDecayLifetimeNUD.ValueChanged += StartDecayLifetimeNUD_ValueChanged;
             // 
             // FinishDecayLifetimeNUD
@@ -89,14 +89,14 @@
             FinishDecayLifetimeNUD.BackColor = Color.FromArgb(56, 56, 56);
             FinishDecayLifetimeNUD.DecimalPlaces = 1;
             FinishDecayLifetimeNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            FinishDecayLifetimeNUD.Location = new Point(151, 51);
+            FinishDecayLifetimeNUD.Location = new Point(151, 63);
             FinishDecayLifetimeNUD.Margin = new Padding(4, 3, 4, 3);
             FinishDecayLifetimeNUD.Maximum = new decimal(new int[] { 1410065407, 2, 0, 0 });
             FinishDecayLifetimeNUD.BorderStyle = BorderStyle.None;
+            FinishDecayLifetimeNUD.TextAlign = HorizontalAlignment.Right;
             FinishDecayLifetimeNUD.Name = "FinishDecayLifetimeNUD";
             FinishDecayLifetimeNUD.Size = new Size(148, 23);
             FinishDecayLifetimeNUD.TabIndex = 14;
-            FinishDecayLifetimeNUD.TextAlign = HorizontalAlignment.Center;
             FinishDecayLifetimeNUD.ValueChanged += FinishDecayLifetimeNUD_ValueChanged;
             // 
             // ExpansionMissionEventContaminatedAreaControl
@@ -107,7 +107,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionMissionEventContaminatedAreaControl";
-            Size = new Size(311, 87);
+            Size = new Size(311, 99);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)StartDecayLifetimeNUD).EndInit();

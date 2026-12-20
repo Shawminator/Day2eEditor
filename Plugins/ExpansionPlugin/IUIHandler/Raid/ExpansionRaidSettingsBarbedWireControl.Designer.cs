@@ -57,7 +57,7 @@
             groupBox24.Margin = new Padding(4, 3, 4, 3);
             groupBox24.Name = "groupBox24";
             groupBox24.Padding = new Padding(4, 3, 4, 3);
-            groupBox24.Size = new Size(335, 150);
+            groupBox24.Size = new Size(335, 162);
             groupBox24.TabIndex = 13;
             groupBox24.TabStop = false;
             groupBox24.Text = "Barbed Wire";
@@ -66,7 +66,7 @@
             // 
             darkLabel68.AutoSize = true;
             darkLabel68.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel68.Location = new Point(8, 109);
+            darkLabel68.Location = new Point(8, 121);
             darkLabel68.Margin = new Padding(4, 0, 4, 0);
             darkLabel68.Name = "darkLabel68";
             darkLabel68.Size = new Size(206, 15);
@@ -78,21 +78,21 @@
             BarbedWireRaidToolDamagePercentNUD.BackColor = Color.FromArgb(56, 56, 56);
             BarbedWireRaidToolDamagePercentNUD.DecimalPlaces = 1;
             BarbedWireRaidToolDamagePercentNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            BarbedWireRaidToolDamagePercentNUD.Location = new Point(231, 107);
+            BarbedWireRaidToolDamagePercentNUD.Location = new Point(231, 119);
             BarbedWireRaidToolDamagePercentNUD.Margin = new Padding(4, 3, 4, 3);
             BarbedWireRaidToolDamagePercentNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             BarbedWireRaidToolDamagePercentNUD.BorderStyle = BorderStyle.None;
+            BarbedWireRaidToolDamagePercentNUD.TextAlign = HorizontalAlignment.Right;
             BarbedWireRaidToolDamagePercentNUD.Name = "BarbedWireRaidToolDamagePercentNUD";
             BarbedWireRaidToolDamagePercentNUD.Size = new Size(83, 23);
             BarbedWireRaidToolDamagePercentNUD.TabIndex = 10;
-            BarbedWireRaidToolDamagePercentNUD.TextAlign = HorizontalAlignment.Center;
             BarbedWireRaidToolDamagePercentNUD.ValueChanged += BarbedWireRaidToolDamagePercentNUD_ValueChanged;
             // 
             // darkLabel69
             // 
             darkLabel69.AutoSize = true;
             darkLabel69.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel69.Location = new Point(8, 79);
+            darkLabel69.Location = new Point(8, 91);
             darkLabel69.Margin = new Padding(4, 0, 4, 0);
             darkLabel69.Name = "darkLabel69";
             darkLabel69.Size = new Size(153, 15);
@@ -103,21 +103,21 @@
             // 
             BarbedWireRaidToolCyclesNUD.BackColor = Color.FromArgb(56, 56, 56);
             BarbedWireRaidToolCyclesNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            BarbedWireRaidToolCyclesNUD.Location = new Point(231, 77);
+            BarbedWireRaidToolCyclesNUD.Location = new Point(231, 89);
             BarbedWireRaidToolCyclesNUD.Margin = new Padding(4, 3, 4, 3);
             BarbedWireRaidToolCyclesNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             BarbedWireRaidToolCyclesNUD.BorderStyle = BorderStyle.None;
+            BarbedWireRaidToolCyclesNUD.TextAlign = HorizontalAlignment.Right;
             BarbedWireRaidToolCyclesNUD.Name = "BarbedWireRaidToolCyclesNUD";
             BarbedWireRaidToolCyclesNUD.Size = new Size(83, 23);
             BarbedWireRaidToolCyclesNUD.TabIndex = 8;
-            BarbedWireRaidToolCyclesNUD.TextAlign = HorizontalAlignment.Center;
             BarbedWireRaidToolCyclesNUD.ValueChanged += BarbedWireRaidToolCyclesNUD_ValueChanged;
             // 
             // darkLabel73
             // 
             darkLabel73.AutoSize = true;
             darkLabel73.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel73.Location = new Point(8, 49);
+            darkLabel73.Location = new Point(8, 61);
             darkLabel73.Margin = new Padding(4, 0, 4, 0);
             darkLabel73.Name = "darkLabel73";
             darkLabel73.Size = new Size(198, 15);
@@ -128,21 +128,21 @@
             // 
             BarbedWireRaidToolTimeSecondsNUD.BackColor = Color.FromArgb(56, 56, 56);
             BarbedWireRaidToolTimeSecondsNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            BarbedWireRaidToolTimeSecondsNUD.Location = new Point(231, 47);
+            BarbedWireRaidToolTimeSecondsNUD.Location = new Point(231, 59);
             BarbedWireRaidToolTimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             BarbedWireRaidToolTimeSecondsNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             BarbedWireRaidToolTimeSecondsNUD.BorderStyle = BorderStyle.None;
+            BarbedWireRaidToolTimeSecondsNUD.TextAlign = HorizontalAlignment.Right;
             BarbedWireRaidToolTimeSecondsNUD.Name = "BarbedWireRaidToolTimeSecondsNUD";
             BarbedWireRaidToolTimeSecondsNUD.Size = new Size(83, 23);
             BarbedWireRaidToolTimeSecondsNUD.TabIndex = 6;
-            BarbedWireRaidToolTimeSecondsNUD.TextAlign = HorizontalAlignment.Center;
             BarbedWireRaidToolTimeSecondsNUD.ValueChanged += BarbedWireRaidToolTimeSecondsNUD_ValueChanged;
             // 
             // CanRaidBarbedWireCB
             // 
             CanRaidBarbedWireCB.AutoSize = true;
             CanRaidBarbedWireCB.ForeColor = Color.FromArgb(230, 230, 230);
-            CanRaidBarbedWireCB.Location = new Point(231, 22);
+            CanRaidBarbedWireCB.Location = new Point(231, 34);
             CanRaidBarbedWireCB.Margin = new Padding(4, 3, 4, 3);
             CanRaidBarbedWireCB.Name = "CanRaidBarbedWireCB";
             CanRaidBarbedWireCB.Size = new Size(15, 14);
@@ -154,7 +154,7 @@
             // 
             label1.AutoSize = true;
             label1.ForeColor = Color.FromArgb(230, 230, 230);
-            label1.Location = new Point(8, 22);
+            label1.Location = new Point(8, 34);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
             label1.Size = new Size(121, 15);
@@ -169,7 +169,7 @@
             Controls.Add(groupBox24);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionRaidSettingsBarbedWireControl";
-            Size = new Size(335, 150);
+            Size = new Size(335, 162);
             groupBox24.ResumeLayout(false);
             groupBox24.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)BarbedWireRaidToolDamagePercentNUD).EndInit();

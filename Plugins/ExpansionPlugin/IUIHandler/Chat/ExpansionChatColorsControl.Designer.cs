@@ -98,14 +98,14 @@
             groupBox34.Margin = new Padding(4, 3, 4, 3);
             groupBox34.Name = "groupBox34";
             groupBox34.Padding = new Padding(4, 3, 4, 3);
-            groupBox34.Size = new Size(315, 287);
+            groupBox34.Size = new Size(315, 299);
             groupBox34.TabIndex = 6;
             groupBox34.TabStop = false;
             groupBox34.Text = "Chat";
             // 
             // DefaultMessageColorPB
             // 
-            DefaultMessageColorPB.Location = new Point(157, 260);
+            DefaultMessageColorPB.Location = new Point(157, 272);
             DefaultMessageColorPB.Margin = new Padding(4, 3, 4, 3);
             DefaultMessageColorPB.Name = "DefaultMessageColorPB";
             DefaultMessageColorPB.Size = new Size(141, 15);
@@ -117,7 +117,7 @@
             // 
             darkLabel159.AutoSize = true;
             darkLabel159.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel159.Location = new Point(11, 260);
+            darkLabel159.Location = new Point(11, 272);
             darkLabel159.Margin = new Padding(4, 0, 4, 0);
             darkLabel159.Name = "darkLabel159";
             darkLabel159.Size = new Size(126, 15);
@@ -126,7 +126,7 @@
             // 
             // ImportantMessageColorPB
             // 
-            ImportantMessageColorPB.Location = new Point(157, 238);
+            ImportantMessageColorPB.Location = new Point(157, 250);
             ImportantMessageColorPB.Margin = new Padding(4, 3, 4, 3);
             ImportantMessageColorPB.Name = "ImportantMessageColorPB";
             ImportantMessageColorPB.Size = new Size(141, 15);
@@ -138,7 +138,7 @@
             // 
             darkLabel158.AutoSize = true;
             darkLabel158.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel158.Location = new Point(11, 238);
+            darkLabel158.Location = new Point(11, 250);
             darkLabel158.Margin = new Padding(4, 0, 4, 0);
             darkLabel158.Name = "darkLabel158";
             darkLabel158.Size = new Size(141, 15);
@@ -147,7 +147,7 @@
             // 
             // FriendlyMessageColorPB
             // 
-            FriendlyMessageColorPB.Location = new Point(157, 216);
+            FriendlyMessageColorPB.Location = new Point(157, 228);
             FriendlyMessageColorPB.Margin = new Padding(4, 3, 4, 3);
             FriendlyMessageColorPB.Name = "FriendlyMessageColorPB";
             FriendlyMessageColorPB.Size = new Size(141, 15);
@@ -159,7 +159,7 @@
             // 
             darkLabel23.AutoSize = true;
             darkLabel23.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel23.Location = new Point(11, 216);
+            darkLabel23.Location = new Point(11, 228);
             darkLabel23.Margin = new Padding(4, 0, 4, 0);
             darkLabel23.Name = "darkLabel23";
             darkLabel23.Size = new Size(130, 15);
@@ -168,7 +168,7 @@
             // 
             // ActionMessageColorPB
             // 
-            ActionMessageColorPB.Location = new Point(157, 195);
+            ActionMessageColorPB.Location = new Point(157, 207);
             ActionMessageColorPB.Margin = new Padding(4, 3, 4, 3);
             ActionMessageColorPB.Name = "ActionMessageColorPB";
             ActionMessageColorPB.Size = new Size(141, 15);
@@ -180,7 +180,7 @@
             // 
             darkLabel22.AutoSize = true;
             darkLabel22.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel22.Location = new Point(11, 195);
+            darkLabel22.Location = new Point(11, 207);
             darkLabel22.Margin = new Padding(4, 0, 4, 0);
             darkLabel22.Name = "darkLabel22";
             darkLabel22.Size = new Size(123, 15);
@@ -189,7 +189,7 @@
             // 
             // StatusMessageColorPB
             // 
-            StatusMessageColorPB.Location = new Point(157, 174);
+            StatusMessageColorPB.Location = new Point(157, 186);
             StatusMessageColorPB.Margin = new Padding(4, 3, 4, 3);
             StatusMessageColorPB.Name = "StatusMessageColorPB";
             StatusMessageColorPB.Size = new Size(141, 15);
@@ -201,7 +201,7 @@
             // 
             darkLabel21.AutoSize = true;
             darkLabel21.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel21.Location = new Point(11, 174);
+            darkLabel21.Location = new Point(11, 186);
             darkLabel21.Margin = new Padding(4, 0, 4, 0);
             darkLabel21.Name = "darkLabel21";
             darkLabel21.Size = new Size(120, 15);
@@ -210,7 +210,7 @@
             // 
             // TransmitterChatColorPB
             // 
-            TransmitterChatColorPB.Location = new Point(157, 152);
+            TransmitterChatColorPB.Location = new Point(157, 164);
             TransmitterChatColorPB.Margin = new Padding(4, 3, 4, 3);
             TransmitterChatColorPB.Name = "TransmitterChatColorPB";
             TransmitterChatColorPB.Size = new Size(141, 15);
@@ -222,7 +222,7 @@
             // 
             darkLabel98.AutoSize = true;
             darkLabel98.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel98.Location = new Point(11, 152);
+            darkLabel98.Location = new Point(11, 164);
             darkLabel98.Margin = new Padding(4, 0, 4, 0);
             darkLabel98.Name = "darkLabel98";
             darkLabel98.Size = new Size(126, 15);
@@ -231,7 +231,7 @@
             // 
             // PartyChatColorPB
             // 
-            PartyChatColorPB.Location = new Point(157, 132);
+            PartyChatColorPB.Location = new Point(157, 144);
             PartyChatColorPB.Margin = new Padding(4, 3, 4, 3);
             PartyChatColorPB.Name = "PartyChatColorPB";
             PartyChatColorPB.Size = new Size(141, 15);
@@ -243,7 +243,7 @@
             // 
             darkLabel97.AutoSize = true;
             darkLabel97.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel97.Location = new Point(11, 132);
+            darkLabel97.Location = new Point(11, 144);
             darkLabel97.Margin = new Padding(4, 0, 4, 0);
             darkLabel97.Name = "darkLabel97";
             darkLabel97.Size = new Size(94, 15);
@@ -252,7 +252,7 @@
             // 
             // TransportChatColorPB
             // 
-            TransportChatColorPB.Location = new Point(157, 110);
+            TransportChatColorPB.Location = new Point(157, 122);
             TransportChatColorPB.Margin = new Padding(4, 3, 4, 3);
             TransportChatColorPB.Name = "TransportChatColorPB";
             TransportChatColorPB.Size = new Size(141, 15);
@@ -264,7 +264,7 @@
             // 
             darkLabel96.AutoSize = true;
             darkLabel96.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel96.Location = new Point(11, 110);
+            darkLabel96.Location = new Point(11, 122);
             darkLabel96.Margin = new Padding(4, 0, 4, 0);
             darkLabel96.Name = "darkLabel96";
             darkLabel96.Size = new Size(116, 15);
@@ -273,7 +273,7 @@
             // 
             // DirectChatColorPB
             // 
-            DirectChatColorPB.Location = new Point(157, 88);
+            DirectChatColorPB.Location = new Point(157, 100);
             DirectChatColorPB.Margin = new Padding(4, 3, 4, 3);
             DirectChatColorPB.Name = "DirectChatColorPB";
             DirectChatColorPB.Size = new Size(141, 15);
@@ -285,7 +285,7 @@
             // 
             darkLabel95.AutoSize = true;
             darkLabel95.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel95.Location = new Point(11, 88);
+            darkLabel95.Location = new Point(11, 100);
             darkLabel95.Margin = new Padding(4, 0, 4, 0);
             darkLabel95.Name = "darkLabel95";
             darkLabel95.Size = new Size(98, 15);
@@ -294,7 +294,7 @@
             // 
             // GlobalChatColorPB
             // 
-            GlobalChatColorPB.Location = new Point(157, 66);
+            GlobalChatColorPB.Location = new Point(157, 78);
             GlobalChatColorPB.Margin = new Padding(4, 3, 4, 3);
             GlobalChatColorPB.Name = "GlobalChatColorPB";
             GlobalChatColorPB.Size = new Size(141, 15);
@@ -306,7 +306,7 @@
             // 
             GlobalChatColorL.AutoSize = true;
             GlobalChatColorL.ForeColor = Color.FromArgb(230, 230, 230);
-            GlobalChatColorL.Location = new Point(11, 66);
+            GlobalChatColorL.Location = new Point(11, 78);
             GlobalChatColorL.Margin = new Padding(4, 0, 4, 0);
             GlobalChatColorL.Name = "GlobalChatColorL";
             GlobalChatColorL.Size = new Size(101, 15);
@@ -315,7 +315,7 @@
             // 
             // AdminChatColorPB
             // 
-            AdminChatColorPB.Location = new Point(157, 44);
+            AdminChatColorPB.Location = new Point(157, 56);
             AdminChatColorPB.Margin = new Padding(4, 3, 4, 3);
             AdminChatColorPB.Name = "AdminChatColorPB";
             AdminChatColorPB.Size = new Size(141, 15);
@@ -327,7 +327,7 @@
             // 
             darkLabel93.AutoSize = true;
             darkLabel93.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel93.Location = new Point(11, 44);
+            darkLabel93.Location = new Point(11, 56);
             darkLabel93.Margin = new Padding(4, 0, 4, 0);
             darkLabel93.Name = "darkLabel93";
             darkLabel93.Size = new Size(103, 15);
@@ -336,7 +336,7 @@
             // 
             // SystemChatColorPB
             // 
-            SystemChatColorPB.Location = new Point(157, 22);
+            SystemChatColorPB.Location = new Point(157, 34);
             SystemChatColorPB.Margin = new Padding(4, 3, 4, 3);
             SystemChatColorPB.Name = "SystemChatColorPB";
             SystemChatColorPB.Size = new Size(141, 15);
@@ -348,7 +348,7 @@
             // 
             darkLabel92.AutoSize = true;
             darkLabel92.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel92.Location = new Point(11, 22);
+            darkLabel92.Location = new Point(11, 34);
             darkLabel92.Margin = new Padding(4, 0, 4, 0);
             darkLabel92.Name = "darkLabel92";
             darkLabel92.Size = new Size(105, 15);
@@ -363,7 +363,7 @@
             Controls.Add(groupBox34);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionChatColorsControl";
-            Size = new Size(315, 287);
+            Size = new Size(315, 299);
             groupBox34.ResumeLayout(false);
             groupBox34.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)DefaultMessageColorPB).EndInit();

@@ -42,7 +42,7 @@
             attachmentSlotItemSetsGB.Margin = new Padding(4, 3, 4, 3);
             attachmentSlotItemSetsGB.Name = "attachmentSlotItemSetsGB";
             attachmentSlotItemSetsGB.Padding = new Padding(4, 3, 4, 3);
-            attachmentSlotItemSetsGB.Size = new Size(324, 81);
+            attachmentSlotItemSetsGB.Size = new Size(324, 93);
             attachmentSlotItemSetsGB.TabIndex = 226;
             attachmentSlotItemSetsGB.TabStop = false;
             attachmentSlotItemSetsGB.Text = "Attachment Slot Item Sets";
@@ -52,7 +52,7 @@
             ItemAttachmentSlotNameCB.BackColor = Color.FromArgb(56, 56, 56);
             ItemAttachmentSlotNameCB.ForeColor = Color.FromArgb(230, 230, 230);
             ItemAttachmentSlotNameCB.FormattingEnabled = true;
-            ItemAttachmentSlotNameCB.Location = new Point(7, 42);
+            ItemAttachmentSlotNameCB.Location = new Point(7, 54);
             ItemAttachmentSlotNameCB.Margin = new Padding(4, 3, 4, 3);
             ItemAttachmentSlotNameCB.Name = "ItemAttachmentSlotNameCB";
             ItemAttachmentSlotNameCB.Size = new Size(310, 23);
@@ -63,7 +63,7 @@
             // 
             darkLabel29.AutoSize = true;
             darkLabel29.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel29.Location = new Point(20, 23);
+            darkLabel29.Location = new Point(20, 35);
             darkLabel29.Margin = new Padding(4, 0, 4, 0);
             darkLabel29.Name = "darkLabel29";
             darkLabel29.Size = new Size(59, 15);
@@ -78,7 +78,7 @@
             Controls.Add(attachmentSlotItemSetsGB);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "AttachmentslotitemsetControl";
-            Size = new Size(336, 97);
+            Size = new Size(336, 109);
             attachmentSlotItemSetsGB.ResumeLayout(false);
             attachmentSlotItemSetsGB.PerformLayout();
             ResumeLayout(false);

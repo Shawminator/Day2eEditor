@@ -41,7 +41,7 @@
             globalsGB.Controls.Add(label63);
             globalsGB.Location = new Point(0, 0);
             globalsGB.Name = "globalsGB";
-            globalsGB.Size = new Size(295, 59);
+            globalsGB.Size = new Size(295, 71);
             globalsGB.TabIndex = 131;
             globalsGB.TabStop = false;
             // 
@@ -51,19 +51,19 @@
             variablesvarvalueNUD.DecimalPlaces = 1;
             variablesvarvalueNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             variablesvarvalueNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            variablesvarvalueNUD.Location = new Point(71, 22);
+            variablesvarvalueNUD.Location = new Point(71, 34);
             variablesvarvalueNUD.BorderStyle = BorderStyle.None;
+            variablesvarvalueNUD.TextAlign = HorizontalAlignment.Right;
             variablesvarvalueNUD.Name = "variablesvarvalueNUD";
             variablesvarvalueNUD.Size = new Size(218, 23);
             variablesvarvalueNUD.TabIndex = 72;
-            variablesvarvalueNUD.TextAlign = HorizontalAlignment.Center;
             variablesvarvalueNUD.ValueChanged += variablesvarvalueNUD_ValueChanged;
             // 
             // label63
             // 
             label63.AutoSize = true;
             label63.ForeColor = Color.FromArgb(230, 230, 230);
-            label63.Location = new Point(12, 24);
+            label63.Location = new Point(12, 36);
             label63.Name = "label63";
             label63.Size = new Size(35, 15);
             label63.TabIndex = 71;
@@ -77,7 +77,7 @@
             Controls.Add(globalsGB);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "AILightControl";
-            Size = new Size(302, 66);
+            Size = new Size(302, 78);
             globalsGB.ResumeLayout(false);
             globalsGB.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)variablesvarvalueNUD).EndInit();

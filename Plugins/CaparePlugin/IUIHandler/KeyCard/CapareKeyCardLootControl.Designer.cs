@@ -51,7 +51,7 @@
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
             groupBox1.Padding = new Padding(4, 3, 4, 3);
-            groupBox1.Size = new Size(435, 116);
+            groupBox1.Size = new Size(435, 128);
             groupBox1.TabIndex = 0;
             groupBox1.TabStop = false;
             groupBox1.Text = "Loot";
@@ -60,7 +60,7 @@
             //
             SpawnLootOnInitCBL.AutoSize = true;
             SpawnLootOnInitCBL.ForeColor = Color.FromArgb(230, 230, 230);
-            SpawnLootOnInitCBL.Location = new Point(11, 25);
+            SpawnLootOnInitCBL.Location = new Point(11, 37);
             SpawnLootOnInitCBL.Margin = new Padding(4, 0, 4, 0);
             SpawnLootOnInitCBL.Name = "SpawnLootOnInitCBL";
             SpawnLootOnInitCBL.TabIndex = 0;
@@ -69,7 +69,7 @@
             // SpawnLootOnInitCB
             //
             SpawnLootOnInitCB.AutoSize = true;
-            SpawnLootOnInitCB.Location = new Point(190, 25);
+            SpawnLootOnInitCB.Location = new Point(190, 37);
             SpawnLootOnInitCB.Margin = new Padding(4, 3, 4, 3);
             SpawnLootOnInitCB.Name = "SpawnLootOnInitCB";
             SpawnLootOnInitCB.Size = new Size(15, 14);
@@ -80,7 +80,7 @@
             //
             NumberOfLootPointsNUDL.AutoSize = true;
             NumberOfLootPointsNUDL.ForeColor = Color.FromArgb(230, 230, 230);
-            NumberOfLootPointsNUDL.Location = new Point(11, 57);
+            NumberOfLootPointsNUDL.Location = new Point(11, 69);
             NumberOfLootPointsNUDL.Margin = new Padding(4, 0, 4, 0);
             NumberOfLootPointsNUDL.Name = "NumberOfLootPointsNUDL";
             NumberOfLootPointsNUDL.TabIndex = 2;
@@ -90,21 +90,21 @@
             //
             NumberOfLootPointsNUD.BackColor = Color.FromArgb(56, 56, 56);
             NumberOfLootPointsNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            NumberOfLootPointsNUD.Location = new Point(190, 54);
+            NumberOfLootPointsNUD.Location = new Point(190, 66);
             NumberOfLootPointsNUD.Margin = new Padding(4, 3, 4, 3);
             NumberOfLootPointsNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             NumberOfLootPointsNUD.BorderStyle = BorderStyle.None;
+            NumberOfLootPointsNUD.TextAlign = HorizontalAlignment.Right;
             NumberOfLootPointsNUD.Name = "NumberOfLootPointsNUD";
             NumberOfLootPointsNUD.Size = new Size(230, 23);
             NumberOfLootPointsNUD.TabIndex = 3;
-            NumberOfLootPointsNUD.TextAlign = HorizontalAlignment.Center;
             NumberOfLootPointsNUD.ValueChanged += NumberOfLootPointsNUD_ValueChanged;
             //
             // SpawnSpecificLootCBL
             //
             SpawnSpecificLootCBL.AutoSize = true;
             SpawnSpecificLootCBL.ForeColor = Color.FromArgb(230, 230, 230);
-            SpawnSpecificLootCBL.Location = new Point(11, 83);
+            SpawnSpecificLootCBL.Location = new Point(11, 95);
             SpawnSpecificLootCBL.Margin = new Padding(4, 0, 4, 0);
             SpawnSpecificLootCBL.Name = "SpawnSpecificLootCBL";
             SpawnSpecificLootCBL.TabIndex = 4;
@@ -113,7 +113,7 @@
             // SpawnSpecificLootCB
             //
             SpawnSpecificLootCB.AutoSize = true;
-            SpawnSpecificLootCB.Location = new Point(190, 83);
+            SpawnSpecificLootCB.Location = new Point(190, 95);
             SpawnSpecificLootCB.Margin = new Padding(4, 3, 4, 3);
             SpawnSpecificLootCB.Name = "SpawnSpecificLootCB";
             SpawnSpecificLootCB.Size = new Size(15, 14);
@@ -128,7 +128,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "CapareKeyCardLootControl";
-            Size = new Size(435, 116);
+            Size = new Size(435, 128);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)NumberOfLootPointsNUD).EndInit();

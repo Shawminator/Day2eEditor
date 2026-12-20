@@ -39,14 +39,14 @@
             groupBox1.Controls.Add(m_Color);
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(332, 74);
+            groupBox1.Size = new Size(332, 86);
             groupBox1.TabIndex = 0;
             groupBox1.TabStop = false;
             groupBox1.Text = "Territory Type Colour";
             // 
             // m_Color
             // 
-            m_Color.Location = new Point(7, 22);
+            m_Color.Location = new Point(7, 34);
             m_Color.Margin = new Padding(4, 3, 4, 3);
             m_Color.Name = "m_Color";
             m_Color.Size = new Size(311, 37);
@@ -62,7 +62,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "territorytypeTerritoryColourControl";
-            Size = new Size(342, 86);
+            Size = new Size(342, 98);
             groupBox1.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)m_Color).EndInit();
             ResumeLayout(false);

@@ -42,7 +42,7 @@
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
             groupBox1.Padding = new Padding(4, 3, 4, 3);
-            groupBox1.Size = new Size(435, 58);
+            groupBox1.Size = new Size(435, 70);
             groupBox1.TabIndex = 0;
             groupBox1.TabStop = false;
             groupBox1.Text = "Infected";
@@ -51,7 +51,7 @@
             //
             SpawnInfectedCBL.AutoSize = true;
             SpawnInfectedCBL.ForeColor = Color.FromArgb(230, 230, 230);
-            SpawnInfectedCBL.Location = new Point(11, 25);
+            SpawnInfectedCBL.Location = new Point(11, 37);
             SpawnInfectedCBL.Margin = new Padding(4, 0, 4, 0);
             SpawnInfectedCBL.Name = "SpawnInfectedCBL";
             SpawnInfectedCBL.TabIndex = 0;
@@ -60,7 +60,7 @@
             // SpawnInfectedCB
             //
             SpawnInfectedCB.AutoSize = true;
-            SpawnInfectedCB.Location = new Point(190, 25);
+            SpawnInfectedCB.Location = new Point(190, 37);
             SpawnInfectedCB.Margin = new Padding(4, 3, 4, 3);
             SpawnInfectedCB.Name = "SpawnInfectedCB";
             SpawnInfectedCB.Size = new Size(15, 14);
@@ -75,7 +75,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "CapareKeyCardInfectedControl";
-            Size = new Size(435, 58);
+            Size = new Size(435, 70);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ResumeLayout(false);

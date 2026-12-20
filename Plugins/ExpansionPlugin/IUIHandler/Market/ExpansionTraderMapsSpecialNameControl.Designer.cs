@@ -30,7 +30,7 @@
         {
             groupBox1 = new Day2eEditor.DarkGroupBox();
             darkLabel141 = new Label();
-            FilenameTB = new TextBox();
+            FilenameTB = new Day2eEditor.DarkTextBox();
             groupBox1.SuspendLayout();
             SuspendLayout();
             // 
@@ -40,7 +40,7 @@
             groupBox1.Controls.Add(darkLabel141);
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(556, 55);
+            groupBox1.Size = new Size(556, 67);
             groupBox1.TabIndex = 2;
             groupBox1.TabStop = false;
             groupBox1.Text = "Special";
@@ -49,7 +49,7 @@
             // 
             darkLabel141.AutoSize = true;
             darkLabel141.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel141.Location = new Point(14, 25);
+            darkLabel141.Location = new Point(14, 37);
             darkLabel141.Margin = new Padding(4, 0, 4, 0);
             darkLabel141.Name = "darkLabel141";
             darkLabel141.Size = new Size(39, 15);
@@ -60,7 +60,7 @@
             // 
             FilenameTB.BackColor = Color.FromArgb(56, 56, 56);
             FilenameTB.ForeColor = Color.FromArgb(230, 230, 230);
-            FilenameTB.Location = new Point(113, 22);
+            FilenameTB.Location = new Point(113, 34);
             FilenameTB.Margin = new Padding(4, 3, 4, 3);
             FilenameTB.BorderStyle = BorderStyle.FixedSingle;
             FilenameTB.Name = "FilenameTB";
@@ -76,7 +76,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionTraderMapsSpecialNameControl";
-            Size = new Size(566, 61);
+            Size = new Size(566, 73);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ResumeLayout(false);
@@ -86,6 +86,6 @@
 
         private Day2eEditor.DarkGroupBox groupBox1;
         private Label darkLabel141;
-        private TextBox FilenameTB;
+        private Day2eEditor.DarkTextBox FilenameTB;
     }
 }

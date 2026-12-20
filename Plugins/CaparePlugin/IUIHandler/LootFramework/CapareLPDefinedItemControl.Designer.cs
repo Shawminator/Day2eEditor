@@ -30,9 +30,9 @@
         {
             groupBox1 = new Day2eEditor.DarkGroupBox();
             DefineNameL = new Label();
-            DefineNameTB = new TextBox();
+            DefineNameTB = new Day2eEditor.DarkTextBox();
             ItemL = new Label();
-            ItemTB = new TextBox();
+            ItemTB = new Day2eEditor.DarkTextBox();
             ChangeItemButton = new Button();
             SpawnExactL = new Label();
             SpawnExactCB = new Day2eEditor.DarkCheckBox();
@@ -53,7 +53,7 @@
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
             groupBox1.Padding = new Padding(4, 3, 4, 3);
-            groupBox1.Size = new Size(435, 115);
+            groupBox1.Size = new Size(435, 127);
             groupBox1.TabIndex = 6;
             groupBox1.TabStop = false;
             groupBox1.Text = "Defined Item";
@@ -62,7 +62,7 @@
             //
             DefineNameL.AutoSize = true;
             DefineNameL.ForeColor = Color.FromArgb(230, 230, 230);
-            DefineNameL.Location = new Point(11, 25);
+            DefineNameL.Location = new Point(11, 37);
             DefineNameL.Margin = new Padding(4, 0, 4, 0);
             DefineNameL.Name = "DefineNameL";
             DefineNameL.Size = new Size(77, 15);
@@ -73,7 +73,7 @@
             //
             DefineNameTB.BackColor = Color.FromArgb(56, 56, 56);
             DefineNameTB.ForeColor = Color.FromArgb(230, 230, 230);
-            DefineNameTB.Location = new Point(190, 22);
+            DefineNameTB.Location = new Point(190, 34);
             DefineNameTB.Margin = new Padding(4, 3, 4, 3);
             DefineNameTB.BorderStyle = BorderStyle.FixedSingle;
             DefineNameTB.Name = "DefineNameTB";
@@ -85,7 +85,7 @@
             //
             ItemL.AutoSize = true;
             ItemL.ForeColor = Color.FromArgb(230, 230, 230);
-            ItemL.Location = new Point(11, 54);
+            ItemL.Location = new Point(11, 66);
             ItemL.Margin = new Padding(4, 0, 4, 0);
             ItemL.Name = "ItemL";
             ItemL.Size = new Size(30, 15);
@@ -96,7 +96,7 @@
             //
             ItemTB.BackColor = Color.FromArgb(56, 56, 56);
             ItemTB.ForeColor = Color.FromArgb(230, 230, 230);
-            ItemTB.Location = new Point(190, 51);
+            ItemTB.Location = new Point(190, 63);
             ItemTB.Margin = new Padding(4, 3, 4, 3);
             ItemTB.BorderStyle = BorderStyle.FixedSingle;
             ItemTB.Name = "ItemTB";
@@ -107,7 +107,7 @@
             // ChangeItemButton
             //
             ChangeItemButton.FlatStyle = FlatStyle.Flat;
-            ChangeItemButton.Location = new Point(364, 50);
+            ChangeItemButton.Location = new Point(364, 62);
             ChangeItemButton.Margin = new Padding(4, 3, 4, 3);
             ChangeItemButton.BackColor = Color.FromArgb(56, 56, 56);
             ChangeItemButton.FlatAppearance.BorderSize = 0;
@@ -124,7 +124,7 @@
             //
             SpawnExactL.AutoSize = true;
             SpawnExactL.ForeColor = Color.FromArgb(230, 230, 230);
-            SpawnExactL.Location = new Point(11, 83);
+            SpawnExactL.Location = new Point(11, 95);
             SpawnExactL.Margin = new Padding(4, 0, 4, 0);
             SpawnExactL.Name = "SpawnExactL";
             SpawnExactL.Size = new Size(77, 15);
@@ -134,7 +134,7 @@
             // SpawnExactCB
             //
             SpawnExactCB.AutoSize = true;
-            SpawnExactCB.Location = new Point(190, 83);
+            SpawnExactCB.Location = new Point(190, 95);
             SpawnExactCB.Margin = new Padding(4, 3, 4, 3);
             SpawnExactCB.Name = "SpawnExactCB";
             SpawnExactCB.Size = new Size(15, 14);
@@ -149,7 +149,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "CapareLPDefinedItemControl";
-            Size = new Size(435, 121);
+            Size = new Size(435, 133);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
 
@@ -160,9 +160,9 @@
 
         private Day2eEditor.DarkGroupBox groupBox1;
         private Label DefineNameL;
-        private TextBox DefineNameTB;
+        private Day2eEditor.DarkTextBox DefineNameTB;
         private Label ItemL;
-        private TextBox ItemTB;
+        private Day2eEditor.DarkTextBox ItemTB;
         private Button ChangeItemButton;
         private Label SpawnExactL;
         private Day2eEditor.DarkCheckBox SpawnExactCB;

@@ -35,7 +35,7 @@ namespace CaparePlugin
             panel1 = new Panel();
             NextButton = new Button();
             FindButton = new Button();
-            txtSearch = new TextBox();
+            txtSearch = new Day2eEditor.DarkTextBox();
             OpenFolderButton = new Button();
             SaveButton = new Button();
             splitContainer1 = new SplitContainer();
@@ -176,6 +176,7 @@ namespace CaparePlugin
             // splitContainer1.Panel2
             //
             splitContainer1.Panel2.Controls.Add(_mapControl);
+            splitContainer1.Panel2.AutoScroll = true;
             splitContainer1.Panel2.BackColor = Color.FromArgb(32, 32, 32);
             splitContainer1.Size = new Size(1192, 657);
             splitContainer1.SplitterDistance = 394;
@@ -244,7 +245,7 @@ namespace CaparePlugin
         private Panel panel1;
         private Button NextButton;
         private Button FindButton;
-        private TextBox txtSearch;
+        private Day2eEditor.DarkTextBox txtSearch;
         private Panel searchBox;
         private Label searchIcon;
         private ToolTip toolTip1;

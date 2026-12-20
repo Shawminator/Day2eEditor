@@ -39,7 +39,7 @@
             groupBox1.Controls.Add(dataGridView1);
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(446, 594);
+            groupBox1.Size = new Size(446, 606);
             groupBox1.TabIndex = 0;
             groupBox1.TabStop = false;
             groupBox1.Text = "Zone Stock";
@@ -51,7 +51,7 @@
             dataGridView1.AllowUserToResizeColumns = false;
             dataGridView1.AllowUserToResizeRows = false;
             dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridView1.Location = new Point(13, 22);
+            dataGridView1.Location = new Point(13, 34);
             dataGridView1.Name = "dataGridView1";
             dataGridView1.Size = new Size(421, 563);
             dataGridView1.TabIndex = 0;
@@ -65,7 +65,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionMarketTraderZoneStockControl";
-            Size = new Size(446, 594);
+            Size = new Size(446, 606);
             groupBox1.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
             ResumeLayout(false);

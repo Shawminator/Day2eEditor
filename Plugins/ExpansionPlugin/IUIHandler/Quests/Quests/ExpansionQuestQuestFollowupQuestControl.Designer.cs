@@ -40,7 +40,7 @@
             groupBox1.Controls.Add(darkLabel38);
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(625, 56);
+            groupBox1.Size = new Size(625, 68);
             groupBox1.TabIndex = 3;
             groupBox1.TabStop = false;
             groupBox1.Text = "Quests";
@@ -50,7 +50,7 @@
             QuestsCB.BackColor = Color.FromArgb(56, 56, 56);
             QuestsCB.ForeColor = Color.FromArgb(230, 230, 230);
             QuestsCB.FormattingEnabled = true;
-            QuestsCB.Location = new Point(95, 22);
+            QuestsCB.Location = new Point(95, 34);
             QuestsCB.Margin = new Padding(4, 3, 4, 3);
             QuestsCB.Name = "QuestsCB";
             QuestsCB.Size = new Size(523, 23);
@@ -61,7 +61,7 @@
             // 
             darkLabel38.AutoSize = true;
             darkLabel38.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel38.Location = new Point(15, 25);
+            darkLabel38.Location = new Point(15, 37);
             darkLabel38.Margin = new Padding(4, 0, 4, 0);
             darkLabel38.Name = "darkLabel38";
             darkLabel38.Size = new Size(43, 15);
@@ -76,7 +76,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionQuestQuestFollowupQuestControl";
-            Size = new Size(625, 56);
+            Size = new Size(625, 68);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ResumeLayout(false);

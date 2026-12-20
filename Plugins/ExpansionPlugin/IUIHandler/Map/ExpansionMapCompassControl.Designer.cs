@@ -55,7 +55,7 @@
             groupBox18.Margin = new Padding(4, 3, 4, 3);
             groupBox18.Name = "groupBox18";
             groupBox18.Padding = new Padding(4, 3, 4, 3);
-            groupBox18.Size = new Size(273, 145);
+            groupBox18.Size = new Size(273, 157);
             groupBox18.TabIndex = 11;
             groupBox18.TabStop = false;
             groupBox18.Text = "Compass";
@@ -181,7 +181,7 @@
             Controls.Add(groupBox18);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionMapCompassControl";
-            Size = new Size(273, 145);
+            Size = new Size(273, 157);
             groupBox18.ResumeLayout(false);
             flowLayoutPanel1.ResumeLayout(false);
             flowLayoutPanel1.PerformLayout();

@@ -35,7 +35,7 @@
             panel1 = new Panel();
             button3 = new Button();
             button2 = new Button();
-            txtSearch = new TextBox();
+            txtSearch = new Day2eEditor.DarkTextBox();
             OpenFolderButton = new Button();
             SaveButton = new Button();
             splitContainer1 = new SplitContainer();
@@ -491,6 +491,7 @@
             // 
             splitContainer1.Panel2.Controls.Add(_mapOverlayPanel);
             splitContainer1.Panel2.Controls.Add(_mapControl);
+            splitContainer1.Panel2.AutoScroll = true;
             splitContainer1.Panel2.BackColor = Color.FromArgb(32, 32, 32);
             splitContainer1.Size = new Size(1192, 657);
             splitContainer1.SplitterDistance = 394;
@@ -3070,7 +3071,7 @@
         private Button OpenFolderButton;
         private Button button3;
         private Button button2;
-        private TextBox txtSearch;
+        private Day2eEditor.DarkTextBox txtSearch;
         private Panel searchBox;
         private Label searchIcon;
         private ToolTip toolTip1;

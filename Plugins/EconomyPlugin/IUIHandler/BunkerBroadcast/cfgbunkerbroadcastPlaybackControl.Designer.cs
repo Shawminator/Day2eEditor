@@ -73,7 +73,7 @@
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
             groupBox1.Padding = new Padding(4, 3, 4, 3);
-            groupBox1.Size = new Size(414, 241);
+            groupBox1.Size = new Size(414, 253);
             groupBox1.TabIndex = 0;
             groupBox1.TabStop = false;
             groupBox1.Text = "Playback Settings (seconds)";
@@ -82,7 +82,7 @@
             // 
             label1.AutoSize = true;
             label1.ForeColor = Color.FromArgb(230, 230, 230);
-            label1.Location = new Point(14, 25);
+            label1.Location = new Point(14, 37);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
             label1.TabIndex = 1;
@@ -94,22 +94,22 @@
             dotDurationNUD.DecimalPlaces = 2;
             dotDurationNUD.ForeColor = Color.FromArgb(230, 230, 230);
             dotDurationNUD.Increment = new decimal(new int[] { 1, 0, 0, 65536 });
-            dotDurationNUD.Location = new Point(271, 23);
+            dotDurationNUD.Location = new Point(271, 35);
             dotDurationNUD.Margin = new Padding(4, 3, 4, 3);
             dotDurationNUD.Maximum = new decimal(new int[] { 5, 0, 0, 0 });
             dotDurationNUD.Minimum = new decimal(new int[] { 1, 0, 0, 65536 });
             dotDurationNUD.BorderStyle = BorderStyle.None;
+            dotDurationNUD.TextAlign = HorizontalAlignment.Right;
             dotDurationNUD.Name = "dotDurationNUD";
             dotDurationNUD.Size = new Size(113, 23);
             dotDurationNUD.TabIndex = 2;
-            dotDurationNUD.TextAlign = HorizontalAlignment.Center;
             dotDurationNUD.ValueChanged += dotDurationNUD_ValueChanged;
             // 
             // label2
             // 
             label2.AutoSize = true;
             label2.ForeColor = Color.FromArgb(230, 230, 230);
-            label2.Location = new Point(14, 55);
+            label2.Location = new Point(14, 67);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
             label2.TabIndex = 3;
@@ -121,22 +121,22 @@
             dashDurationNUD.DecimalPlaces = 2;
             dashDurationNUD.ForeColor = Color.FromArgb(230, 230, 230);
             dashDurationNUD.Increment = new decimal(new int[] { 1, 0, 0, 65536 });
-            dashDurationNUD.Location = new Point(271, 53);
+            dashDurationNUD.Location = new Point(271, 65);
             dashDurationNUD.Margin = new Padding(4, 3, 4, 3);
             dashDurationNUD.Maximum = new decimal(new int[] { 5, 0, 0, 0 });
             dashDurationNUD.Minimum = new decimal(new int[] { 1, 0, 0, 65536 });
             dashDurationNUD.BorderStyle = BorderStyle.None;
+            dashDurationNUD.TextAlign = HorizontalAlignment.Right;
             dashDurationNUD.Name = "dashDurationNUD";
             dashDurationNUD.Size = new Size(113, 23);
             dashDurationNUD.TabIndex = 4;
-            dashDurationNUD.TextAlign = HorizontalAlignment.Center;
             dashDurationNUD.ValueChanged += dashDurationNUD_ValueChanged;
             // 
             // label3
             // 
             label3.AutoSize = true;
             label3.ForeColor = Color.FromArgb(230, 230, 230);
-            label3.Location = new Point(14, 85);
+            label3.Location = new Point(14, 97);
             label3.Margin = new Padding(4, 0, 4, 0);
             label3.Name = "label3";
             label3.TabIndex = 5;
@@ -148,22 +148,22 @@
             symbolGapDurationNUD.DecimalPlaces = 2;
             symbolGapDurationNUD.ForeColor = Color.FromArgb(230, 230, 230);
             symbolGapDurationNUD.Increment = new decimal(new int[] { 1, 0, 0, 65536 });
-            symbolGapDurationNUD.Location = new Point(271, 83);
+            symbolGapDurationNUD.Location = new Point(271, 95);
             symbolGapDurationNUD.Margin = new Padding(4, 3, 4, 3);
             symbolGapDurationNUD.Maximum = new decimal(new int[] { 5, 0, 0, 0 });
             symbolGapDurationNUD.Minimum = new decimal(new int[] { 1, 0, 0, 65536 });
             symbolGapDurationNUD.BorderStyle = BorderStyle.None;
+            symbolGapDurationNUD.TextAlign = HorizontalAlignment.Right;
             symbolGapDurationNUD.Name = "symbolGapDurationNUD";
             symbolGapDurationNUD.Size = new Size(113, 23);
             symbolGapDurationNUD.TabIndex = 6;
-            symbolGapDurationNUD.TextAlign = HorizontalAlignment.Center;
             symbolGapDurationNUD.ValueChanged += symbolGapDurationNUD_ValueChanged;
             // 
             // label4
             // 
             label4.AutoSize = true;
             label4.ForeColor = Color.FromArgb(230, 230, 230);
-            label4.Location = new Point(14, 115);
+            label4.Location = new Point(14, 127);
             label4.Margin = new Padding(4, 0, 4, 0);
             label4.Name = "label4";
             label4.TabIndex = 7;
@@ -175,22 +175,22 @@
             wordGapDurationNUD.DecimalPlaces = 2;
             wordGapDurationNUD.ForeColor = Color.FromArgb(230, 230, 230);
             wordGapDurationNUD.Increment = new decimal(new int[] { 1, 0, 0, 65536 });
-            wordGapDurationNUD.Location = new Point(271, 113);
+            wordGapDurationNUD.Location = new Point(271, 125);
             wordGapDurationNUD.Margin = new Padding(4, 3, 4, 3);
             wordGapDurationNUD.Maximum = new decimal(new int[] { 5, 0, 0, 0 });
             wordGapDurationNUD.Minimum = new decimal(new int[] { 1, 0, 0, 65536 });
             wordGapDurationNUD.BorderStyle = BorderStyle.None;
+            wordGapDurationNUD.TextAlign = HorizontalAlignment.Right;
             wordGapDurationNUD.Name = "wordGapDurationNUD";
             wordGapDurationNUD.Size = new Size(113, 23);
             wordGapDurationNUD.TabIndex = 8;
-            wordGapDurationNUD.TextAlign = HorizontalAlignment.Center;
             wordGapDurationNUD.ValueChanged += wordGapDurationNUD_ValueChanged;
             // 
             // label5
             // 
             label5.AutoSize = true;
             label5.ForeColor = Color.FromArgb(230, 230, 230);
-            label5.Location = new Point(14, 145);
+            label5.Location = new Point(14, 157);
             label5.Margin = new Padding(4, 0, 4, 0);
             label5.Name = "label5";
             label5.TabIndex = 9;
@@ -202,22 +202,22 @@
             pauseBetweenBunkersNUD.DecimalPlaces = 2;
             pauseBetweenBunkersNUD.ForeColor = Color.FromArgb(230, 230, 230);
             pauseBetweenBunkersNUD.Increment = new decimal(new int[] { 1, 0, 0, 65536 });
-            pauseBetweenBunkersNUD.Location = new Point(271, 143);
+            pauseBetweenBunkersNUD.Location = new Point(271, 155);
             pauseBetweenBunkersNUD.Margin = new Padding(4, 3, 4, 3);
             pauseBetweenBunkersNUD.Maximum = new decimal(new int[] { 10, 0, 0, 0 });
             pauseBetweenBunkersNUD.Minimum = new decimal(new int[] { 5, 0, 0, 65536 });
             pauseBetweenBunkersNUD.BorderStyle = BorderStyle.None;
+            pauseBetweenBunkersNUD.TextAlign = HorizontalAlignment.Right;
             pauseBetweenBunkersNUD.Name = "pauseBetweenBunkersNUD";
             pauseBetweenBunkersNUD.Size = new Size(113, 23);
             pauseBetweenBunkersNUD.TabIndex = 10;
-            pauseBetweenBunkersNUD.TextAlign = HorizontalAlignment.Center;
             pauseBetweenBunkersNUD.ValueChanged += pauseBetweenBunkersNUD_ValueChanged;
             // 
             // label6
             // 
             label6.AutoSize = true;
             label6.ForeColor = Color.FromArgb(230, 230, 230);
-            label6.Location = new Point(14, 175);
+            label6.Location = new Point(14, 187);
             label6.Margin = new Padding(4, 0, 4, 0);
             label6.Name = "label6";
             label6.TabIndex = 11;
@@ -227,21 +227,21 @@
             // 
             messageRepetitionsNUD.BackColor = Color.FromArgb(56, 56, 56);
             messageRepetitionsNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            messageRepetitionsNUD.Location = new Point(271, 173);
+            messageRepetitionsNUD.Location = new Point(271, 185);
             messageRepetitionsNUD.Margin = new Padding(4, 3, 4, 3);
             messageRepetitionsNUD.Maximum = new decimal(new int[] { 5, 0, 0, 0 });
             messageRepetitionsNUD.BorderStyle = BorderStyle.None;
+            messageRepetitionsNUD.TextAlign = HorizontalAlignment.Right;
             messageRepetitionsNUD.Name = "messageRepetitionsNUD";
             messageRepetitionsNUD.Size = new Size(113, 23);
             messageRepetitionsNUD.TabIndex = 12;
-            messageRepetitionsNUD.TextAlign = HorizontalAlignment.Center;
             messageRepetitionsNUD.ValueChanged += messageRepetitionsNUD_ValueChanged;
             // 
             // label7
             // 
             label7.AutoSize = true;
             label7.ForeColor = Color.FromArgb(230, 230, 230);
-            label7.Location = new Point(14, 205);
+            label7.Location = new Point(14, 217);
             label7.Margin = new Padding(4, 0, 4, 0);
             label7.Name = "label7";
             label7.TabIndex = 13;
@@ -251,14 +251,14 @@
             // 
             bunkerRepetitionsNUD.BackColor = Color.FromArgb(56, 56, 56);
             bunkerRepetitionsNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            bunkerRepetitionsNUD.Location = new Point(271, 203);
+            bunkerRepetitionsNUD.Location = new Point(271, 215);
             bunkerRepetitionsNUD.Margin = new Padding(4, 3, 4, 3);
             bunkerRepetitionsNUD.Maximum = new decimal(new int[] { 3, 0, 0, 0 });
             bunkerRepetitionsNUD.BorderStyle = BorderStyle.None;
+            bunkerRepetitionsNUD.TextAlign = HorizontalAlignment.Right;
             bunkerRepetitionsNUD.Name = "bunkerRepetitionsNUD";
             bunkerRepetitionsNUD.Size = new Size(113, 23);
             bunkerRepetitionsNUD.TabIndex = 14;
-            bunkerRepetitionsNUD.TextAlign = HorizontalAlignment.Center;
             bunkerRepetitionsNUD.ValueChanged += bunkerRepetitionsNUD_ValueChanged;
             // 
             // cfgbunkerbroadcastPlaybackControl
@@ -269,7 +269,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "cfgbunkerbroadcastPlaybackControl";
-            Size = new Size(414, 241);
+            Size = new Size(414, 253);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)dotDurationNUD).EndInit();

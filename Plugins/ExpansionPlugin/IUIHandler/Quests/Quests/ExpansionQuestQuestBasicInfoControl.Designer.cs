@@ -29,7 +29,7 @@
         private void InitializeComponent()
         {
             QuestObjectivesBaseInfoGB = new Day2eEditor.DarkGroupBox();
-            QuestFilenameTB = new TextBox();
+            QuestFilenameTB = new Day2eEditor.DarkTextBox();
             darkLabel44 = new Label();
             QuestConfigVersionNUD = new Day2eEditor.DarkNumericUpDown();
             QuestsIDNUD = new Day2eEditor.DarkNumericUpDown();
@@ -60,7 +60,7 @@
             QuestObjectivesBaseInfoGB.Margin = new Padding(4, 3, 4, 3);
             QuestObjectivesBaseInfoGB.Name = "QuestObjectivesBaseInfoGB";
             QuestObjectivesBaseInfoGB.Padding = new Padding(4, 3, 4, 3);
-            QuestObjectivesBaseInfoGB.Size = new Size(418, 172);
+            QuestObjectivesBaseInfoGB.Size = new Size(418, 184);
             QuestObjectivesBaseInfoGB.TabIndex = 218;
             QuestObjectivesBaseInfoGB.TabStop = false;
             QuestObjectivesBaseInfoGB.Text = "Base Info";
@@ -69,7 +69,7 @@
             // 
             QuestFilenameTB.BackColor = Color.FromArgb(56, 56, 56);
             QuestFilenameTB.ForeColor = Color.FromArgb(230, 230, 230);
-            QuestFilenameTB.Location = new Point(114, 22);
+            QuestFilenameTB.Location = new Point(114, 34);
             QuestFilenameTB.Margin = new Padding(4, 3, 4, 3);
             QuestFilenameTB.BorderStyle = BorderStyle.FixedSingle;
             QuestFilenameTB.Name = "QuestFilenameTB";
@@ -81,7 +81,7 @@
             // 
             darkLabel44.AutoSize = true;
             darkLabel44.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel44.Location = new Point(15, 25);
+            darkLabel44.Location = new Point(15, 37);
             darkLabel44.Margin = new Padding(4, 0, 4, 0);
             darkLabel44.Name = "darkLabel44";
             darkLabel44.Size = new Size(60, 15);
@@ -92,36 +92,36 @@
             // 
             QuestConfigVersionNUD.BackColor = Color.FromArgb(56, 56, 56);
             QuestConfigVersionNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            QuestConfigVersionNUD.Location = new Point(114, 53);
+            QuestConfigVersionNUD.Location = new Point(114, 65);
             QuestConfigVersionNUD.Margin = new Padding(4, 3, 4, 3);
             QuestConfigVersionNUD.Maximum = new decimal(new int[] { 1000000000, 0, 0, 0 });
             QuestConfigVersionNUD.BorderStyle = BorderStyle.None;
+            QuestConfigVersionNUD.TextAlign = HorizontalAlignment.Right;
             QuestConfigVersionNUD.Name = "QuestConfigVersionNUD";
             QuestConfigVersionNUD.ReadOnly = true;
             QuestConfigVersionNUD.Size = new Size(140, 23);
             QuestConfigVersionNUD.TabIndex = 106;
-            QuestConfigVersionNUD.TextAlign = HorizontalAlignment.Center;
             QuestConfigVersionNUD.ValueChanged += QuestConfigVersionNUD_ValueChanged;
             // 
             // QuestsIDNUD
             // 
             QuestsIDNUD.BackColor = Color.FromArgb(56, 56, 56);
             QuestsIDNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            QuestsIDNUD.Location = new Point(114, 83);
+            QuestsIDNUD.Location = new Point(114, 95);
             QuestsIDNUD.Margin = new Padding(4, 3, 4, 3);
             QuestsIDNUD.Maximum = new decimal(new int[] { 1000000000, 0, 0, 0 });
             QuestsIDNUD.BorderStyle = BorderStyle.None;
+            QuestsIDNUD.TextAlign = HorizontalAlignment.Right;
             QuestsIDNUD.Name = "QuestsIDNUD";
             QuestsIDNUD.Size = new Size(140, 23);
             QuestsIDNUD.TabIndex = 107;
-            QuestsIDNUD.TextAlign = HorizontalAlignment.Center;
             QuestsIDNUD.ValueChanged += QuestsIDNUD_ValueChanged;
             // 
             // darkLabel45
             // 
             darkLabel45.AutoSize = true;
             darkLabel45.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel45.Location = new Point(15, 55);
+            darkLabel45.Location = new Point(15, 67);
             darkLabel45.Margin = new Padding(4, 0, 4, 0);
             darkLabel45.Name = "darkLabel45";
             darkLabel45.Size = new Size(84, 15);
@@ -133,7 +133,7 @@
             QuestTypeCB.BackColor = Color.FromArgb(56, 56, 56);
             QuestTypeCB.ForeColor = Color.FromArgb(230, 230, 230);
             QuestTypeCB.FormattingEnabled = true;
-            QuestTypeCB.Location = new Point(114, 112);
+            QuestTypeCB.Location = new Point(114, 124);
             QuestTypeCB.Margin = new Padding(4, 3, 4, 3);
             QuestTypeCB.Name = "QuestTypeCB";
             QuestTypeCB.Size = new Size(289, 23);
@@ -144,7 +144,7 @@
             // 
             darkLabel46.AutoSize = true;
             darkLabel46.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel46.Location = new Point(15, 85);
+            darkLabel46.Location = new Point(15, 97);
             darkLabel46.Margin = new Padding(4, 0, 4, 0);
             darkLabel46.Name = "darkLabel46";
             darkLabel46.Size = new Size(18, 15);
@@ -155,7 +155,7 @@
             // 
             QuestActiveCB.AutoSize = true;
             QuestActiveCB.ForeColor = Color.FromArgb(230, 230, 230);
-            QuestActiveCB.Location = new Point(114, 146);
+            QuestActiveCB.Location = new Point(114, 158);
             QuestActiveCB.Margin = new Padding(4, 3, 4, 3);
             QuestActiveCB.Name = "QuestActiveCB";
             QuestActiveCB.Size = new Size(15, 14);
@@ -166,7 +166,7 @@
             // 
             darkLabel47.AutoSize = true;
             darkLabel47.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel47.Location = new Point(15, 115);
+            darkLabel47.Location = new Point(15, 127);
             darkLabel47.Margin = new Padding(4, 0, 4, 0);
             darkLabel47.Name = "darkLabel47";
             darkLabel47.Size = new Size(66, 15);
@@ -177,7 +177,7 @@
             // 
             label2.AutoSize = true;
             label2.ForeColor = Color.FromArgb(230, 230, 230);
-            label2.Location = new Point(15, 145);
+            label2.Location = new Point(15, 157);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
             label2.Size = new Size(40, 15);
@@ -192,7 +192,7 @@
             Controls.Add(QuestObjectivesBaseInfoGB);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionQuestQuestBasicInfoControl";
-            Size = new Size(418, 172);
+            Size = new Size(418, 184);
             QuestObjectivesBaseInfoGB.ResumeLayout(false);
             QuestObjectivesBaseInfoGB.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)QuestConfigVersionNUD).EndInit();
@@ -206,7 +206,7 @@
         private Label label2;
         private Day2eEditor.DarkCheckBox QuestActiveCB;
         private Label darkLabel44;
-        private TextBox QuestFilenameTB;
+        private Day2eEditor.DarkTextBox QuestFilenameTB;
         private Day2eEditor.DarkNumericUpDown QuestConfigVersionNUD;
         private Label darkLabel45;
         private Label darkLabel46;

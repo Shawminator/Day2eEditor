@@ -30,11 +30,11 @@
         {
             groupBox33 = new Day2eEditor.DarkGroupBox();
             darkLabel22 = new Label();
-            TriggerTypeTB = new TextBox();
+            TriggerTypeTB = new Day2eEditor.DarkTextBox();
             darkLabel23 = new Label();
-            TypeTB = new TextBox();
+            TypeTB = new Day2eEditor.DarkTextBox();
             darkLabel33 = new Label();
-            AreaNameTB = new TextBox();
+            AreaNameTB = new Day2eEditor.DarkTextBox();
             groupBox33.SuspendLayout();
             SuspendLayout();
             // 
@@ -50,7 +50,7 @@
             groupBox33.Margin = new Padding(4, 3, 4, 3);
             groupBox33.Name = "groupBox33";
             groupBox33.Padding = new Padding(4, 3, 4, 3);
-            groupBox33.Size = new Size(770, 114);
+            groupBox33.Size = new Size(770, 126);
             groupBox33.TabIndex = 130;
             groupBox33.TabStop = false;
             groupBox33.Text = "Area Info";
@@ -59,7 +59,7 @@
             // 
             darkLabel22.AutoSize = true;
             darkLabel22.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel22.Location = new Point(17, 85);
+            darkLabel22.Location = new Point(17, 97);
             darkLabel22.Margin = new Padding(4, 0, 4, 0);
             darkLabel22.Name = "darkLabel22";
             darkLabel22.Size = new Size(72, 15);
@@ -70,7 +70,7 @@
             // 
             TriggerTypeTB.BackColor = Color.FromArgb(56, 56, 56);
             TriggerTypeTB.ForeColor = Color.FromArgb(230, 230, 230);
-            TriggerTypeTB.Location = new Point(114, 82);
+            TriggerTypeTB.Location = new Point(114, 94);
             TriggerTypeTB.Margin = new Padding(4, 3, 4, 3);
             TriggerTypeTB.BorderStyle = BorderStyle.FixedSingle;
             TriggerTypeTB.Name = "TriggerTypeTB";
@@ -82,7 +82,7 @@
             // 
             darkLabel23.AutoSize = true;
             darkLabel23.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel23.Location = new Point(17, 55);
+            darkLabel23.Location = new Point(17, 67);
             darkLabel23.Margin = new Padding(4, 0, 4, 0);
             darkLabel23.Name = "darkLabel23";
             darkLabel23.Size = new Size(59, 15);
@@ -93,7 +93,7 @@
             // 
             TypeTB.BackColor = Color.FromArgb(56, 56, 56);
             TypeTB.ForeColor = Color.FromArgb(230, 230, 230);
-            TypeTB.Location = new Point(114, 52);
+            TypeTB.Location = new Point(114, 64);
             TypeTB.Margin = new Padding(4, 3, 4, 3);
             TypeTB.BorderStyle = BorderStyle.FixedSingle;
             TypeTB.Name = "TypeTB";
@@ -105,7 +105,7 @@
             // 
             darkLabel33.AutoSize = true;
             darkLabel33.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel33.Location = new Point(17, 25);
+            darkLabel33.Location = new Point(17, 37);
             darkLabel33.Margin = new Padding(4, 0, 4, 0);
             darkLabel33.Name = "darkLabel33";
             darkLabel33.Size = new Size(66, 15);
@@ -116,7 +116,7 @@
             // 
             AreaNameTB.BackColor = Color.FromArgb(56, 56, 56);
             AreaNameTB.ForeColor = Color.FromArgb(230, 230, 230);
-            AreaNameTB.Location = new Point(114, 22);
+            AreaNameTB.Location = new Point(114, 34);
             AreaNameTB.Margin = new Padding(4, 3, 4, 3);
             AreaNameTB.BorderStyle = BorderStyle.FixedSingle;
             AreaNameTB.Name = "AreaNameTB";
@@ -132,7 +132,7 @@
             Controls.Add(groupBox33);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "cfgeffectAreaMainControl";
-            Size = new Size(770, 114);
+            Size = new Size(770, 126);
             groupBox33.ResumeLayout(false);
             groupBox33.PerformLayout();
             ResumeLayout(false);
@@ -142,10 +142,10 @@
 
         private Day2eEditor.DarkGroupBox groupBox33;
         private Label darkLabel22;
-        private TextBox TriggerTypeTB;
+        private Day2eEditor.DarkTextBox TriggerTypeTB;
         private Label darkLabel23;
-        private TextBox TypeTB;
+        private Day2eEditor.DarkTextBox TypeTB;
         private Label darkLabel33;
-        private TextBox AreaNameTB;
+        private Day2eEditor.DarkTextBox AreaNameTB;
     }
 }

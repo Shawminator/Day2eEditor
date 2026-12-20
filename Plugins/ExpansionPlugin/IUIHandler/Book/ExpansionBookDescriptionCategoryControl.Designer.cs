@@ -32,10 +32,10 @@
             darkButton19 = new Button();
             darkButton20 = new Button();
             listBox12 = new ListBox();
-            textBox8 = new TextBox();
+            textBox8 = new Day2eEditor.DarkTextBox();
             darkLabel37 = new Label();
             darkLabel38 = new Label();
-            textBox10 = new TextBox();
+            textBox10 = new Day2eEditor.DarkTextBox();
             groupBox13.SuspendLayout();
             SuspendLayout();
             // 
@@ -52,7 +52,7 @@
             groupBox13.Margin = new Padding(4, 3, 4, 3);
             groupBox13.Name = "groupBox13";
             groupBox13.Padding = new Padding(4, 3, 4, 3);
-            groupBox13.Size = new Size(567, 449);
+            groupBox13.Size = new Size(567, 461);
             groupBox13.TabIndex = 4;
             groupBox13.TabStop = false;
             groupBox13.Text = "Book Descriptions";
@@ -60,7 +60,7 @@
             // darkButton19
             // 
             darkButton19.FlatStyle = FlatStyle.Flat;
-            darkButton19.Location = new Point(96, 187);
+            darkButton19.Location = new Point(96, 199);
             darkButton19.Margin = new Padding(4, 3, 4, 3);
             darkButton19.BackColor = Color.FromArgb(56, 56, 56);
             darkButton19.FlatAppearance.BorderSize = 0;
@@ -76,7 +76,7 @@
             // darkButton20
             // 
             darkButton20.FlatStyle = FlatStyle.Flat;
-            darkButton20.Location = new Point(8, 187);
+            darkButton20.Location = new Point(8, 199);
             darkButton20.Margin = new Padding(4, 3, 4, 3);
             darkButton20.BackColor = Color.FromArgb(76, 194, 255);
             darkButton20.FlatAppearance.BorderSize = 0;
@@ -95,7 +95,7 @@
             listBox12.DrawMode = DrawMode.OwnerDrawFixed;
             listBox12.ForeColor = Color.FromArgb(230, 230, 230);
             listBox12.FormattingEnabled = true;
-            listBox12.Location = new Point(8, 65);
+            listBox12.Location = new Point(8, 77);
             listBox12.Margin = new Padding(4, 3, 4, 3);
             listBox12.BorderStyle = BorderStyle.None;
             listBox12.Name = "listBox12";
@@ -108,7 +108,7 @@
             // 
             textBox8.BackColor = Color.FromArgb(56, 56, 56);
             textBox8.ForeColor = Color.FromArgb(230, 230, 230);
-            textBox8.Location = new Point(8, 251);
+            textBox8.Location = new Point(8, 263);
             textBox8.Margin = new Padding(4, 3, 4, 3);
             textBox8.Multiline = true;
             textBox8.BorderStyle = BorderStyle.FixedSingle;
@@ -121,7 +121,7 @@
             // 
             darkLabel37.AutoSize = true;
             darkLabel37.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel37.Location = new Point(8, 233);
+            darkLabel37.Location = new Point(8, 245);
             darkLabel37.Margin = new Padding(4, 0, 4, 0);
             darkLabel37.Name = "darkLabel37";
             darkLabel37.Size = new Size(91, 15);
@@ -132,7 +132,7 @@
             // 
             darkLabel38.AutoSize = true;
             darkLabel38.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel38.Location = new Point(8, 17);
+            darkLabel38.Location = new Point(8, 29);
             darkLabel38.Margin = new Padding(4, 0, 4, 0);
             darkLabel38.Name = "darkLabel38";
             darkLabel38.Size = new Size(90, 15);
@@ -143,7 +143,7 @@
             // 
             textBox10.BackColor = Color.FromArgb(56, 56, 56);
             textBox10.ForeColor = Color.FromArgb(230, 230, 230);
-            textBox10.Location = new Point(8, 35);
+            textBox10.Location = new Point(8, 47);
             textBox10.Margin = new Padding(4, 3, 4, 3);
             textBox10.BorderStyle = BorderStyle.FixedSingle;
             textBox10.Name = "textBox10";
@@ -159,7 +159,7 @@
             Controls.Add(groupBox13);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionBookDescriptionCategoryControl";
-            Size = new Size(567, 449);
+            Size = new Size(567, 461);
             groupBox13.ResumeLayout(false);
             groupBox13.PerformLayout();
             ResumeLayout(false);
@@ -171,9 +171,9 @@
         private Button darkButton19;
         private Button darkButton20;
         private ListBox listBox12;
-        private TextBox textBox8;
+        private Day2eEditor.DarkTextBox textBox8;
         private Label darkLabel37;
         private Label darkLabel38;
-        private TextBox textBox10;
+        private Day2eEditor.DarkTextBox textBox10;
     }
 }

@@ -57,7 +57,7 @@
             groupBox22.Margin = new Padding(4, 3, 4, 3);
             groupBox22.Name = "groupBox22";
             groupBox22.Padding = new Padding(4, 3, 4, 3);
-            groupBox22.Size = new Size(335, 150);
+            groupBox22.Size = new Size(335, 162);
             groupBox22.TabIndex = 12;
             groupBox22.TabStop = false;
             groupBox22.Text = "Explosives";
@@ -66,7 +66,7 @@
             // 
             darkLabel59.AutoSize = true;
             darkLabel59.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel59.Location = new Point(12, 115);
+            darkLabel59.Location = new Point(12, 127);
             darkLabel59.Margin = new Padding(4, 0, 4, 0);
             darkLabel59.Name = "darkLabel59";
             darkLabel59.Size = new Size(157, 15);
@@ -78,21 +78,21 @@
             ProjectileDamageMultiplierNUD.BackColor = Color.FromArgb(56, 56, 56);
             ProjectileDamageMultiplierNUD.DecimalPlaces = 1;
             ProjectileDamageMultiplierNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            ProjectileDamageMultiplierNUD.Location = new Point(178, 113);
+            ProjectileDamageMultiplierNUD.Location = new Point(178, 125);
             ProjectileDamageMultiplierNUD.Margin = new Padding(4, 3, 4, 3);
             ProjectileDamageMultiplierNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             ProjectileDamageMultiplierNUD.BorderStyle = BorderStyle.None;
+            ProjectileDamageMultiplierNUD.TextAlign = HorizontalAlignment.Right;
             ProjectileDamageMultiplierNUD.Name = "ProjectileDamageMultiplierNUD";
             ProjectileDamageMultiplierNUD.Size = new Size(135, 23);
             ProjectileDamageMultiplierNUD.TabIndex = 10;
-            ProjectileDamageMultiplierNUD.TextAlign = HorizontalAlignment.Center;
             ProjectileDamageMultiplierNUD.ValueChanged += ProjectileDamageMultiplierNUD_ValueChanged;
             // 
             // darkLabel58
             // 
             darkLabel58.AutoSize = true;
             darkLabel58.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel58.Location = new Point(12, 85);
+            darkLabel58.Location = new Point(12, 97);
             darkLabel58.Margin = new Padding(4, 0, 4, 0);
             darkLabel58.Name = "darkLabel58";
             darkLabel58.Size = new Size(159, 15);
@@ -104,21 +104,21 @@
             ExplosionDamageMultiplierNUD.BackColor = Color.FromArgb(56, 56, 56);
             ExplosionDamageMultiplierNUD.DecimalPlaces = 1;
             ExplosionDamageMultiplierNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            ExplosionDamageMultiplierNUD.Location = new Point(178, 83);
+            ExplosionDamageMultiplierNUD.Location = new Point(178, 95);
             ExplosionDamageMultiplierNUD.Margin = new Padding(4, 3, 4, 3);
             ExplosionDamageMultiplierNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             ExplosionDamageMultiplierNUD.BorderStyle = BorderStyle.None;
+            ExplosionDamageMultiplierNUD.TextAlign = HorizontalAlignment.Right;
             ExplosionDamageMultiplierNUD.Name = "ExplosionDamageMultiplierNUD";
             ExplosionDamageMultiplierNUD.Size = new Size(135, 23);
             ExplosionDamageMultiplierNUD.TabIndex = 8;
-            ExplosionDamageMultiplierNUD.TextAlign = HorizontalAlignment.Center;
             ExplosionDamageMultiplierNUD.ValueChanged += ExplosionDamageMultiplierNUD_ValueChanged;
             // 
             // darkLabel57
             // 
             darkLabel57.AutoSize = true;
             darkLabel57.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel57.Location = new Point(12, 55);
+            darkLabel57.Location = new Point(12, 67);
             darkLabel57.Margin = new Padding(4, 0, 4, 0);
             darkLabel57.Name = "darkLabel57";
             darkLabel57.Size = new Size(87, 15);
@@ -130,21 +130,21 @@
             ExplosionTimeNUD.BackColor = Color.FromArgb(56, 56, 56);
             ExplosionTimeNUD.DecimalPlaces = 1;
             ExplosionTimeNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            ExplosionTimeNUD.Location = new Point(178, 53);
+            ExplosionTimeNUD.Location = new Point(178, 65);
             ExplosionTimeNUD.Margin = new Padding(4, 3, 4, 3);
             ExplosionTimeNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             ExplosionTimeNUD.BorderStyle = BorderStyle.None;
+            ExplosionTimeNUD.TextAlign = HorizontalAlignment.Right;
             ExplosionTimeNUD.Name = "ExplosionTimeNUD";
             ExplosionTimeNUD.Size = new Size(135, 23);
             ExplosionTimeNUD.TabIndex = 6;
-            ExplosionTimeNUD.TextAlign = HorizontalAlignment.Center;
             ExplosionTimeNUD.ValueChanged += ExplosionTimeNUD_ValueChanged;
             // 
             // EnableExplosiveWhitelistCB
             // 
             EnableExplosiveWhitelistCB.AutoSize = true;
             EnableExplosiveWhitelistCB.ForeColor = Color.FromArgb(230, 230, 230);
-            EnableExplosiveWhitelistCB.Location = new Point(178, 28);
+            EnableExplosiveWhitelistCB.Location = new Point(178, 40);
             EnableExplosiveWhitelistCB.Margin = new Padding(4, 3, 4, 3);
             EnableExplosiveWhitelistCB.Name = "EnableExplosiveWhitelistCB";
             EnableExplosiveWhitelistCB.Size = new Size(15, 14);
@@ -156,7 +156,7 @@
             // 
             label1.AutoSize = true;
             label1.ForeColor = Color.FromArgb(230, 230, 230);
-            label1.Location = new Point(12, 28);
+            label1.Location = new Point(12, 40);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
             label1.Size = new Size(146, 15);
@@ -171,7 +171,7 @@
             Controls.Add(groupBox22);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionRaidSettingsExplosionsControl";
-            Size = new Size(335, 150);
+            Size = new Size(335, 162);
             groupBox22.ResumeLayout(false);
             groupBox22.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)ProjectileDamageMultiplierNUD).EndInit();

@@ -139,7 +139,7 @@
             groupBox41.Margin = new Padding(4, 3, 4, 3);
             groupBox41.Name = "groupBox41";
             groupBox41.Padding = new Padding(4, 3, 4, 3);
-            groupBox41.Size = new Size(626, 734);
+            groupBox41.Size = new Size(626, 746);
             groupBox41.TabIndex = 9;
             groupBox41.TabStop = false;
             groupBox41.Text = "General";
@@ -149,22 +149,22 @@
             PilotlessAutoHoverEngineStopDelaySecondsNUD.BackColor = Color.FromArgb(56, 56, 56);
             PilotlessAutoHoverEngineStopDelaySecondsNUD.DecimalPlaces = 1;
             PilotlessAutoHoverEngineStopDelaySecondsNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            PilotlessAutoHoverEngineStopDelaySecondsNUD.Location = new Point(285, 502);
+            PilotlessAutoHoverEngineStopDelaySecondsNUD.Location = new Point(285, 514);
             PilotlessAutoHoverEngineStopDelaySecondsNUD.Margin = new Padding(4, 3, 4, 3);
             PilotlessAutoHoverEngineStopDelaySecondsNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             PilotlessAutoHoverEngineStopDelaySecondsNUD.BorderStyle = BorderStyle.None;
+            PilotlessAutoHoverEngineStopDelaySecondsNUD.TextAlign = HorizontalAlignment.Right;
             PilotlessAutoHoverEngineStopDelaySecondsNUD.Name = "PilotlessAutoHoverEngineStopDelaySecondsNUD";
             PilotlessAutoHoverEngineStopDelaySecondsNUD.Size = new Size(148, 23);
             PilotlessAutoHoverEngineStopDelaySecondsNUD.TabIndex = 41;
             PilotlessAutoHoverEngineStopDelaySecondsNUD.Tag = "VehicleSpeedDamageMultiplier";
-            PilotlessAutoHoverEngineStopDelaySecondsNUD.TextAlign = HorizontalAlignment.Center;
             PilotlessAutoHoverEngineStopDelaySecondsNUD.ValueChanged += PilotlessAutoHoverEngineStopDelaySecondsNUD_ValueChanged;
             // 
             // label12
             // 
             label12.AutoSize = true;
             label12.ForeColor = Color.FromArgb(230, 230, 230);
-            label12.Location = new Point(14, 505);
+            label12.Location = new Point(14, 517);
             label12.Margin = new Padding(4, 0, 4, 0);
             label12.Name = "label12";
             label12.Size = new Size(262, 15);
@@ -176,22 +176,22 @@
             RoughLandingVerticalSpeedThresholdNUD.BackColor = Color.FromArgb(56, 56, 56);
             RoughLandingVerticalSpeedThresholdNUD.DecimalPlaces = 1;
             RoughLandingVerticalSpeedThresholdNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            RoughLandingVerticalSpeedThresholdNUD.Location = new Point(285, 533);
+            RoughLandingVerticalSpeedThresholdNUD.Location = new Point(285, 545);
             RoughLandingVerticalSpeedThresholdNUD.Margin = new Padding(4, 3, 4, 3);
             RoughLandingVerticalSpeedThresholdNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             RoughLandingVerticalSpeedThresholdNUD.BorderStyle = BorderStyle.None;
+            RoughLandingVerticalSpeedThresholdNUD.TextAlign = HorizontalAlignment.Right;
             RoughLandingVerticalSpeedThresholdNUD.Name = "RoughLandingVerticalSpeedThresholdNUD";
             RoughLandingVerticalSpeedThresholdNUD.Size = new Size(148, 23);
             RoughLandingVerticalSpeedThresholdNUD.TabIndex = 39;
             RoughLandingVerticalSpeedThresholdNUD.Tag = "VehicleSpeedDamageMultiplier";
-            RoughLandingVerticalSpeedThresholdNUD.TextAlign = HorizontalAlignment.Center;
             RoughLandingVerticalSpeedThresholdNUD.ValueChanged += RoughLandingVerticalSpeedThresholdNUD_ValueChanged;
             // 
             // label11
             // 
             label11.AutoSize = true;
             label11.ForeColor = Color.FromArgb(230, 230, 230);
-            label11.Location = new Point(14, 535);
+            label11.Location = new Point(14, 547);
             label11.Margin = new Padding(4, 0, 4, 0);
             label11.Name = "label11";
             label11.Size = new Size(223, 15);
@@ -202,7 +202,7 @@
             // 
             label10.AutoSize = true;
             label10.ForeColor = Color.FromArgb(230, 230, 230);
-            label10.Location = new Point(14, 595);
+            label10.Location = new Point(14, 607);
             label10.Margin = new Padding(4, 0, 4, 0);
             label10.Name = "label10";
             label10.Size = new Size(46, 15);
@@ -213,7 +213,7 @@
             // 
             label9.AutoSize = true;
             label9.ForeColor = Color.FromArgb(230, 230, 230);
-            label9.Location = new Point(14, 625);
+            label9.Location = new Point(14, 637);
             label9.Margin = new Padding(4, 0, 4, 0);
             label9.Name = "label9";
             label9.Size = new Size(119, 15);
@@ -224,7 +224,7 @@
             // 
             label8.AutoSize = true;
             label8.ForeColor = Color.FromArgb(230, 230, 230);
-            label8.Location = new Point(14, 385);
+            label8.Location = new Point(14, 397);
             label8.Margin = new Padding(4, 0, 4, 0);
             label8.Name = "label8";
             label8.Size = new Size(246, 15);
@@ -235,7 +235,7 @@
             // 
             label7.AutoSize = true;
             label7.ForeColor = Color.FromArgb(230, 230, 230);
-            label7.Location = new Point(14, 445);
+            label7.Location = new Point(14, 457);
             label7.Margin = new Padding(4, 0, 4, 0);
             label7.Name = "label7";
             label7.Size = new Size(204, 15);
@@ -246,7 +246,7 @@
             // 
             label6.AutoSize = true;
             label6.ForeColor = Color.FromArgb(230, 230, 230);
-            label6.Location = new Point(14, 415);
+            label6.Location = new Point(14, 427);
             label6.Margin = new Padding(4, 0, 4, 0);
             label6.Name = "label6";
             label6.Size = new Size(152, 15);
@@ -257,7 +257,7 @@
             // 
             label5.AutoSize = true;
             label5.ForeColor = Color.FromArgb(230, 230, 230);
-            label5.Location = new Point(14, 295);
+            label5.Location = new Point(14, 307);
             label5.Margin = new Padding(4, 0, 4, 0);
             label5.Name = "label5";
             label5.Size = new Size(169, 15);
@@ -268,7 +268,7 @@
             // 
             label4.AutoSize = true;
             label4.ForeColor = Color.FromArgb(230, 230, 230);
-            label4.Location = new Point(14, 175);
+            label4.Location = new Point(14, 187);
             label4.Margin = new Padding(4, 0, 4, 0);
             label4.Name = "label4";
             label4.Size = new Size(132, 15);
@@ -279,7 +279,7 @@
             // 
             label3.AutoSize = true;
             label3.ForeColor = Color.FromArgb(230, 230, 230);
-            label3.Location = new Point(14, 55);
+            label3.Location = new Point(14, 67);
             label3.Margin = new Padding(4, 0, 4, 0);
             label3.Name = "label3";
             label3.Size = new Size(152, 15);
@@ -290,7 +290,7 @@
             // 
             label2.AutoSize = true;
             label2.ForeColor = Color.FromArgb(230, 230, 230);
-            label2.Location = new Point(14, 115);
+            label2.Location = new Point(14, 127);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
             label2.Size = new Size(142, 15);
@@ -301,7 +301,7 @@
             // 
             label1.AutoSize = true;
             label1.ForeColor = Color.FromArgb(230, 230, 230);
-            label1.Location = new Point(14, 145);
+            label1.Location = new Point(14, 157);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
             label1.Size = new Size(158, 15);
@@ -313,22 +313,22 @@
             FuelConsumptionPercentNUD.BackColor = Color.FromArgb(56, 56, 56);
             FuelConsumptionPercentNUD.DecimalPlaces = 1;
             FuelConsumptionPercentNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            FuelConsumptionPercentNUD.Location = new Point(285, 653);
+            FuelConsumptionPercentNUD.Location = new Point(285, 665);
             FuelConsumptionPercentNUD.Margin = new Padding(4, 3, 4, 3);
             FuelConsumptionPercentNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             FuelConsumptionPercentNUD.BorderStyle = BorderStyle.None;
+            FuelConsumptionPercentNUD.TextAlign = HorizontalAlignment.Right;
             FuelConsumptionPercentNUD.Name = "FuelConsumptionPercentNUD";
             FuelConsumptionPercentNUD.Size = new Size(148, 23);
             FuelConsumptionPercentNUD.TabIndex = 27;
             FuelConsumptionPercentNUD.Tag = "VehicleSpeedDamageMultiplier";
-            FuelConsumptionPercentNUD.TextAlign = HorizontalAlignment.Center;
             FuelConsumptionPercentNUD.ValueChanged += FuelConsumptionPercentNUD_ValueChanged;
             // 
             // darkLabel297
             // 
             darkLabel297.AutoSize = true;
             darkLabel297.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel297.Location = new Point(14, 655);
+            darkLabel297.Location = new Point(14, 667);
             darkLabel297.Margin = new Padding(4, 0, 4, 0);
             darkLabel297.Name = "darkLabel297";
             darkLabel297.Size = new Size(148, 15);
@@ -339,7 +339,7 @@
             //
             ComputeAccurateVehicleMassCB.AutoSize = true;
             ComputeAccurateVehicleMassCB.ForeColor = Color.FromArgb(230, 230, 230);
-            ComputeAccurateVehicleMassCB.Location = new Point(285, 686);
+            ComputeAccurateVehicleMassCB.Location = new Point(285, 698);
             ComputeAccurateVehicleMassCB.Margin = new Padding(4, 3, 4, 3);
             ComputeAccurateVehicleMassCB.Name = "ComputeAccurateVehicleMassCB";
             ComputeAccurateVehicleMassCB.Size = new Size(15, 14);
@@ -351,7 +351,7 @@
             //
             labelComputeAccurateVehicleMass.AutoSize = true;
             labelComputeAccurateVehicleMass.ForeColor = Color.FromArgb(230, 230, 230);
-            labelComputeAccurateVehicleMass.Location = new Point(14, 685);
+            labelComputeAccurateVehicleMass.Location = new Point(14, 697);
             labelComputeAccurateVehicleMass.Margin = new Padding(4, 0, 4, 0);
             labelComputeAccurateVehicleMass.Name = "labelComputeAccurateVehicleMass";
             labelComputeAccurateVehicleMass.Size = new Size(175, 15);
@@ -362,7 +362,7 @@
             // 
             ShowVehicleOwnersCB.AutoSize = true;
             ShowVehicleOwnersCB.ForeColor = Color.FromArgb(230, 230, 230);
-            ShowVehicleOwnersCB.Location = new Point(285, 626);
+            ShowVehicleOwnersCB.Location = new Point(285, 638);
             ShowVehicleOwnersCB.Margin = new Padding(4, 3, 4, 3);
             ShowVehicleOwnersCB.Name = "ShowVehicleOwnersCB";
             ShowVehicleOwnersCB.Size = new Size(15, 14);
@@ -374,7 +374,7 @@
             // 
             CollisionDamageIfEngineOffCB.AutoSize = true;
             CollisionDamageIfEngineOffCB.ForeColor = Color.FromArgb(230, 230, 230);
-            CollisionDamageIfEngineOffCB.Location = new Point(285, 294);
+            CollisionDamageIfEngineOffCB.Location = new Point(285, 306);
             CollisionDamageIfEngineOffCB.Margin = new Padding(4, 3, 4, 3);
             CollisionDamageIfEngineOffCB.Name = "CollisionDamageIfEngineOffCB";
             CollisionDamageIfEngineOffCB.Size = new Size(15, 14);
@@ -387,22 +387,22 @@
             CollisionDamageMinSpeedKmhNUD.BackColor = Color.FromArgb(56, 56, 56);
             CollisionDamageMinSpeedKmhNUD.DecimalPlaces = 1;
             CollisionDamageMinSpeedKmhNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            CollisionDamageMinSpeedKmhNUD.Location = new Point(285, 323);
+            CollisionDamageMinSpeedKmhNUD.Location = new Point(285, 335);
             CollisionDamageMinSpeedKmhNUD.Margin = new Padding(4, 3, 4, 3);
             CollisionDamageMinSpeedKmhNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             CollisionDamageMinSpeedKmhNUD.BorderStyle = BorderStyle.None;
+            CollisionDamageMinSpeedKmhNUD.TextAlign = HorizontalAlignment.Right;
             CollisionDamageMinSpeedKmhNUD.Name = "CollisionDamageMinSpeedKmhNUD";
             CollisionDamageMinSpeedKmhNUD.Size = new Size(148, 23);
             CollisionDamageMinSpeedKmhNUD.TabIndex = 14;
             CollisionDamageMinSpeedKmhNUD.Tag = "VehicleSpeedDamageMultiplier";
-            CollisionDamageMinSpeedKmhNUD.TextAlign = HorizontalAlignment.Center;
             CollisionDamageMinSpeedKmhNUD.ValueChanged += CollisionDamageMinSpeedKmhNUD_ValueChanged;
             // 
             // darkLabel253
             // 
             darkLabel253.AutoSize = true;
             darkLabel253.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel253.Location = new Point(14, 325);
+            darkLabel253.Location = new Point(14, 337);
             darkLabel253.Margin = new Padding(4, 0, 4, 0);
             darkLabel253.Name = "darkLabel253";
             darkLabel253.Size = new Size(187, 15);
@@ -414,22 +414,22 @@
             DamagedEngineStartupChancePercentNUD.BackColor = Color.FromArgb(56, 56, 56);
             DamagedEngineStartupChancePercentNUD.DecimalPlaces = 1;
             DamagedEngineStartupChancePercentNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            DamagedEngineStartupChancePercentNUD.Location = new Point(285, 563);
+            DamagedEngineStartupChancePercentNUD.Location = new Point(285, 575);
             DamagedEngineStartupChancePercentNUD.Margin = new Padding(4, 3, 4, 3);
             DamagedEngineStartupChancePercentNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             DamagedEngineStartupChancePercentNUD.BorderStyle = BorderStyle.None;
+            DamagedEngineStartupChancePercentNUD.TextAlign = HorizontalAlignment.Right;
             DamagedEngineStartupChancePercentNUD.Name = "DamagedEngineStartupChancePercentNUD";
             DamagedEngineStartupChancePercentNUD.Size = new Size(148, 23);
             DamagedEngineStartupChancePercentNUD.TabIndex = 23;
             DamagedEngineStartupChancePercentNUD.Tag = "VehicleSpeedDamageMultiplier";
-            DamagedEngineStartupChancePercentNUD.TextAlign = HorizontalAlignment.Center;
             DamagedEngineStartupChancePercentNUD.ValueChanged += DamagedEngineStartupChancePercentNUD_ValueChanged;
             // 
             // darkLabel223
             // 
             darkLabel223.AutoSize = true;
             darkLabel223.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel223.Location = new Point(14, 565);
+            darkLabel223.Location = new Point(14, 577);
             darkLabel223.Margin = new Padding(4, 0, 4, 0);
             darkLabel223.Name = "darkLabel223";
             darkLabel223.Size = new Size(224, 15);
@@ -441,22 +441,22 @@
             VehicleRoadKillDamageMultiplierNUD.BackColor = Color.FromArgb(56, 56, 56);
             VehicleRoadKillDamageMultiplierNUD.DecimalPlaces = 1;
             VehicleRoadKillDamageMultiplierNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            VehicleRoadKillDamageMultiplierNUD.Location = new Point(285, 263);
+            VehicleRoadKillDamageMultiplierNUD.Location = new Point(285, 275);
             VehicleRoadKillDamageMultiplierNUD.Margin = new Padding(4, 3, 4, 3);
             VehicleRoadKillDamageMultiplierNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             VehicleRoadKillDamageMultiplierNUD.BorderStyle = BorderStyle.None;
+            VehicleRoadKillDamageMultiplierNUD.TextAlign = HorizontalAlignment.Right;
             VehicleRoadKillDamageMultiplierNUD.Name = "VehicleRoadKillDamageMultiplierNUD";
             VehicleRoadKillDamageMultiplierNUD.Size = new Size(148, 23);
             VehicleRoadKillDamageMultiplierNUD.TabIndex = 11;
             VehicleRoadKillDamageMultiplierNUD.Tag = "VehicleSpeedDamageMultiplier";
-            VehicleRoadKillDamageMultiplierNUD.TextAlign = HorizontalAlignment.Center;
             VehicleRoadKillDamageMultiplierNUD.ValueChanged += VehicleRoadKillDamageMultiplierNUD_ValueChanged;
             // 
             // darkLabel222
             // 
             darkLabel222.AutoSize = true;
             darkLabel222.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel222.Location = new Point(14, 265);
+            darkLabel222.Location = new Point(14, 277);
             darkLabel222.Margin = new Padding(4, 0, 4, 0);
             darkLabel222.Name = "darkLabel222";
             darkLabel222.Size = new Size(191, 15);
@@ -468,22 +468,22 @@
             DesyncInvulnerabilityTimeoutSecondsNUD.BackColor = Color.FromArgb(56, 56, 56);
             DesyncInvulnerabilityTimeoutSecondsNUD.DecimalPlaces = 1;
             DesyncInvulnerabilityTimeoutSecondsNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            DesyncInvulnerabilityTimeoutSecondsNUD.Location = new Point(285, 473);
+            DesyncInvulnerabilityTimeoutSecondsNUD.Location = new Point(285, 485);
             DesyncInvulnerabilityTimeoutSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             DesyncInvulnerabilityTimeoutSecondsNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             DesyncInvulnerabilityTimeoutSecondsNUD.BorderStyle = BorderStyle.None;
+            DesyncInvulnerabilityTimeoutSecondsNUD.TextAlign = HorizontalAlignment.Right;
             DesyncInvulnerabilityTimeoutSecondsNUD.Name = "DesyncInvulnerabilityTimeoutSecondsNUD";
             DesyncInvulnerabilityTimeoutSecondsNUD.Size = new Size(148, 23);
             DesyncInvulnerabilityTimeoutSecondsNUD.TabIndex = 21;
             DesyncInvulnerabilityTimeoutSecondsNUD.Tag = "VehicleSpeedDamageMultiplier";
-            DesyncInvulnerabilityTimeoutSecondsNUD.TextAlign = HorizontalAlignment.Center;
             DesyncInvulnerabilityTimeoutSecondsNUD.ValueChanged += DesyncInvulnerabilityTimeoutSecondsNUD_ValueChanged;
             // 
             // darkLabel99
             // 
             darkLabel99.AutoSize = true;
             darkLabel99.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel99.Location = new Point(14, 475);
+            darkLabel99.Location = new Point(14, 487);
             darkLabel99.Margin = new Padding(4, 0, 4, 0);
             darkLabel99.Name = "darkLabel99";
             darkLabel99.Size = new Size(218, 15);
@@ -494,7 +494,7 @@
             // 
             ExplodingVehicleDropsAttachmentsCB.AutoSize = true;
             ExplodingVehicleDropsAttachmentsCB.ForeColor = Color.FromArgb(230, 230, 230);
-            ExplodingVehicleDropsAttachmentsCB.Location = new Point(285, 444);
+            ExplodingVehicleDropsAttachmentsCB.Location = new Point(285, 456);
             ExplodingVehicleDropsAttachmentsCB.Margin = new Padding(4, 3, 4, 3);
             ExplodingVehicleDropsAttachmentsCB.Name = "ExplodingVehicleDropsAttachmentsCB";
             ExplodingVehicleDropsAttachmentsCB.Size = new Size(15, 14);
@@ -506,7 +506,7 @@
             // 
             VehicleDropsRuinedDoorsCB.AutoSize = true;
             VehicleDropsRuinedDoorsCB.ForeColor = Color.FromArgb(230, 230, 230);
-            VehicleDropsRuinedDoorsCB.Location = new Point(285, 414);
+            VehicleDropsRuinedDoorsCB.Location = new Point(285, 426);
             VehicleDropsRuinedDoorsCB.Margin = new Padding(4, 3, 4, 3);
             VehicleDropsRuinedDoorsCB.Name = "VehicleDropsRuinedDoorsCB";
             VehicleDropsRuinedDoorsCB.Size = new Size(15, 14);
@@ -517,7 +517,7 @@
             // VehicleSyncComboBox
             // 
             VehicleSyncComboBox.FormattingEnabled = true;
-            VehicleSyncComboBox.Location = new Point(285, 22);
+            VehicleSyncComboBox.Location = new Point(285, 34);
             VehicleSyncComboBox.Margin = new Padding(4, 3, 4, 3);
             VehicleSyncComboBox.BackColor = Color.FromArgb(56, 56, 56);
             VehicleSyncComboBox.ForeColor = Color.FromArgb(230, 230, 230);
@@ -530,7 +530,7 @@
             // 
             darkLabel130.AutoSize = true;
             darkLabel130.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel130.Location = new Point(14, 25);
+            darkLabel130.Location = new Point(14, 37);
             darkLabel130.Margin = new Padding(4, 0, 4, 0);
             darkLabel130.Name = "darkLabel130";
             darkLabel130.Size = new Size(72, 15);
@@ -541,7 +541,7 @@
             // 
             EnableWindAerodynamicsCB.AutoSize = true;
             EnableWindAerodynamicsCB.ForeColor = Color.FromArgb(230, 230, 230);
-            EnableWindAerodynamicsCB.Location = new Point(285, 54);
+            EnableWindAerodynamicsCB.Location = new Point(285, 66);
             EnableWindAerodynamicsCB.Margin = new Padding(4, 3, 4, 3);
             EnableWindAerodynamicsCB.Name = "EnableWindAerodynamicsCB";
             EnableWindAerodynamicsCB.Size = new Size(15, 14);
@@ -553,7 +553,7 @@
             // 
             EnableMainRotorDamageCB.AutoSize = true;
             EnableMainRotorDamageCB.ForeColor = Color.FromArgb(230, 230, 230);
-            EnableMainRotorDamageCB.Location = new Point(285, 84);
+            EnableMainRotorDamageCB.Location = new Point(285, 96);
             EnableMainRotorDamageCB.Margin = new Padding(4, 3, 4, 3);
             EnableMainRotorDamageCB.Name = "EnableMainRotorDamageCB";
             EnableMainRotorDamageCB.Size = new Size(15, 14);
@@ -565,7 +565,7 @@
             // 
             label13.AutoSize = true;
             label13.ForeColor = Color.FromArgb(230, 230, 230);
-            label13.Location = new Point(14, 85);
+            label13.Location = new Point(14, 97);
             label13.Margin = new Padding(4, 0, 4, 0);
             label13.Name = "label13";
             label13.Size = new Size(147, 15);
@@ -576,7 +576,7 @@
             // 
             EnableTailRotorDamageCB.AutoSize = true;
             EnableTailRotorDamageCB.ForeColor = Color.FromArgb(230, 230, 230);
-            EnableTailRotorDamageCB.Location = new Point(285, 114);
+            EnableTailRotorDamageCB.Location = new Point(285, 126);
             EnableTailRotorDamageCB.Margin = new Padding(4, 3, 4, 3);
             EnableTailRotorDamageCB.Name = "EnableTailRotorDamageCB";
             EnableTailRotorDamageCB.Size = new Size(15, 14);
@@ -588,7 +588,7 @@
             // 
             TowingCB.AutoSize = true;
             TowingCB.ForeColor = Color.FromArgb(230, 230, 230);
-            TowingCB.Location = new Point(285, 595);
+            TowingCB.Location = new Point(285, 607);
             TowingCB.Margin = new Padding(4, 3, 4, 3);
             TowingCB.Name = "TowingCB";
             TowingCB.Size = new Size(15, 14);
@@ -600,7 +600,7 @@
             // 
             EnableHelicopterExplosionsCB.AutoSize = true;
             EnableHelicopterExplosionsCB.ForeColor = Color.FromArgb(230, 230, 230);
-            EnableHelicopterExplosionsCB.Location = new Point(285, 144);
+            EnableHelicopterExplosionsCB.Location = new Point(285, 156);
             EnableHelicopterExplosionsCB.Margin = new Padding(4, 3, 4, 3);
             EnableHelicopterExplosionsCB.Name = "EnableHelicopterExplosionsCB";
             EnableHelicopterExplosionsCB.Size = new Size(15, 14);
@@ -612,7 +612,7 @@
             // 
             DisableVehicleDamageCB.AutoSize = true;
             DisableVehicleDamageCB.ForeColor = Color.FromArgb(230, 230, 230);
-            DisableVehicleDamageCB.Location = new Point(285, 174);
+            DisableVehicleDamageCB.Location = new Point(285, 186);
             DisableVehicleDamageCB.Margin = new Padding(4, 3, 4, 3);
             DisableVehicleDamageCB.Name = "DisableVehicleDamageCB";
             DisableVehicleDamageCB.Size = new Size(15, 14);
@@ -624,7 +624,7 @@
             // 
             RevvingOverMaxRPMRuinsEngineInstantlyCB.AutoSize = true;
             RevvingOverMaxRPMRuinsEngineInstantlyCB.ForeColor = Color.FromArgb(230, 230, 230);
-            RevvingOverMaxRPMRuinsEngineInstantlyCB.Location = new Point(285, 384);
+            RevvingOverMaxRPMRuinsEngineInstantlyCB.Location = new Point(285, 396);
             RevvingOverMaxRPMRuinsEngineInstantlyCB.Margin = new Padding(4, 3, 4, 3);
             RevvingOverMaxRPMRuinsEngineInstantlyCB.Name = "RevvingOverMaxRPMRuinsEngineInstantlyCB";
             RevvingOverMaxRPMRuinsEngineInstantlyCB.Size = new Size(15, 14);
@@ -636,7 +636,7 @@
             // 
             darkLabel122.AutoSize = true;
             darkLabel122.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel122.Location = new Point(14, 205);
+            darkLabel122.Location = new Point(14, 217);
             darkLabel122.Margin = new Padding(4, 0, 4, 0);
             darkLabel122.Name = "darkLabel122";
             darkLabel122.Size = new Size(175, 15);
@@ -647,7 +647,7 @@
             // 
             darkLabel127.AutoSize = true;
             darkLabel127.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel127.Location = new Point(14, 355);
+            darkLabel127.Location = new Point(14, 367);
             darkLabel127.Margin = new Padding(4, 0, 4, 0);
             darkLabel127.Name = "darkLabel127";
             darkLabel127.Size = new Size(263, 15);
@@ -657,7 +657,7 @@
             // PlacePlayerOnGroundOnReconnectInVehicleComboBox
             // 
             PlacePlayerOnGroundOnReconnectInVehicleComboBox.FormattingEnabled = true;
-            PlacePlayerOnGroundOnReconnectInVehicleComboBox.Location = new Point(285, 352);
+            PlacePlayerOnGroundOnReconnectInVehicleComboBox.Location = new Point(285, 364);
             PlacePlayerOnGroundOnReconnectInVehicleComboBox.Margin = new Padding(4, 3, 4, 3);
             PlacePlayerOnGroundOnReconnectInVehicleComboBox.BackColor = Color.FromArgb(56, 56, 56);
             PlacePlayerOnGroundOnReconnectInVehicleComboBox.ForeColor = Color.FromArgb(230, 230, 230);
@@ -671,15 +671,15 @@
             VehicleCrewDamageMultiplierNUD.BackColor = Color.FromArgb(56, 56, 56);
             VehicleCrewDamageMultiplierNUD.DecimalPlaces = 1;
             VehicleCrewDamageMultiplierNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            VehicleCrewDamageMultiplierNUD.Location = new Point(285, 203);
+            VehicleCrewDamageMultiplierNUD.Location = new Point(285, 215);
             VehicleCrewDamageMultiplierNUD.Margin = new Padding(4, 3, 4, 3);
             VehicleCrewDamageMultiplierNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             VehicleCrewDamageMultiplierNUD.BorderStyle = BorderStyle.None;
+            VehicleCrewDamageMultiplierNUD.TextAlign = HorizontalAlignment.Right;
             VehicleCrewDamageMultiplierNUD.Name = "VehicleCrewDamageMultiplierNUD";
             VehicleCrewDamageMultiplierNUD.Size = new Size(148, 23);
             VehicleCrewDamageMultiplierNUD.TabIndex = 7;
             VehicleCrewDamageMultiplierNUD.Tag = "VehicleCrewDamageMultiplier";
-            VehicleCrewDamageMultiplierNUD.TextAlign = HorizontalAlignment.Center;
             VehicleCrewDamageMultiplierNUD.ValueChanged += VehicleCrewDamageMultiplierNUD_ValueChanged;
             // 
             // VehicleSpeedDamageMultiplierNUD
@@ -687,22 +687,22 @@
             VehicleSpeedDamageMultiplierNUD.BackColor = Color.FromArgb(56, 56, 56);
             VehicleSpeedDamageMultiplierNUD.DecimalPlaces = 1;
             VehicleSpeedDamageMultiplierNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            VehicleSpeedDamageMultiplierNUD.Location = new Point(285, 233);
+            VehicleSpeedDamageMultiplierNUD.Location = new Point(285, 245);
             VehicleSpeedDamageMultiplierNUD.Margin = new Padding(4, 3, 4, 3);
             VehicleSpeedDamageMultiplierNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             VehicleSpeedDamageMultiplierNUD.BorderStyle = BorderStyle.None;
+            VehicleSpeedDamageMultiplierNUD.TextAlign = HorizontalAlignment.Right;
             VehicleSpeedDamageMultiplierNUD.Name = "VehicleSpeedDamageMultiplierNUD";
             VehicleSpeedDamageMultiplierNUD.Size = new Size(148, 23);
             VehicleSpeedDamageMultiplierNUD.TabIndex = 9;
             VehicleSpeedDamageMultiplierNUD.Tag = "VehicleSpeedDamageMultiplier";
-            VehicleSpeedDamageMultiplierNUD.TextAlign = HorizontalAlignment.Center;
             VehicleSpeedDamageMultiplierNUD.ValueChanged += VehicleSpeedDamageMultiplierNUD_ValueChanged;
             // 
             // darkLabel123
             // 
             darkLabel123.AutoSize = true;
             darkLabel123.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel123.Location = new Point(14, 235);
+            darkLabel123.Location = new Point(14, 247);
             darkLabel123.Margin = new Padding(4, 0, 4, 0);
             darkLabel123.Name = "darkLabel123";
             darkLabel123.Size = new Size(180, 15);
@@ -717,7 +717,7 @@
             Controls.Add(groupBox41);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionVehicleSettingsGeneralControl";
-            Size = new Size(626, 737);
+            Size = new Size(626, 749);
             groupBox41.ResumeLayout(false);
             groupBox41.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)PilotlessAutoHoverEngineStopDelaySecondsNUD).EndInit();

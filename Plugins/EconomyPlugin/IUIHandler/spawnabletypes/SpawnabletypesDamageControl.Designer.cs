@@ -48,7 +48,7 @@
             DamageGB.Margin = new Padding(4, 3, 4, 3);
             DamageGB.Name = "DamageGB";
             DamageGB.Padding = new Padding(4, 3, 4, 3);
-            DamageGB.Size = new Size(282, 65);
+            DamageGB.Size = new Size(282, 77);
             DamageGB.TabIndex = 66;
             DamageGB.TabStop = false;
             DamageGB.Text = "Damage";
@@ -59,21 +59,21 @@
             DamageMaxNUD.DecimalPlaces = 2;
             DamageMaxNUD.ForeColor = Color.FromArgb(230, 230, 230);
             DamageMaxNUD.Increment = new decimal(new int[] { 1, 0, 0, 131072 });
-            DamageMaxNUD.Location = new Point(186, 25);
+            DamageMaxNUD.Location = new Point(186, 37);
             DamageMaxNUD.Margin = new Padding(4, 3, 4, 3);
             DamageMaxNUD.Maximum = new decimal(new int[] { 1, 0, 0, 0 });
             DamageMaxNUD.BorderStyle = BorderStyle.None;
+            DamageMaxNUD.TextAlign = HorizontalAlignment.Right;
             DamageMaxNUD.Name = "DamageMaxNUD";
             DamageMaxNUD.Size = new Size(79, 23);
             DamageMaxNUD.TabIndex = 8;
-            DamageMaxNUD.TextAlign = HorizontalAlignment.Center;
             DamageMaxNUD.ValueChanged += DamageMaxNUD_ValueChanged;
             // 
             // label24
             // 
             label24.AutoSize = true;
             label24.ForeColor = Color.FromArgb(230, 230, 230);
-            label24.Location = new Point(25, 28);
+            label24.Location = new Point(25, 40);
             label24.Margin = new Padding(4, 0, 4, 0);
             label24.Name = "label24";
             label24.Size = new Size(28, 15);
@@ -84,7 +84,7 @@
             // 
             label25.AutoSize = true;
             label25.ForeColor = Color.FromArgb(230, 230, 230);
-            label25.Location = new Point(151, 28);
+            label25.Location = new Point(151, 40);
             label25.Margin = new Padding(4, 0, 4, 0);
             label25.Name = "label25";
             label25.Size = new Size(29, 15);
@@ -97,14 +97,14 @@
             DamageMinNUD.DecimalPlaces = 2;
             DamageMinNUD.ForeColor = Color.FromArgb(230, 230, 230);
             DamageMinNUD.Increment = new decimal(new int[] { 1, 0, 0, 131072 });
-            DamageMinNUD.Location = new Point(59, 25);
+            DamageMinNUD.Location = new Point(59, 37);
             DamageMinNUD.Margin = new Padding(4, 3, 4, 3);
             DamageMinNUD.Maximum = new decimal(new int[] { 1, 0, 0, 0 });
             DamageMinNUD.BorderStyle = BorderStyle.None;
+            DamageMinNUD.TextAlign = HorizontalAlignment.Right;
             DamageMinNUD.Name = "DamageMinNUD";
             DamageMinNUD.Size = new Size(79, 23);
             DamageMinNUD.TabIndex = 6;
-            DamageMinNUD.TextAlign = HorizontalAlignment.Center;
             DamageMinNUD.ValueChanged += DamageMinNUD_ValueChanged;
             // 
             // SpawnabletypesDamageControl
@@ -115,7 +115,7 @@
             Controls.Add(DamageGB);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "SpawnabletypesDamageControl";
-            Size = new Size(294, 77);
+            Size = new Size(294, 89);
             DamageGB.ResumeLayout(false);
             DamageGB.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)DamageMaxNUD).EndInit();

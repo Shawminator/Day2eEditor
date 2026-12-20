@@ -30,7 +30,7 @@
         {
             groupBox34 = new Day2eEditor.DarkGroupBox();
             flowLayoutPanel5 = new FlowLayoutPanel();
-            ItemNameTB = new TextBox();
+            ItemNameTB = new Day2eEditor.DarkTextBox();
             CargoChangeItemButton = new Button();
             ItemChanceGB = new Panel();
             UseItemchanceCB = new Day2eEditor.DarkCheckBox();
@@ -64,7 +64,7 @@
             groupBox34.Margin = new Padding(4, 3, 4, 3);
             groupBox34.Name = "groupBox34";
             groupBox34.Padding = new Padding(4, 3, 4, 3);
-            groupBox34.Size = new Size(282, 332);
+            groupBox34.Size = new Size(282, 344);
             groupBox34.TabIndex = 76;
             groupBox34.TabStop = false;
             groupBox34.Text = "Item";
@@ -83,7 +83,7 @@
             flowLayoutPanel5.Location = new Point(4, 19);
             flowLayoutPanel5.Margin = new Padding(4, 3, 4, 3);
             flowLayoutPanel5.Name = "flowLayoutPanel5";
-            flowLayoutPanel5.Size = new Size(274, 310);
+            flowLayoutPanel5.Size = new Size(274, 322);
             flowLayoutPanel5.TabIndex = 84;
             // 
             // ItemNameTB
@@ -146,10 +146,10 @@
             ItemChanceNUD.Margin = new Padding(4, 3, 4, 3);
             ItemChanceNUD.Maximum = new decimal(new int[] { 1, 0, 0, 0 });
             ItemChanceNUD.BorderStyle = BorderStyle.None;
+            ItemChanceNUD.TextAlign = HorizontalAlignment.Right;
             ItemChanceNUD.Name = "ItemChanceNUD";
             ItemChanceNUD.Size = new Size(111, 23);
             ItemChanceNUD.TabIndex = 64;
-            ItemChanceNUD.TextAlign = HorizontalAlignment.Center;
             ItemChanceNUD.ValueChanged += ItemChanceNUD_ValueChanged;
             // 
             // checkBox49
@@ -183,10 +183,10 @@
             numericUpDown4.Location = new Point(28, 0);
             numericUpDown4.Margin = new Padding(4, 3, 4, 3);
             numericUpDown4.BorderStyle = BorderStyle.None;
+            numericUpDown4.TextAlign = HorizontalAlignment.Right;
             numericUpDown4.Name = "numericUpDown4";
             numericUpDown4.Size = new Size(96, 23);
             numericUpDown4.TabIndex = 76;
-            numericUpDown4.TextAlign = HorizontalAlignment.Center;
             numericUpDown4.ValueChanged += numericUpDown4_ValueChanged;
             // 
             // label203
@@ -207,10 +207,10 @@
             numericUpDown3.Location = new Point(161, 0);
             numericUpDown3.Margin = new Padding(4, 3, 4, 3);
             numericUpDown3.BorderStyle = BorderStyle.None;
+            numericUpDown3.TextAlign = HorizontalAlignment.Right;
             numericUpDown3.Name = "numericUpDown3";
             numericUpDown3.Size = new Size(94, 23);
             numericUpDown3.TabIndex = 78;
-            numericUpDown3.TextAlign = HorizontalAlignment.Center;
             numericUpDown3.ValueChanged += numericUpDown3_ValueChanged;
             // 
             // label202
@@ -242,7 +242,7 @@
             ItemPresetGB.Location = new Point(4, 177);
             ItemPresetGB.Margin = new Padding(4, 3, 4, 3);
             ItemPresetGB.Name = "ItemPresetGB";
-            ItemPresetGB.Size = new Size(257, 119);
+            ItemPresetGB.Size = new Size(257, 131);
             ItemPresetGB.TabIndex = 83;
             // 
             // ItemEquipGB
@@ -253,7 +253,7 @@
             ItemEquipGB.Margin = new Padding(4, 3, 4, 3);
             ItemEquipGB.Name = "ItemEquipGB";
             ItemEquipGB.Padding = new Padding(4, 3, 4, 3);
-            ItemEquipGB.Size = new Size(254, 107);
+            ItemEquipGB.Size = new Size(254, 119);
             ItemEquipGB.TabIndex = 8;
             ItemEquipGB.TabStop = false;
             ItemEquipGB.Text = "Change Item Equip Preset";
@@ -263,7 +263,7 @@
             ItemPresetCB.BackColor = Color.FromArgb(56, 56, 56);
             ItemPresetCB.ForeColor = Color.FromArgb(230, 230, 230);
             ItemPresetCB.FormattingEnabled = true;
-            ItemPresetCB.Location = new Point(12, 29);
+            ItemPresetCB.Location = new Point(12, 41);
             ItemPresetCB.Margin = new Padding(4, 3, 4, 3);
             ItemPresetCB.Name = "ItemPresetCB";
             ItemPresetCB.Size = new Size(235, 23);
@@ -272,7 +272,7 @@
             // darkButton26
             // 
             darkButton26.FlatStyle = FlatStyle.Flat;
-            darkButton26.Location = new Point(9, 60);
+            darkButton26.Location = new Point(9, 72);
             darkButton26.Margin = new Padding(4, 3, 4, 3);
             darkButton26.BackColor = Color.FromArgb(56, 56, 56);
             darkButton26.FlatAppearance.BorderSize = 0;
@@ -293,7 +293,7 @@
             Controls.Add(groupBox34);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "SpawnableTypesItemControl";
-            Size = new Size(289, 342);
+            Size = new Size(289, 354);
             groupBox34.ResumeLayout(false);
             flowLayoutPanel5.ResumeLayout(false);
             flowLayoutPanel5.PerformLayout();
@@ -313,7 +313,7 @@
 
         private Day2eEditor.DarkGroupBox groupBox34;
         private FlowLayoutPanel flowLayoutPanel5;
-        private TextBox ItemNameTB;
+        private Day2eEditor.DarkTextBox ItemNameTB;
         private Button CargoChangeItemButton;
         private Panel ItemChanceGB;
         private Day2eEditor.DarkCheckBox UseItemchanceCB;

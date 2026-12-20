@@ -29,7 +29,7 @@
         private void InitializeComponent()
         {
             AirdropMissionGB = new Day2eEditor.DarkGroupBox();
-            MissionAirdropPlaneClassNameTB = new TextBox();
+            MissionAirdropPlaneClassNameTB = new Day2eEditor.DarkTextBox();
             darkLabel296 = new Label();
             MissionDropZoneSpeedNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel268 = new Label();
@@ -85,7 +85,7 @@
             AirdropMissionGB.Margin = new Padding(4, 3, 4, 3);
             AirdropMissionGB.Name = "AirdropMissionGB";
             AirdropMissionGB.Padding = new Padding(4, 3, 4, 3);
-            AirdropMissionGB.Size = new Size(537, 330);
+            AirdropMissionGB.Size = new Size(537, 342);
             AirdropMissionGB.TabIndex = 3;
             AirdropMissionGB.TabStop = false;
             AirdropMissionGB.Text = "Airdrop Mission";
@@ -94,7 +94,7 @@
             // 
             MissionAirdropPlaneClassNameTB.BackColor = Color.FromArgb(56, 56, 56);
             MissionAirdropPlaneClassNameTB.ForeColor = Color.FromArgb(230, 230, 230);
-            MissionAirdropPlaneClassNameTB.Location = new Point(167, 295);
+            MissionAirdropPlaneClassNameTB.Location = new Point(167, 307);
             MissionAirdropPlaneClassNameTB.Margin = new Padding(4, 3, 4, 3);
             MissionAirdropPlaneClassNameTB.BorderStyle = BorderStyle.FixedSingle;
             MissionAirdropPlaneClassNameTB.Name = "MissionAirdropPlaneClassNameTB";
@@ -106,7 +106,7 @@
             // 
             darkLabel296.AutoSize = true;
             darkLabel296.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel296.Location = new Point(16, 295);
+            darkLabel296.Location = new Point(16, 307);
             darkLabel296.Margin = new Padding(4, 0, 4, 0);
             darkLabel296.Name = "darkLabel296";
             darkLabel296.Size = new Size(144, 15);
@@ -118,22 +118,22 @@
             MissionDropZoneSpeedNUD.BackColor = Color.FromArgb(56, 56, 56);
             MissionDropZoneSpeedNUD.DecimalPlaces = 1;
             MissionDropZoneSpeedNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            MissionDropZoneSpeedNUD.Location = new Point(167, 138);
+            MissionDropZoneSpeedNUD.Location = new Point(167, 150);
             MissionDropZoneSpeedNUD.Margin = new Padding(4, 3, 4, 3);
             MissionDropZoneSpeedNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             MissionDropZoneSpeedNUD.BorderStyle = BorderStyle.None;
+            MissionDropZoneSpeedNUD.TextAlign = HorizontalAlignment.Right;
             MissionDropZoneSpeedNUD.Name = "MissionDropZoneSpeedNUD";
             MissionDropZoneSpeedNUD.Size = new Size(140, 23);
             MissionDropZoneSpeedNUD.TabIndex = 28;
             MissionDropZoneSpeedNUD.Tag = "Speed";
-            MissionDropZoneSpeedNUD.TextAlign = HorizontalAlignment.Center;
             MissionDropZoneSpeedNUD.ValueChanged += MissionDropZoneSpeedNUD_ValueChanged;
             // 
             // darkLabel268
             // 
             darkLabel268.AutoSize = true;
             darkLabel268.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel268.Location = new Point(15, 145);
+            darkLabel268.Location = new Point(15, 157);
             darkLabel268.Margin = new Padding(4, 0, 4, 0);
             darkLabel268.Name = "darkLabel268";
             darkLabel268.Size = new Size(98, 15);
@@ -145,22 +145,22 @@
             MIssionDropZoneHeightNUD.BackColor = Color.FromArgb(56, 56, 56);
             MIssionDropZoneHeightNUD.DecimalPlaces = 1;
             MIssionDropZoneHeightNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            MIssionDropZoneHeightNUD.Location = new Point(167, 78);
+            MIssionDropZoneHeightNUD.Location = new Point(167, 90);
             MIssionDropZoneHeightNUD.Margin = new Padding(4, 3, 4, 3);
             MIssionDropZoneHeightNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             MIssionDropZoneHeightNUD.BorderStyle = BorderStyle.None;
+            MIssionDropZoneHeightNUD.TextAlign = HorizontalAlignment.Right;
             MIssionDropZoneHeightNUD.Name = "MIssionDropZoneHeightNUD";
             MIssionDropZoneHeightNUD.Size = new Size(140, 23);
             MIssionDropZoneHeightNUD.TabIndex = 26;
             MIssionDropZoneHeightNUD.Tag = "Height";
-            MIssionDropZoneHeightNUD.TextAlign = HorizontalAlignment.Center;
             MIssionDropZoneHeightNUD.ValueChanged += MIssionDropZoneHeightNUD_ValueChanged;
             // 
             // darkLabel267
             // 
             darkLabel267.AutoSize = true;
             darkLabel267.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel267.Location = new Point(15, 85);
+            darkLabel267.Location = new Point(15, 97);
             darkLabel267.Margin = new Padding(4, 0, 4, 0);
             darkLabel267.Name = "darkLabel267";
             darkLabel267.Size = new Size(102, 15);
@@ -173,22 +173,22 @@
             MissionFallSpeedNUD.BackColor = Color.FromArgb(56, 56, 56);
             MissionFallSpeedNUD.DecimalPlaces = 1;
             MissionFallSpeedNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            MissionFallSpeedNUD.Location = new Point(167, 198);
+            MissionFallSpeedNUD.Location = new Point(167, 210);
             MissionFallSpeedNUD.Margin = new Padding(4, 3, 4, 3);
             MissionFallSpeedNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             MissionFallSpeedNUD.BorderStyle = BorderStyle.None;
+            MissionFallSpeedNUD.TextAlign = HorizontalAlignment.Right;
             MissionFallSpeedNUD.Name = "MissionFallSpeedNUD";
             MissionFallSpeedNUD.Size = new Size(140, 23);
             MissionFallSpeedNUD.TabIndex = 17;
             MissionFallSpeedNUD.Tag = "Speed";
-            MissionFallSpeedNUD.TextAlign = HorizontalAlignment.Center;
             MissionFallSpeedNUD.ValueChanged += MissionFallSpeedNUD_ValueChanged;
             // 
             // darkLabel12
             // 
             darkLabel12.AutoSize = true;
             darkLabel12.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel12.Location = new Point(15, 205);
+            darkLabel12.Location = new Point(15, 217);
             darkLabel12.Margin = new Padding(4, 0, 4, 0);
             darkLabel12.Name = "darkLabel12";
             darkLabel12.Size = new Size(60, 15);
@@ -199,21 +199,21 @@
             // 
             MissionInfectedCountNUD.BackColor = Color.FromArgb(56, 56, 56);
             MissionInfectedCountNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            MissionInfectedCountNUD.Location = new Point(167, 258);
+            MissionInfectedCountNUD.Location = new Point(167, 270);
             MissionInfectedCountNUD.Margin = new Padding(4, 3, 4, 3);
             MissionInfectedCountNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
             MissionInfectedCountNUD.BorderStyle = BorderStyle.None;
+            MissionInfectedCountNUD.TextAlign = HorizontalAlignment.Right;
             MissionInfectedCountNUD.Name = "MissionInfectedCountNUD";
             MissionInfectedCountNUD.Size = new Size(140, 23);
             MissionInfectedCountNUD.TabIndex = 22;
-            MissionInfectedCountNUD.TextAlign = HorizontalAlignment.Center;
             MissionInfectedCountNUD.ValueChanged += MissionInfectedCountNUD_ValueChanged;
             // 
             // darkLabel271
             // 
             darkLabel271.AutoSize = true;
             darkLabel271.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel271.Location = new Point(16, 265);
+            darkLabel271.Location = new Point(16, 277);
             darkLabel271.Margin = new Padding(4, 0, 4, 0);
             darkLabel271.Name = "darkLabel271";
             darkLabel271.Size = new Size(86, 15);
@@ -224,21 +224,21 @@
             // 
             MissionItemCountNUD.BackColor = Color.FromArgb(56, 56, 56);
             MissionItemCountNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            MissionItemCountNUD.Location = new Point(167, 228);
+            MissionItemCountNUD.Location = new Point(167, 240);
             MissionItemCountNUD.Margin = new Padding(4, 3, 4, 3);
             MissionItemCountNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
             MissionItemCountNUD.BorderStyle = BorderStyle.None;
+            MissionItemCountNUD.TextAlign = HorizontalAlignment.Right;
             MissionItemCountNUD.Name = "MissionItemCountNUD";
             MissionItemCountNUD.Size = new Size(140, 23);
             MissionItemCountNUD.TabIndex = 20;
-            MissionItemCountNUD.TextAlign = HorizontalAlignment.Center;
             MissionItemCountNUD.ValueChanged += MissionItemCountNUD_ValueChanged;
             // 
             // darkLabel270
             // 
             darkLabel270.AutoSize = true;
             darkLabel270.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel270.Location = new Point(15, 235);
+            darkLabel270.Location = new Point(15, 247);
             darkLabel270.Margin = new Padding(4, 0, 4, 0);
             darkLabel270.Name = "darkLabel270";
             darkLabel270.Size = new Size(67, 15);
@@ -251,7 +251,7 @@
             MIssionContainerCB.ForeColor = Color.FromArgb(230, 230, 230);
             MIssionContainerCB.FormattingEnabled = true;
             MIssionContainerCB.Items.AddRange(new object[] { "Random", "ExpansionAirdropContainer_Military", "ExpansionAirdropContainer_Basebuilding", "ExpansionAirdropContainer_Medical", "ExpansionAirdropContainer", "ExpansionAirdropContainer_Grey", "ExpansionAirdropContainer_Blue", "ExpansionAirdropContainer_Olive", "ExpansionAirdropContainer_Military_GreenCamo", "ExpansionAirdropContainer_Military_MarineCamo", "ExpansionAirdropContainer_Military_OliveCamo", "ExpansionAirdropContainer_Military_OliveCamo2", "ExpansionAirdropContainer_Military_WinterCamo" });
-            MIssionContainerCB.Location = new Point(167, 167);
+            MIssionContainerCB.Location = new Point(167, 179);
             MIssionContainerCB.Margin = new Padding(4, 3, 4, 3);
             MIssionContainerCB.Name = "MIssionContainerCB";
             MIssionContainerCB.Size = new Size(353, 23);
@@ -262,7 +262,7 @@
             // 
             MissionWeightl.AutoSize = true;
             MissionWeightl.ForeColor = Color.FromArgb(230, 230, 230);
-            MissionWeightl.Location = new Point(15, 25);
+            MissionWeightl.Location = new Point(15, 37);
             MissionWeightl.Margin = new Padding(4, 0, 4, 0);
             MissionWeightl.Name = "MissionWeightl";
             MissionWeightl.Size = new Size(45, 15);
@@ -274,7 +274,7 @@
             // 
             MissionShowNotificationCB.AutoSize = true;
             MissionShowNotificationCB.ForeColor = Color.FromArgb(230, 230, 230);
-            MissionShowNotificationCB.Location = new Point(168, 21);
+            MissionShowNotificationCB.Location = new Point(168, 33);
             MissionShowNotificationCB.Margin = new Padding(4, 3, 4, 3);
             MissionShowNotificationCB.Name = "MissionShowNotificationCB";
             MissionShowNotificationCB.Size = new Size(15, 14);
@@ -288,22 +288,22 @@
             MissionHeightNUD.BackColor = Color.FromArgb(56, 56, 56);
             MissionHeightNUD.DecimalPlaces = 1;
             MissionHeightNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            MissionHeightNUD.Location = new Point(167, 48);
+            MissionHeightNUD.Location = new Point(167, 60);
             MissionHeightNUD.Margin = new Padding(4, 3, 4, 3);
             MissionHeightNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             MissionHeightNUD.BorderStyle = BorderStyle.None;
+            MissionHeightNUD.TextAlign = HorizontalAlignment.Right;
             MissionHeightNUD.Name = "MissionHeightNUD";
             MissionHeightNUD.Size = new Size(140, 23);
             MissionHeightNUD.TabIndex = 11;
             MissionHeightNUD.Tag = "Height";
-            MissionHeightNUD.TextAlign = HorizontalAlignment.Center;
             MissionHeightNUD.ValueChanged += MissionHeightNUD_ValueChanged;
             // 
             // darkLabel105
             // 
             darkLabel105.AutoSize = true;
             darkLabel105.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel105.Location = new Point(15, 175);
+            darkLabel105.Location = new Point(15, 187);
             darkLabel105.Margin = new Padding(4, 0, 4, 0);
             darkLabel105.Name = "darkLabel105";
             darkLabel105.Size = new Size(59, 15);
@@ -314,7 +314,7 @@
             // 
             darkLabel104.AutoSize = true;
             darkLabel104.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel104.Location = new Point(16, 55);
+            darkLabel104.Location = new Point(16, 67);
             darkLabel104.Margin = new Padding(4, 0, 4, 0);
             darkLabel104.Name = "darkLabel104";
             darkLabel104.Size = new Size(43, 15);
@@ -327,22 +327,22 @@
             MissionSpeedNUD.BackColor = Color.FromArgb(56, 56, 56);
             MissionSpeedNUD.DecimalPlaces = 1;
             MissionSpeedNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            MissionSpeedNUD.Location = new Point(167, 108);
+            MissionSpeedNUD.Location = new Point(167, 120);
             MissionSpeedNUD.Margin = new Padding(4, 3, 4, 3);
             MissionSpeedNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             MissionSpeedNUD.BorderStyle = BorderStyle.None;
+            MissionSpeedNUD.TextAlign = HorizontalAlignment.Right;
             MissionSpeedNUD.Name = "MissionSpeedNUD";
             MissionSpeedNUD.Size = new Size(140, 23);
             MissionSpeedNUD.TabIndex = 13;
             MissionSpeedNUD.Tag = "Speed";
-            MissionSpeedNUD.TextAlign = HorizontalAlignment.Center;
             MissionSpeedNUD.ValueChanged += MissionSpeedNUD_ValueChanged;
             // 
             // darkLabel102
             // 
             darkLabel102.AutoSize = true;
             darkLabel102.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel102.Location = new Point(15, 115);
+            darkLabel102.Location = new Point(15, 127);
             darkLabel102.Margin = new Padding(4, 0, 4, 0);
             darkLabel102.Name = "darkLabel102";
             darkLabel102.Size = new Size(39, 15);
@@ -357,7 +357,7 @@
             Controls.Add(AirdropMissionGB);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionMIssionAirdropSettingsControl";
-            Size = new Size(537, 330);
+            Size = new Size(537, 342);
             AirdropMissionGB.ResumeLayout(false);
             AirdropMissionGB.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)MissionDropZoneSpeedNUD).EndInit();
@@ -373,7 +373,7 @@
         #endregion
 
         private Day2eEditor.DarkGroupBox AirdropMissionGB;
-        private TextBox MissionAirdropPlaneClassNameTB;
+        private Day2eEditor.DarkTextBox MissionAirdropPlaneClassNameTB;
         private Label darkLabel296;
         private Day2eEditor.DarkNumericUpDown MissionDropZoneSpeedNUD;
         private Label darkLabel268;

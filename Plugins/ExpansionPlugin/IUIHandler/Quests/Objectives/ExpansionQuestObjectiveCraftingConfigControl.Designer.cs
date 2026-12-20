@@ -43,7 +43,7 @@
             ObjectivesTresureHuntGB.Margin = new Padding(4, 3, 4, 3);
             ObjectivesTresureHuntGB.Name = "ObjectivesTresureHuntGB";
             ObjectivesTresureHuntGB.Padding = new Padding(4, 3, 4, 3);
-            ObjectivesTresureHuntGB.Size = new Size(314, 69);
+            ObjectivesTresureHuntGB.Size = new Size(314, 81);
             ObjectivesTresureHuntGB.TabIndex = 240;
             ObjectivesTresureHuntGB.TabStop = false;
             ObjectivesTresureHuntGB.Text = "Crafting";
@@ -52,7 +52,7 @@
             // 
             darkLabel136.AutoSize = true;
             darkLabel136.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel136.Location = new Point(16, 25);
+            darkLabel136.Location = new Point(16, 37);
             darkLabel136.Margin = new Padding(4, 0, 4, 0);
             darkLabel136.Name = "darkLabel136";
             darkLabel136.Size = new Size(105, 15);
@@ -63,14 +63,14 @@
             // 
             ExecutionAmountNUD.BackColor = Color.FromArgb(56, 56, 56);
             ExecutionAmountNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            ExecutionAmountNUD.Location = new Point(159, 23);
+            ExecutionAmountNUD.Location = new Point(159, 35);
             ExecutionAmountNUD.Margin = new Padding(4, 3, 4, 3);
             ExecutionAmountNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             ExecutionAmountNUD.BorderStyle = BorderStyle.None;
+            ExecutionAmountNUD.TextAlign = HorizontalAlignment.Right;
             ExecutionAmountNUD.Name = "ExecutionAmountNUD";
             ExecutionAmountNUD.Size = new Size(124, 23);
             ExecutionAmountNUD.TabIndex = 324;
-            ExecutionAmountNUD.TextAlign = HorizontalAlignment.Center;
             ExecutionAmountNUD.ValueChanged += ExecutionAmountNUD_ValueChanged;
             // 
             // ExpansionQuestObjectiveCraftingConfigControl
@@ -81,7 +81,7 @@
             Controls.Add(ObjectivesTresureHuntGB);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionQuestObjectiveCraftingConfigControl";
-            Size = new Size(314, 69);
+            Size = new Size(314, 81);
             ObjectivesTresureHuntGB.ResumeLayout(false);
             ObjectivesTresureHuntGB.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)ExecutionAmountNUD).EndInit();

@@ -81,7 +81,7 @@
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
             groupBox1.Padding = new Padding(4, 3, 4, 3);
-            groupBox1.Size = new Size(435, 145);
+            groupBox1.Size = new Size(435, 157);
             groupBox1.TabIndex = 0;
             groupBox1.TabStop = false;
             groupBox1.Text = "General";
@@ -90,7 +90,7 @@
             //
             ConfigVersionValueLL.AutoSize = true;
             ConfigVersionValueLL.ForeColor = Color.FromArgb(230, 230, 230);
-            ConfigVersionValueLL.Location = new Point(11, 28);
+            ConfigVersionValueLL.Location = new Point(11, 40);
             ConfigVersionValueLL.Margin = new Padding(4, 0, 4, 0);
             ConfigVersionValueLL.Name = "ConfigVersionValueLL";
             ConfigVersionValueLL.TabIndex = 0;
@@ -100,7 +100,7 @@
             //
             ConfigVersionValueL.AutoSize = true;
             ConfigVersionValueL.ForeColor = Color.FromArgb(230, 230, 230);
-            ConfigVersionValueL.Location = new Point(190, 28);
+            ConfigVersionValueL.Location = new Point(190, 40);
             ConfigVersionValueL.Name = "ConfigVersionValueL";
             ConfigVersionValueL.TabIndex = 1;
             //
@@ -108,7 +108,7 @@
             //
             DebugLoggingCBL.AutoSize = true;
             DebugLoggingCBL.ForeColor = Color.FromArgb(230, 230, 230);
-            DebugLoggingCBL.Location = new Point(11, 54);
+            DebugLoggingCBL.Location = new Point(11, 66);
             DebugLoggingCBL.Margin = new Padding(4, 0, 4, 0);
             DebugLoggingCBL.Name = "DebugLoggingCBL";
             DebugLoggingCBL.TabIndex = 2;
@@ -117,7 +117,7 @@
             // DebugLoggingCB
             //
             DebugLoggingCB.AutoSize = true;
-            DebugLoggingCB.Location = new Point(190, 54);
+            DebugLoggingCB.Location = new Point(190, 66);
             DebugLoggingCB.Margin = new Padding(4, 3, 4, 3);
             DebugLoggingCB.Name = "DebugLoggingCB";
             DebugLoggingCB.Size = new Size(15, 14);
@@ -128,7 +128,7 @@
             //
             BroadcastEnabledCBL.AutoSize = true;
             BroadcastEnabledCBL.ForeColor = Color.FromArgb(230, 230, 230);
-            BroadcastEnabledCBL.Location = new Point(11, 83);
+            BroadcastEnabledCBL.Location = new Point(11, 95);
             BroadcastEnabledCBL.Margin = new Padding(4, 0, 4, 0);
             BroadcastEnabledCBL.Name = "BroadcastEnabledCBL";
             BroadcastEnabledCBL.TabIndex = 4;
@@ -137,7 +137,7 @@
             // BroadcastEnabledCB
             //
             BroadcastEnabledCB.AutoSize = true;
-            BroadcastEnabledCB.Location = new Point(190, 83);
+            BroadcastEnabledCB.Location = new Point(190, 95);
             BroadcastEnabledCB.Margin = new Padding(4, 3, 4, 3);
             BroadcastEnabledCB.Name = "BroadcastEnabledCB";
             BroadcastEnabledCB.Size = new Size(15, 14);
@@ -148,7 +148,7 @@
             //
             BlowoutEnabledCBL.AutoSize = true;
             BlowoutEnabledCBL.ForeColor = Color.FromArgb(230, 230, 230);
-            BlowoutEnabledCBL.Location = new Point(11, 112);
+            BlowoutEnabledCBL.Location = new Point(11, 124);
             BlowoutEnabledCBL.Margin = new Padding(4, 0, 4, 0);
             BlowoutEnabledCBL.Name = "BlowoutEnabledCBL";
             BlowoutEnabledCBL.TabIndex = 6;
@@ -157,7 +157,7 @@
             // BlowoutEnabledCB
             //
             BlowoutEnabledCB.AutoSize = true;
-            BlowoutEnabledCB.Location = new Point(190, 112);
+            BlowoutEnabledCB.Location = new Point(190, 124);
             BlowoutEnabledCB.Margin = new Padding(4, 3, 4, 3);
             BlowoutEnabledCB.Name = "BlowoutEnabledCB";
             BlowoutEnabledCB.Size = new Size(15, 14);
@@ -176,11 +176,11 @@
             groupBox2.Controls.Add(RestartIntervalHoursNUD);
             groupBox2.Controls.Add(MinRealHoursBetweenEventsNUDL);
             groupBox2.Controls.Add(MinRealHoursBetweenEventsNUD);
-            groupBox2.Location = new Point(0, 151);
+            groupBox2.Location = new Point(0, 163);
             groupBox2.Margin = new Padding(4, 3, 4, 3);
             groupBox2.Name = "groupBox2";
             groupBox2.Padding = new Padding(4, 3, 4, 3);
-            groupBox2.Size = new Size(435, 174);
+            groupBox2.Size = new Size(435, 186);
             groupBox2.TabIndex = 1;
             groupBox2.TabStop = false;
             groupBox2.Text = "Event Pool";
@@ -189,7 +189,7 @@
             //
             RunEventManagerCBL.AutoSize = true;
             RunEventManagerCBL.ForeColor = Color.FromArgb(230, 230, 230);
-            RunEventManagerCBL.Location = new Point(11, 25);
+            RunEventManagerCBL.Location = new Point(11, 37);
             RunEventManagerCBL.Margin = new Padding(4, 0, 4, 0);
             RunEventManagerCBL.Name = "RunEventManagerCBL";
             RunEventManagerCBL.TabIndex = 8;
@@ -198,7 +198,7 @@
             // RunEventManagerCB
             //
             RunEventManagerCB.AutoSize = true;
-            RunEventManagerCB.Location = new Point(190, 25);
+            RunEventManagerCB.Location = new Point(190, 37);
             RunEventManagerCB.Margin = new Padding(4, 3, 4, 3);
             RunEventManagerCB.Name = "RunEventManagerCB";
             RunEventManagerCB.Size = new Size(15, 14);
@@ -209,7 +209,7 @@
             //
             EventWeightNUDL.AutoSize = true;
             EventWeightNUDL.ForeColor = Color.FromArgb(230, 230, 230);
-            EventWeightNUDL.Location = new Point(11, 57);
+            EventWeightNUDL.Location = new Point(11, 69);
             EventWeightNUDL.Margin = new Padding(4, 0, 4, 0);
             EventWeightNUDL.Name = "EventWeightNUDL";
             EventWeightNUDL.TabIndex = 10;
@@ -221,21 +221,21 @@
             EventWeightNUD.DecimalPlaces = 2;
             EventWeightNUD.ForeColor = Color.FromArgb(230, 230, 230);
             EventWeightNUD.Increment = new decimal(new int[] { 1, 0, 0, 65536 });
-            EventWeightNUD.Location = new Point(190, 54);
+            EventWeightNUD.Location = new Point(190, 66);
             EventWeightNUD.Margin = new Padding(4, 3, 4, 3);
             EventWeightNUD.Maximum = new decimal(new int[] { 1000, 0, 0, 0 });
             EventWeightNUD.BorderStyle = BorderStyle.None;
+            EventWeightNUD.TextAlign = HorizontalAlignment.Right;
             EventWeightNUD.Name = "EventWeightNUD";
             EventWeightNUD.Size = new Size(230, 23);
             EventWeightNUD.TabIndex = 11;
-            EventWeightNUD.TextAlign = HorizontalAlignment.Center;
             EventWeightNUD.ValueChanged += EventWeightNUD_ValueChanged;
             //
             // EventCooldownSecondsNUDL
             //
             EventCooldownSecondsNUDL.AutoSize = true;
             EventCooldownSecondsNUDL.ForeColor = Color.FromArgb(230, 230, 230);
-            EventCooldownSecondsNUDL.Location = new Point(11, 86);
+            EventCooldownSecondsNUDL.Location = new Point(11, 98);
             EventCooldownSecondsNUDL.Margin = new Padding(4, 0, 4, 0);
             EventCooldownSecondsNUDL.Name = "EventCooldownSecondsNUDL";
             EventCooldownSecondsNUDL.TabIndex = 12;
@@ -245,21 +245,21 @@
             //
             EventCooldownSecondsNUD.BackColor = Color.FromArgb(56, 56, 56);
             EventCooldownSecondsNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            EventCooldownSecondsNUD.Location = new Point(190, 83);
+            EventCooldownSecondsNUD.Location = new Point(190, 95);
             EventCooldownSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             EventCooldownSecondsNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             EventCooldownSecondsNUD.BorderStyle = BorderStyle.None;
+            EventCooldownSecondsNUD.TextAlign = HorizontalAlignment.Right;
             EventCooldownSecondsNUD.Name = "EventCooldownSecondsNUD";
             EventCooldownSecondsNUD.Size = new Size(230, 23);
             EventCooldownSecondsNUD.TabIndex = 13;
-            EventCooldownSecondsNUD.TextAlign = HorizontalAlignment.Center;
             EventCooldownSecondsNUD.ValueChanged += EventCooldownSecondsNUD_ValueChanged;
             //
             // RestartIntervalHoursNUDL
             //
             RestartIntervalHoursNUDL.AutoSize = true;
             RestartIntervalHoursNUDL.ForeColor = Color.FromArgb(230, 230, 230);
-            RestartIntervalHoursNUDL.Location = new Point(11, 115);
+            RestartIntervalHoursNUDL.Location = new Point(11, 127);
             RestartIntervalHoursNUDL.Margin = new Padding(4, 0, 4, 0);
             RestartIntervalHoursNUDL.Name = "RestartIntervalHoursNUDL";
             RestartIntervalHoursNUDL.TabIndex = 14;
@@ -270,21 +270,21 @@
             RestartIntervalHoursNUD.BackColor = Color.FromArgb(56, 56, 56);
             RestartIntervalHoursNUD.DecimalPlaces = 2;
             RestartIntervalHoursNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            RestartIntervalHoursNUD.Location = new Point(190, 112);
+            RestartIntervalHoursNUD.Location = new Point(190, 124);
             RestartIntervalHoursNUD.Margin = new Padding(4, 3, 4, 3);
             RestartIntervalHoursNUD.Maximum = new decimal(new int[] { 1000, 0, 0, 0 });
             RestartIntervalHoursNUD.BorderStyle = BorderStyle.None;
+            RestartIntervalHoursNUD.TextAlign = HorizontalAlignment.Right;
             RestartIntervalHoursNUD.Name = "RestartIntervalHoursNUD";
             RestartIntervalHoursNUD.Size = new Size(230, 23);
             RestartIntervalHoursNUD.TabIndex = 15;
-            RestartIntervalHoursNUD.TextAlign = HorizontalAlignment.Center;
             RestartIntervalHoursNUD.ValueChanged += RestartIntervalHoursNUD_ValueChanged;
             //
             // MinRealHoursBetweenEventsNUDL
             //
             MinRealHoursBetweenEventsNUDL.AutoSize = true;
             MinRealHoursBetweenEventsNUDL.ForeColor = Color.FromArgb(230, 230, 230);
-            MinRealHoursBetweenEventsNUDL.Location = new Point(11, 144);
+            MinRealHoursBetweenEventsNUDL.Location = new Point(11, 156);
             MinRealHoursBetweenEventsNUDL.Margin = new Padding(4, 0, 4, 0);
             MinRealHoursBetweenEventsNUDL.Name = "MinRealHoursBetweenEventsNUDL";
             MinRealHoursBetweenEventsNUDL.TabIndex = 16;
@@ -295,14 +295,14 @@
             MinRealHoursBetweenEventsNUD.BackColor = Color.FromArgb(56, 56, 56);
             MinRealHoursBetweenEventsNUD.DecimalPlaces = 2;
             MinRealHoursBetweenEventsNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            MinRealHoursBetweenEventsNUD.Location = new Point(190, 141);
+            MinRealHoursBetweenEventsNUD.Location = new Point(190, 153);
             MinRealHoursBetweenEventsNUD.Margin = new Padding(4, 3, 4, 3);
             MinRealHoursBetweenEventsNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             MinRealHoursBetweenEventsNUD.BorderStyle = BorderStyle.None;
+            MinRealHoursBetweenEventsNUD.TextAlign = HorizontalAlignment.Right;
             MinRealHoursBetweenEventsNUD.Name = "MinRealHoursBetweenEventsNUD";
             MinRealHoursBetweenEventsNUD.Size = new Size(230, 23);
             MinRealHoursBetweenEventsNUD.TabIndex = 17;
-            MinRealHoursBetweenEventsNUD.TextAlign = HorizontalAlignment.Center;
             MinRealHoursBetweenEventsNUD.ValueChanged += MinRealHoursBetweenEventsNUD_ValueChanged;
             //
             // groupBox3
@@ -313,11 +313,11 @@
             groupBox3.Controls.Add(MidPhaseSecondsNUD);
             groupBox3.Controls.Add(QuestContainerRefillMinutesNUDL);
             groupBox3.Controls.Add(QuestContainerRefillMinutesNUD);
-            groupBox3.Location = new Point(0, 331);
+            groupBox3.Location = new Point(0, 355);
             groupBox3.Margin = new Padding(4, 3, 4, 3);
             groupBox3.Name = "groupBox3";
             groupBox3.Padding = new Padding(4, 3, 4, 3);
-            groupBox3.Size = new Size(435, 116);
+            groupBox3.Size = new Size(435, 128);
             groupBox3.TabIndex = 2;
             groupBox3.TabStop = false;
             groupBox3.Text = "Event Run";
@@ -326,7 +326,7 @@
             //
             InitPhaseSecondsNUDL.AutoSize = true;
             InitPhaseSecondsNUDL.ForeColor = Color.FromArgb(230, 230, 230);
-            InitPhaseSecondsNUDL.Location = new Point(11, 28);
+            InitPhaseSecondsNUDL.Location = new Point(11, 40);
             InitPhaseSecondsNUDL.Margin = new Padding(4, 0, 4, 0);
             InitPhaseSecondsNUDL.Name = "InitPhaseSecondsNUDL";
             InitPhaseSecondsNUDL.TabIndex = 18;
@@ -336,21 +336,21 @@
             //
             InitPhaseSecondsNUD.BackColor = Color.FromArgb(56, 56, 56);
             InitPhaseSecondsNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            InitPhaseSecondsNUD.Location = new Point(190, 25);
+            InitPhaseSecondsNUD.Location = new Point(190, 37);
             InitPhaseSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             InitPhaseSecondsNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             InitPhaseSecondsNUD.BorderStyle = BorderStyle.None;
+            InitPhaseSecondsNUD.TextAlign = HorizontalAlignment.Right;
             InitPhaseSecondsNUD.Name = "InitPhaseSecondsNUD";
             InitPhaseSecondsNUD.Size = new Size(230, 23);
             InitPhaseSecondsNUD.TabIndex = 19;
-            InitPhaseSecondsNUD.TextAlign = HorizontalAlignment.Center;
             InitPhaseSecondsNUD.ValueChanged += InitPhaseSecondsNUD_ValueChanged;
             //
             // MidPhaseSecondsNUDL
             //
             MidPhaseSecondsNUDL.AutoSize = true;
             MidPhaseSecondsNUDL.ForeColor = Color.FromArgb(230, 230, 230);
-            MidPhaseSecondsNUDL.Location = new Point(11, 57);
+            MidPhaseSecondsNUDL.Location = new Point(11, 69);
             MidPhaseSecondsNUDL.Margin = new Padding(4, 0, 4, 0);
             MidPhaseSecondsNUDL.Name = "MidPhaseSecondsNUDL";
             MidPhaseSecondsNUDL.TabIndex = 20;
@@ -360,21 +360,21 @@
             //
             MidPhaseSecondsNUD.BackColor = Color.FromArgb(56, 56, 56);
             MidPhaseSecondsNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            MidPhaseSecondsNUD.Location = new Point(190, 54);
+            MidPhaseSecondsNUD.Location = new Point(190, 66);
             MidPhaseSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             MidPhaseSecondsNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             MidPhaseSecondsNUD.BorderStyle = BorderStyle.None;
+            MidPhaseSecondsNUD.TextAlign = HorizontalAlignment.Right;
             MidPhaseSecondsNUD.Name = "MidPhaseSecondsNUD";
             MidPhaseSecondsNUD.Size = new Size(230, 23);
             MidPhaseSecondsNUD.TabIndex = 21;
-            MidPhaseSecondsNUD.TextAlign = HorizontalAlignment.Center;
             MidPhaseSecondsNUD.ValueChanged += MidPhaseSecondsNUD_ValueChanged;
             //
             // QuestContainerRefillMinutesNUDL
             //
             QuestContainerRefillMinutesNUDL.AutoSize = true;
             QuestContainerRefillMinutesNUDL.ForeColor = Color.FromArgb(230, 230, 230);
-            QuestContainerRefillMinutesNUDL.Location = new Point(11, 86);
+            QuestContainerRefillMinutesNUDL.Location = new Point(11, 98);
             QuestContainerRefillMinutesNUDL.Margin = new Padding(4, 0, 4, 0);
             QuestContainerRefillMinutesNUDL.Name = "QuestContainerRefillMinutesNUDL";
             QuestContainerRefillMinutesNUDL.TabIndex = 22;
@@ -385,14 +385,14 @@
             QuestContainerRefillMinutesNUD.BackColor = Color.FromArgb(56, 56, 56);
             QuestContainerRefillMinutesNUD.DecimalPlaces = 2;
             QuestContainerRefillMinutesNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            QuestContainerRefillMinutesNUD.Location = new Point(190, 83);
+            QuestContainerRefillMinutesNUD.Location = new Point(190, 95);
             QuestContainerRefillMinutesNUD.Margin = new Padding(4, 3, 4, 3);
             QuestContainerRefillMinutesNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             QuestContainerRefillMinutesNUD.BorderStyle = BorderStyle.None;
+            QuestContainerRefillMinutesNUD.TextAlign = HorizontalAlignment.Right;
             QuestContainerRefillMinutesNUD.Name = "QuestContainerRefillMinutesNUD";
             QuestContainerRefillMinutesNUD.Size = new Size(230, 23);
             QuestContainerRefillMinutesNUD.TabIndex = 23;
-            QuestContainerRefillMinutesNUD.TextAlign = HorizontalAlignment.Center;
             QuestContainerRefillMinutesNUD.ValueChanged += QuestContainerRefillMinutesNUD_ValueChanged;
             //
             // CapareDeadSignalGeneralControl
@@ -405,7 +405,7 @@
             Controls.Add(groupBox3);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "CapareDeadSignalGeneralControl";
-            Size = new Size(435, 447);
+            Size = new Size(435, 483);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             groupBox2.ResumeLayout(false);

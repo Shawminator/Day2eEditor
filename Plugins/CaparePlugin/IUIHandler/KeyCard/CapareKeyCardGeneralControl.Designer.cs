@@ -51,7 +51,7 @@
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
             groupBox1.Padding = new Padding(4, 3, 4, 3);
-            groupBox1.Size = new Size(435, 115);
+            groupBox1.Size = new Size(435, 127);
             groupBox1.TabIndex = 6;
             groupBox1.TabStop = false;
             groupBox1.Text = "General";
@@ -60,7 +60,7 @@
             //
             LockedDoorsEnabledL.AutoSize = true;
             LockedDoorsEnabledL.ForeColor = Color.FromArgb(230, 230, 230);
-            LockedDoorsEnabledL.Location = new Point(11, 25);
+            LockedDoorsEnabledL.Location = new Point(11, 37);
             LockedDoorsEnabledL.Margin = new Padding(4, 0, 4, 0);
             LockedDoorsEnabledL.Name = "LockedDoorsEnabledL";
             LockedDoorsEnabledL.Size = new Size(140, 15);
@@ -70,7 +70,7 @@
             // LockedDoorsEnabledCB
             //
             LockedDoorsEnabledCB.AutoSize = true;
-            LockedDoorsEnabledCB.Location = new Point(190, 25);
+            LockedDoorsEnabledCB.Location = new Point(190, 37);
             LockedDoorsEnabledCB.Margin = new Padding(4, 3, 4, 3);
             LockedDoorsEnabledCB.Name = "LockedDoorsEnabledCB";
             LockedDoorsEnabledCB.Size = new Size(15, 14);
@@ -81,7 +81,7 @@
             //
             AdminToolsEnabledL.AutoSize = true;
             AdminToolsEnabledL.ForeColor = Color.FromArgb(230, 230, 230);
-            AdminToolsEnabledL.Location = new Point(11, 54);
+            AdminToolsEnabledL.Location = new Point(11, 66);
             AdminToolsEnabledL.Margin = new Padding(4, 0, 4, 0);
             AdminToolsEnabledL.Name = "AdminToolsEnabledL";
             AdminToolsEnabledL.Size = new Size(126, 15);
@@ -91,7 +91,7 @@
             // AdminToolsEnabledCB
             //
             AdminToolsEnabledCB.AutoSize = true;
-            AdminToolsEnabledCB.Location = new Point(190, 54);
+            AdminToolsEnabledCB.Location = new Point(190, 66);
             AdminToolsEnabledCB.Margin = new Padding(4, 3, 4, 3);
             AdminToolsEnabledCB.Name = "AdminToolsEnabledCB";
             AdminToolsEnabledCB.Size = new Size(15, 14);
@@ -102,7 +102,7 @@
             //
             LogDoorOpensL.AutoSize = true;
             LogDoorOpensL.ForeColor = Color.FromArgb(230, 230, 230);
-            LogDoorOpensL.Location = new Point(11, 83);
+            LogDoorOpensL.Location = new Point(11, 95);
             LogDoorOpensL.Margin = new Padding(4, 0, 4, 0);
             LogDoorOpensL.Name = "LogDoorOpensL";
             LogDoorOpensL.Size = new Size(147, 15);
@@ -112,7 +112,7 @@
             // LogDoorOpensCB
             //
             LogDoorOpensCB.AutoSize = true;
-            LogDoorOpensCB.Location = new Point(190, 83);
+            LogDoorOpensCB.Location = new Point(190, 95);
             LogDoorOpensCB.Margin = new Padding(4, 3, 4, 3);
             LogDoorOpensCB.Name = "LogDoorOpensCB";
             LogDoorOpensCB.Size = new Size(15, 14);
@@ -127,7 +127,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "CapareKeyCardGeneralControl";
-            Size = new Size(435, 121);
+            Size = new Size(435, 133);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
 

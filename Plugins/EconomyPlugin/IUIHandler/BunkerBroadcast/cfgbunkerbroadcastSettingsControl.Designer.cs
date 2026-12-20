@@ -52,7 +52,7 @@
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
             groupBox1.Padding = new Padding(4, 3, 4, 3);
-            groupBox1.Size = new Size(414, 121);
+            groupBox1.Size = new Size(414, 133);
             groupBox1.TabIndex = 0;
             groupBox1.TabStop = false;
             groupBox1.Text = "Bunker Settings";
@@ -61,7 +61,7 @@
             // 
             label1.AutoSize = true;
             label1.ForeColor = Color.FromArgb(230, 230, 230);
-            label1.Location = new Point(14, 25);
+            label1.Location = new Point(14, 37);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
             label1.TabIndex = 1;
@@ -71,22 +71,22 @@
             // 
             numberOfActiveNUD.BackColor = Color.FromArgb(56, 56, 56);
             numberOfActiveNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            numberOfActiveNUD.Location = new Point(271, 23);
+            numberOfActiveNUD.Location = new Point(271, 35);
             numberOfActiveNUD.Margin = new Padding(4, 3, 4, 3);
             numberOfActiveNUD.Maximum = new decimal(new int[] { 30, 0, 0, 0 });
             numberOfActiveNUD.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
             numberOfActiveNUD.BorderStyle = BorderStyle.None;
+            numberOfActiveNUD.TextAlign = HorizontalAlignment.Right;
             numberOfActiveNUD.Name = "numberOfActiveNUD";
             numberOfActiveNUD.Size = new Size(113, 23);
             numberOfActiveNUD.TabIndex = 2;
-            numberOfActiveNUD.TextAlign = HorizontalAlignment.Center;
             numberOfActiveNUD.ValueChanged += numberOfActiveNUD_ValueChanged;
             // 
             // label2
             // 
             label2.AutoSize = true;
             label2.ForeColor = Color.FromArgb(230, 230, 230);
-            label2.Location = new Point(14, 55);
+            label2.Location = new Point(14, 67);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
             label2.TabIndex = 3;
@@ -96,22 +96,22 @@
             // 
             lockCodeLengthNUD.BackColor = Color.FromArgb(56, 56, 56);
             lockCodeLengthNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            lockCodeLengthNUD.Location = new Point(271, 53);
+            lockCodeLengthNUD.Location = new Point(271, 65);
             lockCodeLengthNUD.Margin = new Padding(4, 3, 4, 3);
             lockCodeLengthNUD.Maximum = new decimal(new int[] { 6, 0, 0, 0 });
             lockCodeLengthNUD.Minimum = new decimal(new int[] { 3, 0, 0, 0 });
             lockCodeLengthNUD.BorderStyle = BorderStyle.None;
+            lockCodeLengthNUD.TextAlign = HorizontalAlignment.Right;
             lockCodeLengthNUD.Name = "lockCodeLengthNUD";
             lockCodeLengthNUD.Size = new Size(113, 23);
             lockCodeLengthNUD.TabIndex = 4;
-            lockCodeLengthNUD.TextAlign = HorizontalAlignment.Center;
             lockCodeLengthNUD.ValueChanged += lockCodeLengthNUD_ValueChanged;
             // 
             // label3
             // 
             label3.AutoSize = true;
             label3.ForeColor = Color.FromArgb(230, 230, 230);
-            label3.Location = new Point(14, 85);
+            label3.Location = new Point(14, 97);
             label3.Margin = new Padding(4, 0, 4, 0);
             label3.Name = "label3";
             label3.TabIndex = 5;
@@ -121,7 +121,7 @@
             // 
             lockCodeModeCB.BackColor = Color.FromArgb(56, 56, 56);
             lockCodeModeCB.ForeColor = Color.FromArgb(230, 230, 230);
-            lockCodeModeCB.Location = new Point(200, 83);
+            lockCodeModeCB.Location = new Point(200, 95);
             lockCodeModeCB.Name = "lockCodeModeCB";
             lockCodeModeCB.Size = new Size(184, 23);
             lockCodeModeCB.TabIndex = 6;
@@ -135,7 +135,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "cfgbunkerbroadcastSettingsControl";
-            Size = new Size(414, 121);
+            Size = new Size(414, 133);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)numberOfActiveNUD).EndInit();

@@ -30,10 +30,10 @@
         {
             groupBox29 = new Day2eEditor.DarkGroupBox();
             label9 = new Label();
-            ExpansionNewsFeedLinkSettingURLTB = new TextBox();
+            ExpansionNewsFeedLinkSettingURLTB = new Day2eEditor.DarkTextBox();
             label7 = new Label();
-            ExpansionNewsFeedLinkSettingLabelTB = new TextBox();
-            ExpansionNewsFeedLinkSettingIconTB = new TextBox();
+            ExpansionNewsFeedLinkSettingLabelTB = new Day2eEditor.DarkTextBox();
+            ExpansionNewsFeedLinkSettingIconTB = new Day2eEditor.DarkTextBox();
             label8 = new Label();
             groupBox29.SuspendLayout();
             SuspendLayout();
@@ -50,7 +50,7 @@
             groupBox29.Margin = new Padding(4, 3, 4, 3);
             groupBox29.Name = "groupBox29";
             groupBox29.Padding = new Padding(4, 3, 4, 3);
-            groupBox29.Size = new Size(393, 123);
+            groupBox29.Size = new Size(393, 135);
             groupBox29.TabIndex = 18;
             groupBox29.TabStop = false;
             groupBox29.Text = "Social Media Settings";
@@ -58,7 +58,7 @@
             // label9
             // 
             label9.AutoSize = true;
-            label9.Location = new Point(12, 87);
+            label9.Location = new Point(12, 99);
             label9.Margin = new Padding(4, 0, 4, 0);
             label9.Name = "label9";
             label9.Size = new Size(28, 15);
@@ -69,7 +69,7 @@
             // 
             ExpansionNewsFeedLinkSettingURLTB.BackColor = Color.FromArgb(56, 56, 56);
             ExpansionNewsFeedLinkSettingURLTB.ForeColor = Color.FromArgb(230, 230, 230);
-            ExpansionNewsFeedLinkSettingURLTB.Location = new Point(55, 84);
+            ExpansionNewsFeedLinkSettingURLTB.Location = new Point(55, 96);
             ExpansionNewsFeedLinkSettingURLTB.Margin = new Padding(4, 3, 4, 3);
             ExpansionNewsFeedLinkSettingURLTB.BorderStyle = BorderStyle.FixedSingle;
             ExpansionNewsFeedLinkSettingURLTB.Name = "ExpansionNewsFeedLinkSettingURLTB";
@@ -80,7 +80,7 @@
             // label7
             // 
             label7.AutoSize = true;
-            label7.Location = new Point(12, 58);
+            label7.Location = new Point(12, 70);
             label7.Margin = new Padding(4, 0, 4, 0);
             label7.Name = "label7";
             label7.Size = new Size(30, 15);
@@ -91,7 +91,7 @@
             // 
             ExpansionNewsFeedLinkSettingLabelTB.BackColor = Color.FromArgb(56, 56, 56);
             ExpansionNewsFeedLinkSettingLabelTB.ForeColor = Color.FromArgb(230, 230, 230);
-            ExpansionNewsFeedLinkSettingLabelTB.Location = new Point(55, 26);
+            ExpansionNewsFeedLinkSettingLabelTB.Location = new Point(55, 38);
             ExpansionNewsFeedLinkSettingLabelTB.Margin = new Padding(4, 3, 4, 3);
             ExpansionNewsFeedLinkSettingLabelTB.BorderStyle = BorderStyle.FixedSingle;
             ExpansionNewsFeedLinkSettingLabelTB.Name = "ExpansionNewsFeedLinkSettingLabelTB";
@@ -103,7 +103,7 @@
             // 
             ExpansionNewsFeedLinkSettingIconTB.BackColor = Color.FromArgb(56, 56, 56);
             ExpansionNewsFeedLinkSettingIconTB.ForeColor = Color.FromArgb(230, 230, 230);
-            ExpansionNewsFeedLinkSettingIconTB.Location = new Point(55, 55);
+            ExpansionNewsFeedLinkSettingIconTB.Location = new Point(55, 67);
             ExpansionNewsFeedLinkSettingIconTB.Margin = new Padding(4, 3, 4, 3);
             ExpansionNewsFeedLinkSettingIconTB.BorderStyle = BorderStyle.FixedSingle;
             ExpansionNewsFeedLinkSettingIconTB.Name = "ExpansionNewsFeedLinkSettingIconTB";
@@ -114,7 +114,7 @@
             // label8
             // 
             label8.AutoSize = true;
-            label8.Location = new Point(12, 29);
+            label8.Location = new Point(12, 41);
             label8.Margin = new Padding(4, 0, 4, 0);
             label8.Name = "label8";
             label8.Size = new Size(35, 15);
@@ -129,7 +129,7 @@
             Controls.Add(groupBox29);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionSocialMediaSettingsLinkControl";
-            Size = new Size(393, 123);
+            Size = new Size(393, 135);
             groupBox29.ResumeLayout(false);
             groupBox29.PerformLayout();
             ResumeLayout(false);
@@ -138,11 +138,11 @@
         #endregion
 
         private Day2eEditor.DarkGroupBox groupBox29;
-        private TextBox ExpansionNewsFeedLinkSettingLabelTB;
+        private Day2eEditor.DarkTextBox ExpansionNewsFeedLinkSettingLabelTB;
         private Label label8;
         private Label label9;
-        private TextBox ExpansionNewsFeedLinkSettingIconTB;
-        private TextBox ExpansionNewsFeedLinkSettingURLTB;
+        private Day2eEditor.DarkTextBox ExpansionNewsFeedLinkSettingIconTB;
+        private Day2eEditor.DarkTextBox ExpansionNewsFeedLinkSettingURLTB;
         private Label label7;
     }
 }

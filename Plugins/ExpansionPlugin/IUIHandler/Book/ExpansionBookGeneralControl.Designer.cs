@@ -60,7 +60,7 @@
             groupBox11.Margin = new Padding(4, 3, 4, 3);
             groupBox11.Name = "groupBox11";
             groupBox11.Padding = new Padding(4, 3, 4, 3);
-            groupBox11.Size = new Size(567, 155);
+            groupBox11.Size = new Size(567, 167);
             groupBox11.TabIndex = 3;
             groupBox11.TabStop = false;
             groupBox11.Text = "Book General";
@@ -69,7 +69,7 @@
             // 
             EnableCraftingRecipesTabCB.AutoSize = true;
             EnableCraftingRecipesTabCB.ForeColor = Color.FromArgb(230, 230, 230);
-            EnableCraftingRecipesTabCB.Location = new Point(374, 27);
+            EnableCraftingRecipesTabCB.Location = new Point(374, 39);
             EnableCraftingRecipesTabCB.Margin = new Padding(4, 3, 4, 3);
             EnableCraftingRecipesTabCB.Name = "EnableCraftingRecipesTabCB";
             EnableCraftingRecipesTabCB.Size = new Size(172, 19);
@@ -82,7 +82,7 @@
             // 
             ShowPlayerFactionCB.AutoSize = true;
             ShowPlayerFactionCB.ForeColor = Color.FromArgb(230, 230, 230);
-            ShowPlayerFactionCB.Location = new Point(225, 128);
+            ShowPlayerFactionCB.Location = new Point(225, 140);
             ShowPlayerFactionCB.Margin = new Padding(4, 3, 4, 3);
             ShowPlayerFactionCB.Name = "ShowPlayerFactionCB";
             ShowPlayerFactionCB.Size = new Size(132, 19);
@@ -95,7 +95,7 @@
             // 
             ShowHaBStatsCB.AutoSize = true;
             ShowHaBStatsCB.ForeColor = Color.FromArgb(230, 230, 230);
-            ShowHaBStatsCB.Location = new Point(21, 128);
+            ShowHaBStatsCB.Location = new Point(21, 140);
             ShowHaBStatsCB.Margin = new Padding(4, 3, 4, 3);
             ShowHaBStatsCB.Name = "ShowHaBStatsCB";
             ShowHaBStatsCB.Size = new Size(111, 19);
@@ -108,7 +108,7 @@
             // 
             DisplayServerSettingsInServerInfoTabCB.AutoSize = true;
             DisplayServerSettingsInServerInfoTabCB.ForeColor = Color.FromArgb(230, 230, 230);
-            DisplayServerSettingsInServerInfoTabCB.Location = new Point(225, 104);
+            DisplayServerSettingsInServerInfoTabCB.Location = new Point(225, 116);
             DisplayServerSettingsInServerInfoTabCB.Margin = new Padding(4, 3, 4, 3);
             DisplayServerSettingsInServerInfoTabCB.Name = "DisplayServerSettingsInServerInfoTabCB";
             DisplayServerSettingsInServerInfoTabCB.Size = new Size(238, 19);
@@ -121,7 +121,7 @@
             // 
             EnableBookMenuCB.AutoSize = true;
             EnableBookMenuCB.ForeColor = Color.FromArgb(230, 230, 230);
-            EnableBookMenuCB.Location = new Point(225, 53);
+            EnableBookMenuCB.Location = new Point(225, 65);
             EnableBookMenuCB.Margin = new Padding(4, 3, 4, 3);
             EnableBookMenuCB.Name = "EnableBookMenuCB";
             EnableBookMenuCB.Size = new Size(125, 19);
@@ -134,7 +134,7 @@
             // 
             CreateBookmarksCB.AutoSize = true;
             CreateBookmarksCB.ForeColor = Color.FromArgb(230, 230, 230);
-            CreateBookmarksCB.Location = new Point(225, 80);
+            CreateBookmarksCB.Location = new Point(225, 92);
             CreateBookmarksCB.Margin = new Padding(4, 3, 4, 3);
             CreateBookmarksCB.Name = "CreateBookmarksCB";
             CreateBookmarksCB.Size = new Size(122, 19);
@@ -147,7 +147,7 @@
             // 
             EnableTerritoryTabCB.AutoSize = true;
             EnableTerritoryTabCB.ForeColor = Color.FromArgb(230, 230, 230);
-            EnableTerritoryTabCB.Location = new Point(225, 27);
+            EnableTerritoryTabCB.Location = new Point(225, 39);
             EnableTerritoryTabCB.Margin = new Padding(4, 3, 4, 3);
             EnableTerritoryTabCB.Name = "EnableTerritoryTabCB";
             EnableTerritoryTabCB.Size = new Size(130, 19);
@@ -160,7 +160,7 @@
             // 
             EnableServerRulesTabCB.AutoSize = true;
             EnableServerRulesTabCB.ForeColor = Color.FromArgb(230, 230, 230);
-            EnableServerRulesTabCB.Location = new Point(21, 104);
+            EnableServerRulesTabCB.Location = new Point(21, 116);
             EnableServerRulesTabCB.Margin = new Padding(4, 3, 4, 3);
             EnableServerRulesTabCB.Name = "EnableServerRulesTabCB";
             EnableServerRulesTabCB.Size = new Size(149, 19);
@@ -173,7 +173,7 @@
             // 
             EnableServerInfoTabCB.AutoSize = true;
             EnableServerInfoTabCB.ForeColor = Color.FromArgb(230, 230, 230);
-            EnableServerInfoTabCB.Location = new Point(21, 80);
+            EnableServerInfoTabCB.Location = new Point(21, 92);
             EnableServerInfoTabCB.Margin = new Padding(4, 3, 4, 3);
             EnableServerInfoTabCB.Name = "EnableServerInfoTabCB";
             EnableServerInfoTabCB.Size = new Size(142, 19);
@@ -186,7 +186,7 @@
             // 
             EnablePartyTabCB.AutoSize = true;
             EnablePartyTabCB.ForeColor = Color.FromArgb(230, 230, 230);
-            EnablePartyTabCB.Location = new Point(21, 53);
+            EnablePartyTabCB.Location = new Point(21, 65);
             EnablePartyTabCB.Margin = new Padding(4, 3, 4, 3);
             EnablePartyTabCB.Name = "EnablePartyTabCB";
             EnablePartyTabCB.Size = new Size(113, 19);
@@ -199,7 +199,7 @@
             // 
             EnableStatusTabCB.AutoSize = true;
             EnableStatusTabCB.ForeColor = Color.FromArgb(230, 230, 230);
-            EnableStatusTabCB.Location = new Point(21, 27);
+            EnableStatusTabCB.Location = new Point(21, 39);
             EnableStatusTabCB.Margin = new Padding(4, 3, 4, 3);
             EnableStatusTabCB.Name = "EnableStatusTabCB";
             EnableStatusTabCB.Size = new Size(118, 19);
@@ -216,7 +216,7 @@
             Controls.Add(groupBox11);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionBookGeneralControl";
-            Size = new Size(567, 155);
+            Size = new Size(567, 167);
             groupBox11.ResumeLayout(false);
             groupBox11.PerformLayout();
             ResumeLayout(false);

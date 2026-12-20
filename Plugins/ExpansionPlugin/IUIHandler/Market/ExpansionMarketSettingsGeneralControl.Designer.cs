@@ -115,7 +115,7 @@
             groupBox7.Margin = new Padding(4, 3, 4, 3);
             groupBox7.Name = "groupBox7";
             groupBox7.Padding = new Padding(4, 3, 4, 3);
-            groupBox7.Size = new Size(441, 534);
+            groupBox7.Size = new Size(441, 546);
             groupBox7.TabIndex = 7;
             groupBox7.TabStop = false;
             groupBox7.Text = "General Settings";
@@ -124,7 +124,7 @@
             // 
             MarketSytemeEnabedcheckBox.AutoSize = true;
             MarketSytemeEnabedcheckBox.ForeColor = Color.FromArgb(230, 230, 230);
-            MarketSytemeEnabedcheckBox.Location = new Point(239, 26);
+            MarketSytemeEnabedcheckBox.Location = new Point(239, 38);
             MarketSytemeEnabedcheckBox.Margin = new Padding(4, 3, 4, 3);
             MarketSytemeEnabedcheckBox.Name = "MarketSytemeEnabedcheckBox";
             MarketSytemeEnabedcheckBox.Size = new Size(15, 14);
@@ -135,7 +135,7 @@
             // 
             ATMSytemeEnabledcheckBox.AutoSize = true;
             ATMSytemeEnabledcheckBox.ForeColor = Color.FromArgb(230, 230, 230);
-            ATMSytemeEnabledcheckBox.Location = new Point(239, 54);
+            ATMSytemeEnabledcheckBox.Location = new Point(239, 66);
             ATMSytemeEnabledcheckBox.Margin = new Padding(4, 3, 4, 3);
             ATMSytemeEnabledcheckBox.Name = "ATMSytemeEnabledcheckBox";
             ATMSytemeEnabledcheckBox.Size = new Size(15, 14);
@@ -145,7 +145,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(15, 85);
+            label1.Location = new Point(15, 97);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
             label1.Size = new Size(72, 15);
@@ -156,20 +156,20 @@
             // 
             MaxdepositUpDown.BackColor = Color.FromArgb(56, 56, 56);
             MaxdepositUpDown.ForeColor = Color.FromArgb(230, 230, 230);
-            MaxdepositUpDown.Location = new Point(239, 83);
+            MaxdepositUpDown.Location = new Point(239, 95);
             MaxdepositUpDown.Margin = new Padding(4, 3, 4, 3);
             MaxdepositUpDown.Maximum = new decimal(new int[] { -727379969, 232, 0, 0 });
             MaxdepositUpDown.BorderStyle = BorderStyle.None;
+            MaxdepositUpDown.TextAlign = HorizontalAlignment.Right;
             MaxdepositUpDown.Name = "MaxdepositUpDown";
             MaxdepositUpDown.Size = new Size(191, 23);
             MaxdepositUpDown.TabIndex = 2;
-            MaxdepositUpDown.TextAlign = HorizontalAlignment.Center;
             MaxdepositUpDown.ValueChanged += MaxdepositUpDown_ValueChanged;
             // 
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(15, 115);
+            label2.Location = new Point(15, 127);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
             label2.Size = new Size(88, 15);
@@ -180,21 +180,21 @@
             // 
             DefaultDepositUpDown.BackColor = Color.FromArgb(56, 56, 56);
             DefaultDepositUpDown.ForeColor = Color.FromArgb(230, 230, 230);
-            DefaultDepositUpDown.Location = new Point(239, 113);
+            DefaultDepositUpDown.Location = new Point(239, 125);
             DefaultDepositUpDown.Margin = new Padding(4, 3, 4, 3);
             DefaultDepositUpDown.Maximum = new decimal(new int[] { -727379969, 232, 0, 0 });
             DefaultDepositUpDown.BorderStyle = BorderStyle.None;
+            DefaultDepositUpDown.TextAlign = HorizontalAlignment.Right;
             DefaultDepositUpDown.Name = "DefaultDepositUpDown";
             DefaultDepositUpDown.Size = new Size(191, 23);
             DefaultDepositUpDown.TabIndex = 3;
-            DefaultDepositUpDown.TextAlign = HorizontalAlignment.Center;
             DefaultDepositUpDown.ValueChanged += DefaultDepositUpDown_ValueChanged;
             // 
             // ATMPlayerTransferEnabledcheckbox
             // 
             ATMPlayerTransferEnabledcheckbox.AutoSize = true;
             ATMPlayerTransferEnabledcheckbox.ForeColor = Color.FromArgb(230, 230, 230);
-            ATMPlayerTransferEnabledcheckbox.Location = new Point(239, 144);
+            ATMPlayerTransferEnabledcheckbox.Location = new Point(239, 156);
             ATMPlayerTransferEnabledcheckbox.Margin = new Padding(4, 3, 4, 3);
             ATMPlayerTransferEnabledcheckbox.Name = "ATMPlayerTransferEnabledcheckbox";
             ATMPlayerTransferEnabledcheckbox.Size = new Size(15, 14);
@@ -205,7 +205,7 @@
             // 
             ATMPartyLockerEnabledCheckBox.AutoSize = true;
             ATMPartyLockerEnabledCheckBox.ForeColor = Color.FromArgb(230, 230, 230);
-            ATMPartyLockerEnabledCheckBox.Location = new Point(239, 174);
+            ATMPartyLockerEnabledCheckBox.Location = new Point(239, 186);
             ATMPartyLockerEnabledCheckBox.Margin = new Padding(4, 3, 4, 3);
             ATMPartyLockerEnabledCheckBox.Name = "ATMPartyLockerEnabledCheckBox";
             ATMPartyLockerEnabledCheckBox.Size = new Size(15, 14);
@@ -215,7 +215,7 @@
             // label3
             // 
             label3.AutoSize = true;
-            label3.Location = new Point(15, 205);
+            label3.Location = new Point(15, 217);
             label3.Margin = new Padding(4, 0, 4, 0);
             label3.Name = "label3";
             label3.Size = new Size(101, 15);
@@ -226,21 +226,21 @@
             // 
             MaxPartyDepositMoneyUpDown.BackColor = Color.FromArgb(56, 56, 56);
             MaxPartyDepositMoneyUpDown.ForeColor = Color.FromArgb(230, 230, 230);
-            MaxPartyDepositMoneyUpDown.Location = new Point(239, 203);
+            MaxPartyDepositMoneyUpDown.Location = new Point(239, 215);
             MaxPartyDepositMoneyUpDown.Margin = new Padding(4, 3, 4, 3);
             MaxPartyDepositMoneyUpDown.Maximum = new decimal(new int[] { -727379969, 232, 0, 0 });
             MaxPartyDepositMoneyUpDown.BorderStyle = BorderStyle.None;
+            MaxPartyDepositMoneyUpDown.TextAlign = HorizontalAlignment.Right;
             MaxPartyDepositMoneyUpDown.Name = "MaxPartyDepositMoneyUpDown";
             MaxPartyDepositMoneyUpDown.Size = new Size(191, 23);
             MaxPartyDepositMoneyUpDown.TabIndex = 6;
-            MaxPartyDepositMoneyUpDown.TextAlign = HorizontalAlignment.Center;
             MaxPartyDepositMoneyUpDown.ValueChanged += MaxPartyDepositMoneyUpDown_ValueChanged;
             // 
             // UseWholeMapForATMPlayerListCheckBox
             // 
             UseWholeMapForATMPlayerListCheckBox.AutoSize = true;
             UseWholeMapForATMPlayerListCheckBox.ForeColor = Color.FromArgb(230, 230, 230);
-            UseWholeMapForATMPlayerListCheckBox.Location = new Point(239, 234);
+            UseWholeMapForATMPlayerListCheckBox.Location = new Point(239, 246);
             UseWholeMapForATMPlayerListCheckBox.Margin = new Padding(4, 3, 4, 3);
             UseWholeMapForATMPlayerListCheckBox.Name = "UseWholeMapForATMPlayerListCheckBox";
             UseWholeMapForATMPlayerListCheckBox.Size = new Size(15, 14);
@@ -251,7 +251,7 @@
             // 
             darkLabel48.AutoSize = true;
             darkLabel48.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel48.Location = new Point(15, 265);
+            darkLabel48.Location = new Point(15, 277);
             darkLabel48.Margin = new Padding(4, 0, 4, 0);
             darkLabel48.Name = "darkLabel48";
             darkLabel48.Size = new Size(94, 15);
@@ -263,21 +263,21 @@
             SellPricePercentNUD.BackColor = Color.FromArgb(56, 56, 56);
             SellPricePercentNUD.DecimalPlaces = 2;
             SellPricePercentNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            SellPricePercentNUD.Location = new Point(239, 263);
+            SellPricePercentNUD.Location = new Point(239, 275);
             SellPricePercentNUD.Margin = new Padding(4, 3, 4, 3);
             SellPricePercentNUD.Maximum = new decimal(new int[] { 200, 0, 0, 0 });
             SellPricePercentNUD.Minimum = new decimal(new int[] { 200, 0, 0, int.MinValue });
             SellPricePercentNUD.BorderStyle = BorderStyle.None;
+            SellPricePercentNUD.TextAlign = HorizontalAlignment.Right;
             SellPricePercentNUD.Name = "SellPricePercentNUD";
             SellPricePercentNUD.Size = new Size(191, 23);
             SellPricePercentNUD.TabIndex = 7;
-            SellPricePercentNUD.TextAlign = HorizontalAlignment.Center;
             SellPricePercentNUD.ValueChanged += SellPricePercentNUD_ValueChanged;
             // 
             // label8
             // 
             label8.AutoSize = true;
-            label8.Location = new Point(15, 295);
+            label8.Location = new Point(15, 307);
             label8.Margin = new Padding(4, 0, 4, 0);
             label8.Name = "label8";
             label8.Size = new Size(108, 15);
@@ -288,20 +288,20 @@
             // 
             NetworkBatchSizeNUD.BackColor = Color.FromArgb(56, 56, 56);
             NetworkBatchSizeNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            NetworkBatchSizeNUD.Location = new Point(239, 293);
+            NetworkBatchSizeNUD.Location = new Point(239, 305);
             NetworkBatchSizeNUD.Margin = new Padding(4, 3, 4, 3);
             NetworkBatchSizeNUD.Maximum = new decimal(new int[] { -727379969, 232, 0, 0 });
             NetworkBatchSizeNUD.BorderStyle = BorderStyle.None;
+            NetworkBatchSizeNUD.TextAlign = HorizontalAlignment.Right;
             NetworkBatchSizeNUD.Name = "NetworkBatchSizeNUD";
             NetworkBatchSizeNUD.Size = new Size(191, 23);
             NetworkBatchSizeNUD.TabIndex = 9;
-            NetworkBatchSizeNUD.TextAlign = HorizontalAlignment.Center;
             NetworkBatchSizeNUD.ValueChanged += NetworkBatchSizeNUD_ValueChanged;
             // 
             // label7
             // 
             label7.AutoSize = true;
-            label7.Location = new Point(15, 325);
+            label7.Location = new Point(15, 337);
             label7.Margin = new Padding(4, 0, 4, 0);
             label7.Name = "label7";
             label7.Size = new Size(169, 15);
@@ -313,20 +313,20 @@
             MaxVehicleDistanceToTraderNUD.BackColor = Color.FromArgb(56, 56, 56);
             MaxVehicleDistanceToTraderNUD.DecimalPlaces = 1;
             MaxVehicleDistanceToTraderNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            MaxVehicleDistanceToTraderNUD.Location = new Point(239, 323);
+            MaxVehicleDistanceToTraderNUD.Location = new Point(239, 335);
             MaxVehicleDistanceToTraderNUD.Margin = new Padding(4, 3, 4, 3);
             MaxVehicleDistanceToTraderNUD.Maximum = new decimal(new int[] { -727379969, 232, 0, 0 });
             MaxVehicleDistanceToTraderNUD.BorderStyle = BorderStyle.None;
+            MaxVehicleDistanceToTraderNUD.TextAlign = HorizontalAlignment.Right;
             MaxVehicleDistanceToTraderNUD.Name = "MaxVehicleDistanceToTraderNUD";
             MaxVehicleDistanceToTraderNUD.Size = new Size(191, 23);
             MaxVehicleDistanceToTraderNUD.TabIndex = 10;
-            MaxVehicleDistanceToTraderNUD.TextAlign = HorizontalAlignment.Center;
             MaxVehicleDistanceToTraderNUD.ValueChanged += MaxVehicleDistanceToTraderNUD_ValueChanged;
             // 
             // label9
             // 
             label9.AutoSize = true;
-            label9.Location = new Point(15, 355);
+            label9.Location = new Point(15, 367);
             label9.Margin = new Padding(4, 0, 4, 0);
             label9.Name = "label9";
             label9.Size = new Size(201, 15);
@@ -338,20 +338,20 @@
             MaxLargeVehicleDistanceToTraderNUD.BackColor = Color.FromArgb(56, 56, 56);
             MaxLargeVehicleDistanceToTraderNUD.DecimalPlaces = 1;
             MaxLargeVehicleDistanceToTraderNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            MaxLargeVehicleDistanceToTraderNUD.Location = new Point(239, 353);
+            MaxLargeVehicleDistanceToTraderNUD.Location = new Point(239, 365);
             MaxLargeVehicleDistanceToTraderNUD.Margin = new Padding(4, 3, 4, 3);
             MaxLargeVehicleDistanceToTraderNUD.Maximum = new decimal(new int[] { -727379969, 232, 0, 0 });
             MaxLargeVehicleDistanceToTraderNUD.BorderStyle = BorderStyle.None;
+            MaxLargeVehicleDistanceToTraderNUD.TextAlign = HorizontalAlignment.Right;
             MaxLargeVehicleDistanceToTraderNUD.Name = "MaxLargeVehicleDistanceToTraderNUD";
             MaxLargeVehicleDistanceToTraderNUD.Size = new Size(191, 23);
             MaxLargeVehicleDistanceToTraderNUD.TabIndex = 11;
-            MaxLargeVehicleDistanceToTraderNUD.TextAlign = HorizontalAlignment.Center;
             MaxLargeVehicleDistanceToTraderNUD.ValueChanged += MaxLargeVehicleDistanceToTraderNUD_ValueChanged;
             // 
             // label13
             // 
             label13.AutoSize = true;
-            label13.Location = new Point(15, 385);
+            label13.Location = new Point(15, 397);
             label13.Margin = new Padding(4, 0, 4, 0);
             label13.Name = "label13";
             label13.Size = new Size(158, 15);
@@ -363,20 +363,20 @@
             MaxSZVehicleParkingTimeNUD.BackColor = Color.FromArgb(56, 56, 56);
             MaxSZVehicleParkingTimeNUD.DecimalPlaces = 1;
             MaxSZVehicleParkingTimeNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            MaxSZVehicleParkingTimeNUD.Location = new Point(239, 383);
+            MaxSZVehicleParkingTimeNUD.Location = new Point(239, 395);
             MaxSZVehicleParkingTimeNUD.Margin = new Padding(4, 3, 4, 3);
             MaxSZVehicleParkingTimeNUD.Maximum = new decimal(new int[] { -727379969, 232, 0, 0 });
             MaxSZVehicleParkingTimeNUD.BorderStyle = BorderStyle.None;
+            MaxSZVehicleParkingTimeNUD.TextAlign = HorizontalAlignment.Right;
             MaxSZVehicleParkingTimeNUD.Name = "MaxSZVehicleParkingTimeNUD";
             MaxSZVehicleParkingTimeNUD.Size = new Size(191, 23);
             MaxSZVehicleParkingTimeNUD.TabIndex = 12;
-            MaxSZVehicleParkingTimeNUD.TextAlign = HorizontalAlignment.Center;
             MaxSZVehicleParkingTimeNUD.ValueChanged += MaxSZVehicleParkingTimeNUD_ValueChanged;
             // 
             // label14
             // 
             label14.AutoSize = true;
-            label14.Location = new Point(15, 415);
+            label14.Location = new Point(15, 427);
             label14.Margin = new Padding(4, 0, 4, 0);
             label14.Name = "label14";
             label14.Size = new Size(163, 15);
@@ -387,21 +387,21 @@
             // 
             SZVehicleParkingTicketFineNUD.BackColor = Color.FromArgb(56, 56, 56);
             SZVehicleParkingTicketFineNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            SZVehicleParkingTicketFineNUD.Location = new Point(239, 413);
+            SZVehicleParkingTicketFineNUD.Location = new Point(239, 425);
             SZVehicleParkingTicketFineNUD.Margin = new Padding(4, 3, 4, 3);
             SZVehicleParkingTicketFineNUD.Maximum = new decimal(new int[] { -727379969, 232, 0, 0 });
             SZVehicleParkingTicketFineNUD.BorderStyle = BorderStyle.None;
+            SZVehicleParkingTicketFineNUD.TextAlign = HorizontalAlignment.Right;
             SZVehicleParkingTicketFineNUD.Name = "SZVehicleParkingTicketFineNUD";
             SZVehicleParkingTicketFineNUD.Size = new Size(191, 23);
             SZVehicleParkingTicketFineNUD.TabIndex = 13;
-            SZVehicleParkingTicketFineNUD.TextAlign = HorizontalAlignment.Center;
             SZVehicleParkingTicketFineNUD.ValueChanged += SZVehicleParkingTicketFineNUD_ValueChanged;
             // 
             // SZVehicleParkingFineUseKeyCB
             // 
             SZVehicleParkingFineUseKeyCB.AutoSize = true;
             SZVehicleParkingFineUseKeyCB.ForeColor = Color.FromArgb(230, 230, 230);
-            SZVehicleParkingFineUseKeyCB.Location = new Point(239, 444);
+            SZVehicleParkingFineUseKeyCB.Location = new Point(239, 456);
             SZVehicleParkingFineUseKeyCB.Margin = new Padding(4, 3, 4, 3);
             SZVehicleParkingFineUseKeyCB.Name = "SZVehicleParkingFineUseKeyCB";
             SZVehicleParkingFineUseKeyCB.Size = new Size(15, 14);
@@ -412,7 +412,7 @@
             // 
             DisallowUnpersistedCB.AutoSize = true;
             DisallowUnpersistedCB.ForeColor = Color.FromArgb(230, 230, 230);
-            DisallowUnpersistedCB.Location = new Point(239, 474);
+            DisallowUnpersistedCB.Location = new Point(239, 486);
             DisallowUnpersistedCB.Margin = new Padding(4, 3, 4, 3);
             DisallowUnpersistedCB.Name = "DisallowUnpersistedCB";
             DisallowUnpersistedCB.Size = new Size(15, 14);
@@ -423,7 +423,7 @@
             // 
             DisableClientSellTransactionDetailsCB.AutoSize = true;
             DisableClientSellTransactionDetailsCB.ForeColor = Color.FromArgb(230, 230, 230);
-            DisableClientSellTransactionDetailsCB.Location = new Point(239, 504);
+            DisableClientSellTransactionDetailsCB.Location = new Point(239, 516);
             DisableClientSellTransactionDetailsCB.Margin = new Padding(4, 3, 4, 3);
             DisableClientSellTransactionDetailsCB.Name = "DisableClientSellTransactionDetailsCB";
             DisableClientSellTransactionDetailsCB.Size = new Size(15, 14);
@@ -434,7 +434,7 @@
             // 
             darkLabel4.AutoSize = true;
             darkLabel4.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel4.Location = new Point(15, 25);
+            darkLabel4.Location = new Point(15, 37);
             darkLabel4.Margin = new Padding(4, 0, 4, 0);
             darkLabel4.Name = "darkLabel4";
             darkLabel4.Size = new Size(130, 15);
@@ -445,7 +445,7 @@
             // 
             label4.AutoSize = true;
             label4.ForeColor = Color.FromArgb(230, 230, 230);
-            label4.Location = new Point(15, 55);
+            label4.Location = new Point(15, 67);
             label4.Margin = new Padding(4, 0, 4, 0);
             label4.Name = "label4";
             label4.Size = new Size(118, 15);
@@ -455,7 +455,7 @@
             // label5
             // 
             label5.AutoSize = true;
-            label5.Location = new Point(15, 175);
+            label5.Location = new Point(15, 187);
             label5.Margin = new Padding(4, 0, 4, 0);
             label5.Name = "label5";
             label5.Size = new Size(145, 15);
@@ -465,7 +465,7 @@
             // label6
             // 
             label6.AutoSize = true;
-            label6.Location = new Point(15, 145);
+            label6.Location = new Point(15, 157);
             label6.Margin = new Padding(4, 0, 4, 0);
             label6.Name = "label6";
             label6.Size = new Size(157, 15);
@@ -475,7 +475,7 @@
             // label10
             // 
             label10.AutoSize = true;
-            label10.Location = new Point(15, 235);
+            label10.Location = new Point(15, 247);
             label10.Margin = new Padding(4, 0, 4, 0);
             label10.Name = "label10";
             label10.Size = new Size(191, 15);
@@ -485,7 +485,7 @@
             // label11
             // 
             label11.AutoSize = true;
-            label11.Location = new Point(15, 505);
+            label11.Location = new Point(15, 517);
             label11.Margin = new Padding(4, 0, 4, 0);
             label11.Name = "label11";
             label11.Size = new Size(202, 15);
@@ -495,7 +495,7 @@
             // label12
             // 
             label12.AutoSize = true;
-            label12.Location = new Point(15, 475);
+            label12.Location = new Point(15, 487);
             label12.Margin = new Padding(4, 0, 4, 0);
             label12.Name = "label12";
             label12.Size = new Size(116, 15);
@@ -505,7 +505,7 @@
             // label15
             // 
             label15.AutoSize = true;
-            label15.Location = new Point(15, 445);
+            label15.Location = new Point(15, 457);
             label15.Margin = new Padding(4, 0, 4, 0);
             label15.Name = "label15";
             label15.Size = new Size(172, 15);
@@ -520,7 +520,7 @@
             Controls.Add(groupBox7);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionMarketSettingsGeneralControl";
-            Size = new Size(441, 534);
+            Size = new Size(441, 546);
             groupBox7.ResumeLayout(false);
             groupBox7.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)MaxdepositUpDown).EndInit();

@@ -40,7 +40,7 @@
             groupBox1.Controls.Add(darkLabel141);
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(556, 55);
+            groupBox1.Size = new Size(556, 67);
             groupBox1.TabIndex = 4;
             groupBox1.TabStop = false;
             groupBox1.Text = "Special";
@@ -50,7 +50,7 @@
             FactionCB.BackColor = Color.FromArgb(56, 56, 56);
             FactionCB.ForeColor = Color.FromArgb(230, 230, 230);
             FactionCB.FormattingEnabled = true;
-            FactionCB.Location = new Point(113, 22);
+            FactionCB.Location = new Point(113, 34);
             FactionCB.Margin = new Padding(4, 3, 4, 3);
             FactionCB.Name = "FactionCB";
             FactionCB.Size = new Size(430, 23);
@@ -61,7 +61,7 @@
             // 
             darkLabel141.AutoSize = true;
             darkLabel141.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel141.Location = new Point(14, 25);
+            darkLabel141.Location = new Point(14, 37);
             darkLabel141.Margin = new Padding(4, 0, 4, 0);
             darkLabel141.Name = "darkLabel141";
             darkLabel141.Size = new Size(46, 15);
@@ -76,7 +76,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "TraderNPCSpecialPropertiesFactionControl";
-            Size = new Size(556, 55);
+            Size = new Size(556, 67);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ResumeLayout(false);

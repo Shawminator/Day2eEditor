@@ -31,7 +31,7 @@
             groupBox1 = new Day2eEditor.DarkGroupBox();
             label1 = new Label();
             label2 = new Label();
-            NameTB = new TextBox();
+            NameTB = new Day2eEditor.DarkTextBox();
             UseCooldownCB = new Day2eEditor.DarkCheckBox();
             groupBox1.SuspendLayout();
             SuspendLayout();
@@ -44,7 +44,7 @@
             groupBox1.Controls.Add(label1);
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(405, 83);
+            groupBox1.Size = new Size(405, 95);
             groupBox1.TabIndex = 0;
             groupBox1.TabStop = false;
             groupBox1.Text = "Spawn Location";
@@ -52,7 +52,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(14, 25);
+            label1.Location = new Point(14, 37);
             label1.Name = "label1";
             label1.Size = new Size(39, 15);
             label1.TabIndex = 0;
@@ -61,7 +61,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(14, 55);
+            label2.Location = new Point(14, 67);
             label2.Name = "label2";
             label2.Size = new Size(84, 15);
             label2.TabIndex = 1;
@@ -71,7 +71,7 @@
             // 
             NameTB.BackColor = Color.FromArgb(56, 56, 56);
             NameTB.ForeColor = Color.FromArgb(230, 230, 230);
-            NameTB.Location = new Point(118, 22);
+            NameTB.Location = new Point(118, 34);
             NameTB.Margin = new Padding(4, 3, 4, 3);
             NameTB.BorderStyle = BorderStyle.FixedSingle;
             NameTB.Name = "NameTB";
@@ -82,7 +82,7 @@
             // UseCooldownCB
             // 
             UseCooldownCB.AutoSize = true;
-            UseCooldownCB.Location = new Point(118, 56);
+            UseCooldownCB.Location = new Point(118, 68);
             UseCooldownCB.Margin = new Padding(4, 3, 4, 3);
             UseCooldownCB.Name = "UseCooldownCB";
             UseCooldownCB.Size = new Size(15, 14);
@@ -98,7 +98,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionSpawnLocationControl";
-            Size = new Size(405, 83);
+            Size = new Size(405, 95);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ResumeLayout(false);
@@ -109,7 +109,7 @@
         private Day2eEditor.DarkGroupBox groupBox1;
         private Label label1;
         private Label label2;
-        private TextBox NameTB;
+        private Day2eEditor.DarkTextBox NameTB;
         private Day2eEditor.DarkCheckBox UseCooldownCB;
     }
 }

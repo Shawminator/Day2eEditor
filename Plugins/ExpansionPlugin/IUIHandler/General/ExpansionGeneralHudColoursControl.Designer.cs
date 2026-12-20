@@ -117,7 +117,7 @@
             groupBox69.Margin = new Padding(4, 3, 4, 3);
             groupBox69.Name = "groupBox69";
             groupBox69.Padding = new Padding(4, 3, 4, 3);
-            groupBox69.Size = new Size(332, 397);
+            groupBox69.Size = new Size(332, 409);
             groupBox69.TabIndex = 17;
             groupBox69.TabStop = false;
             groupBox69.Text = "HUD";
@@ -125,7 +125,7 @@
             // UseHUDColorsCB
             // 
             UseHUDColorsCB.AutoSize = true;
-            UseHUDColorsCB.Location = new Point(11, 22);
+            UseHUDColorsCB.Location = new Point(11, 34);
             UseHUDColorsCB.Margin = new Padding(4, 3, 4, 3);
             UseHUDColorsCB.Name = "UseHUDColorsCB";
             UseHUDColorsCB.Size = new Size(110, 19);
@@ -135,7 +135,7 @@
             // 
             // StaminaBarColorLowPB
             // 
-            StaminaBarColorLowPB.Location = new Point(180, 91);
+            StaminaBarColorLowPB.Location = new Point(180, 103);
             StaminaBarColorLowPB.Margin = new Padding(4, 3, 4, 3);
             StaminaBarColorLowPB.Name = "StaminaBarColorLowPB";
             StaminaBarColorLowPB.Size = new Size(141, 15);
@@ -147,7 +147,7 @@
             // 
             darkLabel251.AutoSize = true;
             darkLabel251.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel251.Location = new Point(8, 91);
+            darkLabel251.Location = new Point(8, 103);
             darkLabel251.Margin = new Padding(4, 0, 4, 0);
             darkLabel251.Name = "darkLabel251";
             darkLabel251.Size = new Size(127, 15);
@@ -156,7 +156,7 @@
             // 
             // StaminaBarColorHalfPB
             // 
-            StaminaBarColorHalfPB.Location = new Point(180, 69);
+            StaminaBarColorHalfPB.Location = new Point(180, 81);
             StaminaBarColorHalfPB.Margin = new Padding(4, 3, 4, 3);
             StaminaBarColorHalfPB.Name = "StaminaBarColorHalfPB";
             StaminaBarColorHalfPB.Size = new Size(141, 15);
@@ -168,7 +168,7 @@
             // 
             darkLabel235.AutoSize = true;
             darkLabel235.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel235.Location = new Point(232, 13);
+            darkLabel235.Location = new Point(232, 25);
             darkLabel235.Margin = new Padding(4, 0, 4, 0);
             darkLabel235.Name = "darkLabel235";
             darkLabel235.Size = new Size(34, 15);
@@ -180,7 +180,7 @@
             // 
             darkLabel220.AutoSize = true;
             darkLabel220.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel220.Location = new Point(8, 69);
+            darkLabel220.Location = new Point(8, 81);
             darkLabel220.Margin = new Padding(4, 0, 4, 0);
             darkLabel220.Name = "darkLabel220";
             darkLabel220.Size = new Size(127, 15);
@@ -189,7 +189,7 @@
             // 
             // ReputationHighColorPB
             // 
-            ReputationHighColorPB.Location = new Point(180, 359);
+            ReputationHighColorPB.Location = new Point(180, 371);
             ReputationHighColorPB.Margin = new Padding(4, 3, 4, 3);
             ReputationHighColorPB.Name = "ReputationHighColorPB";
             ReputationHighColorPB.Size = new Size(141, 15);
@@ -200,7 +200,7 @@
             // TemperatureBurningColorPB
             // 
             TemperatureBurningColorPB.ErrorImage = null;
-            TemperatureBurningColorPB.Location = new Point(180, 135);
+            TemperatureBurningColorPB.Location = new Point(180, 147);
             TemperatureBurningColorPB.Margin = new Padding(4, 3, 4, 3);
             TemperatureBurningColorPB.Name = "TemperatureBurningColorPB";
             TemperatureBurningColorPB.Size = new Size(141, 15);
@@ -212,7 +212,7 @@
             // 
             darkLabel193.AutoSize = true;
             darkLabel193.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel193.Location = new Point(8, 135);
+            darkLabel193.Location = new Point(8, 147);
             darkLabel193.Margin = new Padding(4, 0, 4, 0);
             darkLabel193.Name = "darkLabel193";
             darkLabel193.Size = new Size(150, 15);
@@ -223,7 +223,7 @@
             // 
             darkLabel284.AutoSize = true;
             darkLabel284.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel284.Location = new Point(8, 359);
+            darkLabel284.Location = new Point(8, 371);
             darkLabel284.Margin = new Padding(4, 0, 4, 0);
             darkLabel284.Name = "darkLabel284";
             darkLabel284.Size = new Size(126, 15);
@@ -232,7 +232,7 @@
             // 
             // NotifierDividerColorPB
             // 
-            NotifierDividerColorPB.Location = new Point(180, 113);
+            NotifierDividerColorPB.Location = new Point(180, 125);
             NotifierDividerColorPB.Margin = new Padding(4, 3, 4, 3);
             NotifierDividerColorPB.Name = "NotifierDividerColorPB";
             NotifierDividerColorPB.Size = new Size(141, 15);
@@ -244,7 +244,7 @@
             // 
             darkLabel194.AutoSize = true;
             darkLabel194.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel194.Location = new Point(8, 113);
+            darkLabel194.Location = new Point(8, 125);
             darkLabel194.Margin = new Padding(4, 0, 4, 0);
             darkLabel194.Name = "darkLabel194";
             darkLabel194.Size = new Size(119, 15);
@@ -253,7 +253,7 @@
             // 
             // ReputationMedColorPB
             // 
-            ReputationMedColorPB.Location = new Point(180, 335);
+            ReputationMedColorPB.Location = new Point(180, 347);
             ReputationMedColorPB.Margin = new Padding(4, 3, 4, 3);
             ReputationMedColorPB.Name = "ReputationMedColorPB";
             ReputationMedColorPB.Size = new Size(141, 15);
@@ -263,7 +263,7 @@
             // 
             // StaminaBarColorPB
             // 
-            StaminaBarColorPB.Location = new Point(180, 47);
+            StaminaBarColorPB.Location = new Point(180, 59);
             StaminaBarColorPB.Margin = new Padding(4, 3, 4, 3);
             StaminaBarColorPB.Name = "StaminaBarColorPB";
             StaminaBarColorPB.Size = new Size(141, 15);
@@ -275,7 +275,7 @@
             // 
             darkLabel195.AutoSize = true;
             darkLabel195.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel195.Location = new Point(8, 47);
+            darkLabel195.Location = new Point(8, 59);
             darkLabel195.Margin = new Padding(4, 0, 4, 0);
             darkLabel195.Name = "darkLabel195";
             darkLabel195.Size = new Size(102, 15);
@@ -286,7 +286,7 @@
             // 
             darkLabel285.AutoSize = true;
             darkLabel285.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel285.Location = new Point(8, 335);
+            darkLabel285.Location = new Point(8, 347);
             darkLabel285.Margin = new Padding(4, 0, 4, 0);
             darkLabel285.Name = "darkLabel285";
             darkLabel285.Size = new Size(124, 15);
@@ -295,7 +295,7 @@
             // 
             // NotifiersLowColorPB
             // 
-            NotifiersLowColorPB.Location = new Point(180, 291);
+            NotifiersLowColorPB.Location = new Point(180, 303);
             NotifiersLowColorPB.Margin = new Padding(4, 3, 4, 3);
             NotifiersLowColorPB.Name = "NotifiersLowColorPB";
             NotifiersLowColorPB.Size = new Size(141, 15);
@@ -307,7 +307,7 @@
             // 
             darkLabel185.AutoSize = true;
             darkLabel185.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel185.Location = new Point(8, 291);
+            darkLabel185.Location = new Point(8, 303);
             darkLabel185.Margin = new Padding(4, 0, 4, 0);
             darkLabel185.Name = "darkLabel185";
             darkLabel185.Size = new Size(109, 15);
@@ -316,7 +316,7 @@
             // 
             // ReputationBaseColorPB
             // 
-            ReputationBaseColorPB.Location = new Point(180, 313);
+            ReputationBaseColorPB.Location = new Point(180, 325);
             ReputationBaseColorPB.Margin = new Padding(4, 3, 4, 3);
             ReputationBaseColorPB.Name = "ReputationBaseColorPB";
             ReputationBaseColorPB.Size = new Size(141, 15);
@@ -328,7 +328,7 @@
             // 
             darkLabel286.AutoSize = true;
             darkLabel286.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel286.Location = new Point(8, 313);
+            darkLabel286.Location = new Point(8, 325);
             darkLabel286.Margin = new Padding(4, 0, 4, 0);
             darkLabel286.Name = "darkLabel286";
             darkLabel286.Size = new Size(124, 15);
@@ -337,7 +337,7 @@
             // 
             // NotifiersHalfColorPB
             // 
-            NotifiersHalfColorPB.Location = new Point(180, 267);
+            NotifiersHalfColorPB.Location = new Point(180, 279);
             NotifiersHalfColorPB.Margin = new Padding(4, 3, 4, 3);
             NotifiersHalfColorPB.Name = "NotifiersHalfColorPB";
             NotifiersHalfColorPB.Size = new Size(141, 15);
@@ -349,7 +349,7 @@
             // 
             darkLabel187.AutoSize = true;
             darkLabel187.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel187.Location = new Point(8, 267);
+            darkLabel187.Location = new Point(8, 279);
             darkLabel187.Margin = new Padding(4, 0, 4, 0);
             darkLabel187.Name = "darkLabel187";
             darkLabel187.Size = new Size(109, 15);
@@ -358,7 +358,7 @@
             // 
             // NotifiersIdealColorPB
             // 
-            NotifiersIdealColorPB.Location = new Point(180, 245);
+            NotifiersIdealColorPB.Location = new Point(180, 257);
             NotifiersIdealColorPB.Margin = new Padding(4, 3, 4, 3);
             NotifiersIdealColorPB.Name = "NotifiersIdealColorPB";
             NotifiersIdealColorPB.Size = new Size(141, 15);
@@ -370,7 +370,7 @@
             // 
             darkLabel188.AutoSize = true;
             darkLabel188.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel188.Location = new Point(8, 245);
+            darkLabel188.Location = new Point(8, 257);
             darkLabel188.Margin = new Padding(4, 0, 4, 0);
             darkLabel188.Name = "darkLabel188";
             darkLabel188.Size = new Size(112, 15);
@@ -379,7 +379,7 @@
             // 
             // TemperatureFreezingColorPB
             // 
-            TemperatureFreezingColorPB.Location = new Point(180, 223);
+            TemperatureFreezingColorPB.Location = new Point(180, 235);
             TemperatureFreezingColorPB.Margin = new Padding(4, 3, 4, 3);
             TemperatureFreezingColorPB.Name = "TemperatureFreezingColorPB";
             TemperatureFreezingColorPB.Size = new Size(141, 15);
@@ -391,7 +391,7 @@
             // 
             darkLabel189.AutoSize = true;
             darkLabel189.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel189.Location = new Point(8, 223);
+            darkLabel189.Location = new Point(8, 235);
             darkLabel189.Margin = new Padding(4, 0, 4, 0);
             darkLabel189.Name = "darkLabel189";
             darkLabel189.Size = new Size(152, 15);
@@ -400,7 +400,7 @@
             // 
             // TemperatureColdColorPB
             // 
-            TemperatureColdColorPB.Location = new Point(180, 201);
+            TemperatureColdColorPB.Location = new Point(180, 213);
             TemperatureColdColorPB.Margin = new Padding(4, 3, 4, 3);
             TemperatureColdColorPB.Name = "TemperatureColdColorPB";
             TemperatureColdColorPB.Size = new Size(141, 15);
@@ -412,7 +412,7 @@
             // 
             darkLabel190.AutoSize = true;
             darkLabel190.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel190.Location = new Point(8, 201);
+            darkLabel190.Location = new Point(8, 213);
             darkLabel190.Margin = new Padding(4, 0, 4, 0);
             darkLabel190.Name = "darkLabel190";
             darkLabel190.Size = new Size(133, 15);
@@ -421,7 +421,7 @@
             // 
             // TemperatureIdealColorPB
             // 
-            TemperatureIdealColorPB.Location = new Point(180, 179);
+            TemperatureIdealColorPB.Location = new Point(180, 191);
             TemperatureIdealColorPB.Margin = new Padding(4, 3, 4, 3);
             TemperatureIdealColorPB.Name = "TemperatureIdealColorPB";
             TemperatureIdealColorPB.Size = new Size(141, 15);
@@ -433,7 +433,7 @@
             // 
             darkLabel191.AutoSize = true;
             darkLabel191.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel191.Location = new Point(8, 179);
+            darkLabel191.Location = new Point(8, 191);
             darkLabel191.Margin = new Padding(4, 0, 4, 0);
             darkLabel191.Name = "darkLabel191";
             darkLabel191.Size = new Size(133, 15);
@@ -442,7 +442,7 @@
             // 
             // TemperatureHotColorPB
             // 
-            TemperatureHotColorPB.Location = new Point(180, 157);
+            TemperatureHotColorPB.Location = new Point(180, 169);
             TemperatureHotColorPB.Margin = new Padding(4, 3, 4, 3);
             TemperatureHotColorPB.Name = "TemperatureHotColorPB";
             TemperatureHotColorPB.Size = new Size(141, 15);
@@ -454,7 +454,7 @@
             // 
             darkLabel192.AutoSize = true;
             darkLabel192.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel192.Location = new Point(8, 157);
+            darkLabel192.Location = new Point(8, 169);
             darkLabel192.Margin = new Padding(4, 0, 4, 0);
             darkLabel192.Name = "darkLabel192";
             darkLabel192.Size = new Size(128, 15);
@@ -469,7 +469,7 @@
             Controls.Add(groupBox69);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionGeneralHudColoursControl";
-            Size = new Size(332, 397);
+            Size = new Size(332, 409);
             groupBox69.ResumeLayout(false);
             groupBox69.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)StaminaBarColorLowPB).EndInit();

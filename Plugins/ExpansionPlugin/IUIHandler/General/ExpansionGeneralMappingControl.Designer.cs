@@ -48,7 +48,7 @@
             groupBox37.Margin = new Padding(4, 3, 4, 3);
             groupBox37.Name = "groupBox37";
             groupBox37.Padding = new Padding(4, 3, 4, 3);
-            groupBox37.Size = new Size(306, 187);
+            groupBox37.Size = new Size(306, 199);
             groupBox37.TabIndex = 19;
             groupBox37.TabStop = false;
             groupBox37.Text = "Mapping";
@@ -57,7 +57,7 @@
             // 
             darkLabel233.AutoSize = true;
             darkLabel233.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel233.Location = new Point(9, 123);
+            darkLabel233.Location = new Point(9, 135);
             darkLabel233.Margin = new Padding(4, 0, 4, 0);
             darkLabel233.Name = "darkLabel233";
             darkLabel233.Size = new Size(69, 15);
@@ -69,7 +69,7 @@
             BuildingIvysComboBox.BackColor = Color.FromArgb(56, 56, 56);
             BuildingIvysComboBox.ForeColor = Color.FromArgb(230, 230, 230);
             BuildingIvysComboBox.FormattingEnabled = true;
-            BuildingIvysComboBox.Location = new Point(12, 145);
+            BuildingIvysComboBox.Location = new Point(12, 157);
             BuildingIvysComboBox.Margin = new Padding(4, 3, 4, 3);
             BuildingIvysComboBox.Name = "BuildingIvysComboBox";
             BuildingIvysComboBox.Size = new Size(284, 23);
@@ -80,7 +80,7 @@
             // 
             darkLabel94.AutoSize = true;
             darkLabel94.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel94.Location = new Point(8, 18);
+            darkLabel94.Location = new Point(8, 30);
             darkLabel94.Margin = new Padding(4, 0, 4, 0);
             darkLabel94.Name = "darkLabel94";
             darkLabel94.Size = new Size(288, 45);
@@ -90,7 +90,7 @@
             // BuildingInteriorsCB
             // 
             BuildingInteriorsCB.AutoSize = true;
-            BuildingInteriorsCB.Location = new Point(13, 100);
+            BuildingInteriorsCB.Location = new Point(13, 112);
             BuildingInteriorsCB.Margin = new Padding(4, 3, 4, 3);
             BuildingInteriorsCB.Name = "BuildingInteriorsCB";
             BuildingInteriorsCB.Size = new Size(116, 19);
@@ -101,7 +101,7 @@
             // UseCustomMappingModuleCB
             // 
             UseCustomMappingModuleCB.AutoSize = true;
-            UseCustomMappingModuleCB.Location = new Point(13, 74);
+            UseCustomMappingModuleCB.Location = new Point(13, 86);
             UseCustomMappingModuleCB.Margin = new Padding(4, 3, 4, 3);
             UseCustomMappingModuleCB.Name = "UseCustomMappingModuleCB";
             UseCustomMappingModuleCB.Size = new Size(185, 19);
@@ -117,7 +117,7 @@
             Controls.Add(groupBox37);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionGeneralMappingControl";
-            Size = new Size(306, 187);
+            Size = new Size(306, 199);
             groupBox37.ResumeLayout(false);
             groupBox37.PerformLayout();
             ResumeLayout(false);

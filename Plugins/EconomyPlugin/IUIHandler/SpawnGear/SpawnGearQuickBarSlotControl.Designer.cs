@@ -41,7 +41,7 @@
             quickBarSlotGB.Margin = new Padding(4, 3, 4, 3);
             quickBarSlotGB.Name = "quickBarSlotGB";
             quickBarSlotGB.Padding = new Padding(4, 3, 4, 3);
-            quickBarSlotGB.Size = new Size(140, 60);
+            quickBarSlotGB.Size = new Size(140, 72);
             quickBarSlotGB.TabIndex = 231;
             quickBarSlotGB.TabStop = false;
             quickBarSlotGB.Text = "Quick Bar Slot";
@@ -50,15 +50,15 @@
             // 
             quickBarSlotNUD.BackColor = Color.FromArgb(56, 56, 56);
             quickBarSlotNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            quickBarSlotNUD.Location = new Point(7, 22);
+            quickBarSlotNUD.Location = new Point(7, 34);
             quickBarSlotNUD.Margin = new Padding(4, 3, 4, 3);
             quickBarSlotNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             quickBarSlotNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
             quickBarSlotNUD.BorderStyle = BorderStyle.None;
+            quickBarSlotNUD.TextAlign = HorizontalAlignment.Right;
             quickBarSlotNUD.Name = "quickBarSlotNUD";
             quickBarSlotNUD.Size = new Size(122, 23);
             quickBarSlotNUD.TabIndex = 186;
-            quickBarSlotNUD.TextAlign = HorizontalAlignment.Center;
             quickBarSlotNUD.ValueChanged += quickBarSlotNUD_ValueChanged;
             // 
             // SpawnGearQuickBarSlotControl
@@ -69,7 +69,7 @@
             Controls.Add(quickBarSlotGB);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "SpawnGearQuickBarSlotControl";
-            Size = new Size(148, 68);
+            Size = new Size(148, 80);
             quickBarSlotGB.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)quickBarSlotNUD).EndInit();
             ResumeLayout(false);

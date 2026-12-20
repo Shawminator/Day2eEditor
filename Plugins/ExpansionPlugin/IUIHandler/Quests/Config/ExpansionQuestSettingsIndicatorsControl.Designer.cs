@@ -46,7 +46,7 @@
             groupBox65.Margin = new Padding(4, 3, 4, 3);
             groupBox65.Name = "groupBox65";
             groupBox65.Padding = new Padding(4, 3, 4, 3);
-            groupBox65.Size = new Size(213, 86);
+            groupBox65.Size = new Size(213, 98);
             groupBox65.TabIndex = 18;
             groupBox65.TabStop = false;
             groupBox65.Text = "UI & Markers";
@@ -55,7 +55,7 @@
             // 
             label2.AutoSize = true;
             label2.ForeColor = Color.FromArgb(230, 230, 230);
-            label2.Location = new Point(16, 25);
+            label2.Location = new Point(16, 37);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
             label2.Size = new Size(147, 15);
@@ -66,7 +66,7 @@
             // 
             label1.AutoSize = true;
             label1.ForeColor = Color.FromArgb(230, 230, 230);
-            label1.Location = new Point(16, 55);
+            label1.Location = new Point(16, 67);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
             label1.Size = new Size(142, 15);
@@ -77,7 +77,7 @@
             // 
             UseQuestNPCIndicatorsCB.AutoSize = true;
             UseQuestNPCIndicatorsCB.ForeColor = Color.FromArgb(230, 230, 230);
-            UseQuestNPCIndicatorsCB.Location = new Point(184, 56);
+            UseQuestNPCIndicatorsCB.Location = new Point(184, 68);
             UseQuestNPCIndicatorsCB.Margin = new Padding(4, 3, 4, 3);
             UseQuestNPCIndicatorsCB.Name = "UseQuestNPCIndicatorsCB";
             UseQuestNPCIndicatorsCB.Size = new Size(15, 14);
@@ -89,7 +89,7 @@
             // 
             CreateQuestNPCMarkersCB.AutoSize = true;
             CreateQuestNPCMarkersCB.ForeColor = Color.FromArgb(230, 230, 230);
-            CreateQuestNPCMarkersCB.Location = new Point(184, 26);
+            CreateQuestNPCMarkersCB.Location = new Point(184, 38);
             CreateQuestNPCMarkersCB.Margin = new Padding(4, 3, 4, 3);
             CreateQuestNPCMarkersCB.Name = "CreateQuestNPCMarkersCB";
             CreateQuestNPCMarkersCB.Size = new Size(15, 14);
@@ -105,7 +105,7 @@
             Controls.Add(groupBox65);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionQuestSettingsIndicatorsControl";
-            Size = new Size(213, 86);
+            Size = new Size(213, 98);
             groupBox65.ResumeLayout(false);
             groupBox65.PerformLayout();
             ResumeLayout(false);

@@ -45,7 +45,7 @@
             groupBox20.Margin = new Padding(4, 3, 4, 3);
             groupBox20.Name = "groupBox20";
             groupBox20.Padding = new Padding(4, 3, 4, 3);
-            groupBox20.Size = new Size(224, 106);
+            groupBox20.Size = new Size(224, 118);
             groupBox20.TabIndex = 7;
             groupBox20.TabStop = false;
             groupBox20.Text = "Server Markers";
@@ -109,7 +109,7 @@
             Controls.Add(groupBox20);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionMapServerMarkerControl";
-            Size = new Size(224, 106);
+            Size = new Size(224, 118);
             groupBox20.ResumeLayout(false);
             flowLayoutPanel1.ResumeLayout(false);
             flowLayoutPanel1.PerformLayout();

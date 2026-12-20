@@ -43,7 +43,7 @@
             groupBox61.Margin = new Padding(4, 3, 4, 3);
             groupBox61.Name = "groupBox61";
             groupBox61.Padding = new Padding(4, 3, 4, 3);
-            groupBox61.Size = new Size(344, 64);
+            groupBox61.Size = new Size(344, 76);
             groupBox61.TabIndex = 74;
             groupBox61.TabStop = false;
             groupBox61.Text = "Sandstom Data";
@@ -53,21 +53,21 @@
             sandstormFrequencyNUD.BackColor = Color.FromArgb(56, 56, 56);
             sandstormFrequencyNUD.DecimalPlaces = 2;
             sandstormFrequencyNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            sandstormFrequencyNUD.Location = new Point(250, 22);
+            sandstormFrequencyNUD.Location = new Point(250, 34);
             sandstormFrequencyNUD.Margin = new Padding(4, 3, 4, 3);
             sandstormFrequencyNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             sandstormFrequencyNUD.BorderStyle = BorderStyle.None;
+            sandstormFrequencyNUD.TextAlign = HorizontalAlignment.Right;
             sandstormFrequencyNUD.Name = "sandstormFrequencyNUD";
             sandstormFrequencyNUD.Size = new Size(79, 23);
             sandstormFrequencyNUD.TabIndex = 68;
-            sandstormFrequencyNUD.TextAlign = HorizontalAlignment.Center;
             sandstormFrequencyNUD.ValueChanged += sandstormFrequencyNUD_ValueChanged;
             // 
             // label138
             // 
             label138.AutoSize = true;
             label138.ForeColor = Color.FromArgb(230, 230, 230);
-            label138.Location = new Point(9, 27);
+            label138.Location = new Point(9, 39);
             label138.Margin = new Padding(4, 0, 4, 0);
             label138.Name = "label138";
             label138.Size = new Size(122, 15);
@@ -82,7 +82,7 @@
             Controls.Add(groupBox61);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "cfggameplaySandstorm";
-            Size = new Size(344, 64);
+            Size = new Size(344, 76);
             groupBox61.ResumeLayout(false);
             groupBox61.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)sandstormFrequencyNUD).EndInit();

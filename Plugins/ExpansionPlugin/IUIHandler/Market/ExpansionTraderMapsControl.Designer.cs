@@ -44,7 +44,7 @@
             groupBox1.Controls.Add(darkLabel141);
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(561, 84);
+            groupBox1.Size = new Size(561, 96);
             groupBox1.TabIndex = 1;
             groupBox1.TabStop = false;
             groupBox1.Text = "Expansion Market Trader Item";
@@ -54,7 +54,7 @@
             TraderNameCB.BackColor = Color.FromArgb(56, 56, 56);
             TraderNameCB.ForeColor = Color.FromArgb(230, 230, 230);
             TraderNameCB.FormattingEnabled = true;
-            TraderNameCB.Location = new Point(164, 51);
+            TraderNameCB.Location = new Point(164, 63);
             TraderNameCB.Margin = new Padding(4, 3, 4, 3);
             TraderNameCB.Name = "TraderNameCB";
             TraderNameCB.Size = new Size(390, 23);
@@ -65,7 +65,7 @@
             // 
             label1.AutoSize = true;
             label1.ForeColor = Color.FromArgb(230, 230, 230);
-            label1.Location = new Point(14, 54);
+            label1.Location = new Point(14, 66);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
             label1.Size = new Size(75, 15);
@@ -77,7 +77,7 @@
             NpcClassNameCB.BackColor = Color.FromArgb(56, 56, 56);
             NpcClassNameCB.ForeColor = Color.FromArgb(230, 230, 230);
             NpcClassNameCB.FormattingEnabled = true;
-            NpcClassNameCB.Location = new Point(164, 22);
+            NpcClassNameCB.Location = new Point(164, 34);
             NpcClassNameCB.Margin = new Padding(4, 3, 4, 3);
             NpcClassNameCB.Name = "NpcClassNameCB";
             NpcClassNameCB.Size = new Size(390, 23);
@@ -88,7 +88,7 @@
             // 
             darkLabel141.AutoSize = true;
             darkLabel141.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel141.Location = new Point(14, 25);
+            darkLabel141.Location = new Point(14, 37);
             darkLabel141.Margin = new Padding(4, 0, 4, 0);
             darkLabel141.Name = "darkLabel141";
             darkLabel141.Size = new Size(91, 15);
@@ -103,7 +103,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionTraderMapsControl";
-            Size = new Size(572, 88);
+            Size = new Size(572, 100);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ResumeLayout(false);

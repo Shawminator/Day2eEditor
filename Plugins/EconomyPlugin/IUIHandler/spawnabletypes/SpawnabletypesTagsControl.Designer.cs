@@ -29,7 +29,7 @@
         private void InitializeComponent()
         {
             SpawnabletypestagGB = new Day2eEditor.DarkGroupBox();
-            textBox2 = new TextBox();
+            textBox2 = new Day2eEditor.DarkTextBox();
             groupBox24 = new Day2eEditor.DarkGroupBox();
             comboBox5 = new Day2eEditor.DarkComboBox();
             darkButton29 = new Button();
@@ -45,7 +45,7 @@
             SpawnabletypestagGB.Margin = new Padding(4, 3, 4, 3);
             SpawnabletypestagGB.Name = "SpawnabletypestagGB";
             SpawnabletypestagGB.Padding = new Padding(4, 3, 4, 3);
-            SpawnabletypestagGB.Size = new Size(282, 178);
+            SpawnabletypestagGB.Size = new Size(282, 202);
             SpawnabletypestagGB.TabIndex = 65;
             SpawnabletypestagGB.TabStop = false;
             SpawnabletypestagGB.Text = "Tags";
@@ -54,7 +54,7 @@
             // 
             textBox2.BackColor = Color.FromArgb(56, 56, 56);
             textBox2.ForeColor = Color.FromArgb(230, 230, 230);
-            textBox2.Location = new Point(10, 22);
+            textBox2.Location = new Point(10, 34);
             textBox2.Margin = new Padding(4, 3, 4, 3);
             textBox2.BorderStyle = BorderStyle.FixedSingle;
             textBox2.Name = "textBox2";
@@ -66,11 +66,11 @@
             // 
             groupBox24.Controls.Add(comboBox5);
             groupBox24.Controls.Add(darkButton29);
-            groupBox24.Location = new Point(10, 52);
+            groupBox24.Location = new Point(10, 64);
             groupBox24.Margin = new Padding(4, 3, 4, 3);
             groupBox24.Name = "groupBox24";
             groupBox24.Padding = new Padding(4, 3, 4, 3);
-            groupBox24.Size = new Size(254, 115);
+            groupBox24.Size = new Size(254, 127);
             groupBox24.TabIndex = 7;
             groupBox24.TabStop = false;
             groupBox24.Text = "Change Tag";
@@ -80,7 +80,7 @@
             comboBox5.BackColor = Color.FromArgb(56, 56, 56);
             comboBox5.ForeColor = Color.FromArgb(230, 230, 230);
             comboBox5.FormattingEnabled = true;
-            comboBox5.Location = new Point(12, 29);
+            comboBox5.Location = new Point(12, 41);
             comboBox5.Margin = new Padding(4, 3, 4, 3);
             comboBox5.Name = "comboBox5";
             comboBox5.Size = new Size(235, 23);
@@ -89,7 +89,7 @@
             // darkButton29
             // 
             darkButton29.FlatStyle = FlatStyle.Flat;
-            darkButton29.Location = new Point(9, 60);
+            darkButton29.Location = new Point(9, 72);
             darkButton29.Margin = new Padding(4, 3, 4, 3);
             darkButton29.BackColor = Color.FromArgb(56, 56, 56);
             darkButton29.FlatAppearance.BorderSize = 0;
@@ -110,7 +110,7 @@
             Controls.Add(SpawnabletypestagGB);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "SpawnabletypesTagsControl";
-            Size = new Size(291, 189);
+            Size = new Size(291, 213);
             SpawnabletypestagGB.ResumeLayout(false);
             SpawnabletypestagGB.PerformLayout();
             groupBox24.ResumeLayout(false);
@@ -120,7 +120,7 @@
         #endregion
 
         private Day2eEditor.DarkGroupBox SpawnabletypestagGB;
-        private TextBox textBox2;
+        private Day2eEditor.DarkTextBox textBox2;
         private Day2eEditor.DarkGroupBox groupBox24;
         private Day2eEditor.DarkComboBox comboBox5;
         private Button darkButton29;

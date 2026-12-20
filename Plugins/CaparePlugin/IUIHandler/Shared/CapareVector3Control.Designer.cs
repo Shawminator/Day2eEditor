@@ -53,7 +53,7 @@
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
             groupBox1.Padding = new Padding(4, 3, 4, 3);
-            groupBox1.Size = new Size(435, 115);
+            groupBox1.Size = new Size(435, 127);
             groupBox1.TabIndex = 6;
             groupBox1.TabStop = false;
             groupBox1.Text = "Position";
@@ -62,7 +62,7 @@
             //
             XL.AutoSize = true;
             XL.ForeColor = Color.FromArgb(230, 230, 230);
-            XL.Location = new Point(11, 25);
+            XL.Location = new Point(11, 37);
             XL.Margin = new Padding(4, 0, 4, 0);
             XL.Name = "XL";
             XL.Size = new Size(30, 15);
@@ -74,22 +74,22 @@
             XNUD.BackColor = Color.FromArgb(56, 56, 56);
             XNUD.DecimalPlaces = 6;
             XNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            XNUD.Location = new Point(190, 22);
+            XNUD.Location = new Point(190, 34);
             XNUD.Margin = new Padding(4, 3, 4, 3);
             XNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             XNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
             XNUD.BorderStyle = BorderStyle.None;
+            XNUD.TextAlign = HorizontalAlignment.Right;
             XNUD.Name = "XNUD";
             XNUD.Size = new Size(230, 23);
             XNUD.TabIndex = 1;
-            XNUD.TextAlign = HorizontalAlignment.Center;
             XNUD.ValueChanged += XNUD_ValueChanged;
             //
             // YL
             //
             YL.AutoSize = true;
             YL.ForeColor = Color.FromArgb(230, 230, 230);
-            YL.Location = new Point(11, 54);
+            YL.Location = new Point(11, 66);
             YL.Margin = new Padding(4, 0, 4, 0);
             YL.Name = "YL";
             YL.Size = new Size(30, 15);
@@ -101,22 +101,22 @@
             YNUD.BackColor = Color.FromArgb(56, 56, 56);
             YNUD.DecimalPlaces = 6;
             YNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            YNUD.Location = new Point(190, 51);
+            YNUD.Location = new Point(190, 63);
             YNUD.Margin = new Padding(4, 3, 4, 3);
             YNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             YNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
             YNUD.BorderStyle = BorderStyle.None;
+            YNUD.TextAlign = HorizontalAlignment.Right;
             YNUD.Name = "YNUD";
             YNUD.Size = new Size(230, 23);
             YNUD.TabIndex = 3;
-            YNUD.TextAlign = HorizontalAlignment.Center;
             YNUD.ValueChanged += YNUD_ValueChanged;
             //
             // ZL
             //
             ZL.AutoSize = true;
             ZL.ForeColor = Color.FromArgb(230, 230, 230);
-            ZL.Location = new Point(11, 83);
+            ZL.Location = new Point(11, 95);
             ZL.Margin = new Padding(4, 0, 4, 0);
             ZL.Name = "ZL";
             ZL.Size = new Size(30, 15);
@@ -128,15 +128,15 @@
             ZNUD.BackColor = Color.FromArgb(56, 56, 56);
             ZNUD.DecimalPlaces = 6;
             ZNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            ZNUD.Location = new Point(190, 80);
+            ZNUD.Location = new Point(190, 92);
             ZNUD.Margin = new Padding(4, 3, 4, 3);
             ZNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             ZNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
             ZNUD.BorderStyle = BorderStyle.None;
+            ZNUD.TextAlign = HorizontalAlignment.Right;
             ZNUD.Name = "ZNUD";
             ZNUD.Size = new Size(230, 23);
             ZNUD.TabIndex = 5;
-            ZNUD.TextAlign = HorizontalAlignment.Center;
             ZNUD.ValueChanged += ZNUD_ValueChanged;
             //
             // CapareVector3Control
@@ -147,7 +147,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "CapareVector3Control";
-            Size = new Size(435, 121);
+            Size = new Size(435, 133);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)XNUD).EndInit();

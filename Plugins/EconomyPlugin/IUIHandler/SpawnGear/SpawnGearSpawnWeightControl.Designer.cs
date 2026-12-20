@@ -41,7 +41,7 @@
             spawnWeightGB.Margin = new Padding(4, 3, 4, 3);
             spawnWeightGB.Name = "spawnWeightGB";
             spawnWeightGB.Padding = new Padding(4, 3, 4, 3);
-            spawnWeightGB.Size = new Size(140, 60);
+            spawnWeightGB.Size = new Size(140, 72);
             spawnWeightGB.TabIndex = 228;
             spawnWeightGB.TabStop = false;
             spawnWeightGB.Text = "Spawn Weight";
@@ -50,14 +50,14 @@
             // 
             spawnWeightNUD.BackColor = Color.FromArgb(56, 56, 56);
             spawnWeightNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            spawnWeightNUD.Location = new Point(7, 22);
+            spawnWeightNUD.Location = new Point(7, 34);
             spawnWeightNUD.Margin = new Padding(4, 3, 4, 3);
             spawnWeightNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             spawnWeightNUD.BorderStyle = BorderStyle.None;
+            spawnWeightNUD.TextAlign = HorizontalAlignment.Right;
             spawnWeightNUD.Name = "spawnWeightNUD";
             spawnWeightNUD.Size = new Size(122, 23);
             spawnWeightNUD.TabIndex = 186;
-            spawnWeightNUD.TextAlign = HorizontalAlignment.Center;
             spawnWeightNUD.ValueChanged += spawnWeightNUD_ValueChanged;
             // 
             // SpawnGearSpawnWeightControl
@@ -68,7 +68,7 @@
             Controls.Add(spawnWeightGB);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "SpawnGearSpawnWeightControl";
-            Size = new Size(150, 66);
+            Size = new Size(150, 78);
             spawnWeightGB.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)spawnWeightNUD).EndInit();
             ResumeLayout(false);

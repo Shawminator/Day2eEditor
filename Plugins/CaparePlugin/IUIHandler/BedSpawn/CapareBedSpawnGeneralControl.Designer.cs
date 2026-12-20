@@ -93,7 +93,7 @@
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
             groupBox1.Padding = new Padding(4, 3, 4, 3);
-            groupBox1.Size = new Size(435, 203);
+            groupBox1.Size = new Size(435, 215);
             groupBox1.TabIndex = 0;
             groupBox1.TabStop = false;
             groupBox1.Text = "Beds";
@@ -102,7 +102,7 @@
             //
             NumberOfBedspawnAllowedNUDL.AutoSize = true;
             NumberOfBedspawnAllowedNUDL.ForeColor = Color.FromArgb(230, 230, 230);
-            NumberOfBedspawnAllowedNUDL.Location = new Point(11, 28);
+            NumberOfBedspawnAllowedNUDL.Location = new Point(11, 40);
             NumberOfBedspawnAllowedNUDL.Margin = new Padding(4, 0, 4, 0);
             NumberOfBedspawnAllowedNUDL.Name = "NumberOfBedspawnAllowedNUDL";
             NumberOfBedspawnAllowedNUDL.TabIndex = 0;
@@ -112,22 +112,22 @@
             //
             NumberOfBedspawnAllowedNUD.BackColor = Color.FromArgb(56, 56, 56);
             NumberOfBedspawnAllowedNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            NumberOfBedspawnAllowedNUD.Location = new Point(190, 25);
+            NumberOfBedspawnAllowedNUD.Location = new Point(190, 37);
             NumberOfBedspawnAllowedNUD.Margin = new Padding(4, 3, 4, 3);
             NumberOfBedspawnAllowedNUD.Maximum = new decimal(new int[] { 1000, 0, 0, 0 });
             NumberOfBedspawnAllowedNUD.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
             NumberOfBedspawnAllowedNUD.BorderStyle = BorderStyle.None;
+            NumberOfBedspawnAllowedNUD.TextAlign = HorizontalAlignment.Right;
             NumberOfBedspawnAllowedNUD.Name = "NumberOfBedspawnAllowedNUD";
             NumberOfBedspawnAllowedNUD.Size = new Size(230, 23);
             NumberOfBedspawnAllowedNUD.TabIndex = 1;
-            NumberOfBedspawnAllowedNUD.TextAlign = HorizontalAlignment.Center;
             NumberOfBedspawnAllowedNUD.ValueChanged += NumberOfBedspawnAllowedNUD_ValueChanged;
             //
             // UseRandomBedWhenMultipleCBL
             //
             UseRandomBedWhenMultipleCBL.AutoSize = true;
             UseRandomBedWhenMultipleCBL.ForeColor = Color.FromArgb(230, 230, 230);
-            UseRandomBedWhenMultipleCBL.Location = new Point(11, 54);
+            UseRandomBedWhenMultipleCBL.Location = new Point(11, 66);
             UseRandomBedWhenMultipleCBL.Margin = new Padding(4, 0, 4, 0);
             UseRandomBedWhenMultipleCBL.Name = "UseRandomBedWhenMultipleCBL";
             UseRandomBedWhenMultipleCBL.TabIndex = 2;
@@ -136,7 +136,7 @@
             // UseRandomBedWhenMultipleCB
             //
             UseRandomBedWhenMultipleCB.AutoSize = true;
-            UseRandomBedWhenMultipleCB.Location = new Point(190, 54);
+            UseRandomBedWhenMultipleCB.Location = new Point(190, 66);
             UseRandomBedWhenMultipleCB.Margin = new Padding(4, 3, 4, 3);
             UseRandomBedWhenMultipleCB.Name = "UseRandomBedWhenMultipleCB";
             UseRandomBedWhenMultipleCB.Size = new Size(15, 14);
@@ -147,7 +147,7 @@
             //
             SpawnHeightOffsetNUDL.AutoSize = true;
             SpawnHeightOffsetNUDL.ForeColor = Color.FromArgb(230, 230, 230);
-            SpawnHeightOffsetNUDL.Location = new Point(11, 86);
+            SpawnHeightOffsetNUDL.Location = new Point(11, 98);
             SpawnHeightOffsetNUDL.Margin = new Padding(4, 0, 4, 0);
             SpawnHeightOffsetNUDL.Name = "SpawnHeightOffsetNUDL";
             SpawnHeightOffsetNUDL.TabIndex = 4;
@@ -159,21 +159,21 @@
             SpawnHeightOffsetNUD.DecimalPlaces = 2;
             SpawnHeightOffsetNUD.ForeColor = Color.FromArgb(230, 230, 230);
             SpawnHeightOffsetNUD.Increment = new decimal(new int[] { 1, 0, 0, 65536 });
-            SpawnHeightOffsetNUD.Location = new Point(190, 83);
+            SpawnHeightOffsetNUD.Location = new Point(190, 95);
             SpawnHeightOffsetNUD.Margin = new Padding(4, 3, 4, 3);
             SpawnHeightOffsetNUD.Maximum = new decimal(new int[] { 10, 0, 0, 0 });
             SpawnHeightOffsetNUD.BorderStyle = BorderStyle.None;
+            SpawnHeightOffsetNUD.TextAlign = HorizontalAlignment.Right;
             SpawnHeightOffsetNUD.Name = "SpawnHeightOffsetNUD";
             SpawnHeightOffsetNUD.Size = new Size(230, 23);
             SpawnHeightOffsetNUD.TabIndex = 5;
-            SpawnHeightOffsetNUD.TextAlign = HorizontalAlignment.Center;
             SpawnHeightOffsetNUD.ValueChanged += SpawnHeightOffsetNUD_ValueChanged;
             //
             // BedLifetimeSecondsNUDL
             //
             BedLifetimeSecondsNUDL.AutoSize = true;
             BedLifetimeSecondsNUDL.ForeColor = Color.FromArgb(230, 230, 230);
-            BedLifetimeSecondsNUDL.Location = new Point(11, 115);
+            BedLifetimeSecondsNUDL.Location = new Point(11, 127);
             BedLifetimeSecondsNUDL.Margin = new Padding(4, 0, 4, 0);
             BedLifetimeSecondsNUDL.Name = "BedLifetimeSecondsNUDL";
             BedLifetimeSecondsNUDL.TabIndex = 6;
@@ -183,21 +183,21 @@
             //
             BedLifetimeSecondsNUD.BackColor = Color.FromArgb(56, 56, 56);
             BedLifetimeSecondsNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            BedLifetimeSecondsNUD.Location = new Point(190, 112);
+            BedLifetimeSecondsNUD.Location = new Point(190, 124);
             BedLifetimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             BedLifetimeSecondsNUD.Maximum = new decimal(new int[] { 100000000, 0, 0, 0 });
             BedLifetimeSecondsNUD.BorderStyle = BorderStyle.None;
+            BedLifetimeSecondsNUD.TextAlign = HorizontalAlignment.Right;
             BedLifetimeSecondsNUD.Name = "BedLifetimeSecondsNUD";
             BedLifetimeSecondsNUD.Size = new Size(230, 23);
             BedLifetimeSecondsNUD.TabIndex = 7;
-            BedLifetimeSecondsNUD.TextAlign = HorizontalAlignment.Center;
             BedLifetimeSecondsNUD.ValueChanged += BedLifetimeSecondsNUD_ValueChanged;
             //
             // RefreshLifetimeOnUseCBL
             //
             RefreshLifetimeOnUseCBL.AutoSize = true;
             RefreshLifetimeOnUseCBL.ForeColor = Color.FromArgb(230, 230, 230);
-            RefreshLifetimeOnUseCBL.Location = new Point(11, 141);
+            RefreshLifetimeOnUseCBL.Location = new Point(11, 153);
             RefreshLifetimeOnUseCBL.Margin = new Padding(4, 0, 4, 0);
             RefreshLifetimeOnUseCBL.Name = "RefreshLifetimeOnUseCBL";
             RefreshLifetimeOnUseCBL.TabIndex = 8;
@@ -206,7 +206,7 @@
             // RefreshLifetimeOnUseCB
             //
             RefreshLifetimeOnUseCB.AutoSize = true;
-            RefreshLifetimeOnUseCB.Location = new Point(190, 141);
+            RefreshLifetimeOnUseCB.Location = new Point(190, 153);
             RefreshLifetimeOnUseCB.Margin = new Padding(4, 3, 4, 3);
             RefreshLifetimeOnUseCB.Name = "RefreshLifetimeOnUseCB";
             RefreshLifetimeOnUseCB.Size = new Size(15, 14);
@@ -217,7 +217,7 @@
             //
             UseExpansionFlagRespawnCBL.AutoSize = true;
             UseExpansionFlagRespawnCBL.ForeColor = Color.FromArgb(230, 230, 230);
-            UseExpansionFlagRespawnCBL.Location = new Point(11, 170);
+            UseExpansionFlagRespawnCBL.Location = new Point(11, 182);
             UseExpansionFlagRespawnCBL.Margin = new Padding(4, 0, 4, 0);
             UseExpansionFlagRespawnCBL.Name = "UseExpansionFlagRespawnCBL";
             UseExpansionFlagRespawnCBL.TabIndex = 10;
@@ -226,7 +226,7 @@
             // UseExpansionFlagRespawnCB
             //
             UseExpansionFlagRespawnCB.AutoSize = true;
-            UseExpansionFlagRespawnCB.Location = new Point(190, 170);
+            UseExpansionFlagRespawnCB.Location = new Point(190, 182);
             UseExpansionFlagRespawnCB.Margin = new Padding(4, 3, 4, 3);
             UseExpansionFlagRespawnCB.Name = "UseExpansionFlagRespawnCB";
             UseExpansionFlagRespawnCB.Size = new Size(15, 14);
@@ -239,11 +239,11 @@
             groupBox2.Controls.Add(CanDestroyOtherBedsCB);
             groupBox2.Controls.Add(DestroyTimeSecondsNUDL);
             groupBox2.Controls.Add(DestroyTimeSecondsNUD);
-            groupBox2.Location = new Point(0, 209);
+            groupBox2.Location = new Point(0, 221);
             groupBox2.Margin = new Padding(4, 3, 4, 3);
             groupBox2.Name = "groupBox2";
             groupBox2.Padding = new Padding(4, 3, 4, 3);
-            groupBox2.Size = new Size(435, 87);
+            groupBox2.Size = new Size(435, 99);
             groupBox2.TabIndex = 1;
             groupBox2.TabStop = false;
             groupBox2.Text = "Destroying Beds";
@@ -252,7 +252,7 @@
             //
             CanDestroyOtherBedsCBL.AutoSize = true;
             CanDestroyOtherBedsCBL.ForeColor = Color.FromArgb(230, 230, 230);
-            CanDestroyOtherBedsCBL.Location = new Point(11, 25);
+            CanDestroyOtherBedsCBL.Location = new Point(11, 37);
             CanDestroyOtherBedsCBL.Margin = new Padding(4, 0, 4, 0);
             CanDestroyOtherBedsCBL.Name = "CanDestroyOtherBedsCBL";
             CanDestroyOtherBedsCBL.TabIndex = 12;
@@ -261,7 +261,7 @@
             // CanDestroyOtherBedsCB
             //
             CanDestroyOtherBedsCB.AutoSize = true;
-            CanDestroyOtherBedsCB.Location = new Point(190, 25);
+            CanDestroyOtherBedsCB.Location = new Point(190, 37);
             CanDestroyOtherBedsCB.Margin = new Padding(4, 3, 4, 3);
             CanDestroyOtherBedsCB.Name = "CanDestroyOtherBedsCB";
             CanDestroyOtherBedsCB.Size = new Size(15, 14);
@@ -272,7 +272,7 @@
             //
             DestroyTimeSecondsNUDL.AutoSize = true;
             DestroyTimeSecondsNUDL.ForeColor = Color.FromArgb(230, 230, 230);
-            DestroyTimeSecondsNUDL.Location = new Point(11, 57);
+            DestroyTimeSecondsNUDL.Location = new Point(11, 69);
             DestroyTimeSecondsNUDL.Margin = new Padding(4, 0, 4, 0);
             DestroyTimeSecondsNUDL.Name = "DestroyTimeSecondsNUDL";
             DestroyTimeSecondsNUDL.TabIndex = 14;
@@ -282,15 +282,15 @@
             //
             DestroyTimeSecondsNUD.BackColor = Color.FromArgb(56, 56, 56);
             DestroyTimeSecondsNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            DestroyTimeSecondsNUD.Location = new Point(190, 54);
+            DestroyTimeSecondsNUD.Location = new Point(190, 66);
             DestroyTimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             DestroyTimeSecondsNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             DestroyTimeSecondsNUD.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
             DestroyTimeSecondsNUD.BorderStyle = BorderStyle.None;
+            DestroyTimeSecondsNUD.TextAlign = HorizontalAlignment.Right;
             DestroyTimeSecondsNUD.Name = "DestroyTimeSecondsNUD";
             DestroyTimeSecondsNUD.Size = new Size(230, 23);
             DestroyTimeSecondsNUD.TabIndex = 15;
-            DestroyTimeSecondsNUD.TextAlign = HorizontalAlignment.Center;
             DestroyTimeSecondsNUD.ValueChanged += DestroyTimeSecondsNUD_ValueChanged;
             //
             // groupBox3
@@ -309,11 +309,11 @@
             groupBox3.Controls.Add(HoldYNUD);
             groupBox3.Controls.Add(HoldZNUDL);
             groupBox3.Controls.Add(HoldZNUD);
-            groupBox3.Location = new Point(0, 302);
+            groupBox3.Location = new Point(0, 326);
             groupBox3.Margin = new Padding(4, 3, 4, 3);
             groupBox3.Name = "groupBox3";
             groupBox3.Padding = new Padding(4, 3, 4, 3);
-            groupBox3.Size = new Size(435, 232);
+            groupBox3.Size = new Size(435, 244);
             groupBox3.TabIndex = 2;
             groupBox3.TabStop = false;
             groupBox3.Text = "Spawn Select Menu (without Expansion)";
@@ -322,7 +322,7 @@
             //
             EnableSpawnSelectMenuCBL.AutoSize = true;
             EnableSpawnSelectMenuCBL.ForeColor = Color.FromArgb(230, 230, 230);
-            EnableSpawnSelectMenuCBL.Location = new Point(11, 25);
+            EnableSpawnSelectMenuCBL.Location = new Point(11, 37);
             EnableSpawnSelectMenuCBL.Margin = new Padding(4, 0, 4, 0);
             EnableSpawnSelectMenuCBL.Name = "EnableSpawnSelectMenuCBL";
             EnableSpawnSelectMenuCBL.TabIndex = 16;
@@ -331,7 +331,7 @@
             // EnableSpawnSelectMenuCB
             //
             EnableSpawnSelectMenuCB.AutoSize = true;
-            EnableSpawnSelectMenuCB.Location = new Point(190, 25);
+            EnableSpawnSelectMenuCB.Location = new Point(190, 37);
             EnableSpawnSelectMenuCB.Margin = new Padding(4, 3, 4, 3);
             EnableSpawnSelectMenuCB.Name = "EnableSpawnSelectMenuCB";
             EnableSpawnSelectMenuCB.Size = new Size(15, 14);
@@ -342,7 +342,7 @@
             //
             SpawnSelectTimeoutSecondsNUDL.AutoSize = true;
             SpawnSelectTimeoutSecondsNUDL.ForeColor = Color.FromArgb(230, 230, 230);
-            SpawnSelectTimeoutSecondsNUDL.Location = new Point(11, 57);
+            SpawnSelectTimeoutSecondsNUDL.Location = new Point(11, 69);
             SpawnSelectTimeoutSecondsNUDL.Margin = new Padding(4, 0, 4, 0);
             SpawnSelectTimeoutSecondsNUDL.Name = "SpawnSelectTimeoutSecondsNUDL";
             SpawnSelectTimeoutSecondsNUDL.TabIndex = 18;
@@ -352,22 +352,22 @@
             //
             SpawnSelectTimeoutSecondsNUD.BackColor = Color.FromArgb(56, 56, 56);
             SpawnSelectTimeoutSecondsNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            SpawnSelectTimeoutSecondsNUD.Location = new Point(190, 54);
+            SpawnSelectTimeoutSecondsNUD.Location = new Point(190, 66);
             SpawnSelectTimeoutSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             SpawnSelectTimeoutSecondsNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             SpawnSelectTimeoutSecondsNUD.Minimum = new decimal(new int[] { 10, 0, 0, 0 });
             SpawnSelectTimeoutSecondsNUD.BorderStyle = BorderStyle.None;
+            SpawnSelectTimeoutSecondsNUD.TextAlign = HorizontalAlignment.Right;
             SpawnSelectTimeoutSecondsNUD.Name = "SpawnSelectTimeoutSecondsNUD";
             SpawnSelectTimeoutSecondsNUD.Size = new Size(230, 23);
             SpawnSelectTimeoutSecondsNUD.TabIndex = 19;
-            SpawnSelectTimeoutSecondsNUD.TextAlign = HorizontalAlignment.Center;
             SpawnSelectTimeoutSecondsNUD.ValueChanged += SpawnSelectTimeoutSecondsNUD_ValueChanged;
             //
             // BedRespawnCooldownSecondsNUDL
             //
             BedRespawnCooldownSecondsNUDL.AutoSize = true;
             BedRespawnCooldownSecondsNUDL.ForeColor = Color.FromArgb(230, 230, 230);
-            BedRespawnCooldownSecondsNUDL.Location = new Point(11, 86);
+            BedRespawnCooldownSecondsNUDL.Location = new Point(11, 98);
             BedRespawnCooldownSecondsNUDL.Margin = new Padding(4, 0, 4, 0);
             BedRespawnCooldownSecondsNUDL.Name = "BedRespawnCooldownSecondsNUDL";
             BedRespawnCooldownSecondsNUDL.TabIndex = 20;
@@ -377,21 +377,21 @@
             //
             BedRespawnCooldownSecondsNUD.BackColor = Color.FromArgb(56, 56, 56);
             BedRespawnCooldownSecondsNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            BedRespawnCooldownSecondsNUD.Location = new Point(190, 83);
+            BedRespawnCooldownSecondsNUD.Location = new Point(190, 95);
             BedRespawnCooldownSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             BedRespawnCooldownSecondsNUD.Maximum = new decimal(new int[] { 100000000, 0, 0, 0 });
             BedRespawnCooldownSecondsNUD.BorderStyle = BorderStyle.None;
+            BedRespawnCooldownSecondsNUD.TextAlign = HorizontalAlignment.Right;
             BedRespawnCooldownSecondsNUD.Name = "BedRespawnCooldownSecondsNUD";
             BedRespawnCooldownSecondsNUD.Size = new Size(230, 23);
             BedRespawnCooldownSecondsNUD.TabIndex = 21;
-            BedRespawnCooldownSecondsNUD.TextAlign = HorizontalAlignment.Center;
             BedRespawnCooldownSecondsNUD.ValueChanged += BedRespawnCooldownSecondsNUD_ValueChanged;
             //
             // HideCharacterWhileSelectingCBL
             //
             HideCharacterWhileSelectingCBL.AutoSize = true;
             HideCharacterWhileSelectingCBL.ForeColor = Color.FromArgb(230, 230, 230);
-            HideCharacterWhileSelectingCBL.Location = new Point(11, 112);
+            HideCharacterWhileSelectingCBL.Location = new Point(11, 124);
             HideCharacterWhileSelectingCBL.Margin = new Padding(4, 0, 4, 0);
             HideCharacterWhileSelectingCBL.Name = "HideCharacterWhileSelectingCBL";
             HideCharacterWhileSelectingCBL.TabIndex = 22;
@@ -400,7 +400,7 @@
             // HideCharacterWhileSelectingCB
             //
             HideCharacterWhileSelectingCB.AutoSize = true;
-            HideCharacterWhileSelectingCB.Location = new Point(190, 112);
+            HideCharacterWhileSelectingCB.Location = new Point(190, 124);
             HideCharacterWhileSelectingCB.Margin = new Padding(4, 3, 4, 3);
             HideCharacterWhileSelectingCB.Name = "HideCharacterWhileSelectingCB";
             HideCharacterWhileSelectingCB.Size = new Size(15, 14);
@@ -411,7 +411,7 @@
             //
             HoldXNUDL.AutoSize = true;
             HoldXNUDL.ForeColor = Color.FromArgb(230, 230, 230);
-            HoldXNUDL.Location = new Point(11, 144);
+            HoldXNUDL.Location = new Point(11, 156);
             HoldXNUDL.Margin = new Padding(4, 0, 4, 0);
             HoldXNUDL.Name = "HoldXNUDL";
             HoldXNUDL.TabIndex = 24;
@@ -422,22 +422,22 @@
             HoldXNUD.BackColor = Color.FromArgb(56, 56, 56);
             HoldXNUD.DecimalPlaces = 3;
             HoldXNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            HoldXNUD.Location = new Point(190, 141);
+            HoldXNUD.Location = new Point(190, 153);
             HoldXNUD.Margin = new Padding(4, 3, 4, 3);
             HoldXNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             HoldXNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
             HoldXNUD.BorderStyle = BorderStyle.None;
+            HoldXNUD.TextAlign = HorizontalAlignment.Right;
             HoldXNUD.Name = "HoldXNUD";
             HoldXNUD.Size = new Size(230, 23);
             HoldXNUD.TabIndex = 25;
-            HoldXNUD.TextAlign = HorizontalAlignment.Center;
             HoldXNUD.ValueChanged += HoldXNUD_ValueChanged;
             //
             // HoldYNUDL
             //
             HoldYNUDL.AutoSize = true;
             HoldYNUDL.ForeColor = Color.FromArgb(230, 230, 230);
-            HoldYNUDL.Location = new Point(11, 173);
+            HoldYNUDL.Location = new Point(11, 185);
             HoldYNUDL.Margin = new Padding(4, 0, 4, 0);
             HoldYNUDL.Name = "HoldYNUDL";
             HoldYNUDL.TabIndex = 26;
@@ -448,22 +448,22 @@
             HoldYNUD.BackColor = Color.FromArgb(56, 56, 56);
             HoldYNUD.DecimalPlaces = 3;
             HoldYNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            HoldYNUD.Location = new Point(190, 170);
+            HoldYNUD.Location = new Point(190, 182);
             HoldYNUD.Margin = new Padding(4, 3, 4, 3);
             HoldYNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             HoldYNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
             HoldYNUD.BorderStyle = BorderStyle.None;
+            HoldYNUD.TextAlign = HorizontalAlignment.Right;
             HoldYNUD.Name = "HoldYNUD";
             HoldYNUD.Size = new Size(230, 23);
             HoldYNUD.TabIndex = 27;
-            HoldYNUD.TextAlign = HorizontalAlignment.Center;
             HoldYNUD.ValueChanged += HoldYNUD_ValueChanged;
             //
             // HoldZNUDL
             //
             HoldZNUDL.AutoSize = true;
             HoldZNUDL.ForeColor = Color.FromArgb(230, 230, 230);
-            HoldZNUDL.Location = new Point(11, 202);
+            HoldZNUDL.Location = new Point(11, 214);
             HoldZNUDL.Margin = new Padding(4, 0, 4, 0);
             HoldZNUDL.Name = "HoldZNUDL";
             HoldZNUDL.TabIndex = 28;
@@ -474,15 +474,15 @@
             HoldZNUD.BackColor = Color.FromArgb(56, 56, 56);
             HoldZNUD.DecimalPlaces = 3;
             HoldZNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            HoldZNUD.Location = new Point(190, 199);
+            HoldZNUD.Location = new Point(190, 211);
             HoldZNUD.Margin = new Padding(4, 3, 4, 3);
             HoldZNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             HoldZNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
             HoldZNUD.BorderStyle = BorderStyle.None;
+            HoldZNUD.TextAlign = HorizontalAlignment.Right;
             HoldZNUD.Name = "HoldZNUD";
             HoldZNUD.Size = new Size(230, 23);
             HoldZNUD.TabIndex = 29;
-            HoldZNUD.TextAlign = HorizontalAlignment.Center;
             HoldZNUD.ValueChanged += HoldZNUD_ValueChanged;
             //
             // CapareBedSpawnGeneralControl
@@ -495,7 +495,7 @@
             Controls.Add(groupBox3);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "CapareBedSpawnGeneralControl";
-            Size = new Size(435, 534);
+            Size = new Size(435, 570);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             groupBox2.ResumeLayout(false);

@@ -62,7 +62,7 @@
             groupBox28.Margin = new Padding(4, 3, 4, 3);
             groupBox28.Name = "groupBox28";
             groupBox28.Padding = new Padding(4, 3, 4, 3);
-            groupBox28.Size = new Size(636, 382);
+            groupBox28.Size = new Size(636, 418);
             groupBox28.TabIndex = 84;
             groupBox28.TabStop = false;
             groupBox28.Text = "BaseBuilding Data";
@@ -72,11 +72,11 @@
             groupBox30.Controls.Add(disableDistanceCheckCB);
             groupBox30.Controls.Add(disableIsCollidingCheckCB);
             groupBox30.Controls.Add(disablePerformRoofCheckCB);
-            groupBox30.Location = new Point(7, 317);
+            groupBox30.Location = new Point(7, 341);
             groupBox30.Margin = new Padding(4, 3, 4, 3);
             groupBox30.Name = "groupBox30";
             groupBox30.Padding = new Padding(4, 3, 4, 3);
-            groupBox30.Size = new Size(618, 53);
+            groupBox30.Size = new Size(618, 65);
             groupBox30.TabIndex = 11;
             groupBox30.TabStop = false;
             groupBox30.Text = "Construction Data";
@@ -84,7 +84,7 @@
             // disableDistanceCheckCB
             // 
             disableDistanceCheckCB.AutoSize = true;
-            disableDistanceCheckCB.Location = new Point(440, 22);
+            disableDistanceCheckCB.Location = new Point(440, 34);
             disableDistanceCheckCB.Margin = new Padding(4, 3, 4, 3);
             disableDistanceCheckCB.Name = "disableDistanceCheckCB";
             disableDistanceCheckCB.Size = new Size(148, 19);
@@ -95,7 +95,7 @@
             // disableIsCollidingCheckCB
             // 
             disableIsCollidingCheckCB.AutoSize = true;
-            disableIsCollidingCheckCB.Location = new Point(226, 22);
+            disableIsCollidingCheckCB.Location = new Point(226, 34);
             disableIsCollidingCheckCB.Margin = new Padding(4, 3, 4, 3);
             disableIsCollidingCheckCB.Name = "disableIsCollidingCheckCB";
             disableIsCollidingCheckCB.Size = new Size(162, 19);
@@ -106,7 +106,7 @@
             // disablePerformRoofCheckCB
             // 
             disablePerformRoofCheckCB.AutoSize = true;
-            disablePerformRoofCheckCB.Location = new Point(17, 22);
+            disablePerformRoofCheckCB.Location = new Point(17, 34);
             disablePerformRoofCheckCB.Margin = new Padding(4, 3, 4, 3);
             disablePerformRoofCheckCB.Name = "disablePerformRoofCheckCB";
             disablePerformRoofCheckCB.Size = new Size(174, 19);
@@ -131,11 +131,11 @@
             groupBox29.Controls.Add(disableIsClippingRoofCheckCB);
             groupBox29.Controls.Add(disableIsCollidingPlayerCheckCB);
             groupBox29.Controls.Add(disableIsCollidingBBoxCheckCB);
-            groupBox29.Location = new Point(7, 17);
+            groupBox29.Location = new Point(7, 29);
             groupBox29.Margin = new Padding(4, 3, 4, 3);
             groupBox29.Name = "groupBox29";
             groupBox29.Padding = new Padding(4, 3, 4, 3);
-            groupBox29.Size = new Size(618, 294);
+            groupBox29.Size = new Size(618, 306);
             groupBox29.TabIndex = 1;
             groupBox29.TabStop = false;
             groupBox29.Text = "Hologram Data";
@@ -143,7 +143,7 @@
             // disableColdAreaPlacementCheckCB
             // 
             disableColdAreaPlacementCheckCB.AutoSize = true;
-            disableColdAreaPlacementCheckCB.Location = new Point(17, 264);
+            disableColdAreaPlacementCheckCB.Location = new Point(17, 276);
             disableColdAreaPlacementCheckCB.Margin = new Padding(4, 3, 4, 3);
             disableColdAreaPlacementCheckCB.Name = "disableColdAreaPlacementCheckCB";
             disableColdAreaPlacementCheckCB.Size = new Size(202, 19);
@@ -154,7 +154,7 @@
             // darkButton67
             // 
             darkButton67.FlatStyle = FlatStyle.Flat;
-            darkButton67.Location = new Point(443, 248);
+            darkButton67.Location = new Point(443, 260);
             darkButton67.Margin = new Padding(4, 3, 4, 3);
             darkButton67.BackColor = Color.FromArgb(56, 56, 56);
             darkButton67.FlatAppearance.BorderSize = 0;
@@ -170,7 +170,7 @@
             // darkButton66
             // 
             darkButton66.FlatStyle = FlatStyle.Flat;
-            darkButton66.Location = new Point(276, 248);
+            darkButton66.Location = new Point(276, 260);
             darkButton66.Margin = new Padding(4, 3, 4, 3);
             darkButton66.BackColor = Color.FromArgb(76, 194, 255);
             darkButton66.FlatAppearance.BorderSize = 0;
@@ -189,7 +189,7 @@
             CFGGameplayDisallowedtypesLB.DrawMode = DrawMode.OwnerDrawFixed;
             CFGGameplayDisallowedtypesLB.ForeColor = Color.FromArgb(230, 230, 230);
             CFGGameplayDisallowedtypesLB.FormattingEnabled = true;
-            CFGGameplayDisallowedtypesLB.Location = new Point(276, 42);
+            CFGGameplayDisallowedtypesLB.Location = new Point(276, 54);
             CFGGameplayDisallowedtypesLB.Margin = new Padding(4, 3, 4, 3);
             CFGGameplayDisallowedtypesLB.BorderStyle = BorderStyle.None;
             CFGGameplayDisallowedtypesLB.Name = "CFGGameplayDisallowedtypesLB";
@@ -201,7 +201,7 @@
             // 
             label159.AutoSize = true;
             label159.ForeColor = Color.FromArgb(230, 230, 230);
-            label159.Location = new Point(274, 22);
+            label159.Location = new Point(274, 34);
             label159.Margin = new Padding(4, 0, 4, 0);
             label159.Name = "label159";
             label159.Size = new Size(182, 15);
@@ -211,7 +211,7 @@
             // disableIsInTerrainCheckCB
             // 
             disableIsInTerrainCheckCB.AutoSize = true;
-            disableIsInTerrainCheckCB.Location = new Point(17, 240);
+            disableIsInTerrainCheckCB.Location = new Point(17, 252);
             disableIsInTerrainCheckCB.Margin = new Padding(4, 3, 4, 3);
             disableIsInTerrainCheckCB.Name = "disableIsInTerrainCheckCB";
             disableIsInTerrainCheckCB.Size = new Size(162, 19);
@@ -222,7 +222,7 @@
             // disableIsUnderwaterCheckCB
             // 
             disableIsUnderwaterCheckCB.AutoSize = true;
-            disableIsUnderwaterCheckCB.Location = new Point(17, 216);
+            disableIsUnderwaterCheckCB.Location = new Point(17, 228);
             disableIsUnderwaterCheckCB.Margin = new Padding(4, 3, 4, 3);
             disableIsUnderwaterCheckCB.Name = "disableIsUnderwaterCheckCB";
             disableIsUnderwaterCheckCB.Size = new Size(175, 19);
@@ -233,7 +233,7 @@
             // disableHeightPlacementCheckCB
             // 
             disableHeightPlacementCheckCB.AutoSize = true;
-            disableHeightPlacementCheckCB.Location = new Point(17, 192);
+            disableHeightPlacementCheckCB.Location = new Point(17, 204);
             disableHeightPlacementCheckCB.Margin = new Padding(4, 3, 4, 3);
             disableHeightPlacementCheckCB.Name = "disableHeightPlacementCheckCB";
             disableHeightPlacementCheckCB.Size = new Size(198, 19);
@@ -244,7 +244,7 @@
             // disableIsPlacementPermittedCheckCB
             // 
             disableIsPlacementPermittedCheckCB.AutoSize = true;
-            disableIsPlacementPermittedCheckCB.Location = new Point(17, 167);
+            disableIsPlacementPermittedCheckCB.Location = new Point(17, 179);
             disableIsPlacementPermittedCheckCB.Margin = new Padding(4, 3, 4, 3);
             disableIsPlacementPermittedCheckCB.Name = "disableIsPlacementPermittedCheckCB";
             disableIsPlacementPermittedCheckCB.Size = new Size(225, 19);
@@ -255,7 +255,7 @@
             // disableIsCollidingAngleCheckCB
             // 
             disableIsCollidingAngleCheckCB.AutoSize = true;
-            disableIsCollidingAngleCheckCB.Location = new Point(17, 143);
+            disableIsCollidingAngleCheckCB.Location = new Point(17, 155);
             disableIsCollidingAngleCheckCB.Margin = new Padding(4, 3, 4, 3);
             disableIsCollidingAngleCheckCB.Name = "disableIsCollidingAngleCheckCB";
             disableIsCollidingAngleCheckCB.Size = new Size(196, 19);
@@ -266,7 +266,7 @@
             // disableIsCollidingGPlotCheckCB
             // 
             disableIsCollidingGPlotCheckCB.AutoSize = true;
-            disableIsCollidingGPlotCheckCB.Location = new Point(17, 119);
+            disableIsCollidingGPlotCheckCB.Location = new Point(17, 131);
             disableIsCollidingGPlotCheckCB.Margin = new Padding(4, 3, 4, 3);
             disableIsCollidingGPlotCheckCB.Name = "disableIsCollidingGPlotCheckCB";
             disableIsCollidingGPlotCheckCB.Size = new Size(197, 19);
@@ -277,7 +277,7 @@
             // disableIsBaseViableCheckCB
             // 
             disableIsBaseViableCheckCB.AutoSize = true;
-            disableIsBaseViableCheckCB.Location = new Point(17, 95);
+            disableIsBaseViableCheckCB.Location = new Point(17, 107);
             disableIsBaseViableCheckCB.Margin = new Padding(4, 3, 4, 3);
             disableIsBaseViableCheckCB.Name = "disableIsBaseViableCheckCB";
             disableIsBaseViableCheckCB.Size = new Size(173, 19);
@@ -288,7 +288,7 @@
             // disableIsClippingRoofCheckCB
             // 
             disableIsClippingRoofCheckCB.AutoSize = true;
-            disableIsClippingRoofCheckCB.Location = new Point(17, 70);
+            disableIsClippingRoofCheckCB.Location = new Point(17, 82);
             disableIsClippingRoofCheckCB.Margin = new Padding(4, 3, 4, 3);
             disableIsClippingRoofCheckCB.Name = "disableIsClippingRoofCheckCB";
             disableIsClippingRoofCheckCB.Size = new Size(187, 19);
@@ -299,7 +299,7 @@
             // disableIsCollidingPlayerCheckCB
             // 
             disableIsCollidingPlayerCheckCB.AutoSize = true;
-            disableIsCollidingPlayerCheckCB.Location = new Point(17, 46);
+            disableIsCollidingPlayerCheckCB.Location = new Point(17, 58);
             disableIsCollidingPlayerCheckCB.Margin = new Padding(4, 3, 4, 3);
             disableIsCollidingPlayerCheckCB.Name = "disableIsCollidingPlayerCheckCB";
             disableIsCollidingPlayerCheckCB.Size = new Size(197, 19);
@@ -310,7 +310,7 @@
             // disableIsCollidingBBoxCheckCB
             // 
             disableIsCollidingBBoxCheckCB.AutoSize = true;
-            disableIsCollidingBBoxCheckCB.Location = new Point(17, 22);
+            disableIsCollidingBBoxCheckCB.Location = new Point(17, 34);
             disableIsCollidingBBoxCheckCB.Margin = new Padding(4, 3, 4, 3);
             disableIsCollidingBBoxCheckCB.Name = "disableIsCollidingBBoxCheckCB";
             disableIsCollidingBBoxCheckCB.Size = new Size(192, 19);
@@ -326,7 +326,7 @@
             Controls.Add(groupBox28);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "cfggameplayBaseBuildingDataControl";
-            Size = new Size(652, 401);
+            Size = new Size(652, 437);
             groupBox28.ResumeLayout(false);
             groupBox30.ResumeLayout(false);
             groupBox30.PerformLayout();

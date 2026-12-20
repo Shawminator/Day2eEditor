@@ -73,7 +73,7 @@
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
             groupBox1.Padding = new Padding(4, 3, 4, 3);
-            groupBox1.Size = new Size(654, 800);
+            groupBox1.Size = new Size(654, 812);
             groupBox1.TabIndex = 1;
             groupBox1.TabStop = false;
             groupBox1.Text = "Expansion Loot";
@@ -86,7 +86,7 @@
             ExpansionLootTV.ForeColor = Color.FromArgb(230, 230, 230);
             ExpansionLootTV.HideSelection = false;
             ExpansionLootTV.LineColor = Color.FromArgb(240, 240, 240);
-            ExpansionLootTV.Location = new Point(8, 22);
+            ExpansionLootTV.Location = new Point(8, 34);
             ExpansionLootTV.Margin = new Padding(4, 3, 4, 3);
             ExpansionLootTV.BorderStyle = BorderStyle.None;
             ExpansionLootTV.Name = "ExpansionLootTV";
@@ -102,11 +102,11 @@
             expansionLootVariantGB.Controls.Add(darkLabel1);
             expansionLootVariantGB.Controls.Add(darkLabel2);
             expansionLootVariantGB.Controls.Add(trackBar2);
-            expansionLootVariantGB.Location = new Point(323, 22);
+            expansionLootVariantGB.Location = new Point(323, 34);
             expansionLootVariantGB.Margin = new Padding(4, 3, 4, 3);
             expansionLootVariantGB.Name = "expansionLootVariantGB";
             expansionLootVariantGB.Padding = new Padding(4, 3, 4, 3);
-            expansionLootVariantGB.Size = new Size(322, 178);
+            expansionLootVariantGB.Size = new Size(322, 190);
             expansionLootVariantGB.TabIndex = 225;
             expansionLootVariantGB.TabStop = false;
             expansionLootVariantGB.Text = "Expansion Loot Variant";
@@ -115,7 +115,7 @@
             // ExpansionLootitemSetAllRandomChanceButton
             // 
             ExpansionLootitemSetAllRandomChanceButton.FlatStyle = FlatStyle.Flat;
-            ExpansionLootitemSetAllRandomChanceButton.Location = new Point(9, 110);
+            ExpansionLootitemSetAllRandomChanceButton.Location = new Point(9, 122);
             ExpansionLootitemSetAllRandomChanceButton.Margin = new Padding(4, 3, 4, 3);
             ExpansionLootitemSetAllRandomChanceButton.BackColor = Color.FromArgb(56, 56, 56);
             ExpansionLootitemSetAllRandomChanceButton.FlatAppearance.BorderSize = 0;
@@ -131,7 +131,7 @@
             // ExpansionLootitemSetAllChanceButton
             // 
             ExpansionLootitemSetAllChanceButton.FlatStyle = FlatStyle.Flat;
-            ExpansionLootitemSetAllChanceButton.Location = new Point(9, 76);
+            ExpansionLootitemSetAllChanceButton.Location = new Point(9, 88);
             ExpansionLootitemSetAllChanceButton.Margin = new Padding(4, 3, 4, 3);
             ExpansionLootitemSetAllChanceButton.BackColor = Color.FromArgb(56, 56, 56);
             ExpansionLootitemSetAllChanceButton.FlatAppearance.BorderSize = 0;
@@ -148,7 +148,7 @@
             // 
             darkLabel1.AutoSize = true;
             darkLabel1.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel1.Location = new Point(202, 50);
+            darkLabel1.Location = new Point(202, 62);
             darkLabel1.Margin = new Padding(4, 0, 4, 0);
             darkLabel1.Name = "darkLabel1";
             darkLabel1.Size = new Size(17, 15);
@@ -159,7 +159,7 @@
             // 
             darkLabel2.AutoSize = true;
             darkLabel2.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel2.Location = new Point(6, 25);
+            darkLabel2.Location = new Point(6, 37);
             darkLabel2.Margin = new Padding(4, 0, 4, 0);
             darkLabel2.Name = "darkLabel2";
             darkLabel2.Size = new Size(53, 15);
@@ -169,7 +169,7 @@
             // trackBar2
             // 
             trackBar2.LargeChange = 1;
-            trackBar2.Location = new Point(96, 15);
+            trackBar2.Location = new Point(96, 27);
             trackBar2.Margin = new Padding(4, 3, 4, 3);
             trackBar2.Maximum = 100;
             trackBar2.Name = "trackBar2";
@@ -190,11 +190,11 @@
             expansionLootItemGB.Controls.Add(darkLabel12);
             expansionLootItemGB.Controls.Add(numericUpDown12);
             expansionLootItemGB.Controls.Add(darkLabel251);
-            expansionLootItemGB.Location = new Point(323, 22);
+            expansionLootItemGB.Location = new Point(323, 34);
             expansionLootItemGB.Margin = new Padding(4, 3, 4, 3);
             expansionLootItemGB.Name = "expansionLootItemGB";
             expansionLootItemGB.Padding = new Padding(4, 3, 4, 3);
-            expansionLootItemGB.Size = new Size(322, 178);
+            expansionLootItemGB.Size = new Size(322, 190);
             expansionLootItemGB.TabIndex = 224;
             expansionLootItemGB.TabStop = false;
             expansionLootItemGB.Text = "Expansion Loot Item";
@@ -205,21 +205,21 @@
             numericUpDown31.BackColor = Color.FromArgb(56, 56, 56);
             numericUpDown31.DecimalPlaces = 2;
             numericUpDown31.ForeColor = Color.FromArgb(230, 230, 230);
-            numericUpDown31.Location = new Point(133, 72);
+            numericUpDown31.Location = new Point(133, 84);
             numericUpDown31.Margin = new Padding(4, 3, 4, 3);
             numericUpDown31.Minimum = new decimal(new int[] { 2, 0, 0, int.MinValue });
             numericUpDown31.BorderStyle = BorderStyle.None;
+            numericUpDown31.TextAlign = HorizontalAlignment.Right;
             numericUpDown31.Name = "numericUpDown31";
             numericUpDown31.Size = new Size(173, 23);
             numericUpDown31.TabIndex = 220;
-            numericUpDown31.TextAlign = HorizontalAlignment.Center;
             numericUpDown31.ValueChanged += numericUpDown31_ValueChanged;
             // 
             // darkLabel23
             // 
             darkLabel23.AutoSize = true;
             darkLabel23.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel23.Location = new Point(202, 50);
+            darkLabel23.Location = new Point(202, 62);
             darkLabel23.Margin = new Padding(4, 0, 4, 0);
             darkLabel23.Name = "darkLabel23";
             darkLabel23.Size = new Size(17, 15);
@@ -230,7 +230,7 @@
             // 
             darkLabel22.AutoSize = true;
             darkLabel22.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel22.Location = new Point(6, 25);
+            darkLabel22.Location = new Point(6, 37);
             darkLabel22.Margin = new Padding(4, 0, 4, 0);
             darkLabel22.Name = "darkLabel22";
             darkLabel22.Size = new Size(53, 15);
@@ -241,20 +241,20 @@
             // 
             numericUpDown33.BackColor = Color.FromArgb(56, 56, 56);
             numericUpDown33.ForeColor = Color.FromArgb(230, 230, 230);
-            numericUpDown33.Location = new Point(133, 129);
+            numericUpDown33.Location = new Point(133, 141);
             numericUpDown33.Margin = new Padding(4, 3, 4, 3);
             numericUpDown33.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
             numericUpDown33.BorderStyle = BorderStyle.None;
+            numericUpDown33.TextAlign = HorizontalAlignment.Right;
             numericUpDown33.Name = "numericUpDown33";
             numericUpDown33.Size = new Size(172, 23);
             numericUpDown33.TabIndex = 222;
-            numericUpDown33.TextAlign = HorizontalAlignment.Center;
             numericUpDown33.ValueChanged += numericUpDown33_ValueChanged;
             // 
             // trackBar1
             // 
             trackBar1.LargeChange = 1;
-            trackBar1.Location = new Point(96, 15);
+            trackBar1.Location = new Point(96, 27);
             trackBar1.Margin = new Padding(4, 3, 4, 3);
             trackBar1.Maximum = 100;
             trackBar1.Name = "trackBar1";
@@ -268,7 +268,7 @@
             // 
             darkLabel220.AutoSize = true;
             darkLabel220.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel220.Location = new Point(6, 132);
+            darkLabel220.Location = new Point(6, 144);
             darkLabel220.Margin = new Padding(4, 0, 4, 0);
             darkLabel220.Name = "darkLabel220";
             darkLabel220.Size = new Size(64, 15);
@@ -279,7 +279,7 @@
             // 
             darkLabel12.AutoSize = true;
             darkLabel12.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel12.Location = new Point(6, 102);
+            darkLabel12.Location = new Point(6, 114);
             darkLabel12.Margin = new Padding(4, 0, 4, 0);
             darkLabel12.Name = "darkLabel12";
             darkLabel12.Size = new Size(65, 15);
@@ -290,21 +290,21 @@
             // 
             numericUpDown12.BackColor = Color.FromArgb(56, 56, 56);
             numericUpDown12.ForeColor = Color.FromArgb(230, 230, 230);
-            numericUpDown12.Location = new Point(133, 99);
+            numericUpDown12.Location = new Point(133, 111);
             numericUpDown12.Margin = new Padding(4, 3, 4, 3);
             numericUpDown12.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
             numericUpDown12.BorderStyle = BorderStyle.None;
+            numericUpDown12.TextAlign = HorizontalAlignment.Right;
             numericUpDown12.Name = "numericUpDown12";
             numericUpDown12.Size = new Size(173, 23);
             numericUpDown12.TabIndex = 218;
-            numericUpDown12.TextAlign = HorizontalAlignment.Center;
             numericUpDown12.ValueChanged += numericUpDown12_ValueChanged;
             // 
             // darkLabel251
             // 
             darkLabel251.AutoSize = true;
             darkLabel251.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel251.Location = new Point(6, 74);
+            darkLabel251.Location = new Point(6, 86);
             darkLabel251.Margin = new Padding(4, 0, 4, 0);
             darkLabel251.Name = "darkLabel251";
             darkLabel251.Size = new Size(96, 15);
@@ -367,7 +367,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionLootControl";
-            Size = new Size(654, 800);
+            Size = new Size(654, 812);
             groupBox1.ResumeLayout(false);
             expansionLootVariantGB.ResumeLayout(false);
             expansionLootVariantGB.PerformLayout();

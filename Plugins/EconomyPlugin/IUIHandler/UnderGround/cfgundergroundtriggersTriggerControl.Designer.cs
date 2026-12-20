@@ -29,7 +29,7 @@
         private void InitializeComponent()
         {
             CFGUTriggerGB = new Day2eEditor.DarkGroupBox();
-            CommentTB = new TextBox();
+            CommentTB = new Day2eEditor.DarkTextBox();
             label5 = new Label();
             UseCommentCB = new Day2eEditor.DarkCheckBox();
             CustomSpawnCB = new Day2eEditor.DarkCheckBox();
@@ -37,13 +37,13 @@
             UseCustopmSpawnCB = new Day2eEditor.DarkCheckBox();
             checkBox1 = new Day2eEditor.DarkCheckBox();
             label3 = new Label();
-            AmbientSoundSetTB = new TextBox();
+            AmbientSoundSetTB = new Day2eEditor.DarkTextBox();
             UseAmbientSoundTypeCB = new Day2eEditor.DarkCheckBox();
             UseUseLinePointFadeCB = new Day2eEditor.DarkCheckBox();
             UseInterpolationSpeedCB = new Day2eEditor.DarkCheckBox();
             label2 = new Label();
             label1 = new Label();
-            AmbientSoundTypeTB = new TextBox();
+            AmbientSoundTypeTB = new Day2eEditor.DarkTextBox();
             UseLInePointFadeCB = new Day2eEditor.DarkCheckBox();
             CFGUTriggerInterpolationSpeedNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel47 = new Label();
@@ -113,7 +113,7 @@
             CFGUTriggerGB.Margin = new Padding(4, 3, 4, 3);
             CFGUTriggerGB.Name = "CFGUTriggerGB";
             CFGUTriggerGB.Padding = new Padding(4, 3, 4, 3);
-            CFGUTriggerGB.Size = new Size(600, 316);
+            CFGUTriggerGB.Size = new Size(600, 328);
             CFGUTriggerGB.TabIndex = 223;
             CFGUTriggerGB.TabStop = false;
             CFGUTriggerGB.Text = "Trigger Info";
@@ -122,7 +122,7 @@
             // 
             CommentTB.BackColor = Color.FromArgb(56, 56, 56);
             CommentTB.ForeColor = Color.FromArgb(230, 230, 230);
-            CommentTB.Location = new Point(207, 51);
+            CommentTB.Location = new Point(207, 63);
             CommentTB.BorderStyle = BorderStyle.FixedSingle;
             CommentTB.Name = "CommentTB";
             CommentTB.Size = new Size(380, 23);
@@ -133,7 +133,7 @@
             // 
             label5.AutoSize = true;
             label5.ForeColor = Color.FromArgb(230, 230, 230);
-            label5.Location = new Point(62, 54);
+            label5.Location = new Point(62, 66);
             label5.Margin = new Padding(4, 0, 4, 0);
             label5.Name = "label5";
             label5.Size = new Size(61, 15);
@@ -143,7 +143,7 @@
             // UseCommentCB
             // 
             UseCommentCB.AutoSize = true;
-            UseCommentCB.Location = new Point(14, 55);
+            UseCommentCB.Location = new Point(14, 67);
             UseCommentCB.Name = "UseCommentCB";
             UseCommentCB.Size = new Size(15, 14);
             UseCommentCB.TabIndex = 220;
@@ -152,7 +152,7 @@
             // CustomSpawnCB
             // 
             CustomSpawnCB.AutoSize = true;
-            CustomSpawnCB.Location = new Point(207, 25);
+            CustomSpawnCB.Location = new Point(207, 37);
             CustomSpawnCB.Name = "CustomSpawnCB";
             CustomSpawnCB.Size = new Size(15, 14);
             CustomSpawnCB.TabIndex = 219;
@@ -162,7 +162,7 @@
             // 
             label4.AutoSize = true;
             label4.ForeColor = Color.FromArgb(230, 230, 230);
-            label4.Location = new Point(62, 24);
+            label4.Location = new Point(62, 36);
             label4.Margin = new Padding(4, 0, 4, 0);
             label4.Name = "label4";
             label4.Size = new Size(87, 15);
@@ -172,7 +172,7 @@
             // UseCustopmSpawnCB
             // 
             UseCustopmSpawnCB.AutoSize = true;
-            UseCustopmSpawnCB.Location = new Point(14, 25);
+            UseCustopmSpawnCB.Location = new Point(14, 37);
             UseCustopmSpawnCB.Name = "UseCustopmSpawnCB";
             UseCustopmSpawnCB.Size = new Size(15, 14);
             UseCustopmSpawnCB.TabIndex = 217;
@@ -181,7 +181,7 @@
             // checkBox1
             // 
             checkBox1.AutoSize = true;
-            checkBox1.Location = new Point(14, 287);
+            checkBox1.Location = new Point(14, 299);
             checkBox1.Name = "checkBox1";
             checkBox1.Size = new Size(15, 14);
             checkBox1.TabIndex = 216;
@@ -191,7 +191,7 @@
             // 
             label3.AutoSize = true;
             label3.ForeColor = Color.FromArgb(230, 230, 230);
-            label3.Location = new Point(63, 286);
+            label3.Location = new Point(63, 298);
             label3.Margin = new Padding(4, 0, 4, 0);
             label3.Name = "label3";
             label3.Size = new Size(109, 15);
@@ -202,7 +202,7 @@
             // 
             AmbientSoundSetTB.BackColor = Color.FromArgb(56, 56, 56);
             AmbientSoundSetTB.ForeColor = Color.FromArgb(230, 230, 230);
-            AmbientSoundSetTB.Location = new Point(207, 283);
+            AmbientSoundSetTB.Location = new Point(207, 295);
             AmbientSoundSetTB.BorderStyle = BorderStyle.FixedSingle;
             AmbientSoundSetTB.Name = "AmbientSoundSetTB";
             AmbientSoundSetTB.Size = new Size(380, 23);
@@ -212,7 +212,7 @@
             // UseAmbientSoundTypeCB
             // 
             UseAmbientSoundTypeCB.AutoSize = true;
-            UseAmbientSoundTypeCB.Location = new Point(14, 258);
+            UseAmbientSoundTypeCB.Location = new Point(14, 270);
             UseAmbientSoundTypeCB.Name = "UseAmbientSoundTypeCB";
             UseAmbientSoundTypeCB.Size = new Size(15, 14);
             UseAmbientSoundTypeCB.TabIndex = 213;
@@ -221,7 +221,7 @@
             // UseUseLinePointFadeCB
             // 
             UseUseLinePointFadeCB.AutoSize = true;
-            UseUseLinePointFadeCB.Location = new Point(14, 231);
+            UseUseLinePointFadeCB.Location = new Point(14, 243);
             UseUseLinePointFadeCB.Name = "UseUseLinePointFadeCB";
             UseUseLinePointFadeCB.Size = new Size(15, 14);
             UseUseLinePointFadeCB.TabIndex = 212;
@@ -230,7 +230,7 @@
             // UseInterpolationSpeedCB
             // 
             UseInterpolationSpeedCB.AutoSize = true;
-            UseInterpolationSpeedCB.Location = new Point(14, 203);
+            UseInterpolationSpeedCB.Location = new Point(14, 215);
             UseInterpolationSpeedCB.Name = "UseInterpolationSpeedCB";
             UseInterpolationSpeedCB.Size = new Size(15, 14);
             UseInterpolationSpeedCB.TabIndex = 211;
@@ -240,7 +240,7 @@
             // 
             label2.AutoSize = true;
             label2.ForeColor = Color.FromArgb(230, 230, 230);
-            label2.Location = new Point(63, 257);
+            label2.Location = new Point(63, 269);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
             label2.Size = new Size(118, 15);
@@ -251,7 +251,7 @@
             // 
             label1.AutoSize = true;
             label1.ForeColor = Color.FromArgb(230, 230, 230);
-            label1.Location = new Point(63, 230);
+            label1.Location = new Point(63, 242);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
             label1.Size = new Size(110, 15);
@@ -262,7 +262,7 @@
             // 
             AmbientSoundTypeTB.BackColor = Color.FromArgb(56, 56, 56);
             AmbientSoundTypeTB.ForeColor = Color.FromArgb(230, 230, 230);
-            AmbientSoundTypeTB.Location = new Point(207, 254);
+            AmbientSoundTypeTB.Location = new Point(207, 266);
             AmbientSoundTypeTB.BorderStyle = BorderStyle.FixedSingle;
             AmbientSoundTypeTB.Name = "AmbientSoundTypeTB";
             AmbientSoundTypeTB.Size = new Size(380, 23);
@@ -272,7 +272,7 @@
             // UseLInePointFadeCB
             // 
             UseLInePointFadeCB.AutoSize = true;
-            UseLInePointFadeCB.Location = new Point(207, 229);
+            UseLInePointFadeCB.Location = new Point(207, 241);
             UseLInePointFadeCB.Name = "UseLInePointFadeCB";
             UseLInePointFadeCB.Size = new Size(15, 14);
             UseLInePointFadeCB.TabIndex = 207;
@@ -283,22 +283,22 @@
             CFGUTriggerInterpolationSpeedNUD.BackColor = Color.FromArgb(56, 56, 56);
             CFGUTriggerInterpolationSpeedNUD.DecimalPlaces = 1;
             CFGUTriggerInterpolationSpeedNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            CFGUTriggerInterpolationSpeedNUD.Location = new Point(207, 200);
+            CFGUTriggerInterpolationSpeedNUD.Location = new Point(207, 212);
             CFGUTriggerInterpolationSpeedNUD.Margin = new Padding(4, 3, 4, 3);
             CFGUTriggerInterpolationSpeedNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             CFGUTriggerInterpolationSpeedNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
             CFGUTriggerInterpolationSpeedNUD.BorderStyle = BorderStyle.None;
+            CFGUTriggerInterpolationSpeedNUD.TextAlign = HorizontalAlignment.Right;
             CFGUTriggerInterpolationSpeedNUD.Name = "CFGUTriggerInterpolationSpeedNUD";
             CFGUTriggerInterpolationSpeedNUD.Size = new Size(122, 23);
             CFGUTriggerInterpolationSpeedNUD.TabIndex = 206;
-            CFGUTriggerInterpolationSpeedNUD.TextAlign = HorizontalAlignment.Center;
             CFGUTriggerInterpolationSpeedNUD.ValueChanged += CFGUTriggerInterpolationSpeedNUD_ValueChanged;
             // 
             // darkLabel47
             // 
             darkLabel47.AutoSize = true;
             darkLabel47.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel47.Location = new Point(62, 203);
+            darkLabel47.Location = new Point(62, 215);
             darkLabel47.Margin = new Padding(4, 0, 4, 0);
             darkLabel47.Name = "darkLabel47";
             darkLabel47.Size = new Size(110, 15);
@@ -310,15 +310,15 @@
             CFGUTriggerEyeAccommodationNUD.BackColor = Color.FromArgb(56, 56, 56);
             CFGUTriggerEyeAccommodationNUD.DecimalPlaces = 1;
             CFGUTriggerEyeAccommodationNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            CFGUTriggerEyeAccommodationNUD.Location = new Point(207, 170);
+            CFGUTriggerEyeAccommodationNUD.Location = new Point(207, 182);
             CFGUTriggerEyeAccommodationNUD.Margin = new Padding(4, 3, 4, 3);
             CFGUTriggerEyeAccommodationNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             CFGUTriggerEyeAccommodationNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
             CFGUTriggerEyeAccommodationNUD.BorderStyle = BorderStyle.None;
+            CFGUTriggerEyeAccommodationNUD.TextAlign = HorizontalAlignment.Right;
             CFGUTriggerEyeAccommodationNUD.Name = "CFGUTriggerEyeAccommodationNUD";
             CFGUTriggerEyeAccommodationNUD.Size = new Size(122, 23);
             CFGUTriggerEyeAccommodationNUD.TabIndex = 204;
-            CFGUTriggerEyeAccommodationNUD.TextAlign = HorizontalAlignment.Center;
             CFGUTriggerEyeAccommodationNUD.ValueChanged += CFGUTriggerEyeAccommodationNUD_ValueChanged;
             // 
             // CFGUTriggerSizeZNUD
@@ -326,15 +326,15 @@
             CFGUTriggerSizeZNUD.BackColor = Color.FromArgb(56, 56, 56);
             CFGUTriggerSizeZNUD.DecimalPlaces = 1;
             CFGUTriggerSizeZNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            CFGUTriggerSizeZNUD.Location = new Point(465, 143);
+            CFGUTriggerSizeZNUD.Location = new Point(465, 155);
             CFGUTriggerSizeZNUD.Margin = new Padding(4, 3, 4, 3);
             CFGUTriggerSizeZNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             CFGUTriggerSizeZNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
             CFGUTriggerSizeZNUD.BorderStyle = BorderStyle.None;
+            CFGUTriggerSizeZNUD.TextAlign = HorizontalAlignment.Right;
             CFGUTriggerSizeZNUD.Name = "CFGUTriggerSizeZNUD";
             CFGUTriggerSizeZNUD.Size = new Size(122, 23);
             CFGUTriggerSizeZNUD.TabIndex = 202;
-            CFGUTriggerSizeZNUD.TextAlign = HorizontalAlignment.Center;
             CFGUTriggerSizeZNUD.ValueChanged += CFGUTriggerSizeZNUD_ValueChanged;
             // 
             // CFGUTriggerSizeYNUD
@@ -342,15 +342,15 @@
             CFGUTriggerSizeYNUD.BackColor = Color.FromArgb(56, 56, 56);
             CFGUTriggerSizeYNUD.DecimalPlaces = 1;
             CFGUTriggerSizeYNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            CFGUTriggerSizeYNUD.Location = new Point(336, 140);
+            CFGUTriggerSizeYNUD.Location = new Point(336, 152);
             CFGUTriggerSizeYNUD.Margin = new Padding(4, 3, 4, 3);
             CFGUTriggerSizeYNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             CFGUTriggerSizeYNUD.Minimum = new decimal(new int[] { 1000000, 0, 0, int.MinValue });
             CFGUTriggerSizeYNUD.BorderStyle = BorderStyle.None;
+            CFGUTriggerSizeYNUD.TextAlign = HorizontalAlignment.Right;
             CFGUTriggerSizeYNUD.Name = "CFGUTriggerSizeYNUD";
             CFGUTriggerSizeYNUD.Size = new Size(122, 23);
             CFGUTriggerSizeYNUD.TabIndex = 203;
-            CFGUTriggerSizeYNUD.TextAlign = HorizontalAlignment.Center;
             CFGUTriggerSizeYNUD.ValueChanged += CFGUTriggerSizeYNUD_ValueChanged;
             // 
             // CFGUTriggerSizeXNUD
@@ -358,15 +358,15 @@
             CFGUTriggerSizeXNUD.BackColor = Color.FromArgb(56, 56, 56);
             CFGUTriggerSizeXNUD.DecimalPlaces = 1;
             CFGUTriggerSizeXNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            CFGUTriggerSizeXNUD.Location = new Point(207, 140);
+            CFGUTriggerSizeXNUD.Location = new Point(207, 152);
             CFGUTriggerSizeXNUD.Margin = new Padding(4, 3, 4, 3);
             CFGUTriggerSizeXNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             CFGUTriggerSizeXNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
             CFGUTriggerSizeXNUD.BorderStyle = BorderStyle.None;
+            CFGUTriggerSizeXNUD.TextAlign = HorizontalAlignment.Right;
             CFGUTriggerSizeXNUD.Name = "CFGUTriggerSizeXNUD";
             CFGUTriggerSizeXNUD.Size = new Size(122, 23);
             CFGUTriggerSizeXNUD.TabIndex = 201;
-            CFGUTriggerSizeXNUD.TextAlign = HorizontalAlignment.Center;
             CFGUTriggerSizeXNUD.ValueChanged += CFGUTriggerSizeXNUD_ValueChanged;
             // 
             // CFGUTriggerPositionZNUD
@@ -374,15 +374,15 @@
             CFGUTriggerPositionZNUD.BackColor = Color.FromArgb(56, 56, 56);
             CFGUTriggerPositionZNUD.DecimalPlaces = 4;
             CFGUTriggerPositionZNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            CFGUTriggerPositionZNUD.Location = new Point(465, 80);
+            CFGUTriggerPositionZNUD.Location = new Point(465, 92);
             CFGUTriggerPositionZNUD.Margin = new Padding(4, 3, 4, 3);
             CFGUTriggerPositionZNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             CFGUTriggerPositionZNUD.Minimum = new decimal(new int[] { 1000000, 0, 0, int.MinValue });
             CFGUTriggerPositionZNUD.BorderStyle = BorderStyle.None;
+            CFGUTriggerPositionZNUD.TextAlign = HorizontalAlignment.Right;
             CFGUTriggerPositionZNUD.Name = "CFGUTriggerPositionZNUD";
             CFGUTriggerPositionZNUD.Size = new Size(122, 23);
             CFGUTriggerPositionZNUD.TabIndex = 200;
-            CFGUTriggerPositionZNUD.TextAlign = HorizontalAlignment.Center;
             CFGUTriggerPositionZNUD.ValueChanged += CFGUTriggerPositionZNUD_ValueChanged;
             // 
             // CFGUTriggerPositionYNUD
@@ -390,15 +390,15 @@
             CFGUTriggerPositionYNUD.BackColor = Color.FromArgb(56, 56, 56);
             CFGUTriggerPositionYNUD.DecimalPlaces = 4;
             CFGUTriggerPositionYNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            CFGUTriggerPositionYNUD.Location = new Point(336, 80);
+            CFGUTriggerPositionYNUD.Location = new Point(336, 92);
             CFGUTriggerPositionYNUD.Margin = new Padding(4, 3, 4, 3);
             CFGUTriggerPositionYNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             CFGUTriggerPositionYNUD.Minimum = new decimal(new int[] { 1000000, 0, 0, int.MinValue });
             CFGUTriggerPositionYNUD.BorderStyle = BorderStyle.None;
+            CFGUTriggerPositionYNUD.TextAlign = HorizontalAlignment.Right;
             CFGUTriggerPositionYNUD.Name = "CFGUTriggerPositionYNUD";
             CFGUTriggerPositionYNUD.Size = new Size(122, 23);
             CFGUTriggerPositionYNUD.TabIndex = 199;
-            CFGUTriggerPositionYNUD.TextAlign = HorizontalAlignment.Center;
             CFGUTriggerPositionYNUD.ValueChanged += CFGUTriggerPositionYNUD_ValueChanged;
             // 
             // CFGUTriggerOrientationZNUD
@@ -406,22 +406,22 @@
             CFGUTriggerOrientationZNUD.BackColor = Color.FromArgb(56, 56, 56);
             CFGUTriggerOrientationZNUD.DecimalPlaces = 4;
             CFGUTriggerOrientationZNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            CFGUTriggerOrientationZNUD.Location = new Point(465, 113);
+            CFGUTriggerOrientationZNUD.Location = new Point(465, 125);
             CFGUTriggerOrientationZNUD.Margin = new Padding(4, 3, 4, 3);
             CFGUTriggerOrientationZNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             CFGUTriggerOrientationZNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
             CFGUTriggerOrientationZNUD.BorderStyle = BorderStyle.None;
+            CFGUTriggerOrientationZNUD.TextAlign = HorizontalAlignment.Right;
             CFGUTriggerOrientationZNUD.Name = "CFGUTriggerOrientationZNUD";
             CFGUTriggerOrientationZNUD.Size = new Size(122, 23);
             CFGUTriggerOrientationZNUD.TabIndex = 195;
-            CFGUTriggerOrientationZNUD.TextAlign = HorizontalAlignment.Center;
             CFGUTriggerOrientationZNUD.ValueChanged += CFGUTriggerOrientationZNUD_ValueChanged;
             // 
             // darkLabel37
             // 
             darkLabel37.AutoSize = true;
             darkLabel37.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel37.Location = new Point(63, 145);
+            darkLabel37.Location = new Point(63, 157);
             darkLabel37.Margin = new Padding(4, 0, 4, 0);
             darkLabel37.Name = "darkLabel37";
             darkLabel37.Size = new Size(27, 15);
@@ -433,22 +433,22 @@
             CFGUTriggerOrientationYNUD.BackColor = Color.FromArgb(56, 56, 56);
             CFGUTriggerOrientationYNUD.DecimalPlaces = 4;
             CFGUTriggerOrientationYNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            CFGUTriggerOrientationYNUD.Location = new Point(336, 110);
+            CFGUTriggerOrientationYNUD.Location = new Point(336, 122);
             CFGUTriggerOrientationYNUD.Margin = new Padding(4, 3, 4, 3);
             CFGUTriggerOrientationYNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             CFGUTriggerOrientationYNUD.Minimum = new decimal(new int[] { 1000000, 0, 0, int.MinValue });
             CFGUTriggerOrientationYNUD.BorderStyle = BorderStyle.None;
+            CFGUTriggerOrientationYNUD.TextAlign = HorizontalAlignment.Right;
             CFGUTriggerOrientationYNUD.Name = "CFGUTriggerOrientationYNUD";
             CFGUTriggerOrientationYNUD.Size = new Size(122, 23);
             CFGUTriggerOrientationYNUD.TabIndex = 197;
-            CFGUTriggerOrientationYNUD.TextAlign = HorizontalAlignment.Center;
             CFGUTriggerOrientationYNUD.ValueChanged += CFGUTriggerOrientationYNUD_ValueChanged;
             // 
             // darkLabel38
             // 
             darkLabel38.AutoSize = true;
             darkLabel38.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel38.Location = new Point(62, 173);
+            darkLabel38.Location = new Point(62, 185);
             darkLabel38.Margin = new Padding(4, 0, 4, 0);
             darkLabel38.Name = "darkLabel38";
             darkLabel38.Size = new Size(118, 15);
@@ -460,22 +460,22 @@
             CFGUTriggerOrientationXNUD.BackColor = Color.FromArgb(56, 56, 56);
             CFGUTriggerOrientationXNUD.DecimalPlaces = 4;
             CFGUTriggerOrientationXNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            CFGUTriggerOrientationXNUD.Location = new Point(207, 110);
+            CFGUTriggerOrientationXNUD.Location = new Point(207, 122);
             CFGUTriggerOrientationXNUD.Margin = new Padding(4, 3, 4, 3);
             CFGUTriggerOrientationXNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             CFGUTriggerOrientationXNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
             CFGUTriggerOrientationXNUD.BorderStyle = BorderStyle.None;
+            CFGUTriggerOrientationXNUD.TextAlign = HorizontalAlignment.Right;
             CFGUTriggerOrientationXNUD.Name = "CFGUTriggerOrientationXNUD";
             CFGUTriggerOrientationXNUD.Size = new Size(122, 23);
             CFGUTriggerOrientationXNUD.TabIndex = 191;
-            CFGUTriggerOrientationXNUD.TextAlign = HorizontalAlignment.Center;
             CFGUTriggerOrientationXNUD.ValueChanged += CFGUTriggerOrientationXNUD_ValueChanged;
             // 
             // darkLabel39
             // 
             darkLabel39.AutoSize = true;
             darkLabel39.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel39.Location = new Point(62, 83);
+            darkLabel39.Location = new Point(62, 95);
             darkLabel39.Margin = new Padding(4, 0, 4, 0);
             darkLabel39.Name = "darkLabel39";
             darkLabel39.Size = new Size(50, 15);
@@ -487,22 +487,22 @@
             CFGUTriggerPositionXNUD.BackColor = Color.FromArgb(56, 56, 56);
             CFGUTriggerPositionXNUD.DecimalPlaces = 4;
             CFGUTriggerPositionXNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            CFGUTriggerPositionXNUD.Location = new Point(207, 80);
+            CFGUTriggerPositionXNUD.Location = new Point(207, 92);
             CFGUTriggerPositionXNUD.Margin = new Padding(4, 3, 4, 3);
             CFGUTriggerPositionXNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             CFGUTriggerPositionXNUD.Minimum = new decimal(new int[] { 1000000, 0, 0, int.MinValue });
             CFGUTriggerPositionXNUD.BorderStyle = BorderStyle.None;
+            CFGUTriggerPositionXNUD.TextAlign = HorizontalAlignment.Right;
             CFGUTriggerPositionXNUD.Name = "CFGUTriggerPositionXNUD";
             CFGUTriggerPositionXNUD.Size = new Size(122, 23);
             CFGUTriggerPositionXNUD.TabIndex = 193;
-            CFGUTriggerPositionXNUD.TextAlign = HorizontalAlignment.Center;
             CFGUTriggerPositionXNUD.ValueChanged += CFGUTriggerPositionXNUD_ValueChanged;
             // 
             // darkLabel40
             // 
             darkLabel40.AutoSize = true;
             darkLabel40.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel40.Location = new Point(62, 115);
+            darkLabel40.Location = new Point(62, 127);
             darkLabel40.Margin = new Padding(4, 0, 4, 0);
             darkLabel40.Name = "darkLabel40";
             darkLabel40.Size = new Size(67, 15);
@@ -517,7 +517,7 @@
             Controls.Add(CFGUTriggerGB);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "cfgundergroundtriggersTriggerControl";
-            Size = new Size(600, 316);
+            Size = new Size(600, 328);
             CFGUTriggerGB.ResumeLayout(false);
             CFGUTriggerGB.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)CFGUTriggerInterpolationSpeedNUD).EndInit();
@@ -540,7 +540,7 @@
         private Label darkLabel37;
         private Label label2;
         private Label label1;
-        private TextBox AmbientSoundTypeTB;
+        private Day2eEditor.DarkTextBox AmbientSoundTypeTB;
         private Day2eEditor.DarkCheckBox UseLInePointFadeCB;
         private Day2eEditor.DarkNumericUpDown CFGUTriggerInterpolationSpeedNUD;
         private Label darkLabel47;
@@ -562,8 +562,8 @@
         private Day2eEditor.DarkCheckBox UseAmbientSoundTypeCB;
         private Day2eEditor.DarkCheckBox checkBox1;
         private Label label3;
-        private TextBox AmbientSoundSetTB;
-        private TextBox CommentTB;
+        private Day2eEditor.DarkTextBox AmbientSoundSetTB;
+        private Day2eEditor.DarkTextBox CommentTB;
         private Label label5;
         private Day2eEditor.DarkCheckBox UseCommentCB;
         private Day2eEditor.DarkCheckBox CustomSpawnCB;

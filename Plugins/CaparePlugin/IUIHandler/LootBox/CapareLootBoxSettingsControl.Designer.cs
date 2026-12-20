@@ -30,7 +30,7 @@
         {
             groupBox1 = new Day2eEditor.DarkGroupBox();
             LootBoxNameL = new Label();
-            LootBoxNameTB = new TextBox();
+            LootBoxNameTB = new Day2eEditor.DarkTextBox();
             groupBox1.SuspendLayout();
 
             SuspendLayout();
@@ -43,7 +43,7 @@
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
             groupBox1.Padding = new Padding(4, 3, 4, 3);
-            groupBox1.Size = new Size(435, 57);
+            groupBox1.Size = new Size(435, 69);
             groupBox1.TabIndex = 2;
             groupBox1.TabStop = false;
             groupBox1.Text = "Loot Box";
@@ -52,7 +52,7 @@
             //
             LootBoxNameL.AutoSize = true;
             LootBoxNameL.ForeColor = Color.FromArgb(230, 230, 230);
-            LootBoxNameL.Location = new Point(11, 25);
+            LootBoxNameL.Location = new Point(11, 37);
             LootBoxNameL.Margin = new Padding(4, 0, 4, 0);
             LootBoxNameL.Name = "LootBoxNameL";
             LootBoxNameL.Size = new Size(91, 15);
@@ -63,7 +63,7 @@
             //
             LootBoxNameTB.BackColor = Color.FromArgb(56, 56, 56);
             LootBoxNameTB.ForeColor = Color.FromArgb(230, 230, 230);
-            LootBoxNameTB.Location = new Point(190, 22);
+            LootBoxNameTB.Location = new Point(190, 34);
             LootBoxNameTB.Margin = new Padding(4, 3, 4, 3);
             LootBoxNameTB.BorderStyle = BorderStyle.FixedSingle;
             LootBoxNameTB.Name = "LootBoxNameTB";
@@ -79,7 +79,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "CapareLootBoxSettingsControl";
-            Size = new Size(435, 63);
+            Size = new Size(435, 75);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
 
@@ -90,6 +90,6 @@
 
         private Day2eEditor.DarkGroupBox groupBox1;
         private Label LootBoxNameL;
-        private TextBox LootBoxNameTB;
+        private Day2eEditor.DarkTextBox LootBoxNameTB;
     }
 }

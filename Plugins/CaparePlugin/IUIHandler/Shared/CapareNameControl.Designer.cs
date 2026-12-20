@@ -30,7 +30,7 @@
         {
             groupBox1 = new Day2eEditor.DarkGroupBox();
             NameL = new Label();
-            NameTB = new TextBox();
+            NameTB = new Day2eEditor.DarkTextBox();
             groupBox1.SuspendLayout();
 
             SuspendLayout();
@@ -43,7 +43,7 @@
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
             groupBox1.Padding = new Padding(4, 3, 4, 3);
-            groupBox1.Size = new Size(435, 57);
+            groupBox1.Size = new Size(435, 69);
             groupBox1.TabIndex = 2;
             groupBox1.TabStop = false;
             groupBox1.Text = "Name";
@@ -52,7 +52,7 @@
             //
             NameL.AutoSize = true;
             NameL.ForeColor = Color.FromArgb(230, 230, 230);
-            NameL.Location = new Point(11, 25);
+            NameL.Location = new Point(11, 37);
             NameL.Margin = new Padding(4, 0, 4, 0);
             NameL.Name = "NameL";
             NameL.Size = new Size(35, 15);
@@ -63,7 +63,7 @@
             //
             NameTB.BackColor = Color.FromArgb(56, 56, 56);
             NameTB.ForeColor = Color.FromArgb(230, 230, 230);
-            NameTB.Location = new Point(190, 22);
+            NameTB.Location = new Point(190, 34);
             NameTB.Margin = new Padding(4, 3, 4, 3);
             NameTB.BorderStyle = BorderStyle.FixedSingle;
             NameTB.Name = "NameTB";
@@ -79,7 +79,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "CapareNameControl";
-            Size = new Size(435, 63);
+            Size = new Size(435, 75);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
 
@@ -90,6 +90,6 @@
 
         private Day2eEditor.DarkGroupBox groupBox1;
         private Label NameL;
-        private TextBox NameTB;
+        private Day2eEditor.DarkTextBox NameTB;
     }
 }

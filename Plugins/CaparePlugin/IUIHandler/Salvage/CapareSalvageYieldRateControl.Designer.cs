@@ -47,7 +47,7 @@
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
             groupBox1.Padding = new Padding(4, 3, 4, 3);
-            groupBox1.Size = new Size(435, 86);
+            groupBox1.Size = new Size(435, 98);
             groupBox1.TabIndex = 4;
             groupBox1.TabStop = false;
             groupBox1.Text = "Yield Rate";
@@ -56,7 +56,7 @@
             //
             BasketL.AutoSize = true;
             BasketL.ForeColor = Color.FromArgb(230, 230, 230);
-            BasketL.Location = new Point(11, 25);
+            BasketL.Location = new Point(11, 37);
             BasketL.Margin = new Padding(4, 0, 4, 0);
             BasketL.Name = "BasketL";
             BasketL.Size = new Size(42, 15);
@@ -69,7 +69,7 @@
             BasketComboBox.DropDownStyle = ComboBoxStyle.DropDown;
             BasketComboBox.ForeColor = Color.FromArgb(230, 230, 230);
             BasketComboBox.FormattingEnabled = true;
-            BasketComboBox.Location = new Point(190, 22);
+            BasketComboBox.Location = new Point(190, 34);
             BasketComboBox.Margin = new Padding(4, 3, 4, 3);
             BasketComboBox.Name = "BasketComboBox";
             BasketComboBox.Size = new Size(230, 23);
@@ -80,7 +80,7 @@
             //
             RateL.AutoSize = true;
             RateL.ForeColor = Color.FromArgb(230, 230, 230);
-            RateL.Location = new Point(11, 54);
+            RateL.Location = new Point(11, 66);
             RateL.Margin = new Padding(4, 0, 4, 0);
             RateL.Name = "RateL";
             RateL.Size = new Size(98, 15);
@@ -93,15 +93,15 @@
             RateNUD.DecimalPlaces = 3;
             RateNUD.Increment = new decimal(new int[] { 1, 0, 0, 196608 });
             RateNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            RateNUD.Location = new Point(190, 51);
+            RateNUD.Location = new Point(190, 63);
             RateNUD.Margin = new Padding(4, 3, 4, 3);
             RateNUD.Maximum = new decimal(new int[] { 1000, 0, 0, 0 });
             RateNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
             RateNUD.BorderStyle = BorderStyle.None;
+            RateNUD.TextAlign = HorizontalAlignment.Right;
             RateNUD.Name = "RateNUD";
             RateNUD.Size = new Size(230, 23);
             RateNUD.TabIndex = 3;
-            RateNUD.TextAlign = HorizontalAlignment.Center;
             RateNUD.ValueChanged += RateNUD_ValueChanged;
             //
             // CapareSalvageYieldRateControl
@@ -112,7 +112,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "CapareSalvageYieldRateControl";
-            Size = new Size(435, 92);
+            Size = new Size(435, 104);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)RateNUD).EndInit();

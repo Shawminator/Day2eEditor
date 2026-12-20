@@ -58,7 +58,7 @@
             groupBox61.Margin = new Padding(4, 3, 4, 3);
             groupBox61.Name = "groupBox61";
             groupBox61.Padding = new Padding(4, 3, 4, 3);
-            groupBox61.Size = new Size(344, 149);
+            groupBox61.Size = new Size(344, 161);
             groupBox61.TabIndex = 73;
             groupBox61.TabStop = false;
             groupBox61.Text = "External Lock Data";
@@ -68,21 +68,21 @@
             protectionResetTimeNUD.BackColor = Color.FromArgb(56, 56, 56);
             protectionResetTimeNUD.DecimalPlaces = 2;
             protectionResetTimeNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            protectionResetTimeNUD.Location = new Point(250, 111);
+            protectionResetTimeNUD.Location = new Point(250, 123);
             protectionResetTimeNUD.Margin = new Padding(4, 3, 4, 3);
             protectionResetTimeNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             protectionResetTimeNUD.BorderStyle = BorderStyle.None;
+            protectionResetTimeNUD.TextAlign = HorizontalAlignment.Right;
             protectionResetTimeNUD.Name = "protectionResetTimeNUD";
             protectionResetTimeNUD.Size = new Size(79, 23);
             protectionResetTimeNUD.TabIndex = 74;
-            protectionResetTimeNUD.TextAlign = HorizontalAlignment.Center;
             protectionResetTimeNUD.ValueChanged += protectionResetTimeNUD_ValueChanged;
             // 
             // label1
             // 
             label1.AutoSize = true;
             label1.ForeColor = Color.FromArgb(230, 230, 230);
-            label1.Location = new Point(8, 116);
+            label1.Location = new Point(8, 128);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
             label1.Size = new Size(123, 15);
@@ -94,21 +94,21 @@
             protectionTimeNUD.BackColor = Color.FromArgb(56, 56, 56);
             protectionTimeNUD.DecimalPlaces = 2;
             protectionTimeNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            protectionTimeNUD.Location = new Point(250, 82);
+            protectionTimeNUD.Location = new Point(250, 94);
             protectionTimeNUD.Margin = new Padding(4, 3, 4, 3);
             protectionTimeNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             protectionTimeNUD.BorderStyle = BorderStyle.None;
+            protectionTimeNUD.TextAlign = HorizontalAlignment.Right;
             protectionTimeNUD.Name = "protectionTimeNUD";
             protectionTimeNUD.Size = new Size(79, 23);
             protectionTimeNUD.TabIndex = 72;
-            protectionTimeNUD.TextAlign = HorizontalAlignment.Center;
             protectionTimeNUD.ValueChanged += protectionTimeNUD_ValueChanged;
             // 
             // label139
             // 
             label139.AutoSize = true;
             label139.ForeColor = Color.FromArgb(230, 230, 230);
-            label139.Location = new Point(8, 87);
+            label139.Location = new Point(8, 99);
             label139.Margin = new Padding(4, 0, 4, 0);
             label139.Name = "label139";
             label139.Size = new Size(92, 15);
@@ -119,21 +119,21 @@
             // 
             protectionCountStageTwoNUD.BackColor = Color.FromArgb(56, 56, 56);
             protectionCountStageTwoNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            protectionCountStageTwoNUD.Location = new Point(250, 52);
+            protectionCountStageTwoNUD.Location = new Point(250, 64);
             protectionCountStageTwoNUD.Margin = new Padding(4, 3, 4, 3);
             protectionCountStageTwoNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             protectionCountStageTwoNUD.BorderStyle = BorderStyle.None;
+            protectionCountStageTwoNUD.TextAlign = HorizontalAlignment.Right;
             protectionCountStageTwoNUD.Name = "protectionCountStageTwoNUD";
             protectionCountStageTwoNUD.Size = new Size(79, 23);
             protectionCountStageTwoNUD.TabIndex = 70;
-            protectionCountStageTwoNUD.TextAlign = HorizontalAlignment.Center;
             protectionCountStageTwoNUD.ValueChanged += protectionCountStageTwoNUD_ValueChanged;
             // 
             // label132
             // 
             label132.AutoSize = true;
             label132.ForeColor = Color.FromArgb(230, 230, 230);
-            label132.Location = new Point(8, 57);
+            label132.Location = new Point(8, 69);
             label132.Margin = new Padding(4, 0, 4, 0);
             label132.Name = "label132";
             label132.Size = new Size(155, 15);
@@ -144,21 +144,21 @@
             // 
             protectionCountStageOneNUD.BackColor = Color.FromArgb(56, 56, 56);
             protectionCountStageOneNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            protectionCountStageOneNUD.Location = new Point(250, 22);
+            protectionCountStageOneNUD.Location = new Point(250, 34);
             protectionCountStageOneNUD.Margin = new Padding(4, 3, 4, 3);
             protectionCountStageOneNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             protectionCountStageOneNUD.BorderStyle = BorderStyle.None;
+            protectionCountStageOneNUD.TextAlign = HorizontalAlignment.Right;
             protectionCountStageOneNUD.Name = "protectionCountStageOneNUD";
             protectionCountStageOneNUD.Size = new Size(79, 23);
             protectionCountStageOneNUD.TabIndex = 68;
-            protectionCountStageOneNUD.TextAlign = HorizontalAlignment.Center;
             protectionCountStageOneNUD.ValueChanged += protectionCountStageOneNUD_ValueChanged;
             // 
             // label138
             // 
             label138.AutoSize = true;
             label138.ForeColor = Color.FromArgb(230, 230, 230);
-            label138.Location = new Point(8, 27);
+            label138.Location = new Point(8, 39);
             label138.Margin = new Padding(4, 0, 4, 0);
             label138.Name = "label138";
             label138.Size = new Size(155, 15);
@@ -173,7 +173,7 @@
             Controls.Add(groupBox61);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "cfggameplayExternalLockDataControl";
-            Size = new Size(344, 149);
+            Size = new Size(344, 161);
             groupBox61.ResumeLayout(false);
             groupBox61.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)protectionResetTimeNUD).EndInit();

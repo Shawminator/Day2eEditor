@@ -71,7 +71,7 @@
             groupBox23.Margin = new Padding(4, 3, 4, 3);
             groupBox23.Name = "groupBox23";
             groupBox23.Padding = new Padding(4, 3, 4, 3);
-            groupBox23.Size = new Size(353, 229);
+            groupBox23.Size = new Size(353, 241);
             groupBox23.TabIndex = 15;
             groupBox23.TabStop = false;
             groupBox23.Text = "Safes";
@@ -80,7 +80,7 @@
             // 
             SafeRaidUseScheduleCB.AutoSize = true;
             SafeRaidUseScheduleCB.ForeColor = Color.FromArgb(230, 230, 230);
-            SafeRaidUseScheduleCB.Location = new Point(211, 47);
+            SafeRaidUseScheduleCB.Location = new Point(211, 59);
             SafeRaidUseScheduleCB.Margin = new Padding(4, 3, 4, 3);
             SafeRaidUseScheduleCB.Name = "SafeRaidUseScheduleCB";
             SafeRaidUseScheduleCB.Size = new Size(15, 14);
@@ -92,7 +92,7 @@
             // 
             darkLabel66.AutoSize = true;
             darkLabel66.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel66.Location = new Point(11, 194);
+            darkLabel66.Location = new Point(11, 206);
             darkLabel66.Margin = new Padding(4, 0, 4, 0);
             darkLabel66.Name = "darkLabel66";
             darkLabel66.Size = new Size(170, 15);
@@ -104,21 +104,21 @@
             SafeRaidToolDamagePercentNUD.BackColor = Color.FromArgb(56, 56, 56);
             SafeRaidToolDamagePercentNUD.DecimalPlaces = 1;
             SafeRaidToolDamagePercentNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            SafeRaidToolDamagePercentNUD.Location = new Point(211, 192);
+            SafeRaidToolDamagePercentNUD.Location = new Point(211, 204);
             SafeRaidToolDamagePercentNUD.Margin = new Padding(4, 3, 4, 3);
             SafeRaidToolDamagePercentNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             SafeRaidToolDamagePercentNUD.BorderStyle = BorderStyle.None;
+            SafeRaidToolDamagePercentNUD.TextAlign = HorizontalAlignment.Right;
             SafeRaidToolDamagePercentNUD.Name = "SafeRaidToolDamagePercentNUD";
             SafeRaidToolDamagePercentNUD.Size = new Size(126, 23);
             SafeRaidToolDamagePercentNUD.TabIndex = 15;
-            SafeRaidToolDamagePercentNUD.TextAlign = HorizontalAlignment.Center;
             SafeRaidToolDamagePercentNUD.ValueChanged += SafeRaidToolDamagePercentNUD_ValueChanged;
             // 
             // darkLabel65
             // 
             darkLabel65.AutoSize = true;
             darkLabel65.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel65.Location = new Point(11, 164);
+            darkLabel65.Location = new Point(11, 176);
             darkLabel65.Margin = new Padding(4, 0, 4, 0);
             darkLabel65.Name = "darkLabel65";
             darkLabel65.Size = new Size(117, 15);
@@ -129,21 +129,21 @@
             // 
             SafeRaidToolCyclesNUD.BackColor = Color.FromArgb(56, 56, 56);
             SafeRaidToolCyclesNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            SafeRaidToolCyclesNUD.Location = new Point(211, 162);
+            SafeRaidToolCyclesNUD.Location = new Point(211, 174);
             SafeRaidToolCyclesNUD.Margin = new Padding(4, 3, 4, 3);
             SafeRaidToolCyclesNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             SafeRaidToolCyclesNUD.BorderStyle = BorderStyle.None;
+            SafeRaidToolCyclesNUD.TextAlign = HorizontalAlignment.Right;
             SafeRaidToolCyclesNUD.Name = "SafeRaidToolCyclesNUD";
             SafeRaidToolCyclesNUD.Size = new Size(126, 23);
             SafeRaidToolCyclesNUD.TabIndex = 13;
-            SafeRaidToolCyclesNUD.TextAlign = HorizontalAlignment.Center;
             SafeRaidToolCyclesNUD.ValueChanged += SafeRaidToolCyclesNUD_ValueChanged;
             // 
             // darkLabel62
             // 
             darkLabel62.AutoSize = true;
             darkLabel62.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel62.Location = new Point(11, 134);
+            darkLabel62.Location = new Point(11, 146);
             darkLabel62.Margin = new Padding(4, 0, 4, 0);
             darkLabel62.Name = "darkLabel62";
             darkLabel62.Size = new Size(156, 15);
@@ -154,21 +154,21 @@
             // 
             SafeRaidToolTimeSecondsNUD.BackColor = Color.FromArgb(56, 56, 56);
             SafeRaidToolTimeSecondsNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            SafeRaidToolTimeSecondsNUD.Location = new Point(211, 132);
+            SafeRaidToolTimeSecondsNUD.Location = new Point(211, 144);
             SafeRaidToolTimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             SafeRaidToolTimeSecondsNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             SafeRaidToolTimeSecondsNUD.BorderStyle = BorderStyle.None;
+            SafeRaidToolTimeSecondsNUD.TextAlign = HorizontalAlignment.Right;
             SafeRaidToolTimeSecondsNUD.Name = "SafeRaidToolTimeSecondsNUD";
             SafeRaidToolTimeSecondsNUD.Size = new Size(126, 23);
             SafeRaidToolTimeSecondsNUD.TabIndex = 11;
-            SafeRaidToolTimeSecondsNUD.TextAlign = HorizontalAlignment.Center;
             SafeRaidToolTimeSecondsNUD.ValueChanged += SafeRaidToolTimeSecondsNUD_ValueChanged;
             // 
             // darkLabel63
             // 
             darkLabel63.AutoSize = true;
             darkLabel63.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel63.Location = new Point(11, 48);
+            darkLabel63.Location = new Point(11, 60);
             darkLabel63.Margin = new Padding(4, 0, 4, 0);
             darkLabel63.Name = "darkLabel63";
             darkLabel63.Size = new Size(128, 15);
@@ -180,21 +180,21 @@
             SafeProjectileDamageMultiplierNUD.BackColor = Color.FromArgb(56, 56, 56);
             SafeProjectileDamageMultiplierNUD.DecimalPlaces = 1;
             SafeProjectileDamageMultiplierNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            SafeProjectileDamageMultiplierNUD.Location = new Point(211, 102);
+            SafeProjectileDamageMultiplierNUD.Location = new Point(211, 114);
             SafeProjectileDamageMultiplierNUD.Margin = new Padding(4, 3, 4, 3);
             SafeProjectileDamageMultiplierNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             SafeProjectileDamageMultiplierNUD.BorderStyle = BorderStyle.None;
+            SafeProjectileDamageMultiplierNUD.TextAlign = HorizontalAlignment.Right;
             SafeProjectileDamageMultiplierNUD.Name = "SafeProjectileDamageMultiplierNUD";
             SafeProjectileDamageMultiplierNUD.Size = new Size(126, 23);
             SafeProjectileDamageMultiplierNUD.TabIndex = 9;
-            SafeProjectileDamageMultiplierNUD.TextAlign = HorizontalAlignment.Center;
             SafeProjectileDamageMultiplierNUD.ValueChanged += SafeProjectileDamageMultiplierNUD_ValueChanged;
             // 
             // darkLabel64
             // 
             darkLabel64.AutoSize = true;
             darkLabel64.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel64.Location = new Point(11, 74);
+            darkLabel64.Location = new Point(11, 86);
             darkLabel64.Margin = new Padding(4, 0, 4, 0);
             darkLabel64.Name = "darkLabel64";
             darkLabel64.Size = new Size(184, 15);
@@ -206,21 +206,21 @@
             SafeExplosionDamageMultiplierNUD.BackColor = Color.FromArgb(56, 56, 56);
             SafeExplosionDamageMultiplierNUD.DecimalPlaces = 1;
             SafeExplosionDamageMultiplierNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            SafeExplosionDamageMultiplierNUD.Location = new Point(211, 72);
+            SafeExplosionDamageMultiplierNUD.Location = new Point(211, 84);
             SafeExplosionDamageMultiplierNUD.Margin = new Padding(4, 3, 4, 3);
             SafeExplosionDamageMultiplierNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             SafeExplosionDamageMultiplierNUD.BorderStyle = BorderStyle.None;
+            SafeExplosionDamageMultiplierNUD.TextAlign = HorizontalAlignment.Right;
             SafeExplosionDamageMultiplierNUD.Name = "SafeExplosionDamageMultiplierNUD";
             SafeExplosionDamageMultiplierNUD.Size = new Size(126, 23);
             SafeExplosionDamageMultiplierNUD.TabIndex = 7;
-            SafeExplosionDamageMultiplierNUD.TextAlign = HorizontalAlignment.Center;
             SafeExplosionDamageMultiplierNUD.ValueChanged += SafeExplosionDamageMultiplierNUD_ValueChanged;
             // 
             // CanRaidSafesCB
             // 
             CanRaidSafesCB.AutoSize = true;
             CanRaidSafesCB.ForeColor = Color.FromArgb(230, 230, 230);
-            CanRaidSafesCB.Location = new Point(211, 22);
+            CanRaidSafesCB.Location = new Point(211, 34);
             CanRaidSafesCB.Margin = new Padding(4, 3, 4, 3);
             CanRaidSafesCB.Name = "CanRaidSafesCB";
             CanRaidSafesCB.Size = new Size(15, 14);
@@ -232,7 +232,7 @@
             // 
             label1.AutoSize = true;
             label1.ForeColor = Color.FromArgb(230, 230, 230);
-            label1.Location = new Point(11, 104);
+            label1.Location = new Point(11, 116);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
             label1.Size = new Size(184, 15);
@@ -243,7 +243,7 @@
             // 
             label2.AutoSize = true;
             label2.ForeColor = Color.FromArgb(230, 230, 230);
-            label2.Location = new Point(11, 23);
+            label2.Location = new Point(11, 35);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
             label2.Size = new Size(84, 15);
@@ -258,7 +258,7 @@
             Controls.Add(groupBox23);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionRaidSettingsSafesControl";
-            Size = new Size(353, 229);
+            Size = new Size(353, 241);
             groupBox23.ResumeLayout(false);
             groupBox23.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)SafeRaidToolDamagePercentNUD).EndInit();

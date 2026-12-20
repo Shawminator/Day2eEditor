@@ -44,7 +44,7 @@
             groupBox1.Controls.Add(darkLabel38);
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(625, 87);
+            groupBox1.Size = new Size(625, 99);
             groupBox1.TabIndex = 5;
             groupBox1.TabStop = false;
             groupBox1.Text = "Objectives";
@@ -54,7 +54,7 @@
             ObjIdCB.BackColor = Color.FromArgb(56, 56, 56);
             ObjIdCB.ForeColor = Color.FromArgb(230, 230, 230);
             ObjIdCB.FormattingEnabled = true;
-            ObjIdCB.Location = new Point(95, 52);
+            ObjIdCB.Location = new Point(95, 64);
             ObjIdCB.Margin = new Padding(4, 3, 4, 3);
             ObjIdCB.Name = "ObjIdCB";
             ObjIdCB.Size = new Size(523, 23);
@@ -65,7 +65,7 @@
             // 
             label1.AutoSize = true;
             label1.ForeColor = Color.FromArgb(230, 230, 230);
-            label1.Location = new Point(15, 55);
+            label1.Location = new Point(15, 67);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
             label1.Size = new Size(57, 15);
@@ -77,7 +77,7 @@
             ObjTypeCB.BackColor = Color.FromArgb(56, 56, 56);
             ObjTypeCB.ForeColor = Color.FromArgb(230, 230, 230);
             ObjTypeCB.FormattingEnabled = true;
-            ObjTypeCB.Location = new Point(95, 22);
+            ObjTypeCB.Location = new Point(95, 34);
             ObjTypeCB.Margin = new Padding(4, 3, 4, 3);
             ObjTypeCB.Name = "ObjTypeCB";
             ObjTypeCB.Size = new Size(523, 23);
@@ -88,7 +88,7 @@
             // 
             darkLabel38.AutoSize = true;
             darkLabel38.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel38.Location = new Point(15, 25);
+            darkLabel38.Location = new Point(15, 37);
             darkLabel38.Margin = new Padding(4, 0, 4, 0);
             darkLabel38.Name = "darkLabel38";
             darkLabel38.Size = new Size(32, 15);
@@ -103,7 +103,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionQuestQuestObjectivesControl";
-            Size = new Size(640, 97);
+            Size = new Size(640, 109);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ResumeLayout(false);

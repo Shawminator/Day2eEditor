@@ -56,7 +56,7 @@
             groupBox1.Controls.Add(darkLabel24);
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(212, 182);
+            groupBox1.Size = new Size(212, 194);
             groupBox1.TabIndex = 0;
             groupBox1.TabStop = false;
             groupBox1.Text = "Flow";
@@ -65,7 +65,7 @@
             // 
             QuestSequentialObjectivesCB.AutoSize = true;
             QuestSequentialObjectivesCB.ForeColor = Color.FromArgb(230, 230, 230);
-            QuestSequentialObjectivesCB.Location = new Point(179, 116);
+            QuestSequentialObjectivesCB.Location = new Point(179, 128);
             QuestSequentialObjectivesCB.Margin = new Padding(4, 3, 4, 3);
             QuestSequentialObjectivesCB.Name = "QuestSequentialObjectivesCB";
             QuestSequentialObjectivesCB.Size = new Size(15, 14);
@@ -76,7 +76,7 @@
             // 
             darkLabel156.AutoSize = true;
             darkLabel156.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel156.Location = new Point(15, 115);
+            darkLabel156.Location = new Point(15, 127);
             darkLabel156.Margin = new Padding(4, 0, 4, 0);
             darkLabel156.Name = "darkLabel156";
             darkLabel156.Size = new Size(120, 15);
@@ -87,7 +87,7 @@
             // 
             questAutocompleteCB.AutoSize = true;
             questAutocompleteCB.ForeColor = Color.FromArgb(230, 230, 230);
-            questAutocompleteCB.Location = new Point(179, 146);
+            questAutocompleteCB.Location = new Point(179, 158);
             questAutocompleteCB.Margin = new Padding(4, 3, 4, 3);
             questAutocompleteCB.Name = "questAutocompleteCB";
             questAutocompleteCB.Size = new Size(15, 14);
@@ -98,7 +98,7 @@
             // 
             QuestRepeatableCB.AutoSize = true;
             QuestRepeatableCB.ForeColor = Color.FromArgb(230, 230, 230);
-            QuestRepeatableCB.Location = new Point(179, 26);
+            QuestRepeatableCB.Location = new Point(179, 38);
             QuestRepeatableCB.Margin = new Padding(4, 3, 4, 3);
             QuestRepeatableCB.Name = "QuestRepeatableCB";
             QuestRepeatableCB.Size = new Size(15, 14);
@@ -109,7 +109,7 @@
             // 
             QuestIsDailyQuestCB.AutoSize = true;
             QuestIsDailyQuestCB.ForeColor = Color.FromArgb(230, 230, 230);
-            QuestIsDailyQuestCB.Location = new Point(179, 56);
+            QuestIsDailyQuestCB.Location = new Point(179, 68);
             QuestIsDailyQuestCB.Margin = new Padding(4, 3, 4, 3);
             QuestIsDailyQuestCB.Name = "QuestIsDailyQuestCB";
             QuestIsDailyQuestCB.Size = new Size(15, 14);
@@ -120,7 +120,7 @@
             // 
             darkLabel25.AutoSize = true;
             darkLabel25.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel25.Location = new Point(15, 55);
+            darkLabel25.Location = new Point(15, 67);
             darkLabel25.Margin = new Padding(4, 0, 4, 0);
             darkLabel25.Name = "darkLabel25";
             darkLabel25.Size = new Size(78, 15);
@@ -131,7 +131,7 @@
             // 
             QuestIsWeeklyQuestCB.AutoSize = true;
             QuestIsWeeklyQuestCB.ForeColor = Color.FromArgb(230, 230, 230);
-            QuestIsWeeklyQuestCB.Location = new Point(179, 86);
+            QuestIsWeeklyQuestCB.Location = new Point(179, 98);
             QuestIsWeeklyQuestCB.Margin = new Padding(4, 3, 4, 3);
             QuestIsWeeklyQuestCB.Name = "QuestIsWeeklyQuestCB";
             QuestIsWeeklyQuestCB.Size = new Size(15, 14);
@@ -142,7 +142,7 @@
             // 
             darkLabel26.AutoSize = true;
             darkLabel26.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel26.Location = new Point(15, 85);
+            darkLabel26.Location = new Point(15, 97);
             darkLabel26.Margin = new Padding(4, 0, 4, 0);
             darkLabel26.Name = "darkLabel26";
             darkLabel26.Size = new Size(90, 15);
@@ -153,7 +153,7 @@
             // 
             darkLabel28.AutoSize = true;
             darkLabel28.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel28.Location = new Point(15, 145);
+            darkLabel28.Location = new Point(15, 157);
             darkLabel28.Margin = new Padding(4, 0, 4, 0);
             darkLabel28.Name = "darkLabel28";
             darkLabel28.Size = new Size(83, 15);
@@ -164,7 +164,7 @@
             // 
             darkLabel24.AutoSize = true;
             darkLabel24.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel24.Location = new Point(15, 25);
+            darkLabel24.Location = new Point(15, 37);
             darkLabel24.Margin = new Padding(4, 0, 4, 0);
             darkLabel24.Name = "darkLabel24";
             darkLabel24.Size = new Size(65, 15);
@@ -179,7 +179,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionQuestQuestFlowControl";
-            Size = new Size(212, 182);
+            Size = new Size(212, 194);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ResumeLayout(false);

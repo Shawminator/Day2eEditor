@@ -44,7 +44,7 @@
             groupBox63.Margin = new Padding(4, 3, 4, 3);
             groupBox63.Name = "groupBox63";
             groupBox63.Padding = new Padding(4, 3, 4, 3);
-            groupBox63.Size = new Size(179, 106);
+            groupBox63.Size = new Size(179, 118);
             groupBox63.TabIndex = 12;
             groupBox63.TabStop = false;
             groupBox63.Text = "Notification Settings";
@@ -52,7 +52,7 @@
             // UseMissionTimeCB
             // 
             UseMissionTimeCB.AutoSize = true;
-            UseMissionTimeCB.Location = new Point(25, 72);
+            UseMissionTimeCB.Location = new Point(25, 84);
             UseMissionTimeCB.Margin = new Padding(4, 3, 4, 3);
             UseMissionTimeCB.Name = "UseMissionTimeCB";
             UseMissionTimeCB.Size = new Size(118, 19);
@@ -64,7 +64,7 @@
             // UTCTimeCB
             // 
             UTCTimeCB.AutoSize = true;
-            UTCTimeCB.Location = new Point(25, 47);
+            UTCTimeCB.Location = new Point(25, 59);
             UTCTimeCB.Margin = new Padding(4, 3, 4, 3);
             UTCTimeCB.Name = "UTCTimeCB";
             UTCTimeCB.Size = new Size(76, 19);
@@ -76,7 +76,7 @@
             // SchedulerEnabledCB
             // 
             SchedulerEnabledCB.AutoSize = true;
-            SchedulerEnabledCB.Location = new Point(25, 22);
+            SchedulerEnabledCB.Location = new Point(25, 34);
             SchedulerEnabledCB.Margin = new Padding(4, 3, 4, 3);
             SchedulerEnabledCB.Name = "SchedulerEnabledCB";
             SchedulerEnabledCB.Size = new Size(123, 19);
@@ -93,7 +93,7 @@
             Controls.Add(groupBox63);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionNotificationSchedulerSettingsControl";
-            Size = new Size(179, 106);
+            Size = new Size(179, 118);
             groupBox63.ResumeLayout(false);
             groupBox63.PerformLayout();
             ResumeLayout(false);

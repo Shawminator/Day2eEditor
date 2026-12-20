@@ -42,7 +42,7 @@
             InventoryattchemntGB.Margin = new Padding(4, 3, 4, 3);
             InventoryattchemntGB.Name = "InventoryattchemntGB";
             InventoryattchemntGB.Padding = new Padding(4, 3, 4, 3);
-            InventoryattchemntGB.Size = new Size(324, 81);
+            InventoryattchemntGB.Size = new Size(324, 93);
             InventoryattchemntGB.TabIndex = 217;
             InventoryattchemntGB.TabStop = false;
             InventoryattchemntGB.Text = "Inventory Attchments";
@@ -53,7 +53,7 @@
             ItemAttachmentSlotNameCB.ForeColor = Color.FromArgb(230, 230, 230);
             ItemAttachmentSlotNameCB.FormattingEnabled = true;
             ItemAttachmentSlotNameCB.Items.AddRange(new object[] { "Default Slot", "Back", "Body", "Dogtag", "Eyes", "Feet", "Gloves", "Hands", "Headgear", "Hips", "Legs", "Mask", "Melee", "Shoulder", "Vest" });
-            ItemAttachmentSlotNameCB.Location = new Point(22, 42);
+            ItemAttachmentSlotNameCB.Location = new Point(22, 54);
             ItemAttachmentSlotNameCB.Margin = new Padding(4, 3, 4, 3);
             ItemAttachmentSlotNameCB.Name = "ItemAttachmentSlotNameCB";
             ItemAttachmentSlotNameCB.Size = new Size(284, 23);
@@ -64,7 +64,7 @@
             // 
             darkLabel9.AutoSize = true;
             darkLabel9.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel9.Location = new Point(20, 23);
+            darkLabel9.Location = new Point(20, 35);
             darkLabel9.Margin = new Padding(4, 0, 4, 0);
             darkLabel9.Name = "darkLabel9";
             darkLabel9.Size = new Size(59, 15);
@@ -79,7 +79,7 @@
             Controls.Add(InventoryattchemntGB);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionInventoryattachmentControl";
-            Size = new Size(324, 81);
+            Size = new Size(324, 93);
             InventoryattchemntGB.ResumeLayout(false);
             InventoryattchemntGB.PerformLayout();
             ResumeLayout(false);

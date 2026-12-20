@@ -56,7 +56,7 @@
             groupBox1.Controls.Add(label1);
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(311, 146);
+            groupBox1.Size = new Size(311, 158);
             groupBox1.TabIndex = 0;
             groupBox1.TabStop = false;
             groupBox1.Text = "Waypoint";
@@ -64,7 +64,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(14, 25);
+            label1.Location = new Point(14, 37);
             label1.Name = "label1";
             label1.Size = new Size(119, 15);
             label1.TabIndex = 0;
@@ -73,7 +73,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(14, 55);
+            label2.Location = new Point(14, 67);
             label2.Name = "label2";
             label2.Size = new Size(119, 15);
             label2.TabIndex = 1;
@@ -82,7 +82,7 @@
             // label3
             // 
             label3.AutoSize = true;
-            label3.Location = new Point(14, 85);
+            label3.Location = new Point(14, 97);
             label3.Name = "label3";
             label3.Size = new Size(119, 15);
             label3.TabIndex = 2;
@@ -91,7 +91,7 @@
             // label4
             // 
             label4.AutoSize = true;
-            label4.Location = new Point(14, 115);
+            label4.Location = new Point(14, 127);
             label4.Name = "label4";
             label4.Size = new Size(42, 15);
             label4.TabIndex = 3;
@@ -102,14 +102,14 @@
             CenterXNUD.BackColor = Color.FromArgb(56, 56, 56);
             CenterXNUD.DecimalPlaces = 2;
             CenterXNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            CenterXNUD.Location = new Point(151, 22);
+            CenterXNUD.Location = new Point(151, 34);
             CenterXNUD.Margin = new Padding(4, 3, 4, 3);
             CenterXNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             CenterXNUD.BorderStyle = BorderStyle.None;
+            CenterXNUD.TextAlign = HorizontalAlignment.Right;
             CenterXNUD.Name = "CenterXNUD";
             CenterXNUD.Size = new Size(148, 23);
             CenterXNUD.TabIndex = 4;
-            CenterXNUD.TextAlign = HorizontalAlignment.Center;
             CenterXNUD.ValueChanged += CenterNUD_ValueChanged;
             // 
             // CenterYNUD
@@ -117,15 +117,15 @@
             CenterYNUD.BackColor = Color.FromArgb(56, 56, 56);
             CenterYNUD.DecimalPlaces = 2;
             CenterYNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            CenterYNUD.Location = new Point(151, 52);
+            CenterYNUD.Location = new Point(151, 64);
             CenterYNUD.Margin = new Padding(4, 3, 4, 3);
             CenterYNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             CenterYNUD.Minimum = new decimal(new int[] { 10000, 0, 0, int.MinValue });
             CenterYNUD.BorderStyle = BorderStyle.None;
+            CenterYNUD.TextAlign = HorizontalAlignment.Right;
             CenterYNUD.Name = "CenterYNUD";
             CenterYNUD.Size = new Size(148, 23);
             CenterYNUD.TabIndex = 5;
-            CenterYNUD.TextAlign = HorizontalAlignment.Center;
             CenterYNUD.ValueChanged += CenterNUD_ValueChanged;
             // 
             // CenterZNUD
@@ -133,14 +133,14 @@
             CenterZNUD.BackColor = Color.FromArgb(56, 56, 56);
             CenterZNUD.DecimalPlaces = 2;
             CenterZNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            CenterZNUD.Location = new Point(151, 82);
+            CenterZNUD.Location = new Point(151, 94);
             CenterZNUD.Margin = new Padding(4, 3, 4, 3);
             CenterZNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             CenterZNUD.BorderStyle = BorderStyle.None;
+            CenterZNUD.TextAlign = HorizontalAlignment.Right;
             CenterZNUD.Name = "CenterZNUD";
             CenterZNUD.Size = new Size(148, 23);
             CenterZNUD.TabIndex = 6;
-            CenterZNUD.TextAlign = HorizontalAlignment.Center;
             CenterZNUD.ValueChanged += CenterNUD_ValueChanged;
             // 
             // RadiusNUD
@@ -148,14 +148,14 @@
             RadiusNUD.BackColor = Color.FromArgb(56, 56, 56);
             RadiusNUD.DecimalPlaces = 1;
             RadiusNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            RadiusNUD.Location = new Point(151, 112);
+            RadiusNUD.Location = new Point(151, 124);
             RadiusNUD.Margin = new Padding(4, 3, 4, 3);
             RadiusNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             RadiusNUD.BorderStyle = BorderStyle.None;
+            RadiusNUD.TextAlign = HorizontalAlignment.Right;
             RadiusNUD.Name = "RadiusNUD";
             RadiusNUD.Size = new Size(148, 23);
             RadiusNUD.TabIndex = 7;
-            RadiusNUD.TextAlign = HorizontalAlignment.Center;
             RadiusNUD.ValueChanged += RadiusNUD_ValueChanged;
             // 
             // ExpansionHordeWaypointControl
@@ -166,7 +166,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionHordeWaypointControl";
-            Size = new Size(311, 146);
+            Size = new Size(311, 158);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)CenterXNUD).EndInit();

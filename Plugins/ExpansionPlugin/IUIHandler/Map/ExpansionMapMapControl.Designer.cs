@@ -53,7 +53,7 @@
             groupBox6.Margin = new Padding(4, 3, 4, 3);
             groupBox6.Name = "groupBox6";
             groupBox6.Padding = new Padding(4, 3, 4, 3);
-            groupBox6.Size = new Size(260, 296);
+            groupBox6.Size = new Size(260, 308);
             groupBox6.TabIndex = 6;
             groupBox6.TabStop = false;
             groupBox6.Text = "Map";
@@ -227,7 +227,7 @@
             Controls.Add(groupBox6);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionMapMapControl";
-            Size = new Size(260, 296);
+            Size = new Size(260, 308);
             groupBox6.ResumeLayout(false);
             flowLayoutPanel1.ResumeLayout(false);
             flowLayoutPanel1.PerformLayout();

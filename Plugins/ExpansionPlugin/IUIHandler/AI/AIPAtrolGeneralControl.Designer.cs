@@ -148,7 +148,7 @@
             AIGeneralPatrolGB.Margin = new Padding(4, 3, 4, 3);
             AIGeneralPatrolGB.Name = "AIGeneralPatrolGB";
             AIGeneralPatrolGB.Padding = new Padding(4, 3, 4, 3);
-            AIGeneralPatrolGB.Size = new Size(515, 574);
+            AIGeneralPatrolGB.Size = new Size(515, 586);
             AIGeneralPatrolGB.TabIndex = 137;
             AIGeneralPatrolGB.TabStop = false;
             AIGeneralPatrolGB.Text = "AI Patrol General Settings";
@@ -158,7 +158,7 @@
             AIGeneralRespawnTimeNWonttRespawnCB.AutoSize = true;
             AIGeneralRespawnTimeNWonttRespawnCB.CheckAlign = ContentAlignment.MiddleRight;
             AIGeneralRespawnTimeNWonttRespawnCB.ForeColor = Color.FromArgb(230, 230, 230);
-            AIGeneralRespawnTimeNWonttRespawnCB.Location = new Point(154, 144);
+            AIGeneralRespawnTimeNWonttRespawnCB.Location = new Point(154, 156);
             AIGeneralRespawnTimeNWonttRespawnCB.Margin = new Padding(4, 3, 4, 3);
             AIGeneralRespawnTimeNWonttRespawnCB.Name = "AIGeneralRespawnTimeNWonttRespawnCB";
             AIGeneralRespawnTimeNWonttRespawnCB.Size = new Size(113, 19);
@@ -171,7 +171,7 @@
             // 
             label4.AutoSize = true;
             label4.ForeColor = Color.FromArgb(230, 230, 230);
-            label4.Location = new Point(205, 25);
+            label4.Location = new Point(205, 37);
             label4.Margin = new Padding(4, 0, 4, 0);
             label4.Name = "label4";
             label4.Size = new Size(116, 15);
@@ -183,7 +183,7 @@
             AIGeneralFormationScaleDefaultCB.AutoSize = true;
             AIGeneralFormationScaleDefaultCB.CheckAlign = ContentAlignment.MiddleRight;
             AIGeneralFormationScaleDefaultCB.ForeColor = Color.FromArgb(230, 230, 230);
-            AIGeneralFormationScaleDefaultCB.Location = new Point(252, 86);
+            AIGeneralFormationScaleDefaultCB.Location = new Point(252, 98);
             AIGeneralFormationScaleDefaultCB.Margin = new Padding(4, 3, 4, 3);
             AIGeneralFormationScaleDefaultCB.Name = "AIGeneralFormationScaleDefaultCB";
             AIGeneralFormationScaleDefaultCB.RightToLeft = RightToLeft.Yes;
@@ -197,7 +197,7 @@
             AIGeneralAccuracyMinDefaultCB.AutoSize = true;
             AIGeneralAccuracyMinDefaultCB.CheckAlign = ContentAlignment.MiddleRight;
             AIGeneralAccuracyMinDefaultCB.ForeColor = Color.FromArgb(230, 230, 230);
-            AIGeneralAccuracyMinDefaultCB.Location = new Point(252, 264);
+            AIGeneralAccuracyMinDefaultCB.Location = new Point(252, 276);
             AIGeneralAccuracyMinDefaultCB.Margin = new Padding(4, 3, 4, 3);
             AIGeneralAccuracyMinDefaultCB.Name = "AIGeneralAccuracyMinDefaultCB";
             AIGeneralAccuracyMinDefaultCB.RightToLeft = RightToLeft.Yes;
@@ -211,7 +211,7 @@
             AIGeneralAccuracyMaxDefaultCB.AutoSize = true;
             AIGeneralAccuracyMaxDefaultCB.CheckAlign = ContentAlignment.MiddleRight;
             AIGeneralAccuracyMaxDefaultCB.ForeColor = Color.FromArgb(230, 230, 230);
-            AIGeneralAccuracyMaxDefaultCB.Location = new Point(252, 294);
+            AIGeneralAccuracyMaxDefaultCB.Location = new Point(252, 306);
             AIGeneralAccuracyMaxDefaultCB.Margin = new Padding(4, 3, 4, 3);
             AIGeneralAccuracyMaxDefaultCB.Name = "AIGeneralAccuracyMaxDefaultCB";
             AIGeneralAccuracyMaxDefaultCB.RightToLeft = RightToLeft.Yes;
@@ -225,7 +225,7 @@
             AIGeneralThreatDistanceLimitDefaultCB.AutoSize = true;
             AIGeneralThreatDistanceLimitDefaultCB.CheckAlign = ContentAlignment.MiddleRight;
             AIGeneralThreatDistanceLimitDefaultCB.ForeColor = Color.FromArgb(230, 230, 230);
-            AIGeneralThreatDistanceLimitDefaultCB.Location = new Point(252, 324);
+            AIGeneralThreatDistanceLimitDefaultCB.Location = new Point(252, 336);
             AIGeneralThreatDistanceLimitDefaultCB.Margin = new Padding(4, 3, 4, 3);
             AIGeneralThreatDistanceLimitDefaultCB.Name = "AIGeneralThreatDistanceLimitDefaultCB";
             AIGeneralThreatDistanceLimitDefaultCB.RightToLeft = RightToLeft.Yes;
@@ -239,7 +239,7 @@
             AIGeneralNoiseInvestigationDistanceLimitDewfaultCB.AutoSize = true;
             AIGeneralNoiseInvestigationDistanceLimitDewfaultCB.CheckAlign = ContentAlignment.MiddleRight;
             AIGeneralNoiseInvestigationDistanceLimitDewfaultCB.ForeColor = Color.FromArgb(230, 230, 230);
-            AIGeneralNoiseInvestigationDistanceLimitDewfaultCB.Location = new Point(252, 354);
+            AIGeneralNoiseInvestigationDistanceLimitDewfaultCB.Location = new Point(252, 366);
             AIGeneralNoiseInvestigationDistanceLimitDewfaultCB.Margin = new Padding(4, 3, 4, 3);
             AIGeneralNoiseInvestigationDistanceLimitDewfaultCB.Name = "AIGeneralNoiseInvestigationDistanceLimitDewfaultCB";
             AIGeneralNoiseInvestigationDistanceLimitDewfaultCB.RightToLeft = RightToLeft.Yes;
@@ -253,7 +253,7 @@
             AIGeneralMaxFlankingDistanceDefaultCB.AutoSize = true;
             AIGeneralMaxFlankingDistanceDefaultCB.CheckAlign = ContentAlignment.MiddleRight;
             AIGeneralMaxFlankingDistanceDefaultCB.ForeColor = Color.FromArgb(230, 230, 230);
-            AIGeneralMaxFlankingDistanceDefaultCB.Location = new Point(252, 386);
+            AIGeneralMaxFlankingDistanceDefaultCB.Location = new Point(252, 398);
             AIGeneralMaxFlankingDistanceDefaultCB.Margin = new Padding(4, 3, 4, 3);
             AIGeneralMaxFlankingDistanceDefaultCB.Name = "AIGeneralMaxFlankingDistanceDefaultCB";
             AIGeneralMaxFlankingDistanceDefaultCB.RightToLeft = RightToLeft.Yes;
@@ -267,7 +267,7 @@
             AIGeneralEnableFlankingOutsideCombatDefailtCB.AutoSize = true;
             AIGeneralEnableFlankingOutsideCombatDefailtCB.CheckAlign = ContentAlignment.MiddleRight;
             AIGeneralEnableFlankingOutsideCombatDefailtCB.ForeColor = Color.FromArgb(230, 230, 230);
-            AIGeneralEnableFlankingOutsideCombatDefailtCB.Location = new Point(252, 416);
+            AIGeneralEnableFlankingOutsideCombatDefailtCB.Location = new Point(252, 428);
             AIGeneralEnableFlankingOutsideCombatDefailtCB.Margin = new Padding(4, 3, 4, 3);
             AIGeneralEnableFlankingOutsideCombatDefailtCB.Name = "AIGeneralEnableFlankingOutsideCombatDefailtCB";
             AIGeneralEnableFlankingOutsideCombatDefailtCB.RightToLeft = RightToLeft.Yes;
@@ -281,7 +281,7 @@
             AIGeneralDanageMultiplierDefaultCB.AutoSize = true;
             AIGeneralDanageMultiplierDefaultCB.CheckAlign = ContentAlignment.MiddleRight;
             AIGeneralDanageMultiplierDefaultCB.ForeColor = Color.FromArgb(230, 230, 230);
-            AIGeneralDanageMultiplierDefaultCB.Location = new Point(252, 446);
+            AIGeneralDanageMultiplierDefaultCB.Location = new Point(252, 458);
             AIGeneralDanageMultiplierDefaultCB.Margin = new Padding(4, 3, 4, 3);
             AIGeneralDanageMultiplierDefaultCB.Name = "AIGeneralDanageMultiplierDefaultCB";
             AIGeneralDanageMultiplierDefaultCB.RightToLeft = RightToLeft.Yes;
@@ -295,7 +295,7 @@
             AIGeneralDamageReceivedMultiplierDefaultCB.AutoSize = true;
             AIGeneralDamageReceivedMultiplierDefaultCB.CheckAlign = ContentAlignment.MiddleRight;
             AIGeneralDamageReceivedMultiplierDefaultCB.ForeColor = Color.FromArgb(230, 230, 230);
-            AIGeneralDamageReceivedMultiplierDefaultCB.Location = new Point(252, 476);
+            AIGeneralDamageReceivedMultiplierDefaultCB.Location = new Point(252, 488);
             AIGeneralDamageReceivedMultiplierDefaultCB.Margin = new Padding(4, 3, 4, 3);
             AIGeneralDamageReceivedMultiplierDefaultCB.Name = "AIGeneralDamageReceivedMultiplierDefaultCB";
             AIGeneralDamageReceivedMultiplierDefaultCB.RightToLeft = RightToLeft.Yes;
@@ -308,7 +308,7 @@
             // 
             label3.AutoSize = true;
             label3.ForeColor = Color.FromArgb(230, 230, 230);
-            label3.Location = new Point(14, 415);
+            label3.Location = new Point(14, 427);
             label3.Margin = new Padding(4, 0, 4, 0);
             label3.Name = "label3";
             label3.Size = new Size(180, 15);
@@ -320,7 +320,7 @@
             AIGeneralEnableFlankingOutsideCombatCB.AutoSize = true;
             AIGeneralEnableFlankingOutsideCombatCB.CheckAlign = ContentAlignment.MiddleRight;
             AIGeneralEnableFlankingOutsideCombatCB.ForeColor = Color.FromArgb(230, 230, 230);
-            AIGeneralEnableFlankingOutsideCombatCB.Location = new Point(321, 416);
+            AIGeneralEnableFlankingOutsideCombatCB.Location = new Point(321, 428);
             AIGeneralEnableFlankingOutsideCombatCB.Margin = new Padding(4, 3, 4, 3);
             AIGeneralEnableFlankingOutsideCombatCB.Name = "AIGeneralEnableFlankingOutsideCombatCB";
             AIGeneralEnableFlankingOutsideCombatCB.RightToLeft = RightToLeft.Yes;
@@ -333,7 +333,7 @@
             // 
             label2.AutoSize = true;
             label2.ForeColor = Color.FromArgb(230, 230, 230);
-            label2.Location = new Point(14, 55);
+            label2.Location = new Point(14, 67);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
             label2.Size = new Size(49, 15);
@@ -346,21 +346,21 @@
             AIGeneralMaxFlankingDistanceNUD.DecimalPlaces = 2;
             AIGeneralMaxFlankingDistanceNUD.ForeColor = Color.FromArgb(230, 230, 230);
             AIGeneralMaxFlankingDistanceNUD.Increment = new decimal(new int[] { 5, 0, 0, 131072 });
-            AIGeneralMaxFlankingDistanceNUD.Location = new Point(321, 383);
+            AIGeneralMaxFlankingDistanceNUD.Location = new Point(321, 395);
             AIGeneralMaxFlankingDistanceNUD.Margin = new Padding(4, 3, 4, 3);
             AIGeneralMaxFlankingDistanceNUD.Maximum = new decimal(new int[] { 200000, 0, 0, 0 });
             AIGeneralMaxFlankingDistanceNUD.BorderStyle = BorderStyle.None;
+            AIGeneralMaxFlankingDistanceNUD.TextAlign = HorizontalAlignment.Right;
             AIGeneralMaxFlankingDistanceNUD.Name = "AIGeneralMaxFlankingDistanceNUD";
             AIGeneralMaxFlankingDistanceNUD.Size = new Size(169, 23);
             AIGeneralMaxFlankingDistanceNUD.TabIndex = 206;
-            AIGeneralMaxFlankingDistanceNUD.TextAlign = HorizontalAlignment.Center;
             AIGeneralMaxFlankingDistanceNUD.ValueChanged += AIGeneralMaxFlankingDistanceNUD_ValueChanged;
             // 
             // label1
             // 
             label1.AutoSize = true;
             label1.ForeColor = Color.FromArgb(230, 230, 230);
-            label1.Location = new Point(14, 385);
+            label1.Location = new Point(14, 397);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
             label1.Size = new Size(125, 15);
@@ -371,7 +371,7 @@
             // 
             darkLabel200.AutoSize = true;
             darkLabel200.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel200.Location = new Point(14, 85);
+            darkLabel200.Location = new Point(14, 97);
             darkLabel200.Margin = new Padding(4, 0, 4, 0);
             darkLabel200.Name = "darkLabel200";
             darkLabel200.Size = new Size(92, 15);
@@ -383,14 +383,14 @@
             AIGeneralFormationScaleNUD.BackColor = Color.FromArgb(56, 56, 56);
             AIGeneralFormationScaleNUD.DecimalPlaces = 2;
             AIGeneralFormationScaleNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            AIGeneralFormationScaleNUD.Location = new Point(321, 85);
+            AIGeneralFormationScaleNUD.Location = new Point(321, 97);
             AIGeneralFormationScaleNUD.Margin = new Padding(4, 3, 4, 3);
             AIGeneralFormationScaleNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             AIGeneralFormationScaleNUD.BorderStyle = BorderStyle.None;
+            AIGeneralFormationScaleNUD.TextAlign = HorizontalAlignment.Right;
             AIGeneralFormationScaleNUD.Name = "AIGeneralFormationScaleNUD";
             AIGeneralFormationScaleNUD.Size = new Size(169, 23);
             AIGeneralFormationScaleNUD.TabIndex = 204;
-            AIGeneralFormationScaleNUD.TextAlign = HorizontalAlignment.Center;
             AIGeneralFormationScaleNUD.ValueChanged += AIGeneralFormationScaleNUD_ValueChanged;
             // 
             // AIGeneralDamageReceivedMultiplierNUD
@@ -399,22 +399,22 @@
             AIGeneralDamageReceivedMultiplierNUD.DecimalPlaces = 2;
             AIGeneralDamageReceivedMultiplierNUD.ForeColor = Color.FromArgb(230, 230, 230);
             AIGeneralDamageReceivedMultiplierNUD.Increment = new decimal(new int[] { 5, 0, 0, 131072 });
-            AIGeneralDamageReceivedMultiplierNUD.Location = new Point(321, 475);
+            AIGeneralDamageReceivedMultiplierNUD.Location = new Point(321, 487);
             AIGeneralDamageReceivedMultiplierNUD.Margin = new Padding(4, 3, 4, 3);
             AIGeneralDamageReceivedMultiplierNUD.Maximum = new decimal(new int[] { 200000, 0, 0, 0 });
             AIGeneralDamageReceivedMultiplierNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
             AIGeneralDamageReceivedMultiplierNUD.BorderStyle = BorderStyle.None;
+            AIGeneralDamageReceivedMultiplierNUD.TextAlign = HorizontalAlignment.Right;
             AIGeneralDamageReceivedMultiplierNUD.Name = "AIGeneralDamageReceivedMultiplierNUD";
             AIGeneralDamageReceivedMultiplierNUD.Size = new Size(169, 23);
             AIGeneralDamageReceivedMultiplierNUD.TabIndex = 202;
-            AIGeneralDamageReceivedMultiplierNUD.TextAlign = HorizontalAlignment.Center;
             AIGeneralDamageReceivedMultiplierNUD.ValueChanged += AIGeneralDamageReceivedMultiplierNUD_ValueChanged;
             // 
             // darkLabel74
             // 
             darkLabel74.AutoSize = true;
             darkLabel74.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel74.Location = new Point(14, 475);
+            darkLabel74.Location = new Point(14, 487);
             darkLabel74.Margin = new Padding(4, 0, 4, 0);
             darkLabel74.Name = "darkLabel74";
             darkLabel74.Size = new Size(155, 15);
@@ -427,15 +427,15 @@
             AIGeneralNoiseInvestigationDistanceLimitNUD.DecimalPlaces = 2;
             AIGeneralNoiseInvestigationDistanceLimitNUD.ForeColor = Color.FromArgb(230, 230, 230);
             AIGeneralNoiseInvestigationDistanceLimitNUD.Increment = new decimal(new int[] { 5, 0, 0, 131072 });
-            AIGeneralNoiseInvestigationDistanceLimitNUD.Location = new Point(321, 353);
+            AIGeneralNoiseInvestigationDistanceLimitNUD.Location = new Point(321, 365);
             AIGeneralNoiseInvestigationDistanceLimitNUD.Margin = new Padding(4, 3, 4, 3);
             AIGeneralNoiseInvestigationDistanceLimitNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             AIGeneralNoiseInvestigationDistanceLimitNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
             AIGeneralNoiseInvestigationDistanceLimitNUD.BorderStyle = BorderStyle.None;
+            AIGeneralNoiseInvestigationDistanceLimitNUD.TextAlign = HorizontalAlignment.Right;
             AIGeneralNoiseInvestigationDistanceLimitNUD.Name = "AIGeneralNoiseInvestigationDistanceLimitNUD";
             AIGeneralNoiseInvestigationDistanceLimitNUD.Size = new Size(169, 23);
             AIGeneralNoiseInvestigationDistanceLimitNUD.TabIndex = 146;
-            AIGeneralNoiseInvestigationDistanceLimitNUD.TextAlign = HorizontalAlignment.Center;
             AIGeneralNoiseInvestigationDistanceLimitNUD.ValueChanged += NoiseInvestigationDistanceLimitNUD_ValueChanged;
             // 
             // AIGeneralDanageMultiplierNUD
@@ -444,22 +444,22 @@
             AIGeneralDanageMultiplierNUD.DecimalPlaces = 2;
             AIGeneralDanageMultiplierNUD.ForeColor = Color.FromArgb(230, 230, 230);
             AIGeneralDanageMultiplierNUD.Increment = new decimal(new int[] { 5, 0, 0, 131072 });
-            AIGeneralDanageMultiplierNUD.Location = new Point(321, 443);
+            AIGeneralDanageMultiplierNUD.Location = new Point(321, 455);
             AIGeneralDanageMultiplierNUD.Margin = new Padding(4, 3, 4, 3);
             AIGeneralDanageMultiplierNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             AIGeneralDanageMultiplierNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
             AIGeneralDanageMultiplierNUD.BorderStyle = BorderStyle.None;
+            AIGeneralDanageMultiplierNUD.TextAlign = HorizontalAlignment.Right;
             AIGeneralDanageMultiplierNUD.Name = "AIGeneralDanageMultiplierNUD";
             AIGeneralDanageMultiplierNUD.Size = new Size(169, 23);
             AIGeneralDanageMultiplierNUD.TabIndex = 143;
-            AIGeneralDanageMultiplierNUD.TextAlign = HorizontalAlignment.Center;
             AIGeneralDanageMultiplierNUD.ValueChanged += AIGeneralDanageMultiplierNUD_ValueChanged;
             // 
             // darkLabel62
             // 
             darkLabel62.AutoSize = true;
             darkLabel62.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel62.Location = new Point(14, 445);
+            darkLabel62.Location = new Point(14, 457);
             darkLabel62.Margin = new Padding(4, 0, 4, 0);
             darkLabel62.Name = "darkLabel62";
             darkLabel62.Size = new Size(105, 15);
@@ -470,7 +470,7 @@
             // 
             darkLabel71.AutoSize = true;
             darkLabel71.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel71.Location = new Point(14, 355);
+            darkLabel71.Location = new Point(14, 367);
             darkLabel71.Margin = new Padding(4, 0, 4, 0);
             darkLabel71.Name = "darkLabel71";
             darkLabel71.Size = new Size(186, 15);
@@ -481,7 +481,7 @@
             // 
             darkLabel61.AutoSize = true;
             darkLabel61.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel61.Location = new Point(14, 325);
+            darkLabel61.Location = new Point(14, 337);
             darkLabel61.Margin = new Padding(4, 0, 4, 0);
             darkLabel61.Name = "darkLabel61";
             darkLabel61.Size = new Size(119, 15);
@@ -494,22 +494,22 @@
             AIGeneralThreatDistanceLimitNUD.DecimalPlaces = 2;
             AIGeneralThreatDistanceLimitNUD.ForeColor = Color.FromArgb(230, 230, 230);
             AIGeneralThreatDistanceLimitNUD.Increment = new decimal(new int[] { 5, 0, 0, 131072 });
-            AIGeneralThreatDistanceLimitNUD.Location = new Point(321, 323);
+            AIGeneralThreatDistanceLimitNUD.Location = new Point(321, 335);
             AIGeneralThreatDistanceLimitNUD.Margin = new Padding(4, 3, 4, 3);
             AIGeneralThreatDistanceLimitNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             AIGeneralThreatDistanceLimitNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
             AIGeneralThreatDistanceLimitNUD.BorderStyle = BorderStyle.None;
+            AIGeneralThreatDistanceLimitNUD.TextAlign = HorizontalAlignment.Right;
             AIGeneralThreatDistanceLimitNUD.Name = "AIGeneralThreatDistanceLimitNUD";
             AIGeneralThreatDistanceLimitNUD.Size = new Size(169, 23);
             AIGeneralThreatDistanceLimitNUD.TabIndex = 141;
-            AIGeneralThreatDistanceLimitNUD.TextAlign = HorizontalAlignment.Center;
             AIGeneralThreatDistanceLimitNUD.ValueChanged += AIGeneralThreatDistanceLimitNUD_ValueChanged;
             // 
             // darkLabel59
             // 
             darkLabel59.AutoSize = true;
             darkLabel59.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel59.Location = new Point(14, 235);
+            darkLabel59.Location = new Point(14, 247);
             darkLabel59.Margin = new Padding(4, 0, 4, 0);
             darkLabel59.Name = "darkLabel59";
             darkLabel59.Size = new Size(93, 15);
@@ -521,22 +521,22 @@
             AIGeneralDespawnRadiusNUD.BackColor = Color.FromArgb(56, 56, 56);
             AIGeneralDespawnRadiusNUD.DecimalPlaces = 2;
             AIGeneralDespawnRadiusNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            AIGeneralDespawnRadiusNUD.Location = new Point(321, 233);
+            AIGeneralDespawnRadiusNUD.Location = new Point(321, 245);
             AIGeneralDespawnRadiusNUD.Margin = new Padding(4, 3, 4, 3);
             AIGeneralDespawnRadiusNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             AIGeneralDespawnRadiusNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
             AIGeneralDespawnRadiusNUD.BorderStyle = BorderStyle.None;
+            AIGeneralDespawnRadiusNUD.TextAlign = HorizontalAlignment.Right;
             AIGeneralDespawnRadiusNUD.Name = "AIGeneralDespawnRadiusNUD";
             AIGeneralDespawnRadiusNUD.Size = new Size(169, 23);
             AIGeneralDespawnRadiusNUD.TabIndex = 139;
-            AIGeneralDespawnRadiusNUD.TextAlign = HorizontalAlignment.Center;
             AIGeneralDespawnRadiusNUD.ValueChanged += AIGeneralDespawnRadiusNUD_ValueChanged;
             // 
             // darkLabel51
             // 
             darkLabel51.AutoSize = true;
             darkLabel51.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel51.Location = new Point(14, 265);
+            darkLabel51.Location = new Point(14, 277);
             darkLabel51.Margin = new Padding(4, 0, 4, 0);
             darkLabel51.Name = "darkLabel51";
             darkLabel51.Size = new Size(80, 15);
@@ -549,15 +549,15 @@
             AIGeneralAccuracyMaxNUD.DecimalPlaces = 2;
             AIGeneralAccuracyMaxNUD.ForeColor = Color.FromArgb(230, 230, 230);
             AIGeneralAccuracyMaxNUD.Increment = new decimal(new int[] { 5, 0, 0, 131072 });
-            AIGeneralAccuracyMaxNUD.Location = new Point(321, 293);
+            AIGeneralAccuracyMaxNUD.Location = new Point(321, 305);
             AIGeneralAccuracyMaxNUD.Margin = new Padding(4, 3, 4, 3);
             AIGeneralAccuracyMaxNUD.Maximum = new decimal(new int[] { 1, 0, 0, 0 });
             AIGeneralAccuracyMaxNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
             AIGeneralAccuracyMaxNUD.BorderStyle = BorderStyle.None;
+            AIGeneralAccuracyMaxNUD.TextAlign = HorizontalAlignment.Right;
             AIGeneralAccuracyMaxNUD.Name = "AIGeneralAccuracyMaxNUD";
             AIGeneralAccuracyMaxNUD.Size = new Size(169, 23);
             AIGeneralAccuracyMaxNUD.TabIndex = 137;
-            AIGeneralAccuracyMaxNUD.TextAlign = HorizontalAlignment.Center;
             AIGeneralAccuracyMaxNUD.ValueChanged += AIGenralAccuracyMaxNUD_ValueChanged;
             // 
             // AIGeneralAccuracyMinNUD
@@ -566,22 +566,22 @@
             AIGeneralAccuracyMinNUD.DecimalPlaces = 2;
             AIGeneralAccuracyMinNUD.ForeColor = Color.FromArgb(230, 230, 230);
             AIGeneralAccuracyMinNUD.Increment = new decimal(new int[] { 5, 0, 0, 131072 });
-            AIGeneralAccuracyMinNUD.Location = new Point(321, 263);
+            AIGeneralAccuracyMinNUD.Location = new Point(321, 275);
             AIGeneralAccuracyMinNUD.Margin = new Padding(4, 3, 4, 3);
             AIGeneralAccuracyMinNUD.Maximum = new decimal(new int[] { 1, 0, 0, 0 });
             AIGeneralAccuracyMinNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
             AIGeneralAccuracyMinNUD.BorderStyle = BorderStyle.None;
+            AIGeneralAccuracyMinNUD.TextAlign = HorizontalAlignment.Right;
             AIGeneralAccuracyMinNUD.Name = "AIGeneralAccuracyMinNUD";
             AIGeneralAccuracyMinNUD.Size = new Size(169, 23);
             AIGeneralAccuracyMinNUD.TabIndex = 135;
-            AIGeneralAccuracyMinNUD.TextAlign = HorizontalAlignment.Center;
             AIGeneralAccuracyMinNUD.ValueChanged += AIGeneralAccuracyMinNUD_ValueChanged;
             // 
             // darkLabel52
             // 
             darkLabel52.AutoSize = true;
             darkLabel52.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel52.Location = new Point(14, 295);
+            darkLabel52.Location = new Point(14, 307);
             darkLabel52.Margin = new Padding(4, 0, 4, 0);
             darkLabel52.Name = "darkLabel52";
             darkLabel52.Size = new Size(81, 15);
@@ -592,7 +592,7 @@
             // 
             darkLabel37.AutoSize = true;
             darkLabel37.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel37.Location = new Point(14, 115);
+            darkLabel37.Location = new Point(14, 127);
             darkLabel37.Margin = new Padding(4, 0, 4, 0);
             darkLabel37.Name = "darkLabel37";
             darkLabel37.Size = new Size(85, 15);
@@ -604,21 +604,21 @@
             AIGeneralDespawnTimeNUD.BackColor = Color.FromArgb(56, 56, 56);
             AIGeneralDespawnTimeNUD.DecimalPlaces = 2;
             AIGeneralDespawnTimeNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            AIGeneralDespawnTimeNUD.Location = new Point(321, 113);
+            AIGeneralDespawnTimeNUD.Location = new Point(321, 125);
             AIGeneralDespawnTimeNUD.Margin = new Padding(4, 3, 4, 3);
             AIGeneralDespawnTimeNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             AIGeneralDespawnTimeNUD.BorderStyle = BorderStyle.None;
+            AIGeneralDespawnTimeNUD.TextAlign = HorizontalAlignment.Right;
             AIGeneralDespawnTimeNUD.Name = "AIGeneralDespawnTimeNUD";
             AIGeneralDespawnTimeNUD.Size = new Size(169, 23);
             AIGeneralDespawnTimeNUD.TabIndex = 133;
-            AIGeneralDespawnTimeNUD.TextAlign = HorizontalAlignment.Center;
             AIGeneralDespawnTimeNUD.ValueChanged += AIGeneralDespawnTimeNUD_ValueChanged;
             // 
             // darkLabel15
             // 
             darkLabel15.AutoSize = true;
             darkLabel15.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel15.Location = new Point(14, 205);
+            darkLabel15.Location = new Point(14, 217);
             darkLabel15.Margin = new Padding(4, 0, 4, 0);
             darkLabel15.Name = "darkLabel15";
             darkLabel15.Size = new Size(90, 15);
@@ -630,22 +630,22 @@
             AIGeneralMaxDistRadiusNUD.BackColor = Color.FromArgb(56, 56, 56);
             AIGeneralMaxDistRadiusNUD.DecimalPlaces = 2;
             AIGeneralMaxDistRadiusNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            AIGeneralMaxDistRadiusNUD.Location = new Point(321, 203);
+            AIGeneralMaxDistRadiusNUD.Location = new Point(321, 215);
             AIGeneralMaxDistRadiusNUD.Margin = new Padding(4, 3, 4, 3);
             AIGeneralMaxDistRadiusNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             AIGeneralMaxDistRadiusNUD.Minimum = new decimal(new int[] { 1000000, 0, 0, int.MinValue });
             AIGeneralMaxDistRadiusNUD.BorderStyle = BorderStyle.None;
+            AIGeneralMaxDistRadiusNUD.TextAlign = HorizontalAlignment.Right;
             AIGeneralMaxDistRadiusNUD.Name = "AIGeneralMaxDistRadiusNUD";
             AIGeneralMaxDistRadiusNUD.Size = new Size(169, 23);
             AIGeneralMaxDistRadiusNUD.TabIndex = 131;
-            AIGeneralMaxDistRadiusNUD.TextAlign = HorizontalAlignment.Center;
             AIGeneralMaxDistRadiusNUD.ValueChanged += AIGeneralMaxDistRadiusNUD_ValueChanged;
             // 
             // darkLabel14
             // 
             darkLabel14.AutoSize = true;
             darkLabel14.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel14.Location = new Point(14, 175);
+            darkLabel14.Location = new Point(14, 187);
             darkLabel14.Margin = new Padding(4, 0, 4, 0);
             darkLabel14.Name = "darkLabel14";
             darkLabel14.Size = new Size(89, 15);
@@ -657,22 +657,22 @@
             AIGeneralMinDistRadiusNUD.BackColor = Color.FromArgb(56, 56, 56);
             AIGeneralMinDistRadiusNUD.DecimalPlaces = 2;
             AIGeneralMinDistRadiusNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            AIGeneralMinDistRadiusNUD.Location = new Point(321, 173);
+            AIGeneralMinDistRadiusNUD.Location = new Point(321, 185);
             AIGeneralMinDistRadiusNUD.Margin = new Padding(4, 3, 4, 3);
             AIGeneralMinDistRadiusNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             AIGeneralMinDistRadiusNUD.Minimum = new decimal(new int[] { 1000000, 0, 0, int.MinValue });
             AIGeneralMinDistRadiusNUD.BorderStyle = BorderStyle.None;
+            AIGeneralMinDistRadiusNUD.TextAlign = HorizontalAlignment.Right;
             AIGeneralMinDistRadiusNUD.Name = "AIGeneralMinDistRadiusNUD";
             AIGeneralMinDistRadiusNUD.Size = new Size(169, 23);
             AIGeneralMinDistRadiusNUD.TabIndex = 129;
-            AIGeneralMinDistRadiusNUD.TextAlign = HorizontalAlignment.Center;
             AIGeneralMinDistRadiusNUD.ValueChanged += AIGeneralMinDistRadiusNUD_ValueChanged;
             // 
             // darkLabel3
             // 
             darkLabel3.AutoSize = true;
             darkLabel3.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel3.Location = new Point(14, 145);
+            darkLabel3.Location = new Point(14, 157);
             darkLabel3.Margin = new Padding(4, 0, 4, 0);
             darkLabel3.Name = "darkLabel3";
             darkLabel3.Size = new Size(84, 15);
@@ -684,7 +684,7 @@
             AIGeneralEnabledCB.AutoSize = true;
             AIGeneralEnabledCB.CheckAlign = ContentAlignment.MiddleRight;
             AIGeneralEnabledCB.ForeColor = Color.FromArgb(230, 230, 230);
-            AIGeneralEnabledCB.Location = new Point(321, 54);
+            AIGeneralEnabledCB.Location = new Point(321, 66);
             AIGeneralEnabledCB.Margin = new Padding(4, 3, 4, 3);
             AIGeneralEnabledCB.Name = "AIGeneralEnabledCB";
             AIGeneralEnabledCB.RightToLeft = RightToLeft.Yes;
@@ -698,15 +698,15 @@
             AIGeneralRespawnTimeNUD.BackColor = Color.FromArgb(56, 56, 56);
             AIGeneralRespawnTimeNUD.DecimalPlaces = 2;
             AIGeneralRespawnTimeNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            AIGeneralRespawnTimeNUD.Location = new Point(321, 143);
+            AIGeneralRespawnTimeNUD.Location = new Point(321, 155);
             AIGeneralRespawnTimeNUD.Margin = new Padding(4, 3, 4, 3);
             AIGeneralRespawnTimeNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             AIGeneralRespawnTimeNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
             AIGeneralRespawnTimeNUD.BorderStyle = BorderStyle.None;
+            AIGeneralRespawnTimeNUD.TextAlign = HorizontalAlignment.Right;
             AIGeneralRespawnTimeNUD.Name = "AIGeneralRespawnTimeNUD";
             AIGeneralRespawnTimeNUD.Size = new Size(169, 23);
             AIGeneralRespawnTimeNUD.TabIndex = 121;
-            AIGeneralRespawnTimeNUD.TextAlign = HorizontalAlignment.Center;
             AIGeneralRespawnTimeNUD.ValueChanged += AIGeneralRespawnTimeNUD_ValueChanged;
             // 
             // AIGeneralShoryukenChanceDefaultCB
@@ -714,7 +714,7 @@
             AIGeneralShoryukenChanceDefaultCB.AutoSize = true;
             AIGeneralShoryukenChanceDefaultCB.CheckAlign = ContentAlignment.MiddleRight;
             AIGeneralShoryukenChanceDefaultCB.ForeColor = Color.FromArgb(230, 230, 230);
-            AIGeneralShoryukenChanceDefaultCB.Location = new Point(252, 504);
+            AIGeneralShoryukenChanceDefaultCB.Location = new Point(252, 516);
             AIGeneralShoryukenChanceDefaultCB.Margin = new Padding(4, 3, 4, 3);
             AIGeneralShoryukenChanceDefaultCB.Name = "AIGeneralShoryukenChanceDefaultCB";
             AIGeneralShoryukenChanceDefaultCB.RightToLeft = RightToLeft.Yes;
@@ -729,22 +729,22 @@
             AIGeneralShoryukenChanceNUD.DecimalPlaces = 2;
             AIGeneralShoryukenChanceNUD.ForeColor = Color.FromArgb(230, 230, 230);
             AIGeneralShoryukenChanceNUD.Increment = new decimal(new int[] { 5, 0, 0, 131072 });
-            AIGeneralShoryukenChanceNUD.Location = new Point(321, 503);
+            AIGeneralShoryukenChanceNUD.Location = new Point(321, 515);
             AIGeneralShoryukenChanceNUD.Margin = new Padding(4, 3, 4, 3);
             AIGeneralShoryukenChanceNUD.Maximum = new decimal(new int[] { 200000, 0, 0, 0 });
             AIGeneralShoryukenChanceNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
             AIGeneralShoryukenChanceNUD.BorderStyle = BorderStyle.None;
+            AIGeneralShoryukenChanceNUD.TextAlign = HorizontalAlignment.Right;
             AIGeneralShoryukenChanceNUD.Name = "AIGeneralShoryukenChanceNUD";
             AIGeneralShoryukenChanceNUD.Size = new Size(169, 23);
             AIGeneralShoryukenChanceNUD.TabIndex = 405;
-            AIGeneralShoryukenChanceNUD.TextAlign = HorizontalAlignment.Center;
             AIGeneralShoryukenChanceNUD.ValueChanged += AIGeneralShoryukenChanceNUD_ValueChanged;
             // 
             // label5
             // 
             label5.AutoSize = true;
             label5.ForeColor = Color.FromArgb(230, 230, 230);
-            label5.Location = new Point(14, 505);
+            label5.Location = new Point(14, 517);
             label5.Margin = new Padding(4, 0, 4, 0);
             label5.Name = "label5";
             label5.Size = new Size(106, 15);
@@ -756,7 +756,7 @@
             AIGeneralShoryukenDamageMultiplierdefaultCB.AutoSize = true;
             AIGeneralShoryukenDamageMultiplierdefaultCB.CheckAlign = ContentAlignment.MiddleRight;
             AIGeneralShoryukenDamageMultiplierdefaultCB.ForeColor = Color.FromArgb(230, 230, 230);
-            AIGeneralShoryukenDamageMultiplierdefaultCB.Location = new Point(252, 536);
+            AIGeneralShoryukenDamageMultiplierdefaultCB.Location = new Point(252, 548);
             AIGeneralShoryukenDamageMultiplierdefaultCB.Margin = new Padding(4, 3, 4, 3);
             AIGeneralShoryukenDamageMultiplierdefaultCB.Name = "AIGeneralShoryukenDamageMultiplierdefaultCB";
             AIGeneralShoryukenDamageMultiplierdefaultCB.RightToLeft = RightToLeft.Yes;
@@ -771,22 +771,22 @@
             AIGeneralShoryukenDamageMultiplierNUD.DecimalPlaces = 2;
             AIGeneralShoryukenDamageMultiplierNUD.ForeColor = Color.FromArgb(230, 230, 230);
             AIGeneralShoryukenDamageMultiplierNUD.Increment = new decimal(new int[] { 5, 0, 0, 131072 });
-            AIGeneralShoryukenDamageMultiplierNUD.Location = new Point(321, 533);
+            AIGeneralShoryukenDamageMultiplierNUD.Location = new Point(321, 545);
             AIGeneralShoryukenDamageMultiplierNUD.Margin = new Padding(4, 3, 4, 3);
             AIGeneralShoryukenDamageMultiplierNUD.Maximum = new decimal(new int[] { 200000, 0, 0, 0 });
             AIGeneralShoryukenDamageMultiplierNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
             AIGeneralShoryukenDamageMultiplierNUD.BorderStyle = BorderStyle.None;
+            AIGeneralShoryukenDamageMultiplierNUD.TextAlign = HorizontalAlignment.Right;
             AIGeneralShoryukenDamageMultiplierNUD.Name = "AIGeneralShoryukenDamageMultiplierNUD";
             AIGeneralShoryukenDamageMultiplierNUD.Size = new Size(169, 23);
             AIGeneralShoryukenDamageMultiplierNUD.TabIndex = 408;
-            AIGeneralShoryukenDamageMultiplierNUD.TextAlign = HorizontalAlignment.Center;
             AIGeneralShoryukenDamageMultiplierNUD.ValueChanged += AIGeneralShoryukenDamageMultiplierNUD_ValueChanged;
             // 
             // label6
             // 
             label6.AutoSize = true;
             label6.ForeColor = Color.FromArgb(230, 230, 230);
-            label6.Location = new Point(14, 535);
+            label6.Location = new Point(14, 547);
             label6.Margin = new Padding(4, 0, 4, 0);
             label6.Name = "label6";
             label6.Size = new Size(164, 15);
@@ -801,7 +801,7 @@
             Controls.Add(AIGeneralPatrolGB);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "AIPAtrolGeneralControl";
-            Size = new Size(515, 574);
+            Size = new Size(515, 586);
             AIGeneralPatrolGB.ResumeLayout(false);
             AIGeneralPatrolGB.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)AIGeneralMaxFlankingDistanceNUD).EndInit();

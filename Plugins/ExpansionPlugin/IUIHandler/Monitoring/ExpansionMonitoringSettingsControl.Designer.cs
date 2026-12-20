@@ -40,7 +40,7 @@
             groupBox62.Margin = new Padding(4, 3, 4, 3);
             groupBox62.Name = "groupBox62";
             groupBox62.Padding = new Padding(4, 3, 4, 3);
-            groupBox62.Size = new Size(144, 53);
+            groupBox62.Size = new Size(144, 65);
             groupBox62.TabIndex = 9;
             groupBox62.TabStop = false;
             groupBox62.Text = "Monitoring Settings";
@@ -49,7 +49,7 @@
             // 
             MonitoringSettingsEnabledCB.AutoSize = true;
             MonitoringSettingsEnabledCB.ForeColor = Color.FromArgb(230, 230, 230);
-            MonitoringSettingsEnabledCB.Location = new Point(26, 22);
+            MonitoringSettingsEnabledCB.Location = new Point(26, 34);
             MonitoringSettingsEnabledCB.Margin = new Padding(4, 3, 4, 3);
             MonitoringSettingsEnabledCB.Name = "MonitoringSettingsEnabledCB";
             MonitoringSettingsEnabledCB.Size = new Size(68, 19);
@@ -66,7 +66,7 @@
             Controls.Add(groupBox62);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionMonitoringSettingsControl";
-            Size = new Size(144, 53);
+            Size = new Size(144, 65);
             groupBox62.ResumeLayout(false);
             groupBox62.PerformLayout();
             ResumeLayout(false);

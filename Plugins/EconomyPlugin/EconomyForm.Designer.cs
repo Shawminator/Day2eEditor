@@ -45,7 +45,7 @@ namespace EconomyPlugin
             button2 = new Button();
             searchBox = new Panel();
             searchIcon = new Label();
-            txtSearch = new TextBox();
+            txtSearch = new Day2eEditor.DarkTextBox();
             button1 = new Button();
             TerritorieszonesCB = new DarkCheckBox();
             SaveButton = new Button();
@@ -187,6 +187,7 @@ namespace EconomyPlugin
             // 
             // splitContainer1.Panel2
             // 
+            splitContainer1.Panel2.AutoScroll = true;
             splitContainer1.Panel2.BackColor = Color.FromArgb(32, 32, 32);
             splitContainer1.Panel2.Controls.Add(_mapOverlayPanel);
             splitContainer1.Panel2.Controls.Add(_mapControl);
@@ -1257,7 +1258,7 @@ namespace EconomyPlugin
         private Button button2;
         private Panel searchBox;
         private Label searchIcon;
-        private TextBox txtSearch;
+        private Day2eEditor.DarkTextBox txtSearch;
         private ToolTip toolTip1;
         private ToolStripMenuItem updateTypesFromXMLToolStripMenuItem;
         private ToolStripMenuItem addNewTerritoryPositionToolStripMenuItem;

@@ -58,7 +58,7 @@
             groupBox1.Controls.Add(POSYNUD);
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(443, 130);
+            groupBox1.Size = new Size(443, 142);
             groupBox1.TabIndex = 205;
             groupBox1.TabStop = false;
             groupBox1.Text = "Position and Orientaion";
@@ -68,15 +68,15 @@
             ORIXNUD.BackColor = Color.FromArgb(56, 56, 56);
             ORIXNUD.DecimalPlaces = 2;
             ORIXNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            ORIXNUD.Location = new Point(7, 90);
+            ORIXNUD.Location = new Point(7, 102);
             ORIXNUD.Margin = new Padding(4, 3, 4, 3);
             ORIXNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             ORIXNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
             ORIXNUD.BorderStyle = BorderStyle.None;
+            ORIXNUD.TextAlign = HorizontalAlignment.Right;
             ORIXNUD.Name = "ORIXNUD";
             ORIXNUD.Size = new Size(136, 23);
             ORIXNUD.TabIndex = 207;
-            ORIXNUD.TextAlign = HorizontalAlignment.Center;
             ORIXNUD.ValueChanged += ORIXNUD_ValueChanged;
             // 
             // ORIZNUD
@@ -84,15 +84,15 @@
             ORIZNUD.BackColor = Color.FromArgb(56, 56, 56);
             ORIZNUD.DecimalPlaces = 2;
             ORIZNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            ORIZNUD.Location = new Point(295, 90);
+            ORIZNUD.Location = new Point(295, 102);
             ORIZNUD.Margin = new Padding(4, 3, 4, 3);
             ORIZNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             ORIZNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
             ORIZNUD.BorderStyle = BorderStyle.None;
+            ORIZNUD.TextAlign = HorizontalAlignment.Right;
             ORIZNUD.Name = "ORIZNUD";
             ORIZNUD.Size = new Size(136, 23);
             ORIZNUD.TabIndex = 208;
-            ORIZNUD.TextAlign = HorizontalAlignment.Center;
             ORIZNUD.ValueChanged += ORIZNUD_ValueChanged;
             // 
             // ORIYNUD
@@ -100,22 +100,22 @@
             ORIYNUD.BackColor = Color.FromArgb(56, 56, 56);
             ORIYNUD.DecimalPlaces = 2;
             ORIYNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            ORIYNUD.Location = new Point(151, 90);
+            ORIYNUD.Location = new Point(151, 102);
             ORIYNUD.Margin = new Padding(4, 3, 4, 3);
             ORIYNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             ORIYNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
             ORIYNUD.BorderStyle = BorderStyle.None;
+            ORIYNUD.TextAlign = HorizontalAlignment.Right;
             ORIYNUD.Name = "ORIYNUD";
             ORIYNUD.Size = new Size(136, 23);
             ORIYNUD.TabIndex = 206;
-            ORIYNUD.TextAlign = HorizontalAlignment.Center;
             ORIYNUD.ValueChanged += ORIYNUD_ValueChanged;
             // 
             // label2
             // 
             label2.AutoSize = true;
             label2.ForeColor = Color.FromArgb(230, 230, 230);
-            label2.Location = new Point(7, 72);
+            label2.Location = new Point(7, 84);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
             label2.Size = new Size(67, 15);
@@ -126,7 +126,7 @@
             // 
             label1.AutoSize = true;
             label1.ForeColor = Color.FromArgb(230, 230, 230);
-            label1.Location = new Point(7, 19);
+            label1.Location = new Point(7, 31);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
             label1.Size = new Size(50, 15);
@@ -138,15 +138,15 @@
             POSXNUD.BackColor = Color.FromArgb(56, 56, 56);
             POSXNUD.DecimalPlaces = 2;
             POSXNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            POSXNUD.Location = new Point(7, 37);
+            POSXNUD.Location = new Point(7, 49);
             POSXNUD.Margin = new Padding(4, 3, 4, 3);
             POSXNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             POSXNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
             POSXNUD.BorderStyle = BorderStyle.None;
+            POSXNUD.TextAlign = HorizontalAlignment.Right;
             POSXNUD.Name = "POSXNUD";
             POSXNUD.Size = new Size(136, 23);
             POSXNUD.TabIndex = 200;
-            POSXNUD.TextAlign = HorizontalAlignment.Center;
             POSXNUD.ValueChanged += POSXNUD_ValueChanged;
             // 
             // POSZNUD
@@ -154,15 +154,15 @@
             POSZNUD.BackColor = Color.FromArgb(56, 56, 56);
             POSZNUD.DecimalPlaces = 2;
             POSZNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            POSZNUD.Location = new Point(295, 37);
+            POSZNUD.Location = new Point(295, 49);
             POSZNUD.Margin = new Padding(4, 3, 4, 3);
             POSZNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             POSZNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
             POSZNUD.BorderStyle = BorderStyle.None;
+            POSZNUD.TextAlign = HorizontalAlignment.Right;
             POSZNUD.Name = "POSZNUD";
             POSZNUD.Size = new Size(136, 23);
             POSZNUD.TabIndex = 203;
-            POSZNUD.TextAlign = HorizontalAlignment.Center;
             POSZNUD.ValueChanged += POSZNUD_ValueChanged;
             // 
             // POSYNUD
@@ -170,15 +170,15 @@
             POSYNUD.BackColor = Color.FromArgb(56, 56, 56);
             POSYNUD.DecimalPlaces = 2;
             POSYNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            POSYNUD.Location = new Point(151, 37);
+            POSYNUD.Location = new Point(151, 49);
             POSYNUD.Margin = new Padding(4, 3, 4, 3);
             POSYNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             POSYNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
             POSYNUD.BorderStyle = BorderStyle.None;
+            POSYNUD.TextAlign = HorizontalAlignment.Right;
             POSYNUD.Name = "POSYNUD";
             POSYNUD.Size = new Size(136, 23);
             POSYNUD.TabIndex = 198;
-            POSYNUD.TextAlign = HorizontalAlignment.Center;
             POSYNUD.ValueChanged += POSYNUD_ValueChanged;
             // 
             // ExpasnionP2PMarksetTraderSpawnInfoControl
@@ -189,7 +189,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpasnionP2PMarksetTraderSpawnInfoControl";
-            Size = new Size(443, 130);
+            Size = new Size(443, 142);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)ORIXNUD).EndInit();

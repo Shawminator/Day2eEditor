@@ -45,7 +45,7 @@
             // 
             darkLabel30.AutoSize = true;
             darkLabel30.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel30.Location = new Point(15, 81);
+            darkLabel30.Location = new Point(15, 93);
             darkLabel30.Margin = new Padding(4, 0, 4, 0);
             darkLabel30.Name = "darkLabel30";
             darkLabel30.Size = new Size(17, 15);
@@ -57,15 +57,15 @@
             POSZNUD.BackColor = Color.FromArgb(56, 56, 56);
             POSZNUD.DecimalPlaces = 6;
             POSZNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            POSZNUD.Location = new Point(50, 82);
+            POSZNUD.Location = new Point(50, 94);
             POSZNUD.Margin = new Padding(4, 3, 4, 3);
             POSZNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             POSZNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
             POSZNUD.BorderStyle = BorderStyle.None;
+            POSZNUD.TextAlign = HorizontalAlignment.Right;
             POSZNUD.Name = "POSZNUD";
             POSZNUD.Size = new Size(227, 23);
             POSZNUD.TabIndex = 203;
-            POSZNUD.TextAlign = HorizontalAlignment.Center;
             POSZNUD.ValueChanged += POSZNUD_ValueChanged;
             // 
             // POSYNUD
@@ -73,22 +73,22 @@
             POSYNUD.BackColor = Color.FromArgb(56, 56, 56);
             POSYNUD.DecimalPlaces = 6;
             POSYNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            POSYNUD.Location = new Point(50, 52);
+            POSYNUD.Location = new Point(50, 64);
             POSYNUD.Margin = new Padding(4, 3, 4, 3);
             POSYNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             POSYNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
             POSYNUD.BorderStyle = BorderStyle.None;
+            POSYNUD.TextAlign = HorizontalAlignment.Right;
             POSYNUD.Name = "POSYNUD";
             POSYNUD.Size = new Size(227, 23);
             POSYNUD.TabIndex = 198;
-            POSYNUD.TextAlign = HorizontalAlignment.Center;
             POSYNUD.ValueChanged += POSYNUD_ValueChanged;
             // 
             // darkLabel45
             // 
             darkLabel45.AutoSize = true;
             darkLabel45.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel45.Location = new Point(16, 24);
+            darkLabel45.Location = new Point(16, 36);
             darkLabel45.Margin = new Padding(4, 0, 4, 0);
             darkLabel45.Name = "darkLabel45";
             darkLabel45.Size = new Size(17, 15);
@@ -100,22 +100,22 @@
             POSXNUD.BackColor = Color.FromArgb(56, 56, 56);
             POSXNUD.DecimalPlaces = 6;
             POSXNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            POSXNUD.Location = new Point(51, 22);
+            POSXNUD.Location = new Point(51, 34);
             POSXNUD.Margin = new Padding(4, 3, 4, 3);
             POSXNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             POSXNUD.Minimum = new decimal(new int[] { 100000, 0, 0, int.MinValue });
             POSXNUD.BorderStyle = BorderStyle.None;
+            POSXNUD.TextAlign = HorizontalAlignment.Right;
             POSXNUD.Name = "POSXNUD";
             POSXNUD.Size = new Size(227, 23);
             POSXNUD.TabIndex = 200;
-            POSXNUD.TextAlign = HorizontalAlignment.Center;
             POSXNUD.ValueChanged += POSXNUD_ValueChanged;
             // 
             // darkLabel44
             // 
             darkLabel44.AutoSize = true;
             darkLabel44.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel44.Location = new Point(15, 54);
+            darkLabel44.Location = new Point(15, 66);
             darkLabel44.Margin = new Padding(4, 0, 4, 0);
             darkLabel44.Name = "darkLabel44";
             darkLabel44.Size = new Size(17, 15);
@@ -132,7 +132,7 @@
             groupBox1.Controls.Add(POSYNUD);
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(293, 124);
+            groupBox1.Size = new Size(293, 136);
             groupBox1.TabIndex = 204;
             groupBox1.TabStop = false;
             groupBox1.Text = "Vector 3";
@@ -145,7 +145,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "Vector3Control";
-            Size = new Size(293, 124);
+            Size = new Size(293, 136);
             ((System.ComponentModel.ISupportInitialize)POSZNUD).EndInit();
             ((System.ComponentModel.ISupportInitialize)POSYNUD).EndInit();
             ((System.ComponentModel.ISupportInitialize)POSXNUD).EndInit();

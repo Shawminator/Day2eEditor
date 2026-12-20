@@ -40,7 +40,7 @@
             groupBox79.Margin = new Padding(4, 3, 4, 3);
             groupBox79.Name = "groupBox79";
             groupBox79.Padding = new Padding(4, 3, 4, 3);
-            groupBox79.Size = new Size(248, 57);
+            groupBox79.Size = new Size(248, 69);
             groupBox79.TabIndex = 8;
             groupBox79.TabStop = false;
             groupBox79.Text = "Storage";
@@ -49,7 +49,7 @@
             // 
             EnableVirtualStorageCB.AutoSize = true;
             EnableVirtualStorageCB.ForeColor = Color.FromArgb(230, 230, 230);
-            EnableVirtualStorageCB.Location = new Point(19, 22);
+            EnableVirtualStorageCB.Location = new Point(19, 34);
             EnableVirtualStorageCB.Margin = new Padding(4, 3, 4, 3);
             EnableVirtualStorageCB.Name = "EnableVirtualStorageCB";
             EnableVirtualStorageCB.Size = new Size(141, 19);
@@ -66,7 +66,7 @@
             Controls.Add(groupBox79);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "VirtualStorageExcludedContainersControl";
-            Size = new Size(248, 57);
+            Size = new Size(248, 69);
             groupBox79.ResumeLayout(false);
             groupBox79.PerformLayout();
             ResumeLayout(false);

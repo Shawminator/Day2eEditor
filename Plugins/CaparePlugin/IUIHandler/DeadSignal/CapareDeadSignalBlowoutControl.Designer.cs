@@ -58,7 +58,7 @@
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
             groupBox1.Padding = new Padding(4, 3, 4, 3);
-            groupBox1.Size = new Size(435, 145);
+            groupBox1.Size = new Size(435, 157);
             groupBox1.TabIndex = 0;
             groupBox1.TabStop = false;
             groupBox1.Text = "Blowout";
@@ -67,7 +67,7 @@
             //
             BlackoutSecondsNUDL.AutoSize = true;
             BlackoutSecondsNUDL.ForeColor = Color.FromArgb(230, 230, 230);
-            BlackoutSecondsNUDL.Location = new Point(11, 28);
+            BlackoutSecondsNUDL.Location = new Point(11, 40);
             BlackoutSecondsNUDL.Margin = new Padding(4, 0, 4, 0);
             BlackoutSecondsNUDL.Name = "BlackoutSecondsNUDL";
             BlackoutSecondsNUDL.TabIndex = 0;
@@ -78,21 +78,21 @@
             BlackoutSecondsNUD.BackColor = Color.FromArgb(56, 56, 56);
             BlackoutSecondsNUD.DecimalPlaces = 1;
             BlackoutSecondsNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            BlackoutSecondsNUD.Location = new Point(190, 25);
+            BlackoutSecondsNUD.Location = new Point(190, 37);
             BlackoutSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             BlackoutSecondsNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             BlackoutSecondsNUD.BorderStyle = BorderStyle.None;
+            BlackoutSecondsNUD.TextAlign = HorizontalAlignment.Right;
             BlackoutSecondsNUD.Name = "BlackoutSecondsNUD";
             BlackoutSecondsNUD.Size = new Size(230, 23);
             BlackoutSecondsNUD.TabIndex = 1;
-            BlackoutSecondsNUD.TextAlign = HorizontalAlignment.Center;
             BlackoutSecondsNUD.ValueChanged += BlackoutSecondsNUD_ValueChanged;
             //
             // ReducedBlackoutSecondsNUDL
             //
             ReducedBlackoutSecondsNUDL.AutoSize = true;
             ReducedBlackoutSecondsNUDL.ForeColor = Color.FromArgb(230, 230, 230);
-            ReducedBlackoutSecondsNUDL.Location = new Point(11, 57);
+            ReducedBlackoutSecondsNUDL.Location = new Point(11, 69);
             ReducedBlackoutSecondsNUDL.Margin = new Padding(4, 0, 4, 0);
             ReducedBlackoutSecondsNUDL.Name = "ReducedBlackoutSecondsNUDL";
             ReducedBlackoutSecondsNUDL.TabIndex = 2;
@@ -103,21 +103,21 @@
             ReducedBlackoutSecondsNUD.BackColor = Color.FromArgb(56, 56, 56);
             ReducedBlackoutSecondsNUD.DecimalPlaces = 1;
             ReducedBlackoutSecondsNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            ReducedBlackoutSecondsNUD.Location = new Point(190, 54);
+            ReducedBlackoutSecondsNUD.Location = new Point(190, 66);
             ReducedBlackoutSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             ReducedBlackoutSecondsNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             ReducedBlackoutSecondsNUD.BorderStyle = BorderStyle.None;
+            ReducedBlackoutSecondsNUD.TextAlign = HorizontalAlignment.Right;
             ReducedBlackoutSecondsNUD.Name = "ReducedBlackoutSecondsNUD";
             ReducedBlackoutSecondsNUD.Size = new Size(230, 23);
             ReducedBlackoutSecondsNUD.TabIndex = 3;
-            ReducedBlackoutSecondsNUD.TextAlign = HorizontalAlignment.Center;
             ReducedBlackoutSecondsNUD.ValueChanged += ReducedBlackoutSecondsNUD_ValueChanged;
             //
             // GroundZeroRadiusNUDL
             //
             GroundZeroRadiusNUDL.AutoSize = true;
             GroundZeroRadiusNUDL.ForeColor = Color.FromArgb(230, 230, 230);
-            GroundZeroRadiusNUDL.Location = new Point(11, 86);
+            GroundZeroRadiusNUDL.Location = new Point(11, 98);
             GroundZeroRadiusNUDL.Margin = new Padding(4, 0, 4, 0);
             GroundZeroRadiusNUDL.Name = "GroundZeroRadiusNUDL";
             GroundZeroRadiusNUDL.TabIndex = 4;
@@ -128,21 +128,21 @@
             GroundZeroRadiusNUD.BackColor = Color.FromArgb(56, 56, 56);
             GroundZeroRadiusNUD.DecimalPlaces = 1;
             GroundZeroRadiusNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            GroundZeroRadiusNUD.Location = new Point(190, 83);
+            GroundZeroRadiusNUD.Location = new Point(190, 95);
             GroundZeroRadiusNUD.Margin = new Padding(4, 3, 4, 3);
             GroundZeroRadiusNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             GroundZeroRadiusNUD.BorderStyle = BorderStyle.None;
+            GroundZeroRadiusNUD.TextAlign = HorizontalAlignment.Right;
             GroundZeroRadiusNUD.Name = "GroundZeroRadiusNUD";
             GroundZeroRadiusNUD.Size = new Size(230, 23);
             GroundZeroRadiusNUD.TabIndex = 5;
-            GroundZeroRadiusNUD.TextAlign = HorizontalAlignment.Center;
             GroundZeroRadiusNUD.ValueChanged += GroundZeroRadiusNUD_ValueChanged;
             //
             // ShockwaveRadiusNUDL
             //
             ShockwaveRadiusNUDL.AutoSize = true;
             ShockwaveRadiusNUDL.ForeColor = Color.FromArgb(230, 230, 230);
-            ShockwaveRadiusNUDL.Location = new Point(11, 115);
+            ShockwaveRadiusNUDL.Location = new Point(11, 127);
             ShockwaveRadiusNUDL.Margin = new Padding(4, 0, 4, 0);
             ShockwaveRadiusNUDL.Name = "ShockwaveRadiusNUDL";
             ShockwaveRadiusNUDL.TabIndex = 6;
@@ -153,14 +153,14 @@
             ShockwaveRadiusNUD.BackColor = Color.FromArgb(56, 56, 56);
             ShockwaveRadiusNUD.DecimalPlaces = 1;
             ShockwaveRadiusNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            ShockwaveRadiusNUD.Location = new Point(190, 112);
+            ShockwaveRadiusNUD.Location = new Point(190, 124);
             ShockwaveRadiusNUD.Margin = new Padding(4, 3, 4, 3);
             ShockwaveRadiusNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             ShockwaveRadiusNUD.BorderStyle = BorderStyle.None;
+            ShockwaveRadiusNUD.TextAlign = HorizontalAlignment.Right;
             ShockwaveRadiusNUD.Name = "ShockwaveRadiusNUD";
             ShockwaveRadiusNUD.Size = new Size(230, 23);
             ShockwaveRadiusNUD.TabIndex = 7;
-            ShockwaveRadiusNUD.TextAlign = HorizontalAlignment.Center;
             ShockwaveRadiusNUD.ValueChanged += ShockwaveRadiusNUD_ValueChanged;
             //
             // CapareDeadSignalBlowoutControl
@@ -171,7 +171,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "CapareDeadSignalBlowoutControl";
-            Size = new Size(435, 145);
+            Size = new Size(435, 157);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)BlackoutSecondsNUD).EndInit();

@@ -50,7 +50,7 @@
             groupBox1.Controls.Add(label2);
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(374, 124);
+            groupBox1.Size = new Size(374, 136);
             groupBox1.TabIndex = 0;
             groupBox1.TabStop = false;
             groupBox1.Text = "Storage Level Info";
@@ -59,21 +59,21 @@
             // 
             QuestIDNUD.BackColor = Color.FromArgb(56, 56, 56);
             QuestIDNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            QuestIDNUD.Location = new Point(205, 53);
+            QuestIDNUD.Location = new Point(205, 65);
             QuestIDNUD.Margin = new Padding(4, 3, 4, 3);
             QuestIDNUD.Maximum = new decimal(new int[] { 1874919423, 2328306, 0, 0 });
             QuestIDNUD.BorderStyle = BorderStyle.None;
+            QuestIDNUD.TextAlign = HorizontalAlignment.Right;
             QuestIDNUD.Name = "QuestIDNUD";
             QuestIDNUD.Size = new Size(151, 23);
             QuestIDNUD.TabIndex = 59;
-            QuestIDNUD.TextAlign = HorizontalAlignment.Center;
             QuestIDNUD.ValueChanged += QuestIDNUD_ValueChanged;
             // 
             // label1
             // 
             label1.AutoSize = true;
             label1.ForeColor = Color.FromArgb(230, 230, 230);
-            label1.Location = new Point(14, 85);
+            label1.Location = new Point(14, 97);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
             label1.Size = new Size(138, 15);
@@ -84,22 +84,22 @@
             // 
             ReputationRequirementNUD.BackColor = Color.FromArgb(56, 56, 56);
             ReputationRequirementNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            ReputationRequirementNUD.Location = new Point(205, 23);
+            ReputationRequirementNUD.Location = new Point(205, 35);
             ReputationRequirementNUD.Margin = new Padding(4, 3, 4, 3);
             ReputationRequirementNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             ReputationRequirementNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
             ReputationRequirementNUD.BorderStyle = BorderStyle.None;
+            ReputationRequirementNUD.TextAlign = HorizontalAlignment.Right;
             ReputationRequirementNUD.Name = "ReputationRequirementNUD";
             ReputationRequirementNUD.Size = new Size(151, 23);
             ReputationRequirementNUD.TabIndex = 57;
-            ReputationRequirementNUD.TextAlign = HorizontalAlignment.Center;
             ReputationRequirementNUD.ValueChanged += ReputationRequirementNUD_ValueChanged;
             // 
             // AllowAttachmentCargoCB
             // 
             AllowAttachmentCargoCB.AutoSize = true;
             AllowAttachmentCargoCB.ForeColor = Color.FromArgb(230, 230, 230);
-            AllowAttachmentCargoCB.Location = new Point(205, 86);
+            AllowAttachmentCargoCB.Location = new Point(205, 98);
             AllowAttachmentCargoCB.Margin = new Padding(4, 3, 4, 3);
             AllowAttachmentCargoCB.Name = "AllowAttachmentCargoCB";
             AllowAttachmentCargoCB.Size = new Size(15, 14);
@@ -111,7 +111,7 @@
             // 
             label3.AutoSize = true;
             label3.ForeColor = Color.FromArgb(230, 230, 230);
-            label3.Location = new Point(14, 55);
+            label3.Location = new Point(14, 67);
             label3.Margin = new Padding(4, 0, 4, 0);
             label3.Name = "label3";
             label3.Size = new Size(52, 15);
@@ -122,7 +122,7 @@
             // 
             label2.AutoSize = true;
             label2.ForeColor = Color.FromArgb(230, 230, 230);
-            label2.Location = new Point(14, 25);
+            label2.Location = new Point(14, 37);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
             label2.Size = new Size(136, 15);
@@ -137,7 +137,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionPersonalStorageLevelControl";
-            Size = new Size(374, 124);
+            Size = new Size(374, 136);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)QuestIDNUD).EndInit();

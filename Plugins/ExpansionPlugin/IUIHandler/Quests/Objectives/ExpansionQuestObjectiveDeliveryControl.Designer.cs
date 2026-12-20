@@ -29,7 +29,7 @@
         private void InitializeComponent()
         {
             groupBox9 = new Day2eEditor.DarkGroupBox();
-            ObjectivesDeliveryClassnameTB = new TextBox();
+            ObjectivesDeliveryClassnameTB = new Day2eEditor.DarkTextBox();
             darkButton56 = new Button();
             darkLabel165 = new Label();
             darkLabel117 = new Label();
@@ -59,7 +59,7 @@
             groupBox9.Margin = new Padding(4, 3, 4, 3);
             groupBox9.Name = "groupBox9";
             groupBox9.Padding = new Padding(4, 3, 4, 3);
-            groupBox9.Size = new Size(534, 149);
+            groupBox9.Size = new Size(534, 161);
             groupBox9.TabIndex = 345;
             groupBox9.TabStop = false;
             groupBox9.Text = "Items";
@@ -68,7 +68,7 @@
             // 
             ObjectivesDeliveryClassnameTB.BackColor = Color.FromArgb(56, 56, 56);
             ObjectivesDeliveryClassnameTB.ForeColor = Color.FromArgb(230, 230, 230);
-            ObjectivesDeliveryClassnameTB.Location = new Point(156, 52);
+            ObjectivesDeliveryClassnameTB.Location = new Point(156, 64);
             ObjectivesDeliveryClassnameTB.Margin = new Padding(4, 3, 4, 3);
             ObjectivesDeliveryClassnameTB.BorderStyle = BorderStyle.FixedSingle;
             ObjectivesDeliveryClassnameTB.Name = "ObjectivesDeliveryClassnameTB";
@@ -81,7 +81,7 @@
             // 
             darkButton56.FlatStyle = FlatStyle.Flat;
             darkButton56.Font = new Font("Microsoft Sans Serif", 10F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            darkButton56.Location = new Point(497, 52);
+            darkButton56.Location = new Point(497, 64);
             darkButton56.BackColor = Color.FromArgb(56, 56, 56);
             darkButton56.FlatAppearance.BorderSize = 0;
             darkButton56.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
@@ -97,7 +97,7 @@
             // 
             darkLabel165.AutoSize = true;
             darkLabel165.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel165.Location = new Point(15, 115);
+            darkLabel165.Location = new Point(15, 127);
             darkLabel165.Margin = new Padding(4, 0, 4, 0);
             darkLabel165.Name = "darkLabel165";
             darkLabel165.Size = new Size(120, 15);
@@ -108,7 +108,7 @@
             // 
             darkLabel117.AutoSize = true;
             darkLabel117.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel117.Location = new Point(15, 55);
+            darkLabel117.Location = new Point(15, 67);
             darkLabel117.Margin = new Padding(4, 0, 4, 0);
             darkLabel117.Name = "darkLabel117";
             darkLabel117.Size = new Size(64, 15);
@@ -119,36 +119,36 @@
             // 
             ObjectivesDeliveryMinQuantityPerentNUD.BackColor = Color.FromArgb(56, 56, 56);
             ObjectivesDeliveryMinQuantityPerentNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            ObjectivesDeliveryMinQuantityPerentNUD.Location = new Point(156, 113);
+            ObjectivesDeliveryMinQuantityPerentNUD.Location = new Point(156, 125);
             ObjectivesDeliveryMinQuantityPerentNUD.Margin = new Padding(4, 3, 4, 3);
             ObjectivesDeliveryMinQuantityPerentNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             ObjectivesDeliveryMinQuantityPerentNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
             ObjectivesDeliveryMinQuantityPerentNUD.BorderStyle = BorderStyle.None;
+            ObjectivesDeliveryMinQuantityPerentNUD.TextAlign = HorizontalAlignment.Right;
             ObjectivesDeliveryMinQuantityPerentNUD.Name = "ObjectivesDeliveryMinQuantityPerentNUD";
             ObjectivesDeliveryMinQuantityPerentNUD.Size = new Size(124, 23);
             ObjectivesDeliveryMinQuantityPerentNUD.TabIndex = 342;
-            ObjectivesDeliveryMinQuantityPerentNUD.TextAlign = HorizontalAlignment.Center;
             ObjectivesDeliveryMinQuantityPerentNUD.ValueChanged += ObjectivesDeliveryMinQuantityPerentNUD_ValueChanged;
             // 
             // ObjectivesDeliveryAmountNUD
             // 
             ObjectivesDeliveryAmountNUD.BackColor = Color.FromArgb(56, 56, 56);
             ObjectivesDeliveryAmountNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            ObjectivesDeliveryAmountNUD.Location = new Point(156, 23);
+            ObjectivesDeliveryAmountNUD.Location = new Point(156, 35);
             ObjectivesDeliveryAmountNUD.Margin = new Padding(4, 3, 4, 3);
             ObjectivesDeliveryAmountNUD.Maximum = new decimal(new int[] { int.MaxValue, 0, 0, 0 });
             ObjectivesDeliveryAmountNUD.BorderStyle = BorderStyle.None;
+            ObjectivesDeliveryAmountNUD.TextAlign = HorizontalAlignment.Right;
             ObjectivesDeliveryAmountNUD.Name = "ObjectivesDeliveryAmountNUD";
             ObjectivesDeliveryAmountNUD.Size = new Size(124, 23);
             ObjectivesDeliveryAmountNUD.TabIndex = 328;
-            ObjectivesDeliveryAmountNUD.TextAlign = HorizontalAlignment.Center;
             ObjectivesDeliveryAmountNUD.ValueChanged += ObjectivesDeliveryAmountNUD_ValueChanged;
             // 
             // darkLabel162
             // 
             darkLabel162.AutoSize = true;
             darkLabel162.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel162.Location = new Point(15, 85);
+            darkLabel162.Location = new Point(15, 97);
             darkLabel162.Margin = new Padding(4, 0, 4, 0);
             darkLabel162.Name = "darkLabel162";
             darkLabel162.Size = new Size(96, 15);
@@ -159,7 +159,7 @@
             // 
             darkLabel116.AutoSize = true;
             darkLabel116.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel116.Location = new Point(15, 25);
+            darkLabel116.Location = new Point(15, 37);
             darkLabel116.Margin = new Padding(4, 0, 4, 0);
             darkLabel116.Name = "darkLabel116";
             darkLabel116.Size = new Size(51, 15);
@@ -170,15 +170,15 @@
             // 
             ObjectivesDeliveryQuantityPercentNUD.BackColor = Color.FromArgb(56, 56, 56);
             ObjectivesDeliveryQuantityPercentNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            ObjectivesDeliveryQuantityPercentNUD.Location = new Point(156, 83);
+            ObjectivesDeliveryQuantityPercentNUD.Location = new Point(156, 95);
             ObjectivesDeliveryQuantityPercentNUD.Margin = new Padding(4, 3, 4, 3);
             ObjectivesDeliveryQuantityPercentNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             ObjectivesDeliveryQuantityPercentNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
             ObjectivesDeliveryQuantityPercentNUD.BorderStyle = BorderStyle.None;
+            ObjectivesDeliveryQuantityPercentNUD.TextAlign = HorizontalAlignment.Right;
             ObjectivesDeliveryQuantityPercentNUD.Name = "ObjectivesDeliveryQuantityPercentNUD";
             ObjectivesDeliveryQuantityPercentNUD.Size = new Size(124, 23);
             ObjectivesDeliveryQuantityPercentNUD.TabIndex = 340;
-            ObjectivesDeliveryQuantityPercentNUD.TextAlign = HorizontalAlignment.Center;
             ObjectivesDeliveryQuantityPercentNUD.ValueChanged += ObjectivesDeliveryQuantityPercentNUD_ValueChanged;
             // 
             // ExpansionQuestObjectiveDeliveryControl
@@ -189,7 +189,7 @@
             Controls.Add(groupBox9);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionQuestObjectiveDeliveryControl";
-            Size = new Size(534, 149);
+            Size = new Size(534, 161);
             groupBox9.ResumeLayout(false);
             groupBox9.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)ObjectivesDeliveryMinQuantityPerentNUD).EndInit();
@@ -201,7 +201,7 @@
         #endregion
 
         private Day2eEditor.DarkGroupBox groupBox9;
-        private TextBox ObjectivesDeliveryClassnameTB;
+        private Day2eEditor.DarkTextBox ObjectivesDeliveryClassnameTB;
         private Button darkButton56;
         private Label darkLabel165;
         private Label darkLabel117;

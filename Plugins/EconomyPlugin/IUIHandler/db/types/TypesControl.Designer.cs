@@ -354,12 +354,12 @@
             // 
             typeNomCountNUD.BackColor = Color.FromArgb(56, 56, 56);
             typeNomCountNUD.BorderStyle = BorderStyle.None;
+            typeNomCountNUD.TextAlign = HorizontalAlignment.Right;
             typeNomCountNUD.ForeColor = Color.FromArgb(230, 230, 230);
             typeNomCountNUD.Location = new Point(160, 43);
             typeNomCountNUD.Name = "typeNomCountNUD";
             typeNomCountNUD.Size = new Size(94, 23);
             typeNomCountNUD.TabIndex = 19;
-            typeNomCountNUD.TextAlign = HorizontalAlignment.Right;
             typeNomCountNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             typeNomCountNUD.ValueChanged += typeNomCountNUD_ValueChanged;
             // 
@@ -384,12 +384,12 @@
             // 
             typeMinCountNUD.BackColor = Color.FromArgb(56, 56, 56);
             typeMinCountNUD.BorderStyle = BorderStyle.None;
+            typeMinCountNUD.TextAlign = HorizontalAlignment.Right;
             typeMinCountNUD.ForeColor = Color.FromArgb(230, 230, 230);
             typeMinCountNUD.Location = new Point(160, 73);
             typeMinCountNUD.Name = "typeMinCountNUD";
             typeMinCountNUD.Size = new Size(94, 23);
             typeMinCountNUD.TabIndex = 22;
-            typeMinCountNUD.TextAlign = HorizontalAlignment.Right;
             typeMinCountNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             typeMinCountNUD.ValueChanged += typeMinCountNUD_ValueChanged;
             // 
@@ -405,12 +405,12 @@
             // 
             typeLifetimeNUD.BackColor = Color.FromArgb(56, 56, 56);
             typeLifetimeNUD.BorderStyle = BorderStyle.None;
+            typeLifetimeNUD.TextAlign = HorizontalAlignment.Right;
             typeLifetimeNUD.ForeColor = Color.FromArgb(230, 230, 230);
             typeLifetimeNUD.Location = new Point(160, 103);
             typeLifetimeNUD.Name = "typeLifetimeNUD";
             typeLifetimeNUD.Size = new Size(94, 23);
             typeLifetimeNUD.TabIndex = 24;
-            typeLifetimeNUD.TextAlign = HorizontalAlignment.Right;
             typeLifetimeNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             typeLifetimeNUD.ValueChanged += typeLifetimeNUD_ValueChanged;
             // 
@@ -435,12 +435,12 @@
             // 
             typeRestockNUD.BackColor = Color.FromArgb(56, 56, 56);
             typeRestockNUD.BorderStyle = BorderStyle.None;
+            typeRestockNUD.TextAlign = HorizontalAlignment.Right;
             typeRestockNUD.ForeColor = Color.FromArgb(230, 230, 230);
             typeRestockNUD.Location = new Point(160, 133);
             typeRestockNUD.Name = "typeRestockNUD";
             typeRestockNUD.Size = new Size(94, 23);
             typeRestockNUD.TabIndex = 27;
-            typeRestockNUD.TextAlign = HorizontalAlignment.Right;
             typeRestockNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             typeRestockNUD.ValueChanged += typeRestockNUD_ValueChanged;
             // 
@@ -465,12 +465,12 @@
             // 
             typeQuantMINNUD.BackColor = Color.FromArgb(56, 56, 56);
             typeQuantMINNUD.BorderStyle = BorderStyle.None;
+            typeQuantMINNUD.TextAlign = HorizontalAlignment.Right;
             typeQuantMINNUD.ForeColor = Color.FromArgb(230, 230, 230);
             typeQuantMINNUD.Location = new Point(160, 163);
             typeQuantMINNUD.Name = "typeQuantMINNUD";
             typeQuantMINNUD.Size = new Size(94, 23);
             typeQuantMINNUD.TabIndex = 30;
-            typeQuantMINNUD.TextAlign = HorizontalAlignment.Right;
             typeQuantMINNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
             typeQuantMINNUD.ValueChanged += typeQuantMINNUD_ValueChanged;
             // 
@@ -495,12 +495,12 @@
             // 
             typeQuantMAXNUD.BackColor = Color.FromArgb(56, 56, 56);
             typeQuantMAXNUD.BorderStyle = BorderStyle.None;
+            typeQuantMAXNUD.TextAlign = HorizontalAlignment.Right;
             typeQuantMAXNUD.ForeColor = Color.FromArgb(230, 230, 230);
             typeQuantMAXNUD.Location = new Point(160, 193);
             typeQuantMAXNUD.Name = "typeQuantMAXNUD";
             typeQuantMAXNUD.Size = new Size(94, 23);
             typeQuantMAXNUD.TabIndex = 33;
-            typeQuantMAXNUD.TextAlign = HorizontalAlignment.Right;
             typeQuantMAXNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
             typeQuantMAXNUD.ValueChanged += typeQuantMAXNUD_ValueChanged;
             // 
@@ -525,12 +525,12 @@
             // 
             typeCostNUD.BackColor = Color.FromArgb(56, 56, 56);
             typeCostNUD.BorderStyle = BorderStyle.None;
+            typeCostNUD.TextAlign = HorizontalAlignment.Right;
             typeCostNUD.ForeColor = Color.FromArgb(230, 230, 230);
             typeCostNUD.Location = new Point(160, 223);
             typeCostNUD.Name = "typeCostNUD";
             typeCostNUD.Size = new Size(94, 23);
             typeCostNUD.TabIndex = 36;
-            typeCostNUD.TextAlign = HorizontalAlignment.Right;
             typeCostNUD.Maximum = new decimal(new int[] { 1000, 0, 0, 0 });
             typeCostNUD.ValueChanged += typeCostNUD_ValueChanged;
             // 

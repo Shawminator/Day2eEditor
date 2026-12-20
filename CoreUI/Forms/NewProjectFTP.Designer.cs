@@ -37,7 +37,7 @@ namespace Day2eEditor
             columnHeader1 = new ColumnHeader();
             imageList1 = new ImageList(components);
             darkLabel2 = new Label();
-            darkTextBox2 = new TextBox();
+            darkTextBox2 = new Day2eEditor.DarkTextBox();
             darkButton2 = new Button();
             darkButton3 = new Button();
             SuspendLayout();
@@ -170,7 +170,7 @@ namespace Day2eEditor
         private System.Windows.Forms.ColumnHeader columnHeader6;
         private System.Windows.Forms.ColumnHeader columnHeader1;
         private System.Windows.Forms.Label darkLabel2;
-        private System.Windows.Forms.TextBox darkTextBox2;
+        private Day2eEditor.DarkTextBox darkTextBox2;
         private System.Windows.Forms.Button darkButton2;
         private System.Windows.Forms.Button darkButton3;
         private System.Windows.Forms.ImageList imageList1;

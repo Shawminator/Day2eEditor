@@ -61,7 +61,7 @@
             groupBox31.Margin = new Padding(4, 3, 4, 3);
             groupBox31.Name = "groupBox31";
             groupBox31.Padding = new Padding(4, 3, 4, 3);
-            groupBox31.Size = new Size(625, 223);
+            groupBox31.Size = new Size(625, 247);
             groupBox31.TabIndex = 85;
             groupBox31.TabStop = false;
             groupBox31.Text = "UI Data";
@@ -69,7 +69,7 @@
             // use3DMapCB
             // 
             use3DMapCB.AutoSize = true;
-            use3DMapCB.Location = new Point(28, 18);
+            use3DMapCB.Location = new Point(28, 30);
             use3DMapCB.Margin = new Padding(4, 3, 4, 3);
             use3DMapCB.Name = "use3DMapCB";
             use3DMapCB.Size = new Size(88, 19);
@@ -93,11 +93,11 @@
             groupBox32.Controls.Add(hitDirectionBreakPointRelativeNUD);
             groupBox32.Controls.Add(label53);
             groupBox32.Controls.Add(label54);
-            groupBox32.Location = new Point(7, 42);
+            groupBox32.Location = new Point(7, 54);
             groupBox32.Margin = new Padding(4, 3, 4, 3);
             groupBox32.Name = "groupBox32";
             groupBox32.Padding = new Padding(4, 3, 4, 3);
-            groupBox32.Size = new Size(611, 175);
+            groupBox32.Size = new Size(611, 187);
             groupBox32.TabIndex = 84;
             groupBox32.TabStop = false;
             groupBox32.Text = "Hit Indication Data";
@@ -106,7 +106,7 @@
             // 
             label2.AutoSize = true;
             label2.ForeColor = Color.FromArgb(230, 230, 230);
-            label2.Location = new Point(21, 85);
+            label2.Location = new Point(21, 97);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
             label2.Size = new Size(32, 15);
@@ -117,7 +117,7 @@
             // 
             hitDirectionStyleCB.FormattingEnabled = true;
             hitDirectionStyleCB.Items.AddRange(new object[] { "Splash", "Spike", "Arrow" });
-            hitDirectionStyleCB.Location = new Point(128, 81);
+            hitDirectionStyleCB.Location = new Point(128, 93);
             hitDirectionStyleCB.BackColor = Color.FromArgb(56, 56, 56);
             hitDirectionStyleCB.ForeColor = Color.FromArgb(230, 230, 230);
             hitDirectionStyleCB.Name = "hitDirectionStyleCB";
@@ -129,7 +129,7 @@
             // 
             label1.AutoSize = true;
             label1.ForeColor = Color.FromArgb(230, 230, 230);
-            label1.Location = new Point(21, 53);
+            label1.Location = new Point(21, 65);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
             label1.Size = new Size(60, 15);
@@ -140,7 +140,7 @@
             // 
             hitDirectionBehaviourCB.FormattingEnabled = true;
             hitDirectionBehaviourCB.Items.AddRange(new object[] { "Disabled", "Static", "Dynamic(WIP)" });
-            hitDirectionBehaviourCB.Location = new Point(128, 51);
+            hitDirectionBehaviourCB.Location = new Point(128, 63);
             hitDirectionBehaviourCB.BackColor = Color.FromArgb(56, 56, 56);
             hitDirectionBehaviourCB.ForeColor = Color.FromArgb(230, 230, 230);
             hitDirectionBehaviourCB.Name = "hitDirectionBehaviourCB";
@@ -150,7 +150,7 @@
             // 
             // m_Color
             // 
-            m_Color.Location = new Point(20, 139);
+            m_Color.Location = new Point(20, 151);
             m_Color.Margin = new Padding(4, 3, 4, 3);
             m_Color.Name = "m_Color";
             m_Color.Size = new Size(275, 15);
@@ -162,7 +162,7 @@
             // 
             darkLabel54.AutoSize = true;
             darkLabel54.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel54.Location = new Point(21, 117);
+            darkLabel54.Location = new Point(21, 129);
             darkLabel54.Margin = new Padding(4, 0, 4, 0);
             darkLabel54.Name = "darkLabel54";
             darkLabel54.Size = new Size(144, 15);
@@ -174,21 +174,21 @@
             hitDirectionScatterNUD.BackColor = Color.FromArgb(56, 56, 56);
             hitDirectionScatterNUD.DecimalPlaces = 1;
             hitDirectionScatterNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            hitDirectionScatterNUD.Location = new Point(509, 81);
+            hitDirectionScatterNUD.Location = new Point(509, 93);
             hitDirectionScatterNUD.Margin = new Padding(4, 3, 4, 3);
             hitDirectionScatterNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             hitDirectionScatterNUD.BorderStyle = BorderStyle.None;
+            hitDirectionScatterNUD.TextAlign = HorizontalAlignment.Right;
             hitDirectionScatterNUD.Name = "hitDirectionScatterNUD";
             hitDirectionScatterNUD.Size = new Size(79, 23);
             hitDirectionScatterNUD.TabIndex = 76;
-            hitDirectionScatterNUD.TextAlign = HorizontalAlignment.Center;
             hitDirectionScatterNUD.ValueChanged += hitDirectionScatterNUD_ValueChanged;
             // 
             // label55
             // 
             label55.AutoSize = true;
             label55.ForeColor = Color.FromArgb(230, 230, 230);
-            label55.Location = new Point(314, 85);
+            label55.Location = new Point(314, 97);
             label55.Margin = new Padding(4, 0, 4, 0);
             label55.Name = "label55";
             label55.Size = new Size(94, 15);
@@ -198,7 +198,7 @@
             // hitIndicationPostProcessEnabledCB
             // 
             hitIndicationPostProcessEnabledCB.AutoSize = true;
-            hitIndicationPostProcessEnabledCB.Location = new Point(314, 113);
+            hitIndicationPostProcessEnabledCB.Location = new Point(314, 125);
             hitIndicationPostProcessEnabledCB.Margin = new Padding(4, 3, 4, 3);
             hitIndicationPostProcessEnabledCB.Name = "hitIndicationPostProcessEnabledCB";
             hitIndicationPostProcessEnabledCB.Size = new Size(137, 19);
@@ -209,7 +209,7 @@
             // hitDirectionOverrideEnabledCB
             // 
             hitDirectionOverrideEnabledCB.AutoSize = true;
-            hitDirectionOverrideEnabledCB.Location = new Point(21, 22);
+            hitDirectionOverrideEnabledCB.Location = new Point(21, 34);
             hitDirectionOverrideEnabledCB.Margin = new Padding(4, 3, 4, 3);
             hitDirectionOverrideEnabledCB.Name = "hitDirectionOverrideEnabledCB";
             hitDirectionOverrideEnabledCB.Size = new Size(116, 19);
@@ -222,14 +222,14 @@
             hitDirectionMaxDurationNUD.BackColor = Color.FromArgb(56, 56, 56);
             hitDirectionMaxDurationNUD.DecimalPlaces = 1;
             hitDirectionMaxDurationNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            hitDirectionMaxDurationNUD.Location = new Point(509, 20);
+            hitDirectionMaxDurationNUD.Location = new Point(509, 32);
             hitDirectionMaxDurationNUD.Margin = new Padding(4, 3, 4, 3);
             hitDirectionMaxDurationNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             hitDirectionMaxDurationNUD.BorderStyle = BorderStyle.None;
+            hitDirectionMaxDurationNUD.TextAlign = HorizontalAlignment.Right;
             hitDirectionMaxDurationNUD.Name = "hitDirectionMaxDurationNUD";
             hitDirectionMaxDurationNUD.Size = new Size(79, 23);
             hitDirectionMaxDurationNUD.TabIndex = 70;
-            hitDirectionMaxDurationNUD.TextAlign = HorizontalAlignment.Center;
             hitDirectionMaxDurationNUD.ValueChanged += hitDirectionMaxDurationNUD_ValueChanged;
             // 
             // hitDirectionBreakPointRelativeNUD
@@ -237,21 +237,21 @@
             hitDirectionBreakPointRelativeNUD.BackColor = Color.FromArgb(56, 56, 56);
             hitDirectionBreakPointRelativeNUD.DecimalPlaces = 1;
             hitDirectionBreakPointRelativeNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            hitDirectionBreakPointRelativeNUD.Location = new Point(509, 51);
+            hitDirectionBreakPointRelativeNUD.Location = new Point(509, 63);
             hitDirectionBreakPointRelativeNUD.Margin = new Padding(4, 3, 4, 3);
             hitDirectionBreakPointRelativeNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             hitDirectionBreakPointRelativeNUD.BorderStyle = BorderStyle.None;
+            hitDirectionBreakPointRelativeNUD.TextAlign = HorizontalAlignment.Right;
             hitDirectionBreakPointRelativeNUD.Name = "hitDirectionBreakPointRelativeNUD";
             hitDirectionBreakPointRelativeNUD.Size = new Size(79, 23);
             hitDirectionBreakPointRelativeNUD.TabIndex = 70;
-            hitDirectionBreakPointRelativeNUD.TextAlign = HorizontalAlignment.Center;
             hitDirectionBreakPointRelativeNUD.ValueChanged += hitDirectionBreakPointRelativeNUD_ValueChanged;
             // 
             // label53
             // 
             label53.AutoSize = true;
             label53.ForeColor = Color.FromArgb(230, 230, 230);
-            label53.Location = new Point(314, 55);
+            label53.Location = new Point(314, 67);
             label53.Margin = new Padding(4, 0, 4, 0);
             label53.Name = "label53";
             label53.Size = new Size(111, 15);
@@ -262,7 +262,7 @@
             // 
             label54.AutoSize = true;
             label54.ForeColor = Color.FromArgb(230, 230, 230);
-            label54.Location = new Point(314, 22);
+            label54.Location = new Point(314, 34);
             label54.Margin = new Padding(4, 0, 4, 0);
             label54.Name = "label54";
             label54.Size = new Size(79, 15);
@@ -277,7 +277,7 @@
             Controls.Add(groupBox31);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "cfggameplayUIDataControl";
-            Size = new Size(637, 226);
+            Size = new Size(637, 250);
             groupBox31.ResumeLayout(false);
             groupBox31.PerformLayout();
             groupBox32.ResumeLayout(false);

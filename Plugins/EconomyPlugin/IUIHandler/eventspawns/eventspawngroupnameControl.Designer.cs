@@ -30,7 +30,7 @@
         {
             groupBox1 = new Day2eEditor.DarkGroupBox();
             label1 = new Label();
-            textBox1 = new TextBox();
+            textBox1 = new Day2eEditor.DarkTextBox();
             button1 = new Button();
             groupBox1.SuspendLayout();
             SuspendLayout();
@@ -44,7 +44,7 @@
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
             groupBox1.Padding = new Padding(4, 3, 4, 3);
-            groupBox1.Size = new Size(312, 108);
+            groupBox1.Size = new Size(312, 120);
             groupBox1.TabIndex = 8;
             groupBox1.TabStop = false;
             groupBox1.Text = "Group Spawn Name";
@@ -52,7 +52,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(9, 22);
+            label1.Location = new Point(9, 34);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
             label1.Size = new Size(39, 15);
@@ -63,7 +63,7 @@
             // 
             textBox1.BackColor = Color.FromArgb(56, 56, 56);
             textBox1.ForeColor = Color.FromArgb(230, 230, 230);
-            textBox1.Location = new Point(9, 43);
+            textBox1.Location = new Point(9, 55);
             textBox1.Margin = new Padding(4, 3, 4, 3);
             textBox1.BorderStyle = BorderStyle.FixedSingle;
             textBox1.Name = "textBox1";
@@ -74,7 +74,7 @@
             // 
             button1.FlatStyle = FlatStyle.Flat;
             button1.ForeColor = Color.FromArgb(230, 230, 230);
-            button1.Location = new Point(9, 72);
+            button1.Location = new Point(9, 84);
             button1.BackColor = Color.FromArgb(56, 56, 56);
             button1.FlatAppearance.BorderSize = 0;
             button1.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
@@ -93,7 +93,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "eventspawngroupnameControl";
-            Size = new Size(322, 121);
+            Size = new Size(322, 133);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ResumeLayout(false);
@@ -103,7 +103,7 @@
 
         private Day2eEditor.DarkGroupBox groupBox1;
         private Label label1;
-        private TextBox textBox1;
+        private Day2eEditor.DarkTextBox textBox1;
         private Button button1;
     }
 }

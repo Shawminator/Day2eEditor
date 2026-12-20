@@ -42,7 +42,7 @@
             groupBox95.Margin = new Padding(4, 3, 4, 3);
             groupBox95.Name = "groupBox95";
             groupBox95.Padding = new Padding(4, 3, 4, 3);
-            groupBox95.Size = new Size(330, 439);
+            groupBox95.Size = new Size(330, 451);
             groupBox95.TabIndex = 5;
             groupBox95.TabStop = false;
             groupBox95.Text = "Loadouts";
@@ -50,7 +50,7 @@
             // button2
             // 
             button2.FlatStyle = FlatStyle.Flat;
-            button2.Location = new Point(8, 401);
+            button2.Location = new Point(8, 413);
             button2.Margin = new Padding(4, 3, 4, 3);
             button2.BackColor = Color.FromArgb(76, 194, 255);
             button2.FlatAppearance.BorderSize = 0;
@@ -69,7 +69,7 @@
             SpawnLoadoutsLB.DrawMode = DrawMode.OwnerDrawFixed;
             SpawnLoadoutsLB.ForeColor = Color.FromArgb(230, 230, 230);
             SpawnLoadoutsLB.FormattingEnabled = true;
-            SpawnLoadoutsLB.Location = new Point(7, 22);
+            SpawnLoadoutsLB.Location = new Point(7, 34);
             SpawnLoadoutsLB.Margin = new Padding(4, 3, 4, 3);
             SpawnLoadoutsLB.BorderStyle = BorderStyle.None;
             SpawnLoadoutsLB.Name = "SpawnLoadoutsLB";
@@ -85,7 +85,7 @@
             Controls.Add(groupBox95);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionSpawnGearLoadoutsControl";
-            Size = new Size(330, 439);
+            Size = new Size(330, 451);
             groupBox95.ResumeLayout(false);
             ResumeLayout(false);
         }

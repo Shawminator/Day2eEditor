@@ -43,7 +43,7 @@
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
             groupBox1.Padding = new Padding(4, 3, 4, 3);
-            groupBox1.Size = new Size(435, 57);
+            groupBox1.Size = new Size(435, 69);
             groupBox1.TabIndex = 2;
             groupBox1.TabStop = false;
             groupBox1.Text = "General";
@@ -52,7 +52,7 @@
             //
             NumberOfExtraMagsForDefinedWeaponsL.AutoSize = true;
             NumberOfExtraMagsForDefinedWeaponsL.ForeColor = Color.FromArgb(230, 230, 230);
-            NumberOfExtraMagsForDefinedWeaponsL.Location = new Point(11, 25);
+            NumberOfExtraMagsForDefinedWeaponsL.Location = new Point(11, 37);
             NumberOfExtraMagsForDefinedWeaponsL.Margin = new Padding(4, 0, 4, 0);
             NumberOfExtraMagsForDefinedWeaponsL.Name = "NumberOfExtraMagsForDefinedWeaponsL";
             NumberOfExtraMagsForDefinedWeaponsL.Size = new Size(210, 15);
@@ -63,15 +63,15 @@
             //
             NumberOfExtraMagsForDefinedWeaponsNUD.BackColor = Color.FromArgb(56, 56, 56);
             NumberOfExtraMagsForDefinedWeaponsNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            NumberOfExtraMagsForDefinedWeaponsNUD.Location = new Point(190, 22);
+            NumberOfExtraMagsForDefinedWeaponsNUD.Location = new Point(190, 34);
             NumberOfExtraMagsForDefinedWeaponsNUD.Margin = new Padding(4, 3, 4, 3);
             NumberOfExtraMagsForDefinedWeaponsNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             NumberOfExtraMagsForDefinedWeaponsNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
             NumberOfExtraMagsForDefinedWeaponsNUD.BorderStyle = BorderStyle.None;
+            NumberOfExtraMagsForDefinedWeaponsNUD.TextAlign = HorizontalAlignment.Right;
             NumberOfExtraMagsForDefinedWeaponsNUD.Name = "NumberOfExtraMagsForDefinedWeaponsNUD";
             NumberOfExtraMagsForDefinedWeaponsNUD.Size = new Size(230, 23);
             NumberOfExtraMagsForDefinedWeaponsNUD.TabIndex = 1;
-            NumberOfExtraMagsForDefinedWeaponsNUD.TextAlign = HorizontalAlignment.Center;
             NumberOfExtraMagsForDefinedWeaponsNUD.ValueChanged += NumberOfExtraMagsForDefinedWeaponsNUD_ValueChanged;
             //
             // CapareLPGeneralControl
@@ -82,7 +82,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "CapareLPGeneralControl";
-            Size = new Size(435, 63);
+            Size = new Size(435, 75);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)NumberOfExtraMagsForDefinedWeaponsNUD).EndInit();

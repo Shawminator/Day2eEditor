@@ -78,7 +78,7 @@
             groupBox14.Margin = new Padding(4, 3, 4, 3);
             groupBox14.Name = "groupBox14";
             groupBox14.Padding = new Padding(4, 3, 4, 3);
-            groupBox14.Size = new Size(378, 302);
+            groupBox14.Size = new Size(378, 314);
             groupBox14.TabIndex = 2;
             groupBox14.TabStop = false;
             groupBox14.Text = "Settings";
@@ -86,7 +86,7 @@
             // label7
             // 
             label7.AutoSize = true;
-            label7.Location = new Point(14, 265);
+            label7.Location = new Point(14, 277);
             label7.Margin = new Padding(4, 0, 4, 0);
             label7.Name = "label7";
             label7.Size = new Size(155, 15);
@@ -96,7 +96,7 @@
             // label6
             // 
             label6.AutoSize = true;
-            label6.Location = new Point(14, 235);
+            label6.Location = new Point(14, 247);
             label6.Margin = new Padding(4, 0, 4, 0);
             label6.Name = "label6";
             label6.Size = new Size(182, 15);
@@ -106,7 +106,7 @@
             // label5
             // 
             label5.AutoSize = true;
-            label5.Location = new Point(14, 175);
+            label5.Location = new Point(14, 187);
             label5.Margin = new Padding(4, 0, 4, 0);
             label5.Name = "label5";
             label5.Size = new Size(137, 15);
@@ -116,7 +116,7 @@
             // label4
             // 
             label4.AutoSize = true;
-            label4.Location = new Point(14, 145);
+            label4.Location = new Point(14, 157);
             label4.Margin = new Padding(4, 0, 4, 0);
             label4.Name = "label4";
             label4.Size = new Size(197, 15);
@@ -126,7 +126,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(14, 115);
+            label2.Location = new Point(14, 127);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
             label2.Size = new Size(129, 15);
@@ -136,7 +136,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(14, 25);
+            label1.Location = new Point(14, 37);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
             label1.Size = new Size(49, 15);
@@ -147,7 +147,7 @@
             // 
             DisablePlayerCollisionCB.AutoSize = true;
             DisablePlayerCollisionCB.ForeColor = Color.FromArgb(230, 230, 230);
-            DisablePlayerCollisionCB.Location = new Point(232, 114);
+            DisablePlayerCollisionCB.Location = new Point(232, 126);
             DisablePlayerCollisionCB.Margin = new Padding(4, 3, 4, 3);
             DisablePlayerCollisionCB.Name = "DisablePlayerCollisionCB";
             DisablePlayerCollisionCB.Size = new Size(15, 14);
@@ -158,7 +158,7 @@
             // label11
             // 
             label11.AutoSize = true;
-            label11.Location = new Point(14, 205);
+            label11.Location = new Point(14, 217);
             label11.Margin = new Padding(4, 0, 4, 0);
             label11.Name = "label11";
             label11.Size = new Size(142, 15);
@@ -170,21 +170,21 @@
             VehicleLifetimeInSafeZoneNUD.BackColor = Color.FromArgb(56, 56, 56);
             VehicleLifetimeInSafeZoneNUD.DecimalPlaces = 1;
             VehicleLifetimeInSafeZoneNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            VehicleLifetimeInSafeZoneNUD.Location = new Point(232, 263);
+            VehicleLifetimeInSafeZoneNUD.Location = new Point(232, 275);
             VehicleLifetimeInSafeZoneNUD.Margin = new Padding(4, 3, 4, 3);
             VehicleLifetimeInSafeZoneNUD.Maximum = new decimal(new int[] { int.MaxValue, 0, 0, 0 });
             VehicleLifetimeInSafeZoneNUD.BorderStyle = BorderStyle.None;
+            VehicleLifetimeInSafeZoneNUD.TextAlign = HorizontalAlignment.Right;
             VehicleLifetimeInSafeZoneNUD.Name = "VehicleLifetimeInSafeZoneNUD";
             VehicleLifetimeInSafeZoneNUD.Size = new Size(122, 23);
             VehicleLifetimeInSafeZoneNUD.TabIndex = 9;
-            VehicleLifetimeInSafeZoneNUD.TextAlign = HorizontalAlignment.Center;
             VehicleLifetimeInSafeZoneNUD.ValueChanged += VehicleLifetimeInSafeZoneNUD_ValueChanged;
             // 
             // EnableForceSZCleanupVehiclesCB
             // 
             EnableForceSZCleanupVehiclesCB.AutoSize = true;
             EnableForceSZCleanupVehiclesCB.ForeColor = Color.FromArgb(230, 230, 230);
-            EnableForceSZCleanupVehiclesCB.Location = new Point(232, 234);
+            EnableForceSZCleanupVehiclesCB.Location = new Point(232, 246);
             EnableForceSZCleanupVehiclesCB.Margin = new Padding(4, 3, 4, 3);
             EnableForceSZCleanupVehiclesCB.Name = "EnableForceSZCleanupVehiclesCB";
             EnableForceSZCleanupVehiclesCB.Size = new Size(15, 14);
@@ -195,7 +195,7 @@
             // label13
             // 
             label13.AutoSize = true;
-            label13.Location = new Point(14, 85);
+            label13.Location = new Point(14, 97);
             label13.Margin = new Padding(4, 0, 4, 0);
             label13.Name = "label13";
             label13.Size = new Size(86, 15);
@@ -207,21 +207,21 @@
             ItemLifetimeInSafeZoneNUD.BackColor = Color.FromArgb(56, 56, 56);
             ItemLifetimeInSafeZoneNUD.DecimalPlaces = 1;
             ItemLifetimeInSafeZoneNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            ItemLifetimeInSafeZoneNUD.Location = new Point(232, 203);
+            ItemLifetimeInSafeZoneNUD.Location = new Point(232, 215);
             ItemLifetimeInSafeZoneNUD.Margin = new Padding(4, 3, 4, 3);
             ItemLifetimeInSafeZoneNUD.Maximum = new decimal(new int[] { int.MaxValue, 0, 0, 0 });
             ItemLifetimeInSafeZoneNUD.BorderStyle = BorderStyle.None;
+            ItemLifetimeInSafeZoneNUD.TextAlign = HorizontalAlignment.Right;
             ItemLifetimeInSafeZoneNUD.Name = "ItemLifetimeInSafeZoneNUD";
             ItemLifetimeInSafeZoneNUD.Size = new Size(122, 23);
             ItemLifetimeInSafeZoneNUD.TabIndex = 7;
-            ItemLifetimeInSafeZoneNUD.TextAlign = HorizontalAlignment.Center;
             ItemLifetimeInSafeZoneNUD.ValueChanged += ItemLifetimeInSafeZoneNUD_ValueChanged;
             // 
             // EnableForceSZCleanupCB
             // 
             EnableForceSZCleanupCB.AutoSize = true;
             EnableForceSZCleanupCB.ForeColor = Color.FromArgb(230, 230, 230);
-            EnableForceSZCleanupCB.Location = new Point(232, 174);
+            EnableForceSZCleanupCB.Location = new Point(232, 186);
             EnableForceSZCleanupCB.Margin = new Padding(4, 3, 4, 3);
             EnableForceSZCleanupCB.Name = "EnableForceSZCleanupCB";
             EnableForceSZCleanupCB.Size = new Size(15, 14);
@@ -233,20 +233,20 @@
             // 
             ActorsPerTickNUD.BackColor = Color.FromArgb(56, 56, 56);
             ActorsPerTickNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            ActorsPerTickNUD.Location = new Point(232, 83);
+            ActorsPerTickNUD.Location = new Point(232, 95);
             ActorsPerTickNUD.Margin = new Padding(4, 3, 4, 3);
             ActorsPerTickNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             ActorsPerTickNUD.BorderStyle = BorderStyle.None;
+            ActorsPerTickNUD.TextAlign = HorizontalAlignment.Right;
             ActorsPerTickNUD.Name = "ActorsPerTickNUD";
             ActorsPerTickNUD.Size = new Size(122, 23);
             ActorsPerTickNUD.TabIndex = 10;
-            ActorsPerTickNUD.TextAlign = HorizontalAlignment.Center;
             ActorsPerTickNUD.ValueChanged += ActorsPerTickNUD_ValueChanged;
             // 
             // label3
             // 
             label3.AutoSize = true;
-            label3.Location = new Point(14, 55);
+            label3.Location = new Point(14, 67);
             label3.Margin = new Padding(4, 0, 4, 0);
             label3.Name = "label3";
             label3.Size = new Size(189, 15);
@@ -257,21 +257,21 @@
             // 
             FrameRateCheckSafeZoneInMsNUD.BackColor = Color.FromArgb(56, 56, 56);
             FrameRateCheckSafeZoneInMsNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            FrameRateCheckSafeZoneInMsNUD.Location = new Point(232, 53);
+            FrameRateCheckSafeZoneInMsNUD.Location = new Point(232, 65);
             FrameRateCheckSafeZoneInMsNUD.Margin = new Padding(4, 3, 4, 3);
             FrameRateCheckSafeZoneInMsNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             FrameRateCheckSafeZoneInMsNUD.BorderStyle = BorderStyle.None;
+            FrameRateCheckSafeZoneInMsNUD.TextAlign = HorizontalAlignment.Right;
             FrameRateCheckSafeZoneInMsNUD.Name = "FrameRateCheckSafeZoneInMsNUD";
             FrameRateCheckSafeZoneInMsNUD.Size = new Size(122, 23);
             FrameRateCheckSafeZoneInMsNUD.TabIndex = 2;
-            FrameRateCheckSafeZoneInMsNUD.TextAlign = HorizontalAlignment.Center;
             FrameRateCheckSafeZoneInMsNUD.ValueChanged += FrameRateCheckSafeZoneInMsNUD_ValueChanged;
             // 
             // DisableVehicleDamageInSafeZoneCB
             // 
             DisableVehicleDamageInSafeZoneCB.AutoSize = true;
             DisableVehicleDamageInSafeZoneCB.ForeColor = Color.FromArgb(230, 230, 230);
-            DisableVehicleDamageInSafeZoneCB.Location = new Point(232, 144);
+            DisableVehicleDamageInSafeZoneCB.Location = new Point(232, 156);
             DisableVehicleDamageInSafeZoneCB.Margin = new Padding(4, 3, 4, 3);
             DisableVehicleDamageInSafeZoneCB.Name = "DisableVehicleDamageInSafeZoneCB";
             DisableVehicleDamageInSafeZoneCB.Size = new Size(15, 14);
@@ -283,7 +283,7 @@
             // 
             EnabledCB.AutoSize = true;
             EnabledCB.ForeColor = Color.FromArgb(230, 230, 230);
-            EnabledCB.Location = new Point(232, 30);
+            EnabledCB.Location = new Point(232, 42);
             EnabledCB.Margin = new Padding(4, 3, 4, 3);
             EnabledCB.Name = "EnabledCB";
             EnabledCB.Size = new Size(15, 14);
@@ -299,7 +299,7 @@
             Controls.Add(groupBox14);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionSafeZoneSettingsControl";
-            Size = new Size(378, 302);
+            Size = new Size(378, 314);
             groupBox14.ResumeLayout(false);
             groupBox14.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)VehicleLifetimeInSafeZoneNUD).EndInit();

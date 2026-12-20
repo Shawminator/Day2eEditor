@@ -30,7 +30,7 @@
         {
             itemTypeGB = new Day2eEditor.DarkGroupBox();
             darkButton70 = new Button();
-            SpawnGearItemTypeTB = new TextBox();
+            SpawnGearItemTypeTB = new Day2eEditor.DarkTextBox();
             itemTypeGB.SuspendLayout();
             SuspendLayout();
             // 
@@ -42,7 +42,7 @@
             itemTypeGB.Margin = new Padding(4, 3, 4, 3);
             itemTypeGB.Name = "itemTypeGB";
             itemTypeGB.Padding = new Padding(4, 3, 4, 3);
-            itemTypeGB.Size = new Size(324, 59);
+            itemTypeGB.Size = new Size(324, 71);
             itemTypeGB.TabIndex = 227;
             itemTypeGB.TabStop = false;
             itemTypeGB.Text = "item Type";
@@ -51,7 +51,7 @@
             // 
             darkButton70.FlatStyle = FlatStyle.Flat;
             darkButton70.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            darkButton70.Location = new Point(290, 21);
+            darkButton70.Location = new Point(290, 33);
             darkButton70.Margin = new Padding(4, 3, 4, 3);
             darkButton70.BackColor = Color.FromArgb(56, 56, 56);
             darkButton70.FlatAppearance.BorderSize = 0;
@@ -68,7 +68,7 @@
             // 
             SpawnGearItemTypeTB.BackColor = Color.FromArgb(56, 56, 56);
             SpawnGearItemTypeTB.ForeColor = Color.FromArgb(230, 230, 230);
-            SpawnGearItemTypeTB.Location = new Point(7, 22);
+            SpawnGearItemTypeTB.Location = new Point(7, 34);
             SpawnGearItemTypeTB.Margin = new Padding(4, 3, 4, 3);
             SpawnGearItemTypeTB.BorderStyle = BorderStyle.FixedSingle;
             SpawnGearItemTypeTB.Name = "SpawnGearItemTypeTB";
@@ -84,7 +84,7 @@
             Controls.Add(itemTypeGB);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "SpawnGearItemControl";
-            Size = new Size(332, 68);
+            Size = new Size(332, 80);
             itemTypeGB.ResumeLayout(false);
             itemTypeGB.PerformLayout();
             ResumeLayout(false);
@@ -94,6 +94,6 @@
 
         private Day2eEditor.DarkGroupBox itemTypeGB;
         private Button darkButton70;
-        private TextBox SpawnGearItemTypeTB;
+        private Day2eEditor.DarkTextBox SpawnGearItemTypeTB;
     }
 }

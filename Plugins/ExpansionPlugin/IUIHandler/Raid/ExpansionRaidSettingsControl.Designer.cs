@@ -42,7 +42,7 @@
             groupBox25.Margin = new Padding(4, 3, 4, 3);
             groupBox25.Name = "groupBox25";
             groupBox25.Padding = new Padding(4, 3, 4, 3);
-            groupBox25.Size = new Size(650, 57);
+            groupBox25.Size = new Size(650, 69);
             groupBox25.TabIndex = 11;
             groupBox25.TabStop = false;
             groupBox25.Text = "General";
@@ -50,7 +50,7 @@
             // BaseBuildingRaidModeComboBox
             // 
             BaseBuildingRaidModeComboBox.FormattingEnabled = true;
-            BaseBuildingRaidModeComboBox.Location = new Point(82, 22);
+            BaseBuildingRaidModeComboBox.Location = new Point(82, 34);
             BaseBuildingRaidModeComboBox.Margin = new Padding(4, 3, 4, 3);
             BaseBuildingRaidModeComboBox.BackColor = Color.FromArgb(56, 56, 56);
             BaseBuildingRaidModeComboBox.ForeColor = Color.FromArgb(230, 230, 230);
@@ -63,7 +63,7 @@
             // 
             darkLabel71.AutoSize = true;
             darkLabel71.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel71.Location = new Point(10, 27);
+            darkLabel71.Location = new Point(10, 39);
             darkLabel71.Margin = new Padding(4, 0, 4, 0);
             darkLabel71.Name = "darkLabel71";
             darkLabel71.Size = new Size(64, 15);
@@ -78,7 +78,7 @@
             Controls.Add(groupBox25);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionRaidSettingsControl";
-            Size = new Size(650, 57);
+            Size = new Size(650, 69);
             groupBox25.ResumeLayout(false);
             groupBox25.PerformLayout();
             ResumeLayout(false);

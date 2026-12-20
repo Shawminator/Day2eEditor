@@ -30,7 +30,7 @@
         {
             groupBox1 = new Day2eEditor.DarkGroupBox();
             m_SoundSetL = new Label();
-            m_SoundSetTB = new TextBox();
+            m_SoundSetTB = new Day2eEditor.DarkTextBox();
             m_TimeOfDayL = new Label();
             m_TimeOfDayComboBox = new Day2eEditor.DarkComboBox();
             groupBox1.SuspendLayout();
@@ -47,7 +47,7 @@
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
             groupBox1.Padding = new Padding(4, 3, 4, 3);
-            groupBox1.Size = new Size(435, 86);
+            groupBox1.Size = new Size(435, 98);
             groupBox1.TabIndex = 4;
             groupBox1.TabStop = false;
             groupBox1.Text = "Time Of Day Track";
@@ -56,7 +56,7 @@
             //
             m_SoundSetL.AutoSize = true;
             m_SoundSetL.ForeColor = Color.FromArgb(230, 230, 230);
-            m_SoundSetL.Location = new Point(11, 25);
+            m_SoundSetL.Location = new Point(11, 37);
             m_SoundSetL.Margin = new Padding(4, 0, 4, 0);
             m_SoundSetL.Name = "m_SoundSetL";
             m_SoundSetL.Size = new Size(63, 15);
@@ -67,7 +67,7 @@
             //
             m_SoundSetTB.BackColor = Color.FromArgb(56, 56, 56);
             m_SoundSetTB.ForeColor = Color.FromArgb(230, 230, 230);
-            m_SoundSetTB.Location = new Point(190, 22);
+            m_SoundSetTB.Location = new Point(190, 34);
             m_SoundSetTB.Margin = new Padding(4, 3, 4, 3);
             m_SoundSetTB.BorderStyle = BorderStyle.FixedSingle;
             m_SoundSetTB.Name = "m_SoundSetTB";
@@ -79,7 +79,7 @@
             //
             m_TimeOfDayL.AutoSize = true;
             m_TimeOfDayL.ForeColor = Color.FromArgb(230, 230, 230);
-            m_TimeOfDayL.Location = new Point(11, 54);
+            m_TimeOfDayL.Location = new Point(11, 66);
             m_TimeOfDayL.Margin = new Padding(4, 0, 4, 0);
             m_TimeOfDayL.Name = "m_TimeOfDayL";
             m_TimeOfDayL.Size = new Size(77, 15);
@@ -91,7 +91,7 @@
             m_TimeOfDayComboBox.BackColor = Color.FromArgb(56, 56, 56);
             m_TimeOfDayComboBox.ForeColor = Color.FromArgb(230, 230, 230);
             m_TimeOfDayComboBox.FormattingEnabled = true;
-            m_TimeOfDayComboBox.Location = new Point(190, 51);
+            m_TimeOfDayComboBox.Location = new Point(190, 63);
             m_TimeOfDayComboBox.Margin = new Padding(4, 3, 4, 3);
             m_TimeOfDayComboBox.Name = "m_TimeOfDayComboBox";
             m_TimeOfDayComboBox.Size = new Size(230, 23);
@@ -106,7 +106,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "CapareDynamicMusicTimeTrackControl";
-            Size = new Size(435, 92);
+            Size = new Size(435, 104);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
 
@@ -117,7 +117,7 @@
 
         private Day2eEditor.DarkGroupBox groupBox1;
         private Label m_SoundSetL;
-        private TextBox m_SoundSetTB;
+        private Day2eEditor.DarkTextBox m_SoundSetTB;
         private Label m_TimeOfDayL;
         private Day2eEditor.DarkComboBox m_TimeOfDayComboBox;
     }

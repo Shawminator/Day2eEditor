@@ -45,7 +45,7 @@
             ShowPlayerItemInHandsCB = new Day2eEditor.DarkCheckBox();
             darkLabel183 = new Label();
             label12 = new Label();
-            PlayerTagsIconTB = new TextBox();
+            PlayerTagsIconTB = new Day2eEditor.DarkTextBox();
             OnlyInSafeZonesCB = new Day2eEditor.DarkCheckBox();
             darkLabel91 = new Label();
             OnlyInTerritoriesCB = new Day2eEditor.DarkCheckBox();
@@ -85,7 +85,7 @@
             groupBox59.Margin = new Padding(4, 3, 4, 3);
             groupBox59.Name = "groupBox59";
             groupBox59.Padding = new Padding(4, 3, 4, 3);
-            groupBox59.Size = new Size(654, 323);
+            groupBox59.Size = new Size(654, 335);
             groupBox59.TabIndex = 10;
             groupBox59.TabStop = false;
             groupBox59.Text = "Name Tags";
@@ -94,7 +94,7 @@
             // 
             label7.AutoSize = true;
             label7.ForeColor = Color.FromArgb(230, 230, 230);
-            label7.Location = new Point(23, 292);
+            label7.Location = new Point(23, 304);
             label7.Margin = new Padding(4, 0, 4, 0);
             label7.Name = "label7";
             label7.Size = new Size(188, 15);
@@ -104,7 +104,7 @@
             // UseRarityColorForItemInHandsCB
             // 
             UseRarityColorForItemInHandsCB.AutoSize = true;
-            UseRarityColorForItemInHandsCB.Location = new Point(226, 293);
+            UseRarityColorForItemInHandsCB.Location = new Point(226, 305);
             UseRarityColorForItemInHandsCB.Margin = new Padding(4, 3, 4, 3);
             UseRarityColorForItemInHandsCB.Name = "UseRarityColorForItemInHandsCB";
             UseRarityColorForItemInHandsCB.Size = new Size(15, 14);
@@ -115,7 +115,7 @@
             // 
             label2.AutoSize = true;
             label2.ForeColor = Color.FromArgb(230, 230, 230);
-            label2.Location = new Point(23, 172);
+            label2.Location = new Point(23, 184);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
             label2.Size = new Size(105, 15);
@@ -126,7 +126,7 @@
             // 
             label6.AutoSize = true;
             label6.ForeColor = Color.FromArgb(230, 230, 230);
-            label6.Location = new Point(23, 268);
+            label6.Location = new Point(23, 280);
             label6.Margin = new Padding(4, 0, 4, 0);
             label6.Name = "label6";
             label6.Size = new Size(113, 15);
@@ -137,7 +137,7 @@
             // 
             label4.AutoSize = true;
             label4.ForeColor = Color.FromArgb(230, 230, 230);
-            label4.Location = new Point(23, 220);
+            label4.Location = new Point(23, 232);
             label4.Margin = new Padding(4, 0, 4, 0);
             label4.Name = "label4";
             label4.Size = new Size(148, 15);
@@ -148,7 +148,7 @@
             // 
             label5.AutoSize = true;
             label5.ForeColor = Color.FromArgb(230, 230, 230);
-            label5.Location = new Point(23, 244);
+            label5.Location = new Point(23, 256);
             label5.Margin = new Padding(4, 0, 4, 0);
             label5.Name = "label5";
             label5.Size = new Size(90, 15);
@@ -158,7 +158,7 @@
             // ShowPlayerFactionCB
             // 
             ShowPlayerFactionCB.AutoSize = true;
-            ShowPlayerFactionCB.Location = new Point(226, 269);
+            ShowPlayerFactionCB.Location = new Point(226, 281);
             ShowPlayerFactionCB.Margin = new Padding(4, 3, 4, 3);
             ShowPlayerFactionCB.Name = "ShowPlayerFactionCB";
             ShowPlayerFactionCB.Size = new Size(15, 14);
@@ -169,7 +169,7 @@
             // 
             label1.AutoSize = true;
             label1.ForeColor = Color.FromArgb(230, 230, 230);
-            label1.Location = new Point(23, 22);
+            label1.Location = new Point(23, 34);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
             label1.Size = new Size(104, 15);
@@ -180,7 +180,7 @@
             // 
             label3.AutoSize = true;
             label3.ForeColor = Color.FromArgb(230, 230, 230);
-            label3.Location = new Point(23, 196);
+            label3.Location = new Point(23, 208);
             label3.Margin = new Padding(4, 0, 4, 0);
             label3.Name = "label3";
             label3.Size = new Size(100, 15);
@@ -189,7 +189,7 @@
             // 
             // PlayerNameColorPB
             // 
-            PlayerNameColorPB.Location = new Point(226, 142);
+            PlayerNameColorPB.Location = new Point(226, 154);
             PlayerNameColorPB.Margin = new Padding(4, 3, 4, 3);
             PlayerNameColorPB.Name = "PlayerNameColorPB";
             PlayerNameColorPB.Size = new Size(141, 25);
@@ -200,7 +200,7 @@
             // ShowNPCTagsCB
             // 
             ShowNPCTagsCB.AutoSize = true;
-            ShowNPCTagsCB.Location = new Point(226, 245);
+            ShowNPCTagsCB.Location = new Point(226, 257);
             ShowNPCTagsCB.Margin = new Padding(4, 3, 4, 3);
             ShowNPCTagsCB.Name = "ShowNPCTagsCB";
             ShowNPCTagsCB.Size = new Size(15, 14);
@@ -211,7 +211,7 @@
             // 
             darkLabel184.AutoSize = true;
             darkLabel184.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel184.Location = new Point(23, 111);
+            darkLabel184.Location = new Point(23, 123);
             darkLabel184.Margin = new Padding(4, 0, 4, 0);
             darkLabel184.Name = "darkLabel184";
             darkLabel184.Size = new Size(98, 15);
@@ -220,7 +220,7 @@
             // 
             // PlayerTagsColorPB
             // 
-            PlayerTagsColorPB.Location = new Point(226, 111);
+            PlayerTagsColorPB.Location = new Point(226, 123);
             PlayerTagsColorPB.Margin = new Padding(4, 3, 4, 3);
             PlayerTagsColorPB.Name = "PlayerTagsColorPB";
             PlayerTagsColorPB.Size = new Size(141, 25);
@@ -231,7 +231,7 @@
             // ShowPlayerItemInHandsCB
             // 
             ShowPlayerItemInHandsCB.AutoSize = true;
-            ShowPlayerItemInHandsCB.Location = new Point(226, 221);
+            ShowPlayerItemInHandsCB.Location = new Point(226, 233);
             ShowPlayerItemInHandsCB.Margin = new Padding(4, 3, 4, 3);
             ShowPlayerItemInHandsCB.Name = "ShowPlayerItemInHandsCB";
             ShowPlayerItemInHandsCB.Size = new Size(15, 14);
@@ -242,7 +242,7 @@
             // 
             darkLabel183.AutoSize = true;
             darkLabel183.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel183.Location = new Point(23, 140);
+            darkLabel183.Location = new Point(23, 152);
             darkLabel183.Margin = new Padding(4, 0, 4, 0);
             darkLabel183.Name = "darkLabel183";
             darkLabel183.Size = new Size(113, 15);
@@ -252,7 +252,7 @@
             // label12
             // 
             label12.AutoSize = true;
-            label12.Location = new Point(23, 79);
+            label12.Location = new Point(23, 91);
             label12.Margin = new Padding(4, 0, 4, 0);
             label12.Name = "label12";
             label12.Size = new Size(92, 15);
@@ -263,7 +263,7 @@
             // 
             PlayerTagsIconTB.BackColor = Color.FromArgb(56, 56, 56);
             PlayerTagsIconTB.ForeColor = Color.FromArgb(230, 230, 230);
-            PlayerTagsIconTB.Location = new Point(226, 82);
+            PlayerTagsIconTB.Location = new Point(226, 94);
             PlayerTagsIconTB.Margin = new Padding(4, 3, 4, 3);
             PlayerTagsIconTB.BorderStyle = BorderStyle.FixedSingle;
             PlayerTagsIconTB.Name = "PlayerTagsIconTB";
@@ -274,7 +274,7 @@
             // OnlyInSafeZonesCB
             // 
             OnlyInSafeZonesCB.AutoSize = true;
-            OnlyInSafeZonesCB.Location = new Point(226, 173);
+            OnlyInSafeZonesCB.Location = new Point(226, 185);
             OnlyInSafeZonesCB.Margin = new Padding(4, 3, 4, 3);
             OnlyInSafeZonesCB.Name = "OnlyInSafeZonesCB";
             OnlyInSafeZonesCB.Size = new Size(15, 14);
@@ -285,7 +285,7 @@
             // 
             darkLabel91.AutoSize = true;
             darkLabel91.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel91.Location = new Point(23, 49);
+            darkLabel91.Location = new Point(23, 61);
             darkLabel91.Margin = new Padding(4, 0, 4, 0);
             darkLabel91.Name = "darkLabel91";
             darkLabel91.Size = new Size(125, 15);
@@ -295,7 +295,7 @@
             // OnlyInTerritoriesCB
             // 
             OnlyInTerritoriesCB.AutoSize = true;
-            OnlyInTerritoriesCB.Location = new Point(226, 197);
+            OnlyInTerritoriesCB.Location = new Point(226, 209);
             OnlyInTerritoriesCB.Margin = new Padding(4, 3, 4, 3);
             OnlyInTerritoriesCB.Name = "OnlyInTerritoriesCB";
             OnlyInTerritoriesCB.Size = new Size(15, 14);
@@ -307,20 +307,20 @@
             PlayerTagViewRangeNUD.BackColor = Color.FromArgb(56, 56, 56);
             PlayerTagViewRangeNUD.DecimalPlaces = 1;
             PlayerTagViewRangeNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            PlayerTagViewRangeNUD.Location = new Point(226, 55);
+            PlayerTagViewRangeNUD.Location = new Point(226, 67);
             PlayerTagViewRangeNUD.Margin = new Padding(4, 3, 4, 3);
             PlayerTagViewRangeNUD.Maximum = new decimal(new int[] { 40000, 0, 0, 0 });
             PlayerTagViewRangeNUD.BorderStyle = BorderStyle.None;
+            PlayerTagViewRangeNUD.TextAlign = HorizontalAlignment.Right;
             PlayerTagViewRangeNUD.Name = "PlayerTagViewRangeNUD";
             PlayerTagViewRangeNUD.Size = new Size(130, 23);
             PlayerTagViewRangeNUD.TabIndex = 3;
-            PlayerTagViewRangeNUD.TextAlign = HorizontalAlignment.Center;
             PlayerTagViewRangeNUD.ValueChanged += PlayerTagViewRangeNUD_ValueChanged;
             // 
             // EnablePlayerTagsCB
             // 
             EnablePlayerTagsCB.AutoSize = true;
-            EnablePlayerTagsCB.Location = new Point(226, 28);
+            EnablePlayerTagsCB.Location = new Point(226, 40);
             EnablePlayerTagsCB.Margin = new Padding(4, 3, 4, 3);
             EnablePlayerTagsCB.Name = "EnablePlayerTagsCB";
             EnablePlayerTagsCB.Size = new Size(15, 14);
@@ -335,7 +335,7 @@
             Controls.Add(groupBox59);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionNameTagSettingsControl";
-            Size = new Size(654, 323);
+            Size = new Size(654, 335);
             groupBox59.ResumeLayout(false);
             groupBox59.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)PlayerNameColorPB).EndInit();
@@ -352,7 +352,7 @@
         private PictureBox PlayerTagsColorPB;
         private Label darkLabel183;
         private Label label12;
-        private TextBox PlayerTagsIconTB;
+        private Day2eEditor.DarkTextBox PlayerTagsIconTB;
         private Day2eEditor.DarkCheckBox OnlyInTerritoriesCB;
         private Day2eEditor.DarkCheckBox OnlyInSafeZonesCB;
         private Label darkLabel91;

@@ -34,7 +34,7 @@
             darkButton3 = new Button();
             darkButton4 = new Button();
             darkButton5 = new Button();
-            darkTextBox1 = new TextBox();
+            darkTextBox1 = new Day2eEditor.DarkTextBox();
             darkButton6 = new Button();
             darkButton7 = new Button();
             treeViewMS1 = new MultiSelectTreeView();
@@ -371,7 +371,7 @@
         private System.Windows.Forms.Button darkButton3;
         private System.Windows.Forms.Button darkButton4;
         private System.Windows.Forms.Button darkButton5;
-        private System.Windows.Forms.TextBox darkTextBox1;
+        private Day2eEditor.DarkTextBox darkTextBox1;
         private System.Windows.Forms.Button darkButton6;
         private System.Windows.Forms.Button darkButton7;
         private MultiSelectTreeView treeViewMS1;

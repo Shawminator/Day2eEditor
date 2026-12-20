@@ -29,7 +29,7 @@
         private void InitializeComponent()
         {
             SpawnGearNameGB = new Day2eEditor.DarkGroupBox();
-            SpawnGearNameTB = new TextBox();
+            SpawnGearNameTB = new Day2eEditor.DarkTextBox();
             SpawnGearNameGB.SuspendLayout();
             SuspendLayout();
             // 
@@ -40,7 +40,7 @@
             SpawnGearNameGB.Margin = new Padding(4, 3, 4, 3);
             SpawnGearNameGB.Name = "SpawnGearNameGB";
             SpawnGearNameGB.Padding = new Padding(4, 3, 4, 3);
-            SpawnGearNameGB.Size = new Size(324, 60);
+            SpawnGearNameGB.Size = new Size(324, 72);
             SpawnGearNameGB.TabIndex = 229;
             SpawnGearNameGB.TabStop = false;
             SpawnGearNameGB.Text = "Name";
@@ -50,7 +50,7 @@
             SpawnGearNameTB.BackColor = Color.FromArgb(56, 56, 56);
             SpawnGearNameTB.BorderStyle = BorderStyle.FixedSingle;
             SpawnGearNameTB.ForeColor = Color.FromArgb(230, 230, 230);
-            SpawnGearNameTB.Location = new Point(7, 22);
+            SpawnGearNameTB.Location = new Point(7, 34);
             SpawnGearNameTB.Margin = new Padding(4, 3, 4, 3);
             SpawnGearNameTB.Name = "SpawnGearNameTB";
             SpawnGearNameTB.Size = new Size(310, 23);
@@ -65,7 +65,7 @@
             Controls.Add(SpawnGearNameGB);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "SpawnGearNameControl";
-            Size = new Size(335, 66);
+            Size = new Size(335, 78);
             SpawnGearNameGB.ResumeLayout(false);
             SpawnGearNameGB.PerformLayout();
             ResumeLayout(false);
@@ -74,6 +74,6 @@
         #endregion
 
         private Day2eEditor.DarkGroupBox SpawnGearNameGB;
-        private TextBox SpawnGearNameTB;
+        private Day2eEditor.DarkTextBox SpawnGearNameTB;
     }
 }

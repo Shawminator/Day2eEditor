@@ -30,13 +30,13 @@
         {
             groupBox1 = new Day2eEditor.DarkGroupBox();
             Recipe_NameL = new Label();
-            Recipe_NameTB = new TextBox();
+            Recipe_NameTB = new Day2eEditor.DarkTextBox();
             ResultNameL = new Label();
-            ResultNameTB = new TextBox();
+            ResultNameTB = new Day2eEditor.DarkTextBox();
             ResultDescriptionL = new Label();
-            ResultDescriptionTB = new TextBox();
+            ResultDescriptionTB = new Day2eEditor.DarkTextBox();
             PreviewNameL = new Label();
-            PreviewNameTB = new TextBox();
+            PreviewNameTB = new Day2eEditor.DarkTextBox();
             IsQuantityL = new Label();
             IsQuantityCB = new Day2eEditor.DarkCheckBox();
             ResultCountL = new Label();
@@ -90,7 +90,7 @@
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
             groupBox1.Padding = new Padding(4, 3, 4, 3);
-            groupBox1.Size = new Size(435, 376);
+            groupBox1.Size = new Size(435, 388);
             groupBox1.TabIndex = 24;
             groupBox1.TabStop = false;
             groupBox1.Text = "Recipe";
@@ -99,7 +99,7 @@
             //
             Recipe_NameL.AutoSize = true;
             Recipe_NameL.ForeColor = Color.FromArgb(230, 230, 230);
-            Recipe_NameL.Location = new Point(11, 25);
+            Recipe_NameL.Location = new Point(11, 37);
             Recipe_NameL.Margin = new Padding(4, 0, 4, 0);
             Recipe_NameL.Name = "Recipe_NameL";
             Recipe_NameL.Size = new Size(77, 15);
@@ -110,7 +110,7 @@
             //
             Recipe_NameTB.BackColor = Color.FromArgb(56, 56, 56);
             Recipe_NameTB.ForeColor = Color.FromArgb(230, 230, 230);
-            Recipe_NameTB.Location = new Point(190, 22);
+            Recipe_NameTB.Location = new Point(190, 34);
             Recipe_NameTB.Margin = new Padding(4, 3, 4, 3);
             Recipe_NameTB.BorderStyle = BorderStyle.FixedSingle;
             Recipe_NameTB.Name = "Recipe_NameTB";
@@ -122,7 +122,7 @@
             //
             ResultNameL.AutoSize = true;
             ResultNameL.ForeColor = Color.FromArgb(230, 230, 230);
-            ResultNameL.Location = new Point(11, 54);
+            ResultNameL.Location = new Point(11, 66);
             ResultNameL.Margin = new Padding(4, 0, 4, 0);
             ResultNameL.Name = "ResultNameL";
             ResultNameL.Size = new Size(77, 15);
@@ -133,7 +133,7 @@
             //
             ResultNameTB.BackColor = Color.FromArgb(56, 56, 56);
             ResultNameTB.ForeColor = Color.FromArgb(230, 230, 230);
-            ResultNameTB.Location = new Point(190, 51);
+            ResultNameTB.Location = new Point(190, 63);
             ResultNameTB.Margin = new Padding(4, 3, 4, 3);
             ResultNameTB.BorderStyle = BorderStyle.FixedSingle;
             ResultNameTB.Name = "ResultNameTB";
@@ -145,7 +145,7 @@
             //
             ResultDescriptionL.AutoSize = true;
             ResultDescriptionL.ForeColor = Color.FromArgb(230, 230, 230);
-            ResultDescriptionL.Location = new Point(11, 83);
+            ResultDescriptionL.Location = new Point(11, 95);
             ResultDescriptionL.Margin = new Padding(4, 0, 4, 0);
             ResultDescriptionL.Name = "ResultDescriptionL";
             ResultDescriptionL.Size = new Size(126, 15);
@@ -156,7 +156,7 @@
             //
             ResultDescriptionTB.BackColor = Color.FromArgb(56, 56, 56);
             ResultDescriptionTB.ForeColor = Color.FromArgb(230, 230, 230);
-            ResultDescriptionTB.Location = new Point(190, 80);
+            ResultDescriptionTB.Location = new Point(190, 92);
             ResultDescriptionTB.Margin = new Padding(4, 3, 4, 3);
             ResultDescriptionTB.BorderStyle = BorderStyle.FixedSingle;
             ResultDescriptionTB.Name = "ResultDescriptionTB";
@@ -168,7 +168,7 @@
             //
             PreviewNameL.AutoSize = true;
             PreviewNameL.ForeColor = Color.FromArgb(230, 230, 230);
-            PreviewNameL.Location = new Point(11, 112);
+            PreviewNameL.Location = new Point(11, 124);
             PreviewNameL.Margin = new Padding(4, 0, 4, 0);
             PreviewNameL.Name = "PreviewNameL";
             PreviewNameL.Size = new Size(84, 15);
@@ -179,7 +179,7 @@
             //
             PreviewNameTB.BackColor = Color.FromArgb(56, 56, 56);
             PreviewNameTB.ForeColor = Color.FromArgb(230, 230, 230);
-            PreviewNameTB.Location = new Point(190, 109);
+            PreviewNameTB.Location = new Point(190, 121);
             PreviewNameTB.Margin = new Padding(4, 3, 4, 3);
             PreviewNameTB.BorderStyle = BorderStyle.FixedSingle;
             PreviewNameTB.Name = "PreviewNameTB";
@@ -191,7 +191,7 @@
             //
             IsQuantityL.AutoSize = true;
             IsQuantityL.ForeColor = Color.FromArgb(230, 230, 230);
-            IsQuantityL.Location = new Point(11, 141);
+            IsQuantityL.Location = new Point(11, 153);
             IsQuantityL.Margin = new Padding(4, 0, 4, 0);
             IsQuantityL.Name = "IsQuantityL";
             IsQuantityL.Size = new Size(77, 15);
@@ -201,7 +201,7 @@
             // IsQuantityCB
             //
             IsQuantityCB.AutoSize = true;
-            IsQuantityCB.Location = new Point(190, 141);
+            IsQuantityCB.Location = new Point(190, 153);
             IsQuantityCB.Margin = new Padding(4, 3, 4, 3);
             IsQuantityCB.Name = "IsQuantityCB";
             IsQuantityCB.Size = new Size(15, 14);
@@ -212,7 +212,7 @@
             //
             ResultCountL.AutoSize = true;
             ResultCountL.ForeColor = Color.FromArgb(230, 230, 230);
-            ResultCountL.Location = new Point(11, 170);
+            ResultCountL.Location = new Point(11, 182);
             ResultCountL.Margin = new Padding(4, 0, 4, 0);
             ResultCountL.Name = "ResultCountL";
             ResultCountL.Size = new Size(84, 15);
@@ -223,22 +223,22 @@
             //
             ResultCountNUD.BackColor = Color.FromArgb(56, 56, 56);
             ResultCountNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            ResultCountNUD.Location = new Point(190, 167);
+            ResultCountNUD.Location = new Point(190, 179);
             ResultCountNUD.Margin = new Padding(4, 3, 4, 3);
             ResultCountNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             ResultCountNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
             ResultCountNUD.BorderStyle = BorderStyle.None;
+            ResultCountNUD.TextAlign = HorizontalAlignment.Right;
             ResultCountNUD.Name = "ResultCountNUD";
             ResultCountNUD.Size = new Size(230, 23);
             ResultCountNUD.TabIndex = 11;
-            ResultCountNUD.TextAlign = HorizontalAlignment.Center;
             ResultCountNUD.ValueChanged += ResultCountNUD_ValueChanged;
             //
             // CraftTypeL
             //
             CraftTypeL.AutoSize = true;
             CraftTypeL.ForeColor = Color.FromArgb(230, 230, 230);
-            CraftTypeL.Location = new Point(11, 199);
+            CraftTypeL.Location = new Point(11, 211);
             CraftTypeL.Margin = new Padding(4, 0, 4, 0);
             CraftTypeL.Name = "CraftTypeL";
             CraftTypeL.Size = new Size(70, 15);
@@ -251,7 +251,7 @@
             CraftTypeComboBox.DropDownStyle = ComboBoxStyle.DropDown;
             CraftTypeComboBox.ForeColor = Color.FromArgb(230, 230, 230);
             CraftTypeComboBox.FormattingEnabled = true;
-            CraftTypeComboBox.Location = new Point(190, 196);
+            CraftTypeComboBox.Location = new Point(190, 208);
             CraftTypeComboBox.Margin = new Padding(4, 3, 4, 3);
             CraftTypeComboBox.Name = "CraftTypeComboBox";
             CraftTypeComboBox.Size = new Size(230, 23);
@@ -262,7 +262,7 @@
             //
             RecipeCategoryL.AutoSize = true;
             RecipeCategoryL.ForeColor = Color.FromArgb(230, 230, 230);
-            RecipeCategoryL.Location = new Point(11, 228);
+            RecipeCategoryL.Location = new Point(11, 240);
             RecipeCategoryL.Margin = new Padding(4, 0, 4, 0);
             RecipeCategoryL.Name = "RecipeCategoryL";
             RecipeCategoryL.Size = new Size(168, 15);
@@ -275,7 +275,7 @@
             RecipeCategoryComboBox.DropDownStyle = ComboBoxStyle.DropDown;
             RecipeCategoryComboBox.ForeColor = Color.FromArgb(230, 230, 230);
             RecipeCategoryComboBox.FormattingEnabled = true;
-            RecipeCategoryComboBox.Location = new Point(190, 225);
+            RecipeCategoryComboBox.Location = new Point(190, 237);
             RecipeCategoryComboBox.Margin = new Padding(4, 3, 4, 3);
             RecipeCategoryComboBox.Name = "RecipeCategoryComboBox";
             RecipeCategoryComboBox.Size = new Size(230, 23);
@@ -286,7 +286,7 @@
             //
             CraftTimeSecondsL.AutoSize = true;
             CraftTimeSecondsL.ForeColor = Color.FromArgb(230, 230, 230);
-            CraftTimeSecondsL.Location = new Point(11, 257);
+            CraftTimeSecondsL.Location = new Point(11, 269);
             CraftTimeSecondsL.Margin = new Padding(4, 0, 4, 0);
             CraftTimeSecondsL.Name = "CraftTimeSecondsL";
             CraftTimeSecondsL.Size = new Size(140, 15);
@@ -297,22 +297,22 @@
             //
             CraftTimeSecondsNUD.BackColor = Color.FromArgb(56, 56, 56);
             CraftTimeSecondsNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            CraftTimeSecondsNUD.Location = new Point(190, 254);
+            CraftTimeSecondsNUD.Location = new Point(190, 266);
             CraftTimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             CraftTimeSecondsNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             CraftTimeSecondsNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
             CraftTimeSecondsNUD.BorderStyle = BorderStyle.None;
+            CraftTimeSecondsNUD.TextAlign = HorizontalAlignment.Right;
             CraftTimeSecondsNUD.Name = "CraftTimeSecondsNUD";
             CraftTimeSecondsNUD.Size = new Size(230, 23);
             CraftTimeSecondsNUD.TabIndex = 17;
-            CraftTimeSecondsNUD.TextAlign = HorizontalAlignment.Center;
             CraftTimeSecondsNUD.ValueChanged += CraftTimeSecondsNUD_ValueChanged;
             //
             // PowerConsumptionL
             //
             PowerConsumptionL.AutoSize = true;
             PowerConsumptionL.ForeColor = Color.FromArgb(230, 230, 230);
-            PowerConsumptionL.Location = new Point(11, 286);
+            PowerConsumptionL.Location = new Point(11, 298);
             PowerConsumptionL.Margin = new Padding(4, 0, 4, 0);
             PowerConsumptionL.Name = "PowerConsumptionL";
             PowerConsumptionL.Size = new Size(119, 15);
@@ -324,22 +324,22 @@
             PowerConsumptionNUD.BackColor = Color.FromArgb(56, 56, 56);
             PowerConsumptionNUD.DecimalPlaces = 2;
             PowerConsumptionNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            PowerConsumptionNUD.Location = new Point(190, 283);
+            PowerConsumptionNUD.Location = new Point(190, 295);
             PowerConsumptionNUD.Margin = new Padding(4, 3, 4, 3);
             PowerConsumptionNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             PowerConsumptionNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
             PowerConsumptionNUD.BorderStyle = BorderStyle.None;
+            PowerConsumptionNUD.TextAlign = HorizontalAlignment.Right;
             PowerConsumptionNUD.Name = "PowerConsumptionNUD";
             PowerConsumptionNUD.Size = new Size(230, 23);
             PowerConsumptionNUD.TabIndex = 19;
-            PowerConsumptionNUD.TextAlign = HorizontalAlignment.Center;
             PowerConsumptionNUD.ValueChanged += PowerConsumptionNUD_ValueChanged;
             //
             // GasConsumptionL
             //
             GasConsumptionL.AutoSize = true;
             GasConsumptionL.ForeColor = Color.FromArgb(230, 230, 230);
-            GasConsumptionL.Location = new Point(11, 315);
+            GasConsumptionL.Location = new Point(11, 327);
             GasConsumptionL.Margin = new Padding(4, 0, 4, 0);
             GasConsumptionL.Name = "GasConsumptionL";
             GasConsumptionL.Size = new Size(105, 15);
@@ -351,22 +351,22 @@
             GasConsumptionNUD.BackColor = Color.FromArgb(56, 56, 56);
             GasConsumptionNUD.DecimalPlaces = 2;
             GasConsumptionNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            GasConsumptionNUD.Location = new Point(190, 312);
+            GasConsumptionNUD.Location = new Point(190, 324);
             GasConsumptionNUD.Margin = new Padding(4, 3, 4, 3);
             GasConsumptionNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             GasConsumptionNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
             GasConsumptionNUD.BorderStyle = BorderStyle.None;
+            GasConsumptionNUD.TextAlign = HorizontalAlignment.Right;
             GasConsumptionNUD.Name = "GasConsumptionNUD";
             GasConsumptionNUD.Size = new Size(230, 23);
             GasConsumptionNUD.TabIndex = 21;
-            GasConsumptionNUD.TextAlign = HorizontalAlignment.Center;
             GasConsumptionNUD.ValueChanged += GasConsumptionNUD_ValueChanged;
             //
             // IsAmmoL
             //
             IsAmmoL.AutoSize = true;
             IsAmmoL.ForeColor = Color.FromArgb(230, 230, 230);
-            IsAmmoL.Location = new Point(11, 344);
+            IsAmmoL.Location = new Point(11, 356);
             IsAmmoL.Margin = new Padding(4, 0, 4, 0);
             IsAmmoL.Name = "IsAmmoL";
             IsAmmoL.Size = new Size(49, 15);
@@ -376,7 +376,7 @@
             // IsAmmoCB
             //
             IsAmmoCB.AutoSize = true;
-            IsAmmoCB.Location = new Point(190, 344);
+            IsAmmoCB.Location = new Point(190, 356);
             IsAmmoCB.Margin = new Padding(4, 3, 4, 3);
             IsAmmoCB.Name = "IsAmmoCB";
             IsAmmoCB.Size = new Size(15, 14);
@@ -391,7 +391,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "CapareWorkBenchRecipeControl";
-            Size = new Size(435, 382);
+            Size = new Size(435, 394);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)ResultCountNUD).EndInit();
@@ -405,13 +405,13 @@
 
         private Day2eEditor.DarkGroupBox groupBox1;
         private Label Recipe_NameL;
-        private TextBox Recipe_NameTB;
+        private Day2eEditor.DarkTextBox Recipe_NameTB;
         private Label ResultNameL;
-        private TextBox ResultNameTB;
+        private Day2eEditor.DarkTextBox ResultNameTB;
         private Label ResultDescriptionL;
-        private TextBox ResultDescriptionTB;
+        private Day2eEditor.DarkTextBox ResultDescriptionTB;
         private Label PreviewNameL;
-        private TextBox PreviewNameTB;
+        private Day2eEditor.DarkTextBox PreviewNameTB;
         private Label IsQuantityL;
         private Day2eEditor.DarkCheckBox IsQuantityCB;
         private Label ResultCountL;

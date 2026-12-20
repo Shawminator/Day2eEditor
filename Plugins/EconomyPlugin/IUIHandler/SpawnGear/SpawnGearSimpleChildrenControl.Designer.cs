@@ -44,7 +44,7 @@
             simpleChildrenTypesGB.Margin = new Padding(4, 3, 4, 3);
             simpleChildrenTypesGB.Name = "simpleChildrenTypesGB";
             simpleChildrenTypesGB.Padding = new Padding(4, 3, 4, 3);
-            simpleChildrenTypesGB.Size = new Size(324, 410);
+            simpleChildrenTypesGB.Size = new Size(324, 422);
             simpleChildrenTypesGB.TabIndex = 234;
             simpleChildrenTypesGB.TabStop = false;
             simpleChildrenTypesGB.Text = "Simple Children Types";
@@ -52,7 +52,7 @@
             // darkButton73
             // 
             darkButton73.FlatStyle = FlatStyle.Flat;
-            darkButton73.Location = new Point(7, 376);
+            darkButton73.Location = new Point(7, 388);
             darkButton73.Margin = new Padding(4, 3, 4, 3);
             darkButton73.BackColor = Color.FromArgb(76, 194, 255);
             darkButton73.FlatAppearance.BorderSize = 0;
@@ -68,7 +68,7 @@
             // darkButton74
             // 
             darkButton74.FlatStyle = FlatStyle.Flat;
-            darkButton74.Location = new Point(196, 376);
+            darkButton74.Location = new Point(196, 388);
             darkButton74.Margin = new Padding(4, 3, 4, 3);
             darkButton74.BackColor = Color.FromArgb(56, 56, 56);
             darkButton74.FlatAppearance.BorderSize = 0;
@@ -87,7 +87,7 @@
             simpleChildrenTypesLB.DrawMode = DrawMode.OwnerDrawFixed;
             simpleChildrenTypesLB.ForeColor = Color.FromArgb(230, 230, 230);
             simpleChildrenTypesLB.FormattingEnabled = true;
-            simpleChildrenTypesLB.Location = new Point(7, 17);
+            simpleChildrenTypesLB.Location = new Point(7, 29);
             simpleChildrenTypesLB.Margin = new Padding(4, 3, 4, 3);
             simpleChildrenTypesLB.BorderStyle = BorderStyle.None;
             simpleChildrenTypesLB.Name = "simpleChildrenTypesLB";
@@ -103,7 +103,7 @@
             Controls.Add(simpleChildrenTypesGB);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "SpawnGearSimpleChildrenControl";
-            Size = new Size(335, 422);
+            Size = new Size(335, 434);
             simpleChildrenTypesGB.ResumeLayout(false);
             ResumeLayout(false);
         }

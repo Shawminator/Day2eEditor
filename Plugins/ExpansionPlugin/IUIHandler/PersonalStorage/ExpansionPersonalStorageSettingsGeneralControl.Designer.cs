@@ -49,7 +49,7 @@
             groupBox1.Controls.Add(EnabledCB);
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(383, 127);
+            groupBox1.Size = new Size(383, 139);
             groupBox1.TabIndex = 0;
             groupBox1.TabStop = false;
             groupBox1.Text = "Genral";
@@ -58,7 +58,7 @@
             // 
             label1.AutoSize = true;
             label1.ForeColor = Color.FromArgb(230, 230, 230);
-            label1.Location = new Point(14, 25);
+            label1.Location = new Point(14, 37);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
             label1.Size = new Size(49, 15);
@@ -69,7 +69,7 @@
             // 
             EnabledCB.AutoSize = true;
             EnabledCB.ForeColor = Color.FromArgb(230, 230, 230);
-            EnabledCB.Location = new Point(198, 26);
+            EnabledCB.Location = new Point(198, 38);
             EnabledCB.Margin = new Padding(4, 3, 4, 3);
             EnabledCB.Name = "EnabledCB";
             EnabledCB.Size = new Size(15, 14);
@@ -81,7 +81,7 @@
             // 
             label2.AutoSize = true;
             label2.ForeColor = Color.FromArgb(230, 230, 230);
-            label2.Location = new Point(14, 55);
+            label2.Location = new Point(14, 67);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
             label2.Size = new Size(145, 15);
@@ -92,7 +92,7 @@
             // 
             label3.AutoSize = true;
             label3.ForeColor = Color.FromArgb(230, 230, 230);
-            label3.Location = new Point(14, 85);
+            label3.Location = new Point(14, 97);
             label3.Margin = new Padding(4, 0, 4, 0);
             label3.Name = "label3";
             label3.Size = new Size(124, 15);
@@ -103,7 +103,7 @@
             // 
             UsePersonalStorageCaseCB.AutoSize = true;
             UsePersonalStorageCaseCB.ForeColor = Color.FromArgb(230, 230, 230);
-            UsePersonalStorageCaseCB.Location = new Point(198, 56);
+            UsePersonalStorageCaseCB.Location = new Point(198, 68);
             UsePersonalStorageCaseCB.Margin = new Padding(4, 3, 4, 3);
             UsePersonalStorageCaseCB.Name = "UsePersonalStorageCaseCB";
             UsePersonalStorageCaseCB.Size = new Size(15, 14);
@@ -115,14 +115,14 @@
             // 
             MaxItemsPerStorageNUD.BackColor = Color.FromArgb(56, 56, 56);
             MaxItemsPerStorageNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            MaxItemsPerStorageNUD.Location = new Point(198, 83);
+            MaxItemsPerStorageNUD.Location = new Point(198, 95);
             MaxItemsPerStorageNUD.Margin = new Padding(4, 3, 4, 3);
             MaxItemsPerStorageNUD.Maximum = new decimal(new int[] { 1000, 0, 0, 0 });
             MaxItemsPerStorageNUD.BorderStyle = BorderStyle.None;
+            MaxItemsPerStorageNUD.TextAlign = HorizontalAlignment.Right;
             MaxItemsPerStorageNUD.Name = "MaxItemsPerStorageNUD";
             MaxItemsPerStorageNUD.Size = new Size(151, 23);
             MaxItemsPerStorageNUD.TabIndex = 53;
-            MaxItemsPerStorageNUD.TextAlign = HorizontalAlignment.Center;
             MaxItemsPerStorageNUD.ValueChanged += MaxItemsPerStorageNUD_ValueChanged;
             // 
             // ExpansionPersonalStorageSettingsGeneralControl
@@ -133,7 +133,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionPersonalStorageSettingsGeneralControl";
-            Size = new Size(383, 127);
+            Size = new Size(383, 139);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)MaxItemsPerStorageNUD).EndInit();

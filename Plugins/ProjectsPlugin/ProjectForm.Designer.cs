@@ -39,17 +39,17 @@
             CreateProjectbutton = new Button();
             MissionFoldertoUsebutton = new Button();
             MissionFoldertoUselabel = new Label();
-            ProjectMissionFolderTB = new TextBox();
+            ProjectMissionFolderTB = new Day2eEditor.DarkTextBox();
             selectProfilefolderNamebutton = new Button();
             ProfileFolderNamelabel = new Label();
-            ProjectProfileTB = new TextBox();
+            ProjectProfileTB = new Day2eEditor.DarkTextBox();
             SelectProjectFolderbutton = new Button();
             SelectsetupTypeLabel = new Label();
             ProjectTypeComboBox = new Day2eEditor.DarkComboBox();
             SelectProjectFolderlabel = new Label();
-            ProjectFolderTB = new TextBox();
+            ProjectFolderTB = new Day2eEditor.DarkTextBox();
             ProjectNameLabel = new Label();
-            ProjectNameTB = new TextBox();
+            ProjectNameTB = new Day2eEditor.DarkTextBox();
             listBoxProjects = new ListBox();
             ProjectsCM = new ContextMenuStrip(components);
             toolStripMenuItem1 = new ToolStripMenuItem();
@@ -57,12 +57,12 @@
             groupBox2 = new Day2eEditor.DarkGroupBox();
             groupBox3 = new Day2eEditor.DarkGroupBox();
             button6 = new Button();
-            ServerRootTN = new TextBox();
+            ServerRootTN = new Day2eEditor.DarkTextBox();
             label12 = new Label();
             PortNUD = new Day2eEditor.DarkNumericUpDown();
-            PasswordTB = new TextBox();
-            UsernameTB = new TextBox();
-            HostTB = new TextBox();
+            PasswordTB = new Day2eEditor.DarkTextBox();
+            UsernameTB = new Day2eEditor.DarkTextBox();
+            HostTB = new Day2eEditor.DarkTextBox();
             label11 = new Label();
             label10 = new Label();
             label9 = new Label();
@@ -73,15 +73,15 @@
             label6 = new Label();
             EditMapSizeNUD = new Day2eEditor.DarkNumericUpDown();
             label5 = new Label();
-            EditMapPathTB = new TextBox();
+            EditMapPathTB = new Day2eEditor.DarkTextBox();
             label4 = new Label();
-            EditMissionPathTB = new TextBox();
+            EditMissionPathTB = new Day2eEditor.DarkTextBox();
             label3 = new Label();
-            EditProfilePathTB = new TextBox();
+            EditProfilePathTB = new Day2eEditor.DarkTextBox();
             label2 = new Label();
-            EditProjectRootTB = new TextBox();
+            EditProjectRootTB = new Day2eEditor.DarkTextBox();
             label1 = new Label();
-            EditProjectNameTB = new TextBox();
+            EditProjectNameTB = new Day2eEditor.DarkTextBox();
             button1 = new Button();
             button3 = new Button();
             MapAddonsLB = new Day2eEditor.DarkListView();
@@ -168,7 +168,7 @@
             groupBox1.Controls.Add(listBoxProjects);
             groupBox1.Location = new Point(325, 12);
             groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(792, 199);
+            groupBox1.Size = new Size(792, 211);
             groupBox1.TabIndex = 2;
             groupBox1.TabStop = false;
             groupBox1.Text = "Projects";
@@ -178,7 +178,7 @@
             CreateProjectbutton.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
             CreateProjectbutton.BackColor = Color.FromArgb(76, 194, 255);
             CreateProjectbutton.FlatStyle = FlatStyle.Flat;
-            CreateProjectbutton.Location = new Point(615, 167);
+            CreateProjectbutton.Location = new Point(615, 179);
             CreateProjectbutton.FlatAppearance.BorderSize = 0;
             CreateProjectbutton.FlatAppearance.MouseOverBackColor = Color.FromArgb(110, 207, 255);
             CreateProjectbutton.ForeColor = Color.Black;
@@ -194,7 +194,7 @@
             MissionFoldertoUsebutton.BackColor = Color.FromArgb(56, 56, 56);
             MissionFoldertoUsebutton.Font = new Font("Microsoft Sans Serif", 8.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             MissionFoldertoUsebutton.ForeColor = Color.FromArgb(230, 230, 230);
-            MissionFoldertoUsebutton.Location = new Point(764, 138);
+            MissionFoldertoUsebutton.Location = new Point(764, 150);
             MissionFoldertoUsebutton.FlatStyle = FlatStyle.Flat;
             MissionFoldertoUsebutton.FlatAppearance.BorderSize = 0;
             MissionFoldertoUsebutton.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
@@ -208,7 +208,7 @@
             // MissionFoldertoUselabel
             // 
             MissionFoldertoUselabel.AutoSize = true;
-            MissionFoldertoUselabel.Location = new Point(202, 141);
+            MissionFoldertoUselabel.Location = new Point(202, 153);
             MissionFoldertoUselabel.Name = "MissionFoldertoUselabel";
             MissionFoldertoUselabel.Size = new Size(93, 15);
             MissionFoldertoUselabel.TabIndex = 13;
@@ -219,7 +219,7 @@
             ProjectMissionFolderTB.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             ProjectMissionFolderTB.BackColor = Color.FromArgb(56, 56, 56);
             ProjectMissionFolderTB.ForeColor = Color.FromArgb(230, 230, 230);
-            ProjectMissionFolderTB.Location = new Point(334, 138);
+            ProjectMissionFolderTB.Location = new Point(334, 150);
             ProjectMissionFolderTB.BorderStyle = BorderStyle.FixedSingle;
             ProjectMissionFolderTB.Name = "ProjectMissionFolderTB";
             ProjectMissionFolderTB.Size = new Size(424, 23);
@@ -230,7 +230,7 @@
             selectProfilefolderNamebutton.BackColor = Color.FromArgb(56, 56, 56);
             selectProfilefolderNamebutton.Font = new Font("Microsoft Sans Serif", 8.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             selectProfilefolderNamebutton.ForeColor = Color.FromArgb(230, 230, 230);
-            selectProfilefolderNamebutton.Location = new Point(764, 109);
+            selectProfilefolderNamebutton.Location = new Point(764, 121);
             selectProfilefolderNamebutton.FlatStyle = FlatStyle.Flat;
             selectProfilefolderNamebutton.FlatAppearance.BorderSize = 0;
             selectProfilefolderNamebutton.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
@@ -244,7 +244,7 @@
             // ProfileFolderNamelabel
             // 
             ProfileFolderNamelabel.AutoSize = true;
-            ProfileFolderNamelabel.Location = new Point(202, 112);
+            ProfileFolderNamelabel.Location = new Point(202, 124);
             ProfileFolderNamelabel.Name = "ProfileFolderNamelabel";
             ProfileFolderNamelabel.Size = new Size(68, 15);
             ProfileFolderNamelabel.TabIndex = 10;
@@ -255,7 +255,7 @@
             ProjectProfileTB.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             ProjectProfileTB.BackColor = Color.FromArgb(56, 56, 56);
             ProjectProfileTB.ForeColor = Color.FromArgb(230, 230, 230);
-            ProjectProfileTB.Location = new Point(334, 109);
+            ProjectProfileTB.Location = new Point(334, 121);
             ProjectProfileTB.BorderStyle = BorderStyle.FixedSingle;
             ProjectProfileTB.Name = "ProjectProfileTB";
             ProjectProfileTB.Size = new Size(424, 23);
@@ -267,7 +267,7 @@
             SelectProjectFolderbutton.BackColor = Color.FromArgb(56, 56, 56);
             SelectProjectFolderbutton.Font = new Font("Microsoft Sans Serif", 8.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             SelectProjectFolderbutton.ForeColor = Color.FromArgb(230, 230, 230);
-            SelectProjectFolderbutton.Location = new Point(764, 80);
+            SelectProjectFolderbutton.Location = new Point(764, 92);
             SelectProjectFolderbutton.FlatStyle = FlatStyle.Flat;
             SelectProjectFolderbutton.FlatAppearance.BorderSize = 0;
             SelectProjectFolderbutton.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
@@ -281,7 +281,7 @@
             // SelectsetupTypeLabel
             // 
             SelectsetupTypeLabel.AutoSize = true;
-            SelectsetupTypeLabel.Location = new Point(202, 25);
+            SelectsetupTypeLabel.Location = new Point(202, 37);
             SelectsetupTypeLabel.Name = "SelectsetupTypeLabel";
             SelectsetupTypeLabel.Size = new Size(72, 15);
             SelectsetupTypeLabel.TabIndex = 6;
@@ -295,7 +295,7 @@
             ProjectTypeComboBox.FormattingEnabled = true;
             ProjectTypeComboBox.ItemHeight = 15;
             ProjectTypeComboBox.Items.AddRange(new object[] { "Create Blank", "Create Project to Existing Project Files" });
-            ProjectTypeComboBox.Location = new Point(334, 22);
+            ProjectTypeComboBox.Location = new Point(334, 34);
             ProjectTypeComboBox.Name = "ProjectTypeComboBox";
             ProjectTypeComboBox.Size = new Size(452, 23);
             ProjectTypeComboBox.TabIndex = 3;
@@ -304,7 +304,7 @@
             // SelectProjectFolderlabel
             // 
             SelectProjectFolderlabel.AutoSize = true;
-            SelectProjectFolderlabel.Location = new Point(202, 83);
+            SelectProjectFolderlabel.Location = new Point(202, 95);
             SelectProjectFolderlabel.Name = "SelectProjectFolderlabel";
             SelectProjectFolderlabel.Size = new Size(72, 15);
             SelectProjectFolderlabel.TabIndex = 4;
@@ -315,7 +315,7 @@
             ProjectFolderTB.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             ProjectFolderTB.BackColor = Color.FromArgb(56, 56, 56);
             ProjectFolderTB.ForeColor = Color.FromArgb(230, 230, 230);
-            ProjectFolderTB.Location = new Point(334, 80);
+            ProjectFolderTB.Location = new Point(334, 92);
             ProjectFolderTB.BorderStyle = BorderStyle.FixedSingle;
             ProjectFolderTB.Name = "ProjectFolderTB";
             ProjectFolderTB.Size = new Size(424, 23);
@@ -324,7 +324,7 @@
             // ProjectNameLabel
             // 
             ProjectNameLabel.AutoSize = true;
-            ProjectNameLabel.Location = new Point(202, 54);
+            ProjectNameLabel.Location = new Point(202, 66);
             ProjectNameLabel.Name = "ProjectNameLabel";
             ProjectNameLabel.Size = new Size(79, 15);
             ProjectNameLabel.TabIndex = 2;
@@ -335,7 +335,7 @@
             ProjectNameTB.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             ProjectNameTB.BackColor = Color.FromArgb(56, 56, 56);
             ProjectNameTB.ForeColor = Color.FromArgb(230, 230, 230);
-            ProjectNameTB.Location = new Point(334, 51);
+            ProjectNameTB.Location = new Point(334, 63);
             ProjectNameTB.BorderStyle = BorderStyle.FixedSingle;
             ProjectNameTB.Name = "ProjectNameTB";
             ProjectNameTB.Size = new Size(424, 23);
@@ -346,7 +346,7 @@
             listBoxProjects.BackColor = Color.FromArgb(56, 56, 56);
             listBoxProjects.ForeColor = Color.FromArgb(230, 230, 230);
             listBoxProjects.FormattingEnabled = true;
-            listBoxProjects.Location = new Point(6, 22);
+            listBoxProjects.Location = new Point(6, 34);
             listBoxProjects.BorderStyle = BorderStyle.None;
             listBoxProjects.Name = "listBoxProjects";
             listBoxProjects.Size = new Size(180, 169);
@@ -395,9 +395,9 @@
             groupBox2.Controls.Add(EditProjectRootTB);
             groupBox2.Controls.Add(label1);
             groupBox2.Controls.Add(EditProjectNameTB);
-            groupBox2.Location = new Point(325, 217);
+            groupBox2.Location = new Point(325, 229);
             groupBox2.Name = "groupBox2";
-            groupBox2.Size = new Size(623, 458);
+            groupBox2.Size = new Size(623, 482);
             groupBox2.TabIndex = 3;
             groupBox2.TabStop = false;
             groupBox2.Text = "Highlighted Project";
@@ -418,9 +418,9 @@
             groupBox3.Controls.Add(label8);
             groupBox3.Controls.Add(label7);
             groupBox3.Controls.Add(ProtocolCB);
-            groupBox3.Location = new Point(15, 196);
+            groupBox3.Location = new Point(15, 208);
             groupBox3.Name = "groupBox3";
-            groupBox3.Size = new Size(597, 213);
+            groupBox3.Size = new Size(597, 225);
             groupBox3.TabIndex = 25;
             groupBox3.TabStop = false;
             groupBox3.Text = "Server Connection Settings";
@@ -431,7 +431,7 @@
             button6.BackColor = Color.FromArgb(56, 56, 56);
             button6.Font = new Font("Microsoft Sans Serif", 8.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             button6.ForeColor = Color.FromArgb(230, 230, 230);
-            button6.Location = new Point(561, 140);
+            button6.Location = new Point(561, 152);
             button6.FlatStyle = FlatStyle.Flat;
             button6.FlatAppearance.BorderSize = 0;
             button6.FlatAppearance.MouseOverBackColor = Color.FromArgb(68, 68, 68);
@@ -446,7 +446,7 @@
             // 
             ServerRootTN.BackColor = Color.FromArgb(56, 56, 56);
             ServerRootTN.ForeColor = Color.FromArgb(230, 230, 230);
-            ServerRootTN.Location = new Point(132, 169);
+            ServerRootTN.Location = new Point(132, 181);
             ServerRootTN.BorderStyle = BorderStyle.FixedSingle;
             ServerRootTN.Name = "ServerRootTN";
             ServerRootTN.Size = new Size(452, 23);
@@ -455,7 +455,7 @@
             // label12
             // 
             label12.AutoSize = true;
-            label12.Location = new Point(12, 172);
+            label12.Location = new Point(12, 184);
             label12.Name = "label12";
             label12.Size = new Size(67, 15);
             label12.TabIndex = 35;
@@ -465,19 +465,19 @@
             // 
             PortNUD.BackColor = Color.FromArgb(56, 56, 56);
             PortNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            PortNUD.Location = new Point(132, 51);
+            PortNUD.Location = new Point(132, 63);
             PortNUD.Maximum = new decimal(new int[] { 65535, 0, 0, 0 });
             PortNUD.BorderStyle = BorderStyle.None;
+            PortNUD.TextAlign = HorizontalAlignment.Right;
             PortNUD.Name = "PortNUD";
             PortNUD.Size = new Size(148, 23);
             PortNUD.TabIndex = 19;
-            PortNUD.TextAlign = HorizontalAlignment.Center;
             // 
             // PasswordTB
             // 
             PasswordTB.BackColor = Color.FromArgb(56, 56, 56);
             PasswordTB.ForeColor = Color.FromArgb(230, 230, 230);
-            PasswordTB.Location = new Point(132, 140);
+            PasswordTB.Location = new Point(132, 152);
             PasswordTB.BorderStyle = BorderStyle.FixedSingle;
             PasswordTB.Name = "PasswordTB";
             PasswordTB.Size = new Size(424, 23);
@@ -488,7 +488,7 @@
             // 
             UsernameTB.BackColor = Color.FromArgb(56, 56, 56);
             UsernameTB.ForeColor = Color.FromArgb(230, 230, 230);
-            UsernameTB.Location = new Point(132, 111);
+            UsernameTB.Location = new Point(132, 123);
             UsernameTB.BorderStyle = BorderStyle.FixedSingle;
             UsernameTB.Name = "UsernameTB";
             UsernameTB.Size = new Size(452, 23);
@@ -498,7 +498,7 @@
             // 
             HostTB.BackColor = Color.FromArgb(56, 56, 56);
             HostTB.ForeColor = Color.FromArgb(230, 230, 230);
-            HostTB.Location = new Point(132, 82);
+            HostTB.Location = new Point(132, 94);
             HostTB.BorderStyle = BorderStyle.FixedSingle;
             HostTB.Name = "HostTB";
             HostTB.Size = new Size(452, 23);
@@ -507,7 +507,7 @@
             // label11
             // 
             label11.AutoSize = true;
-            label11.Location = new Point(12, 143);
+            label11.Location = new Point(12, 155);
             label11.Name = "label11";
             label11.Size = new Size(57, 15);
             label11.TabIndex = 29;
@@ -516,7 +516,7 @@
             // label10
             // 
             label10.AutoSize = true;
-            label10.Location = new Point(9, 114);
+            label10.Location = new Point(9, 126);
             label10.Name = "label10";
             label10.Size = new Size(60, 15);
             label10.TabIndex = 28;
@@ -525,7 +525,7 @@
             // label9
             // 
             label9.AutoSize = true;
-            label9.Location = new Point(9, 53);
+            label9.Location = new Point(9, 65);
             label9.Name = "label9";
             label9.Size = new Size(29, 15);
             label9.TabIndex = 27;
@@ -534,7 +534,7 @@
             // label8
             // 
             label8.AutoSize = true;
-            label8.Location = new Point(9, 85);
+            label8.Location = new Point(9, 97);
             label8.Name = "label8";
             label8.Size = new Size(32, 15);
             label8.TabIndex = 26;
@@ -543,7 +543,7 @@
             // label7
             // 
             label7.AutoSize = true;
-            label7.Location = new Point(6, 25);
+            label7.Location = new Point(6, 37);
             label7.Name = "label7";
             label7.Size = new Size(117, 15);
             label7.TabIndex = 25;
@@ -554,7 +554,7 @@
             ProtocolCB.BackColor = Color.FromArgb(56, 56, 56);
             ProtocolCB.ForeColor = Color.FromArgb(230, 230, 230);
             ProtocolCB.FormattingEnabled = true;
-            ProtocolCB.Location = new Point(132, 22);
+            ProtocolCB.Location = new Point(132, 34);
             ProtocolCB.Name = "ProtocolCB";
             ProtocolCB.Size = new Size(452, 23);
             ProtocolCB.TabIndex = 18;
@@ -564,7 +564,7 @@
             // 
             button2.BackColor = Color.FromArgb(76, 194, 255);
             button2.FlatStyle = FlatStyle.Flat;
-            button2.Location = new Point(15, 415);
+            button2.Location = new Point(15, 439);
             button2.FlatAppearance.BorderSize = 0;
             button2.FlatAppearance.MouseOverBackColor = Color.FromArgb(110, 207, 255);
             button2.ForeColor = Color.Black;
@@ -578,7 +578,7 @@
             // label6
             // 
             label6.AutoSize = true;
-            label6.Location = new Point(15, 169);
+            label6.Location = new Point(15, 181);
             label6.Name = "label6";
             label6.Size = new Size(10, 15);
             label6.TabIndex = 19;
@@ -588,18 +588,18 @@
             // 
             EditMapSizeNUD.BackColor = Color.FromArgb(56, 56, 56);
             EditMapSizeNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            EditMapSizeNUD.Location = new Point(147, 167);
+            EditMapSizeNUD.Location = new Point(147, 179);
             EditMapSizeNUD.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
             EditMapSizeNUD.BorderStyle = BorderStyle.None;
+            EditMapSizeNUD.TextAlign = HorizontalAlignment.Right;
             EditMapSizeNUD.Name = "EditMapSizeNUD";
             EditMapSizeNUD.Size = new Size(148, 23);
             EditMapSizeNUD.TabIndex = 17;
-            EditMapSizeNUD.TextAlign = HorizontalAlignment.Center;
             // 
             // label5
             // 
             label5.AutoSize = true;
-            label5.Location = new Point(15, 141);
+            label5.Location = new Point(15, 153);
             label5.Name = "label5";
             label5.Size = new Size(102, 15);
             label5.TabIndex = 17;
@@ -609,7 +609,7 @@
             // 
             EditMapPathTB.BackColor = Color.FromArgb(56, 56, 56);
             EditMapPathTB.ForeColor = Color.FromArgb(230, 230, 230);
-            EditMapPathTB.Location = new Point(147, 138);
+            EditMapPathTB.Location = new Point(147, 150);
             EditMapPathTB.BorderStyle = BorderStyle.FixedSingle;
             EditMapPathTB.Name = "EditMapPathTB";
             EditMapPathTB.Size = new Size(452, 23);
@@ -618,7 +618,7 @@
             // label4
             // 
             label4.AutoSize = true;
-            label4.Location = new Point(15, 112);
+            label4.Location = new Point(15, 124);
             label4.Name = "label4";
             label4.Size = new Size(93, 15);
             label4.TabIndex = 15;
@@ -628,7 +628,7 @@
             // 
             EditMissionPathTB.BackColor = Color.FromArgb(56, 56, 56);
             EditMissionPathTB.ForeColor = Color.FromArgb(230, 230, 230);
-            EditMissionPathTB.Location = new Point(147, 109);
+            EditMissionPathTB.Location = new Point(147, 121);
             EditMissionPathTB.BorderStyle = BorderStyle.FixedSingle;
             EditMissionPathTB.Name = "EditMissionPathTB";
             EditMissionPathTB.Size = new Size(452, 23);
@@ -637,7 +637,7 @@
             // label3
             // 
             label3.AutoSize = true;
-            label3.Location = new Point(15, 83);
+            label3.Location = new Point(15, 95);
             label3.Name = "label3";
             label3.Size = new Size(68, 15);
             label3.TabIndex = 12;
@@ -647,7 +647,7 @@
             // 
             EditProfilePathTB.BackColor = Color.FromArgb(56, 56, 56);
             EditProfilePathTB.ForeColor = Color.FromArgb(230, 230, 230);
-            EditProfilePathTB.Location = new Point(147, 80);
+            EditProfilePathTB.Location = new Point(147, 92);
             EditProfilePathTB.BorderStyle = BorderStyle.FixedSingle;
             EditProfilePathTB.Name = "EditProfilePathTB";
             EditProfilePathTB.Size = new Size(452, 23);
@@ -656,7 +656,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(15, 54);
+            label2.Location = new Point(15, 66);
             label2.Name = "label2";
             label2.Size = new Size(59, 15);
             label2.TabIndex = 6;
@@ -666,7 +666,7 @@
             // 
             EditProjectRootTB.BackColor = Color.FromArgb(56, 56, 56);
             EditProjectRootTB.ForeColor = Color.FromArgb(230, 230, 230);
-            EditProjectRootTB.Location = new Point(147, 51);
+            EditProjectRootTB.Location = new Point(147, 63);
             EditProjectRootTB.BorderStyle = BorderStyle.FixedSingle;
             EditProjectRootTB.Name = "EditProjectRootTB";
             EditProjectRootTB.Size = new Size(424, 23);
@@ -675,7 +675,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(15, 25);
+            label1.Location = new Point(15, 37);
             label1.Name = "label1";
             label1.Size = new Size(39, 15);
             label1.TabIndex = 4;
@@ -685,7 +685,7 @@
             // 
             EditProjectNameTB.BackColor = Color.FromArgb(56, 56, 56);
             EditProjectNameTB.ForeColor = Color.FromArgb(230, 230, 230);
-            EditProjectNameTB.Location = new Point(147, 22);
+            EditProjectNameTB.Location = new Point(147, 34);
             EditProjectNameTB.BorderStyle = BorderStyle.FixedSingle;
             EditProjectNameTB.Name = "EditProjectNameTB";
             EditProjectNameTB.Size = new Size(452, 23);
@@ -785,7 +785,7 @@
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(32, 32, 32);
-            ClientSize = new Size(1148, 713);
+            ClientSize = new Size(1148, 749);
             Controls.Add(button3);
             Controls.Add(button1);
             Controls.Add(groupBox2);
@@ -822,20 +822,20 @@
         private ToolStripMenuItem downloadAndInstallToolStripMenuItem;
         private ToolStripMenuItem removeToolStripMenuItem;
         private Day2eEditor.DarkGroupBox groupBox1;
-        private TextBox ProjectNameTB;
+        private Day2eEditor.DarkTextBox ProjectNameTB;
         private ListBox listBoxProjects;
         private Label SelectProjectFolderlabel;
-        private TextBox ProjectFolderTB;
+        private Day2eEditor.DarkTextBox ProjectFolderTB;
         private Label ProjectNameLabel;
         private Label SelectsetupTypeLabel;
         private Day2eEditor.DarkComboBox ProjectTypeComboBox;
         private Button SelectProjectFolderbutton;
         private Button MissionFoldertoUsebutton;
         private Label MissionFoldertoUselabel;
-        private TextBox ProjectMissionFolderTB;
+        private Day2eEditor.DarkTextBox ProjectMissionFolderTB;
         private Button selectProfilefolderNamebutton;
         private Label ProfileFolderNamelabel;
-        private TextBox ProjectProfileTB;
+        private Day2eEditor.DarkTextBox ProjectProfileTB;
         private Button CreateProjectbutton;
         private ContextMenuStrip ProjectsCM;
         private ToolStripMenuItem toolStripMenuItem1;
@@ -844,15 +844,15 @@
         private Label label6;
         private Day2eEditor.DarkNumericUpDown EditMapSizeNUD;
         private Label label5;
-        private TextBox EditMapPathTB;
+        private Day2eEditor.DarkTextBox EditMapPathTB;
         private Label label4;
-        private TextBox EditMissionPathTB;
+        private Day2eEditor.DarkTextBox EditMissionPathTB;
         private Label label3;
-        private TextBox EditProfilePathTB;
+        private Day2eEditor.DarkTextBox EditProfilePathTB;
         private Label label2;
-        private TextBox EditProjectRootTB;
+        private Day2eEditor.DarkTextBox EditProjectRootTB;
         private Label label1;
-        private TextBox EditProjectNameTB;
+        private Day2eEditor.DarkTextBox EditProjectNameTB;
         private Button button2;
         private Button button1;
         private Button button3;
@@ -862,15 +862,15 @@
         private Day2eEditor.DarkGroupBox groupBox3;
         private Day2eEditor.DarkComboBox ProtocolCB;
         private Day2eEditor.DarkNumericUpDown PortNUD;
-        private TextBox PasswordTB;
-        private TextBox UsernameTB;
-        private TextBox HostTB;
+        private Day2eEditor.DarkTextBox PasswordTB;
+        private Day2eEditor.DarkTextBox UsernameTB;
+        private Day2eEditor.DarkTextBox HostTB;
         private Label label11;
         private Label label10;
         private Label label9;
         private Label label8;
         private Label label7;
-        private TextBox ServerRootTN;
+        private Day2eEditor.DarkTextBox ServerRootTN;
         private Label label12;
         private Button button4;
         private Button button5;

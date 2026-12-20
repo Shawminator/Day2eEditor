@@ -77,7 +77,7 @@
             groupBox76.Margin = new Padding(4, 3, 4, 3);
             groupBox76.Name = "groupBox76";
             groupBox76.Padding = new Padding(4, 3, 4, 3);
-            groupBox76.Size = new Size(227, 264);
+            groupBox76.Size = new Size(227, 276);
             groupBox76.TabIndex = 74;
             groupBox76.TabStop = false;
             groupBox76.Text = "Generator Params";
@@ -85,7 +85,7 @@
             // generatorparamsallow_in_waterCB
             // 
             generatorparamsallow_in_waterCB.AutoSize = true;
-            generatorparamsallow_in_waterCB.Location = new Point(123, 234);
+            generatorparamsallow_in_waterCB.Location = new Point(123, 246);
             generatorparamsallow_in_waterCB.Margin = new Padding(4, 3, 4, 3);
             generatorparamsallow_in_waterCB.Name = "generatorparamsallow_in_waterCB";
             generatorparamsallow_in_waterCB.Size = new Size(15, 14);
@@ -96,7 +96,7 @@
             // 
             label204.AutoSize = true;
             label204.ForeColor = Color.FromArgb(230, 230, 230);
-            label204.Location = new Point(14, 234);
+            label204.Location = new Point(14, 246);
             label204.Margin = new Padding(4, 0, 4, 0);
             label204.Name = "label204";
             label204.Size = new Size(80, 15);
@@ -108,15 +108,15 @@
             generatorparamsmax_steepnessNUD.BackColor = Color.FromArgb(56, 56, 56);
             generatorparamsmax_steepnessNUD.DecimalPlaces = 1;
             generatorparamsmax_steepnessNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            generatorparamsmax_steepnessNUD.Location = new Point(122, 204);
+            generatorparamsmax_steepnessNUD.Location = new Point(122, 216);
             generatorparamsmax_steepnessNUD.Margin = new Padding(4, 3, 4, 3);
             generatorparamsmax_steepnessNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             generatorparamsmax_steepnessNUD.Minimum = new decimal(new int[] { 10000, 0, 0, int.MinValue });
             generatorparamsmax_steepnessNUD.BorderStyle = BorderStyle.None;
+            generatorparamsmax_steepnessNUD.TextAlign = HorizontalAlignment.Right;
             generatorparamsmax_steepnessNUD.Name = "generatorparamsmax_steepnessNUD";
             generatorparamsmax_steepnessNUD.Size = new Size(79, 23);
             generatorparamsmax_steepnessNUD.TabIndex = 18;
-            generatorparamsmax_steepnessNUD.TextAlign = HorizontalAlignment.Center;
             generatorparamsmax_steepnessNUD.ValueChanged += generatorparamsmax_steepnessNUD_ValueChanged;
             // 
             // generatorparamsgrid_densityNUD
@@ -124,21 +124,21 @@
             generatorparamsgrid_densityNUD.BackColor = Color.FromArgb(56, 56, 56);
             generatorparamsgrid_densityNUD.DecimalPlaces = 1;
             generatorparamsgrid_densityNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            generatorparamsgrid_densityNUD.Location = new Point(122, 22);
+            generatorparamsgrid_densityNUD.Location = new Point(122, 34);
             generatorparamsgrid_densityNUD.Margin = new Padding(4, 3, 4, 3);
             generatorparamsgrid_densityNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             generatorparamsgrid_densityNUD.BorderStyle = BorderStyle.None;
+            generatorparamsgrid_densityNUD.TextAlign = HorizontalAlignment.Right;
             generatorparamsgrid_densityNUD.Name = "generatorparamsgrid_densityNUD";
             generatorparamsgrid_densityNUD.Size = new Size(79, 23);
             generatorparamsgrid_densityNUD.TabIndex = 6;
-            generatorparamsgrid_densityNUD.TextAlign = HorizontalAlignment.Center;
             generatorparamsgrid_densityNUD.ValueChanged += generatorparamsgrid_densityNUD_ValueChanged;
             // 
             // label38
             // 
             label38.AutoSize = true;
             label38.ForeColor = Color.FromArgb(230, 230, 230);
-            label38.Location = new Point(14, 207);
+            label38.Location = new Point(14, 219);
             label38.Margin = new Padding(4, 0, 4, 0);
             label38.Name = "label38";
             label38.Size = new Size(83, 15);
@@ -149,7 +149,7 @@
             // 
             label37.AutoSize = true;
             label37.ForeColor = Color.FromArgb(230, 230, 230);
-            label37.Location = new Point(15, 24);
+            label37.Location = new Point(15, 36);
             label37.Margin = new Padding(4, 0, 4, 0);
             label37.Name = "label37";
             label37.Size = new Size(69, 15);
@@ -161,21 +161,21 @@
             generatorparamsmax_dist_staticNUD.BackColor = Color.FromArgb(56, 56, 56);
             generatorparamsmax_dist_staticNUD.DecimalPlaces = 1;
             generatorparamsmax_dist_staticNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            generatorparamsmax_dist_staticNUD.Location = new Point(122, 144);
+            generatorparamsmax_dist_staticNUD.Location = new Point(122, 156);
             generatorparamsmax_dist_staticNUD.Margin = new Padding(4, 3, 4, 3);
             generatorparamsmax_dist_staticNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             generatorparamsmax_dist_staticNUD.BorderStyle = BorderStyle.None;
+            generatorparamsmax_dist_staticNUD.TextAlign = HorizontalAlignment.Right;
             generatorparamsmax_dist_staticNUD.Name = "generatorparamsmax_dist_staticNUD";
             generatorparamsmax_dist_staticNUD.Size = new Size(79, 23);
             generatorparamsmax_dist_staticNUD.TabIndex = 16;
-            generatorparamsmax_dist_staticNUD.TextAlign = HorizontalAlignment.Center;
             generatorparamsmax_dist_staticNUD.ValueChanged += generatorparamsmax_dist_staticNUD_ValueChanged;
             // 
             // label36
             // 
             label36.AutoSize = true;
             label36.ForeColor = Color.FromArgb(230, 230, 230);
-            label36.Location = new Point(15, 54);
+            label36.Location = new Point(15, 66);
             label36.Margin = new Padding(4, 0, 4, 0);
             label36.Name = "label36";
             label36.Size = new Size(61, 15);
@@ -186,7 +186,7 @@
             // 
             label32.AutoSize = true;
             label32.ForeColor = Color.FromArgb(230, 230, 230);
-            label32.Location = new Point(15, 174);
+            label32.Location = new Point(15, 186);
             label32.Margin = new Padding(4, 0, 4, 0);
             label32.Name = "label32";
             label32.Size = new Size(82, 15);
@@ -198,14 +198,14 @@
             generatorparamsgrid_widthNUD.BackColor = Color.FromArgb(56, 56, 56);
             generatorparamsgrid_widthNUD.DecimalPlaces = 1;
             generatorparamsgrid_widthNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            generatorparamsgrid_widthNUD.Location = new Point(122, 52);
+            generatorparamsgrid_widthNUD.Location = new Point(122, 64);
             generatorparamsgrid_widthNUD.Margin = new Padding(4, 3, 4, 3);
             generatorparamsgrid_widthNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             generatorparamsgrid_widthNUD.BorderStyle = BorderStyle.None;
+            generatorparamsgrid_widthNUD.TextAlign = HorizontalAlignment.Right;
             generatorparamsgrid_widthNUD.Name = "generatorparamsgrid_widthNUD";
             generatorparamsgrid_widthNUD.Size = new Size(79, 23);
             generatorparamsgrid_widthNUD.TabIndex = 8;
-            generatorparamsgrid_widthNUD.TextAlign = HorizontalAlignment.Center;
             generatorparamsgrid_widthNUD.ValueChanged += generatorparamsgrid_widthNUD_ValueChanged;
             // 
             // generatorparamsmin_dist_staticNUD
@@ -213,21 +213,21 @@
             generatorparamsmin_dist_staticNUD.BackColor = Color.FromArgb(56, 56, 56);
             generatorparamsmin_dist_staticNUD.DecimalPlaces = 1;
             generatorparamsmin_dist_staticNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            generatorparamsmin_dist_staticNUD.Location = new Point(122, 114);
+            generatorparamsmin_dist_staticNUD.Location = new Point(122, 126);
             generatorparamsmin_dist_staticNUD.Margin = new Padding(4, 3, 4, 3);
             generatorparamsmin_dist_staticNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             generatorparamsmin_dist_staticNUD.BorderStyle = BorderStyle.None;
+            generatorparamsmin_dist_staticNUD.TextAlign = HorizontalAlignment.Right;
             generatorparamsmin_dist_staticNUD.Name = "generatorparamsmin_dist_staticNUD";
             generatorparamsmin_dist_staticNUD.Size = new Size(79, 23);
             generatorparamsmin_dist_staticNUD.TabIndex = 14;
-            generatorparamsmin_dist_staticNUD.TextAlign = HorizontalAlignment.Center;
             generatorparamsmin_dist_staticNUD.ValueChanged += generatorparamsmin_dist_staticNUD_ValueChanged;
             // 
             // label35
             // 
             label35.AutoSize = true;
             label35.ForeColor = Color.FromArgb(230, 230, 230);
-            label35.Location = new Point(16, 84);
+            label35.Location = new Point(16, 96);
             label35.Margin = new Padding(4, 0, 4, 0);
             label35.Name = "label35";
             label35.Size = new Size(65, 15);
@@ -238,7 +238,7 @@
             // 
             label33.AutoSize = true;
             label33.ForeColor = Color.FromArgb(230, 230, 230);
-            label33.Location = new Point(15, 117);
+            label33.Location = new Point(15, 129);
             label33.Margin = new Padding(4, 0, 4, 0);
             label33.Name = "label33";
             label33.Size = new Size(85, 15);
@@ -250,14 +250,14 @@
             generatorparamsgrid_heightNUD.BackColor = Color.FromArgb(56, 56, 56);
             generatorparamsgrid_heightNUD.DecimalPlaces = 1;
             generatorparamsgrid_heightNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            generatorparamsgrid_heightNUD.Location = new Point(122, 82);
+            generatorparamsgrid_heightNUD.Location = new Point(122, 94);
             generatorparamsgrid_heightNUD.Margin = new Padding(4, 3, 4, 3);
             generatorparamsgrid_heightNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             generatorparamsgrid_heightNUD.BorderStyle = BorderStyle.None;
+            generatorparamsgrid_heightNUD.TextAlign = HorizontalAlignment.Right;
             generatorparamsgrid_heightNUD.Name = "generatorparamsgrid_heightNUD";
             generatorparamsgrid_heightNUD.Size = new Size(79, 23);
             generatorparamsgrid_heightNUD.TabIndex = 10;
-            generatorparamsgrid_heightNUD.TextAlign = HorizontalAlignment.Center;
             generatorparamsgrid_heightNUD.ValueChanged += generatorparamsgrid_heightNUD_ValueChanged;
             // 
             // generatorparamsmin_steepnessNUD
@@ -265,22 +265,22 @@
             generatorparamsmin_steepnessNUD.BackColor = Color.FromArgb(56, 56, 56);
             generatorparamsmin_steepnessNUD.DecimalPlaces = 1;
             generatorparamsmin_steepnessNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            generatorparamsmin_steepnessNUD.Location = new Point(122, 174);
+            generatorparamsmin_steepnessNUD.Location = new Point(122, 186);
             generatorparamsmin_steepnessNUD.Margin = new Padding(4, 3, 4, 3);
             generatorparamsmin_steepnessNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             generatorparamsmin_steepnessNUD.Minimum = new decimal(new int[] { 10000, 0, 0, int.MinValue });
             generatorparamsmin_steepnessNUD.BorderStyle = BorderStyle.None;
+            generatorparamsmin_steepnessNUD.TextAlign = HorizontalAlignment.Right;
             generatorparamsmin_steepnessNUD.Name = "generatorparamsmin_steepnessNUD";
             generatorparamsmin_steepnessNUD.Size = new Size(79, 23);
             generatorparamsmin_steepnessNUD.TabIndex = 12;
-            generatorparamsmin_steepnessNUD.TextAlign = HorizontalAlignment.Center;
             generatorparamsmin_steepnessNUD.ValueChanged += generatorparamsmin_steepnessNUD_ValueChanged;
             // 
             // label34
             // 
             label34.AutoSize = true;
             label34.ForeColor = Color.FromArgb(230, 230, 230);
-            label34.Location = new Point(15, 147);
+            label34.Location = new Point(15, 159);
             label34.Margin = new Padding(4, 0, 4, 0);
             label34.Name = "label34";
             label34.Size = new Size(82, 15);
@@ -295,7 +295,7 @@
             Controls.Add(groupBox76);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "cfgplayerspawnGeneratorParamsControl";
-            Size = new Size(235, 275);
+            Size = new Size(235, 287);
             groupBox76.ResumeLayout(false);
             groupBox76.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)generatorparamsmax_steepnessNUD).EndInit();

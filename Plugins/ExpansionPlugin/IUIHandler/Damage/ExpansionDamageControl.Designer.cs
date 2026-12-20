@@ -42,7 +42,7 @@
             groupBox68.Margin = new Padding(4, 3, 4, 3);
             groupBox68.Name = "groupBox68";
             groupBox68.Padding = new Padding(4, 3, 4, 3);
-            groupBox68.Size = new Size(308, 80);
+            groupBox68.Size = new Size(308, 92);
             groupBox68.TabIndex = 11;
             groupBox68.TabStop = false;
             groupBox68.Text = "Damage System Settings";
@@ -51,7 +51,7 @@
             // 
             CheckForBlockingObjectsCB.AutoSize = true;
             CheckForBlockingObjectsCB.ForeColor = Color.FromArgb(230, 230, 230);
-            CheckForBlockingObjectsCB.Location = new Point(115, 35);
+            CheckForBlockingObjectsCB.Location = new Point(115, 47);
             CheckForBlockingObjectsCB.Margin = new Padding(4, 3, 4, 3);
             CheckForBlockingObjectsCB.Name = "CheckForBlockingObjectsCB";
             CheckForBlockingObjectsCB.Size = new Size(171, 19);
@@ -64,7 +64,7 @@
             // 
             DSEnabledCB.AutoSize = true;
             DSEnabledCB.ForeColor = Color.FromArgb(230, 230, 230);
-            DSEnabledCB.Location = new Point(25, 35);
+            DSEnabledCB.Location = new Point(25, 47);
             DSEnabledCB.Margin = new Padding(4, 3, 4, 3);
             DSEnabledCB.Name = "DSEnabledCB";
             DSEnabledCB.Size = new Size(68, 19);
@@ -81,7 +81,7 @@
             Controls.Add(groupBox68);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionDamageControl";
-            Size = new Size(308, 80);
+            Size = new Size(308, 92);
             groupBox68.ResumeLayout(false);
             groupBox68.PerformLayout();
             ResumeLayout(false);

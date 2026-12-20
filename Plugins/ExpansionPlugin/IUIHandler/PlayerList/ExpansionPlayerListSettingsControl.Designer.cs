@@ -42,7 +42,7 @@
             groupBox10.Margin = new Padding(4, 3, 4, 3);
             groupBox10.Name = "groupBox10";
             groupBox10.Padding = new Padding(4, 3, 4, 3);
-            groupBox10.Size = new Size(172, 77);
+            groupBox10.Size = new Size(172, 89);
             groupBox10.TabIndex = 10;
             groupBox10.TabStop = false;
             groupBox10.Text = "Player List";
@@ -51,7 +51,7 @@
             // 
             EnablePlayerListCB.AutoSize = true;
             EnablePlayerListCB.ForeColor = Color.FromArgb(230, 230, 230);
-            EnablePlayerListCB.Location = new Point(28, 22);
+            EnablePlayerListCB.Location = new Point(28, 34);
             EnablePlayerListCB.Margin = new Padding(4, 3, 4, 3);
             EnablePlayerListCB.Name = "EnablePlayerListCB";
             EnablePlayerListCB.Size = new Size(117, 19);
@@ -64,7 +64,7 @@
             // 
             EnableTooltipCB.AutoSize = true;
             EnableTooltipCB.ForeColor = Color.FromArgb(230, 230, 230);
-            EnableTooltipCB.Location = new Point(28, 49);
+            EnableTooltipCB.Location = new Point(28, 61);
             EnableTooltipCB.Margin = new Padding(4, 3, 4, 3);
             EnableTooltipCB.Name = "EnableTooltipCB";
             EnableTooltipCB.Size = new Size(100, 19);
@@ -81,7 +81,7 @@
             Controls.Add(groupBox10);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionPlayerListSettingsControl";
-            Size = new Size(172, 77);
+            Size = new Size(172, 89);
             groupBox10.ResumeLayout(false);
             groupBox10.PerformLayout();
             ResumeLayout(false);

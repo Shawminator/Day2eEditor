@@ -40,7 +40,7 @@
             simpleChildrenUseDefaultAttributesGB.Margin = new Padding(4, 3, 4, 3);
             simpleChildrenUseDefaultAttributesGB.Name = "simpleChildrenUseDefaultAttributesGB";
             simpleChildrenUseDefaultAttributesGB.Padding = new Padding(4, 3, 4, 3);
-            simpleChildrenUseDefaultAttributesGB.Size = new Size(228, 60);
+            simpleChildrenUseDefaultAttributesGB.Size = new Size(228, 72);
             simpleChildrenUseDefaultAttributesGB.TabIndex = 232;
             simpleChildrenUseDefaultAttributesGB.TabStop = false;
             simpleChildrenUseDefaultAttributesGB.Text = "Simple Children Use Default Attributes";
@@ -48,7 +48,7 @@
             // simpleChildrenUseDefaultAttributesCB
             // 
             simpleChildrenUseDefaultAttributesCB.AutoSize = true;
-            simpleChildrenUseDefaultAttributesCB.Location = new Point(17, 27);
+            simpleChildrenUseDefaultAttributesCB.Location = new Point(17, 39);
             simpleChildrenUseDefaultAttributesCB.Margin = new Padding(4, 3, 4, 3);
             simpleChildrenUseDefaultAttributesCB.Name = "simpleChildrenUseDefaultAttributesCB";
             simpleChildrenUseDefaultAttributesCB.Size = new Size(15, 14);
@@ -63,7 +63,7 @@
             Controls.Add(simpleChildrenUseDefaultAttributesGB);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "SpawnGearsimpleChildrenUseDefaultAttributesControl";
-            Size = new Size(243, 76);
+            Size = new Size(243, 88);
             simpleChildrenUseDefaultAttributesGB.ResumeLayout(false);
             simpleChildrenUseDefaultAttributesGB.PerformLayout();
             ResumeLayout(false);

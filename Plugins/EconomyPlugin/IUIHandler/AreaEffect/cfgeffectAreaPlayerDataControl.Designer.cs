@@ -30,11 +30,11 @@
         {
             PlayerdataGB = new Day2eEditor.DarkGroupBox();
             darkLabel16 = new Label();
-            PPERequesterTypeTB = new TextBox();
+            PPERequesterTypeTB = new Day2eEditor.DarkTextBox();
             darkLabel15 = new Label();
-            TinyPartNameTB = new TextBox();
+            TinyPartNameTB = new Day2eEditor.DarkTextBox();
             darkLabel14 = new Label();
-            AroundPartNameTB = new TextBox();
+            AroundPartNameTB = new Day2eEditor.DarkTextBox();
             PlayerdataGB.SuspendLayout();
             SuspendLayout();
             // 
@@ -50,7 +50,7 @@
             PlayerdataGB.Margin = new Padding(4, 3, 4, 3);
             PlayerdataGB.Name = "PlayerdataGB";
             PlayerdataGB.Padding = new Padding(4, 3, 4, 3);
-            PlayerdataGB.Size = new Size(743, 110);
+            PlayerdataGB.Size = new Size(743, 122);
             PlayerdataGB.TabIndex = 160;
             PlayerdataGB.TabStop = false;
             // 
@@ -58,7 +58,7 @@
             // 
             darkLabel16.AutoSize = true;
             darkLabel16.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel16.Location = new Point(21, 82);
+            darkLabel16.Location = new Point(21, 94);
             darkLabel16.Margin = new Padding(4, 0, 4, 0);
             darkLabel16.Name = "darkLabel16";
             darkLabel16.Size = new Size(104, 15);
@@ -69,7 +69,7 @@
             // 
             PPERequesterTypeTB.BackColor = Color.FromArgb(56, 56, 56);
             PPERequesterTypeTB.ForeColor = Color.FromArgb(230, 230, 230);
-            PPERequesterTypeTB.Location = new Point(216, 78);
+            PPERequesterTypeTB.Location = new Point(216, 90);
             PPERequesterTypeTB.Margin = new Padding(4, 3, 4, 3);
             PPERequesterTypeTB.BorderStyle = BorderStyle.FixedSingle;
             PPERequesterTypeTB.Name = "PPERequesterTypeTB";
@@ -81,7 +81,7 @@
             // 
             darkLabel15.AutoSize = true;
             darkLabel15.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel15.Location = new Point(21, 52);
+            darkLabel15.Location = new Point(21, 64);
             darkLabel15.Margin = new Padding(4, 0, 4, 0);
             darkLabel15.Name = "darkLabel15";
             darkLabel15.Size = new Size(83, 15);
@@ -92,7 +92,7 @@
             // 
             TinyPartNameTB.BackColor = Color.FromArgb(56, 56, 56);
             TinyPartNameTB.ForeColor = Color.FromArgb(230, 230, 230);
-            TinyPartNameTB.Location = new Point(216, 48);
+            TinyPartNameTB.Location = new Point(216, 60);
             TinyPartNameTB.Margin = new Padding(4, 3, 4, 3);
             TinyPartNameTB.BorderStyle = BorderStyle.FixedSingle;
             TinyPartNameTB.Name = "TinyPartNameTB";
@@ -104,7 +104,7 @@
             // 
             darkLabel14.AutoSize = true;
             darkLabel14.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel14.Location = new Point(21, 22);
+            darkLabel14.Location = new Point(21, 34);
             darkLabel14.Margin = new Padding(4, 0, 4, 0);
             darkLabel14.Name = "darkLabel14";
             darkLabel14.Size = new Size(100, 15);
@@ -115,7 +115,7 @@
             // 
             AroundPartNameTB.BackColor = Color.FromArgb(56, 56, 56);
             AroundPartNameTB.ForeColor = Color.FromArgb(230, 230, 230);
-            AroundPartNameTB.Location = new Point(216, 18);
+            AroundPartNameTB.Location = new Point(216, 30);
             AroundPartNameTB.Margin = new Padding(4, 3, 4, 3);
             AroundPartNameTB.BorderStyle = BorderStyle.FixedSingle;
             AroundPartNameTB.Name = "AroundPartNameTB";
@@ -131,7 +131,7 @@
             Controls.Add(PlayerdataGB);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "cfgeffectAreaPlayerDataControl";
-            Size = new Size(752, 115);
+            Size = new Size(752, 127);
             PlayerdataGB.ResumeLayout(false);
             PlayerdataGB.PerformLayout();
             ResumeLayout(false);
@@ -140,10 +140,10 @@
         #endregion
         private Day2eEditor.DarkGroupBox PlayerdataGB;
         private Label darkLabel16;
-        private TextBox PPERequesterTypeTB;
+        private Day2eEditor.DarkTextBox PPERequesterTypeTB;
         private Label darkLabel15;
-        private TextBox TinyPartNameTB;
+        private Day2eEditor.DarkTextBox TinyPartNameTB;
         private Label darkLabel14;
-        private TextBox AroundPartNameTB;
+        private Day2eEditor.DarkTextBox AroundPartNameTB;
     }
 }

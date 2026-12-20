@@ -47,7 +47,7 @@
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
             groupBox1.Padding = new Padding(4, 3, 4, 3);
-            groupBox1.Size = new Size(435, 86);
+            groupBox1.Size = new Size(435, 98);
             groupBox1.TabIndex = 4;
             groupBox1.TabStop = false;
             groupBox1.Text = "General";
@@ -56,7 +56,7 @@
             //
             LootBoxLifetimeL.AutoSize = true;
             LootBoxLifetimeL.ForeColor = Color.FromArgb(230, 230, 230);
-            LootBoxLifetimeL.Location = new Point(11, 25);
+            LootBoxLifetimeL.Location = new Point(11, 37);
             LootBoxLifetimeL.Margin = new Padding(4, 0, 4, 0);
             LootBoxLifetimeL.Name = "LootBoxLifetimeL";
             LootBoxLifetimeL.Size = new Size(189, 15);
@@ -67,22 +67,22 @@
             //
             LootBoxLifetimeNUD.BackColor = Color.FromArgb(56, 56, 56);
             LootBoxLifetimeNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            LootBoxLifetimeNUD.Location = new Point(190, 22);
+            LootBoxLifetimeNUD.Location = new Point(190, 34);
             LootBoxLifetimeNUD.Margin = new Padding(4, 3, 4, 3);
             LootBoxLifetimeNUD.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             LootBoxLifetimeNUD.Minimum = new decimal(new int[] { 0, 0, 0, 0 });
             LootBoxLifetimeNUD.BorderStyle = BorderStyle.None;
+            LootBoxLifetimeNUD.TextAlign = HorizontalAlignment.Right;
             LootBoxLifetimeNUD.Name = "LootBoxLifetimeNUD";
             LootBoxLifetimeNUD.Size = new Size(230, 23);
             LootBoxLifetimeNUD.TabIndex = 1;
-            LootBoxLifetimeNUD.TextAlign = HorizontalAlignment.Center;
             LootBoxLifetimeNUD.ValueChanged += LootBoxLifetimeNUD_ValueChanged;
             //
             // StaticLootBoxEnabledL
             //
             StaticLootBoxEnabledL.AutoSize = true;
             StaticLootBoxEnabledL.ForeColor = Color.FromArgb(230, 230, 230);
-            StaticLootBoxEnabledL.Location = new Point(11, 54);
+            StaticLootBoxEnabledL.Location = new Point(11, 66);
             StaticLootBoxEnabledL.Margin = new Padding(4, 0, 4, 0);
             StaticLootBoxEnabledL.Name = "StaticLootBoxEnabledL";
             StaticLootBoxEnabledL.Size = new Size(161, 15);
@@ -92,7 +92,7 @@
             // StaticLootBoxEnabledCB
             //
             StaticLootBoxEnabledCB.AutoSize = true;
-            StaticLootBoxEnabledCB.Location = new Point(190, 54);
+            StaticLootBoxEnabledCB.Location = new Point(190, 66);
             StaticLootBoxEnabledCB.Margin = new Padding(4, 3, 4, 3);
             StaticLootBoxEnabledCB.Name = "StaticLootBoxEnabledCB";
             StaticLootBoxEnabledCB.Size = new Size(15, 14);
@@ -107,7 +107,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "CapareLootBoxGeneralControl";
-            Size = new Size(435, 92);
+            Size = new Size(435, 104);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)LootBoxLifetimeNUD).EndInit();

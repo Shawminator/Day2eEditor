@@ -45,7 +45,7 @@
             // 
             EnableQuestsCB.AutoSize = true;
             EnableQuestsCB.ForeColor = Color.FromArgb(230, 230, 230);
-            EnableQuestsCB.Location = new Point(183, 26);
+            EnableQuestsCB.Location = new Point(183, 38);
             EnableQuestsCB.Margin = new Padding(4, 3, 4, 3);
             EnableQuestsCB.Name = "EnableQuestsCB";
             EnableQuestsCB.Size = new Size(15, 14);
@@ -57,7 +57,7 @@
             // 
             darkLabel170.AutoSize = true;
             darkLabel170.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel170.Location = new Point(15, 85);
+            darkLabel170.Location = new Point(15, 97);
             darkLabel170.Margin = new Padding(4, 0, 4, 0);
             darkLabel170.Name = "darkLabel170";
             darkLabel170.Size = new Size(104, 15);
@@ -68,7 +68,7 @@
             // 
             darkLabel168.AutoSize = true;
             darkLabel168.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel168.Location = new Point(15, 115);
+            darkLabel168.Location = new Point(15, 127);
             darkLabel168.Margin = new Padding(4, 0, 4, 0);
             darkLabel168.Name = "darkLabel168";
             darkLabel168.Size = new Size(108, 15);
@@ -79,7 +79,7 @@
             // 
             EnableQuestLogTabCB.AutoSize = true;
             EnableQuestLogTabCB.ForeColor = Color.FromArgb(230, 230, 230);
-            EnableQuestLogTabCB.Location = new Point(183, 56);
+            EnableQuestLogTabCB.Location = new Point(183, 68);
             EnableQuestLogTabCB.Margin = new Padding(4, 3, 4, 3);
             EnableQuestLogTabCB.Name = "EnableQuestLogTabCB";
             EnableQuestLogTabCB.Size = new Size(15, 14);
@@ -91,7 +91,7 @@
             // 
             label1.AutoSize = true;
             label1.ForeColor = Color.FromArgb(230, 230, 230);
-            label1.Location = new Point(15, 55);
+            label1.Location = new Point(15, 67);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
             label1.Size = new Size(121, 15);
@@ -102,7 +102,7 @@
             // 
             label2.AutoSize = true;
             label2.ForeColor = Color.FromArgb(230, 230, 230);
-            label2.Location = new Point(15, 25);
+            label2.Location = new Point(15, 37);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
             label2.Size = new Size(81, 15);
@@ -123,7 +123,7 @@
             groupBox65.Margin = new Padding(4, 3, 4, 3);
             groupBox65.Name = "groupBox65";
             groupBox65.Padding = new Padding(4, 3, 4, 3);
-            groupBox65.Size = new Size(643, 142);
+            groupBox65.Size = new Size(643, 154);
             groupBox65.TabIndex = 17;
             groupBox65.TabStop = false;
             groupBox65.Text = "General";
@@ -132,7 +132,7 @@
             // 
             GroupQuestModeCB.FormattingEnabled = true;
             GroupQuestModeCB.Items.AddRange(new object[] { "Only group owners can accept and turn-in quests. ", "Only group owner can turn-in quest but all group members can accept them. ", "All group members can accept and turn-in quests." });
-            GroupQuestModeCB.Location = new Point(183, 112);
+            GroupQuestModeCB.Location = new Point(183, 124);
             GroupQuestModeCB.Margin = new Padding(4, 3, 4, 3);
             GroupQuestModeCB.BackColor = Color.FromArgb(56, 56, 56);
             GroupQuestModeCB.ForeColor = Color.FromArgb(230, 230, 230);
@@ -145,15 +145,15 @@
             // 
             MaxActiveQuestsNUD.BackColor = Color.FromArgb(56, 56, 56);
             MaxActiveQuestsNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            MaxActiveQuestsNUD.Location = new Point(183, 83);
+            MaxActiveQuestsNUD.Location = new Point(183, 95);
             MaxActiveQuestsNUD.Margin = new Padding(4, 3, 4, 3);
             MaxActiveQuestsNUD.Maximum = new decimal(new int[] { 1410065407, 2, 0, 0 });
             MaxActiveQuestsNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
             MaxActiveQuestsNUD.BorderStyle = BorderStyle.None;
+            MaxActiveQuestsNUD.TextAlign = HorizontalAlignment.Right;
             MaxActiveQuestsNUD.Name = "MaxActiveQuestsNUD";
             MaxActiveQuestsNUD.Size = new Size(121, 23);
             MaxActiveQuestsNUD.TabIndex = 14;
-            MaxActiveQuestsNUD.TextAlign = HorizontalAlignment.Center;
             MaxActiveQuestsNUD.ValueChanged += MaxActiveQuestsNUD_ValueChanged;
             // 
             // ExpansionQuestSettingsGeneralControl
@@ -164,7 +164,7 @@
             Controls.Add(groupBox65);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionQuestSettingsGeneralControl";
-            Size = new Size(643, 142);
+            Size = new Size(643, 154);
             groupBox65.ResumeLayout(false);
             groupBox65.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)MaxActiveQuestsNUD).EndInit();

@@ -126,7 +126,7 @@
             groupBox25.Margin = new Padding(4, 3, 4, 3);
             groupBox25.Name = "groupBox25";
             groupBox25.Padding = new Padding(4, 3, 4, 3);
-            groupBox25.Size = new Size(704, 597);
+            groupBox25.Size = new Size(704, 657);
             groupBox25.TabIndex = 83;
             groupBox25.TabStop = false;
             groupBox25.Text = "Player Data";
@@ -137,11 +137,11 @@
             groupBox96.Controls.Add(label201);
             groupBox96.Controls.Add(staticModeCB);
             groupBox96.Controls.Add(label200);
-            groupBox96.Location = new Point(7, 490);
+            groupBox96.Location = new Point(7, 538);
             groupBox96.Margin = new Padding(4, 3, 4, 3);
             groupBox96.Name = "groupBox96";
             groupBox96.Padding = new Padding(4, 3, 4, 3);
-            groupBox96.Size = new Size(682, 99);
+            groupBox96.Size = new Size(682, 111);
             groupBox96.TabIndex = 79;
             groupBox96.TabStop = false;
             groupBox96.Text = "Weapon Obstruction Data";
@@ -151,7 +151,7 @@
             dynamicModeCB.BackColor = Color.FromArgb(56, 56, 56);
             dynamicModeCB.ForeColor = Color.FromArgb(230, 230, 230);
             dynamicModeCB.FormattingEnabled = true;
-            dynamicModeCB.Location = new Point(102, 55);
+            dynamicModeCB.Location = new Point(102, 67);
             dynamicModeCB.Margin = new Padding(4, 3, 4, 3);
             dynamicModeCB.Name = "dynamicModeCB";
             dynamicModeCB.Size = new Size(568, 23);
@@ -161,7 +161,7 @@
             // label201
             // 
             label201.AutoSize = true;
-            label201.Location = new Point(10, 59);
+            label201.Location = new Point(10, 71);
             label201.Margin = new Padding(4, 0, 4, 0);
             label201.Name = "label201";
             label201.Size = new Size(88, 15);
@@ -173,7 +173,7 @@
             staticModeCB.BackColor = Color.FromArgb(56, 56, 56);
             staticModeCB.ForeColor = Color.FromArgb(230, 230, 230);
             staticModeCB.FormattingEnabled = true;
-            staticModeCB.Location = new Point(102, 24);
+            staticModeCB.Location = new Point(102, 36);
             staticModeCB.Margin = new Padding(4, 3, 4, 3);
             staticModeCB.Name = "staticModeCB";
             staticModeCB.Size = new Size(568, 23);
@@ -183,7 +183,7 @@
             // label200
             // 
             label200.AutoSize = true;
-            label200.Location = new Point(10, 28);
+            label200.Location = new Point(10, 40);
             label200.Margin = new Padding(4, 0, 4, 0);
             label200.Name = "label200";
             label200.Size = new Size(70, 15);
@@ -193,7 +193,7 @@
             // allowStaminaAffectInertiaCB
             // 
             allowStaminaAffectInertiaCB.AutoSize = true;
-            allowStaminaAffectInertiaCB.Location = new Point(599, 427);
+            allowStaminaAffectInertiaCB.Location = new Point(599, 451);
             allowStaminaAffectInertiaCB.Margin = new Padding(4, 3, 4, 3);
             allowStaminaAffectInertiaCB.Name = "allowStaminaAffectInertiaCB";
             allowStaminaAffectInertiaCB.Size = new Size(15, 14);
@@ -208,11 +208,11 @@
             groupBox61.Controls.Add(label132);
             groupBox61.Controls.Add(staminaDepletionSpeedNUD);
             groupBox61.Controls.Add(label138);
-            groupBox61.Location = new Point(7, 372);
+            groupBox61.Location = new Point(7, 408);
             groupBox61.Margin = new Padding(4, 3, 4, 3);
             groupBox61.Name = "groupBox61";
             groupBox61.Padding = new Padding(4, 3, 4, 3);
-            groupBox61.Size = new Size(344, 112);
+            groupBox61.Size = new Size(344, 124);
             groupBox61.TabIndex = 72;
             groupBox61.TabStop = false;
             groupBox61.Text = "Drowning Data";
@@ -222,21 +222,21 @@
             shockDepletionSpeedNUD.BackColor = Color.FromArgb(56, 56, 56);
             shockDepletionSpeedNUD.DecimalPlaces = 2;
             shockDepletionSpeedNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            shockDepletionSpeedNUD.Location = new Point(250, 82);
+            shockDepletionSpeedNUD.Location = new Point(250, 94);
             shockDepletionSpeedNUD.Margin = new Padding(4, 3, 4, 3);
             shockDepletionSpeedNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             shockDepletionSpeedNUD.BorderStyle = BorderStyle.None;
+            shockDepletionSpeedNUD.TextAlign = HorizontalAlignment.Right;
             shockDepletionSpeedNUD.Name = "shockDepletionSpeedNUD";
             shockDepletionSpeedNUD.Size = new Size(79, 23);
             shockDepletionSpeedNUD.TabIndex = 72;
-            shockDepletionSpeedNUD.TextAlign = HorizontalAlignment.Center;
             shockDepletionSpeedNUD.ValueChanged += shockDepletionSpeedNUD_ValueChanged;
             // 
             // label139
             // 
             label139.AutoSize = true;
             label139.ForeColor = Color.FromArgb(230, 230, 230);
-            label139.Location = new Point(7, 87);
+            label139.Location = new Point(7, 99);
             label139.Margin = new Padding(4, 0, 4, 0);
             label139.Name = "label139";
             label139.Size = new Size(127, 15);
@@ -248,21 +248,21 @@
             healthDepletionSpeedNUD.BackColor = Color.FromArgb(56, 56, 56);
             healthDepletionSpeedNUD.DecimalPlaces = 2;
             healthDepletionSpeedNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            healthDepletionSpeedNUD.Location = new Point(250, 52);
+            healthDepletionSpeedNUD.Location = new Point(250, 64);
             healthDepletionSpeedNUD.Margin = new Padding(4, 3, 4, 3);
             healthDepletionSpeedNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             healthDepletionSpeedNUD.BorderStyle = BorderStyle.None;
+            healthDepletionSpeedNUD.TextAlign = HorizontalAlignment.Right;
             healthDepletionSpeedNUD.Name = "healthDepletionSpeedNUD";
             healthDepletionSpeedNUD.Size = new Size(79, 23);
             healthDepletionSpeedNUD.TabIndex = 70;
-            healthDepletionSpeedNUD.TextAlign = HorizontalAlignment.Center;
             healthDepletionSpeedNUD.ValueChanged += healthDepletionSpeedNUD_ValueChanged;
             // 
             // label132
             // 
             label132.AutoSize = true;
             label132.ForeColor = Color.FromArgb(230, 230, 230);
-            label132.Location = new Point(7, 57);
+            label132.Location = new Point(7, 69);
             label132.Margin = new Padding(4, 0, 4, 0);
             label132.Name = "label132";
             label132.Size = new Size(129, 15);
@@ -274,21 +274,21 @@
             staminaDepletionSpeedNUD.BackColor = Color.FromArgb(56, 56, 56);
             staminaDepletionSpeedNUD.DecimalPlaces = 2;
             staminaDepletionSpeedNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            staminaDepletionSpeedNUD.Location = new Point(250, 22);
+            staminaDepletionSpeedNUD.Location = new Point(250, 34);
             staminaDepletionSpeedNUD.Margin = new Padding(4, 3, 4, 3);
             staminaDepletionSpeedNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             staminaDepletionSpeedNUD.BorderStyle = BorderStyle.None;
+            staminaDepletionSpeedNUD.TextAlign = HorizontalAlignment.Right;
             staminaDepletionSpeedNUD.Name = "staminaDepletionSpeedNUD";
             staminaDepletionSpeedNUD.Size = new Size(79, 23);
             staminaDepletionSpeedNUD.TabIndex = 68;
-            staminaDepletionSpeedNUD.TextAlign = HorizontalAlignment.Center;
             staminaDepletionSpeedNUD.ValueChanged += staminaDepletionSpeedNUD_ValueChanged;
             // 
             // label138
             // 
             label138.AutoSize = true;
             label138.ForeColor = Color.FromArgb(230, 230, 230);
-            label138.Location = new Point(7, 27);
+            label138.Location = new Point(7, 39);
             label138.Margin = new Padding(4, 0, 4, 0);
             label138.Name = "label138";
             label138.Size = new Size(138, 15);
@@ -308,11 +308,11 @@
             groupBox60.Controls.Add(label136);
             groupBox60.Controls.Add(timeToStrafeJogNUD);
             groupBox60.Controls.Add(label137);
-            groupBox60.Location = new Point(358, 253);
+            groupBox60.Location = new Point(358, 277);
             groupBox60.Margin = new Padding(4, 3, 4, 3);
             groupBox60.Name = "groupBox60";
             groupBox60.Padding = new Padding(4, 3, 4, 3);
-            groupBox60.Size = new Size(331, 231);
+            groupBox60.Size = new Size(331, 243);
             groupBox60.TabIndex = 77;
             groupBox60.TabStop = false;
             groupBox60.Text = "Movement Data";
@@ -321,7 +321,7 @@
             // 
             label146.AutoSize = true;
             label146.ForeColor = Color.FromArgb(230, 230, 230);
-            label146.Location = new Point(7, 173);
+            label146.Location = new Point(7, 185);
             label146.Margin = new Padding(4, 0, 4, 0);
             label146.Name = "label146";
             label146.Size = new Size(154, 15);
@@ -333,21 +333,21 @@
             rotationSpeedSprintNUD.BackColor = Color.FromArgb(56, 56, 56);
             rotationSpeedSprintNUD.DecimalPlaces = 2;
             rotationSpeedSprintNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            rotationSpeedSprintNUD.Location = new Point(240, 144);
+            rotationSpeedSprintNUD.Location = new Point(240, 156);
             rotationSpeedSprintNUD.Margin = new Padding(4, 3, 4, 3);
             rotationSpeedSprintNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             rotationSpeedSprintNUD.BorderStyle = BorderStyle.None;
+            rotationSpeedSprintNUD.TextAlign = HorizontalAlignment.Right;
             rotationSpeedSprintNUD.Name = "rotationSpeedSprintNUD";
             rotationSpeedSprintNUD.Size = new Size(79, 23);
             rotationSpeedSprintNUD.TabIndex = 76;
-            rotationSpeedSprintNUD.TextAlign = HorizontalAlignment.Center;
             rotationSpeedSprintNUD.ValueChanged += rotationSpeedSprintNUD_ValueChanged;
             // 
             // label133
             // 
             label133.AutoSize = true;
             label133.ForeColor = Color.FromArgb(230, 230, 230);
-            label133.Location = new Point(7, 144);
+            label133.Location = new Point(7, 156);
             label133.Margin = new Padding(4, 0, 4, 0);
             label133.Name = "label133";
             label133.Size = new Size(118, 15);
@@ -359,21 +359,21 @@
             timeToStrafeSprintNUD.BackColor = Color.FromArgb(56, 56, 56);
             timeToStrafeSprintNUD.DecimalPlaces = 2;
             timeToStrafeSprintNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            timeToStrafeSprintNUD.Location = new Point(240, 114);
+            timeToStrafeSprintNUD.Location = new Point(240, 126);
             timeToStrafeSprintNUD.Margin = new Padding(4, 3, 4, 3);
             timeToStrafeSprintNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             timeToStrafeSprintNUD.BorderStyle = BorderStyle.None;
+            timeToStrafeSprintNUD.TextAlign = HorizontalAlignment.Right;
             timeToStrafeSprintNUD.Name = "timeToStrafeSprintNUD";
             timeToStrafeSprintNUD.Size = new Size(79, 23);
             timeToStrafeSprintNUD.TabIndex = 74;
-            timeToStrafeSprintNUD.TextAlign = HorizontalAlignment.Center;
             timeToStrafeSprintNUD.ValueChanged += timeToStrafeSprintNUD_ValueChanged;
             // 
             // label134
             // 
             label134.AutoSize = true;
             label134.ForeColor = Color.FromArgb(230, 230, 230);
-            label134.Location = new Point(7, 117);
+            label134.Location = new Point(7, 129);
             label134.Margin = new Padding(4, 0, 4, 0);
             label134.Name = "label134";
             label134.Size = new Size(114, 15);
@@ -385,21 +385,21 @@
             timeToSprintNUD.BackColor = Color.FromArgb(56, 56, 56);
             timeToSprintNUD.DecimalPlaces = 2;
             timeToSprintNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            timeToSprintNUD.Location = new Point(240, 84);
+            timeToSprintNUD.Location = new Point(240, 96);
             timeToSprintNUD.Margin = new Padding(4, 3, 4, 3);
             timeToSprintNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             timeToSprintNUD.BorderStyle = BorderStyle.None;
+            timeToSprintNUD.TextAlign = HorizontalAlignment.Right;
             timeToSprintNUD.Name = "timeToSprintNUD";
             timeToSprintNUD.Size = new Size(79, 23);
             timeToSprintNUD.TabIndex = 72;
-            timeToSprintNUD.TextAlign = HorizontalAlignment.Center;
             timeToSprintNUD.ValueChanged += timeToSprintNUD_ValueChanged;
             // 
             // label135
             // 
             label135.AutoSize = true;
             label135.ForeColor = Color.FromArgb(230, 230, 230);
-            label135.Location = new Point(7, 87);
+            label135.Location = new Point(7, 99);
             label135.Margin = new Padding(4, 0, 4, 0);
             label135.Name = "label135";
             label135.Size = new Size(81, 15);
@@ -411,21 +411,21 @@
             rotationSpeedJogNUD.BackColor = Color.FromArgb(56, 56, 56);
             rotationSpeedJogNUD.DecimalPlaces = 2;
             rotationSpeedJogNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            rotationSpeedJogNUD.Location = new Point(240, 54);
+            rotationSpeedJogNUD.Location = new Point(240, 66);
             rotationSpeedJogNUD.Margin = new Padding(4, 3, 4, 3);
             rotationSpeedJogNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             rotationSpeedJogNUD.BorderStyle = BorderStyle.None;
+            rotationSpeedJogNUD.TextAlign = HorizontalAlignment.Right;
             rotationSpeedJogNUD.Name = "rotationSpeedJogNUD";
             rotationSpeedJogNUD.Size = new Size(79, 23);
             rotationSpeedJogNUD.TabIndex = 70;
-            rotationSpeedJogNUD.TextAlign = HorizontalAlignment.Center;
             rotationSpeedJogNUD.ValueChanged += rotationSpeedJogNUD_ValueChanged;
             // 
             // label136
             // 
             label136.AutoSize = true;
             label136.ForeColor = Color.FromArgb(230, 230, 230);
-            label136.Location = new Point(7, 57);
+            label136.Location = new Point(7, 69);
             label136.Margin = new Padding(4, 0, 4, 0);
             label136.Name = "label136";
             label136.Size = new Size(105, 15);
@@ -437,21 +437,21 @@
             timeToStrafeJogNUD.BackColor = Color.FromArgb(56, 56, 56);
             timeToStrafeJogNUD.DecimalPlaces = 2;
             timeToStrafeJogNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            timeToStrafeJogNUD.Location = new Point(240, 24);
+            timeToStrafeJogNUD.Location = new Point(240, 36);
             timeToStrafeJogNUD.Margin = new Padding(4, 3, 4, 3);
             timeToStrafeJogNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             timeToStrafeJogNUD.BorderStyle = BorderStyle.None;
+            timeToStrafeJogNUD.TextAlign = HorizontalAlignment.Right;
             timeToStrafeJogNUD.Name = "timeToStrafeJogNUD";
             timeToStrafeJogNUD.Size = new Size(79, 23);
             timeToStrafeJogNUD.TabIndex = 68;
-            timeToStrafeJogNUD.TextAlign = HorizontalAlignment.Center;
             timeToStrafeJogNUD.ValueChanged += timeToStrafeJogNUD_ValueChanged;
             // 
             // label137
             // 
             label137.AutoSize = true;
             label137.ForeColor = Color.FromArgb(230, 230, 230);
-            label137.Location = new Point(7, 27);
+            label137.Location = new Point(7, 39);
             label137.Margin = new Padding(4, 0, 4, 0);
             label137.Name = "label137";
             label137.Size = new Size(101, 15);
@@ -465,11 +465,11 @@
             groupBox56.Controls.Add(label104);
             groupBox56.Controls.Add(shockRefillSpeedConsciousNUD);
             groupBox56.Controls.Add(label105);
-            groupBox56.Location = new Point(7, 253);
+            groupBox56.Location = new Point(7, 277);
             groupBox56.Margin = new Padding(4, 3, 4, 3);
             groupBox56.Name = "groupBox56";
             groupBox56.Padding = new Padding(4, 3, 4, 3);
-            groupBox56.Size = new Size(344, 112);
+            groupBox56.Size = new Size(344, 124);
             groupBox56.TabIndex = 2;
             groupBox56.TabStop = false;
             groupBox56.Text = "ShockHandlingData";
@@ -477,7 +477,7 @@
             // allowRefillSpeedModifierCB
             // 
             allowRefillSpeedModifierCB.AutoSize = true;
-            allowRefillSpeedModifierCB.Location = new Point(10, 85);
+            allowRefillSpeedModifierCB.Location = new Point(10, 97);
             allowRefillSpeedModifierCB.Margin = new Padding(4, 3, 4, 3);
             allowRefillSpeedModifierCB.Name = "allowRefillSpeedModifierCB";
             allowRefillSpeedModifierCB.Size = new Size(166, 19);
@@ -490,21 +490,21 @@
             shockRefillSpeedUnconsciousNUD.BackColor = Color.FromArgb(56, 56, 56);
             shockRefillSpeedUnconsciousNUD.DecimalPlaces = 2;
             shockRefillSpeedUnconsciousNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            shockRefillSpeedUnconsciousNUD.Location = new Point(250, 52);
+            shockRefillSpeedUnconsciousNUD.Location = new Point(250, 64);
             shockRefillSpeedUnconsciousNUD.Margin = new Padding(4, 3, 4, 3);
             shockRefillSpeedUnconsciousNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             shockRefillSpeedUnconsciousNUD.BorderStyle = BorderStyle.None;
+            shockRefillSpeedUnconsciousNUD.TextAlign = HorizontalAlignment.Right;
             shockRefillSpeedUnconsciousNUD.Name = "shockRefillSpeedUnconsciousNUD";
             shockRefillSpeedUnconsciousNUD.Size = new Size(79, 23);
             shockRefillSpeedUnconsciousNUD.TabIndex = 70;
-            shockRefillSpeedUnconsciousNUD.TextAlign = HorizontalAlignment.Center;
             shockRefillSpeedUnconsciousNUD.ValueChanged += shockRefillSpeedUnconsciousNUD_ValueChanged;
             // 
             // label104
             // 
             label104.AutoSize = true;
             label104.ForeColor = Color.FromArgb(230, 230, 230);
-            label104.Location = new Point(7, 57);
+            label104.Location = new Point(7, 69);
             label104.Margin = new Padding(4, 0, 4, 0);
             label104.Name = "label104";
             label104.Size = new Size(173, 15);
@@ -516,21 +516,21 @@
             shockRefillSpeedConsciousNUD.BackColor = Color.FromArgb(56, 56, 56);
             shockRefillSpeedConsciousNUD.DecimalPlaces = 2;
             shockRefillSpeedConsciousNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            shockRefillSpeedConsciousNUD.Location = new Point(250, 22);
+            shockRefillSpeedConsciousNUD.Location = new Point(250, 34);
             shockRefillSpeedConsciousNUD.Margin = new Padding(4, 3, 4, 3);
             shockRefillSpeedConsciousNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             shockRefillSpeedConsciousNUD.BorderStyle = BorderStyle.None;
+            shockRefillSpeedConsciousNUD.TextAlign = HorizontalAlignment.Right;
             shockRefillSpeedConsciousNUD.Name = "shockRefillSpeedConsciousNUD";
             shockRefillSpeedConsciousNUD.Size = new Size(79, 23);
             shockRefillSpeedConsciousNUD.TabIndex = 68;
-            shockRefillSpeedConsciousNUD.TextAlign = HorizontalAlignment.Center;
             shockRefillSpeedConsciousNUD.ValueChanged += shockRefillSpeedConsciousNUD_ValueChanged;
             // 
             // label105
             // 
             label105.AutoSize = true;
             label105.ForeColor = Color.FromArgb(230, 230, 230);
-            label105.Location = new Point(7, 27);
+            label105.Location = new Point(7, 39);
             label105.Margin = new Padding(4, 0, 4, 0);
             label105.Name = "label105";
             label105.Size = new Size(160, 15);
@@ -561,11 +561,11 @@
             groupBox26.Controls.Add(label47);
             groupBox26.Controls.Add(sprintStaminaModifierErcNUD);
             groupBox26.Controls.Add(label46);
-            groupBox26.Location = new Point(7, 43);
+            groupBox26.Location = new Point(7, 55);
             groupBox26.Margin = new Padding(4, 3, 4, 3);
             groupBox26.Name = "groupBox26";
             groupBox26.Padding = new Padding(4, 3, 4, 3);
-            groupBox26.Size = new Size(682, 203);
+            groupBox26.Size = new Size(682, 215);
             groupBox26.TabIndex = 1;
             groupBox26.TabStop = false;
             groupBox26.Text = "Stamina";
@@ -574,7 +574,7 @@
             // 
             label145.AutoSize = true;
             label145.ForeColor = Color.FromArgb(230, 230, 230);
-            label145.Location = new Point(349, 114);
+            label145.Location = new Point(349, 126);
             label145.Margin = new Padding(4, 0, 4, 0);
             label145.Name = "label145";
             label145.Size = new Size(196, 15);
@@ -586,21 +586,21 @@
             holdBreathStaminaModifierNUD.BackColor = Color.FromArgb(56, 56, 56);
             holdBreathStaminaModifierNUD.DecimalPlaces = 2;
             holdBreathStaminaModifierNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            holdBreathStaminaModifierNUD.Location = new Point(592, 142);
+            holdBreathStaminaModifierNUD.Location = new Point(592, 154);
             holdBreathStaminaModifierNUD.Margin = new Padding(4, 3, 4, 3);
             holdBreathStaminaModifierNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             holdBreathStaminaModifierNUD.BorderStyle = BorderStyle.None;
+            holdBreathStaminaModifierNUD.TextAlign = HorizontalAlignment.Right;
             holdBreathStaminaModifierNUD.Name = "holdBreathStaminaModifierNUD";
             holdBreathStaminaModifierNUD.Size = new Size(79, 23);
             holdBreathStaminaModifierNUD.TabIndex = 85;
-            holdBreathStaminaModifierNUD.TextAlign = HorizontalAlignment.Center;
             holdBreathStaminaModifierNUD.ValueChanged += holdBreathStaminaModifierNUD_ValueChanged;
             // 
             // label141
             // 
             label141.AutoSize = true;
             label141.ForeColor = Color.FromArgb(230, 230, 230);
-            label141.Location = new Point(349, 144);
+            label141.Location = new Point(349, 156);
             label141.Margin = new Padding(4, 0, 4, 0);
             label141.Name = "label141";
             label141.Size = new Size(164, 15);
@@ -612,14 +612,14 @@
             obstacleTraversalStaminaModifierNUD.BackColor = Color.FromArgb(56, 56, 56);
             obstacleTraversalStaminaModifierNUD.DecimalPlaces = 2;
             obstacleTraversalStaminaModifierNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            obstacleTraversalStaminaModifierNUD.Location = new Point(592, 112);
+            obstacleTraversalStaminaModifierNUD.Location = new Point(592, 124);
             obstacleTraversalStaminaModifierNUD.Margin = new Padding(4, 3, 4, 3);
             obstacleTraversalStaminaModifierNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             obstacleTraversalStaminaModifierNUD.BorderStyle = BorderStyle.None;
+            obstacleTraversalStaminaModifierNUD.TextAlign = HorizontalAlignment.Right;
             obstacleTraversalStaminaModifierNUD.Name = "obstacleTraversalStaminaModifierNUD";
             obstacleTraversalStaminaModifierNUD.Size = new Size(79, 23);
             obstacleTraversalStaminaModifierNUD.TabIndex = 83;
-            obstacleTraversalStaminaModifierNUD.TextAlign = HorizontalAlignment.Center;
             obstacleTraversalStaminaModifierNUD.ValueChanged += obstacleTraversalStaminaModifierNUD_ValueChanged;
             // 
             // meleeStaminaModifierNUD
@@ -627,21 +627,21 @@
             meleeStaminaModifierNUD.BackColor = Color.FromArgb(56, 56, 56);
             meleeStaminaModifierNUD.DecimalPlaces = 2;
             meleeStaminaModifierNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            meleeStaminaModifierNUD.Location = new Point(592, 82);
+            meleeStaminaModifierNUD.Location = new Point(592, 94);
             meleeStaminaModifierNUD.Margin = new Padding(4, 3, 4, 3);
             meleeStaminaModifierNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             meleeStaminaModifierNUD.BorderStyle = BorderStyle.None;
+            meleeStaminaModifierNUD.TextAlign = HorizontalAlignment.Right;
             meleeStaminaModifierNUD.Name = "meleeStaminaModifierNUD";
             meleeStaminaModifierNUD.Size = new Size(79, 23);
             meleeStaminaModifierNUD.TabIndex = 82;
-            meleeStaminaModifierNUD.TextAlign = HorizontalAlignment.Center;
             meleeStaminaModifierNUD.ValueChanged += meleeStaminaModifierNUD_ValueChanged;
             // 
             // label142
             // 
             label142.AutoSize = true;
             label142.ForeColor = Color.FromArgb(230, 230, 230);
-            label142.Location = new Point(349, 87);
+            label142.Location = new Point(349, 99);
             label142.Margin = new Padding(4, 0, 4, 0);
             label142.Name = "label142";
             label142.Size = new Size(133, 15);
@@ -653,21 +653,21 @@
             sprintLadderStaminaModifierNUD.BackColor = Color.FromArgb(56, 56, 56);
             sprintLadderStaminaModifierNUD.DecimalPlaces = 2;
             sprintLadderStaminaModifierNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            sprintLadderStaminaModifierNUD.Location = new Point(592, 52);
+            sprintLadderStaminaModifierNUD.Location = new Point(592, 64);
             sprintLadderStaminaModifierNUD.Margin = new Padding(4, 3, 4, 3);
             sprintLadderStaminaModifierNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             sprintLadderStaminaModifierNUD.BorderStyle = BorderStyle.None;
+            sprintLadderStaminaModifierNUD.TextAlign = HorizontalAlignment.Right;
             sprintLadderStaminaModifierNUD.Name = "sprintLadderStaminaModifierNUD";
             sprintLadderStaminaModifierNUD.Size = new Size(79, 23);
             sprintLadderStaminaModifierNUD.TabIndex = 80;
-            sprintLadderStaminaModifierNUD.TextAlign = HorizontalAlignment.Center;
             sprintLadderStaminaModifierNUD.ValueChanged += sprintLadderStaminaModifierNUD_ValueChanged;
             // 
             // label143
             // 
             label143.AutoSize = true;
             label143.ForeColor = Color.FromArgb(230, 230, 230);
-            label143.Location = new Point(349, 57);
+            label143.Location = new Point(349, 69);
             label143.Margin = new Padding(4, 0, 4, 0);
             label143.Name = "label143";
             label143.Size = new Size(171, 15);
@@ -679,21 +679,21 @@
             sprintSwimmingStaminaModifierNUD.BackColor = Color.FromArgb(56, 56, 56);
             sprintSwimmingStaminaModifierNUD.DecimalPlaces = 2;
             sprintSwimmingStaminaModifierNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            sprintSwimmingStaminaModifierNUD.Location = new Point(592, 22);
+            sprintSwimmingStaminaModifierNUD.Location = new Point(592, 34);
             sprintSwimmingStaminaModifierNUD.Margin = new Padding(4, 3, 4, 3);
             sprintSwimmingStaminaModifierNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             sprintSwimmingStaminaModifierNUD.BorderStyle = BorderStyle.None;
+            sprintSwimmingStaminaModifierNUD.TextAlign = HorizontalAlignment.Right;
             sprintSwimmingStaminaModifierNUD.Name = "sprintSwimmingStaminaModifierNUD";
             sprintSwimmingStaminaModifierNUD.Size = new Size(79, 23);
             sprintSwimmingStaminaModifierNUD.TabIndex = 78;
-            sprintSwimmingStaminaModifierNUD.TextAlign = HorizontalAlignment.Center;
             sprintSwimmingStaminaModifierNUD.ValueChanged += sprintSwimmingStaminaModifierNUD_ValueChanged;
             // 
             // label144
             // 
             label144.AutoSize = true;
             label144.ForeColor = Color.FromArgb(230, 230, 230);
-            label144.Location = new Point(349, 27);
+            label144.Location = new Point(349, 39);
             label144.Margin = new Padding(4, 0, 4, 0);
             label144.Name = "label144";
             label144.Size = new Size(192, 15);
@@ -705,21 +705,21 @@
             staminaMinCapNUD.BackColor = Color.FromArgb(56, 56, 56);
             staminaMinCapNUD.DecimalPlaces = 2;
             staminaMinCapNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            staminaMinCapNUD.Location = new Point(250, 172);
+            staminaMinCapNUD.Location = new Point(250, 184);
             staminaMinCapNUD.Margin = new Padding(4, 3, 4, 3);
             staminaMinCapNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             staminaMinCapNUD.BorderStyle = BorderStyle.None;
+            staminaMinCapNUD.TextAlign = HorizontalAlignment.Right;
             staminaMinCapNUD.Name = "staminaMinCapNUD";
             staminaMinCapNUD.Size = new Size(79, 23);
             staminaMinCapNUD.TabIndex = 70;
-            staminaMinCapNUD.TextAlign = HorizontalAlignment.Center;
             staminaMinCapNUD.ValueChanged += staminaMinCapNUD_ValueChanged;
             // 
             // label51
             // 
             label51.AutoSize = true;
             label51.ForeColor = Color.FromArgb(230, 230, 230);
-            label51.Location = new Point(7, 177);
+            label51.Location = new Point(7, 189);
             label51.Margin = new Padding(4, 0, 4, 0);
             label51.Name = "label51";
             label51.Size = new Size(98, 15);
@@ -731,21 +731,21 @@
             staminaKgToStaminaPercentPenaltyNUD.BackColor = Color.FromArgb(56, 56, 56);
             staminaKgToStaminaPercentPenaltyNUD.DecimalPlaces = 2;
             staminaKgToStaminaPercentPenaltyNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            staminaKgToStaminaPercentPenaltyNUD.Location = new Point(250, 142);
+            staminaKgToStaminaPercentPenaltyNUD.Location = new Point(250, 154);
             staminaKgToStaminaPercentPenaltyNUD.Margin = new Padding(4, 3, 4, 3);
             staminaKgToStaminaPercentPenaltyNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             staminaKgToStaminaPercentPenaltyNUD.BorderStyle = BorderStyle.None;
+            staminaKgToStaminaPercentPenaltyNUD.TextAlign = HorizontalAlignment.Right;
             staminaKgToStaminaPercentPenaltyNUD.Name = "staminaKgToStaminaPercentPenaltyNUD";
             staminaKgToStaminaPercentPenaltyNUD.Size = new Size(79, 23);
             staminaKgToStaminaPercentPenaltyNUD.TabIndex = 76;
-            staminaKgToStaminaPercentPenaltyNUD.TextAlign = HorizontalAlignment.Center;
             staminaKgToStaminaPercentPenaltyNUD.ValueChanged += staminaKgToStaminaPercentPenaltyNUD_ValueChanged;
             // 
             // label50
             // 
             label50.AutoSize = true;
             label50.ForeColor = Color.FromArgb(230, 230, 230);
-            label50.Location = new Point(7, 144);
+            label50.Location = new Point(7, 156);
             label50.Margin = new Padding(4, 0, 4, 0);
             label50.Name = "label50";
             label50.Size = new Size(207, 15);
@@ -757,21 +757,21 @@
             staminaMaxNUD.BackColor = Color.FromArgb(56, 56, 56);
             staminaMaxNUD.DecimalPlaces = 2;
             staminaMaxNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            staminaMaxNUD.Location = new Point(250, 112);
+            staminaMaxNUD.Location = new Point(250, 124);
             staminaMaxNUD.Margin = new Padding(4, 3, 4, 3);
             staminaMaxNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             staminaMaxNUD.BorderStyle = BorderStyle.None;
+            staminaMaxNUD.TextAlign = HorizontalAlignment.Right;
             staminaMaxNUD.Name = "staminaMaxNUD";
             staminaMaxNUD.Size = new Size(79, 23);
             staminaMaxNUD.TabIndex = 74;
-            staminaMaxNUD.TextAlign = HorizontalAlignment.Center;
             staminaMaxNUD.ValueChanged += staminaMaxNUD_ValueChanged;
             // 
             // label49
             // 
             label49.AutoSize = true;
             label49.ForeColor = Color.FromArgb(230, 230, 230);
-            label49.Location = new Point(7, 117);
+            label49.Location = new Point(7, 129);
             label49.Margin = new Padding(4, 0, 4, 0);
             label49.Name = "label49";
             label49.Size = new Size(75, 15);
@@ -783,21 +783,21 @@
             staminaWeightLimitThresholdNUD.BackColor = Color.FromArgb(56, 56, 56);
             staminaWeightLimitThresholdNUD.DecimalPlaces = 2;
             staminaWeightLimitThresholdNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            staminaWeightLimitThresholdNUD.Location = new Point(250, 82);
+            staminaWeightLimitThresholdNUD.Location = new Point(250, 94);
             staminaWeightLimitThresholdNUD.Margin = new Padding(4, 3, 4, 3);
             staminaWeightLimitThresholdNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             staminaWeightLimitThresholdNUD.BorderStyle = BorderStyle.None;
+            staminaWeightLimitThresholdNUD.TextAlign = HorizontalAlignment.Right;
             staminaWeightLimitThresholdNUD.Name = "staminaWeightLimitThresholdNUD";
             staminaWeightLimitThresholdNUD.Size = new Size(79, 23);
             staminaWeightLimitThresholdNUD.TabIndex = 72;
-            staminaWeightLimitThresholdNUD.TextAlign = HorizontalAlignment.Center;
             staminaWeightLimitThresholdNUD.ValueChanged += staminaWeightLimitThresholdNUD_ValueChanged;
             // 
             // label48
             // 
             label48.AutoSize = true;
             label48.ForeColor = Color.FromArgb(230, 230, 230);
-            label48.Location = new Point(7, 87);
+            label48.Location = new Point(7, 99);
             label48.Margin = new Padding(4, 0, 4, 0);
             label48.Name = "label48";
             label48.Size = new Size(177, 15);
@@ -809,21 +809,21 @@
             sprintStaminaModifierCroNUD.BackColor = Color.FromArgb(56, 56, 56);
             sprintStaminaModifierCroNUD.DecimalPlaces = 2;
             sprintStaminaModifierCroNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            sprintStaminaModifierCroNUD.Location = new Point(250, 52);
+            sprintStaminaModifierCroNUD.Location = new Point(250, 64);
             sprintStaminaModifierCroNUD.Margin = new Padding(4, 3, 4, 3);
             sprintStaminaModifierCroNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             sprintStaminaModifierCroNUD.BorderStyle = BorderStyle.None;
+            sprintStaminaModifierCroNUD.TextAlign = HorizontalAlignment.Right;
             sprintStaminaModifierCroNUD.Name = "sprintStaminaModifierCroNUD";
             sprintStaminaModifierCroNUD.Size = new Size(79, 23);
             sprintStaminaModifierCroNUD.TabIndex = 70;
-            sprintStaminaModifierCroNUD.TextAlign = HorizontalAlignment.Center;
             sprintStaminaModifierCroNUD.ValueChanged += sprintStaminaModifierCroNUD_ValueChanged;
             // 
             // label47
             // 
             label47.AutoSize = true;
             label47.ForeColor = Color.FromArgb(230, 230, 230);
-            label47.Location = new Point(7, 57);
+            label47.Location = new Point(7, 69);
             label47.Margin = new Padding(4, 0, 4, 0);
             label47.Name = "label47";
             label47.Size = new Size(154, 15);
@@ -835,21 +835,21 @@
             sprintStaminaModifierErcNUD.BackColor = Color.FromArgb(56, 56, 56);
             sprintStaminaModifierErcNUD.DecimalPlaces = 2;
             sprintStaminaModifierErcNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            sprintStaminaModifierErcNUD.Location = new Point(250, 22);
+            sprintStaminaModifierErcNUD.Location = new Point(250, 34);
             sprintStaminaModifierErcNUD.Margin = new Padding(4, 3, 4, 3);
             sprintStaminaModifierErcNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             sprintStaminaModifierErcNUD.BorderStyle = BorderStyle.None;
+            sprintStaminaModifierErcNUD.TextAlign = HorizontalAlignment.Right;
             sprintStaminaModifierErcNUD.Name = "sprintStaminaModifierErcNUD";
             sprintStaminaModifierErcNUD.Size = new Size(79, 23);
             sprintStaminaModifierErcNUD.TabIndex = 68;
-            sprintStaminaModifierErcNUD.TextAlign = HorizontalAlignment.Center;
             sprintStaminaModifierErcNUD.ValueChanged += sprintStaminaModifierErcNUD_ValueChanged;
             // 
             // label46
             // 
             label46.AutoSize = true;
             label46.ForeColor = Color.FromArgb(230, 230, 230);
-            label46.Location = new Point(7, 27);
+            label46.Location = new Point(7, 39);
             label46.Margin = new Padding(4, 0, 4, 0);
             label46.Name = "label46";
             label46.Size = new Size(151, 15);
@@ -859,7 +859,7 @@
             // disablePersonalLightCB
             // 
             disablePersonalLightCB.AutoSize = true;
-            disablePersonalLightCB.Location = new Point(14, 21);
+            disablePersonalLightCB.Location = new Point(14, 33);
             disablePersonalLightCB.Margin = new Padding(4, 3, 4, 3);
             disablePersonalLightCB.Name = "disablePersonalLightCB";
             disablePersonalLightCB.Size = new Size(142, 19);
@@ -875,7 +875,7 @@
             Controls.Add(groupBox25);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "cfggameplayPlayerDataControl";
-            Size = new Size(713, 607);
+            Size = new Size(713, 667);
             groupBox25.ResumeLayout(false);
             groupBox25.PerformLayout();
             groupBox96.ResumeLayout(false);

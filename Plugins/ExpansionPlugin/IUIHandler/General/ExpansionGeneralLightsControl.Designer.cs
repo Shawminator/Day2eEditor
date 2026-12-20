@@ -55,7 +55,7 @@
             groupBox35.Margin = new Padding(4, 3, 4, 3);
             groupBox35.Name = "groupBox35";
             groupBox35.Padding = new Padding(4, 3, 4, 3);
-            groupBox35.Size = new Size(382, 186);
+            groupBox35.Size = new Size(382, 198);
             groupBox35.TabIndex = 16;
             groupBox35.TabStop = false;
             groupBox35.Text = "Lights";
@@ -64,7 +64,7 @@
             // 
             label1.AutoSize = true;
             label1.ForeColor = Color.FromArgb(230, 230, 230);
-            label1.Location = new Point(23, 146);
+            label1.Location = new Point(23, 158);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
             label1.Size = new Size(122, 15);
@@ -76,7 +76,7 @@
             LampSelectionModeCB.BackColor = Color.FromArgb(56, 56, 56);
             LampSelectionModeCB.ForeColor = Color.FromArgb(230, 230, 230);
             LampSelectionModeCB.FormattingEnabled = true;
-            LampSelectionModeCB.Location = new Point(177, 146);
+            LampSelectionModeCB.Location = new Point(177, 158);
             LampSelectionModeCB.Margin = new Padding(4, 3, 4, 3);
             LampSelectionModeCB.Name = "LampSelectionModeCB";
             LampSelectionModeCB.Size = new Size(188, 23);
@@ -87,7 +87,7 @@
             // 
             darkLabel301.AutoSize = true;
             darkLabel301.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel301.Location = new Point(22, 116);
+            darkLabel301.Location = new Point(22, 128);
             darkLabel301.Margin = new Padding(4, 0, 4, 0);
             darkLabel301.Name = "darkLabel301";
             darkLabel301.Size = new Size(132, 15);
@@ -98,21 +98,21 @@
             // 
             numericUpDown34.BackColor = Color.FromArgb(56, 56, 56);
             numericUpDown34.ForeColor = Color.FromArgb(230, 230, 230);
-            numericUpDown34.Location = new Point(177, 114);
+            numericUpDown34.Location = new Point(177, 126);
             numericUpDown34.Margin = new Padding(4, 3, 4, 3);
             numericUpDown34.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             numericUpDown34.BorderStyle = BorderStyle.None;
+            numericUpDown34.TextAlign = HorizontalAlignment.Right;
             numericUpDown34.Name = "numericUpDown34";
             numericUpDown34.Size = new Size(122, 23);
             numericUpDown34.TabIndex = 5;
-            numericUpDown34.TextAlign = HorizontalAlignment.Center;
             numericUpDown34.ValueChanged += numericUpDown34_ValueChanged;
             // 
             // darkLabel90
             // 
             darkLabel90.AutoSize = true;
             darkLabel90.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel90.Location = new Point(23, 29);
+            darkLabel90.Location = new Point(23, 41);
             darkLabel90.Margin = new Padding(4, 0, 4, 0);
             darkLabel90.Name = "darkLabel90";
             darkLabel90.Size = new Size(80, 15);
@@ -123,7 +123,7 @@
             // 
             EnableGeneratorsCB.AutoSize = true;
             EnableGeneratorsCB.Enabled = false;
-            EnableGeneratorsCB.Location = new Point(23, 55);
+            EnableGeneratorsCB.Location = new Point(23, 67);
             EnableGeneratorsCB.Margin = new Padding(4, 3, 4, 3);
             EnableGeneratorsCB.Name = "EnableGeneratorsCB";
             EnableGeneratorsCB.Size = new Size(121, 19);
@@ -134,7 +134,7 @@
             // EnableLighthousesCB
             // 
             EnableLighthousesCB.AutoSize = true;
-            EnableLighthousesCB.Location = new Point(22, 90);
+            EnableLighthousesCB.Location = new Point(22, 102);
             EnableLighthousesCB.Margin = new Padding(4, 3, 4, 3);
             EnableLighthousesCB.Name = "EnableLighthousesCB";
             EnableLighthousesCB.Size = new Size(128, 19);
@@ -147,7 +147,7 @@
             EnableLampsComboBox.BackColor = Color.FromArgb(56, 56, 56);
             EnableLampsComboBox.ForeColor = Color.FromArgb(230, 230, 230);
             EnableLampsComboBox.FormattingEnabled = true;
-            EnableLampsComboBox.Location = new Point(177, 26);
+            EnableLampsComboBox.Location = new Point(177, 38);
             EnableLampsComboBox.Margin = new Padding(4, 3, 4, 3);
             EnableLampsComboBox.Name = "EnableLampsComboBox";
             EnableLampsComboBox.Size = new Size(188, 23);
@@ -162,7 +162,7 @@
             Controls.Add(groupBox35);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionGeneralLightsControl";
-            Size = new Size(382, 186);
+            Size = new Size(382, 198);
             groupBox35.ResumeLayout(false);
             groupBox35.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)numericUpDown34).EndInit();

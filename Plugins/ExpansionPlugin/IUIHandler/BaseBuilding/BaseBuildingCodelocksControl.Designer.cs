@@ -58,7 +58,7 @@
             groupBox3.Margin = new Padding(4, 3, 4, 3);
             groupBox3.Name = "groupBox3";
             groupBox3.Padding = new Padding(4, 3, 4, 3);
-            groupBox3.Size = new Size(329, 218);
+            groupBox3.Size = new Size(329, 230);
             groupBox3.TabIndex = 6;
             groupBox3.TabStop = false;
             groupBox3.Text = "CodeLocks";
@@ -67,7 +67,7 @@
             // 
             darkLabel56.AutoSize = true;
             darkLabel56.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel56.Location = new Point(16, 23);
+            darkLabel56.Location = new Point(16, 35);
             darkLabel56.Margin = new Padding(4, 0, 4, 0);
             darkLabel56.Name = "darkLabel56";
             darkLabel56.Size = new Size(123, 15);
@@ -79,7 +79,7 @@
             CodelockAttachModeCB.BackColor = Color.FromArgb(56, 56, 56);
             CodelockAttachModeCB.ForeColor = Color.FromArgb(230, 230, 230);
             CodelockAttachModeCB.FormattingEnabled = true;
-            CodelockAttachModeCB.Location = new Point(18, 42);
+            CodelockAttachModeCB.Location = new Point(18, 54);
             CodelockAttachModeCB.Margin = new Padding(4, 3, 4, 3);
             CodelockAttachModeCB.Name = "CodelockAttachModeCB";
             CodelockAttachModeCB.Size = new Size(304, 23);
@@ -89,7 +89,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(125, 164);
+            label2.Location = new Point(125, 176);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
             label2.Size = new Size(185, 15);
@@ -100,19 +100,19 @@
             // 
             DamageWhenEnterWrongCodeLockNUD.BackColor = Color.FromArgb(56, 56, 56);
             DamageWhenEnterWrongCodeLockNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            DamageWhenEnterWrongCodeLockNUD.Location = new Point(18, 162);
+            DamageWhenEnterWrongCodeLockNUD.Location = new Point(18, 174);
             DamageWhenEnterWrongCodeLockNUD.Margin = new Padding(4, 3, 4, 3);
             DamageWhenEnterWrongCodeLockNUD.BorderStyle = BorderStyle.None;
+            DamageWhenEnterWrongCodeLockNUD.TextAlign = HorizontalAlignment.Right;
             DamageWhenEnterWrongCodeLockNUD.Name = "DamageWhenEnterWrongCodeLockNUD";
             DamageWhenEnterWrongCodeLockNUD.Size = new Size(86, 23);
             DamageWhenEnterWrongCodeLockNUD.TabIndex = 4;
-            DamageWhenEnterWrongCodeLockNUD.TextAlign = HorizontalAlignment.Center;
             DamageWhenEnterWrongCodeLockNUD.ValueChanged += DamageWhenEnterWrongCodeLockNUD_ValueChanged;
             // 
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(125, 107);
+            label1.Location = new Point(125, 119);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
             label1.Size = new Size(100, 15);
@@ -123,21 +123,21 @@
             // 
             CodeLockLengthNUD.BackColor = Color.FromArgb(56, 56, 56);
             CodeLockLengthNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            CodeLockLengthNUD.Location = new Point(18, 105);
+            CodeLockLengthNUD.Location = new Point(18, 117);
             CodeLockLengthNUD.Margin = new Padding(4, 3, 4, 3);
             CodeLockLengthNUD.Maximum = new decimal(new int[] { 10, 0, 0, 0 });
             CodeLockLengthNUD.BorderStyle = BorderStyle.None;
+            CodeLockLengthNUD.TextAlign = HorizontalAlignment.Right;
             CodeLockLengthNUD.Name = "CodeLockLengthNUD";
             CodeLockLengthNUD.Size = new Size(86, 23);
             CodeLockLengthNUD.TabIndex = 2;
-            CodeLockLengthNUD.TextAlign = HorizontalAlignment.Center;
             CodeLockLengthNUD.ValueChanged += CodeLockLengthNUD_ValueChanged;
             // 
             // CodelockActionsAnywhereCB
             // 
             CodelockActionsAnywhereCB.AutoSize = true;
             CodelockActionsAnywhereCB.ForeColor = Color.FromArgb(230, 230, 230);
-            CodelockActionsAnywhereCB.Location = new Point(19, 82);
+            CodelockActionsAnywhereCB.Location = new Point(19, 94);
             CodelockActionsAnywhereCB.Margin = new Padding(4, 3, 4, 3);
             CodelockActionsAnywhereCB.Name = "CodelockActionsAnywhereCB";
             CodelockActionsAnywhereCB.Size = new Size(175, 19);
@@ -150,7 +150,7 @@
             // 
             DoDamageWhenEnterWrongCodeLockCB.AutoSize = true;
             DoDamageWhenEnterWrongCodeLockCB.ForeColor = Color.FromArgb(230, 230, 230);
-            DoDamageWhenEnterWrongCodeLockCB.Location = new Point(19, 135);
+            DoDamageWhenEnterWrongCodeLockCB.Location = new Point(19, 147);
             DoDamageWhenEnterWrongCodeLockCB.Margin = new Padding(4, 3, 4, 3);
             DoDamageWhenEnterWrongCodeLockCB.Name = "DoDamageWhenEnterWrongCodeLockCB";
             DoDamageWhenEnterWrongCodeLockCB.Size = new Size(222, 19);
@@ -163,7 +163,7 @@
             // 
             RememberCodeCB.AutoSize = true;
             RememberCodeCB.ForeColor = Color.FromArgb(230, 230, 230);
-            RememberCodeCB.Location = new Point(19, 192);
+            RememberCodeCB.Location = new Point(19, 204);
             RememberCodeCB.Margin = new Padding(4, 3, 4, 3);
             RememberCodeCB.Name = "RememberCodeCB";
             RememberCodeCB.Size = new Size(115, 19);
@@ -180,7 +180,7 @@
             Controls.Add(groupBox3);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "BaseBuildingCodelocksControl";
-            Size = new Size(329, 218);
+            Size = new Size(329, 230);
             groupBox3.ResumeLayout(false);
             groupBox3.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)DamageWhenEnterWrongCodeLockNUD).EndInit();

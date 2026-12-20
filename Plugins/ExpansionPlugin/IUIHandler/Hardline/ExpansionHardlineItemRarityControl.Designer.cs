@@ -60,7 +60,7 @@
             groupBox75.Margin = new Padding(4, 3, 4, 3);
             groupBox75.Name = "groupBox75";
             groupBox75.Padding = new Padding(4, 3, 4, 3);
-            groupBox75.Size = new Size(296, 605);
+            groupBox75.Size = new Size(296, 617);
             groupBox75.TabIndex = 23;
             groupBox75.TabStop = false;
             groupBox75.Text = "Requirments and Items";
@@ -69,7 +69,7 @@
             // 
             button1.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
             button1.FlatStyle = FlatStyle.Flat;
-            button1.Location = new Point(9, 563);
+            button1.Location = new Point(9, 575);
             button1.Margin = new Padding(4, 3, 4, 3);
             button1.BackColor = Color.FromArgb(56, 56, 56);
             button1.FlatAppearance.BorderSize = 0;
@@ -86,7 +86,7 @@
             // 
             ItemRarityMoveToCB.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
             ItemRarityMoveToCB.FormattingEnabled = true;
-            ItemRarityMoveToCB.Location = new Point(86, 534);
+            ItemRarityMoveToCB.Location = new Point(86, 546);
             ItemRarityMoveToCB.Margin = new Padding(4, 3, 4, 3);
             ItemRarityMoveToCB.BackColor = Color.FromArgb(56, 56, 56);
             ItemRarityMoveToCB.ForeColor = Color.FromArgb(230, 230, 230);
@@ -99,7 +99,7 @@
             label1.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
             label1.AutoSize = true;
             label1.ForeColor = Color.FromArgb(230, 230, 230);
-            label1.Location = new Point(20, 538);
+            label1.Location = new Point(20, 550);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
             label1.Size = new Size(34, 15);
@@ -111,7 +111,7 @@
             // 
             darkButton70.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
             darkButton70.FlatStyle = FlatStyle.Flat;
-            darkButton70.Location = new Point(146, 501);
+            darkButton70.Location = new Point(146, 513);
             darkButton70.Margin = new Padding(4, 3, 4, 3);
             darkButton70.BackColor = Color.FromArgb(56, 56, 56);
             darkButton70.FlatAppearance.BorderSize = 0;
@@ -128,7 +128,7 @@
             // 
             darkButton71.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
             darkButton71.FlatStyle = FlatStyle.Flat;
-            darkButton71.Location = new Point(8, 501);
+            darkButton71.Location = new Point(8, 513);
             darkButton71.Margin = new Padding(4, 3, 4, 3);
             darkButton71.BackColor = Color.FromArgb(76, 194, 255);
             darkButton71.FlatAppearance.BorderSize = 0;
@@ -145,7 +145,7 @@
             // 
             darkLabel237.AutoSize = true;
             darkLabel237.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel237.Location = new Point(19, 58);
+            darkLabel237.Location = new Point(19, 70);
             darkLabel237.Margin = new Padding(4, 0, 4, 0);
             darkLabel237.Name = "darkLabel237";
             darkLabel237.Size = new Size(75, 15);
@@ -161,7 +161,7 @@
             ItemRarityLB.DrawMode = DrawMode.OwnerDrawFixed;
             ItemRarityLB.ForeColor = Color.FromArgb(230, 230, 230);
             ItemRarityLB.FormattingEnabled = true;
-            ItemRarityLB.Location = new Point(9, 85);
+            ItemRarityLB.Location = new Point(9, 97);
             ItemRarityLB.Margin = new Padding(4, 3, 4, 3);
             ItemRarityLB.BorderStyle = BorderStyle.None;
             ItemRarityLB.Name = "ItemRarityLB";
@@ -173,7 +173,7 @@
             // ItemRarityCB
             // 
             ItemRarityCB.FormattingEnabled = true;
-            ItemRarityCB.Location = new Point(85, 24);
+            ItemRarityCB.Location = new Point(85, 36);
             ItemRarityCB.Margin = new Padding(4, 3, 4, 3);
             ItemRarityCB.BackColor = Color.FromArgb(56, 56, 56);
             ItemRarityCB.ForeColor = Color.FromArgb(230, 230, 230);
@@ -186,16 +186,16 @@
             // 
             ItemRequirementNUD.BackColor = Color.FromArgb(56, 56, 56);
             ItemRequirementNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            ItemRequirementNUD.Location = new Point(167, 55);
+            ItemRequirementNUD.Location = new Point(167, 67);
             ItemRequirementNUD.Margin = new Padding(4, 3, 4, 3);
             ItemRequirementNUD.Maximum = new decimal(new int[] { 999999999, 0, 0, 0 });
             ItemRequirementNUD.Minimum = new decimal(new int[] { 999999999, 0, 0, int.MinValue });
             ItemRequirementNUD.BorderStyle = BorderStyle.None;
+            ItemRequirementNUD.TextAlign = HorizontalAlignment.Right;
             ItemRequirementNUD.Name = "ItemRequirementNUD";
             ItemRequirementNUD.Size = new Size(118, 23);
             ItemRequirementNUD.TabIndex = 3;
             ItemRequirementNUD.Tag = "Weight";
-            ItemRequirementNUD.TextAlign = HorizontalAlignment.Center;
             ItemRequirementNUD.Visible = false;
             ItemRequirementNUD.ValueChanged += ItemRequirementNUD_ValueChanged;
             // 
@@ -203,7 +203,7 @@
             // 
             darkLabel1.AutoSize = true;
             darkLabel1.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel1.Location = new Point(19, 28);
+            darkLabel1.Location = new Point(19, 40);
             darkLabel1.Margin = new Padding(4, 0, 4, 0);
             darkLabel1.Name = "darkLabel1";
             darkLabel1.Size = new Size(34, 15);
@@ -219,7 +219,7 @@
             Controls.Add(groupBox75);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionHardlineItemRarityControl";
-            Size = new Size(296, 605);
+            Size = new Size(296, 617);
             groupBox75.ResumeLayout(false);
             groupBox75.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)ItemRequirementNUD).EndInit();

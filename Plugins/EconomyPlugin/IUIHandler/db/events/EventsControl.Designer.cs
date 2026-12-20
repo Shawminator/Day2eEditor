@@ -39,7 +39,7 @@
             ChildGB = new Day2eEditor.DarkGroupBox();
             darkLabel5 = new Label();
             CminNUD = new Day2eEditor.DarkNumericUpDown();
-            CtypeTB = new TextBox();
+            CtypeTB = new Day2eEditor.DarkTextBox();
             label14 = new Label();
             label11 = new Label();
             CmaxNUD = new Day2eEditor.DarkNumericUpDown();
@@ -64,7 +64,7 @@
             saferadiusNUD = new Day2eEditor.DarkNumericUpDown();
             label18 = new Label();
             darkLabel51 = new Label();
-            nameTB = new TextBox();
+            nameTB = new Day2eEditor.DarkTextBox();
             restockNUD = new Day2eEditor.DarkNumericUpDown();
             label19 = new Label();
             lifetimeNUD = new Day2eEditor.DarkNumericUpDown();
@@ -127,7 +127,7 @@
             TypesCollectionGB.Dock = DockStyle.Fill;
             TypesCollectionGB.Location = new Point(0, 0);
             TypesCollectionGB.Name = "TypesCollectionGB";
-            TypesCollectionGB.Size = new Size(594, 584);
+            TypesCollectionGB.Size = new Size(594, 620);
             TypesCollectionGB.TabIndex = 0;
             TypesCollectionGB.TabStop = false;
             TypesCollectionGB.Text = "Types Collection";
@@ -136,7 +136,7 @@
             // CreateeventSpawnButton
             // 
             CreateeventSpawnButton.FlatStyle = FlatStyle.Flat;
-            CreateeventSpawnButton.Location = new Point(12, 228);
+            CreateeventSpawnButton.Location = new Point(12, 252);
             CreateeventSpawnButton.Margin = new Padding(4, 3, 4, 3);
             CreateeventSpawnButton.BackColor = Color.FromArgb(76, 194, 255);
             CreateeventSpawnButton.FlatAppearance.BorderSize = 0;
@@ -152,7 +152,7 @@
             // darkButton60
             // 
             darkButton60.FlatStyle = FlatStyle.Flat;
-            darkButton60.Location = new Point(22, 197);
+            darkButton60.Location = new Point(22, 209);
             darkButton60.Margin = new Padding(4, 3, 4, 3);
             darkButton60.BackColor = Color.FromArgb(56, 56, 56);
             darkButton60.FlatAppearance.BorderSize = 0;
@@ -168,7 +168,7 @@
             // SecondaryCB
             // 
             SecondaryCB.FormattingEnabled = true;
-            SecondaryCB.Location = new Point(299, 199);
+            SecondaryCB.Location = new Point(299, 223);
             SecondaryCB.Margin = new Padding(4, 3, 4, 3);
             SecondaryCB.BackColor = Color.FromArgb(56, 56, 56);
             SecondaryCB.ForeColor = Color.FromArgb(230, 230, 230);
@@ -181,7 +181,7 @@
             // 
             label120.AutoSize = true;
             label120.ForeColor = Color.FromArgb(230, 230, 230);
-            label120.Location = new Point(194, 203);
+            label120.Location = new Point(194, 215);
             label120.Margin = new Padding(4, 0, 4, 0);
             label120.Name = "label120";
             label120.Size = new Size(73, 15);
@@ -195,11 +195,11 @@
             groupBox9.Controls.Add(darkButton19);
             groupBox9.Controls.Add(ChildGB);
             groupBox9.Controls.Add(ChildrenLB);
-            groupBox9.Location = new Point(13, 256);
+            groupBox9.Location = new Point(13, 280);
             groupBox9.Margin = new Padding(4, 3, 4, 3);
             groupBox9.Name = "groupBox9";
             groupBox9.Padding = new Padding(4, 3, 4, 3);
-            groupBox9.Size = new Size(567, 314);
+            groupBox9.Size = new Size(567, 326);
             groupBox9.TabIndex = 83;
             groupBox9.TabStop = false;
             groupBox9.Text = "Children";
@@ -208,7 +208,7 @@
             // 
             darkButton18.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
             darkButton18.FlatStyle = FlatStyle.Flat;
-            darkButton18.Location = new Point(165, 281);
+            darkButton18.Location = new Point(165, 293);
             darkButton18.Margin = new Padding(4, 3, 4, 3);
             darkButton18.BackColor = Color.FromArgb(56, 56, 56);
             darkButton18.FlatAppearance.BorderSize = 0;
@@ -225,7 +225,7 @@
             // 
             darkButton19.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
             darkButton19.FlatStyle = FlatStyle.Flat;
-            darkButton19.Location = new Point(14, 281);
+            darkButton19.Location = new Point(14, 293);
             darkButton19.Margin = new Padding(4, 3, 4, 3);
             darkButton19.BackColor = Color.FromArgb(76, 194, 255);
             darkButton19.FlatAppearance.BorderSize = 0;
@@ -250,11 +250,11 @@
             ChildGB.Controls.Add(label13);
             ChildGB.Controls.Add(label12);
             ChildGB.Controls.Add(ClootminNUD);
-            ChildGB.Location = new Point(301, 20);
+            ChildGB.Location = new Point(301, 32);
             ChildGB.Margin = new Padding(4, 3, 4, 3);
             ChildGB.Name = "ChildGB";
             ChildGB.Padding = new Padding(4, 3, 4, 3);
-            ChildGB.Size = new Size(258, 198);
+            ChildGB.Size = new Size(258, 210);
             ChildGB.TabIndex = 3;
             ChildGB.TabStop = false;
             ChildGB.Text = "Child";
@@ -263,7 +263,7 @@
             // 
             darkLabel5.AutoSize = true;
             darkLabel5.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel5.Location = new Point(8, 18);
+            darkLabel5.Location = new Point(8, 30);
             darkLabel5.Margin = new Padding(4, 0, 4, 0);
             darkLabel5.Name = "darkLabel5";
             darkLabel5.Size = new Size(43, 15);
@@ -274,21 +274,21 @@
             // 
             CminNUD.BackColor = Color.FromArgb(56, 56, 56);
             CminNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            CminNUD.Location = new Point(91, 163);
+            CminNUD.Location = new Point(91, 175);
             CminNUD.Margin = new Padding(4, 3, 4, 3);
             CminNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             CminNUD.BorderStyle = BorderStyle.None;
+            CminNUD.TextAlign = HorizontalAlignment.Right;
             CminNUD.Name = "CminNUD";
             CminNUD.Size = new Size(79, 23);
             CminNUD.TabIndex = 9;
-            CminNUD.TextAlign = HorizontalAlignment.Center;
             CminNUD.ValueChanged += EventsChildNUD_ValueChanged;
             // 
             // CtypeTB
             // 
             CtypeTB.BackColor = Color.FromArgb(56, 56, 56);
             CtypeTB.ForeColor = Color.FromArgb(230, 230, 230);
-            CtypeTB.Location = new Point(7, 37);
+            CtypeTB.Location = new Point(7, 49);
             CtypeTB.Margin = new Padding(4, 3, 4, 3);
             CtypeTB.BorderStyle = BorderStyle.FixedSingle;
             CtypeTB.Name = "CtypeTB";
@@ -300,7 +300,7 @@
             // 
             label14.AutoSize = true;
             label14.ForeColor = Color.FromArgb(230, 230, 230);
-            label14.Location = new Point(8, 165);
+            label14.Location = new Point(8, 177);
             label14.Margin = new Padding(4, 0, 4, 0);
             label14.Name = "label14";
             label14.Size = new Size(39, 15);
@@ -311,7 +311,7 @@
             // 
             label11.AutoSize = true;
             label11.ForeColor = Color.FromArgb(230, 230, 230);
-            label11.Location = new Point(8, 75);
+            label11.Location = new Point(8, 87);
             label11.Margin = new Padding(4, 0, 4, 0);
             label11.Name = "label11";
             label11.Size = new Size(67, 15);
@@ -322,35 +322,35 @@
             // 
             CmaxNUD.BackColor = Color.FromArgb(56, 56, 56);
             CmaxNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            CmaxNUD.Location = new Point(91, 133);
+            CmaxNUD.Location = new Point(91, 145);
             CmaxNUD.Margin = new Padding(4, 3, 4, 3);
             CmaxNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             CmaxNUD.BorderStyle = BorderStyle.None;
+            CmaxNUD.TextAlign = HorizontalAlignment.Right;
             CmaxNUD.Name = "CmaxNUD";
             CmaxNUD.Size = new Size(79, 23);
             CmaxNUD.TabIndex = 7;
-            CmaxNUD.TextAlign = HorizontalAlignment.Center;
             CmaxNUD.ValueChanged += EventsChildNUD_ValueChanged;
             // 
             // ClootmaxNUD
             // 
             ClootmaxNUD.BackColor = Color.FromArgb(56, 56, 56);
             ClootmaxNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            ClootmaxNUD.Location = new Point(91, 73);
+            ClootmaxNUD.Location = new Point(91, 85);
             ClootmaxNUD.Margin = new Padding(4, 3, 4, 3);
             ClootmaxNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             ClootmaxNUD.BorderStyle = BorderStyle.None;
+            ClootmaxNUD.TextAlign = HorizontalAlignment.Right;
             ClootmaxNUD.Name = "ClootmaxNUD";
             ClootmaxNUD.Size = new Size(79, 23);
             ClootmaxNUD.TabIndex = 3;
-            ClootmaxNUD.TextAlign = HorizontalAlignment.Center;
             ClootmaxNUD.ValueChanged += EventsChildNUD_ValueChanged;
             // 
             // label13
             // 
             label13.AutoSize = true;
             label13.ForeColor = Color.FromArgb(230, 230, 230);
-            label13.Location = new Point(8, 135);
+            label13.Location = new Point(8, 147);
             label13.Margin = new Padding(4, 0, 4, 0);
             label13.Name = "label13";
             label13.Size = new Size(40, 15);
@@ -361,7 +361,7 @@
             // 
             label12.AutoSize = true;
             label12.ForeColor = Color.FromArgb(230, 230, 230);
-            label12.Location = new Point(8, 105);
+            label12.Location = new Point(8, 117);
             label12.Margin = new Padding(4, 0, 4, 0);
             label12.Name = "label12";
             label12.Size = new Size(66, 15);
@@ -372,14 +372,14 @@
             // 
             ClootminNUD.BackColor = Color.FromArgb(56, 56, 56);
             ClootminNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            ClootminNUD.Location = new Point(91, 103);
+            ClootminNUD.Location = new Point(91, 115);
             ClootminNUD.Margin = new Padding(4, 3, 4, 3);
             ClootminNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             ClootminNUD.BorderStyle = BorderStyle.None;
+            ClootminNUD.TextAlign = HorizontalAlignment.Right;
             ClootminNUD.Name = "ClootminNUD";
             ClootminNUD.Size = new Size(79, 23);
             ClootminNUD.TabIndex = 5;
-            ClootminNUD.TextAlign = HorizontalAlignment.Center;
             ClootminNUD.ValueChanged += EventsChildNUD_ValueChanged;
             // 
             // ChildrenLB
@@ -389,7 +389,7 @@
             ChildrenLB.DrawMode = DrawMode.OwnerDrawFixed;
             ChildrenLB.ForeColor = Color.FromArgb(230, 230, 230);
             ChildrenLB.FormattingEnabled = true;
-            ChildrenLB.Location = new Point(14, 31);
+            ChildrenLB.Location = new Point(14, 43);
             ChildrenLB.Margin = new Padding(4, 3, 4, 3);
             ChildrenLB.BorderStyle = BorderStyle.None;
             ChildrenLB.Name = "ChildrenLB";
@@ -403,11 +403,11 @@
             groupBox11.Controls.Add(deletableCB);
             groupBox11.Controls.Add(remove_damagedCB);
             groupBox11.Controls.Add(init_randomCB);
-            groupBox11.Location = new Point(439, 39);
+            groupBox11.Location = new Point(439, 51);
             groupBox11.Margin = new Padding(4, 3, 4, 3);
             groupBox11.Name = "groupBox11";
             groupBox11.Padding = new Padding(4, 3, 4, 3);
-            groupBox11.Size = new Size(141, 90);
+            groupBox11.Size = new Size(141, 102);
             groupBox11.TabIndex = 63;
             groupBox11.TabStop = false;
             groupBox11.Text = "Flags";
@@ -416,7 +416,7 @@
             // 
             deletableCB.AutoSize = true;
             deletableCB.ForeColor = Color.FromArgb(230, 230, 230);
-            deletableCB.Location = new Point(7, 22);
+            deletableCB.Location = new Point(7, 34);
             deletableCB.Margin = new Padding(4, 3, 4, 3);
             deletableCB.Name = "deletableCB";
             deletableCB.Size = new Size(74, 19);
@@ -429,7 +429,7 @@
             // 
             remove_damagedCB.AutoSize = true;
             remove_damagedCB.ForeColor = Color.FromArgb(230, 230, 230);
-            remove_damagedCB.Location = new Point(7, 61);
+            remove_damagedCB.Location = new Point(7, 73);
             remove_damagedCB.Margin = new Padding(4, 3, 4, 3);
             remove_damagedCB.Name = "remove_damagedCB";
             remove_damagedCB.Size = new Size(121, 19);
@@ -442,7 +442,7 @@
             // 
             init_randomCB.AutoSize = true;
             init_randomCB.ForeColor = Color.FromArgb(230, 230, 230);
-            init_randomCB.Location = new Point(7, 42);
+            init_randomCB.Location = new Point(7, 54);
             init_randomCB.Margin = new Padding(4, 3, 4, 3);
             init_randomCB.Name = "init_randomCB";
             init_randomCB.Size = new Size(90, 19);
@@ -455,7 +455,7 @@
             // 
             activeCB.AutoSize = true;
             activeCB.ForeColor = Color.FromArgb(230, 230, 230);
-            activeCB.Location = new Point(445, 18);
+            activeCB.Location = new Point(445, 30);
             activeCB.Margin = new Padding(4, 3, 4, 3);
             activeCB.Name = "activeCB";
             activeCB.Size = new Size(70, 19);
@@ -468,7 +468,7 @@
             // 
             label3.AutoSize = true;
             label3.ForeColor = Color.FromArgb(230, 230, 230);
-            label3.Location = new Point(194, 172);
+            label3.Location = new Point(194, 184);
             label3.Margin = new Padding(4, 0, 4, 0);
             label3.Name = "label3";
             label3.Size = new Size(42, 15);
@@ -479,7 +479,7 @@
             // 
             label15.AutoSize = true;
             label15.ForeColor = Color.FromArgb(230, 230, 230);
-            label15.Location = new Point(194, 139);
+            label15.Location = new Point(194, 151);
             label15.Margin = new Padding(4, 0, 4, 0);
             label15.Name = "label15";
             label15.Size = new Size(61, 15);
@@ -489,7 +489,7 @@
             // limitComboBox
             // 
             limitComboBox.FormattingEnabled = true;
-            limitComboBox.Location = new Point(299, 168);
+            limitComboBox.Location = new Point(299, 192);
             limitComboBox.Margin = new Padding(4, 3, 4, 3);
             limitComboBox.BackColor = Color.FromArgb(56, 56, 56);
             limitComboBox.ForeColor = Color.FromArgb(230, 230, 230);
@@ -501,7 +501,7 @@
             // positionComboBox
             // 
             positionComboBox.FormattingEnabled = true;
-            positionComboBox.Location = new Point(299, 136);
+            positionComboBox.Location = new Point(299, 160);
             positionComboBox.Margin = new Padding(4, 3, 4, 3);
             positionComboBox.BackColor = Color.FromArgb(56, 56, 56);
             positionComboBox.ForeColor = Color.FromArgb(230, 230, 230);
@@ -514,21 +514,21 @@
             // 
             cleanupradiusNUD.BackColor = Color.FromArgb(56, 56, 56);
             cleanupradiusNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            cleanupradiusNUD.Location = new Point(299, 106);
+            cleanupradiusNUD.Location = new Point(299, 118);
             cleanupradiusNUD.Margin = new Padding(4, 3, 4, 3);
             cleanupradiusNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             cleanupradiusNUD.BorderStyle = BorderStyle.None;
+            cleanupradiusNUD.TextAlign = HorizontalAlignment.Right;
             cleanupradiusNUD.Name = "cleanupradiusNUD";
             cleanupradiusNUD.Size = new Size(133, 23);
             cleanupradiusNUD.TabIndex = 71;
-            cleanupradiusNUD.TextAlign = HorizontalAlignment.Center;
             cleanupradiusNUD.ValueChanged += EventsNUD_ValueChanged;
             // 
             // label16
             // 
             label16.AutoSize = true;
             label16.ForeColor = Color.FromArgb(230, 230, 230);
-            label16.Location = new Point(194, 108);
+            label16.Location = new Point(194, 120);
             label16.Margin = new Padding(4, 0, 4, 0);
             label16.Name = "label16";
             label16.Size = new Size(92, 15);
@@ -539,21 +539,21 @@
             // 
             distanceradiusNUD.BackColor = Color.FromArgb(56, 56, 56);
             distanceradiusNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            distanceradiusNUD.Location = new Point(299, 76);
+            distanceradiusNUD.Location = new Point(299, 88);
             distanceradiusNUD.Margin = new Padding(4, 3, 4, 3);
             distanceradiusNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             distanceradiusNUD.BorderStyle = BorderStyle.None;
+            distanceradiusNUD.TextAlign = HorizontalAlignment.Right;
             distanceradiusNUD.Name = "distanceradiusNUD";
             distanceradiusNUD.Size = new Size(133, 23);
             distanceradiusNUD.TabIndex = 67;
-            distanceradiusNUD.TextAlign = HorizontalAlignment.Center;
             distanceradiusNUD.ValueChanged += EventsNUD_ValueChanged;
             // 
             // label17
             // 
             label17.AutoSize = true;
             label17.ForeColor = Color.FromArgb(230, 230, 230);
-            label17.Location = new Point(194, 78);
+            label17.Location = new Point(194, 90);
             label17.Margin = new Padding(4, 0, 4, 0);
             label17.Name = "label17";
             label17.Size = new Size(94, 15);
@@ -564,21 +564,21 @@
             // 
             saferadiusNUD.BackColor = Color.FromArgb(56, 56, 56);
             saferadiusNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            saferadiusNUD.Location = new Point(299, 46);
+            saferadiusNUD.Location = new Point(299, 58);
             saferadiusNUD.Margin = new Padding(4, 3, 4, 3);
             saferadiusNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             saferadiusNUD.BorderStyle = BorderStyle.None;
+            saferadiusNUD.TextAlign = HorizontalAlignment.Right;
             saferadiusNUD.Name = "saferadiusNUD";
             saferadiusNUD.Size = new Size(133, 23);
             saferadiusNUD.TabIndex = 62;
-            saferadiusNUD.TextAlign = HorizontalAlignment.Center;
             saferadiusNUD.ValueChanged += EventsNUD_ValueChanged;
             // 
             // label18
             // 
             label18.AutoSize = true;
             label18.ForeColor = Color.FromArgb(230, 230, 230);
-            label18.Location = new Point(193, 48);
+            label18.Location = new Point(193, 60);
             label18.Margin = new Padding(4, 0, 4, 0);
             label18.Name = "label18";
             label18.Size = new Size(71, 15);
@@ -589,7 +589,7 @@
             // 
             darkLabel51.AutoSize = true;
             darkLabel51.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel51.Location = new Point(20, 19);
+            darkLabel51.Location = new Point(20, 31);
             darkLabel51.Margin = new Padding(4, 0, 4, 0);
             darkLabel51.Name = "darkLabel51";
             darkLabel51.Size = new Size(50, 15);
@@ -600,7 +600,7 @@
             // 
             nameTB.BackColor = Color.FromArgb(56, 56, 56);
             nameTB.ForeColor = Color.FromArgb(230, 230, 230);
-            nameTB.Location = new Point(103, 16);
+            nameTB.Location = new Point(103, 28);
             nameTB.Margin = new Padding(4, 3, 4, 3);
             nameTB.BorderStyle = BorderStyle.FixedSingle;
             nameTB.Name = "nameTB";
@@ -613,21 +613,21 @@
             // 
             restockNUD.BackColor = Color.FromArgb(56, 56, 56);
             restockNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            restockNUD.Location = new Point(103, 166);
+            restockNUD.Location = new Point(103, 178);
             restockNUD.Margin = new Padding(4, 3, 4, 3);
             restockNUD.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             restockNUD.BorderStyle = BorderStyle.None;
+            restockNUD.TextAlign = HorizontalAlignment.Right;
             restockNUD.Name = "restockNUD";
             restockNUD.Size = new Size(79, 23);
             restockNUD.TabIndex = 77;
-            restockNUD.TextAlign = HorizontalAlignment.Center;
             restockNUD.ValueChanged += EventsNUD_ValueChanged;
             // 
             // label19
             // 
             label19.AutoSize = true;
             label19.ForeColor = Color.FromArgb(230, 230, 230);
-            label19.Location = new Point(19, 172);
+            label19.Location = new Point(19, 184);
             label19.Margin = new Padding(4, 0, 4, 0);
             label19.Name = "label19";
             label19.Size = new Size(59, 15);
@@ -638,21 +638,21 @@
             // 
             lifetimeNUD.BackColor = Color.FromArgb(56, 56, 56);
             lifetimeNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            lifetimeNUD.Location = new Point(103, 136);
+            lifetimeNUD.Location = new Point(103, 148);
             lifetimeNUD.Margin = new Padding(4, 3, 4, 3);
             lifetimeNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             lifetimeNUD.BorderStyle = BorderStyle.None;
+            lifetimeNUD.TextAlign = HorizontalAlignment.Right;
             lifetimeNUD.Name = "lifetimeNUD";
             lifetimeNUD.Size = new Size(79, 23);
             lifetimeNUD.TabIndex = 73;
-            lifetimeNUD.TextAlign = HorizontalAlignment.Center;
             lifetimeNUD.ValueChanged += EventsNUD_ValueChanged;
             // 
             // label20
             // 
             label20.AutoSize = true;
             label20.ForeColor = Color.FromArgb(230, 230, 230);
-            label20.Location = new Point(20, 139);
+            label20.Location = new Point(20, 151);
             label20.Margin = new Padding(4, 0, 4, 0);
             label20.Name = "label20";
             label20.Size = new Size(67, 15);
@@ -663,21 +663,21 @@
             // 
             maxNUD.BackColor = Color.FromArgb(56, 56, 56);
             maxNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            maxNUD.Location = new Point(103, 106);
+            maxNUD.Location = new Point(103, 118);
             maxNUD.Margin = new Padding(4, 3, 4, 3);
             maxNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             maxNUD.BorderStyle = BorderStyle.None;
+            maxNUD.TextAlign = HorizontalAlignment.Right;
             maxNUD.Name = "maxNUD";
             maxNUD.Size = new Size(79, 23);
             maxNUD.TabIndex = 69;
-            maxNUD.TextAlign = HorizontalAlignment.Center;
             maxNUD.ValueChanged += EventsNUD_ValueChanged;
             // 
             // label21
             // 
             label21.AutoSize = true;
             label21.ForeColor = Color.FromArgb(230, 230, 230);
-            label21.Location = new Point(19, 108);
+            label21.Location = new Point(19, 120);
             label21.Margin = new Padding(4, 0, 4, 0);
             label21.Name = "label21";
             label21.Size = new Size(76, 15);
@@ -688,21 +688,21 @@
             // 
             minNUD.BackColor = Color.FromArgb(56, 56, 56);
             minNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            minNUD.Location = new Point(103, 76);
+            minNUD.Location = new Point(103, 88);
             minNUD.Margin = new Padding(4, 3, 4, 3);
             minNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             minNUD.BorderStyle = BorderStyle.None;
+            minNUD.TextAlign = HorizontalAlignment.Right;
             minNUD.Name = "minNUD";
             minNUD.Size = new Size(79, 23);
             minNUD.TabIndex = 65;
-            minNUD.TextAlign = HorizontalAlignment.Center;
             minNUD.ValueChanged += EventsNUD_ValueChanged;
             // 
             // label22
             // 
             label22.AutoSize = true;
             label22.ForeColor = Color.FromArgb(230, 230, 230);
-            label22.Location = new Point(19, 78);
+            label22.Location = new Point(19, 90);
             label22.Margin = new Padding(4, 0, 4, 0);
             label22.Name = "label22";
             label22.Size = new Size(75, 15);
@@ -713,21 +713,21 @@
             // 
             nominalNUD.BackColor = Color.FromArgb(56, 56, 56);
             nominalNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            nominalNUD.Location = new Point(103, 46);
+            nominalNUD.Location = new Point(103, 58);
             nominalNUD.Margin = new Padding(4, 3, 4, 3);
             nominalNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             nominalNUD.BorderStyle = BorderStyle.None;
+            nominalNUD.TextAlign = HorizontalAlignment.Right;
             nominalNUD.Name = "nominalNUD";
             nominalNUD.Size = new Size(79, 23);
             nominalNUD.TabIndex = 60;
-            nominalNUD.TextAlign = HorizontalAlignment.Center;
             nominalNUD.ValueChanged += EventsNUD_ValueChanged;
             // 
             // label23
             // 
             label23.AutoSize = true;
             label23.ForeColor = Color.FromArgb(230, 230, 230);
-            label23.Location = new Point(19, 48);
+            label23.Location = new Point(19, 60);
             label23.Margin = new Padding(4, 0, 4, 0);
             label23.Name = "label23";
             label23.Size = new Size(81, 15);
@@ -742,7 +742,7 @@
             Controls.Add(TypesCollectionGB);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "EventsControl";
-            Size = new Size(594, 584);
+            Size = new Size(594, 620);
             TypesCollectionGB.ResumeLayout(false);
             TypesCollectionGB.PerformLayout();
             groupBox9.ResumeLayout(false);
@@ -778,7 +778,7 @@
         private Day2eEditor.DarkGroupBox ChildGB;
         private Label darkLabel5;
         private Day2eEditor.DarkNumericUpDown CminNUD;
-        private TextBox CtypeTB;
+        private Day2eEditor.DarkTextBox CtypeTB;
         private Label label14;
         private Label label11;
         private Day2eEditor.DarkNumericUpDown CmaxNUD;
@@ -803,7 +803,7 @@
         private Day2eEditor.DarkNumericUpDown saferadiusNUD;
         private Label label18;
         private Label darkLabel51;
-        private TextBox nameTB;
+        private Day2eEditor.DarkTextBox nameTB;
         private Day2eEditor.DarkNumericUpDown restockNUD;
         private Label label19;
         private Day2eEditor.DarkNumericUpDown lifetimeNUD;

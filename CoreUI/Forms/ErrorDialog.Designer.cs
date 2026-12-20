@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            textBox1 = new TextBox();
+            textBox1 = new Day2eEditor.DarkTextBox();
             SuspendLayout();
             // 
             // textBox1
@@ -65,6 +65,6 @@
 
         #endregion
 
-        private TextBox textBox1;
+        private Day2eEditor.DarkTextBox textBox1;
     }
 }

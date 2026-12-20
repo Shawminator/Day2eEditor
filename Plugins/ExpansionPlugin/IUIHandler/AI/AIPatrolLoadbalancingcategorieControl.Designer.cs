@@ -29,7 +29,7 @@
         private void InitializeComponent()
         {
             nameLBCGB = new Day2eEditor.DarkGroupBox();
-            NameLBCTB = new TextBox();
+            NameLBCTB = new Day2eEditor.DarkTextBox();
             darkLabel199 = new Label();
             nameLBCGB.SuspendLayout();
             SuspendLayout();
@@ -42,7 +42,7 @@
             nameLBCGB.Margin = new Padding(4, 3, 4, 3);
             nameLBCGB.Name = "nameLBCGB";
             nameLBCGB.Padding = new Padding(4, 3, 4, 3);
-            nameLBCGB.Size = new Size(470, 76);
+            nameLBCGB.Size = new Size(470, 88);
             nameLBCGB.TabIndex = 218;
             nameLBCGB.TabStop = false;
             nameLBCGB.Text = "Load Balancing Category";
@@ -51,7 +51,7 @@
             // 
             NameLBCTB.BackColor = Color.FromArgb(56, 56, 56);
             NameLBCTB.ForeColor = Color.FromArgb(230, 230, 230);
-            NameLBCTB.Location = new Point(72, 32);
+            NameLBCTB.Location = new Point(72, 44);
             NameLBCTB.Margin = new Padding(4, 3, 4, 3);
             NameLBCTB.BorderStyle = BorderStyle.FixedSingle;
             NameLBCTB.Name = "NameLBCTB";
@@ -63,7 +63,7 @@
             // 
             darkLabel199.AutoSize = true;
             darkLabel199.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel199.Location = new Point(15, 36);
+            darkLabel199.Location = new Point(15, 48);
             darkLabel199.Margin = new Padding(4, 0, 4, 0);
             darkLabel199.Name = "darkLabel199";
             darkLabel199.Size = new Size(39, 15);
@@ -78,7 +78,7 @@
             Controls.Add(nameLBCGB);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "AIPatrolLoadbalancingcategorieControl";
-            Size = new Size(470, 76);
+            Size = new Size(470, 88);
             nameLBCGB.ResumeLayout(false);
             nameLBCGB.PerformLayout();
             ResumeLayout(false);
@@ -87,7 +87,7 @@
         #endregion
 
         private Day2eEditor.DarkGroupBox nameLBCGB;
-        private TextBox NameLBCTB;
+        private Day2eEditor.DarkTextBox NameLBCTB;
         private Label darkLabel199;
     }
 }

@@ -66,7 +66,7 @@
             groupBox65.Margin = new Padding(4, 3, 4, 3);
             groupBox65.Name = "groupBox65";
             groupBox65.Padding = new Padding(4, 3, 4, 3);
-            groupBox65.Size = new Size(643, 228);
+            groupBox65.Size = new Size(643, 240);
             groupBox65.TabIndex = 18;
             groupBox65.TabStop = false;
             groupBox65.Text = "General";
@@ -75,7 +75,7 @@
             // 
             WeeklyResetDayCB.FormattingEnabled = true;
             WeeklyResetDayCB.Items.AddRange(new object[] { "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday" });
-            WeeklyResetDayCB.Location = new Point(183, 22);
+            WeeklyResetDayCB.Location = new Point(183, 34);
             WeeklyResetDayCB.Margin = new Padding(4, 3, 4, 3);
             WeeklyResetDayCB.BackColor = Color.FromArgb(56, 56, 56);
             WeeklyResetDayCB.ForeColor = Color.FromArgb(230, 230, 230);
@@ -89,21 +89,21 @@
             // 
             WeeklyResetMinuteNUD.BackColor = Color.FromArgb(56, 56, 56);
             WeeklyResetMinuteNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            WeeklyResetMinuteNUD.Location = new Point(183, 83);
+            WeeklyResetMinuteNUD.Location = new Point(183, 95);
             WeeklyResetMinuteNUD.Margin = new Padding(4, 3, 4, 3);
             WeeklyResetMinuteNUD.Maximum = new decimal(new int[] { 59, 0, 0, 0 });
             WeeklyResetMinuteNUD.BorderStyle = BorderStyle.None;
+            WeeklyResetMinuteNUD.TextAlign = HorizontalAlignment.Right;
             WeeklyResetMinuteNUD.Name = "WeeklyResetMinuteNUD";
             WeeklyResetMinuteNUD.Size = new Size(121, 23);
             WeeklyResetMinuteNUD.TabIndex = 14;
-            WeeklyResetMinuteNUD.TextAlign = HorizontalAlignment.Center;
             WeeklyResetMinuteNUD.ValueChanged += WeeklyResetMinuteNUD_ValueChanged;
             // 
             // label2
             // 
             label2.AutoSize = true;
             label2.ForeColor = Color.FromArgb(230, 230, 230);
-            label2.Location = new Point(15, 175);
+            label2.Location = new Point(15, 187);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
             label2.Size = new Size(81, 15);
@@ -114,7 +114,7 @@
             // 
             label1.AutoSize = true;
             label1.ForeColor = Color.FromArgb(230, 230, 230);
-            label1.Location = new Point(15, 55);
+            label1.Location = new Point(15, 67);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
             label1.Size = new Size(106, 15);
@@ -125,7 +125,7 @@
             // 
             darkLabel168.AutoSize = true;
             darkLabel168.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel168.Location = new Point(15, 25);
+            darkLabel168.Location = new Point(15, 37);
             darkLabel168.Margin = new Padding(4, 0, 4, 0);
             darkLabel168.Name = "darkLabel168";
             darkLabel168.Size = new Size(99, 15);
@@ -136,7 +136,7 @@
             // 
             darkLabel170.AutoSize = true;
             darkLabel170.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel170.Location = new Point(15, 85);
+            darkLabel170.Location = new Point(15, 97);
             darkLabel170.Margin = new Padding(4, 0, 4, 0);
             darkLabel170.Name = "darkLabel170";
             darkLabel170.Size = new Size(117, 15);
@@ -147,7 +147,7 @@
             // 
             UseUTCTimeCB.AutoSize = true;
             UseUTCTimeCB.ForeColor = Color.FromArgb(230, 230, 230);
-            UseUTCTimeCB.Location = new Point(183, 176);
+            UseUTCTimeCB.Location = new Point(183, 188);
             UseUTCTimeCB.Margin = new Padding(4, 3, 4, 3);
             UseUTCTimeCB.Name = "UseUTCTimeCB";
             UseUTCTimeCB.Size = new Size(15, 14);
@@ -159,49 +159,49 @@
             // 
             WeeklyResetHourNUD.BackColor = Color.FromArgb(56, 56, 56);
             WeeklyResetHourNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            WeeklyResetHourNUD.Location = new Point(183, 53);
+            WeeklyResetHourNUD.Location = new Point(183, 65);
             WeeklyResetHourNUD.Margin = new Padding(4, 3, 4, 3);
             WeeklyResetHourNUD.Maximum = new decimal(new int[] { 23, 0, 0, 0 });
             WeeklyResetHourNUD.BorderStyle = BorderStyle.None;
+            WeeklyResetHourNUD.TextAlign = HorizontalAlignment.Right;
             WeeklyResetHourNUD.Name = "WeeklyResetHourNUD";
             WeeklyResetHourNUD.Size = new Size(121, 23);
             WeeklyResetHourNUD.TabIndex = 16;
-            WeeklyResetHourNUD.TextAlign = HorizontalAlignment.Center;
             WeeklyResetHourNUD.ValueChanged += WeeklyResetHourNUD_ValueChanged;
             // 
             // DailyResetHourNUD
             // 
             DailyResetHourNUD.BackColor = Color.FromArgb(56, 56, 56);
             DailyResetHourNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            DailyResetHourNUD.Location = new Point(183, 113);
+            DailyResetHourNUD.Location = new Point(183, 125);
             DailyResetHourNUD.Margin = new Padding(4, 3, 4, 3);
             DailyResetHourNUD.Maximum = new decimal(new int[] { 23, 0, 0, 0 });
             DailyResetHourNUD.BorderStyle = BorderStyle.None;
+            DailyResetHourNUD.TextAlign = HorizontalAlignment.Right;
             DailyResetHourNUD.Name = "DailyResetHourNUD";
             DailyResetHourNUD.Size = new Size(121, 23);
             DailyResetHourNUD.TabIndex = 20;
-            DailyResetHourNUD.TextAlign = HorizontalAlignment.Center;
             DailyResetHourNUD.ValueChanged += DailyResetHourNUD_ValueChanged;
             // 
             // DailyResetMinuteNUD
             // 
             DailyResetMinuteNUD.BackColor = Color.FromArgb(56, 56, 56);
             DailyResetMinuteNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            DailyResetMinuteNUD.Location = new Point(183, 143);
+            DailyResetMinuteNUD.Location = new Point(183, 155);
             DailyResetMinuteNUD.Margin = new Padding(4, 3, 4, 3);
             DailyResetMinuteNUD.Maximum = new decimal(new int[] { 59, 0, 0, 0 });
             DailyResetMinuteNUD.BorderStyle = BorderStyle.None;
+            DailyResetMinuteNUD.TextAlign = HorizontalAlignment.Right;
             DailyResetMinuteNUD.Name = "DailyResetMinuteNUD";
             DailyResetMinuteNUD.Size = new Size(121, 23);
             DailyResetMinuteNUD.TabIndex = 19;
-            DailyResetMinuteNUD.TextAlign = HorizontalAlignment.Center;
             DailyResetMinuteNUD.ValueChanged += DailyResetMinuteNUD_ValueChanged;
             // 
             // label3
             // 
             label3.AutoSize = true;
             label3.ForeColor = Color.FromArgb(230, 230, 230);
-            label3.Location = new Point(15, 115);
+            label3.Location = new Point(15, 127);
             label3.Margin = new Padding(4, 0, 4, 0);
             label3.Name = "label3";
             label3.Size = new Size(94, 15);
@@ -212,7 +212,7 @@
             // 
             label4.AutoSize = true;
             label4.ForeColor = Color.FromArgb(230, 230, 230);
-            label4.Location = new Point(15, 145);
+            label4.Location = new Point(15, 157);
             label4.Margin = new Padding(4, 0, 4, 0);
             label4.Name = "label4";
             label4.Size = new Size(105, 15);
@@ -227,7 +227,7 @@
             Controls.Add(groupBox65);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionQuestSettingsResetScheduleControl";
-            Size = new Size(647, 287);
+            Size = new Size(647, 299);
             groupBox65.ResumeLayout(false);
             groupBox65.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)WeeklyResetMinuteNUD).EndInit();

@@ -48,7 +48,7 @@
             groupBox1.Controls.Add(label1);
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(277, 121);
+            groupBox1.Size = new Size(277, 133);
             groupBox1.TabIndex = 0;
             groupBox1.TabStop = false;
             groupBox1.Text = "Collection";
@@ -57,7 +57,7 @@
             // 
             checkBox5.AutoSize = true;
             checkBox5.ForeColor = Color.FromArgb(230, 230, 230);
-            checkBox5.Location = new Point(240, 86);
+            checkBox5.Location = new Point(240, 98);
             checkBox5.Margin = new Padding(4, 3, 4, 3);
             checkBox5.Name = "checkBox5";
             checkBox5.Size = new Size(15, 14);
@@ -68,7 +68,7 @@
             // 
             checkBox3.AutoSize = true;
             checkBox3.ForeColor = Color.FromArgb(230, 230, 230);
-            checkBox3.Location = new Point(240, 56);
+            checkBox3.Location = new Point(240, 68);
             checkBox3.Margin = new Padding(4, 3, 4, 3);
             checkBox3.Name = "checkBox3";
             checkBox3.Size = new Size(15, 14);
@@ -79,7 +79,7 @@
             // 
             ObjectivesCollectionShowDistanceCB.AutoSize = true;
             ObjectivesCollectionShowDistanceCB.ForeColor = Color.FromArgb(230, 230, 230);
-            ObjectivesCollectionShowDistanceCB.Location = new Point(240, 26);
+            ObjectivesCollectionShowDistanceCB.Location = new Point(240, 38);
             ObjectivesCollectionShowDistanceCB.Margin = new Padding(4, 3, 4, 3);
             ObjectivesCollectionShowDistanceCB.Name = "ObjectivesCollectionShowDistanceCB";
             ObjectivesCollectionShowDistanceCB.Size = new Size(15, 14);
@@ -90,7 +90,7 @@
             // 
             label3.AutoSize = true;
             label3.ForeColor = Color.FromArgb(230, 230, 230);
-            label3.Location = new Point(15, 85);
+            label3.Location = new Point(15, 97);
             label3.Margin = new Padding(4, 0, 4, 0);
             label3.Name = "label3";
             label3.Size = new Size(116, 15);
@@ -101,7 +101,7 @@
             // 
             label2.AutoSize = true;
             label2.ForeColor = Color.FromArgb(230, 230, 230);
-            label2.Location = new Point(15, 55);
+            label2.Location = new Point(15, 67);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
             label2.Size = new Size(191, 15);
@@ -112,7 +112,7 @@
             // 
             label1.AutoSize = true;
             label1.ForeColor = Color.FromArgb(230, 230, 230);
-            label1.Location = new Point(15, 25);
+            label1.Location = new Point(15, 37);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
             label1.Size = new Size(84, 15);
@@ -127,7 +127,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionQuestObjectiveCollectionConfigControl";
-            Size = new Size(277, 121);
+            Size = new Size(277, 133);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ResumeLayout(false);

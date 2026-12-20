@@ -67,7 +67,7 @@
             groupBox78.Margin = new Padding(4, 3, 4, 3);
             groupBox78.Name = "groupBox78";
             groupBox78.Padding = new Padding(4, 3, 4, 3);
-            groupBox78.Size = new Size(393, 242);
+            groupBox78.Size = new Size(393, 254);
             groupBox78.TabIndex = 11;
             groupBox78.TabStop = false;
             groupBox78.Text = "Covers";
@@ -76,7 +76,7 @@
             // 
             EnableAutoCoveringDEVehiclesCB.AutoSize = true;
             EnableAutoCoveringDEVehiclesCB.ForeColor = Color.FromArgb(230, 230, 230);
-            EnableAutoCoveringDEVehiclesCB.Location = new Point(247, 204);
+            EnableAutoCoveringDEVehiclesCB.Location = new Point(247, 216);
             EnableAutoCoveringDEVehiclesCB.Margin = new Padding(4, 3, 4, 3);
             EnableAutoCoveringDEVehiclesCB.Name = "EnableAutoCoveringDEVehiclesCB";
             EnableAutoCoveringDEVehiclesCB.Size = new Size(15, 14);
@@ -88,7 +88,7 @@
             // 
             CanCoverWithCargoCB.AutoSize = true;
             CanCoverWithCargoCB.ForeColor = Color.FromArgb(230, 230, 230);
-            CanCoverWithCargoCB.Location = new Point(247, 84);
+            CanCoverWithCargoCB.Location = new Point(247, 96);
             CanCoverWithCargoCB.Margin = new Padding(4, 3, 4, 3);
             CanCoverWithCargoCB.Name = "CanCoverWithCargoCB";
             CanCoverWithCargoCB.Size = new Size(15, 14);
@@ -100,7 +100,7 @@
             // 
             darkLabel246.AutoSize = true;
             darkLabel246.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel246.Location = new Point(14, 145);
+            darkLabel246.Location = new Point(14, 157);
             darkLabel246.Margin = new Padding(4, 0, 4, 0);
             darkLabel246.Name = "darkLabel246";
             darkLabel246.Size = new Size(183, 15);
@@ -111,22 +111,22 @@
             // 
             VehicleAutoCoverTimeSecondsNUD.BackColor = Color.FromArgb(56, 56, 56);
             VehicleAutoCoverTimeSecondsNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            VehicleAutoCoverTimeSecondsNUD.Location = new Point(247, 143);
+            VehicleAutoCoverTimeSecondsNUD.Location = new Point(247, 155);
             VehicleAutoCoverTimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             VehicleAutoCoverTimeSecondsNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             VehicleAutoCoverTimeSecondsNUD.BorderStyle = BorderStyle.None;
+            VehicleAutoCoverTimeSecondsNUD.TextAlign = HorizontalAlignment.Right;
             VehicleAutoCoverTimeSecondsNUD.Name = "VehicleAutoCoverTimeSecondsNUD";
             VehicleAutoCoverTimeSecondsNUD.Size = new Size(128, 23);
             VehicleAutoCoverTimeSecondsNUD.TabIndex = 5;
             VehicleAutoCoverTimeSecondsNUD.Tag = "ChangeLockTimeSeconds";
-            VehicleAutoCoverTimeSecondsNUD.TextAlign = HorizontalAlignment.Center;
             VehicleAutoCoverTimeSecondsNUD.ValueChanged += VehicleAutoCoverTimeSecondsNUD_ValueChanged;
             // 
             // VehicleAutoCoverRequireCamonetCB
             // 
             VehicleAutoCoverRequireCamonetCB.AutoSize = true;
             VehicleAutoCoverRequireCamonetCB.ForeColor = Color.FromArgb(230, 230, 230);
-            VehicleAutoCoverRequireCamonetCB.Location = new Point(247, 174);
+            VehicleAutoCoverRequireCamonetCB.Location = new Point(247, 186);
             VehicleAutoCoverRequireCamonetCB.Margin = new Padding(4, 3, 4, 3);
             VehicleAutoCoverRequireCamonetCB.Name = "VehicleAutoCoverRequireCamonetCB";
             VehicleAutoCoverRequireCamonetCB.Size = new Size(15, 14);
@@ -138,7 +138,7 @@
             // 
             UseVirtualStorageForCoverCargoCB.AutoSize = true;
             UseVirtualStorageForCoverCargoCB.ForeColor = Color.FromArgb(230, 230, 230);
-            UseVirtualStorageForCoverCargoCB.Location = new Point(247, 114);
+            UseVirtualStorageForCoverCargoCB.Location = new Point(247, 126);
             UseVirtualStorageForCoverCargoCB.Margin = new Padding(4, 3, 4, 3);
             UseVirtualStorageForCoverCargoCB.Name = "UseVirtualStorageForCoverCargoCB";
             UseVirtualStorageForCoverCargoCB.Size = new Size(15, 14);
@@ -150,7 +150,7 @@
             // 
             AllowCoveringDEVehiclesCB.AutoSize = true;
             AllowCoveringDEVehiclesCB.ForeColor = Color.FromArgb(230, 230, 230);
-            AllowCoveringDEVehiclesCB.Location = new Point(247, 54);
+            AllowCoveringDEVehiclesCB.Location = new Point(247, 66);
             AllowCoveringDEVehiclesCB.Margin = new Padding(4, 3, 4, 3);
             AllowCoveringDEVehiclesCB.Name = "AllowCoveringDEVehiclesCB";
             AllowCoveringDEVehiclesCB.Size = new Size(15, 14);
@@ -162,7 +162,7 @@
             // 
             EnableVehicleCoversCB.AutoSize = true;
             EnableVehicleCoversCB.ForeColor = Color.FromArgb(230, 230, 230);
-            EnableVehicleCoversCB.Location = new Point(247, 24);
+            EnableVehicleCoversCB.Location = new Point(247, 36);
             EnableVehicleCoversCB.Margin = new Padding(4, 3, 4, 3);
             EnableVehicleCoversCB.Name = "EnableVehicleCoversCB";
             EnableVehicleCoversCB.Size = new Size(15, 14);
@@ -174,7 +174,7 @@
             // 
             label1.AutoSize = true;
             label1.ForeColor = Color.FromArgb(230, 230, 230);
-            label1.Location = new Point(14, 25);
+            label1.Location = new Point(14, 37);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
             label1.Size = new Size(121, 15);
@@ -185,7 +185,7 @@
             // 
             label2.AutoSize = true;
             label2.ForeColor = Color.FromArgb(230, 230, 230);
-            label2.Location = new Point(14, 115);
+            label2.Location = new Point(14, 127);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
             label2.Size = new Size(195, 15);
@@ -196,7 +196,7 @@
             // 
             label3.AutoSize = true;
             label3.ForeColor = Color.FromArgb(230, 230, 230);
-            label3.Location = new Point(14, 85);
+            label3.Location = new Point(14, 97);
             label3.Margin = new Padding(4, 0, 4, 0);
             label3.Name = "label3";
             label3.Size = new Size(125, 15);
@@ -207,7 +207,7 @@
             // 
             label4.AutoSize = true;
             label4.ForeColor = Color.FromArgb(230, 230, 230);
-            label4.Location = new Point(14, 55);
+            label4.Location = new Point(14, 67);
             label4.Margin = new Padding(4, 0, 4, 0);
             label4.Name = "label4";
             label4.Size = new Size(150, 15);
@@ -218,7 +218,7 @@
             // 
             label5.AutoSize = true;
             label5.ForeColor = Color.FromArgb(230, 230, 230);
-            label5.Location = new Point(14, 175);
+            label5.Location = new Point(14, 187);
             label5.Margin = new Padding(4, 0, 4, 0);
             label5.Name = "label5";
             label5.Size = new Size(202, 15);
@@ -229,7 +229,7 @@
             // 
             label6.AutoSize = true;
             label6.ForeColor = Color.FromArgb(230, 230, 230);
-            label6.Location = new Point(14, 205);
+            label6.Location = new Point(14, 217);
             label6.Margin = new Padding(4, 0, 4, 0);
             label6.Name = "label6";
             label6.Size = new Size(184, 15);
@@ -244,7 +244,7 @@
             Controls.Add(groupBox78);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionVehicleSettingsCoversControl";
-            Size = new Size(393, 242);
+            Size = new Size(393, 254);
             groupBox78.ResumeLayout(false);
             groupBox78.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)VehicleAutoCoverTimeSecondsNUD).EndInit();

@@ -40,7 +40,7 @@
             groupBox1.Controls.Add(UseCategoryMenuCB);
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(227, 55);
+            groupBox1.Size = new Size(227, 67);
             groupBox1.TabIndex = 0;
             groupBox1.TabStop = false;
             groupBox1.Text = "Genral";
@@ -49,7 +49,7 @@
             // 
             label1.AutoSize = true;
             label1.ForeColor = Color.FromArgb(230, 230, 230);
-            label1.Location = new Point(14, 25);
+            label1.Location = new Point(14, 37);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
             label1.Size = new Size(111, 15);
@@ -60,7 +60,7 @@
             // 
             UseCategoryMenuCB.AutoSize = true;
             UseCategoryMenuCB.ForeColor = Color.FromArgb(230, 230, 230);
-            UseCategoryMenuCB.Location = new Point(198, 26);
+            UseCategoryMenuCB.Location = new Point(198, 38);
             UseCategoryMenuCB.Margin = new Padding(4, 3, 4, 3);
             UseCategoryMenuCB.Name = "UseCategoryMenuCB";
             UseCategoryMenuCB.Size = new Size(15, 14);
@@ -76,7 +76,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionPersonalStorageNewSettingsGeneralControl";
-            Size = new Size(227, 55);
+            Size = new Size(227, 67);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ResumeLayout(false);

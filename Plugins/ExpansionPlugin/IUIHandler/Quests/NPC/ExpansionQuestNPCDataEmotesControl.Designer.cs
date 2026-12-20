@@ -62,7 +62,7 @@
             QuestObjectivesBaseInfoGB.Margin = new Padding(4, 3, 4, 3);
             QuestObjectivesBaseInfoGB.Name = "QuestObjectivesBaseInfoGB";
             QuestObjectivesBaseInfoGB.Padding = new Padding(4, 3, 4, 3);
-            QuestObjectivesBaseInfoGB.Size = new Size(503, 207);
+            QuestObjectivesBaseInfoGB.Size = new Size(503, 219);
             QuestObjectivesBaseInfoGB.TabIndex = 220;
             QuestObjectivesBaseInfoGB.TabStop = false;
             QuestObjectivesBaseInfoGB.Text = "Base Info";
@@ -72,7 +72,7 @@
             NPCQuestStartEmoteIDCB.BackColor = Color.FromArgb(56, 56, 56);
             NPCQuestStartEmoteIDCB.ForeColor = Color.FromArgb(230, 230, 230);
             NPCQuestStartEmoteIDCB.FormattingEnabled = true;
-            NPCQuestStartEmoteIDCB.Location = new Point(202, 142);
+            NPCQuestStartEmoteIDCB.Location = new Point(202, 154);
             NPCQuestStartEmoteIDCB.Margin = new Padding(4, 3, 4, 3);
             NPCQuestStartEmoteIDCB.Name = "NPCQuestStartEmoteIDCB";
             NPCQuestStartEmoteIDCB.Size = new Size(289, 23);
@@ -84,7 +84,7 @@
             NPCInteractionEmoteIDCB.BackColor = Color.FromArgb(56, 56, 56);
             NPCInteractionEmoteIDCB.ForeColor = Color.FromArgb(230, 230, 230);
             NPCInteractionEmoteIDCB.FormattingEnabled = true;
-            NPCInteractionEmoteIDCB.Location = new Point(203, 82);
+            NPCInteractionEmoteIDCB.Location = new Point(203, 94);
             NPCInteractionEmoteIDCB.Margin = new Padding(4, 3, 4, 3);
             NPCInteractionEmoteIDCB.Name = "NPCInteractionEmoteIDCB";
             NPCInteractionEmoteIDCB.Size = new Size(289, 23);
@@ -95,7 +95,7 @@
             // 
             label3.AutoSize = true;
             label3.ForeColor = Color.FromArgb(230, 230, 230);
-            label3.Location = new Point(16, 175);
+            label3.Location = new Point(16, 187);
             label3.Margin = new Padding(4, 0, 4, 0);
             label3.Name = "label3";
             label3.Size = new Size(171, 15);
@@ -107,7 +107,7 @@
             NPCQuestCancelEmoteIDCB.BackColor = Color.FromArgb(56, 56, 56);
             NPCQuestCancelEmoteIDCB.ForeColor = Color.FromArgb(230, 230, 230);
             NPCQuestCancelEmoteIDCB.FormattingEnabled = true;
-            NPCQuestCancelEmoteIDCB.Location = new Point(202, 112);
+            NPCQuestCancelEmoteIDCB.Location = new Point(202, 124);
             NPCQuestCancelEmoteIDCB.Margin = new Padding(4, 3, 4, 3);
             NPCQuestCancelEmoteIDCB.Name = "NPCQuestCancelEmoteIDCB";
             NPCQuestCancelEmoteIDCB.Size = new Size(289, 23);
@@ -118,7 +118,7 @@
             // 
             label1.AutoSize = true;
             label1.ForeColor = Color.FromArgb(230, 230, 230);
-            label1.Location = new Point(16, 145);
+            label1.Location = new Point(16, 157);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
             label1.Size = new Size(143, 15);
@@ -129,7 +129,7 @@
             // 
             darkLabel44.AutoSize = true;
             darkLabel44.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel44.Location = new Point(16, 55);
+            darkLabel44.Location = new Point(16, 67);
             darkLabel44.Margin = new Padding(4, 0, 4, 0);
             darkLabel44.Name = "darkLabel44";
             darkLabel44.Size = new Size(111, 15);
@@ -140,7 +140,7 @@
             // 
             darkLabel45.AutoSize = true;
             darkLabel45.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel45.Location = new Point(16, 25);
+            darkLabel45.Location = new Point(16, 37);
             darkLabel45.Margin = new Padding(4, 0, 4, 0);
             darkLabel45.Name = "darkLabel45";
             darkLabel45.Size = new Size(82, 15);
@@ -152,7 +152,7 @@
             NPCEmoteIDCB.BackColor = Color.FromArgb(56, 56, 56);
             NPCEmoteIDCB.ForeColor = Color.FromArgb(230, 230, 230);
             NPCEmoteIDCB.FormattingEnabled = true;
-            NPCEmoteIDCB.Location = new Point(203, 22);
+            NPCEmoteIDCB.Location = new Point(203, 34);
             NPCEmoteIDCB.Margin = new Padding(4, 3, 4, 3);
             NPCEmoteIDCB.Name = "NPCEmoteIDCB";
             NPCEmoteIDCB.Size = new Size(289, 23);
@@ -163,7 +163,7 @@
             // 
             darkLabel46.AutoSize = true;
             darkLabel46.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel46.Location = new Point(16, 85);
+            darkLabel46.Location = new Point(16, 97);
             darkLabel46.Margin = new Padding(4, 0, 4, 0);
             darkLabel46.Name = "darkLabel46";
             darkLabel46.Size = new Size(142, 15);
@@ -174,7 +174,7 @@
             // 
             NPCEmoteIsStaticCB.AutoSize = true;
             NPCEmoteIsStaticCB.ForeColor = Color.FromArgb(230, 230, 230);
-            NPCEmoteIsStaticCB.Location = new Point(203, 56);
+            NPCEmoteIsStaticCB.Location = new Point(203, 68);
             NPCEmoteIsStaticCB.Margin = new Padding(4, 3, 4, 3);
             NPCEmoteIsStaticCB.Name = "NPCEmoteIsStaticCB";
             NPCEmoteIsStaticCB.Size = new Size(15, 14);
@@ -185,7 +185,7 @@
             // 
             darkLabel47.AutoSize = true;
             darkLabel47.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel47.Location = new Point(16, 115);
+            darkLabel47.Location = new Point(16, 127);
             darkLabel47.Margin = new Padding(4, 0, 4, 0);
             darkLabel47.Name = "darkLabel47";
             darkLabel47.Size = new Size(155, 15);
@@ -197,7 +197,7 @@
             NPCQuestCompleteEmoteIDCB.BackColor = Color.FromArgb(56, 56, 56);
             NPCQuestCompleteEmoteIDCB.ForeColor = Color.FromArgb(230, 230, 230);
             NPCQuestCompleteEmoteIDCB.FormattingEnabled = true;
-            NPCQuestCompleteEmoteIDCB.Location = new Point(202, 172);
+            NPCQuestCompleteEmoteIDCB.Location = new Point(202, 184);
             NPCQuestCompleteEmoteIDCB.Margin = new Padding(4, 3, 4, 3);
             NPCQuestCompleteEmoteIDCB.Name = "NPCQuestCompleteEmoteIDCB";
             NPCQuestCompleteEmoteIDCB.Size = new Size(289, 23);
@@ -212,7 +212,7 @@
             Controls.Add(QuestObjectivesBaseInfoGB);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionQuestNPCDataEmotesControl";
-            Size = new Size(503, 207);
+            Size = new Size(503, 219);
             QuestObjectivesBaseInfoGB.ResumeLayout(false);
             QuestObjectivesBaseInfoGB.PerformLayout();
             ResumeLayout(false);

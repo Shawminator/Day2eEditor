@@ -81,7 +81,7 @@
             groupBox54.Margin = new Padding(4, 3, 4, 3);
             groupBox54.Name = "groupBox54";
             groupBox54.Padding = new Padding(4, 3, 4, 3);
-            groupBox54.Size = new Size(713, 440);
+            groupBox54.Size = new Size(713, 500);
             groupBox54.TabIndex = 86;
             groupBox54.TabStop = false;
             groupBox54.Text = "Wind Magnitude";
@@ -93,11 +93,11 @@
             groupBox57.Controls.Add(WMCLminNUD);
             groupBox57.Controls.Add(label93);
             groupBox57.Controls.Add(label97);
-            groupBox57.Location = new Point(7, 331);
+            groupBox57.Location = new Point(7, 379);
             groupBox57.Margin = new Padding(4, 3, 4, 3);
             groupBox57.Name = "groupBox57";
             groupBox57.Padding = new Padding(4, 3, 4, 3);
-            groupBox57.Size = new Size(698, 97);
+            groupBox57.Size = new Size(698, 109);
             groupBox57.TabIndex = 75;
             groupBox57.TabStop = false;
             groupBox57.Text = "Change Limits";
@@ -105,7 +105,7 @@
             // label4
             // 
             label4.AutoSize = true;
-            label4.Location = new Point(7, 19);
+            label4.Location = new Point(7, 31);
             label4.Name = "label4";
             label4.Size = new Size(513, 15);
             label4.TabIndex = 78;
@@ -117,15 +117,15 @@
             WMCLmaxNUD.DecimalPlaces = 2;
             WMCLmaxNUD.ForeColor = Color.FromArgb(230, 230, 230);
             WMCLmaxNUD.Increment = new decimal(new int[] { 1, 0, 0, 131072 });
-            WMCLmaxNUD.Location = new Point(112, 59);
+            WMCLmaxNUD.Location = new Point(112, 71);
             WMCLmaxNUD.Margin = new Padding(4, 3, 4, 3);
             WMCLmaxNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             WMCLmaxNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
             WMCLmaxNUD.BorderStyle = BorderStyle.None;
+            WMCLmaxNUD.TextAlign = HorizontalAlignment.Right;
             WMCLmaxNUD.Name = "WMCLmaxNUD";
             WMCLmaxNUD.Size = new Size(91, 23);
             WMCLmaxNUD.TabIndex = 72;
-            WMCLmaxNUD.TextAlign = HorizontalAlignment.Center;
             WMCLmaxNUD.ValueChanged += WMCLmaxNUD_ValueChanged;
             // 
             // WMCLminNUD
@@ -134,21 +134,21 @@
             WMCLminNUD.DecimalPlaces = 2;
             WMCLminNUD.ForeColor = Color.FromArgb(230, 230, 230);
             WMCLminNUD.Increment = new decimal(new int[] { 1, 0, 0, 131072 });
-            WMCLminNUD.Location = new Point(13, 59);
+            WMCLminNUD.Location = new Point(13, 71);
             WMCLminNUD.Margin = new Padding(4, 3, 4, 3);
             WMCLminNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             WMCLminNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
             WMCLminNUD.BorderStyle = BorderStyle.None;
+            WMCLminNUD.TextAlign = HorizontalAlignment.Right;
             WMCLminNUD.Name = "WMCLminNUD";
             WMCLminNUD.Size = new Size(91, 23);
             WMCLminNUD.TabIndex = 71;
-            WMCLminNUD.TextAlign = HorizontalAlignment.Center;
             WMCLminNUD.ValueChanged += WMCLminNUD_ValueChanged;
             // 
             // label93
             // 
             label93.AutoSize = true;
-            label93.Location = new Point(135, 40);
+            label93.Location = new Point(135, 52);
             label93.Margin = new Padding(4, 0, 4, 0);
             label93.Name = "label93";
             label93.Size = new Size(29, 15);
@@ -158,7 +158,7 @@
             // label97
             // 
             label97.AutoSize = true;
-            label97.Location = new Point(40, 40);
+            label97.Location = new Point(40, 52);
             label97.Margin = new Padding(4, 0, 4, 0);
             label97.Name = "label97";
             label97.Size = new Size(28, 15);
@@ -172,11 +172,11 @@
             groupBox81.Controls.Add(WMTLminNUD);
             groupBox81.Controls.Add(label98);
             groupBox81.Controls.Add(label101);
-            groupBox81.Location = new Point(7, 228);
+            groupBox81.Location = new Point(7, 264);
             groupBox81.Margin = new Padding(4, 3, 4, 3);
             groupBox81.Name = "groupBox81";
             groupBox81.Padding = new Padding(4, 3, 4, 3);
-            groupBox81.Size = new Size(698, 97);
+            groupBox81.Size = new Size(698, 109);
             groupBox81.TabIndex = 75;
             groupBox81.TabStop = false;
             groupBox81.Text = "Time Limits";
@@ -184,7 +184,7 @@
             // label3
             // 
             label3.AutoSize = true;
-            label3.Location = new Point(7, 19);
+            label3.Location = new Point(7, 31);
             label3.Name = "label3";
             label3.Size = new Size(513, 15);
             label3.TabIndex = 77;
@@ -194,36 +194,36 @@
             // 
             WMTLmaxNUD.BackColor = Color.FromArgb(56, 56, 56);
             WMTLmaxNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            WMTLmaxNUD.Location = new Point(112, 59);
+            WMTLmaxNUD.Location = new Point(112, 71);
             WMTLmaxNUD.Margin = new Padding(4, 3, 4, 3);
             WMTLmaxNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             WMTLmaxNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
             WMTLmaxNUD.BorderStyle = BorderStyle.None;
+            WMTLmaxNUD.TextAlign = HorizontalAlignment.Right;
             WMTLmaxNUD.Name = "WMTLmaxNUD";
             WMTLmaxNUD.Size = new Size(91, 23);
             WMTLmaxNUD.TabIndex = 72;
-            WMTLmaxNUD.TextAlign = HorizontalAlignment.Center;
             WMTLmaxNUD.ValueChanged += WMTLmaxNUD_ValueChanged;
             // 
             // WMTLminNUD
             // 
             WMTLminNUD.BackColor = Color.FromArgb(56, 56, 56);
             WMTLminNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            WMTLminNUD.Location = new Point(13, 59);
+            WMTLminNUD.Location = new Point(13, 71);
             WMTLminNUD.Margin = new Padding(4, 3, 4, 3);
             WMTLminNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             WMTLminNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
             WMTLminNUD.BorderStyle = BorderStyle.None;
+            WMTLminNUD.TextAlign = HorizontalAlignment.Right;
             WMTLminNUD.Name = "WMTLminNUD";
             WMTLminNUD.Size = new Size(91, 23);
             WMTLminNUD.TabIndex = 71;
-            WMTLminNUD.TextAlign = HorizontalAlignment.Center;
             WMTLminNUD.ValueChanged += WMTLminNUD_ValueChanged;
             // 
             // label98
             // 
             label98.AutoSize = true;
-            label98.Location = new Point(135, 40);
+            label98.Location = new Point(135, 52);
             label98.Margin = new Padding(4, 0, 4, 0);
             label98.Name = "label98";
             label98.Size = new Size(29, 15);
@@ -233,7 +233,7 @@
             // label101
             // 
             label101.AutoSize = true;
-            label101.Location = new Point(40, 40);
+            label101.Location = new Point(40, 52);
             label101.Margin = new Padding(4, 0, 4, 0);
             label101.Name = "label101";
             label101.Size = new Size(28, 15);
@@ -247,11 +247,11 @@
             groupBox82.Controls.Add(WMLminNUD);
             groupBox82.Controls.Add(label162);
             groupBox82.Controls.Add(label166);
-            groupBox82.Location = new Point(7, 125);
+            groupBox82.Location = new Point(7, 149);
             groupBox82.Margin = new Padding(4, 3, 4, 3);
             groupBox82.Name = "groupBox82";
             groupBox82.Padding = new Padding(4, 3, 4, 3);
-            groupBox82.Size = new Size(698, 97);
+            groupBox82.Size = new Size(698, 109);
             groupBox82.TabIndex = 74;
             groupBox82.TabStop = false;
             groupBox82.Text = "Limits";
@@ -259,7 +259,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(7, 19);
+            label2.Location = new Point(7, 31);
             label2.Name = "label2";
             label2.Size = new Size(291, 15);
             label2.TabIndex = 76;
@@ -271,15 +271,15 @@
             WMLmaxNUD.DecimalPlaces = 2;
             WMLmaxNUD.ForeColor = Color.FromArgb(230, 230, 230);
             WMLmaxNUD.Increment = new decimal(new int[] { 1, 0, 0, 131072 });
-            WMLmaxNUD.Location = new Point(112, 59);
+            WMLmaxNUD.Location = new Point(112, 71);
             WMLmaxNUD.Margin = new Padding(4, 3, 4, 3);
             WMLmaxNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             WMLmaxNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
             WMLmaxNUD.BorderStyle = BorderStyle.None;
+            WMLmaxNUD.TextAlign = HorizontalAlignment.Right;
             WMLmaxNUD.Name = "WMLmaxNUD";
             WMLmaxNUD.Size = new Size(91, 23);
             WMLmaxNUD.TabIndex = 72;
-            WMLmaxNUD.TextAlign = HorizontalAlignment.Center;
             WMLmaxNUD.ValueChanged += WMLmaxNUD_ValueChanged;
             // 
             // WMLminNUD
@@ -288,21 +288,21 @@
             WMLminNUD.DecimalPlaces = 2;
             WMLminNUD.ForeColor = Color.FromArgb(230, 230, 230);
             WMLminNUD.Increment = new decimal(new int[] { 1, 0, 0, 131072 });
-            WMLminNUD.Location = new Point(13, 59);
+            WMLminNUD.Location = new Point(13, 71);
             WMLminNUD.Margin = new Padding(4, 3, 4, 3);
             WMLminNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             WMLminNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
             WMLminNUD.BorderStyle = BorderStyle.None;
+            WMLminNUD.TextAlign = HorizontalAlignment.Right;
             WMLminNUD.Name = "WMLminNUD";
             WMLminNUD.Size = new Size(91, 23);
             WMLminNUD.TabIndex = 71;
-            WMLminNUD.TextAlign = HorizontalAlignment.Center;
             WMLminNUD.ValueChanged += WMLminNUD_ValueChanged;
             // 
             // label162
             // 
             label162.AutoSize = true;
-            label162.Location = new Point(135, 40);
+            label162.Location = new Point(135, 52);
             label162.Margin = new Padding(4, 0, 4, 0);
             label162.Name = "label162";
             label162.Size = new Size(29, 15);
@@ -312,7 +312,7 @@
             // label166
             // 
             label166.AutoSize = true;
-            label166.Location = new Point(40, 40);
+            label166.Location = new Point(40, 52);
             label166.Margin = new Padding(4, 0, 4, 0);
             label166.Name = "label166";
             label166.Size = new Size(28, 15);
@@ -328,11 +328,11 @@
             groupBox83.Controls.Add(label167);
             groupBox83.Controls.Add(label168);
             groupBox83.Controls.Add(label169);
-            groupBox83.Location = new Point(7, 22);
+            groupBox83.Location = new Point(7, 34);
             groupBox83.Margin = new Padding(4, 3, 4, 3);
             groupBox83.Name = "groupBox83";
             groupBox83.Padding = new Padding(4, 3, 4, 3);
-            groupBox83.Size = new Size(698, 97);
+            groupBox83.Size = new Size(698, 109);
             groupBox83.TabIndex = 4;
             groupBox83.TabStop = false;
             groupBox83.Text = "Current";
@@ -340,7 +340,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(7, 19);
+            label1.Location = new Point(7, 31);
             label1.Name = "label1";
             label1.Size = new Size(681, 15);
             label1.TabIndex = 75;
@@ -350,30 +350,30 @@
             // 
             WMCdurationNUD.BackColor = Color.FromArgb(56, 56, 56);
             WMCdurationNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            WMCdurationNUD.Location = new Point(211, 59);
+            WMCdurationNUD.Location = new Point(211, 71);
             WMCdurationNUD.Margin = new Padding(4, 3, 4, 3);
             WMCdurationNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             WMCdurationNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
             WMCdurationNUD.BorderStyle = BorderStyle.None;
+            WMCdurationNUD.TextAlign = HorizontalAlignment.Right;
             WMCdurationNUD.Name = "WMCdurationNUD";
             WMCdurationNUD.Size = new Size(91, 23);
             WMCdurationNUD.TabIndex = 73;
-            WMCdurationNUD.TextAlign = HorizontalAlignment.Center;
             WMCdurationNUD.ValueChanged += WMCdurationNUD_ValueChanged;
             // 
             // WMCtimeNUD
             // 
             WMCtimeNUD.BackColor = Color.FromArgb(56, 56, 56);
             WMCtimeNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            WMCtimeNUD.Location = new Point(112, 59);
+            WMCtimeNUD.Location = new Point(112, 71);
             WMCtimeNUD.Margin = new Padding(4, 3, 4, 3);
             WMCtimeNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             WMCtimeNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
             WMCtimeNUD.BorderStyle = BorderStyle.None;
+            WMCtimeNUD.TextAlign = HorizontalAlignment.Right;
             WMCtimeNUD.Name = "WMCtimeNUD";
             WMCtimeNUD.Size = new Size(91, 23);
             WMCtimeNUD.TabIndex = 72;
-            WMCtimeNUD.TextAlign = HorizontalAlignment.Center;
             WMCtimeNUD.ValueChanged += WMCtimeNUD_ValueChanged;
             // 
             // WMCactualNUD
@@ -381,21 +381,21 @@
             WMCactualNUD.BackColor = Color.FromArgb(56, 56, 56);
             WMCactualNUD.DecimalPlaces = 2;
             WMCactualNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            WMCactualNUD.Location = new Point(13, 59);
+            WMCactualNUD.Location = new Point(13, 71);
             WMCactualNUD.Margin = new Padding(4, 3, 4, 3);
             WMCactualNUD.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
             WMCactualNUD.Minimum = new decimal(new int[] { 10000000, 0, 0, int.MinValue });
             WMCactualNUD.BorderStyle = BorderStyle.None;
+            WMCactualNUD.TextAlign = HorizontalAlignment.Right;
             WMCactualNUD.Name = "WMCactualNUD";
             WMCactualNUD.Size = new Size(91, 23);
             WMCactualNUD.TabIndex = 71;
-            WMCactualNUD.TextAlign = HorizontalAlignment.Center;
             WMCactualNUD.ValueChanged += WMCactualNUD_ValueChanged;
             // 
             // label167
             // 
             label167.AutoSize = true;
-            label167.Location = new Point(227, 40);
+            label167.Location = new Point(227, 52);
             label167.Margin = new Padding(4, 0, 4, 0);
             label167.Name = "label167";
             label167.Size = new Size(52, 15);
@@ -405,7 +405,7 @@
             // label168
             // 
             label168.AutoSize = true;
-            label168.Location = new Point(133, 40);
+            label168.Location = new Point(133, 52);
             label168.Margin = new Padding(4, 0, 4, 0);
             label168.Name = "label168";
             label168.Size = new Size(31, 15);
@@ -415,7 +415,7 @@
             // label169
             // 
             label169.AutoSize = true;
-            label169.Location = new Point(35, 40);
+            label169.Location = new Point(35, 52);
             label169.Margin = new Padding(4, 0, 4, 0);
             label169.Name = "label169";
             label169.Size = new Size(39, 15);
@@ -430,7 +430,7 @@
             Controls.Add(groupBox54);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "cfgweatherWindMagnitudeControl";
-            Size = new Size(723, 449);
+            Size = new Size(723, 509);
             groupBox54.ResumeLayout(false);
             groupBox57.ResumeLayout(false);
             groupBox57.PerformLayout();

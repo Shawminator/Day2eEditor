@@ -47,7 +47,7 @@
             groupBox7.Margin = new Padding(4, 3, 4, 3);
             groupBox7.Name = "groupBox7";
             groupBox7.Padding = new Padding(4, 3, 4, 3);
-            groupBox7.Size = new Size(351, 114);
+            groupBox7.Size = new Size(351, 126);
             groupBox7.TabIndex = 7;
             groupBox7.TabStop = false;
             groupBox7.Text = "Core";
@@ -56,7 +56,7 @@
             // 
             EnableInventoryCargoTidyCB.AutoSize = true;
             EnableInventoryCargoTidyCB.ForeColor = Color.FromArgb(230, 230, 230);
-            EnableInventoryCargoTidyCB.Location = new Point(8, 78);
+            EnableInventoryCargoTidyCB.Location = new Point(8, 90);
             EnableInventoryCargoTidyCB.Margin = new Padding(4, 3, 4, 3);
             EnableInventoryCargoTidyCB.Name = "EnableInventoryCargoTidyCB";
             EnableInventoryCargoTidyCB.Size = new Size(174, 19);
@@ -69,7 +69,7 @@
             // 
             ForceExactCEItemLifetimeCB.AutoSize = true;
             ForceExactCEItemLifetimeCB.ForeColor = Color.FromArgb(230, 230, 230);
-            ForceExactCEItemLifetimeCB.Location = new Point(8, 52);
+            ForceExactCEItemLifetimeCB.Location = new Point(8, 64);
             ForceExactCEItemLifetimeCB.Margin = new Padding(4, 3, 4, 3);
             ForceExactCEItemLifetimeCB.Name = "ForceExactCEItemLifetimeCB";
             ForceExactCEItemLifetimeCB.Size = new Size(176, 19);
@@ -82,7 +82,7 @@
             // 
             darkLabel215.AutoSize = true;
             darkLabel215.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel215.Location = new Point(92, 27);
+            darkLabel215.Location = new Point(92, 39);
             darkLabel215.Margin = new Padding(4, 0, 4, 0);
             darkLabel215.Name = "darkLabel215";
             darkLabel215.Size = new Size(136, 15);
@@ -93,14 +93,14 @@
             // 
             ServerUpdateRateLimitNUD.BackColor = Color.FromArgb(56, 56, 56);
             ServerUpdateRateLimitNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            ServerUpdateRateLimitNUD.Location = new Point(8, 22);
+            ServerUpdateRateLimitNUD.Location = new Point(8, 34);
             ServerUpdateRateLimitNUD.Margin = new Padding(4, 3, 4, 3);
             ServerUpdateRateLimitNUD.Maximum = new decimal(new int[] { 1000, 0, 0, 0 });
             ServerUpdateRateLimitNUD.BorderStyle = BorderStyle.None;
+            ServerUpdateRateLimitNUD.TextAlign = HorizontalAlignment.Right;
             ServerUpdateRateLimitNUD.Name = "ServerUpdateRateLimitNUD";
             ServerUpdateRateLimitNUD.Size = new Size(76, 23);
             ServerUpdateRateLimitNUD.TabIndex = 1;
-            ServerUpdateRateLimitNUD.TextAlign = HorizontalAlignment.Center;
             ServerUpdateRateLimitNUD.ValueChanged += ServerUpdateRateLimitNUD_ValueChanged;
             // 
             // ExpansionCoreControl
@@ -111,7 +111,7 @@
             Controls.Add(groupBox7);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionCoreControl";
-            Size = new Size(351, 114);
+            Size = new Size(351, 126);
             groupBox7.ResumeLayout(false);
             groupBox7.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)ServerUpdateRateLimitNUD).EndInit();

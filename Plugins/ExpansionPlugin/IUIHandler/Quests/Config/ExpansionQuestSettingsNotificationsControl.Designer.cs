@@ -30,29 +30,29 @@
         {
             groupBox1 = new Day2eEditor.DarkGroupBox();
             darkLabel2 = new Label();
-            QuestAcceptedTitleTB = new TextBox();
+            QuestAcceptedTitleTB = new Day2eEditor.DarkTextBox();
             darkLabel1 = new Label();
-            QuestAcceptedTextTB = new TextBox();
+            QuestAcceptedTextTB = new Day2eEditor.DarkTextBox();
             label1 = new Label();
-            QuestCompletedTitleTB = new TextBox();
+            QuestCompletedTitleTB = new Day2eEditor.DarkTextBox();
             label2 = new Label();
-            QuestCompletedTextTB = new TextBox();
+            QuestCompletedTextTB = new Day2eEditor.DarkTextBox();
             label3 = new Label();
-            QuestFailedTitleTB = new TextBox();
+            QuestFailedTitleTB = new Day2eEditor.DarkTextBox();
             label4 = new Label();
-            QuestFailedTextTB = new TextBox();
+            QuestFailedTextTB = new Day2eEditor.DarkTextBox();
             label5 = new Label();
-            QuestCanceledTitleTB = new TextBox();
+            QuestCanceledTitleTB = new Day2eEditor.DarkTextBox();
             label6 = new Label();
-            QuestCanceledTextTB = new TextBox();
+            QuestCanceledTextTB = new Day2eEditor.DarkTextBox();
             label7 = new Label();
-            QuestTurnInTitleTB = new TextBox();
+            QuestTurnInTitleTB = new Day2eEditor.DarkTextBox();
             label8 = new Label();
-            QuestTurnInTextTB = new TextBox();
+            QuestTurnInTextTB = new Day2eEditor.DarkTextBox();
             label9 = new Label();
-            QuestObjectiveCompletedTitleTB = new TextBox();
+            QuestObjectiveCompletedTitleTB = new Day2eEditor.DarkTextBox();
             label10 = new Label();
-            QuestObjectiveCompletedTextTB = new TextBox();
+            QuestObjectiveCompletedTextTB = new Day2eEditor.DarkTextBox();
             groupBox1.SuspendLayout();
             SuspendLayout();
             // 
@@ -84,7 +84,7 @@
             groupBox1.Controls.Add(QuestAcceptedTextTB);
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(947, 368);
+            groupBox1.Size = new Size(947, 380);
             groupBox1.TabIndex = 1;
             groupBox1.TabStop = false;
             groupBox1.Text = "Text / Dialogue";
@@ -93,7 +93,7 @@
             // 
             darkLabel2.AutoSize = true;
             darkLabel2.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel2.Location = new Point(15, 25);
+            darkLabel2.Location = new Point(15, 37);
             darkLabel2.Margin = new Padding(4, 0, 4, 0);
             darkLabel2.Name = "darkLabel2";
             darkLabel2.Size = new Size(117, 15);
@@ -104,7 +104,7 @@
             // 
             QuestAcceptedTitleTB.BackColor = Color.FromArgb(56, 56, 56);
             QuestAcceptedTitleTB.ForeColor = Color.FromArgb(230, 230, 230);
-            QuestAcceptedTitleTB.Location = new Point(150, 22);
+            QuestAcceptedTitleTB.Location = new Point(150, 34);
             QuestAcceptedTitleTB.Margin = new Padding(4, 3, 4, 3);
             QuestAcceptedTitleTB.BorderStyle = BorderStyle.FixedSingle;
             QuestAcceptedTitleTB.Name = "QuestAcceptedTitleTB";
@@ -116,7 +116,7 @@
             // 
             darkLabel1.AutoSize = true;
             darkLabel1.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel1.Location = new Point(15, 55);
+            darkLabel1.Location = new Point(15, 67);
             darkLabel1.Margin = new Padding(4, 0, 4, 0);
             darkLabel1.Name = "darkLabel1";
             darkLabel1.Size = new Size(115, 15);
@@ -127,7 +127,7 @@
             // 
             QuestAcceptedTextTB.BackColor = Color.FromArgb(56, 56, 56);
             QuestAcceptedTextTB.ForeColor = Color.FromArgb(230, 230, 230);
-            QuestAcceptedTextTB.Location = new Point(150, 52);
+            QuestAcceptedTextTB.Location = new Point(150, 64);
             QuestAcceptedTextTB.Margin = new Padding(4, 3, 4, 3);
             QuestAcceptedTextTB.Multiline = true;
             QuestAcceptedTextTB.BorderStyle = BorderStyle.FixedSingle;
@@ -141,7 +141,7 @@
             // 
             label1.AutoSize = true;
             label1.ForeColor = Color.FromArgb(230, 230, 230);
-            label1.Location = new Point(15, 145);
+            label1.Location = new Point(15, 157);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
             label1.Size = new Size(126, 15);
@@ -152,7 +152,7 @@
             // 
             QuestCompletedTitleTB.BackColor = Color.FromArgb(56, 56, 56);
             QuestCompletedTitleTB.ForeColor = Color.FromArgb(230, 230, 230);
-            QuestCompletedTitleTB.Location = new Point(150, 142);
+            QuestCompletedTitleTB.Location = new Point(150, 154);
             QuestCompletedTitleTB.Margin = new Padding(4, 3, 4, 3);
             QuestCompletedTitleTB.BorderStyle = BorderStyle.FixedSingle;
             QuestCompletedTitleTB.Name = "QuestCompletedTitleTB";
@@ -164,7 +164,7 @@
             // 
             label2.AutoSize = true;
             label2.ForeColor = Color.FromArgb(230, 230, 230);
-            label2.Location = new Point(15, 175);
+            label2.Location = new Point(15, 187);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
             label2.Size = new Size(124, 15);
@@ -175,7 +175,7 @@
             // 
             QuestCompletedTextTB.BackColor = Color.FromArgb(56, 56, 56);
             QuestCompletedTextTB.ForeColor = Color.FromArgb(230, 230, 230);
-            QuestCompletedTextTB.Location = new Point(150, 172);
+            QuestCompletedTextTB.Location = new Point(150, 184);
             QuestCompletedTextTB.Margin = new Padding(4, 3, 4, 3);
             QuestCompletedTextTB.Multiline = true;
             QuestCompletedTextTB.BorderStyle = BorderStyle.FixedSingle;
@@ -189,7 +189,7 @@
             // 
             label3.AutoSize = true;
             label3.ForeColor = Color.FromArgb(230, 230, 230);
-            label3.Location = new Point(15, 265);
+            label3.Location = new Point(15, 277);
             label3.Margin = new Padding(4, 0, 4, 0);
             label3.Name = "label3";
             label3.Size = new Size(98, 15);
@@ -200,7 +200,7 @@
             // 
             QuestFailedTitleTB.BackColor = Color.FromArgb(56, 56, 56);
             QuestFailedTitleTB.ForeColor = Color.FromArgb(230, 230, 230);
-            QuestFailedTitleTB.Location = new Point(150, 262);
+            QuestFailedTitleTB.Location = new Point(150, 274);
             QuestFailedTitleTB.Margin = new Padding(4, 3, 4, 3);
             QuestFailedTitleTB.BorderStyle = BorderStyle.FixedSingle;
             QuestFailedTitleTB.Name = "QuestFailedTitleTB";
@@ -212,7 +212,7 @@
             // 
             label4.AutoSize = true;
             label4.ForeColor = Color.FromArgb(230, 230, 230);
-            label4.Location = new Point(15, 295);
+            label4.Location = new Point(15, 307);
             label4.Margin = new Padding(4, 0, 4, 0);
             label4.Name = "label4";
             label4.Size = new Size(96, 15);
@@ -223,7 +223,7 @@
             // 
             QuestFailedTextTB.BackColor = Color.FromArgb(56, 56, 56);
             QuestFailedTextTB.ForeColor = Color.FromArgb(230, 230, 230);
-            QuestFailedTextTB.Location = new Point(150, 292);
+            QuestFailedTextTB.Location = new Point(150, 304);
             QuestFailedTextTB.Margin = new Padding(4, 3, 4, 3);
             QuestFailedTextTB.Multiline = true;
             QuestFailedTextTB.BorderStyle = BorderStyle.FixedSingle;
@@ -237,7 +237,7 @@
             // 
             label5.AutoSize = true;
             label5.ForeColor = Color.FromArgb(230, 230, 230);
-            label5.Location = new Point(462, 25);
+            label5.Location = new Point(462, 37);
             label5.Margin = new Padding(4, 0, 4, 0);
             label5.Name = "label5";
             label5.Size = new Size(116, 15);
@@ -248,7 +248,7 @@
             // 
             QuestCanceledTitleTB.BackColor = Color.FromArgb(56, 56, 56);
             QuestCanceledTitleTB.ForeColor = Color.FromArgb(230, 230, 230);
-            QuestCanceledTitleTB.Location = new Point(646, 22);
+            QuestCanceledTitleTB.Location = new Point(646, 34);
             QuestCanceledTitleTB.Margin = new Padding(4, 3, 4, 3);
             QuestCanceledTitleTB.BorderStyle = BorderStyle.FixedSingle;
             QuestCanceledTitleTB.Name = "QuestCanceledTitleTB";
@@ -260,7 +260,7 @@
             // 
             label6.AutoSize = true;
             label6.ForeColor = Color.FromArgb(230, 230, 230);
-            label6.Location = new Point(462, 55);
+            label6.Location = new Point(462, 67);
             label6.Margin = new Padding(4, 0, 4, 0);
             label6.Name = "label6";
             label6.Size = new Size(114, 15);
@@ -271,7 +271,7 @@
             // 
             QuestCanceledTextTB.BackColor = Color.FromArgb(56, 56, 56);
             QuestCanceledTextTB.ForeColor = Color.FromArgb(230, 230, 230);
-            QuestCanceledTextTB.Location = new Point(646, 52);
+            QuestCanceledTextTB.Location = new Point(646, 64);
             QuestCanceledTextTB.Margin = new Padding(4, 3, 4, 3);
             QuestCanceledTextTB.Multiline = true;
             QuestCanceledTextTB.BorderStyle = BorderStyle.FixedSingle;
@@ -285,7 +285,7 @@
             // 
             label7.AutoSize = true;
             label7.ForeColor = Color.FromArgb(230, 230, 230);
-            label7.Location = new Point(462, 145);
+            label7.Location = new Point(462, 157);
             label7.Margin = new Padding(4, 0, 4, 0);
             label7.Name = "label7";
             label7.Size = new Size(102, 15);
@@ -296,7 +296,7 @@
             // 
             QuestTurnInTitleTB.BackColor = Color.FromArgb(56, 56, 56);
             QuestTurnInTitleTB.ForeColor = Color.FromArgb(230, 230, 230);
-            QuestTurnInTitleTB.Location = new Point(646, 142);
+            QuestTurnInTitleTB.Location = new Point(646, 154);
             QuestTurnInTitleTB.Margin = new Padding(4, 3, 4, 3);
             QuestTurnInTitleTB.BorderStyle = BorderStyle.FixedSingle;
             QuestTurnInTitleTB.Name = "QuestTurnInTitleTB";
@@ -308,7 +308,7 @@
             // 
             label8.AutoSize = true;
             label8.ForeColor = Color.FromArgb(230, 230, 230);
-            label8.Location = new Point(462, 175);
+            label8.Location = new Point(462, 187);
             label8.Margin = new Padding(4, 0, 4, 0);
             label8.Name = "label8";
             label8.Size = new Size(103, 15);
@@ -319,7 +319,7 @@
             // 
             QuestTurnInTextTB.BackColor = Color.FromArgb(56, 56, 56);
             QuestTurnInTextTB.ForeColor = Color.FromArgb(230, 230, 230);
-            QuestTurnInTextTB.Location = new Point(646, 172);
+            QuestTurnInTextTB.Location = new Point(646, 184);
             QuestTurnInTextTB.Margin = new Padding(4, 3, 4, 3);
             QuestTurnInTextTB.Multiline = true;
             QuestTurnInTextTB.BorderStyle = BorderStyle.FixedSingle;
@@ -333,7 +333,7 @@
             // 
             label9.AutoSize = true;
             label9.ForeColor = Color.FromArgb(230, 230, 230);
-            label9.Location = new Point(462, 265);
+            label9.Location = new Point(462, 277);
             label9.Margin = new Padding(4, 0, 4, 0);
             label9.Name = "label9";
             label9.Size = new Size(179, 15);
@@ -344,7 +344,7 @@
             // 
             QuestObjectiveCompletedTitleTB.BackColor = Color.FromArgb(56, 56, 56);
             QuestObjectiveCompletedTitleTB.ForeColor = Color.FromArgb(230, 230, 230);
-            QuestObjectiveCompletedTitleTB.Location = new Point(646, 262);
+            QuestObjectiveCompletedTitleTB.Location = new Point(646, 274);
             QuestObjectiveCompletedTitleTB.Margin = new Padding(4, 3, 4, 3);
             QuestObjectiveCompletedTitleTB.BorderStyle = BorderStyle.FixedSingle;
             QuestObjectiveCompletedTitleTB.Name = "QuestObjectiveCompletedTitleTB";
@@ -356,7 +356,7 @@
             // 
             label10.AutoSize = true;
             label10.ForeColor = Color.FromArgb(230, 230, 230);
-            label10.Location = new Point(462, 295);
+            label10.Location = new Point(462, 307);
             label10.Margin = new Padding(4, 0, 4, 0);
             label10.Name = "label10";
             label10.Size = new Size(177, 15);
@@ -367,7 +367,7 @@
             // 
             QuestObjectiveCompletedTextTB.BackColor = Color.FromArgb(56, 56, 56);
             QuestObjectiveCompletedTextTB.ForeColor = Color.FromArgb(230, 230, 230);
-            QuestObjectiveCompletedTextTB.Location = new Point(646, 292);
+            QuestObjectiveCompletedTextTB.Location = new Point(646, 304);
             QuestObjectiveCompletedTextTB.Margin = new Padding(4, 3, 4, 3);
             QuestObjectiveCompletedTextTB.Multiline = true;
             QuestObjectiveCompletedTextTB.BorderStyle = BorderStyle.FixedSingle;
@@ -385,7 +385,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionQuestSettingsNotificationsControl";
-            Size = new Size(947, 368);
+            Size = new Size(947, 380);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ResumeLayout(false);
@@ -395,28 +395,28 @@
 
         private Day2eEditor.DarkGroupBox groupBox1;
         private Label label7;
-        private TextBox QuestTurnInTitleTB;
+        private Day2eEditor.DarkTextBox QuestTurnInTitleTB;
         private Label label8;
-        private TextBox QuestTurnInTextTB;
+        private Day2eEditor.DarkTextBox QuestTurnInTextTB;
         private Label label5;
-        private TextBox QuestCanceledTitleTB;
+        private Day2eEditor.DarkTextBox QuestCanceledTitleTB;
         private Label label6;
-        private TextBox QuestCanceledTextTB;
+        private Day2eEditor.DarkTextBox QuestCanceledTextTB;
         private Label label3;
-        private TextBox QuestFailedTitleTB;
+        private Day2eEditor.DarkTextBox QuestFailedTitleTB;
         private Label label4;
-        private TextBox QuestFailedTextTB;
+        private Day2eEditor.DarkTextBox QuestFailedTextTB;
         private Label label1;
-        private TextBox QuestCompletedTitleTB;
+        private Day2eEditor.DarkTextBox QuestCompletedTitleTB;
         private Label label2;
-        private TextBox QuestCompletedTextTB;
+        private Day2eEditor.DarkTextBox QuestCompletedTextTB;
         private Label darkLabel2;
-        private TextBox QuestAcceptedTitleTB;
+        private Day2eEditor.DarkTextBox QuestAcceptedTitleTB;
         private Label darkLabel1;
-        private TextBox QuestAcceptedTextTB;
+        private Day2eEditor.DarkTextBox QuestAcceptedTextTB;
         private Label label9;
-        private TextBox QuestObjectiveCompletedTitleTB;
+        private Day2eEditor.DarkTextBox QuestObjectiveCompletedTitleTB;
         private Label label10;
-        private TextBox QuestObjectiveCompletedTextTB;
+        private Day2eEditor.DarkTextBox QuestObjectiveCompletedTextTB;
     }
 }

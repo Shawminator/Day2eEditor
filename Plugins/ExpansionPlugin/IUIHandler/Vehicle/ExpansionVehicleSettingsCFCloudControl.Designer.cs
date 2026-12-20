@@ -30,11 +30,11 @@
         {
             groupBox80 = new Day2eEditor.DarkGroupBox();
             darkLabel250 = new Label();
-            VehicleCarCoverIconNameTB = new TextBox();
+            VehicleCarCoverIconNameTB = new Day2eEditor.DarkTextBox();
             darkLabel249 = new Label();
-            VehicleBoatCoverIconNameTB = new TextBox();
+            VehicleBoatCoverIconNameTB = new Day2eEditor.DarkTextBox();
             darkLabel248 = new Label();
-            VehicleHeliCoverIconNameTB = new TextBox();
+            VehicleHeliCoverIconNameTB = new Day2eEditor.DarkTextBox();
             groupBox80.SuspendLayout();
             SuspendLayout();
             // 
@@ -50,7 +50,7 @@
             groupBox80.Margin = new Padding(4, 3, 4, 3);
             groupBox80.Name = "groupBox80";
             groupBox80.Padding = new Padding(4, 3, 4, 3);
-            groupBox80.Size = new Size(687, 119);
+            groupBox80.Size = new Size(687, 131);
             groupBox80.TabIndex = 12;
             groupBox80.TabStop = false;
             groupBox80.Text = "CF Cloud";
@@ -59,7 +59,7 @@
             // 
             darkLabel250.AutoSize = true;
             darkLabel250.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel250.Location = new Point(14, 85);
+            darkLabel250.Location = new Point(14, 97);
             darkLabel250.Margin = new Padding(4, 0, 4, 0);
             darkLabel250.Name = "darkLabel250";
             darkLabel250.Size = new Size(120, 15);
@@ -70,7 +70,7 @@
             // 
             VehicleCarCoverIconNameTB.BackColor = Color.FromArgb(56, 56, 56);
             VehicleCarCoverIconNameTB.ForeColor = Color.FromArgb(230, 230, 230);
-            VehicleCarCoverIconNameTB.Location = new Point(175, 82);
+            VehicleCarCoverIconNameTB.Location = new Point(175, 94);
             VehicleCarCoverIconNameTB.Margin = new Padding(4, 3, 4, 3);
             VehicleCarCoverIconNameTB.BorderStyle = BorderStyle.FixedSingle;
             VehicleCarCoverIconNameTB.Name = "VehicleCarCoverIconNameTB";
@@ -83,7 +83,7 @@
             // 
             darkLabel249.AutoSize = true;
             darkLabel249.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel249.Location = new Point(14, 55);
+            darkLabel249.Location = new Point(14, 67);
             darkLabel249.Margin = new Padding(4, 0, 4, 0);
             darkLabel249.Name = "darkLabel249";
             darkLabel249.Size = new Size(126, 15);
@@ -94,7 +94,7 @@
             // 
             VehicleBoatCoverIconNameTB.BackColor = Color.FromArgb(56, 56, 56);
             VehicleBoatCoverIconNameTB.ForeColor = Color.FromArgb(230, 230, 230);
-            VehicleBoatCoverIconNameTB.Location = new Point(175, 52);
+            VehicleBoatCoverIconNameTB.Location = new Point(175, 64);
             VehicleBoatCoverIconNameTB.Margin = new Padding(4, 3, 4, 3);
             VehicleBoatCoverIconNameTB.BorderStyle = BorderStyle.FixedSingle;
             VehicleBoatCoverIconNameTB.Name = "VehicleBoatCoverIconNameTB";
@@ -107,7 +107,7 @@
             // 
             darkLabel248.AutoSize = true;
             darkLabel248.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel248.Location = new Point(14, 25);
+            darkLabel248.Location = new Point(14, 37);
             darkLabel248.Margin = new Padding(4, 0, 4, 0);
             darkLabel248.Name = "darkLabel248";
             darkLabel248.Size = new Size(123, 15);
@@ -118,7 +118,7 @@
             // 
             VehicleHeliCoverIconNameTB.BackColor = Color.FromArgb(56, 56, 56);
             VehicleHeliCoverIconNameTB.ForeColor = Color.FromArgb(230, 230, 230);
-            VehicleHeliCoverIconNameTB.Location = new Point(175, 22);
+            VehicleHeliCoverIconNameTB.Location = new Point(175, 34);
             VehicleHeliCoverIconNameTB.Margin = new Padding(4, 3, 4, 3);
             VehicleHeliCoverIconNameTB.BorderStyle = BorderStyle.FixedSingle;
             VehicleHeliCoverIconNameTB.Name = "VehicleHeliCoverIconNameTB";
@@ -135,7 +135,7 @@
             Controls.Add(groupBox80);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionVehicleSettingsCFCloudControl";
-            Size = new Size(687, 119);
+            Size = new Size(687, 131);
             groupBox80.ResumeLayout(false);
             groupBox80.PerformLayout();
             ResumeLayout(false);
@@ -145,10 +145,10 @@
 
         private Day2eEditor.DarkGroupBox groupBox80;
         private Label darkLabel250;
-        private TextBox VehicleCarCoverIconNameTB;
+        private Day2eEditor.DarkTextBox VehicleCarCoverIconNameTB;
         private Label darkLabel249;
-        private TextBox VehicleBoatCoverIconNameTB;
+        private Day2eEditor.DarkTextBox VehicleBoatCoverIconNameTB;
         private Label darkLabel248;
-        private TextBox VehicleHeliCoverIconNameTB;
+        private Day2eEditor.DarkTextBox VehicleHeliCoverIconNameTB;
     }
 }

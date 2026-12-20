@@ -53,7 +53,7 @@
             ObjectivesTresureHuntGB.Margin = new Padding(4, 3, 4, 3);
             ObjectivesTresureHuntGB.Name = "ObjectivesTresureHuntGB";
             ObjectivesTresureHuntGB.Padding = new Padding(4, 3, 4, 3);
-            ObjectivesTresureHuntGB.Size = new Size(318, 118);
+            ObjectivesTresureHuntGB.Size = new Size(318, 130);
             ObjectivesTresureHuntGB.TabIndex = 240;
             ObjectivesTresureHuntGB.TabStop = false;
             ObjectivesTresureHuntGB.Text = "Action";
@@ -62,7 +62,7 @@
             // 
             darkLabel100.AutoSize = true;
             darkLabel100.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel100.Location = new Point(15, 25);
+            darkLabel100.Location = new Point(15, 37);
             darkLabel100.Margin = new Padding(4, 0, 4, 0);
             darkLabel100.Name = "darkLabel100";
             darkLabel100.Size = new Size(135, 15);
@@ -73,21 +73,21 @@
             // 
             QuestObjectovesInfectedDeletionRadiusNUD.BackColor = Color.FromArgb(56, 56, 56);
             QuestObjectovesInfectedDeletionRadiusNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            QuestObjectovesInfectedDeletionRadiusNUD.Location = new Point(174, 23);
+            QuestObjectovesInfectedDeletionRadiusNUD.Location = new Point(174, 35);
             QuestObjectovesInfectedDeletionRadiusNUD.Margin = new Padding(4, 3, 4, 3);
             QuestObjectovesInfectedDeletionRadiusNUD.Maximum = new decimal(new int[] { 30000, 0, 0, 0 });
             QuestObjectovesInfectedDeletionRadiusNUD.BorderStyle = BorderStyle.None;
+            QuestObjectovesInfectedDeletionRadiusNUD.TextAlign = HorizontalAlignment.Right;
             QuestObjectovesInfectedDeletionRadiusNUD.Name = "QuestObjectovesInfectedDeletionRadiusNUD";
             QuestObjectovesInfectedDeletionRadiusNUD.Size = new Size(124, 23);
             QuestObjectovesInfectedDeletionRadiusNUD.TabIndex = 278;
-            QuestObjectovesInfectedDeletionRadiusNUD.TextAlign = HorizontalAlignment.Center;
             QuestObjectovesInfectedDeletionRadiusNUD.ValueChanged += QuestObjectovesInfectedDeletionRadiusNUD_ValueChanged;
             // 
             // darkLabel64
             // 
             darkLabel64.AutoSize = true;
             darkLabel64.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel64.Location = new Point(15, 85);
+            darkLabel64.Location = new Point(15, 97);
             darkLabel64.Margin = new Padding(4, 0, 4, 0);
             darkLabel64.Name = "darkLabel64";
             darkLabel64.Size = new Size(77, 15);
@@ -98,7 +98,7 @@
             // 
             darkLabel65.AutoSize = true;
             darkLabel65.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel65.Location = new Point(15, 55);
+            darkLabel65.Location = new Point(15, 67);
             darkLabel65.Margin = new Padding(4, 0, 4, 0);
             darkLabel65.Name = "darkLabel65";
             darkLabel65.Size = new Size(76, 15);
@@ -110,15 +110,15 @@
             ObjectivesAICampMinDistanceNUD.BackColor = Color.FromArgb(56, 56, 56);
             ObjectivesAICampMinDistanceNUD.DecimalPlaces = 2;
             ObjectivesAICampMinDistanceNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            ObjectivesAICampMinDistanceNUD.Location = new Point(174, 53);
+            ObjectivesAICampMinDistanceNUD.Location = new Point(174, 65);
             ObjectivesAICampMinDistanceNUD.Margin = new Padding(4, 3, 4, 3);
             ObjectivesAICampMinDistanceNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             ObjectivesAICampMinDistanceNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
             ObjectivesAICampMinDistanceNUD.BorderStyle = BorderStyle.None;
+            ObjectivesAICampMinDistanceNUD.TextAlign = HorizontalAlignment.Right;
             ObjectivesAICampMinDistanceNUD.Name = "ObjectivesAICampMinDistanceNUD";
             ObjectivesAICampMinDistanceNUD.Size = new Size(124, 23);
             ObjectivesAICampMinDistanceNUD.TabIndex = 274;
-            ObjectivesAICampMinDistanceNUD.TextAlign = HorizontalAlignment.Center;
             ObjectivesAICampMinDistanceNUD.ValueChanged += ObjectivesAICampMinDistanceNUD_ValueChanged;
             // 
             // ObjectivesAICampMaxDistanceNUD
@@ -126,15 +126,15 @@
             ObjectivesAICampMaxDistanceNUD.BackColor = Color.FromArgb(56, 56, 56);
             ObjectivesAICampMaxDistanceNUD.DecimalPlaces = 2;
             ObjectivesAICampMaxDistanceNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            ObjectivesAICampMaxDistanceNUD.Location = new Point(174, 83);
+            ObjectivesAICampMaxDistanceNUD.Location = new Point(174, 95);
             ObjectivesAICampMaxDistanceNUD.Margin = new Padding(4, 3, 4, 3);
             ObjectivesAICampMaxDistanceNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             ObjectivesAICampMaxDistanceNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
             ObjectivesAICampMaxDistanceNUD.BorderStyle = BorderStyle.None;
+            ObjectivesAICampMaxDistanceNUD.TextAlign = HorizontalAlignment.Right;
             ObjectivesAICampMaxDistanceNUD.Name = "ObjectivesAICampMaxDistanceNUD";
             ObjectivesAICampMaxDistanceNUD.Size = new Size(124, 23);
             ObjectivesAICampMaxDistanceNUD.TabIndex = 275;
-            ObjectivesAICampMaxDistanceNUD.TextAlign = HorizontalAlignment.Center;
             ObjectivesAICampMaxDistanceNUD.ValueChanged += ObjectivesAICampMaxDistanceNUD_ValueChanged;
             // 
             // ExpansionQuestObjectiveAICampConfigControl
@@ -145,7 +145,7 @@
             Controls.Add(ObjectivesTresureHuntGB);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionQuestObjectiveAICampConfigControl";
-            Size = new Size(318, 118);
+            Size = new Size(318, 130);
             ObjectivesTresureHuntGB.ResumeLayout(false);
             ObjectivesTresureHuntGB.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)QuestObjectovesInfectedDeletionRadiusNUD).EndInit();

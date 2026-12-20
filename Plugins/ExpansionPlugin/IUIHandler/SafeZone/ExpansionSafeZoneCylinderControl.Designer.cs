@@ -61,7 +61,7 @@
             groupBox1.Controls.Add(darkLabel43);
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(270, 177);
+            groupBox1.Size = new Size(270, 189);
             groupBox1.TabIndex = 0;
             groupBox1.TabStop = false;
             groupBox1.Text = "Polygon Zone";
@@ -71,15 +71,15 @@
             CircleZNUD.BackColor = Color.FromArgb(56, 56, 56);
             CircleZNUD.DecimalPlaces = 3;
             CircleZNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            CircleZNUD.Location = new Point(101, 82);
+            CircleZNUD.Location = new Point(101, 94);
             CircleZNUD.Margin = new Padding(4, 3, 4, 3);
             CircleZNUD.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
             CircleZNUD.Minimum = new decimal(new int[] { 50000, 0, 0, int.MinValue });
             CircleZNUD.BorderStyle = BorderStyle.None;
+            CircleZNUD.TextAlign = HorizontalAlignment.Right;
             CircleZNUD.Name = "CircleZNUD";
             CircleZNUD.Size = new Size(148, 23);
             CircleZNUD.TabIndex = 16;
-            CircleZNUD.TextAlign = HorizontalAlignment.Center;
             CircleZNUD.ValueChanged += CircleZNUD_ValueChanged;
             // 
             // CircleYNUD
@@ -87,15 +87,15 @@
             CircleYNUD.BackColor = Color.FromArgb(56, 56, 56);
             CircleYNUD.DecimalPlaces = 3;
             CircleYNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            CircleYNUD.Location = new Point(101, 52);
+            CircleYNUD.Location = new Point(101, 64);
             CircleYNUD.Margin = new Padding(4, 3, 4, 3);
             CircleYNUD.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
             CircleYNUD.Minimum = new decimal(new int[] { 50000, 0, 0, int.MinValue });
             CircleYNUD.BorderStyle = BorderStyle.None;
+            CircleYNUD.TextAlign = HorizontalAlignment.Right;
             CircleYNUD.Name = "CircleYNUD";
             CircleYNUD.Size = new Size(148, 23);
             CircleYNUD.TabIndex = 14;
-            CircleYNUD.TextAlign = HorizontalAlignment.Center;
             CircleYNUD.ValueChanged += CircleYNUD_ValueChanged;
             // 
             // CircleXNUD
@@ -103,22 +103,22 @@
             CircleXNUD.BackColor = Color.FromArgb(56, 56, 56);
             CircleXNUD.DecimalPlaces = 3;
             CircleXNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            CircleXNUD.Location = new Point(101, 23);
+            CircleXNUD.Location = new Point(101, 35);
             CircleXNUD.Margin = new Padding(4, 3, 4, 3);
             CircleXNUD.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
             CircleXNUD.Minimum = new decimal(new int[] { 50000, 0, 0, int.MinValue });
             CircleXNUD.BorderStyle = BorderStyle.None;
+            CircleXNUD.TextAlign = HorizontalAlignment.Right;
             CircleXNUD.Name = "CircleXNUD";
             CircleXNUD.Size = new Size(148, 23);
             CircleXNUD.TabIndex = 12;
-            CircleXNUD.TextAlign = HorizontalAlignment.Center;
             CircleXNUD.ValueChanged += CircleXNUD_ValueChanged;
             // 
             // darkLabel41
             // 
             darkLabel41.AutoSize = true;
             darkLabel41.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel41.Location = new Point(14, 25);
+            darkLabel41.Location = new Point(14, 37);
             darkLabel41.Margin = new Padding(4, 0, 4, 0);
             darkLabel41.Name = "darkLabel41";
             darkLabel41.Size = new Size(60, 15);
@@ -130,21 +130,21 @@
             CircleRadiusNUD.BackColor = Color.FromArgb(56, 56, 56);
             CircleRadiusNUD.DecimalPlaces = 3;
             CircleRadiusNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            CircleRadiusNUD.Location = new Point(101, 112);
+            CircleRadiusNUD.Location = new Point(101, 124);
             CircleRadiusNUD.Margin = new Padding(4, 3, 4, 3);
             CircleRadiusNUD.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
             CircleRadiusNUD.BorderStyle = BorderStyle.None;
+            CircleRadiusNUD.TextAlign = HorizontalAlignment.Right;
             CircleRadiusNUD.Name = "CircleRadiusNUD";
             CircleRadiusNUD.Size = new Size(148, 23);
             CircleRadiusNUD.TabIndex = 18;
-            CircleRadiusNUD.TextAlign = HorizontalAlignment.Center;
             CircleRadiusNUD.ValueChanged += CircleRadiusNUD_ValueChanged;
             // 
             // darkLabel40
             // 
             darkLabel40.AutoSize = true;
             darkLabel40.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel40.Location = new Point(14, 115);
+            darkLabel40.Location = new Point(14, 127);
             darkLabel40.Margin = new Padding(4, 0, 4, 0);
             darkLabel40.Name = "darkLabel40";
             darkLabel40.Size = new Size(42, 15);
@@ -155,7 +155,7 @@
             // 
             darkLabel42.AutoSize = true;
             darkLabel42.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel42.Location = new Point(14, 55);
+            darkLabel42.Location = new Point(14, 67);
             darkLabel42.Margin = new Padding(4, 0, 4, 0);
             darkLabel42.Name = "darkLabel42";
             darkLabel42.Size = new Size(60, 15);
@@ -166,7 +166,7 @@
             // 
             darkLabel43.AutoSize = true;
             darkLabel43.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel43.Location = new Point(14, 85);
+            darkLabel43.Location = new Point(14, 97);
             darkLabel43.Margin = new Padding(4, 0, 4, 0);
             darkLabel43.Name = "darkLabel43";
             darkLabel43.Size = new Size(57, 15);
@@ -178,22 +178,22 @@
             CircleHeightNUD.BackColor = Color.FromArgb(56, 56, 56);
             CircleHeightNUD.DecimalPlaces = 3;
             CircleHeightNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            CircleHeightNUD.Location = new Point(101, 143);
+            CircleHeightNUD.Location = new Point(101, 155);
             CircleHeightNUD.Margin = new Padding(4, 3, 4, 3);
             CircleHeightNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             CircleHeightNUD.Minimum = new decimal(new int[] { 20000, 0, 0, int.MinValue });
             CircleHeightNUD.BorderStyle = BorderStyle.None;
+            CircleHeightNUD.TextAlign = HorizontalAlignment.Right;
             CircleHeightNUD.Name = "CircleHeightNUD";
             CircleHeightNUD.Size = new Size(148, 23);
             CircleHeightNUD.TabIndex = 20;
-            CircleHeightNUD.TextAlign = HorizontalAlignment.Center;
             CircleHeightNUD.ValueChanged += CircleHeightNUD_ValueChanged;
             // 
             // darkLabel294
             // 
             darkLabel294.AutoSize = true;
             darkLabel294.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel294.Location = new Point(14, 145);
+            darkLabel294.Location = new Point(14, 157);
             darkLabel294.Margin = new Padding(4, 0, 4, 0);
             darkLabel294.Name = "darkLabel294";
             darkLabel294.Size = new Size(43, 15);
@@ -208,7 +208,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionSafeZoneCylinderControl";
-            Size = new Size(270, 177);
+            Size = new Size(270, 189);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)CircleZNUD).EndInit();

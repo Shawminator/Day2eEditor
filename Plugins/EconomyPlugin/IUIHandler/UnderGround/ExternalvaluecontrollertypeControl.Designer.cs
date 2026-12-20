@@ -29,7 +29,7 @@
         private void InitializeComponent()
         {
             CFGUBreadCrumbGB = new Day2eEditor.DarkGroupBox();
-            CommentTB = new TextBox();
+            CommentTB = new Day2eEditor.DarkTextBox();
             label3 = new Label();
             CFGUBreadCrumbGB.SuspendLayout();
             SuspendLayout();
@@ -42,7 +42,7 @@
             CFGUBreadCrumbGB.Margin = new Padding(4, 3, 4, 3);
             CFGUBreadCrumbGB.Name = "CFGUBreadCrumbGB";
             CFGUBreadCrumbGB.Padding = new Padding(4, 3, 4, 3);
-            CFGUBreadCrumbGB.Size = new Size(499, 55);
+            CFGUBreadCrumbGB.Size = new Size(499, 67);
             CFGUBreadCrumbGB.TabIndex = 225;
             CFGUBreadCrumbGB.TabStop = false;
             CFGUBreadCrumbGB.Text = "External Value Controller Type";
@@ -51,7 +51,7 @@
             // 
             CommentTB.BackColor = Color.FromArgb(56, 56, 56);
             CommentTB.ForeColor = Color.FromArgb(230, 230, 230);
-            CommentTB.Location = new Point(107, 22);
+            CommentTB.Location = new Point(107, 34);
             CommentTB.BorderStyle = BorderStyle.FixedSingle;
             CommentTB.Name = "CommentTB";
             CommentTB.Size = new Size(380, 23);
@@ -62,7 +62,7 @@
             // 
             label3.AutoSize = true;
             label3.ForeColor = Color.FromArgb(230, 230, 230);
-            label3.Location = new Point(15, 25);
+            label3.Location = new Point(15, 37);
             label3.Margin = new Padding(4, 0, 4, 0);
             label3.Name = "label3";
             label3.Size = new Size(32, 15);
@@ -77,7 +77,7 @@
             Controls.Add(CFGUBreadCrumbGB);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExternalvaluecontrollertypeControl";
-            Size = new Size(499, 55);
+            Size = new Size(499, 67);
             CFGUBreadCrumbGB.ResumeLayout(false);
             CFGUBreadCrumbGB.PerformLayout();
             ResumeLayout(false);
@@ -86,7 +86,7 @@
         #endregion
 
         private Day2eEditor.DarkGroupBox CFGUBreadCrumbGB;
-        private TextBox CommentTB;
+        private Day2eEditor.DarkTextBox CommentTB;
         private Label label3;
     }
 }

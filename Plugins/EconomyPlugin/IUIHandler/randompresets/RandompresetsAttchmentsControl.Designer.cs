@@ -29,7 +29,7 @@
         private void InitializeComponent()
         {
             economyGB = new Day2eEditor.DarkGroupBox();
-            RandomPresetAttchemntNameTB = new TextBox();
+            RandomPresetAttchemntNameTB = new Day2eEditor.DarkTextBox();
             RandomPresetAttachmentChanceNUD = new Day2eEditor.DarkNumericUpDown();
             label23 = new Label();
             economyGB.SuspendLayout();
@@ -43,7 +43,7 @@
             economyGB.Controls.Add(label23);
             economyGB.Location = new Point(0, 0);
             economyGB.Name = "economyGB";
-            economyGB.Size = new Size(246, 84);
+            economyGB.Size = new Size(246, 96);
             economyGB.TabIndex = 0;
             economyGB.TabStop = false;
             economyGB.Text = "Item";
@@ -52,7 +52,7 @@
             // 
             RandomPresetAttchemntNameTB.BackColor = Color.FromArgb(56, 56, 56);
             RandomPresetAttchemntNameTB.ForeColor = Color.FromArgb(230, 230, 230);
-            RandomPresetAttchemntNameTB.Location = new Point(15, 22);
+            RandomPresetAttchemntNameTB.Location = new Point(15, 34);
             RandomPresetAttchemntNameTB.Margin = new Padding(4, 3, 4, 3);
             RandomPresetAttchemntNameTB.BorderStyle = BorderStyle.FixedSingle;
             RandomPresetAttchemntNameTB.Name = "RandomPresetAttchemntNameTB";
@@ -66,21 +66,21 @@
             RandomPresetAttachmentChanceNUD.DecimalPlaces = 2;
             RandomPresetAttachmentChanceNUD.ForeColor = Color.FromArgb(230, 230, 230);
             RandomPresetAttachmentChanceNUD.Increment = new decimal(new int[] { 5, 0, 0, 65536 });
-            RandomPresetAttachmentChanceNUD.Location = new Point(117, 51);
+            RandomPresetAttachmentChanceNUD.Location = new Point(117, 63);
             RandomPresetAttachmentChanceNUD.Margin = new Padding(4, 3, 4, 3);
             RandomPresetAttachmentChanceNUD.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
             RandomPresetAttachmentChanceNUD.BorderStyle = BorderStyle.None;
+            RandomPresetAttachmentChanceNUD.TextAlign = HorizontalAlignment.Right;
             RandomPresetAttachmentChanceNUD.Name = "RandomPresetAttachmentChanceNUD";
             RandomPresetAttachmentChanceNUD.Size = new Size(116, 23);
             RandomPresetAttachmentChanceNUD.TabIndex = 63;
-            RandomPresetAttachmentChanceNUD.TextAlign = HorizontalAlignment.Center;
             RandomPresetAttachmentChanceNUD.ValueChanged += RandomPresetItemChanceNUD_ValueChanged;
             // 
             // label23
             // 
             label23.AutoSize = true;
             label23.ForeColor = Color.FromArgb(230, 230, 230);
-            label23.Location = new Point(15, 53);
+            label23.Location = new Point(15, 65);
             label23.Margin = new Padding(4, 0, 4, 0);
             label23.Name = "label23";
             label23.Size = new Size(82, 15);
@@ -95,7 +95,7 @@
             Controls.Add(economyGB);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "RandompresetsAttchments";
-            Size = new Size(252, 90);
+            Size = new Size(252, 102);
             economyGB.ResumeLayout(false);
             economyGB.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)RandomPresetAttachmentChanceNUD).EndInit();
@@ -105,7 +105,7 @@
         #endregion
 
         private Day2eEditor.DarkGroupBox economyGB;
-        private TextBox RandomPresetAttchemntNameTB;
+        private Day2eEditor.DarkTextBox RandomPresetAttchemntNameTB;
         private Day2eEditor.DarkNumericUpDown RandomPresetAttachmentChanceNUD;
         private Label label23;
     }

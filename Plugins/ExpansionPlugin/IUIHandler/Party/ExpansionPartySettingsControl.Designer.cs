@@ -82,7 +82,7 @@
             groupBox9.Margin = new Padding(4, 3, 4, 3);
             groupBox9.Name = "groupBox9";
             groupBox9.Padding = new Padding(4, 3, 4, 3);
-            groupBox9.Size = new Size(540, 288);
+            groupBox9.Size = new Size(540, 300);
             groupBox9.TabIndex = 15;
             groupBox9.TabStop = false;
             groupBox9.Text = "Party Settings";
@@ -91,7 +91,7 @@
             // 
             DisplayPartyTagCB.AutoSize = true;
             DisplayPartyTagCB.ForeColor = Color.FromArgb(230, 230, 230);
-            DisplayPartyTagCB.Location = new Point(296, 264);
+            DisplayPartyTagCB.Location = new Point(296, 276);
             DisplayPartyTagCB.Margin = new Padding(4, 3, 4, 3);
             DisplayPartyTagCB.Name = "DisplayPartyTagCB";
             DisplayPartyTagCB.Size = new Size(115, 19);
@@ -104,7 +104,7 @@
             // 
             darkLabel262.AutoSize = true;
             darkLabel262.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel262.Location = new Point(296, 214);
+            darkLabel262.Location = new Point(296, 226);
             darkLabel262.Margin = new Padding(4, 0, 4, 0);
             darkLabel262.Name = "darkLabel262";
             darkLabel262.Size = new Size(94, 15);
@@ -115,21 +115,21 @@
             // 
             InviteCooldownNUD.BackColor = Color.FromArgb(56, 56, 56);
             InviteCooldownNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            InviteCooldownNUD.Location = new Point(296, 232);
+            InviteCooldownNUD.Location = new Point(296, 244);
             InviteCooldownNUD.Margin = new Padding(4, 3, 4, 3);
             InviteCooldownNUD.Maximum = new decimal(new int[] { 4000000, 0, 0, 0 });
             InviteCooldownNUD.BorderStyle = BorderStyle.None;
+            InviteCooldownNUD.TextAlign = HorizontalAlignment.Right;
             InviteCooldownNUD.Name = "InviteCooldownNUD";
             InviteCooldownNUD.Size = new Size(126, 23);
             InviteCooldownNUD.TabIndex = 17;
-            InviteCooldownNUD.TextAlign = HorizontalAlignment.Center;
             InviteCooldownNUD.ValueChanged += PartySettingsNUD_ValueChanged;
             // 
             // ForcePartyToHaveTagsCB
             // 
             ForcePartyToHaveTagsCB.AutoSize = true;
             ForcePartyToHaveTagsCB.ForeColor = Color.FromArgb(230, 230, 230);
-            ForcePartyToHaveTagsCB.Location = new Point(295, 185);
+            ForcePartyToHaveTagsCB.Location = new Point(295, 197);
             ForcePartyToHaveTagsCB.Margin = new Padding(4, 3, 4, 3);
             ForcePartyToHaveTagsCB.Name = "ForcePartyToHaveTagsCB";
             ForcePartyToHaveTagsCB.Size = new Size(156, 19);
@@ -142,7 +142,7 @@
             // 
             ShowHUDMemberDistanceCB.AutoSize = true;
             ShowHUDMemberDistanceCB.ForeColor = Color.FromArgb(230, 230, 230);
-            ShowHUDMemberDistanceCB.Location = new Point(295, 160);
+            ShowHUDMemberDistanceCB.Location = new Point(295, 172);
             ShowHUDMemberDistanceCB.Margin = new Padding(4, 3, 4, 3);
             ShowHUDMemberDistanceCB.Name = "ShowHUDMemberDistanceCB";
             ShowHUDMemberDistanceCB.Size = new Size(179, 19);
@@ -155,7 +155,7 @@
             // 
             ShowPartyMemberMapMarkersCB.AutoSize = true;
             ShowPartyMemberMapMarkersCB.ForeColor = Color.FromArgb(230, 230, 230);
-            ShowPartyMemberMapMarkersCB.Location = new Point(295, 132);
+            ShowPartyMemberMapMarkersCB.Location = new Point(295, 144);
             ShowPartyMemberMapMarkersCB.Margin = new Padding(4, 3, 4, 3);
             ShowPartyMemberMapMarkersCB.Name = "ShowPartyMemberMapMarkersCB";
             ShowPartyMemberMapMarkersCB.Size = new Size(205, 19);
@@ -168,7 +168,7 @@
             // 
             ShowHUDMemberStanceCB.AutoSize = true;
             ShowHUDMemberStanceCB.ForeColor = Color.FromArgb(230, 230, 230);
-            ShowHUDMemberStanceCB.Location = new Point(296, 105);
+            ShowHUDMemberStanceCB.Location = new Point(296, 117);
             ShowHUDMemberStanceCB.Margin = new Padding(4, 3, 4, 3);
             ShowHUDMemberStanceCB.Name = "ShowHUDMemberStanceCB";
             ShowHUDMemberStanceCB.Size = new Size(169, 19);
@@ -181,7 +181,7 @@
             // 
             ShowHUDMemberStatesCB.AutoSize = true;
             ShowHUDMemberStatesCB.ForeColor = Color.FromArgb(230, 230, 230);
-            ShowHUDMemberStatesCB.Location = new Point(296, 78);
+            ShowHUDMemberStatesCB.Location = new Point(296, 90);
             ShowHUDMemberStatesCB.Margin = new Padding(4, 3, 4, 3);
             ShowHUDMemberStatesCB.Name = "ShowHUDMemberStatesCB";
             ShowHUDMemberStatesCB.Size = new Size(165, 19);
@@ -194,7 +194,7 @@
             // 
             ShowHUDMemberBloodCB.AutoSize = true;
             ShowHUDMemberBloodCB.ForeColor = Color.FromArgb(230, 230, 230);
-            ShowHUDMemberBloodCB.Location = new Point(296, 48);
+            ShowHUDMemberBloodCB.Location = new Point(296, 60);
             ShowHUDMemberBloodCB.Margin = new Padding(4, 3, 4, 3);
             ShowHUDMemberBloodCB.Name = "ShowHUDMemberBloodCB";
             ShowHUDMemberBloodCB.Size = new Size(165, 19);
@@ -207,7 +207,7 @@
             // 
             darkLabel29.AutoSize = true;
             darkLabel29.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel29.Location = new Point(93, 50);
+            darkLabel29.Location = new Point(93, 62);
             darkLabel29.Margin = new Padding(4, 0, 4, 0);
             darkLabel29.Name = "darkLabel29";
             darkLabel29.Size = new Size(126, 15);
@@ -218,20 +218,20 @@
             // 
             MaxMembersInPartyNUD.BackColor = Color.FromArgb(56, 56, 56);
             MaxMembersInPartyNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            MaxMembersInPartyNUD.Location = new Point(9, 45);
+            MaxMembersInPartyNUD.Location = new Point(9, 57);
             MaxMembersInPartyNUD.Margin = new Padding(4, 3, 4, 3);
             MaxMembersInPartyNUD.BorderStyle = BorderStyle.None;
+            MaxMembersInPartyNUD.TextAlign = HorizontalAlignment.Right;
             MaxMembersInPartyNUD.Name = "MaxMembersInPartyNUD";
             MaxMembersInPartyNUD.Size = new Size(76, 23);
             MaxMembersInPartyNUD.TabIndex = 1;
-            MaxMembersInPartyNUD.TextAlign = HorizontalAlignment.Center;
             MaxMembersInPartyNUD.ValueChanged += PartySettingsNUD_ValueChanged;
             // 
             // ShowPartyMemberHUDCB
             // 
             ShowPartyMemberHUDCB.AutoSize = true;
             ShowPartyMemberHUDCB.ForeColor = Color.FromArgb(230, 230, 230);
-            ShowPartyMemberHUDCB.Location = new Point(296, 22);
+            ShowPartyMemberHUDCB.Location = new Point(296, 34);
             ShowPartyMemberHUDCB.Margin = new Padding(4, 3, 4, 3);
             ShowPartyMemberHUDCB.Name = "ShowPartyMemberHUDCB";
             ShowPartyMemberHUDCB.Size = new Size(161, 19);
@@ -244,7 +244,7 @@
             // 
             CanCreatePartyMarkersCB.AutoSize = true;
             CanCreatePartyMarkersCB.ForeColor = Color.FromArgb(230, 230, 230);
-            CanCreatePartyMarkersCB.Location = new Point(10, 264);
+            CanCreatePartyMarkersCB.Location = new Point(10, 276);
             CanCreatePartyMarkersCB.Margin = new Padding(4, 3, 4, 3);
             CanCreatePartyMarkersCB.Name = "CanCreatePartyMarkersCB";
             CanCreatePartyMarkersCB.Size = new Size(159, 19);
@@ -257,7 +257,7 @@
             // 
             ShowNameOnQuickMarkersCB.AutoSize = true;
             ShowNameOnQuickMarkersCB.ForeColor = Color.FromArgb(230, 230, 230);
-            ShowNameOnQuickMarkersCB.Location = new Point(10, 239);
+            ShowNameOnQuickMarkersCB.Location = new Point(10, 251);
             ShowNameOnQuickMarkersCB.Margin = new Padding(4, 3, 4, 3);
             ShowNameOnQuickMarkersCB.Name = "ShowNameOnQuickMarkersCB";
             ShowNameOnQuickMarkersCB.Size = new Size(188, 19);
@@ -270,7 +270,7 @@
             // 
             ShowDistanceUnderPartyMembersMarkersCB.AutoSize = true;
             ShowDistanceUnderPartyMembersMarkersCB.ForeColor = Color.FromArgb(230, 230, 230);
-            ShowDistanceUnderPartyMembersMarkersCB.Location = new Point(10, 132);
+            ShowDistanceUnderPartyMembersMarkersCB.Location = new Point(10, 144);
             ShowDistanceUnderPartyMembersMarkersCB.Margin = new Padding(4, 3, 4, 3);
             ShowDistanceUnderPartyMembersMarkersCB.Name = "ShowDistanceUnderPartyMembersMarkersCB";
             ShowDistanceUnderPartyMembersMarkersCB.Size = new Size(266, 19);
@@ -283,7 +283,7 @@
             // 
             ShowNameOnPartyMembersMarkersCB.AutoSize = true;
             ShowNameOnPartyMembersMarkersCB.ForeColor = Color.FromArgb(230, 230, 230);
-            ShowNameOnPartyMembersMarkersCB.Location = new Point(10, 159);
+            ShowNameOnPartyMembersMarkersCB.Location = new Point(10, 171);
             ShowNameOnPartyMembersMarkersCB.Margin = new Padding(4, 3, 4, 3);
             ShowNameOnPartyMembersMarkersCB.Name = "ShowNameOnPartyMembersMarkersCB";
             ShowNameOnPartyMembersMarkersCB.Size = new Size(237, 19);
@@ -296,7 +296,7 @@
             // 
             ShowDistanceUnderQuickMarkersCB.AutoSize = true;
             ShowDistanceUnderQuickMarkersCB.ForeColor = Color.FromArgb(230, 230, 230);
-            ShowDistanceUnderQuickMarkersCB.Location = new Point(10, 212);
+            ShowDistanceUnderQuickMarkersCB.Location = new Point(10, 224);
             ShowDistanceUnderQuickMarkersCB.Margin = new Padding(4, 3, 4, 3);
             ShowDistanceUnderQuickMarkersCB.Name = "ShowDistanceUnderQuickMarkersCB";
             ShowDistanceUnderQuickMarkersCB.Size = new Size(217, 19);
@@ -309,7 +309,7 @@
             // 
             EnableQuickMarkerCB.AutoSize = true;
             EnableQuickMarkerCB.ForeColor = Color.FromArgb(230, 230, 230);
-            EnableQuickMarkerCB.Location = new Point(11, 186);
+            EnableQuickMarkerCB.Location = new Point(11, 198);
             EnableQuickMarkerCB.Margin = new Padding(4, 3, 4, 3);
             EnableQuickMarkerCB.Name = "EnableQuickMarkerCB";
             EnableQuickMarkerCB.Size = new Size(135, 19);
@@ -322,7 +322,7 @@
             // 
             EnablePartiesCB.AutoSize = true;
             EnablePartiesCB.ForeColor = Color.FromArgb(230, 230, 230);
-            EnablePartiesCB.Location = new Point(10, 22);
+            EnablePartiesCB.Location = new Point(10, 34);
             EnablePartiesCB.Margin = new Padding(4, 3, 4, 3);
             EnablePartiesCB.Name = "EnablePartiesCB";
             EnablePartiesCB.Size = new Size(96, 19);
@@ -335,7 +335,7 @@
             // 
             ShowPartyMember3DMarkersCB.AutoSize = true;
             ShowPartyMember3DMarkersCB.ForeColor = Color.FromArgb(230, 230, 230);
-            ShowPartyMember3DMarkersCB.Location = new Point(10, 105);
+            ShowPartyMember3DMarkersCB.Location = new Point(10, 117);
             ShowPartyMember3DMarkersCB.Margin = new Padding(4, 3, 4, 3);
             ShowPartyMember3DMarkersCB.Name = "ShowPartyMember3DMarkersCB";
             ShowPartyMember3DMarkersCB.Size = new Size(195, 19);
@@ -348,7 +348,7 @@
             // 
             UseWholeMapForInviteListCB.AutoSize = true;
             UseWholeMapForInviteListCB.ForeColor = Color.FromArgb(230, 230, 230);
-            UseWholeMapForInviteListCB.Location = new Point(10, 78);
+            UseWholeMapForInviteListCB.Location = new Point(10, 90);
             UseWholeMapForInviteListCB.Margin = new Padding(4, 3, 4, 3);
             UseWholeMapForInviteListCB.Name = "UseWholeMapForInviteListCB";
             UseWholeMapForInviteListCB.Size = new Size(182, 19);
@@ -365,7 +365,7 @@
             Controls.Add(groupBox9);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionPartySettingsControl";
-            Size = new Size(540, 288);
+            Size = new Size(540, 300);
             groupBox9.ResumeLayout(false);
             groupBox9.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)InviteCooldownNUD).EndInit();

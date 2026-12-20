@@ -44,7 +44,7 @@
             groupBox1.Controls.Add(darkLabel150);
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(216, 85);
+            groupBox1.Size = new Size(216, 97);
             groupBox1.TabIndex = 0;
             groupBox1.TabStop = false;
             groupBox1.Text = "Items";
@@ -53,7 +53,7 @@
             // 
             darkLabel148.AutoSize = true;
             darkLabel148.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel148.Location = new Point(15, 25);
+            darkLabel148.Location = new Point(15, 37);
             darkLabel148.Margin = new Padding(4, 0, 4, 0);
             darkLabel148.Name = "darkLabel148";
             darkLabel148.Size = new Size(136, 15);
@@ -64,7 +64,7 @@
             // 
             QuestDeleteQuestItemsCB.AutoSize = true;
             QuestDeleteQuestItemsCB.ForeColor = Color.FromArgb(230, 230, 230);
-            QuestDeleteQuestItemsCB.Location = new Point(186, 56);
+            QuestDeleteQuestItemsCB.Location = new Point(186, 68);
             QuestDeleteQuestItemsCB.Margin = new Padding(4, 3, 4, 3);
             QuestDeleteQuestItemsCB.Name = "QuestDeleteQuestItemsCB";
             QuestDeleteQuestItemsCB.Size = new Size(15, 14);
@@ -75,7 +75,7 @@
             // 
             darkLabel150.AutoSize = true;
             darkLabel150.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel150.Location = new Point(15, 55);
+            darkLabel150.Location = new Point(15, 67);
             darkLabel150.Margin = new Padding(4, 0, 4, 0);
             darkLabel150.Name = "darkLabel150";
             darkLabel150.Size = new Size(106, 15);
@@ -86,7 +86,7 @@
             // 
             QuestPlayerNeedQuestItemsCB.AutoSize = true;
             QuestPlayerNeedQuestItemsCB.ForeColor = Color.FromArgb(230, 230, 230);
-            QuestPlayerNeedQuestItemsCB.Location = new Point(186, 26);
+            QuestPlayerNeedQuestItemsCB.Location = new Point(186, 38);
             QuestPlayerNeedQuestItemsCB.Margin = new Padding(4, 3, 4, 3);
             QuestPlayerNeedQuestItemsCB.Name = "QuestPlayerNeedQuestItemsCB";
             QuestPlayerNeedQuestItemsCB.Size = new Size(15, 14);
@@ -101,7 +101,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionQuestQuestItemsControl";
-            Size = new Size(216, 85);
+            Size = new Size(216, 97);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ResumeLayout(false);

@@ -32,7 +32,7 @@
             darkButton84 = new Button();
             darkButton79 = new Button();
             darkButton80 = new Button();
-            textBox4 = new TextBox();
+            textBox4 = new Day2eEditor.DarkTextBox();
             darkButton81 = new Button();
             darkButton82 = new Button();
             listBox10 = new ListBox();
@@ -56,7 +56,7 @@
             groupBox80.Margin = new Padding(4, 3, 4, 3);
             groupBox80.Name = "groupBox80";
             groupBox80.Padding = new Padding(4, 3, 4, 3);
-            groupBox80.Size = new Size(782, 475);
+            groupBox80.Size = new Size(782, 487);
             groupBox80.TabIndex = 106;
             groupBox80.TabStop = false;
             groupBox80.Text = "Tier Definitions";
@@ -64,7 +64,7 @@
             // darkButton84
             // 
             darkButton84.FlatStyle = FlatStyle.Flat;
-            darkButton84.Location = new Point(219, 442);
+            darkButton84.Location = new Point(219, 454);
             darkButton84.Margin = new Padding(4, 3, 4, 3);
             darkButton84.BackColor = Color.FromArgb(56, 56, 56);
             darkButton84.FlatAppearance.BorderSize = 0;
@@ -81,7 +81,7 @@
             // darkButton79
             // 
             darkButton79.FlatStyle = FlatStyle.Flat;
-            darkButton79.Location = new Point(327, 413);
+            darkButton79.Location = new Point(327, 425);
             darkButton79.Margin = new Padding(4, 3, 4, 3);
             darkButton79.BackColor = Color.FromArgb(56, 56, 56);
             darkButton79.FlatAppearance.BorderSize = 0;
@@ -97,7 +97,7 @@
             // darkButton80
             // 
             darkButton80.FlatStyle = FlatStyle.Flat;
-            darkButton80.Location = new Point(554, 413);
+            darkButton80.Location = new Point(554, 425);
             darkButton80.Margin = new Padding(4, 3, 4, 3);
             darkButton80.BackColor = Color.FromArgb(76, 194, 255);
             darkButton80.FlatAppearance.BorderSize = 0;
@@ -114,7 +114,7 @@
             // 
             textBox4.BackColor = Color.FromArgb(56, 56, 56);
             textBox4.ForeColor = Color.FromArgb(230, 230, 230);
-            textBox4.Location = new Point(7, 413);
+            textBox4.Location = new Point(7, 425);
             textBox4.Margin = new Padding(4, 3, 4, 3);
             textBox4.BorderStyle = BorderStyle.FixedSingle;
             textBox4.Name = "textBox4";
@@ -125,7 +125,7 @@
             // darkButton81
             // 
             darkButton81.FlatStyle = FlatStyle.Flat;
-            darkButton81.Location = new Point(113, 442);
+            darkButton81.Location = new Point(113, 454);
             darkButton81.Margin = new Padding(4, 3, 4, 3);
             darkButton81.BackColor = Color.FromArgb(56, 56, 56);
             darkButton81.FlatAppearance.BorderSize = 0;
@@ -141,7 +141,7 @@
             // darkButton82
             // 
             darkButton82.FlatStyle = FlatStyle.Flat;
-            darkButton82.Location = new Point(7, 442);
+            darkButton82.Location = new Point(7, 454);
             darkButton82.Margin = new Padding(4, 3, 4, 3);
             darkButton82.BackColor = Color.FromArgb(76, 194, 255);
             darkButton82.FlatAppearance.BorderSize = 0;
@@ -160,7 +160,7 @@
             listBox10.DrawMode = DrawMode.OwnerDrawFixed;
             listBox10.ForeColor = Color.FromArgb(230, 230, 230);
             listBox10.FormattingEnabled = true;
-            listBox10.Location = new Point(7, 22);
+            listBox10.Location = new Point(7, 34);
             listBox10.Margin = new Padding(4, 3, 4, 3);
             listBox10.BorderStyle = BorderStyle.None;
             listBox10.Name = "listBox10";
@@ -175,7 +175,7 @@
             listBox8.DrawMode = DrawMode.OwnerDrawFixed;
             listBox8.ForeColor = Color.FromArgb(230, 230, 230);
             listBox8.FormattingEnabled = true;
-            listBox8.Location = new Point(554, 22);
+            listBox8.Location = new Point(554, 34);
             listBox8.Margin = new Padding(4, 3, 4, 3);
             listBox8.BorderStyle = BorderStyle.None;
             listBox8.Name = "listBox8";
@@ -189,7 +189,7 @@
             listBox12.DrawMode = DrawMode.OwnerDrawFixed;
             listBox12.ForeColor = Color.FromArgb(230, 230, 230);
             listBox12.FormattingEnabled = true;
-            listBox12.Location = new Point(327, 22);
+            listBox12.Location = new Point(327, 34);
             listBox12.Margin = new Padding(4, 3, 4, 3);
             listBox12.BorderStyle = BorderStyle.None;
             listBox12.Name = "listBox12";
@@ -205,7 +205,7 @@
             Controls.Add(groupBox80);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "cfglimitsdefinitionuserValueControl";
-            Size = new Size(792, 476);
+            Size = new Size(792, 488);
             groupBox80.ResumeLayout(false);
             groupBox80.PerformLayout();
             ResumeLayout(false);
@@ -217,7 +217,7 @@
         private Button darkButton84;
         private Button darkButton79;
         private Button darkButton80;
-        private TextBox textBox4;
+        private Day2eEditor.DarkTextBox textBox4;
         private Button darkButton81;
         private Button darkButton82;
         private ListBox listBox10;

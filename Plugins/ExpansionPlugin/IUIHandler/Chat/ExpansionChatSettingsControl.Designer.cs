@@ -46,7 +46,7 @@
             groupBox34.Margin = new Padding(4, 3, 4, 3);
             groupBox34.Name = "groupBox34";
             groupBox34.Padding = new Padding(4, 3, 4, 3);
-            groupBox34.Size = new Size(175, 124);
+            groupBox34.Size = new Size(175, 136);
             groupBox34.TabIndex = 6;
             groupBox34.TabStop = false;
             groupBox34.Text = "Chat";
@@ -54,7 +54,7 @@
             // EnableExpansionChatCB
             // 
             EnableExpansionChatCB.AutoSize = true;
-            EnableExpansionChatCB.Location = new Point(11, 65);
+            EnableExpansionChatCB.Location = new Point(11, 77);
             EnableExpansionChatCB.Margin = new Padding(4, 3, 4, 3);
             EnableExpansionChatCB.Name = "EnableExpansionChatCB";
             EnableExpansionChatCB.Size = new Size(146, 19);
@@ -65,7 +65,7 @@
             // EnableTransportChatCB
             // 
             EnableTransportChatCB.AutoSize = true;
-            EnableTransportChatCB.Location = new Point(11, 43);
+            EnableTransportChatCB.Location = new Point(11, 55);
             EnableTransportChatCB.Margin = new Padding(4, 3, 4, 3);
             EnableTransportChatCB.Name = "EnableTransportChatCB";
             EnableTransportChatCB.Size = new Size(141, 19);
@@ -76,7 +76,7 @@
             // EnablePartyChatCB
             // 
             EnablePartyChatCB.AutoSize = true;
-            EnablePartyChatCB.Location = new Point(11, 90);
+            EnablePartyChatCB.Location = new Point(11, 102);
             EnablePartyChatCB.Margin = new Padding(4, 3, 4, 3);
             EnablePartyChatCB.Name = "EnablePartyChatCB";
             EnablePartyChatCB.Size = new Size(119, 19);
@@ -87,7 +87,7 @@
             // EnableGlobalChatCB
             // 
             EnableGlobalChatCB.AutoSize = true;
-            EnableGlobalChatCB.Location = new Point(11, 22);
+            EnableGlobalChatCB.Location = new Point(11, 34);
             EnableGlobalChatCB.Margin = new Padding(4, 3, 4, 3);
             EnableGlobalChatCB.Name = "EnableGlobalChatCB";
             EnableGlobalChatCB.Size = new Size(126, 19);
@@ -103,7 +103,7 @@
             Controls.Add(groupBox34);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionChatSettingsControl";
-            Size = new Size(175, 124);
+            Size = new Size(175, 136);
             groupBox34.ResumeLayout(false);
             groupBox34.PerformLayout();
             ResumeLayout(false);

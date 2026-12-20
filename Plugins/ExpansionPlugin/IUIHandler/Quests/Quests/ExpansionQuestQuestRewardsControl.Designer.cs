@@ -57,7 +57,7 @@
             groupBox1.Controls.Add(darkLabel39);
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(516, 175);
+            groupBox1.Size = new Size(516, 187);
             groupBox1.TabIndex = 0;
             groupBox1.TabStop = false;
             groupBox1.Text = "Rewards";
@@ -66,15 +66,15 @@
             // 
             QuestRandomRewardAmountNUD.BackColor = Color.FromArgb(56, 56, 56);
             QuestRandomRewardAmountNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            QuestRandomRewardAmountNUD.Location = new Point(216, 113);
+            QuestRandomRewardAmountNUD.Location = new Point(216, 125);
             QuestRandomRewardAmountNUD.Margin = new Padding(4, 3, 4, 3);
             QuestRandomRewardAmountNUD.Maximum = new decimal(new int[] { 1000000000, 0, 0, 0 });
             QuestRandomRewardAmountNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
             QuestRandomRewardAmountNUD.BorderStyle = BorderStyle.None;
+            QuestRandomRewardAmountNUD.TextAlign = HorizontalAlignment.Right;
             QuestRandomRewardAmountNUD.Name = "QuestRandomRewardAmountNUD";
             QuestRandomRewardAmountNUD.Size = new Size(140, 23);
             QuestRandomRewardAmountNUD.TabIndex = 179;
-            QuestRandomRewardAmountNUD.TextAlign = HorizontalAlignment.Center;
             QuestRandomRewardAmountNUD.Value = new decimal(new int[] { 1, 0, 0, int.MinValue });
             QuestRandomRewardAmountNUD.ValueChanged += QuestRandomRewardAmountNUD_ValueChanged;
             // 
@@ -82,7 +82,7 @@
             // 
             darkLabel155.AutoSize = true;
             darkLabel155.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel155.Location = new Point(15, 115);
+            darkLabel155.Location = new Point(15, 127);
             darkLabel155.Margin = new Padding(4, 0, 4, 0);
             darkLabel155.Name = "darkLabel155";
             darkLabel155.Size = new Size(141, 15);
@@ -93,7 +93,7 @@
             // 
             QuestRandomRewardCB.AutoSize = true;
             QuestRandomRewardCB.ForeColor = Color.FromArgb(230, 230, 230);
-            QuestRandomRewardCB.Location = new Point(216, 86);
+            QuestRandomRewardCB.Location = new Point(216, 98);
             QuestRandomRewardCB.Margin = new Padding(4, 3, 4, 3);
             QuestRandomRewardCB.Name = "QuestRandomRewardCB";
             QuestRandomRewardCB.Size = new Size(15, 14);
@@ -104,7 +104,7 @@
             // 
             darkLabel154.AutoSize = true;
             darkLabel154.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel154.Location = new Point(15, 85);
+            darkLabel154.Location = new Point(15, 97);
             darkLabel154.Margin = new Padding(4, 0, 4, 0);
             darkLabel154.Name = "darkLabel154";
             darkLabel154.Size = new Size(94, 15);
@@ -115,7 +115,7 @@
             // 
             QuestNeedToSelectRewardCB.AutoSize = true;
             QuestNeedToSelectRewardCB.ForeColor = Color.FromArgb(230, 230, 230);
-            QuestNeedToSelectRewardCB.Location = new Point(216, 26);
+            QuestNeedToSelectRewardCB.Location = new Point(216, 38);
             QuestNeedToSelectRewardCB.Margin = new Padding(4, 3, 4, 3);
             QuestNeedToSelectRewardCB.Name = "QuestNeedToSelectRewardCB";
             QuestNeedToSelectRewardCB.Size = new Size(15, 14);
@@ -126,7 +126,7 @@
             // 
             darkLabel38.AutoSize = true;
             darkLabel38.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel38.Location = new Point(15, 25);
+            darkLabel38.Location = new Point(15, 37);
             darkLabel38.Margin = new Padding(4, 0, 4, 0);
             darkLabel38.Name = "darkLabel38";
             darkLabel38.Size = new Size(127, 15);
@@ -137,7 +137,7 @@
             // 
             QuestRewardsForGroupOwnerOnlyCB.AutoSize = true;
             QuestRewardsForGroupOwnerOnlyCB.ForeColor = Color.FromArgb(230, 230, 230);
-            QuestRewardsForGroupOwnerOnlyCB.Location = new Point(216, 56);
+            QuestRewardsForGroupOwnerOnlyCB.Location = new Point(216, 68);
             QuestRewardsForGroupOwnerOnlyCB.Margin = new Padding(4, 3, 4, 3);
             QuestRewardsForGroupOwnerOnlyCB.Name = "QuestRewardsForGroupOwnerOnlyCB";
             QuestRewardsForGroupOwnerOnlyCB.Size = new Size(15, 14);
@@ -148,7 +148,7 @@
             // 
             darkLabel39.AutoSize = true;
             darkLabel39.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel39.Location = new Point(15, 55);
+            darkLabel39.Location = new Point(15, 67);
             darkLabel39.Margin = new Padding(4, 0, 4, 0);
             darkLabel39.Name = "darkLabel39";
             darkLabel39.Size = new Size(173, 15);
@@ -160,7 +160,7 @@
             QuestRewardBehavorCB.BackColor = Color.FromArgb(56, 56, 56);
             QuestRewardBehavorCB.ForeColor = Color.FromArgb(230, 230, 230);
             QuestRewardBehavorCB.FormattingEnabled = true;
-            QuestRewardBehavorCB.Location = new Point(216, 142);
+            QuestRewardBehavorCB.Location = new Point(216, 154);
             QuestRewardBehavorCB.Margin = new Padding(4, 3, 4, 3);
             QuestRewardBehavorCB.Name = "QuestRewardBehavorCB";
             QuestRewardBehavorCB.Size = new Size(289, 23);
@@ -171,7 +171,7 @@
             // 
             darkLabel56.AutoSize = true;
             darkLabel56.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel56.Location = new Point(15, 145);
+            darkLabel56.Location = new Point(15, 157);
             darkLabel56.Margin = new Padding(4, 0, 4, 0);
             darkLabel56.Name = "darkLabel56";
             darkLabel56.Size = new Size(95, 15);
@@ -186,7 +186,7 @@
             Controls.Add(groupBox1);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionQuestQuestRewardsControl";
-            Size = new Size(516, 175);
+            Size = new Size(516, 187);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)QuestRandomRewardAmountNUD).EndInit();

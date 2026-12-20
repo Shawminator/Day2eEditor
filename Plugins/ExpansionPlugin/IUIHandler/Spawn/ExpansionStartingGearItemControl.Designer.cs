@@ -33,7 +33,7 @@
             darkLabel152 = new Label();
             GearItemQuantityNUD = new Day2eEditor.DarkNumericUpDown();
             darkLabel153 = new Label();
-            GearItemNameTB = new TextBox();
+            GearItemNameTB = new Day2eEditor.DarkTextBox();
             PrimaryWeaponGB.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)GearItemQuantityNUD).BeginInit();
             SuspendLayout();
@@ -49,7 +49,7 @@
             PrimaryWeaponGB.Margin = new Padding(4, 3, 4, 3);
             PrimaryWeaponGB.Name = "PrimaryWeaponGB";
             PrimaryWeaponGB.Padding = new Padding(4, 3, 4, 3);
-            PrimaryWeaponGB.Size = new Size(473, 86);
+            PrimaryWeaponGB.Size = new Size(473, 98);
             PrimaryWeaponGB.TabIndex = 8;
             PrimaryWeaponGB.TabStop = false;
             PrimaryWeaponGB.Text = "Gear Item";
@@ -57,7 +57,7 @@
             // button1
             // 
             button1.FlatStyle = FlatStyle.Flat;
-            button1.Location = new Point(376, 21);
+            button1.Location = new Point(376, 33);
             button1.Margin = new Padding(4, 3, 4, 3);
             button1.BackColor = Color.FromArgb(56, 56, 56);
             button1.FlatAppearance.BorderSize = 0;
@@ -74,7 +74,7 @@
             // 
             darkLabel152.AutoSize = true;
             darkLabel152.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel152.Location = new Point(14, 55);
+            darkLabel152.Location = new Point(14, 67);
             darkLabel152.Margin = new Padding(4, 0, 4, 0);
             darkLabel152.Name = "darkLabel152";
             darkLabel152.Size = new Size(53, 15);
@@ -85,23 +85,23 @@
             // 
             GearItemQuantityNUD.BackColor = Color.FromArgb(56, 56, 56);
             GearItemQuantityNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            GearItemQuantityNUD.Location = new Point(79, 51);
+            GearItemQuantityNUD.Location = new Point(79, 63);
             GearItemQuantityNUD.Margin = new Padding(4, 3, 4, 3);
             GearItemQuantityNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             GearItemQuantityNUD.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
             GearItemQuantityNUD.BorderStyle = BorderStyle.None;
+            GearItemQuantityNUD.TextAlign = HorizontalAlignment.Right;
             GearItemQuantityNUD.Name = "GearItemQuantityNUD";
             GearItemQuantityNUD.Size = new Size(127, 23);
             GearItemQuantityNUD.TabIndex = 4;
             GearItemQuantityNUD.Tag = "SpawnSelectionScreenMenuID";
-            GearItemQuantityNUD.TextAlign = HorizontalAlignment.Center;
             GearItemQuantityNUD.ValueChanged += GearItemQuantityNUD_ValueChanged;
             // 
             // darkLabel153
             // 
             darkLabel153.AutoSize = true;
             darkLabel153.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel153.Location = new Point(14, 25);
+            darkLabel153.Location = new Point(14, 37);
             darkLabel153.Margin = new Padding(4, 0, 4, 0);
             darkLabel153.Name = "darkLabel153";
             darkLabel153.Size = new Size(39, 15);
@@ -112,7 +112,7 @@
             // 
             GearItemNameTB.BackColor = Color.FromArgb(56, 56, 56);
             GearItemNameTB.ForeColor = Color.FromArgb(230, 230, 230);
-            GearItemNameTB.Location = new Point(79, 22);
+            GearItemNameTB.Location = new Point(79, 34);
             GearItemNameTB.Margin = new Padding(4, 3, 4, 3);
             GearItemNameTB.BorderStyle = BorderStyle.FixedSingle;
             GearItemNameTB.Name = "GearItemNameTB";
@@ -128,7 +128,7 @@
             Controls.Add(PrimaryWeaponGB);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionStartingGearItemControl";
-            Size = new Size(473, 86);
+            Size = new Size(473, 98);
             PrimaryWeaponGB.ResumeLayout(false);
             PrimaryWeaponGB.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)GearItemQuantityNUD).EndInit();
@@ -142,6 +142,6 @@
         private Label darkLabel152;
         private Day2eEditor.DarkNumericUpDown GearItemQuantityNUD;
         private Label darkLabel153;
-        private TextBox GearItemNameTB;
+        private Day2eEditor.DarkTextBox GearItemNameTB;
     }
 }

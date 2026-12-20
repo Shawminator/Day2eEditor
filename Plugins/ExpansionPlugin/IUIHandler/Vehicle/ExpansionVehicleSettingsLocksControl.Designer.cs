@@ -71,7 +71,7 @@
             groupBox40.Margin = new Padding(4, 3, 4, 3);
             groupBox40.Name = "groupBox40";
             groupBox40.Padding = new Padding(4, 3, 4, 3);
-            groupBox40.Size = new Size(394, 246);
+            groupBox40.Size = new Size(394, 258);
             groupBox40.TabIndex = 14;
             groupBox40.TabStop = false;
             groupBox40.Text = "Locks";
@@ -80,7 +80,7 @@
             // 
             label2.AutoSize = true;
             label2.ForeColor = Color.FromArgb(230, 230, 230);
-            label2.Location = new Point(14, 145);
+            label2.Location = new Point(14, 157);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
             label2.Size = new Size(100, 15);
@@ -91,7 +91,7 @@
             // 
             label1.AutoSize = true;
             label1.ForeColor = Color.FromArgb(230, 230, 230);
-            label1.Location = new Point(14, 25);
+            label1.Location = new Point(14, 37);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
             label1.Size = new Size(81, 15);
@@ -102,7 +102,7 @@
             // 
             CanPickLockCB.AutoSize = true;
             CanPickLockCB.ForeColor = Color.FromArgb(230, 230, 230);
-            CanPickLockCB.Location = new Point(227, 26);
+            CanPickLockCB.Location = new Point(227, 38);
             CanPickLockCB.Margin = new Padding(4, 3, 4, 3);
             CanPickLockCB.Name = "CanPickLockCB";
             CanPickLockCB.Size = new Size(15, 14);
@@ -115,22 +115,22 @@
             PickLockChancePercentNUD.BackColor = Color.FromArgb(56, 56, 56);
             PickLockChancePercentNUD.DecimalPlaces = 1;
             PickLockChancePercentNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            PickLockChancePercentNUD.Location = new Point(227, 53);
+            PickLockChancePercentNUD.Location = new Point(227, 65);
             PickLockChancePercentNUD.Margin = new Padding(4, 3, 4, 3);
             PickLockChancePercentNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             PickLockChancePercentNUD.BorderStyle = BorderStyle.None;
+            PickLockChancePercentNUD.TextAlign = HorizontalAlignment.Right;
             PickLockChancePercentNUD.Name = "PickLockChancePercentNUD";
             PickLockChancePercentNUD.Size = new Size(149, 23);
             PickLockChancePercentNUD.TabIndex = 6;
             PickLockChancePercentNUD.Tag = "PickLockChancePercent";
-            PickLockChancePercentNUD.TextAlign = HorizontalAlignment.Center;
             PickLockChancePercentNUD.ValueChanged += PickLockChancePercentNUD_ValueChanged;
             // 
             // darkLabel119
             // 
             darkLabel119.AutoSize = true;
             darkLabel119.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel119.Location = new Point(14, 55);
+            darkLabel119.Location = new Point(14, 67);
             darkLabel119.Margin = new Padding(4, 0, 4, 0);
             darkLabel119.Name = "darkLabel119";
             darkLabel119.Size = new Size(143, 15);
@@ -141,22 +141,22 @@
             // 
             PickLockTimeSecondsNUD.BackColor = Color.FromArgb(56, 56, 56);
             PickLockTimeSecondsNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            PickLockTimeSecondsNUD.Location = new Point(227, 83);
+            PickLockTimeSecondsNUD.Location = new Point(227, 95);
             PickLockTimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             PickLockTimeSecondsNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             PickLockTimeSecondsNUD.BorderStyle = BorderStyle.None;
+            PickLockTimeSecondsNUD.TextAlign = HorizontalAlignment.Right;
             PickLockTimeSecondsNUD.Name = "PickLockTimeSecondsNUD";
             PickLockTimeSecondsNUD.Size = new Size(149, 23);
             PickLockTimeSecondsNUD.TabIndex = 8;
             PickLockTimeSecondsNUD.Tag = "PickLockTimeSeconds";
-            PickLockTimeSecondsNUD.TextAlign = HorizontalAlignment.Center;
             PickLockTimeSecondsNUD.ValueChanged += PickLockTimeSecondsNUD_ValueChanged;
             // 
             // darkLabel120
             // 
             darkLabel120.AutoSize = true;
             darkLabel120.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel120.Location = new Point(14, 85);
+            darkLabel120.Location = new Point(14, 97);
             darkLabel120.Margin = new Padding(4, 0, 4, 0);
             darkLabel120.Name = "darkLabel120";
             darkLabel120.Size = new Size(133, 15);
@@ -167,7 +167,7 @@
             // 
             darkLabel126.AutoSize = true;
             darkLabel126.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel126.Location = new Point(14, 205);
+            darkLabel126.Location = new Point(14, 217);
             darkLabel126.Margin = new Padding(4, 0, 4, 0);
             darkLabel126.Name = "darkLabel126";
             darkLabel126.Size = new Size(191, 15);
@@ -179,15 +179,15 @@
             PickLockToolDamagePercentNUD.BackColor = Color.FromArgb(56, 56, 56);
             PickLockToolDamagePercentNUD.DecimalPlaces = 1;
             PickLockToolDamagePercentNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            PickLockToolDamagePercentNUD.Location = new Point(227, 113);
+            PickLockToolDamagePercentNUD.Location = new Point(227, 125);
             PickLockToolDamagePercentNUD.Margin = new Padding(4, 3, 4, 3);
             PickLockToolDamagePercentNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             PickLockToolDamagePercentNUD.BorderStyle = BorderStyle.None;
+            PickLockToolDamagePercentNUD.TextAlign = HorizontalAlignment.Right;
             PickLockToolDamagePercentNUD.Name = "PickLockToolDamagePercentNUD";
             PickLockToolDamagePercentNUD.Size = new Size(149, 23);
             PickLockToolDamagePercentNUD.TabIndex = 10;
             PickLockToolDamagePercentNUD.Tag = "PickLockToolDamagePercent";
-            PickLockToolDamagePercentNUD.TextAlign = HorizontalAlignment.Center;
             PickLockToolDamagePercentNUD.ValueChanged += PickLockToolDamagePercentNUD_ValueChanged;
             // 
             // ChangeLockToolDamagePercentNUD
@@ -195,22 +195,22 @@
             ChangeLockToolDamagePercentNUD.BackColor = Color.FromArgb(56, 56, 56);
             ChangeLockToolDamagePercentNUD.DecimalPlaces = 1;
             ChangeLockToolDamagePercentNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            ChangeLockToolDamagePercentNUD.Location = new Point(227, 203);
+            ChangeLockToolDamagePercentNUD.Location = new Point(227, 215);
             ChangeLockToolDamagePercentNUD.Margin = new Padding(4, 3, 4, 3);
             ChangeLockToolDamagePercentNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             ChangeLockToolDamagePercentNUD.BorderStyle = BorderStyle.None;
+            ChangeLockToolDamagePercentNUD.TextAlign = HorizontalAlignment.Right;
             ChangeLockToolDamagePercentNUD.Name = "ChangeLockToolDamagePercentNUD";
             ChangeLockToolDamagePercentNUD.Size = new Size(149, 23);
             ChangeLockToolDamagePercentNUD.TabIndex = 19;
             ChangeLockToolDamagePercentNUD.Tag = "ChangeLockToolDamagePercent";
-            ChangeLockToolDamagePercentNUD.TextAlign = HorizontalAlignment.Center;
             ChangeLockToolDamagePercentNUD.ValueChanged += ChangeLockToolDamagePercentNUD_ValueChanged;
             // 
             // darkLabel121
             // 
             darkLabel121.AutoSize = true;
             darkLabel121.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel121.Location = new Point(14, 115);
+            darkLabel121.Location = new Point(14, 127);
             darkLabel121.Margin = new Padding(4, 0, 4, 0);
             darkLabel121.Name = "darkLabel121";
             darkLabel121.Size = new Size(172, 15);
@@ -221,7 +221,7 @@
             // 
             darkLabel125.AutoSize = true;
             darkLabel125.ForeColor = Color.FromArgb(230, 230, 230);
-            darkLabel125.Location = new Point(14, 175);
+            darkLabel125.Location = new Point(14, 187);
             darkLabel125.Margin = new Padding(4, 0, 4, 0);
             darkLabel125.Name = "darkLabel125";
             darkLabel125.Size = new Size(152, 15);
@@ -232,7 +232,7 @@
             // 
             CanChangeLockCB.AutoSize = true;
             CanChangeLockCB.ForeColor = Color.FromArgb(230, 230, 230);
-            CanChangeLockCB.Location = new Point(227, 146);
+            CanChangeLockCB.Location = new Point(227, 158);
             CanChangeLockCB.Margin = new Padding(4, 3, 4, 3);
             CanChangeLockCB.Name = "CanChangeLockCB";
             CanChangeLockCB.Size = new Size(15, 14);
@@ -244,15 +244,15 @@
             // 
             ChangeLockTimeSecondsNUD.BackColor = Color.FromArgb(56, 56, 56);
             ChangeLockTimeSecondsNUD.ForeColor = Color.FromArgb(230, 230, 230);
-            ChangeLockTimeSecondsNUD.Location = new Point(227, 173);
+            ChangeLockTimeSecondsNUD.Location = new Point(227, 185);
             ChangeLockTimeSecondsNUD.Margin = new Padding(4, 3, 4, 3);
             ChangeLockTimeSecondsNUD.Maximum = new decimal(new int[] { 20000, 0, 0, 0 });
             ChangeLockTimeSecondsNUD.BorderStyle = BorderStyle.None;
+            ChangeLockTimeSecondsNUD.TextAlign = HorizontalAlignment.Right;
             ChangeLockTimeSecondsNUD.Name = "ChangeLockTimeSecondsNUD";
             ChangeLockTimeSecondsNUD.Size = new Size(149, 23);
             ChangeLockTimeSecondsNUD.TabIndex = 17;
             ChangeLockTimeSecondsNUD.Tag = "ChangeLockTimeSeconds";
-            ChangeLockTimeSecondsNUD.TextAlign = HorizontalAlignment.Center;
             ChangeLockTimeSecondsNUD.ValueChanged += ChangeLockTimeSecondsNUD_ValueChanged;
             // 
             // ExpansionVehicleSettingsLocksControl
@@ -263,7 +263,7 @@
             Controls.Add(groupBox40);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "ExpansionVehicleSettingsLocksControl";
-            Size = new Size(394, 246);
+            Size = new Size(394, 258);
             groupBox40.ResumeLayout(false);
             groupBox40.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)PickLockChancePercentNUD).EndInit();

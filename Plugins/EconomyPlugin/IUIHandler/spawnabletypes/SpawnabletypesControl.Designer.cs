@@ -30,7 +30,7 @@
         {
             SpawnableTypeGB = new Day2eEditor.DarkGroupBox();
             flowLayoutPanel6 = new FlowLayoutPanel();
-            SpawnableTypeTB = new TextBox();
+            SpawnableTypeTB = new Day2eEditor.DarkTextBox();
             darkButton30 = new Button();
             SpawnableTypeGB.SuspendLayout();
             flowLayoutPanel6.SuspendLayout();
@@ -43,7 +43,7 @@
             SpawnableTypeGB.Margin = new Padding(4, 3, 4, 3);
             SpawnableTypeGB.Name = "SpawnableTypeGB";
             SpawnableTypeGB.Padding = new Padding(4, 3, 4, 3);
-            SpawnableTypeGB.Size = new Size(282, 104);
+            SpawnableTypeGB.Size = new Size(282, 116);
             SpawnableTypeGB.TabIndex = 86;
             SpawnableTypeGB.TabStop = false;
             SpawnableTypeGB.Text = "Spawnable Type";
@@ -96,7 +96,7 @@
             Controls.Add(SpawnableTypeGB);
             ForeColor = Color.FromArgb(230, 230, 230);
             Name = "SpawnabletypesControl";
-            Size = new Size(293, 116);
+            Size = new Size(293, 128);
             SpawnableTypeGB.ResumeLayout(false);
             flowLayoutPanel6.ResumeLayout(false);
             flowLayoutPanel6.PerformLayout();
@@ -107,7 +107,7 @@
 
         private Day2eEditor.DarkGroupBox SpawnableTypeGB;
         private FlowLayoutPanel flowLayoutPanel6;
-        private TextBox SpawnableTypeTB;
+        private Day2eEditor.DarkTextBox SpawnableTypeTB;
         private Button darkButton30;
     }
 }
