@@ -1578,42 +1578,29 @@ namespace CaparePlugin
         #endregion mapstuff
 
         #region search treeview
-        private List<TreeNode> _searchResults = new List<TreeNode>();
-        private int _searchIndex = 0;
+        private TreeSearch? _treeSearch;
+        private TreeSearch TreeSearch => _treeSearch ??= new TreeSearch(CapareTV);
+
         private void FindButton_Click(object sender, EventArgs e)
         {
-            _searchResults.Clear();
-            _searchIndex = 0;
-            string searchText = txtSearch.Text.Trim();
-            if (string.IsNullOrEmpty(searchText))
-                return;
-            FindAllNodes(CapareTV.Nodes, searchText);
-            if (_searchResults.Count > 0)
-                SelectNode(_searchResults[0]);
-            else
+            if (!TreeSearch.Find(txtSearch.Text) && txtSearch.Text.Trim().Length > 0)
                 MessageBox.Show("No matching nodes found.");
         }
         private void NextButton_Click(object sender, EventArgs e)
         {
-            if (_searchResults.Count == 0)
-                return;
-            _searchIndex = (_searchIndex + 1) % _searchResults.Count;
-            SelectNode(_searchResults[_searchIndex]);
-        }
-        private void FindAllNodes(TreeNodeCollection nodes, string searchText)
-        {
-            foreach (TreeNode node in nodes)
+            switch (TreeSearch.Next(txtSearch.Text, wrap: true))
             {
-                if (node.Text.IndexOf(searchText, StringComparison.OrdinalIgnoreCase) >= 0)
-                    _searchResults.Add(node);
-
-                FindAllNodes(node.Nodes, searchText);
+                case TreeSearchStep.NoMatches when txtSearch.Text.Trim().Length > 0:
+                    MessageBox.Show("No matching nodes found.");
+                    break;
             }
         }
-        private void SelectNode(TreeNode node)
+        // Enter in the search box runs Find
+        private void txtSearch_KeyDown(object sender, KeyEventArgs e)
         {
-            CapareTV.SelectedNode = node;
-            node.EnsureVisible();
+            if (e.KeyCode != Keys.Enter) return;
+            e.SuppressKeyPress = true;
+            FindButton_Click(sender, e);
         }
         #endregion search treeview
     }

@@ -15924,59 +15924,32 @@ namespace ExpansionPlugin
         #endregion right click methods
 
         #region Search Treeview
-        private List<TreeNode> _searchResults = new();
-        private int _currentIndex = -1;
-
+        private TreeSearch? _treeSearch;
+        private TreeSearch TreeSearch => _treeSearch ??= new TreeSearch(ExpansionTV);
 
         private void button2_Click(object sender, EventArgs e)
         {
-            string searchText = txtSearch.Text.Trim();
-            if (string.IsNullOrEmpty(searchText)) return;
-
-            _searchResults.Clear();
-            _currentIndex = -1;
-
-            FindAllNodes(ExpansionTV.Nodes, searchText);
-
-            if (_searchResults.Count > 0)
-            {
-                _currentIndex = 0;
-                SelectNode(_searchResults[_currentIndex]);
-            }
-            else
-            {
+            if (!TreeSearch.Find(txtSearch.Text) && txtSearch.Text.Trim().Length > 0)
                 MessageBox.Show("No matches found.");
-            }
         }
         private void button3_Click(object sender, EventArgs e)
         {
-            if (_searchResults.Count == 0) return;
-
-
-            _currentIndex++;
-            if (_currentIndex >= _searchResults.Count)
+            switch (TreeSearch.Next(txtSearch.Text, wrap: false))
             {
-                MessageBox.Show("No more matches.");
-                _currentIndex = _searchResults.Count - 1;
-                return;
-            }
-            ExpansionTV.CollapseAll();
-            SelectNode(_searchResults[_currentIndex]);
-        }
-        private void FindAllNodes(TreeNodeCollection nodes, string searchText)
-        {
-            foreach (TreeNode node in nodes)
-            {
-                if (node.Text.IndexOf(searchText, StringComparison.OrdinalIgnoreCase) >= 0)
-                    _searchResults.Add(node);
-
-                FindAllNodes(node.Nodes, searchText);
+                case TreeSearchStep.AtEnd:
+                    MessageBox.Show("No more matches.");
+                    break;
+                case TreeSearchStep.NoMatches when txtSearch.Text.Trim().Length > 0:
+                    MessageBox.Show("No matches found.");
+                    break;
             }
         }
-        private void SelectNode(TreeNode node)
+        // Enter in the search box runs Find
+        private void txtSearch_KeyDown(object sender, KeyEventArgs e)
         {
-            ExpansionTV.SelectedNode = node;
-            node.EnsureVisible();
+            if (e.KeyCode != Keys.Enter) return;
+            e.SuppressKeyPress = true;
+            button2_Click(sender, e);
         }
 
         #endregion search treeview

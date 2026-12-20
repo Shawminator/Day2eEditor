@@ -188,11 +188,6 @@ namespace Day2eEditor
                 drawable.Draw(e.Graphics, _drawnImageBounds, _zoom, _panOffset);
             }
 
-            using (var pen = new Pen(Color.Gray, 1))
-            {
-                e.Graphics.DrawRectangle(pen, 0, 0, Width - 1, Height - 1);
-            }
-
             if (_image != null)
             {
                 var mapCoord = GetMapCoordinate(_mousePosition);

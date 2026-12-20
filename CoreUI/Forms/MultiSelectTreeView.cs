@@ -169,11 +169,10 @@ namespace Day2eEditor
                 TabStop = false,
                 Text = "▲", // Collapse glyph
                 Font = new Font("Segoe UI", 9f, FontStyle.Bold),
-                BackColor = Color.White,
-                ForeColor = Color.Black,
                 Visible = _showCollapseButton && Visible
             };
-            _collapseBtn.FlatAppearance.BorderSize = 1;
+            _collapseBtn.FlatAppearance.BorderSize = 0;
+            StyleCollapseButton();
 
             _collapseBtn.Click += CollapseBtn_Click;
 
@@ -182,6 +181,22 @@ namespace Day2eEditor
 
             Parent.Controls.Add(_collapseBtn); // safer than setting Parent property
             _collapseBtn.BringToFront();
+        }
+
+        // Follow the tree: dark button on a dark tree, white on a light one
+        private void StyleCollapseButton()
+        {
+            if (_collapseBtn == null) return;
+            bool dark = BackColor.GetBrightness() < 0.5f;
+            _collapseBtn.BackColor = dark ? DarkTheme.Input : Color.White;
+            _collapseBtn.ForeColor = dark ? DarkTheme.Text : Color.Black;
+            _collapseBtn.FlatAppearance.MouseOverBackColor = dark ? DarkTheme.InputHover : Color.Gainsboro;
+        }
+
+        protected override void OnBackColorChanged(EventArgs e)
+        {
+            base.OnBackColorChanged(e);
+            StyleCollapseButton();
         }
 
         private void PositionOverlay()
@@ -224,11 +239,15 @@ namespace Day2eEditor
             }
         }
 
+        // Only open nodes are visited, and each is collapsed once: Collapse() on its own would walk every
+        // node beneath it again, which made this slow on big branches such as types.xml.
         private static void CollapseSubtree(TreeNode node)
         {
+            if (!node.IsExpanded)
+                return;
             foreach (TreeNode child in node.Nodes)
                 CollapseSubtree(child);
-            node.Collapse();
+            node.Collapse(true);
         }
 
 

@@ -403,6 +403,7 @@
             txtSearch.ForeColor = SystemColors.Control;
             txtSearch.Location = new Point(105, 4);
             txtSearch.Name = "txtSearch";
+            txtSearch.KeyDown += txtSearch_KeyDown;
             txtSearch.Size = new Size(173, 23);
             txtSearch.TabIndex = 7;
             // 
