@@ -317,12 +317,34 @@ namespace Day2eEditor
             using var pen = new Pen(Enabled ? DarkTheme.Text : DarkTheme.Border, 1.5f) { StartCap = LineCap.Round, EndCap = LineCap.Round };
             g.DrawLines(pen, new[] { new PointF(cx - w, cy - h / 2), new PointF(cx, cy + h / 2), new PointF(cx + w, cy - h / 2) });
         }
+
+        // A drop-down you can type into keeps Windows' own drawing (it has a text box inside), but its flat
+        // arrow button and frame are drawn light. Draw over those once Windows has painted.
+        protected override void WndProc(ref Message m)
+        {
+            base.WndProc(ref m);
+            if (m.Msg != 0x000F /* WM_PAINT */ || DropDownStyle != ComboBoxStyle.DropDown || !IsHandleCreated)
+                return;
+            using Graphics g = Graphics.FromHwnd(Handle);
+            int arrowWidth = SystemInformation.HorizontalScrollBarArrowWidth + 2;
+            using (var frame = new Pen(BackColor, 2))
+                g.DrawRectangle(frame, 1, 1, Width - 2, Height - 2);
+            using (var back = new SolidBrush(_hover && Enabled ? DarkTheme.InputHover : BackColor))
+                g.FillRectangle(back, Width - arrowWidth - 2, 0, arrowWidth + 2, Height);
+            if (Focused)
+                using (var focus = new SolidBrush(DarkTheme.Accent))
+                    g.FillRectangle(focus, 0, Height - 2, Width, 2);
+            float cx = Width - arrowWidth / 2f - 1, cy = Height / 2f;
+            float w = Math.Max(3.5f, (arrowWidth - 4) / 4.5f), h = w;
+            g.SmoothingMode = SmoothingMode.AntiAlias;
+            using var pen = new Pen(Enabled ? DarkTheme.Text : DarkTheme.Border, 1.5f) { StartCap = LineCap.Round, EndCap = LineCap.Round };
+            g.DrawLines(pen, new[] { new PointF(cx - w, cy - h / 2), new PointF(cx, cy + h / 2), new PointF(cx + w, cy - h / 2) });
+        }
     }
 
     /// <summary>
     /// A group box drawn as a borderless dark card with a bold title, in place of the light outlined box.
-    /// Children keep the positions they had in a normal group box. A group box inside another one is drawn a
-    /// shade lighter so it still stands out.
+    /// Children keep the positions they had in a normal group box.
     /// </summary>
     [ToolboxItem(true)]
     public class DarkGroupBox : GroupBox
