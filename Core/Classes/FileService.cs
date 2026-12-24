@@ -350,13 +350,28 @@ public class FileService
             {
                 serializer.Serialize(writer, data, ns);
             }
-            File.WriteAllBytes(path, buffer.ToArray());
+            File.WriteAllBytes(path, KeepComments(path, buffer.ToArray()));
         }
         catch (Exception ex)
         {
             Console.WriteLine($"[SaveXml] Failed to write XML: {ex.Message}");
             // Rethrow so callers don't treat the file as saved
             throw new IOException($"Failed to save {path}: {ex.Message}", ex);
+        }
+    }
+
+    /// <summary>Adds the comments in the file about to be overwritten to the new XML.</summary>
+    private static byte[] KeepComments(string path, byte[] newXml)
+    {
+        try
+        {
+            return File.Exists(path) ? XmlCommentKeeper.Merge(File.ReadAllBytes(path), newXml) : newXml;
+        }
+        catch (Exception ex)
+        {
+            // Comments are a nicety: never let them stop a save
+            Console.WriteLine($"[SaveXml] Couldn't keep the comments in {Path.GetFileName(path)}: {ex.Message}");
+            return newXml;
         }
     }
 }
