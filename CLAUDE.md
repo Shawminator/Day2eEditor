@@ -25,6 +25,31 @@ Wiki: separate clone at `..\Day2eEditor.wiki` (push it on its own).
   `X is null or < 0 or > 1` (not `is null and ...`), `X is null || !Enum.IsDefined(...)`, and
   create a missing list before filling it with defaults or looping over it.
 
+## UI style
+
+Every screen matches the types screen. The dark controls and `DarkTheme` colours are in
+`CoreUI\Controls\DarkControls.cs`.
+
+- Separate cards (`DarkTheme.Card`, 43,43,43) on the dark background (32,32,32). Never a box
+  inside a box: a group that holds groups is only a heading (`DarkGroupBox` does this itself).
+- Main-action buttons (Add, New, Create, OK, Continue, Save) are accent blue (76,194,255) with
+  dark text. Other buttons are flat dark grey.
+- Text and number boxes have no border (`DarkTextBox`; `DarkNumericUpDown` with
+  `BorderStyle.None`). Numbers are right-aligned.
+- Card titles are Segoe UI Semibold 10.5 with room under them (`DarkGroupBox.TitleSpace`).
+- No light stock controls: use `DarkTimePicker`, `DarkTrackBar` and `DarkCheckedListBox` in
+  place of `DateTimePicker`, `TrackBar` and `CheckedListBox`, and `DarkCheckBox` /
+  `DarkComboBox` for check boxes and drop-downs.
+- Don't use `VisualStylesMode.Net11` or app-wide dark mode: the first draws white boxes on its
+  own, and the second breaks text on screens that use `SystemColors`.
+- Labels have no `:-` and no trailing colon.
+- No white tab strips: use two `Appearance.Button` radio buttons over a hidden tab control
+  (`FlatButtons`, `ItemSize` 0,1, clipped in a host panel), as the types tiers do.
+- Plugin main forms and handler screens stay borderless (they are child forms). Pop-up dialogs
+  derive from `DarkDialog` and keep the standard Windows title bar in dark.
+- The main window keeps the standard dark title bar and the slide-out plugin launcher (not a
+  fixed sidebar, which would grow with every plugin).
+
 ## Layout
 
 | Folder | What |
